@@ -681,7 +681,7 @@
       <span class="brand-mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12 L18.6 5.4"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg></span>
       <div class="brand-text">
         <h1 class="brand-title">Crypto 项目雷达</h1>
-        <p class="brand-sub"><b>524</b> 个项目 · <b>1727</b> 次提及 · 快照 2026/12/06 16:07（上海）</p>
+        <p class="brand-sub"><b>525</b> 个项目 · <b>1728</b> 次提及 · 快照 2026/12/06 16:34（上海）</p>
       </div>
     </div>
     <div class="theme-switch" role="group" aria-label="外观模式切换">
@@ -761,13 +761,13 @@
     <span class="status-dot" aria-hidden="true"></span>
     <span class="status-label">Stable · 运行正常</span>
     <span class="status-sep" aria-hidden="true">|</span>
-    <span class="status-sub" id="statusSub">数据已载入 · 共 524 个项目 / 1727 次提及</span>
+    <span class="status-sub" id="statusSub">数据已载入 · 共 525 个项目 / 1728 次提及</span>
   </div>
-  <div class="snapshot-time">快照截至 2026/12/06 16:07（上海）</div>
+  <div class="snapshot-time">快照截至 2026/12/06 16:34（上海）</div>
 </footer>
 
 <script>
-var FEED_UPDATED = "2026-12-06T16:07:00+08:00";
+var FEED_UPDATED = "2026-12-06T16:34:53+08:00";
 
 /* Blogger display names. The review snapshot recorded handles only, so any
    handle missing here falls back to showing the @ID on its own. */
@@ -877,6 +877,19 @@ var AUTHORS = {
 var NAME_ONLY = { "guanxin": true, "Kong": true, "bunny": true, "K ∆F I": true, "BIBI": true, "sanyi.eth": true, "Awen": true, "一千万是只猫": true, "Crypto 黑（定投BTC）": true, "dandan": true, "流星": true };
 
 var PROJECTS = [
+        {
+id: "Vibe-Trading", name: "Vibe Trading", ticker: "", score: 3,
+mention_count: 1, unique_mentioners: 1,
+projectUrl: "https://x.com/vibe_trading",
+handles: ["yujuhao"],
+summary: "每日空投 yujuhao 首提 Vibe Trading：永续合约交易平台（官网 vibe.trading），候补名单只剩几个小时结束，候补成员享 5 倍积分奖励，入口 ref.vibe.trading/waitlist；官网称交易可赚积分、积分将在 TGE 时对应项目代币，低市值币也可一键上线为永续合约。",
+tags: ["whitelist", "airdrop", "early"],
+first_seen: "2026-12-06T16:33:14+08:00", last_seen: "2026-12-06T16:33:14+08:00",
+tweets: [
+{ handle: "yujuhao", time: "2026-12-06T16:33:14+08:00", url: "https://x.com/yujuhao/status/2129494348043829467", key: "vibetrading-yujuhao-first",
+text: "还有几个小时就结束了 @vibe_trading\n\n加一下候补名单：https://ref.vibe.trading/waitlist?ref=yujuhao\n\n候补名单成员专享5倍积分奖励\n\n行情已经这样了，闲着也是闲着\n\n该做的看见了，还是会顺手做一下的" }
+]
+},
         {
 id: "Quantum-Punks", name: "Quantum Punks", ticker: "", score: 3,
 mention_count: 1, unique_mentioners: 1,
@@ -10759,7 +10772,7 @@ PROJECTS.forEach(function (p) {
     var latestFirst = PROJECTS.reduce(function (max, p) {
       return new Date(p.first_seen) > new Date(max) ? p.first_seen : max;
     }, PROJECTS[0].first_seen);
-    var BATCH_FRESH_IDS = ["Quantum-Punks"];
+    var BATCH_FRESH_IDS = ["Vibe-Trading"];
     feedNew.innerHTML = newest.map(function (p) {
       return cardHTML(p, "new", BATCH_FRESH_IDS.indexOf(p.id) !== -1);
     }).join("");
