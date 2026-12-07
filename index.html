@@ -681,7 +681,7 @@
       <span class="brand-mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12 L18.6 5.4"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg></span>
       <div class="brand-text">
         <h1 class="brand-title">Crypto 项目雷达</h1>
-        <p class="brand-sub"><b>553</b> 个项目 · <b>1855</b> 次提及 · 快照 2026/12/07 22:52（上海）</p>
+        <p class="brand-sub"><b>554</b> 个项目 · <b>1856</b> 次提及 · 快照 2026/12/07 23:11（上海）</p>
       </div>
     </div>
     <div class="theme-switch" role="group" aria-label="外观模式切换">
@@ -761,13 +761,13 @@
     <span class="status-dot" aria-hidden="true"></span>
     <span class="status-label">Stable · 运行正常</span>
     <span class="status-sep" aria-hidden="true">|</span>
-    <span class="status-sub" id="statusSub">数据已载入 · 共 553 个项目 / 1855 次提及</span>
+    <span class="status-sub" id="statusSub">数据已载入 · 共 554 个项目 / 1856 次提及</span>
   </div>
-  <div class="snapshot-time">快照截至 2026/12/07 22:52（上海）</div>
+  <div class="snapshot-time">快照截至 2026/12/07 23:11（上海）</div>
 </footer>
 
 <script>
-var FEED_UPDATED = "2026-12-07T22:52:48+08:00";
+var FEED_UPDATED = "2026-12-07T23:11:58+08:00";
 
 /* Blogger display names. The review snapshot recorded handles only, so any
    handle missing here falls back to showing the @ID on its own. */
@@ -877,6 +877,19 @@ var AUTHORS = {
 var NAME_ONLY = { "guanxin": true, "Kong": true, "bunny": true, "K ∆F I": true, "BIBI": true, "sanyi.eth": true, "Awen": true, "一千万是只猫": true, "Crypto 黑（定投BTC）": true, "dandan": true, "流星": true };
 
 var PROJECTS = [
+        {
+id: "QNTM-EQC20", name: "QNTM (EQC20)", ticker: "", score: 3,
+mention_count: 1, unique_mentioners: 1,
+projectUrl: "https://eqc20.com/#miner",
+handles: ["zenyield"],
+summary: "QNTM (EQC20) 为以太坊主网铭文：总量 2100 万、单次挖 1000、无团队份额无预售、只付 gas，已挖 626.8 万（约 29.84%）；用电脑模拟 14 量子比特干涉、凑齐 4 个证明后自发一笔交易（约 25840 gas），索引器复核通过才记 1000 枚，难度随已挖量上涨，入口 eqc20.com/#miner，多核可用命令行 github.com/EQC20/eqc20-cli。守拙（@zenyield）12/07 23:10 发帖挖出（第 1 次提及，雷达首次收录）。与库内已有 QNTM（qbrc-20 铭文，部署者 @CryptoPoltr）为不同链、不同机制，单独成卡、不要合并。无 ticker、无 CA。累计 1 次提及、1 人提及。",
+tags: ["mint", "mechanism", "early"],
+first_seen: "2026-12-07T23:10:43+08:00", last_seen: "2026-12-07T23:10:43+08:00",
+tweets: [
+{ handle: "zenyield", time: "2026-12-07T23:10:43+08:00", url: "https://x.com/zenyield/status/2129956772278587460", key: "qntm-eqc20-zenyield-first",
+text: "以太坊主网铭文 QNTM：总量 2100 万、一次挖 1000、无团队份额无预售、只付 gas，已挖 626.8 万约 29.84%；电脑模拟 14 量子比特干涉、凑齐 4 个证明后自发一笔交易（约 25840 gas），索引器复核通过记 1000 枚，难度随已挖量上涨（当前门槛 42476、上限 56940），余额靠索引器记账、不是合约代币；步骤为矿工页连钱包、浏览器算证明、凑齐 4 个证明自发交易、索引器记账，多核可用命令行。官网 eqc20.com/#miner，命令 github.com/EQC20/eqc20-cli。" }
+]
+},
         {
 id: "QGuardians", name: "QGuardians", ticker: "qVault", score: 3,
 mention_count: 1, unique_mentioners: 1,
@@ -11383,7 +11396,7 @@ PROJECTS.forEach(function (p) {
     var latestFirst = PROJECTS.reduce(function (max, p) {
       return new Date(p.first_seen) > new Date(max) ? p.first_seen : max;
     }, PROJECTS[0].first_seen);
-    var BATCH_FRESH_IDS = ["QGuardians"];
+    var BATCH_FRESH_IDS = ["QNTM-EQC20"];
     feedNew.innerHTML = newest.map(function (p) {
       return cardHTML(p, "new", BATCH_FRESH_IDS.indexOf(p.id) !== -1);
     }).join("");
