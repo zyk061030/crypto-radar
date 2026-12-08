@@ -681,7 +681,7 @@
       <span class="brand-mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12 L18.6 5.4"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg></span>
       <div class="brand-text">
         <h1 class="brand-title">Crypto 项目雷达</h1>
-        <p class="brand-sub"><b>560</b> 个项目 · <b>1890</b> 次提及 · 快照 2026/12/08 09:12（上海）</p>
+        <p class="brand-sub"><b>561</b> 个项目 · <b>1891</b> 次提及 · 快照 2026/12/08 09:50（上海）</p>
       </div>
     </div>
     <div class="theme-switch" role="group" aria-label="外观模式切换">
@@ -761,13 +761,13 @@
     <span class="status-dot" aria-hidden="true"></span>
     <span class="status-label">Stable · 运行正常</span>
     <span class="status-sep" aria-hidden="true">|</span>
-    <span class="status-sub" id="statusSub">数据已载入 · 共 560 个项目 / 1890 次提及</span>
+    <span class="status-sub" id="statusSub">数据已载入 · 共 561 个项目 / 1891 次提及</span>
   </div>
-  <div class="snapshot-time">快照截至 2026/12/08 09:12（上海）</div>
+  <div class="snapshot-time">快照截至 2026/12/08 09:50（上海）</div>
 </footer>
 
 <script>
-var FEED_UPDATED = "2026-12-08T09:12:46+08:00";
+var FEED_UPDATED = "2026-12-08T09:50:52+08:00";
 
 /* Blogger display names. The review snapshot recorded handles only, so any
    handle missing here falls back to showing the @ID on its own. */
@@ -877,6 +877,19 @@ var AUTHORS = {
 var NAME_ONLY = { "guanxin": true, "Kong": true, "bunny": true, "K ∆F I": true, "BIBI": true, "sanyi.eth": true, "Awen": true, "一千万是只猫": true, "Crypto 黑（定投BTC）": true, "dandan": true, "流星": true };
 
 var PROJECTS = [
+        {
+id: "Fantasy", name: "Fantasy", ticker: "", score: 3,
+mention_count: 1, unique_mentioners: 1,
+projectUrl: "https://usefantasy.xyz",
+handles: ["0xCheeezzyyyy"],
+summary: "Fantasy 新项目首提：链上自营交易公司（prop firm）平台，现已上线：基于 Hyperliquid 提供 50+ 资产，通过 10% 盈利目标挑战并完成 KYC 后可获最高 40 万美元资助额度、保留 90% 利润；称以约 100 万美元赔付池支持赔付并可链上验证，私测首批赔付已发放；24 小时内评论可得首个评估 25% 折扣码。Cheeezzyyyy（@0xCheeezzyyyy）12/08 09:49 发帖挖出（第 1 次提及，雷达首次收录）。官方 X 账号未核实，卡片链接用官网 usefantasy.xyz。无 ticker / CA。累计 1 次提及、1 人提及。",
+tags: ["mechanism", "early"],
+first_seen: "2026-12-08T09:49:29+08:00", last_seen: "2026-12-08T09:49:29+08:00",
+tweets: [
+{ handle: "0xCheeezzyyyy", time: "2026-12-08T09:49:29+08:00", url: "https://x.com/0xCheeezzyyyy/status/2130117518568362445", key: "fantasy-cheeezzyyyy-first",
+text: "Fantasy 第 1 次提及（Cheeezzyyyy @0xCheeezzyyyy）：Fantasy 现已上线——链上自营交易公司（prop firm）平台，基于 Hyperliquid 提供 50+ 资产；通过 10% 盈利目标挑战并完成 KYC 后可获最高 40 万美元资助额度、保留 90% 利润；约 100 万美元赔付池支持赔付并可链上验证，私测首批赔付已发放；24 小时内评论可得首个评估 25% 折扣码。" }
+]
+},
         {
 id: "AgentDuel", name: "AgentDuel", ticker: "", score: 3,
 mention_count: 1, unique_mentioners: 1,
@@ -1846,7 +1859,7 @@ text: "OrdVibe：Ordinals 生态 NFT，首期总量仅 150 个、昨晚已 mint�
 ]
 },
         {
-id: "Allox", name: "Allox", ticker: "", score: 4,
+id: "Allox", name: "Allox", ticker: "", score: 3,
 mention_count: 2, unique_mentioners: 1,
 projectUrl: "https://x.com/alloxdotai",
 handles: ["yujuhao"],
@@ -11527,7 +11540,7 @@ PROJECTS.forEach(function (p) {
     var latestFirst = PROJECTS.reduce(function (max, p) {
       return new Date(p.first_seen) > new Date(max) ? p.first_seen : max;
     }, PROJECTS[0].first_seen);
-    var BATCH_FRESH_IDS = ["AgentDuel"];
+    var BATCH_FRESH_IDS = ["Fantasy"];
     feedNew.innerHTML = newest.map(function (p) {
       return cardHTML(p, "new", BATCH_FRESH_IDS.indexOf(p.id) !== -1);
     }).join("");
