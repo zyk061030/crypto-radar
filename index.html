@@ -681,7 +681,7 @@
       <span class="brand-mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12 L18.6 5.4"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg></span>
       <div class="brand-text">
         <h1 class="brand-title">Crypto 项目雷达</h1>
-        <p class="brand-sub"><b>580</b> 个项目 · <b>1991</b> 次提及 · 快照 2026/12/09 14:31（上海）</p>
+        <p class="brand-sub"><b>581</b> 个项目 · <b>1992</b> 次提及 · 快照 2026/12/09 14:58（上海）</p>
       </div>
     </div>
     <div class="theme-switch" role="group" aria-label="外观模式切换">
@@ -761,13 +761,13 @@
     <span class="status-dot" aria-hidden="true"></span>
     <span class="status-label">Stable · 运行正常</span>
     <span class="status-sep" aria-hidden="true">|</span>
-    <span class="status-sub" id="statusSub">数据已载入 · 共 580 个项目 / 1991 次提及</span>
+    <span class="status-sub" id="statusSub">数据已载入 · 共 581 个项目 / 1992 次提及</span>
   </div>
-  <div class="snapshot-time">快照截至 2026/12/09 14:31（上海）</div>
+  <div class="snapshot-time">快照截至 2026/12/09 14:58（上海）</div>
 </footer>
 
 <script>
-var FEED_UPDATED = "2026-12-09T14:31:35+08:00";
+var FEED_UPDATED = "2026-12-09T14:58:46+08:00";
 
 /* Blogger display names. The review snapshot recorded handles only, so any
    handle missing here falls back to showing the @ID on its own. */
@@ -877,6 +877,19 @@ var AUTHORS = {
 var NAME_ONLY = { "guanxin": true, "Kong": true, "bunny": true, "K ∆F I": true, "BIBI": true, "sanyi.eth": true, "Awen": true, "一千万是只猫": true, "Crypto 黑（定投BTC）": true, "dandan": true, "流星": true };
 
 var PROJECTS = [
+        {
+id: "Ethena", name: "Ethena", ticker: "", score: 3,
+mention_count: 1, unique_mentioners: 1,
+projectUrl: "https://x.com/ethena",
+handles: ["WY_mask"],
+summary: "Ethena 第 6 季（S6）空投已开放领取，领取入口 claim.ethena.fi；原帖未公布截止时间与资格细节，参与前以官方入口为准。无颜（@WY_mask）2026-12-09 14:57 发帖（第 1 次提及，雷达首次收录 Ethena 本体；Ethena Pay 为独立卡、数据不变，2 次/0 分）。累计 1 次提及、1 人提及。",
+tags: ["airdrop"],
+first_seen: "2026-12-09T14:57:26+08:00", last_seen: "2026-12-09T14:57:26+08:00",
+tweets: [
+{ handle: "WY_mask", time: "2026-12-09T14:57:26+08:00", url: "https://x.com/WY_mask/status/2130556808385478989", key: "ethena-wymask-first",
+text: "Ethena 第 1 次提及（无颜 @WY_mask）：Ethena S6 空投领取已开放，领取链接 claim.ethena.fi。@ethena" }
+]
+},
         {
 id: "Cloudflare Mode", name: "Cloudflare Mode", ticker: "CLOUDFLARE", score: 3,
 mention_count: 1, unique_mentioners: 1,
@@ -11959,7 +11972,7 @@ PROJECTS.forEach(function (p) {
     var latestFirst = PROJECTS.reduce(function (max, p) {
       return new Date(p.first_seen) > new Date(max) ? p.first_seen : max;
     }, PROJECTS[0].first_seen);
-    var BATCH_FRESH_IDS = ["Cloudflare Mode"];
+    var BATCH_FRESH_IDS = ["Ethena"];
     feedNew.innerHTML = newest.map(function (p) {
       return cardHTML(p, "new", BATCH_FRESH_IDS.indexOf(p.id) !== -1);
     }).join("");
