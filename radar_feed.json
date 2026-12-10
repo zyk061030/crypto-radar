@@ -37955,7 +37955,7 @@
   {
    "slug": "gobz-punks",
    "name": "Gobz Punks",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/GobzPunk",
    "official_handle": "@GobzPunk",
@@ -38003,7 +38003,7 @@
   {
    "slug": "katbal",
    "name": "KATBAL",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=KATBAL",
    "official_handle": "",
