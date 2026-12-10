@@ -681,7 +681,7 @@
       <span class="brand-mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12 L18.6 5.4"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg></span>
       <div class="brand-text">
         <h1 class="brand-title">Crypto 项目雷达</h1>
-        <p class="brand-sub"><b>603</b> 个项目 · <b>2059</b> 次提及 · 快照 2026/12/10 21:08（上海）</p>
+        <p class="brand-sub"><b>605</b> 个项目 · <b>2061</b> 次提及 · 快照 2026/12/10 21:23（上海）</p>
       </div>
     </div>
     <div class="theme-switch" role="group" aria-label="外观模式切换">
@@ -761,13 +761,13 @@
     <span class="status-dot" aria-hidden="true"></span>
     <span class="status-label">Stable · 运行正常</span>
     <span class="status-sep" aria-hidden="true">|</span>
-    <span class="status-sub" id="statusSub">数据已载入 · 共 603 个项目 / 2059 次提及</span>
+    <span class="status-sub" id="statusSub">数据已载入 · 共 605 个项目 / 2061 次提及</span>
   </div>
-  <div class="snapshot-time">快照截至 2026/12/10 21:08（上海）</div>
+  <div class="snapshot-time">快照截至 2026/12/10 21:23（上海）</div>
 </footer>
 
 <script>
-var FEED_UPDATED = "2026-12-10T21:08:13+08:00";
+var FEED_UPDATED = "2026-12-10T21:23:25+08:00";
 
 /* Blogger display names. The review snapshot recorded handles only, so any
    handle missing here falls back to showing the @ID on its own. */
@@ -877,6 +877,34 @@ var AUTHORS = {
 var NAME_ONLY = { "guanxin": true, "Kong": true, "bunny": true, "K ∆F I": true, "BIBI": true, "sanyi.eth": true, "Awen": true, "一千万是只猫": true, "Crypto 黑（定投BTC）": true, "dandan": true, "流星": true };
 
 var PROJECTS = [
+        {
+id: "SHIBAI", name: "SHIBAI", ticker: "", score: 3,
+mention_count: 1, unique_mentioners: 1,
+projectUrl: "https://x.com/search?q=SHIBAI",
+handles: ["vivimoneya"],
+ca: "0x4cc079b58a6977760953ae2dfe38fd74a2fe7777",
+summary: "SHIBAI 是 SHIB 中文社区发起的 meme 项目，仅限币安 AI Agent 钱包铸造，每份 0.002 BNB，合约尾号 7777；机制为每小时燃烧底池 1%、税 2.5%（1% 销毁、1% 建设、0.5% 自动捐 giggle 钱包地址）；博主称 SHIB 遇到 AI 有望再来一次万倍，此为博主观点。vivimoneya 12/10 21:22 发帖（第 1 次提及，雷达首次收录）。高风险，参与前须核对官方渠道与合约。累计 1 次提及、1 人提及。",
+tags: ["mint", "CA", "mechanism", "agent-mint", "high-risk"],
+highRisk: true,
+first_seen: "2026-12-10T21:22:09+08:00", last_seen: "2026-12-10T21:22:09+08:00",
+tweets: [
+{ handle: "vivimoneya", time: "2026-12-10T21:22:09+08:00", url: "https://x.com/vivimoneya/status/2131016615294873953", key: "shibai-vivimoneya-first",
+text: "SHIBAI 由 SHIB 中文社区发起，仅限币安 AI Agent 钱包铸造，每份 0.002 BNB，合约 0x4cc079b58a6977760953ae2dfe38fd74a2fe7777，每小时燃烧底池 1%、税 2.5%。" }
+]
+},
+        {
+id: "Proto", name: "Proto", ticker: "", score: 3,
+mention_count: 1, unique_mentioners: 1,
+projectUrl: "https://x.com/proto_xyz",
+handles: ["yujuhao"],
+summary: "Proto 是面向现实世界指标的交易市场，用户可交易与现实指标挂钩的行情；种子轮融资 500 万美元，Multicoin 领投，cbventures、Reverie 参投；内测候补名单已开放，入口 useproto.xyz/waitlist，完成邮箱验证、社交任务并提交钱包地址。每日空投（@yujuhao）12/10 21:22 发帖（第 1 次提及，雷达首次收录）。累计 1 次提及、1 人提及。",
+tags: ["whitelist", "early"],
+first_seen: "2026-12-10T21:22:01+08:00", last_seen: "2026-12-10T21:22:01+08:00",
+tweets: [
+{ handle: "yujuhao", time: "2026-12-10T21:22:01+08:00", url: "https://x.com/yujuhao/status/2131016582524760531", key: "proto-yujuhao-first",
+text: "Proto 面向现实世界指标的交易市场，种子轮 500 万美元 Multicoin 领投，内测候补名单开放，入口 useproto.xyz/waitlist 做邮箱验证、社交任务并提交钱包地址。" }
+]
+},
         {
 id: "UniSat", name: "UniSat", ticker: "", score: 3,
 mention_count: 1, unique_mentioners: 1,
@@ -12360,7 +12388,7 @@ PROJECTS.forEach(function (p) {
     var latestFirst = PROJECTS.reduce(function (max, p) {
       return new Date(p.first_seen) > new Date(max) ? p.first_seen : max;
     }, PROJECTS[0].first_seen);
-    var BATCH_FRESH_IDS = ["UniSat"];
+    var BATCH_FRESH_IDS = ["Proto", "SHIBAI"];
     feedNew.innerHTML = newest.map(function (p) {
       return cardHTML(p, "new", BATCH_FRESH_IDS.indexOf(p.id) !== -1);
     }).join("");
