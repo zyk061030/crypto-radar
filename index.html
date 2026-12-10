@@ -681,7 +681,7 @@
       <span class="brand-mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12 L18.6 5.4"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg></span>
       <div class="brand-text">
         <h1 class="brand-title">Crypto 项目雷达</h1>
-        <p class="brand-sub"><b>596</b> 个项目 · <b>2043</b> 次提及 · 快照 2026/12/10 12:17（上海）</p>
+        <p class="brand-sub"><b>597</b> 个项目 · <b>2044</b> 次提及 · 快照 2026/12/10 12:31（上海）</p>
       </div>
     </div>
     <div class="theme-switch" role="group" aria-label="外观模式切换">
@@ -761,13 +761,13 @@
     <span class="status-dot" aria-hidden="true"></span>
     <span class="status-label">Stable · 运行正常</span>
     <span class="status-sep" aria-hidden="true">|</span>
-    <span class="status-sub" id="statusSub">数据已载入 · 共 596 个项目 / 2043 次提及</span>
+    <span class="status-sub" id="statusSub">数据已载入 · 共 597 个项目 / 2044 次提及</span>
   </div>
-  <div class="snapshot-time">快照截至 2026/12/10 12:17（上海）</div>
+  <div class="snapshot-time">快照截至 2026/12/10 12:31（上海）</div>
 </footer>
 
 <script>
-var FEED_UPDATED = "2026-12-10T12:17:22+08:00";
+var FEED_UPDATED = "2026-12-10T12:31:48+08:00";
 
 /* Blogger display names. The review snapshot recorded handles only, so any
    handle missing here falls back to showing the @ID on its own. */
@@ -877,6 +877,19 @@ var AUTHORS = {
 var NAME_ONLY = { "guanxin": true, "Kong": true, "bunny": true, "K ∆F I": true, "BIBI": true, "sanyi.eth": true, "Awen": true, "一千万是只猫": true, "Crypto 黑（定投BTC）": true, "dandan": true, "流星": true };
 
 var PROJECTS = [
+        {
+id: "SUNCROWN", name: "SUNCROWN", ticker: "", score: 3,
+mention_count: 1, unique_mentioners: 1,
+projectUrl: "https://x.com/search?q=SUNCROWN",
+handles: ["congge918"],
+summary: "SUNCROWN（烈日王城）是 TapeOut 生态的浏览器生存建造加塔防链游，上线不到一周、零成本入场：白天采集木头石头金币、夜里守墙升级建筑，后期可加入联盟抢王城；可交易钻石、极品小兵与稀有圣物可挂游戏内市场换 BEM 或 USDT，卖出收 12% 手续费、提现最低 1 BEM 或 10 USDT，博主称首日曾可零成本打金几十美元但收益已跌很多；入口为原帖 partner.tapegame.org/r/ndkukf（带推荐码），原帖只点名创作者 @Blonskr，未给游戏官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+tags: ["mechanism", "early"],
+first_seen: "2026-12-10T12:30:38+08:00", last_seen: "2026-12-10T12:30:38+08:00",
+tweets: [
+{ handle: "congge918", time: "2026-12-10T12:30:38+08:00", url: "https://x.com/congge918/status/2130882852875342005", key: "suncrown-congge-first",
+text: "SUNCROWN 第 1 次提及（聪哥.sats @congge918）：零氪打金、23 个新手任务、老家 18 级可挂单、可交易钻石与极品小兵与稀有圣物可卖、TapeCode-Test1 NFT 矿机可选、挂单上限 30 单、提现最低 1 BEM 或 10 USDT。" }
+]
+},
         {
 id: "OrdiComputers", name: "OrdiComputers", ticker: "", score: 3,
 mention_count: 1, unique_mentioners: 1,
@@ -12251,7 +12264,7 @@ PROJECTS.forEach(function (p) {
     var latestFirst = PROJECTS.reduce(function (max, p) {
       return new Date(p.first_seen) > new Date(max) ? p.first_seen : max;
     }, PROJECTS[0].first_seen);
-    var BATCH_FRESH_IDS = ["OrdiComputers"];
+    var BATCH_FRESH_IDS = ["SUNCROWN"];
     feedNew.innerHTML = newest.map(function (p) {
       return cardHTML(p, "new", BATCH_FRESH_IDS.indexOf(p.id) !== -1);
     }).join("");
