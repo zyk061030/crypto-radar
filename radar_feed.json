@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T03:55:28+08:00",
+ "generated_at_iso": "2026-12-11T05:59:27+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -2116,7 +2116,7 @@
    "official_handle": "",
    "ticker": "$CABINS",
    "ca": "0xe3c9982b169420747826d9ddf72264284437d6c5",
-   "score": 6,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-08T04:08:46+08:00",
@@ -6548,11 +6548,11 @@
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 24,
+   "mentions": 25,
    "authors": 5,
    "first_seen_iso": "2026-12-04T07:30:37+08:00",
-   "last_seen_iso": "2026-12-10T06:07:54+08:00",
-   "summary": "Satlings 向 RGBStone Diamond Hands 快照抽出的 150 个免费铸造名额已公布结果：以区块 979,000 哈希为种子、按 Stone Honor 积分分层独立抽签（S/A/B 各 40、C 档 30，快照 3,278 个活跃封存地址），可在 satlings.xyz/check 核对钱包；白名单免费铸造已于 12/7 00:00 在 SatSea 开铸。观心 12/07 07:30 在 BTC 生态日报 No.068 里第 14 次提及：白名单免费铸造提前到 12 月 7 日北京时间中午 12:00 截止（原定 24 小时档期缩短）、过期作废，随后切公售（6,000 sats/个、每地址限 3 个、持续到 12 月 9 日 24:00）；开铸后约已铸 1,191/3,333、持有人 1,037，白单查询页须显示 SPOT BANKED 才算中白单。观心 12/07 08:28 第 15 次提及：已持有的可去 satlings.xyz/dig 挖矿（填持有 NFT 的钱包地址、编号 1–3333 与对应物种，每只每个区块挖一次并登记 Book of Finds，同物种矿脉产量翻倍，可用官网提示词交 AI 代理按区块哈希补挖）；现在挖的是矿石积分，比特币区块 980,000（约 6 天后）做持仓快照，之后开放 $SATLINGS 领取与矿石兑换，快照只认届时持仓钱包；稀有度黄金 10 只最稀、幽灵 366 只次之。二姐（@erjie22）12/07 08:54 第 16 次提及：复盘昨日抢 Satlings NFT 实测，用 Muse 与 Claude 各以 20 个号抢、各自只抢到 1 个，群内用 Grok Bot 的 20 个号抢到 18 个。二姐（@erjie22）12/07 11:34 第 17 次提及：免费领取今天中午 12:00 截止，12:00 开公售（每个钱包最多买 3 个、1 个约 2.8 美元）；挖矿已开始、只有持有 Satling 才能挖（每个区块挖一次、填持有 Satling 的钱包地址），比特币挖到第 980,000 个区块时官方快照、届时持有人可领 $SATLINGS 代币。Kithe（@kuk47377341）12/07 11:46 第 18 次提及：挖矿教程（satlings.xyz/dig 填地址、编号与种族点 Dig，种族与矿脉对上产量翻倍，出结果点 Record My Find 提交；现在挖 Ore、开放领取后换 $SATLINGS），今日 12:00 公售 6,000 sats 一只、每钱包最多 3 只。观心☯️（@8x8x8_x）12/07 12:01 第 19 次提及：公售正式开启，单价约 2.82 美元、单地址限铸 3 个，目前仍有余量、无白名单也可打，入口 satsea.xyz。二姐（@erjie22）12/07 20:47 第 20 次提及：⚠️风险警示：979,000 区块 300 个白名单 38 秒被脚本抢满、今日公售 3 分钟售罄且筹码集中于个别人（一人几百个），配图二级挂单 0.00013 BTC（约 6.13 美元），持有人表示再等三天不行就撤。观心☯️（@8x8x8_x）12/08 07:00 第 21 次提及：12/8 日报——已铸完 3,333 枚、持有人 1,763；Diamond Hands 已封存 1,369 枚、652 人参与，早鸟加成 25% 至 12 月 13 日；官方已在 RGBmap 注册合集，下一步为区块 980,000 快照；挖矿 Book of Finds 已验证矿石 1,047,128、1,989 只 Satling 在矿中，数据同步至区块 979,152。观心☯️（@8x8x8_x）12/09 07:00 第 22 次提及：12/9 日报称 $SATLINGS 已在比特币上线、发行 1 亿枚硬顶，领取在区块 980,000 快照后开放（每钱包一次、30 天内领取、交易在领取后打开，挖矿继续）；Satlings board 测试版已展示钱包登录、领取、订单簿与公开账本（演示数据）；Diamond Hands 已封存 1,582 枚、731 人参与，早鸟 +25% 至 12 月 14 日（本帖口径，前帖为 12 月 13 日）；已铸完 3,333 枚、持有人 1,720、地板约 5.36 美元。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 23 次提及：$SATLINGS 分配为持有空投 25%、挖矿池 20%、board 流动性 15%、金库 30%、团队 10%（genesis 五笔，首笔转账在区块 979,297 确认）；交稿时链高 979,335、距 980,000 快照约 665 块，board 为托管测试版；SatSea 地板约 11,300 sats、持有人约 1,720、封存约 1,582 枚；Diamond Hands 早鸟 +25% 本帖口径至 2026-12-13（与第 22 次 2026-12-14 口径冲突，以项目方为准）。观心☯️（@8x8x8_x）12/10 06:07 第 24 次提及：Season Zero 头号挖矿竞赛在区块 980,000 落地时按榜单前 10 名分 400,000 枚奖金池，Agent kit 已上线可按每个新比特币区块自动挖矿记录，交易市场开放测试、存款已开放，领取仍在区块 980,000 快照之后。累计 24 次提及、7 人提及。",
+   "last_seen_iso": "2026-12-11T05:28:22+08:00",
+   "summary": "Satlings 向 RGBStone Diamond Hands 快照抽出的 150 个免费铸造名额已公布结果：以区块 979,000 哈希为种子、按 Stone Honor 积分分层独立抽签（S/A/B 各 40、C 档 30，快照 3,278 个活跃封存地址），可在 satlings.xyz/check 核对钱包；白名单免费铸造已于 12/7 00:00 在 SatSea 开铸。观心 12/07 07:30 在 BTC 生态日报 No.068 里第 14 次提及：白名单免费铸造提前到 12 月 7 日北京时间中午 12:00 截止（原定 24 小时档期缩短）、过期作废，随后切公售（6,000 sats/个、每地址限 3 个、持续到 12 月 9 日 24:00）；开铸后约已铸 1,191/3,333、持有人 1,037，白单查询页须显示 SPOT BANKED 才算中白单。观心 12/07 08:28 第 15 次提及：已持有的可去 satlings.xyz/dig 挖矿（填持有 NFT 的钱包地址、编号 1–3333 与对应物种，每只每个区块挖一次并登记 Book of Finds，同物种矿脉产量翻倍，可用官网提示词交 AI 代理按区块哈希补挖）；现在挖的是矿石积分，比特币区块 980,000（约 6 天后）做持仓快照，之后开放 $SATLINGS 领取与矿石兑换，快照只认届时持仓钱包；稀有度黄金 10 只最稀、幽灵 366 只次之。二姐（@erjie22）12/07 08:54 第 16 次提及：复盘昨日抢 Satlings NFT 实测，用 Muse 与 Claude 各以 20 个号抢、各自只抢到 1 个，群内用 Grok Bot 的 20 个号抢到 18 个。二姐（@erjie22）12/07 11:34 第 17 次提及：免费领取今天中午 12:00 截止，12:00 开公售（每个钱包最多买 3 个、1 个约 2.8 美元）；挖矿已开始、只有持有 Satling 才能挖（每个区块挖一次、填持有 Satling 的钱包地址），比特币挖到第 980,000 个区块时官方快照、届时持有人可领 $SATLINGS 代币。Kithe（@kuk47377341）12/07 11:46 第 18 次提及：挖矿教程（satlings.xyz/dig 填地址、编号与种族点 Dig，种族与矿脉对上产量翻倍，出结果点 Record My Find 提交；现在挖 Ore、开放领取后换 $SATLINGS），今日 12:00 公售 6,000 sats 一只、每钱包最多 3 只。观心☯️（@8x8x8_x）12/07 12:01 第 19 次提及：公售正式开启，单价约 2.82 美元、单地址限铸 3 个，目前仍有余量、无白名单也可打，入口 satsea.xyz。二姐（@erjie22）12/07 20:47 第 20 次提及：⚠️风险警示：979,000 区块 300 个白名单 38 秒被脚本抢满、今日公售 3 分钟售罄且筹码集中于个别人（一人几百个），配图二级挂单 0.00013 BTC（约 6.13 美元），持有人表示再等三天不行就撤。观心☯️（@8x8x8_x）12/08 07:00 第 21 次提及：12/8 日报——已铸完 3,333 枚、持有人 1,763；Diamond Hands 已封存 1,369 枚、652 人参与，早鸟加成 25% 至 12 月 13 日；官方已在 RGBmap 注册合集，下一步为区块 980,000 快照；挖矿 Book of Finds 已验证矿石 1,047,128、1,989 只 Satling 在矿中，数据同步至区块 979,152。观心☯️（@8x8x8_x）12/09 07:00 第 22 次提及：12/9 日报称 $SATLINGS 已在比特币上线、发行 1 亿枚硬顶，领取在区块 980,000 快照后开放（每钱包一次、30 天内领取、交易在领取后打开，挖矿继续）；Satlings board 测试版已展示钱包登录、领取、订单簿与公开账本（演示数据）；Diamond Hands 已封存 1,582 枚、731 人参与，早鸟 +25% 至 12 月 14 日（本帖口径，前帖为 12 月 13 日）；已铸完 3,333 枚、持有人 1,720、地板约 5.36 美元。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 23 次提及：$SATLINGS 分配为持有空投 25%、挖矿池 20%、board 流动性 15%、金库 30%、团队 10%（genesis 五笔，首笔转账在区块 979,297 确认）；交稿时链高 979,335、距 980,000 快照约 665 块，board 为托管测试版；SatSea 地板约 11,300 sats、持有人约 1,720、封存约 1,582 枚；Diamond Hands 早鸟 +25% 本帖口径至 2026-12-13（与第 22 次 2026-12-14 口径冲突，以项目方为准）。观心☯️（@8x8x8_x）12/10 06:07 第 24 次提及：Season Zero 头号挖矿竞赛在区块 980,000 落地时按榜单前 10 名分 400,000 枚奖金池，Agent kit 已上线可按每个新比特币区块自动挖矿记录，交易市场开放测试、存款已开放，领取仍在区块 980,000 快照之后。累计 24 次提及、7 人提及。风险警示：Satlings 第 25 次提及，观心 12/11 日报称自称官方支持的 Telegram 群为假冒、其 wallet fix 链接为盗币链接，唯一官方 Telegram 以官方简介为准、官方不会先私信；同帖新动态包括今 04:01 买单墙开放（存 BTC 挂买单，12 月 16 日领取开放时第一批卖家先遇买单墙）、Satlings Lens 上线可查地址的 Book of Finds 排名与矿石/挖掘次数及合约与 1 亿固定总量、快照只计持有该 satling 的钱包挖出的发现、100,000 枚抽奖在区块 980,000 快照后选出并于 12 月 16 日领取开放时发放；Diamond Hands 已封存 1,919 枚、829 人参与，早鸟 +25% 至 12 月 14 日；地板约 0.000090 BTC、持有人 1,676、挂单 287 枚。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -6581,6 +6581,10 @@
     {
      "name": "8x8x8_x",
      "id": ""
+    },
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
     }
    ],
    "tags": [
@@ -6806,6 +6810,15 @@
      "text_zh": "Satlings 日报 · 12/10\n\n✅ 市场：地板 0.000105 BTC（约 $5.27）\n▪️市值约 0.3500 BTC（约 $1.76 万）\n▪️累计成交约 0.2859 BTC（约 $1.43 万）\n▪️已铸完 3,333 / 3,333；持有人 1,689；挂单 285（8.6%）\n▪️SatSea 上目前 3,328 枚，另有 5 枚不在该平台\n\n💱 近况\n▪️SatSea 活动流可见的最近约 16.7 小时（昨 11:26–今 04:05）：100 笔成交，合计约 0.0105 BTC（接口只保留最近一段，不是全天）\n▪️约七成七成交落在 0.000100–0.000110 BTC；Diamond Hands 此刻已封存 1,863 枚、804 人参与，早鸟 +25% 至 12 月 14 日，入口：satsea.xyz/?ref=TBUPG\n\n📢 Satlings 动态\n👉 昨 22:21 官宣 Season Zero 头号挖矿竞赛：区块 980,000 落地时，榜上前 10 个钱包分 400,000 $SATLINGS 奖金池，从生态分配出，另加正常的 1 ore = 1 $SATLINGS。第 1 名 100,000，第 2 名 75,000，第 3 名 50,000，第 4 至 10 名各 25,000。奖金随领取一起计入，最终前 10 获永久 Top Digger 徽章\nx.com/SatlingsRGB/st…\n\n👉 昨 19:54 Agent kit 上线：一段提示词交给 AI agent，就会按每个新比特币区块挖矿；每次发现自动记录，并按区块哈希验证\nx.com/SatlingsRGB/st…\n\n👉 昨 13:23 交易市场开放测试：官方称投票中 72.9% 希望有交易市场。存款已开放，看板已上线；领取仍在区块 980,000 快照之后，交易随后打开\nx.com/SatlingsRGB/st…\n\n👉 昨 16:37 市场可从浏览器安装成应用，交易看板和挖矿可放到主屏幕。领取仍在区块 980,000 之后\nx.com/SatlingsRGB/st…\n\n👉 昨 10:41 Book of Finds 改为自动记录：在站点挖矿后发现自动入账，不再填表；已核验的 375,997 次挖掘结转\nx.com/SatlingsRGB/st…",
      "text_en": "Satlings 第 24 次提及（观心☯️ @8x8x8_x）：Season Zero 头号挖矿竞赛在区块 980,000 落地时按榜单前 10 名分 400,000 枚奖金池，Agent kit 已上线可按每个新比特币区块自动挖矿记录，交易市场开放测试、存款已开放，领取仍在区块 980,000 快照之后。@SatlingsRGB",
      "url": "https://x.com/8x8x8_x/status/2130786530230964697"
+    },
+    {
+     "id": "tg-978001631",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-11T05:28:22+08:00",
+     "text_zh": "Satlings 日报 · 12/11\n\n✅ 市场：地板 0.000090 BTC（约 $4.25）\n▪️市值约 0.3000 BTC（约 $1.42 万）\n▪️累计成交约 0.2903 BTC（约 $1.37 万）\n▪️已铸完 3,333 / 3,333；持有人 1,676；挂单 287（8.6%）\n▪️SatSea 上目前 3,322 枚，另有 11 枚不在该平台\n\n💱 近况\n▪️最近 24 小时（昨 05:22–今 05:22）：43 笔成交，合计约 0.0044 BTC\n▪️成交多在 0.000098–0.000103 BTC；最高出价低于地板，价差不小，仅供参考\n▪️Diamond Hands 此刻已封存 1,919 枚、829 人参与，早鸟 +25% 至 12 月 14 日，入口：https://satsea.xyz/?ref=TBUPG\n\n📢 Satlings 动态\n👉 今 04:01 买单墙开放：存入 BTC、挂买单，在 12 月 16 日领取开放前看买单墙堆起来；第一批卖家会遇到已经在等的买单\nhttps://x.com/SatlingsRGB/status/2131117027972841940\n\n👉 今 01:27 官方提醒：自称「SatlingsXyz OFFICIAL SUPPORT」的 Telegram 群是假冒的，唯一官方 Telegram 在官方简介里，官方不会先私信。今 01:35 再提醒该假群推的「wallet fix」链接是盗币链接，不要连接钱包\nhttps://x.com/SatlingsRGB/status/2131078248490762615\nhttps://x.com/SatlingsRGB/status/2131080275203690899\n\n👉 昨 22:37 抽奖 100,000 $SATLINGS：10 个名额，每个 10,000。回复自己的 satling 即可参加；区块 980,000 快照后选出获奖者，12 月 16 日领取开放时发放\nhttps://x.com/SatlingsRGB/status/2131035590141571200\n\n👉 昨 19:25 Satlings Lens 上线：贴任意比特币地址，可看 Book of Finds 排名、矿石和挖掘次数；同页还有 $SATLINGS 合约、固定总量 100,000,000 和五个封印的实时状态\nhttps://x.com/SatlingsRGB/status/2130987233431986521\n\n👉 昨 13:40 快照规则：一次挖掘只有在挖它的钱包确实持有那只 satling 时才计数；用别人的 satling 挖出的发现会在快照时剔除\nhttps://x.com/SatlingsRGB/status/2130900489231540441\n\n👉 昨 11:43 不用把 satlings 提到别处：快照统计每一只 satling，不论在 SatSea、挂单、封存还是自己钱包里\nhttps://x.com/SatlingsRGB/status/2130871112091537494\n\n👉 昨 10:12 市场内可把 $SATLINGS 或 BTC 转给其他用户，即时、免费；还在 SatSea 上的 satling 可以开平台领取工单\nhttps://x.com/SatlingsRGB/status/2130848060406440376",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131138967705981048"
     }
    ]
   },
@@ -20450,7 +20463,7 @@
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-17T09:33:44+08:00",
-   "last_seen_iso": "2026-11-17T09:33:46+08:00",
+   "last_seen_iso": "2026-11-17T09:33:44+08:00",
    "summary": "Lumen 是新项目：Stellar 链上的 meme 发射台 @LaunchOnLumen。melo₿oy（@_mlnbro）11/17 09:33 发帖挖出（第 1 次提及，雷达首次收录）：先走曲线、卖满再毕业进 AquariusDeFi 池子，LP 锁死；发币可设交易税，分给自己、持币人和销毁，按 XLM 自动发放；平台币 $LUMEN 已开盘、FDV 约 15 万刀。团队匿名、X 号 11 月 15 日才注册。官方账号 @LaunchOnLumen（原帖点名），卡片链接直链官方号。卡片入口 https://launchonlumen.fun。ticker LUMEN（原帖点名），CA 为 Stellar 合约地址（56 位）。累计 1 次提及、1 人提及。",
    "handles": [
     {
@@ -34636,12 +34649,12 @@
    "official_handle": "@mezzanine_fi",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 7,
+   "score": 4,
+   "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-11-07T06:58:54+08:00",
-   "last_seen_iso": "2026-12-10T05:57:35+08:00",
-   "summary": "Mezzanine 公开上线不到 24 小时，首个金库 TVL 已达 481 万美元，Senior 利率约 18.3%、Junior 约 38.4%（浮动），计划每月新增 2–3 个金库。上线次日更新：高级档 msHASTRA 约为 AUTO 基础收益的 1.7 倍，初级档 mjHASTRA 约 4 倍，底层策略链上 100% 可验证（accountable.mezz.finance）。第 3 次提及（11/10 09:36，Eli5DeFi 转推）：首个金库 TVL 突破 500 万美元，PRIME 与 AUTO 机会已部署超 1,400 万美元；高级档 Senior Hastra 年化 15%、初级档 Junior Hastra 年化 37%；更多金库即将上线。rektdiomedes 11/10 13:41 第 4 次提及：深度拆解——创始人 @phtevenstrong 是 DeFi 老手；分层金库机制（自选风险档）叠加 RWA 收益，首个金库 Hastra Optimizer，TVL 约 500 万美元、单金库，积分按投入资本计，计划每月新增 2–3 个金库；博主自掏 1 万美元以上参与（已声明与项目方有合作推广并带注册返佣链接）。第 5 次提及（12/01 03:57，rektdiomedes）：第二个官方市场 The Onre Optimizer 将于 12 月 7 日上线。第 6 次提及（12/02 00:39，Crypto北斗 @btc2ai 转推，新提及者）：首次讲清代币经济机制——Builder 手续费用于 $M9 回购，把平台活动与代币需求挂钩；持有人可投票决定未来 Floors 纳入的公司，并解锁 Doorman 提醒与完整 Floor 权限。第 7 次提及（12/10 05:57，Crypto Linn @crypto_linn）：第二个金库 OnRe Optimizer 已上线，基于 OnRe 的 ONyc，可选 Senior/Junior 分档，首月激励至少 2.25 万美元、开放上限 500 万美元，可用以太坊上的 USDG 存款。累计 7 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-11T05:47:46+08:00",
+   "summary": "Mezzanine 公开上线不到 24 小时，首个金库 TVL 已达 481 万美元，Senior 利率约 18.3%、Junior 约 38.4%（浮动），计划每月新增 2–3 个金库。上线次日更新：高级档 msHASTRA 约为 AUTO 基础收益的 1.7 倍，初级档 mjHASTRA 约 4 倍，底层策略链上 100% 可验证（accountable.mezz.finance）。第 3 次提及（11/10 09:36，Eli5DeFi 转推）：首个金库 TVL 突破 500 万美元，PRIME 与 AUTO 机会已部署超 1,400 万美元；高级档 Senior Hastra 年化 15%、初级档 Junior Hastra 年化 37%；更多金库即将上线。rektdiomedes 11/10 13:41 第 4 次提及：深度拆解——创始人 @phtevenstrong 是 DeFi 老手；分层金库机制（自选风险档）叠加 RWA 收益，首个金库 Hastra Optimizer，TVL 约 500 万美元、单金库，积分按投入资本计，计划每月新增 2–3 个金库；博主自掏 1 万美元以上参与（已声明与项目方有合作推广并带注册返佣链接）。第 5 次提及（12/01 03:57，rektdiomedes）：第二个官方市场 The Onre Optimizer 将于 12 月 7 日上线。第 6 次提及（12/02 00:39，Crypto北斗 @btc2ai 转推，新提及者）：首次讲清代币经济机制——Builder 手续费用于 $M9 回购，把平台活动与代币需求挂钩；持有人可投票决定未来 Floors 纳入的公司，并解锁 Doorman 提醒与完整 Floor 权限。第 7 次提及（12/10 05:57，Crypto Linn @crypto_linn）：第二个金库 OnRe Optimizer 已上线，基于 OnRe 的 ONyc，可选 Senior/Junior 分档，首月激励至少 2.25 万美元、开放上限 500 万美元，可用以太坊上的 USDG 存款。累计 7 次提及、4 人提及。Mezzanine 第 8 次提及：Crypto Linn 拆解 12 月 9 日上线的 OnRe Optimizer 金库面板，分层杠杆做多再保险资产 ONyc，金库 TVL 约 115 万美元、基础 APY 36.82%，Senior 约 94.9 万美元/24.61%，Junior 约 20 万美元/113.14%（覆盖率 17%）；高 APY 来自 ONyc 杠杆与首月激励而非底层收益（推广方称 ONyc 历史收益约 10-12%，博主未核实），金库上线仅数日、无历史记录，叠加智能合约、杠杆与保险损失风险；DefiLlama 口径 Mezzanine 整体 TVL 约 671 万美元（7 日 -3.32%）。",
    "handles": [
     {
      "name": "crypto_linn",
@@ -34658,6 +34671,10 @@
     {
      "name": "btc2ai",
      "id": ""
+    },
+    {
+     "name": "Crypto Linn",
+     "id": "@crypto_linn"
     }
    ],
    "tags": [
@@ -34727,6 +34744,15 @@
      "text_zh": "Mezzanine 第 7 次提及：第二个金库 OnRe Optimizer 已上线，基于 OnRe 的 ONyc，可选 Senior/Junior 分档；首月激励至少 2.25 万美元、开放上限 500 万美元，可用以太坊上的 USDG 存款。",
      "text_en": "The OnRe Optimizer is live.\n\nIt's our second vault, and it runs on @onrefinance's ONyc. \n\nYou pick Senior or Junior, same as the Hastra vault. \n\nThere's at least $22.5K in incentives for the first month, and we're opening with a $5M cap. It'll pay to be early.\n\nONyc only landed on Ethereum this week and OnRe has a lot more planned there. \n\nHuge thanks to the OnRe team. They've been great to work with the whole way through.\n\nDeposit in USDG on Ethereum: https://t.co/ebukSk42TX\n\nHow it works: https://t.co/4v5gwvKDVC\n\nVault data: https://t.co/Cjz4dGWasM",
      "url": "https://x.com/crypto_linn/status/2130783933474410588"
+    },
+    {
+     "id": "tg-978001634",
+     "who_name": "Crypto Linn",
+     "who_id": "@crypto_linn",
+     "time": "2026-12-11T05:47:46+08:00",
+     "text_zh": "Mezzanine 第 8 次提及：Crypto Linn 拆解 12 月 9 日上线的 OnRe Optimizer 金库面板，分层杠杆做多再保险资产 ONyc，金库 TVL 约 115 万美元、基础 APY 36.82%，Senior 约 94.9 万美元/24.61%，Junior 约 20 万美元/113.14%（覆盖率 17%）；高 APY 来自 ONyc 杠杆与首月激励而非底层收益（推广方称 ONyc 历史收益约 10-12%，博主未核实），金库上线仅数日、无历史记录，叠加智能合约、杠杆与保险损失风险；DefiLlama 口径 Mezzanine 整体 TVL 约 671 万美元（7 日 -3.32%）。",
+     "text_en": "It's the dashboard for Mezzanine's new OnRe Optimizer vault (live 9 Dec), a tranched, levered play on reinsurance-backed $ONyc with very high early APYs.\n\nWhat it is:\n- Second Mezzanine vault, $5M cap, at least $22.5K in first-month incentives\n- Deposit USDG on Ethereum and pick Senior or Junior\n- Senior earns the base reward and takes losses only after Junior is wiped out\n- Junior earns a risk premium and absorbs losses first\n\nScreenshot (vault page, not DefiLlama data):\n- Market TVL $1.15M, base APY 36.82%\n- Senior: $948,887.94 at 24.61% APY\n- Junior: $199,966.86 at 113.14% APY, coverage 17%\n- Junior's chart spikes to roughly 370%, which looks like an early-launch effect on a small deposit base\n\nWhy the APYs are so high:\n- The vault leverages ONyc, so the APYs are levered, not the underlying yield\n- Promoters cite about 10-12% historical ONyc yield, which I did not verify\n- Points programs and incentives boost Junior further\n\nDefiLlama on Mezzanine overall (10 Dec):\n- TVL $6.71M, down 3.32% over 7 days\n- Deposits: $5.10M on Ethereum, $1.55M on Solana\n- Borrowed: $13.29M on Ethereum, $6.13M on Solana, which fits a leveraged-loop design\n- The $1.15M vault figure isn't comparable to the protocol-wide number\n- OnRe shows no base TVL on DefiLlama right now, so I can't cross-check ONyc's size\n\nRisks: the vault is days old with no track record. It stacks smart-contract, leverage and insurance-loss risk. The advertised APYs depend on incentives and the deposit mix, so they will move.\n\nNot financial advice. DYOR.\nhttps://t.co/w8BwWLhOQQ",
+     "url": "https://x.com/crypto_linn/status/2131143854137160074"
     }
    ]
   },
@@ -38003,7 +38029,7 @@
   {
    "slug": "katbal",
    "name": "KATBAL",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=KATBAL",
    "official_handle": "",
@@ -38037,6 +38063,45 @@
      "url": "https://x.com/0xdonchuks/status/2131115200757559502"
     }
    ]
+  },
+  {
+   "slug": "spacemoon",
+   "name": "SpaceMoon",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/holdspacemoon",
+   "official_handle": "@holdspacemoon",
+   "ticker": null,
+   "ca": "0x0b767a053ac9ebfb3800d6e7cc26be5446f57777",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-11T05:57:46+08:00",
+   "last_seen_iso": "2026-12-11T05:57:46+08:00",
+   "summary": "高风险：SpaceMoon（太空月亮）为新发 meme 代币，官方号 @holdspacemoon，CA 0x0b767a053ac9ebfb3800d6e7cc26be5446f57777；博主称 7 万美元市值附近接盘、冲高约 16 万后回落至约 8.3 万，采用分红形式可研究，并称开发者此前几个币高度不错、最高约 2000 万市值；博主自称风险较高、能否跑出不确定，原帖未给官网、ticker 与分红细则，参与前须核对官方渠道与合约。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "守拙",
+     "id": "@zenyield"
+    }
+   ],
+   "tags": [
+    "CA",
+    "mechanism",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001638",
+     "who_name": "守拙",
+     "who_id": "@zenyield",
+     "time": "2026-12-11T05:57:46+08:00",
+     "text_zh": "70k 接的盘 高点 160k\n\n已经砸了一波\n\n现在位置 83k\n\n开发者的几个的币高度都很不错\n\n最高的有20m市值\n\n推 @holdspacemoon \n\n不知道能不能跑得出来\n\n分红的形式 可以研究一下\n\n风险还是挺高的 玩不玩自行把握\n\nca:0x0b767a053ac9ebfb3800d6e7cc26be5446f57777",
+     "text_en": "",
+     "url": "https://x.com/zenyield/status/2131146375165583871"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -38062,9 +38127,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Gobz Punks、KATBAL",
+   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon",
    "当前热度最高：OnePump CC（指数 23，7 次提及）",
-   "雷达累计追踪 607 个项目、2071 次有效提及（快照 2026-12-11 03:55）"
+   "雷达累计追踪 608 个项目、2074 次有效提及（快照 2026-12-11 05:59）"
   ]
  }
 }
