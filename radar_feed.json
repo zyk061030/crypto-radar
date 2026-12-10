@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T02:02:09+08:00",
+ "generated_at_iso": "2026-12-11T03:55:28+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -3055,7 +3055,7 @@
    "official_handle": "@bitsbrc",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-07T08:27:16+08:00",
@@ -6357,7 +6357,7 @@
    "official_handle": "@ForecastFDN",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-12-04T13:10:28+08:00",
@@ -6855,7 +6855,7 @@
    "official_handle": "@1024hash",
    "ticker": null,
    "ca": null,
-   "score": 12,
+   "score": 9,
    "mentions": 8,
    "authors": 6,
    "first_seen_iso": "2026-12-04T05:06:22+08:00",
@@ -36805,11 +36805,11 @@
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 10,
+   "mentions": 11,
    "authors": 2,
    "first_seen_iso": "2026-11-07T06:02:50+08:00",
-   "last_seen_iso": "2026-12-10T17:21:17+08:00",
-   "summary": "Kalos（@kalosfun）测试网今日收官，最终季积分已更新：真实用户的测试网积分转为 Mainnet 积分，刷量 / 机器人积分被削减并重新分配，帖子还带了排名信息。sanyi.eth 11/8 16:15 第 2 次提及：前几天开了 NFT 的 MINT，主网开后 Season 1 就开始，过去测试网上的所有数据都会分别计积分算到 S1 里面，等 S1 结束之后就发币。Cloris牛输记（@CLORIS88888）11/9 20:30 第 3 次提及：在 Elysium 链 21 点上线值得盯的项目整理里称 Kalos 是生态内最主要的 NFT 平台，被选为官方孵化器第一个项目，是未上线台子里热度爬升最明显的一个。Chuk$（@0xdonchuks）11/15 12:18 第 4 次提及（转推）：Kalos（@kalosfun）在 Elysium（@Enter_Elysium）上推出新的 Uniswap V4 Hook——按需动态选费、单资产收手续费（$USDC / $HYPE / $KNTQ，均为手续费资产、不是 Kalos 的 ticker）、提供流动性更简单，Discord 随后公开。Chuk$（@0xdonchuks）11/16 20:37 第 5 次提及：NFT 质押新机制——只有质押者才能靠持有 NFT 赚积分，质押 3 张以上每小时分 Kalos NFT 收入，已有 200+ 质押、在售仅 100+。Chuk$（@0xdonchuks）12/01 06:30 第 6 次提及：Elysium 链 HYPE/USDC 池约 558% APR、做市赚空投积分。Chuk$（@0xdonchuks）12/01 18:23 第 7 次提及（转推）：Kalos NFT 供应小、已做碎片化，现可分数交易，附 Dexscreener 链接（Elysium 链）。Chuk$（@0xdonchuks）12/07 06:13 第 8 次提及（转推）：为 Kalos 打磨两周的新收入产品已就绪、本周上线，收入大头回流用户与持有人，可能加快积分季并让 $KALOS 更早推出，另抽一部分收入在 Elysium 上回购 $KNTQ。Chuk$（@0xdonchuks）12/10 04:45 第 9 次提及（转推）：全链发射台已上线，入口 kalos.fun/launch，可在多达 5 条链同步发射；称系赚 Season 1 积分最后机会，截止未公布。Chuk$（@0xdonchuks）12/10 17:21 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币，帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。累计 10 次提及、3 人提及。无 ticker / CA（$KALOS、$KNTQ 仅为推文提及的未来代币与回购对象，不是卡片 ticker）。",
+   "last_seen_iso": "2026-12-11T03:53:54+08:00",
+   "summary": "Kalos（@kalosfun）测试网今日收官，最终季积分已更新：真实用户的测试网积分转为 Mainnet 积分，刷量 / 机器人积分被削减并重新分配，帖子还带了排名信息。sanyi.eth 11/8 16:15 第 2 次提及：前几天开了 NFT 的 MINT，主网开后 Season 1 就开始，过去测试网上的所有数据都会分别计积分算到 S1 里面，等 S1 结束之后就发币。Cloris牛输记（@CLORIS88888）11/9 20:30 第 3 次提及：在 Elysium 链 21 点上线值得盯的项目整理里称 Kalos 是生态内最主要的 NFT 平台，被选为官方孵化器第一个项目，是未上线台子里热度爬升最明显的一个。Chuk$（@0xdonchuks）11/15 12:18 第 4 次提及（转推）：Kalos（@kalosfun）在 Elysium（@Enter_Elysium）上推出新的 Uniswap V4 Hook——按需动态选费、单资产收手续费（$USDC / $HYPE / $KNTQ，均为手续费资产、不是 Kalos 的 ticker）、提供流动性更简单，Discord 随后公开。Chuk$（@0xdonchuks）11/16 20:37 第 5 次提及：NFT 质押新机制——只有质押者才能靠持有 NFT 赚积分，质押 3 张以上每小时分 Kalos NFT 收入，已有 200+ 质押、在售仅 100+。Chuk$（@0xdonchuks）12/01 06:30 第 6 次提及：Elysium 链 HYPE/USDC 池约 558% APR、做市赚空投积分。Chuk$（@0xdonchuks）12/01 18:23 第 7 次提及（转推）：Kalos NFT 供应小、已做碎片化，现可分数交易，附 Dexscreener 链接（Elysium 链）。Chuk$（@0xdonchuks）12/07 06:13 第 8 次提及（转推）：为 Kalos 打磨两周的新收入产品已就绪、本周上线，收入大头回流用户与持有人，可能加快积分季并让 $KALOS 更早推出，另抽一部分收入在 Elysium 上回购 $KNTQ。Chuk$（@0xdonchuks）12/10 04:45 第 9 次提及（转推）：全链发射台已上线，入口 kalos.fun/launch，可在多达 5 条链同步发射；称系赚 Season 1 积分最后机会，截止未公布。Chuk$（@0xdonchuks）12/10 17:21 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币，帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。累计 10 次提及、3 人提及。无 ticker / CA（$KALOS、$KNTQ 仅为推文提及的未来代币与回购对象，不是卡片 ticker）。Kalos 第 11 次提及：多链一键发射已上线（官方号 @kalosfun），代币跨链保持同一资产与共享供应；帖子称其代币昨日已在五条链上线并可在 FOMO 交易，与其配对且市值达 3 万美元的代币可获 Kalos 收入回购、回购代币永久销毁；早期测试网与主网用户空投将在不到两周内进行（具体日期未公布），仍可参与交互；另有与 @TradeEvermor 合作的策略代币，以及 Genesis NFT 质押改进（质押单个 NFT 即可赚奖励、新增倍率）。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -36822,6 +36822,10 @@
     {
      "name": "CLORIS88888",
      "id": ""
+    },
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
     }
    ],
    "tags": [
@@ -36921,6 +36925,15 @@
      "text_zh": "Kalos 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币；帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。",
      "text_en": "Kalos Strategy ($STRKALOS) is live with @TradeEvermor \n\nkalos.fun/strategy\n\n• Trade → 5% fee\n• Fees → buy KALOS NFTs\n• NFTs → listed at 1.2×\n• Sales → buy back and burn $STRKALOS\n\nThe perfect loop that only benefits $KALOS\n\nCA: 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df",
      "url": "https://x.com/0xdonchuks/status/2130955994414903455"
+    },
+    {
+     "id": "tg-978001624",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-11T03:53:54+08:00",
+     "text_zh": "Kalos 第 11 次提及：多链一键发射已上线（官方号 @kalosfun），代币跨链保持同一资产与共享供应；帖子称其代币昨日已在五条链上线并可在 FOMO 交易，与其配对且市值达 3 万美元的代币可获 Kalos 收入回购、回购代币永久销毁；早期测试网与主网用户空投将在不到两周内进行（具体日期未公布），仍可参与交互；另有与 @TradeEvermor 合作的策略代币，以及 Genesis NFT 质押改进（质押单个 NFT 即可赚奖励、新增倍率）。",
+     "text_en": "You can now launch on several chains at once with just one click on @kalosfun\n\nYour token stays connected across chains as a single asset with shared supply across every chain.\n\n$KALOS also went live yesterday on five chains and is already tradable on FOMO.\n\nAny token launched with a $KALOS pair that reaches a $30K market cap is eligible for buybacks from Kalos revenue.\n\nAll purchased tokens would be permanently burned.\n\nI launched $KATBAL, the first token paired with $KALOS\n\n0x924c3312c44831b704a906766270d00b6fd70ca5\n\nI just feel as we have \"Catbalio\" community on HL, we should have one on Elysium as \"Katbalio\"\n\nMeanwhile $KALOS airdop for early testnet and mainnet users is in less than 2 weeks\n\nYou`ve still got time to interact!\n\nKalos also introduced $STRKALOS on @TradeEvermor, a strategy designed to benefit both Kalos Genesis NFT holders and $KALOS holders.\n\nNFT staking has also improved, you now only need to stake a single Genesis NFT to earn rewards, with new multipliers added.\n\nKalos has been shipping non-stop since testnet.\n\nI think a platform like @kalosfun is what @0xBroze envisioned during Kinetiq's early days as the \"People's Exchange.\"",
+     "url": "https://x.com/0xdonchuks/status/2131115200757559502"
     }
    ]
   },
@@ -37986,6 +37999,44 @@
      "url": "https://x.com/0xLittlejoey/status/2131086821019000988"
     }
    ]
+  },
+  {
+   "slug": "katbal",
+   "name": "KATBAL",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=KATBAL",
+   "official_handle": "",
+   "ticker": "$KATBAL",
+   "ca": "0x924c3312c44831b704a906766270d00b6fd70ca5",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-11T03:53:54+08:00",
+   "last_seen_iso": "2026-12-11T03:53:54+08:00",
+   "summary": "高风险：KATBAL 为博主 Chuk$ 在 Kalos 多链发射台发行的首个与其代币配对的 meme 代币，CA 0x924c3312c44831b704a906766270d00b6fd70ca5，博主称想在 Elysium 建 Katbalio 社区；原帖未给官网、官方号与具体机制，属博主自发 meme 币，参与前须核对官方渠道与合约。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001624",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-11T03:53:54+08:00",
+     "text_zh": "高风险：KATBAL 为博主 Chuk$ 在 Kalos 多链发射台发行的首个与其代币配对的 meme 代币，CA 0x924c3312c44831b704a906766270d00b6fd70ca5，博主称想在 Elysium 建 Katbalio 社区；原帖未给官网、官方号与具体机制，属博主自发 meme 币，参与前须核对官方渠道与合约。",
+     "text_en": "You can now launch on several chains at once with just one click on @kalosfun\n\nYour token stays connected across chains as a single asset with shared supply across every chain.\n\n$KALOS also went live yesterday on five chains and is already tradable on FOMO.\n\nAny token launched with a $KALOS pair that reaches a $30K market cap is eligible for buybacks from Kalos revenue.\n\nAll purchased tokens would be permanently burned.\n\nI launched $KATBAL, the first token paired with $KALOS\n\n0x924c3312c44831b704a906766270d00b6fd70ca5\n\nI just feel as we have \"Catbalio\" community on HL, we should have one on Elysium as \"Katbalio\"\n\nMeanwhile $KALOS airdop for early testnet and mainnet users is in less than 2 weeks\n\nYou`ve still got time to interact!\n\nKalos also introduced $STRKALOS on @TradeEvermor, a strategy designed to benefit both Kalos Genesis NFT holders and $KALOS holders.\n\nNFT staking has also improved, you now only need to stake a single Genesis NFT to earn rewards, with new multipliers added.\n\nKalos has been shipping non-stop since testnet.\n\nI think a platform like @kalosfun is what @0xBroze envisioned during Kinetiq's early days as the \"People's Exchange.\"",
+     "url": "https://x.com/0xdonchuks/status/2131115200757559502"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -38011,9 +38062,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Gobz Punks",
+   "今日新上站项目：Gobz Punks、KATBAL",
    "当前热度最高：OnePump CC（指数 23，7 次提及）",
-   "雷达累计追踪 606 个项目、2069 次有效提及（快照 2026-12-11 02:02）"
+   "雷达累计追踪 607 个项目、2071 次有效提及（快照 2026-12-11 03:55）"
   ]
  }
 }
