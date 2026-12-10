@@ -1,0 +1,885 @@
+(() => {
+  const FEED_URL = "./radar_feed.json";
+  const REFRESH_MS = 180_000; // 3 minutes auto-refresh
+  const PREF_KEY = "needlepoint_public_prefs_v1";
+
+  const ICONS = {
+    shield: `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>`,
+    warn: `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>`,
+    ext: `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>`,
+    copy: `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>`,
+    check: `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>`
+  };
+
+  let saved = {};
+  try {
+    saved = JSON.parse(localStorage.getItem(PREF_KEY) || "{}");
+  } catch (_) {}
+
+  const state = {
+    partition: "x_radar",
+    theme: saved.theme || "dark",
+    query: "",
+    xSort: "new",
+    xTag: null,
+    xMobilePane: "stream",
+    globalShowEn: false,
+    tweetShowEn: {},
+    expandedSlugs: {},
+    deadlineFilter: "all",
+    deadlineSort: "soon",
+    watchFilter: "active_all",
+    hideHighRisk: !!saved.hideHighRisk,
+    discChannel: "all",
+    drawerSlug: null
+  };
+
+  let DATA = {
+    meta: { snapshot_at: "--", x_total_projects: 0, x_total_mentions: 0, health_ok: false, health_text: "正在连接云端数据…" },
+    yesterday_hot: [],
+    all_x_tags: [],
+    x_stream_items: [],
+    x_top_index: [],
+    source_leaderboard: [],
+    open_windows: [],
+    morning_brief: { date: "--", top3_focus: [], overnight_changes: [] },
+    watchlist_projects: [],
+    discovery_channels: []
+  };
+
+  function savePrefs() {
+    try {
+      localStorage.setItem(PREF_KEY, JSON.stringify({ theme: state.theme, hideHighRisk: state.hideHighRisk }));
+    } catch (_) {}
+  }
+
+  function esc(v) {
+    return String(v ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function fmtShortDt(iso) {
+    if (!iso) return "近期";
+    const s = String(iso).trim();
+    if (s.length >= 16) return s.slice(5, 16).replace("T", " ");
+    return s;
+  }
+
+  function isoSortNum(iso) {
+    if (!iso) return 0;
+    const digits = String(iso).slice(0, 19).replace(/\D/g, "");
+    return digits ? Number(digits) : 0;
+  }
+
+  function splitSummary(raw) {
+    const cleaned = String(raw || "")
+      .replace(/原帖未给官方账号[^。]*。/g, "")
+      .replace(/官方账号\s*@\S+[^。]*。/g, "")
+      .replace(/无\s*ticker\s*\/\s*CA。?/gi, "")
+      .replace(/累计\s*\d+\s*次提及[^。]*。/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+    const sents = cleaned
+      .split("。")
+      .map((s) => s.trim())
+      .filter(Boolean)
+      .map((s) => s + "。");
+    if (!sents.length) return { thesis: String(raw || "").slice(0, 220), logs: [] };
+    const thesisParts = [];
+    const logs = [];
+    sents.forEach((sent, idx) => {
+      if (idx === 0 || (thesisParts.join("").length < 90 && !/\d{2}\/\d{2}\s+\d{2}:\d{2}/.test(sent))) {
+        thesisParts.push(sent);
+      } else {
+        logs.push(sent);
+      }
+    });
+    let thesis = thesisParts.join("");
+    if (thesis.length > 220) thesis = thesis.slice(0, 217) + "…";
+    return { thesis, logs: logs.slice(0, 12) };
+  }
+
+  /**
+   * Auto-adapts BOTH our standard `radar_feed.json` and Muse's native `PROJECTS` schema!
+   */
+  function normalizeFeed(raw) {
+    const rawList = Array.isArray(raw) ? raw : raw.projects || raw.PROJECTS || raw.x_stream_items || raw.items || [];
+    const genIso = (!Array.isArray(raw) && (raw.generated_at_iso || raw.generated_at || raw.updated_at)) || new Date().toISOString();
+    const snapTime = fmtShortDt(genIso);
+    const todayStr = String(genIso).slice(0, 10).replace(/-/g, "/");
+
+    const tagSet = new Set();
+    const kolStats = new Map();
+
+    const xItems = rawList
+      .filter((r) => r && (r.name || r.title || r.project))
+      .map((r, idx) => {
+        const name = String(r.name || r.title || r.project).trim();
+        const slug = String(r.slug || r.id || name.toLowerCase().replace(/[^a-z0-9_-]+/g, "-") || `p-${idx}`);
+        const url = String(r.url || r.x_url || r.link || r.official_url || "#").trim();
+        const verifiedX = !(url === "#" || url.includes("x.com/search") || url.includes("twitter.com/search"));
+
+        let officialHandle = String(r.official_handle || r.handle || r.twitter || "").trim();
+        if (officialHandle && !officialHandle.startsWith("@") && !officialHandle.includes(".")) {
+          officialHandle = "@" + officialHandle;
+        }
+        if (!officialHandle) {
+          const m = url.match(/(?:x\.com|twitter\.com)\/([A-Za-z0-9_]{2,20})(?:[/?#]|$)/);
+          if (verifiedX && m && !["search", "i", "intent"].includes(m[1].toLowerCase())) {
+            officialHandle = "@" + m[1];
+          } else if (verifiedX && url.startsWith("http")) {
+            try {
+              officialHandle = new URL(url).hostname;
+            } catch (_) {
+              officialHandle = "官方链接";
+            }
+          } else {
+            officialHandle = "X搜索回退·待补官推";
+          }
+        }
+
+        const firstIso = String(r.first_seen_iso || r.first_seen || r.firstSeen || r.created_at || "").trim();
+        const lastIso = String(r.last_seen_iso || r.last_seen || r.lastSeen || r.updated_at || firstIso).trim();
+        const { thesis, logs } = r.core_thesis
+          ? { thesis: r.core_thesis, logs: Array.isArray(r.timeline_logs) ? r.timeline_logs : [] }
+          : splitSummary(r.summary || r.desc || "");
+
+        const rawHandles = r.handles || r.authors_list || r.kols || [];
+        const handles = Array.isArray(rawHandles)
+          ? rawHandles
+              .map((h) =>
+                typeof h === "string"
+                  ? { name: h, id: h.startsWith("@") ? h : `@${h}` }
+                  : { name: String(h.name || h.display || h.id || ""), id: String(h.id || h.handle || "") }
+              )
+              .filter((h) => h.name || h.id)
+          : [];
+
+        handles.forEach((h, hIdx) => {
+          const key = (h.id || h.name).trim();
+          if (!key) return;
+          const prev = kolStats.get(key) || { account: key, name: h.name || key, total_projects: 0, first_mover_hits: 0 };
+          prev.total_projects += 1;
+          if (hIdx === 0) prev.first_mover_hits += 1;
+          kolStats.set(key, prev);
+        });
+
+        const tags = Array.isArray(r.tags) ? r.tags.map((t) => String(t).trim()).filter(Boolean) : [];
+        tags.forEach((t) => tagSet.add(t));
+
+        const rawTweets = r.tweets || r.posts || [];
+        const tweets = Array.isArray(rawTweets)
+          ? rawTweets.map((tw, tIdx) => {
+              const tZh = String(tw.text_zh || tw.zh || tw.translation || tw.text || "").trim();
+              const tEn = String(tw.text_en || tw.en || tw.raw_text || (/[A-Za-z]{4,}/.test(tZh) ? tZh : "")).trim();
+              return {
+                id: String(tw.id || tw.tweet_id || `${slug}_${tIdx}`),
+                who_name: String(tw.who_name || tw.author_name || tw.author || (handles[0] ? handles[0].name : "博主")),
+                who_id: String(tw.who_id || tw.author_handle || tw.handle || ""),
+                time: fmtShortDt(tw.time || tw.created_at || tw.iso || lastIso),
+                text_zh: tZh || tEn,
+                text_en: tEn,
+                url: String(tw.url || tw.link || tw.orig_url || url)
+              };
+            })
+          : [];
+
+        return {
+          slug,
+          name,
+          is_new: !!(r.is_new || r.fresh || r.isNew),
+          high_risk: !!(r.high_risk || r.highRisk || tags.includes("high-risk")),
+          verified_x: verifiedX,
+          official_handle: officialHandle,
+          url,
+          ticker: r.ticker ? String(r.ticker).trim() : null,
+          ca: r.ca || r.contract ? String(r.ca || r.contract).trim() : null,
+          score: Number(r.score ?? r.heat ?? 0),
+          mentions: Number(r.mentions ?? r.mention_count ?? Math.max(1, tweets.length)),
+          authors: Number(r.authors ?? r.author_count ?? Math.max(1, handles.length)),
+          first_seen: fmtShortDt(firstIso),
+          first_seen_sort: isoSortNum(firstIso) || (rawList.length - idx),
+          last_seen: fmtShortDt(lastIso),
+          core_thesis: thesis,
+          timeline_logs: logs,
+          handles,
+          tags,
+          tweets
+        };
+      });
+
+    const sortedHot = [...xItems].sort((a, b) => b.score - a.score || b.mentions - a.mentions);
+    const xTopIndex = sortedHot.slice(0, 40).map((it, idx) => ({
+      rank: idx + 1,
+      slug: it.slug,
+      name: it.name,
+      ticker: it.ticker,
+      score: it.score,
+      updated: it.last_seen,
+      verified_x: it.verified_x,
+      url: it.url
+    }));
+
+    const yesterdayHot = sortedHot.slice(0, 3).map((it, idx) => ({
+      rank: idx + 1,
+      slug: it.slug,
+      name: it.name,
+      meta: `${it.mentions} 次提及 · ${it.authors} 人`,
+      score: it.score
+    }));
+
+    const leaderboard = [...kolStats.values()]
+      .sort((a, b) => b.first_mover_hits - a.first_mover_hits || b.total_projects - a.total_projects)
+      .slice(0, 30);
+
+    // Open windows: use explicit `raw.open_windows` if provided, otherwise derive actionable slots
+    const actionTags = new Set(["whitelist", "waitlist", "testnet", "mint", "claim", "airdrop", "points", "launchpad"]);
+    const openWindows =
+      (!Array.isArray(raw) && Array.isArray(raw.open_windows) && raw.open_windows) ||
+      xItems
+        .filter((it) => !it.high_risk && it.tags.some((t) => actionTags.has(t.toLowerCase())))
+        .slice(0, 12)
+        .map((it) => ({
+          id: `win_${it.slug}`,
+          slug: it.slug,
+          project_name: it.name,
+          slot_label: it.tags.filter((t) => actionTags.has(t.toLowerCase())).join(" / ") || "早期可参与窗口",
+          overview: it.core_thesis,
+          tge_status: it.tags.includes("TGE") ? "TGE" : "未TGE",
+          trust: it.verified_x ? "green" : "yellow",
+          trust_text: it.verified_x ? "已关联官方入口" : "待核实官网 · 勿用主钱包签名",
+          happened_at: it.last_seen,
+          happened_sort: it.first_seen_sort,
+          action_now: "查看原帖脉络与官方入口，确认无误后再用隔离钱包体验。",
+          entry_url: it.url,
+          evidence_url: it.tweets[0] ? it.tweets[0].url : it.url,
+          reward_level: "待核实（以项目方公告为准）",
+          unverified: "具体额度、截止时间与规则请先核对官方说明",
+          deadline_at: null,
+          deadline_text: "按官方开放进度，无固定截止"
+        }));
+
+    // Watchlist: use explicit `raw.watchlist_projects` if provided, otherwise top 25 curated items
+    const watchlist =
+      (!Array.isArray(raw) && Array.isArray(raw.watchlist_projects) && raw.watchlist_projects) ||
+      sortedHot.slice(0, 25).map((it) => ({
+        slug: it.slug,
+        name: it.name,
+        ticker: it.ticker ? it.ticker.replace(/^\$/, "") : null,
+        category: it.tags.some((t) => ["game", "nft", "meme", "CA"].includes(t)) ? "wild_mechanic" : "early_protocol",
+        high_risk: it.high_risk,
+        official_x: it.official_handle,
+        entry_url: it.url,
+        tags: it.tags,
+        token_gate: it.ca ? "仅链上 CA · 未上六大所" : "未发币",
+        one_liner: it.core_thesis,
+        heat_72h: it.score,
+        mentions: it.mentions
+      }));
+
+    // Morning Brief: prefer Muse's generated brief if present, else auto-pick top 3
+    const mbRaw = !Array.isArray(raw) && raw.morning_brief ? raw.morning_brief : null;
+    const morningBrief = {
+      date: (mbRaw && mbRaw.date) || todayStr,
+      top3_focus:
+        (mbRaw && Array.isArray(mbRaw.top3_focus) && mbRaw.top3_focus.length && mbRaw.top3_focus) ||
+        sortedHot
+          .filter((it) => !it.high_risk)
+          .slice(0, 3)
+          .map((it) => ({
+            slug: it.slug,
+            name: it.name,
+            archetype: it.tags.slice(0, 2).join(" · ") || "热门早期项目",
+            focus_question: it.core_thesis
+          })),
+      overnight_changes:
+        (mbRaw && Array.isArray(mbRaw.overnight_changes) && mbRaw.overnight_changes.length && mbRaw.overnight_changes) || [
+          `云端 Muse 当前累计追踪 ${xItems.length} 个项目、${xItems.reduce((s, x) => s + x.mentions, 0)} 次有效提及`,
+          `其中标记为 NEW 的最新异动项目共 ${xItems.filter((x) => x.is_new).length} 个`,
+          `昨日最热前列：${yesterdayHot.map((y) => y.name).join("、") || "同步中"}`
+        ]
+    };
+
+    const defaultChannels = [
+      { channel_id: "github_prs", name: "GitHub 上游适配器 PR 抢跑流", status: "云端接口就绪", lead_advantage: "比 DeFiLlama 正式上榜早 24–72 小时发现新项目", items: [] },
+      { channel_id: "ct_subdomains", name: "证书透明度子域名雷达 (CT Logs)", status: "云端接口就绪", lead_advantage: "发推官宣前捕获 claim. / points. / vault. 新入口", items: [] },
+      { channel_id: "onchain_vaults", name: "无币新协议与金库异动探针", status: "云端接口就绪", lead_advantage: "近 14 天新增未发币 DeFi 协议与新开金库", items: [] },
+      { channel_id: "topic_sprints", name: "48–72h 热点专题快反追踪舱", status: "按需开启", lead_advantage: "突发大叙事出现时定向捕捉第一批早期小项目", items: [] }
+    ];
+
+    return {
+      meta: {
+        snapshot_at: `${snapTime}（云端）`,
+        x_total_projects: xItems.length,
+        x_total_mentions: xItems.reduce((s, x) => s + x.mentions, 0),
+        health_ok: xItems.length > 0,
+        health_text: xItems.length > 0 ? `云端 Muse 实时同步正常 (${xItems.length} 项目)` : "已连接但暂无项目数据"
+      },
+      yesterday_hot: yesterdayHot,
+      all_x_tags: [...tagSet].sort(),
+      x_stream_items: xItems,
+      x_top_index: xTopIndex,
+      source_leaderboard: leaderboard,
+      open_windows: openWindows,
+      morning_brief: morningBrief,
+      watchlist_projects: watchlist,
+      discovery_channels: (!Array.isArray(raw) && Array.isArray(raw.discovery_channels) && raw.discovery_channels.length && raw.discovery_channels) || defaultChannels
+    };
+  }
+
+  function applyTheme() {
+    document.documentElement.setAttribute("data-theme", state.theme);
+    document.querySelectorAll("[data-theme-btn]").forEach((b) => {
+      b.classList.toggle("active", b.dataset.themeBtn === state.theme);
+    });
+    const hideBtn = document.getElementById("btn-hide-high-risk");
+    if (hideBtn) {
+      hideBtn.classList.toggle("active", state.hideHighRisk);
+      hideBtn.setAttribute("aria-pressed", String(state.hideHighRisk));
+    }
+  }
+
+  function updateBadges() {
+    document.getElementById("rail-snap-time").textContent = `更新 ${DATA.meta.snapshot_at}`;
+    document.getElementById("badge-x-count").textContent = DATA.meta.x_total_projects;
+    document.getElementById("badge-windows").textContent = DATA.open_windows.length;
+    document.getElementById("badge-watchlist").textContent = DATA.watchlist_projects.filter((p) => !state.hideHighRisk || !p.high_risk).length;
+    document.getElementById("rail-health-text").textContent = DATA.meta.health_text;
+    document.getElementById("rail-health-dot").style.background = DATA.meta.health_ok ? "var(--sig-safe)" : "var(--sig-warn)";
+  }
+
+  function renderXRadar() {
+    const yh = DATA.yesterday_hot || [];
+    document.getElementById("yesterday-bar").innerHTML =
+      `<strong style="color:var(--ink-secondary);">昨日最热：</strong>` +
+      (yh.length
+        ? yh
+            .map(
+              (y) => `
+                <button class="yh-item" type="button" data-jump-slug="${esc(y.slug)}">
+                  <span class="num" style="color:var(--accent-ink);font-weight:700;">#${y.rank}</span>
+                  <strong>${esc(y.name)}</strong>
+                  <span style="color:var(--ink-muted);font-size:12.5px;">${esc(y.meta)}</span>
+                </button>
+              `
+            )
+            .join("")
+        : `<span style="color:var(--ink-muted);">暂无数据</span>`);
+
+    document.getElementById("tag-btn-label").textContent = `按标签筛选 (${DATA.all_x_tags.length})`;
+    document.getElementById("tag-grid").innerHTML = DATA.all_x_tags
+      .map((t) => `<button class="tag-chip ${state.xTag === t ? "active" : ""}" type="button" data-pick-tag="${esc(t)}">${esc(t)}</button>`)
+      .join("");
+    document.getElementById("active-tag-holder").innerHTML = state.xTag
+      ? `<span class="pill pill-accent">标签: ${esc(state.xTag)} <button type="button" style="border:none;background:none;color:inherit;cursor:pointer;padding:2px 6px;" id="btn-inline-clear-tag">×</button></span>`
+      : "";
+    document.getElementById("btn-translate-all").textContent = state.globalShowEn ? "全部切回中文译文" : "全部显示英文原帖";
+
+    const streamEl = document.getElementById("x-stream-list");
+    if (state.xSort === "kol") {
+      const lb = DATA.source_leaderboard || [];
+      streamEl.innerHTML = lb.length
+        ? `<div class="ledger-row" style="font-size:12.5px;color:var(--ink-secondary);">按「首个捕获新项目次数」排行，反映各 Alpha 博主的一手发现能力。</div>` +
+          lb
+            .map(
+              (k, idx) => `
+                <div class="ledger-row" style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+                  <div style="display:flex;align-items:center;gap:10px;">
+                    <span class="pill ${idx < 3 ? "pill-accent" : ""} num">#${idx + 1}</span>
+                    <strong>${esc(k.name)}</strong>
+                    <span class="num" style="font-size:12.5px;color:var(--ink-muted);">${esc(k.account)}</span>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:8px;">
+                    <span class="pill pill-safe num">首发 ${k.first_mover_hits} 次</span>
+                    <span class="pill num">覆盖 ${k.total_projects} 项目</span>
+                  </div>
+                </div>
+              `
+            )
+            .join("")
+        : `<div class="ledger-row" style="color:var(--ink-muted);">暂无博主首发统计。</div>`;
+    } else {
+      const q = state.query.trim().toLowerCase();
+      let list = DATA.x_stream_items.filter((item) => {
+        if (state.xTag && !item.tags.includes(state.xTag)) return false;
+        if (!q) return true;
+        return [item.name, item.ticker, item.official_handle, item.ca, item.core_thesis, ...item.handles.map((h) => `${h.name} ${h.id}`)]
+          .join(" ")
+          .toLowerCase()
+          .includes(q);
+      });
+      list =
+        state.xSort === "hot"
+          ? [...list].sort((a, b) => b.mentions - a.mentions || b.score - a.score)
+          : [...list].sort((a, b) => b.first_seen_sort - a.first_seen_sort);
+
+      streamEl.innerHTML = list.length
+        ? list
+            .map((item, idx) => {
+              const isExpanded = !!state.expandedSlugs[item.slug];
+              const rankBadge = state.xSort === "hot" ? `<span class="pill pill-accent num">#${idx + 1}</span>` : "";
+              const newBadge = item.is_new ? `<span class="pill pill-accent">NEW</span>` : "";
+              const riskBadge = item.high_risk ? `<span class="pill pill-danger">${ICONS.warn} 高风险警示</span>` : "";
+              const tickerBadge = item.ticker ? `<span class="pill num">${esc(item.ticker)}</span>` : "";
+              const xAuthBadge = item.verified_x
+                ? `<a class="pill" href="${esc(item.url)}" target="_blank" rel="noopener">官推 ${esc(item.official_handle)} ${ICONS.ext}</a>`
+                : `<a class="pill pill-warn" href="${esc(item.url)}" target="_blank" rel="noopener">${esc(item.official_handle)} ${ICONS.ext}</a>`;
+
+              const caHtml = item.ca
+                ? `<div class="ca-bar"><span style="color:var(--ink-muted);font-weight:600;">CA</span><code class="num">${esc(item.ca)}</code><button class="btn btn-sm btn-subtle" type="button" data-copy-ca="${esc(item.ca)}">${ICONS.copy} 复制</button></div>`
+                : "";
+
+              const tweetsHtml = item.tweets
+                .map((tw) => {
+                  const showEn = state.globalShowEn || !!state.tweetShowEn[tw.id];
+                  const content = showEn && tw.text_en ? tw.text_en : tw.text_zh;
+                  return `
+                    <div class="tweet-quote">
+                      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;font-size:12.5px;color:var(--ink-muted);">
+                        <span><strong style="color:var(--ink-primary);">${esc(tw.who_name)}</strong> ${esc(tw.who_id)} · <span class="num">${esc(tw.time)}</span></span>
+                        <span style="display:flex;gap:10px;">
+                          ${tw.text_en ? `<a href="#" data-toggle-tw="${esc(tw.id)}">${showEn ? "显示中文" : "查看英文原帖"}</a>` : ""}
+                          <a href="${esc(tw.url)}" target="_blank" rel="noopener">原帖 ${ICONS.ext}</a>
+                        </span>
+                      </div>
+                      <div>${esc(content)}</div>
+                    </div>
+                  `;
+                })
+                .join("");
+
+              return `
+                <article class="ledger-row ${item.high_risk ? "tint-danger" : ""}" id="xcard-${esc(item.slug)}">
+                  <div class="x-card-head">
+                    <div class="x-title-row">
+                      ${rankBadge}
+                      <h3 class="x-proj-title">${esc(item.name)}</h3>
+                      ${newBadge}${tickerBadge}${riskBadge}${xAuthBadge}
+                    </div>
+                    <div style="display:flex;align-items:center;gap:8px;flex-shrink:0;">
+                      <button class="btn btn-sm btn-subtle" type="button" data-open-drawer="${esc(item.slug)}">详情</button>
+                      <span class="score-pill ${item.score >= 15 ? "warm" : ""} num">指数 <strong>${item.score}</strong></span>
+                    </div>
+                  </div>
+                  <p class="x-thesis">${esc(item.core_thesis)}</p>
+                  ${caHtml}
+                  <div class="kol-list">
+                    ${item.handles.map((h) => `<span class="kol-chip">${esc(h.name)} <span class="num" style="color:var(--ink-muted);">${esc(h.id)}</span></span>`).join("")}
+                    ${item.tags.map((tg) => `<span class="pill ${tg === "high-risk" ? "pill-danger" : ""}">#${esc(tg)}</span>`).join("")}
+                  </div>
+                  <div class="x-foot-row">
+                    <span class="num">${item.mentions} 次提及 · ${item.authors} 位博主 · 首见 ${esc(item.first_seen)} · 最近 ${esc(item.last_seen)}</span>
+                    <button class="btn btn-sm btn-subtle" type="button" data-expand-slug="${esc(item.slug)}" aria-expanded="${isExpanded}">
+                      ${isExpanded ? "收起提及脉络" : `展开提及脉络 (${item.timeline_logs.length + item.tweets.length})`}
+                    </button>
+                  </div>
+                  <div class="expand-box ${isExpanded ? "open" : ""}">
+                    <ul class="timeline-mini">${item.timeline_logs.map((lg) => `<li>${esc(lg)}</li>`).join("")}</ul>
+                    ${tweetsHtml}
+                  </div>
+                </article>
+              `;
+            })
+            .join("")
+        : `<div class="ledger-row" style="color:var(--ink-muted);">没有匹配当前搜索词或标签的项目。</div>`;
+    }
+
+    document.getElementById("x-top-list").innerHTML = DATA.x_top_index.length
+      ? DATA.x_top_index
+          .map(
+            (t) => `
+              <li class="heat-item" data-jump-slug="${esc(t.slug)}">
+                <div style="display:flex;align-items:center;gap:9px;min-width:0;">
+                  <span class="num" style="width:24px;color:var(--ink-muted);font-size:12px;">#${t.rank}</span>
+                  <div style="min-width:0;">
+                    <div style="font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
+                      ${esc(t.name)} ${t.ticker ? `<span class="num" style="font-size:12px;color:var(--ink-muted);">${esc(t.ticker)}</span>` : ""}
+                    </div>
+                    <div style="font-size:12px;color:var(--ink-muted);">${esc(t.updated)} · ${t.verified_x ? "直达官推" : "X 搜索"}</div>
+                  </div>
+                </div>
+                <strong class="num" style="color:${t.score >= 20 ? "var(--accent-ink)" : "var(--ink-primary)"};">${t.score}</strong>
+              </li>
+            `
+          )
+          .join("")
+      : `<li class="ledger-row" style="color:var(--ink-muted);font-size:12.5px;">暂无排行</li>`;
+  }
+
+  function renderActionBrief() {
+    const q = state.query.trim().toLowerCase();
+    const wins = DATA.open_windows.filter((w) => {
+      if (!q) return true;
+      return `${w.project_name} ${w.slot_label} ${w.overview || ""}`.toLowerCase().includes(q);
+    });
+    document.getElementById("windows-list").innerHTML = wins.length
+      ? wins
+          .map((w) => {
+            const isWarn = w.trust === "yellow";
+            const lampPill = isWarn
+              ? `<span class="pill pill-warn">${ICONS.warn} ${esc(w.trust_text)}</span>`
+              : `<span class="pill pill-safe">${ICONS.shield} ${esc(w.trust_text)}</span>`;
+            return `
+              <article class="ledger-row ${isWarn ? "tint-warn" : ""}">
+                <div class="window-top">
+                  <div class="window-name-group">
+                    <h4 class="window-title">${esc(w.project_name)}</h4>
+                    ${lampPill}
+                    <span class="pill pill-safe">${esc(w.tge_status || "未TGE")}</span>
+                  </div>
+                  <span class="num" style="font-size:12px;color:var(--ink-muted);">最近 ${esc(w.happened_at)}</span>
+                </div>
+                <p class="window-kicker">${esc(w.overview || w.slot_label)}</p>
+                <div class="window-field"><span class="field-lab">开放标签</span>${esc(w.slot_label)} · ${esc(w.deadline_text || "无固定截止")}</div>
+                <div class="window-field"><span class="field-lab">建议步骤</span>${esc(w.action_now)}</div>
+                <div class="window-meta-grid" style="margin-top:10px;">
+                  <div></div>
+                  <div style="display:flex;align-items:center;gap:8px;">
+                    <a class="btn btn-sm btn-primary" href="${esc(w.entry_url)}" target="_blank" rel="noopener">直达入口 ${ICONS.ext}</a>
+                    <a class="btn btn-sm btn-subtle" href="${esc(w.evidence_url)}" target="_blank" rel="noopener">原帖证据 ${ICONS.ext}</a>
+                    ${w.slug ? `<button class="btn btn-sm" type="button" data-open-drawer="${esc(w.slug)}">查看详情</button>` : ""}
+                  </div>
+                </div>
+              </article>
+            `;
+          })
+          .join("")
+      : `<div class="ledger-row" style="color:var(--ink-muted);">当前没有开放中的追踪窗口。</div>`;
+
+    const mb = DATA.morning_brief;
+    document.getElementById("brief-date-pill").textContent = mb.date;
+    document.getElementById("top3-list").innerHTML = mb.top3_focus.length
+      ? mb.top3_focus
+          .map(
+            (item, idx) => `
+              <div class="focus-row" data-open-drawer="${esc(item.slug || "")}">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;">
+                  <strong style="font-size:14px;">#${idx + 1} ${esc(item.name)} <span style="font-weight:500;font-size:12px;color:var(--accent-ink);margin-left:5px;">${esc(item.archetype || "")}</span></strong>
+                </div>
+                <div style="font-size:13px;color:var(--ink-secondary);">${esc(item.focus_question)}</div>
+              </div>
+            `
+          )
+          .join("")
+      : `<div class="ledger-row" style="color:var(--ink-muted);">等待云端生成推荐。</div>`;
+    document.getElementById("overnight-list").innerHTML = mb.overnight_changes.map((l) => `<li>${esc(l)}</li>`).join("");
+  }
+
+  function renderWatchlist() {
+    const q = state.query.trim().toLowerCase();
+    const rows = DATA.watchlist_projects.filter((p) => {
+      if (state.hideHighRisk && p.high_risk) return false;
+      if (state.watchFilter !== "active_all" && p.category !== state.watchFilter) return false;
+      if (!q) return true;
+      return `${p.name} ${p.ticker || ""} ${p.one_liner}`.toLowerCase().includes(q);
+    });
+    document.getElementById("watchlist-tbody").innerHTML = rows.length
+      ? rows
+          .map(
+            (p) => `
+              <tr data-open-drawer="${esc(p.slug || "")}">
+                <td>
+                  <div style="font-weight:700;">${esc(p.name)} ${p.ticker ? `<span class="num" style="font-size:12px;color:var(--ink-muted);">$${esc(p.ticker)}</span>` : ""} ${p.high_risk ? `<span class="pill pill-danger">高风险</span>` : ""}</div>
+                  <div class="num" style="font-size:12px;color:var(--ink-muted);margin-top:2px;">${esc(p.official_x || "--")}</div>
+                </td>
+                <td><span class="pill ${p.category === "wild_mechanic" ? "pill-warn" : "pill-accent"}">${p.category === "wild_mechanic" ? "野生新机制" : "早期协议"}</span></td>
+                <td><span class="pill pill-safe">${esc(p.token_gate)}</span></td>
+                <td style="max-width:420px;">${esc(p.one_liner)}</td>
+                <td class="hide-sm num"><div>指数 ${p.heat_72h}</div><div style="color:var(--ink-muted);font-size:12px;">${p.mentions} 次提及</div></td>
+              </tr>
+            `
+          )
+          .join("")
+      : `<tr><td colspan="5" style="text-align:center;color:var(--ink-muted);padding:24px;">当前分类下暂无项目。</td></tr>`;
+  }
+
+  function renderDiscoveryHub() {
+    const channels = DATA.discovery_channels || [];
+    const shortNames = { github_prs: "GitHub PR 抢跑", ct_subdomains: "CT 子域名证书", onchain_vaults: "无币新协议/金库", topic_sprints: "热点专题快反" };
+    document.getElementById("disc-channel-tabs").innerHTML =
+      `<button class="seg-btn ${state.discChannel === "all" ? "active" : ""}" type="button" data-disc-ch="all">四舱同屏 (2×2)</button>` +
+      channels
+        .map(
+          (ch) => `<button class="seg-btn ${state.discChannel === ch.channel_id ? "active" : ""}" type="button" data-disc-ch="${esc(ch.channel_id)}">${esc(shortNames[ch.channel_id] || ch.name)} <span class="num" style="opacity:0.75;">(${(ch.items || []).length})</span></button>`
+        )
+        .join("");
+
+    const visible = state.discChannel === "all" ? channels : channels.filter((c) => c.channel_id === state.discChannel);
+    const gridEl = document.getElementById("discovery-grid");
+    gridEl.classList.toggle("single-focus", state.discChannel !== "all");
+    gridEl.innerHTML = visible
+      .map(
+        (ch) => `
+          <article class="channel-panel">
+            <div class="channel-head">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:3px;">
+                <strong style="font-size:14.5px;">${esc(ch.name)}</strong>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <span class="pill pill-accent">${esc(ch.status)}</span>
+                  ${state.discChannel === "all" ? `<button class="btn btn-sm btn-subtle" type="button" data-disc-ch="${esc(ch.channel_id)}" style="padding:3px 9px;font-size:12px;">全屏看</button>` : `<button class="btn btn-sm btn-subtle" type="button" data-disc-ch="all" style="padding:3px 9px;font-size:12px;">返回四舱</button>`}
+                </div>
+              </div>
+              <div style="font-size:12.5px;color:var(--ink-secondary);">${esc(ch.lead_advantage)}</div>
+            </div>
+            <div class="channel-body">
+              ${
+                ch.items && ch.items.length
+                  ? ch.items
+                      .map(
+                        (it) => `
+                          <div class="ledger-row">
+                            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:3px;">
+                              <span class="pill ${String(it.tag || "").includes("★★★") ? "pill-accent" : ""}">${esc(it.tag)}</span>
+                              <span class="num" style="font-size:12px;color:var(--ink-muted);">${esc(it.source)} · ${esc(it.time)}</span>
+                            </div>
+                            <div style="font-weight:600;margin-bottom:3px;font-size:13.5px;">${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)} ${ICONS.ext}</a>` : esc(it.title)}</div>
+                            <div class="disc-detail" style="font-size:12.5px;color:var(--ink-secondary);">${esc(it.detail)}</div>
+                          </div>
+                        `
+                      )
+                      .join("")
+                  : `<div class="ledger-row" style="color:var(--ink-muted);font-size:13px;">云端脚本接入该通道后自动展示实时信号。</div>`
+              }
+            </div>
+          </article>
+        `
+      )
+      .join("");
+  }
+
+  function openDrawer(slug) {
+    const it = DATA.x_stream_items.find((x) => x.slug === slug);
+    if (!it) return;
+    state.drawerSlug = slug;
+    document.getElementById("drawer-body").innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:12px;">
+        <div>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+            <h2 style="margin:0;font-size:19px;">${esc(it.name)}</h2>
+            ${it.ticker ? `<span class="pill num">${esc(it.ticker)}</span>` : ""}
+            <span class="pill pill-accent num">热度指数 ${it.score}</span>
+          </div>
+        </div>
+        <button class="btn btn-sm" type="button" id="btn-close-drawer">关闭</button>
+      </div>
+      <p style="margin:0 0 14px;color:var(--ink-primary);line-height:1.65;">${esc(it.core_thesis)}</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-muted);margin-bottom:16px;">
+        <span>官方入口：<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.official_handle)} ${ICONS.ext}</a></span>
+        <span>首见：${esc(it.first_seen)}</span>
+        <span>提及：${it.mentions} 次 / ${it.authors} 位博主</span>
+      </div>
+      <h3 class="sec-heading" style="margin-top:0;"><span>提及脉络与原帖</span></h3>
+      <div class="ledger-frame">
+        ${
+          it.tweets.length
+            ? it.tweets
+                .map(
+                  (tw) => `
+                    <div class="ledger-row">
+                      <div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink-muted);margin-bottom:5px;">
+                        <span><strong style="color:var(--ink-primary);">${esc(tw.who_name)}</strong> ${esc(tw.who_id)}</span>
+                        <a href="${esc(tw.url)}" target="_blank" rel="noopener">原帖 ${ICONS.ext}</a>
+                      </div>
+                      <div style="font-size:13.5px;">${esc(tw.text_zh || tw.text_en)}</div>
+                    </div>
+                  `
+                )
+                .join("")
+            : `<div class="ledger-row" style="color:var(--ink-muted);">暂无原帖摘录。</div>`
+        }
+      </div>
+    `;
+    document.getElementById("overlay-scrim").classList.add("open");
+    document.getElementById("evidence-drawer").classList.add("open");
+  }
+
+  function closeOverlays() {
+    state.drawerSlug = null;
+    document.getElementById("overlay-scrim").classList.remove("open");
+    document.getElementById("evidence-drawer").classList.remove("open");
+    document.getElementById("left-rail").classList.remove("mobile-open");
+  }
+
+  function openDigest(kind) {
+    const mb = DATA.morning_brief;
+    document.getElementById("digest-title").textContent = `${kind === "evening" ? "每日晚报" : "每日晨报"} · ${mb.date}`;
+    document.getElementById("digest-body").innerHTML =
+      `<h3 class="sec-heading" style="margin:12px 18px 8px;"><span>核心动态汇总</span></h3>` +
+      `<div class="ledger-frame" style="margin:0 12px;"><ul class="bullet-list">${mb.overnight_changes.map((l) => `<li>${esc(l)}</li>`).join("")}</ul></div>` +
+      `<h3 class="sec-heading" style="margin:18px 18px 8px;"><span>AI 推荐深研 Top 3</span></h3>` +
+      `<div class="ledger-frame" style="margin:0 12px 16px;">${mb.top3_focus.map((item, idx) => `<div class="ledger-row"><strong>#${idx + 1} ${esc(item.name)}</strong><div style="font-size:12.5px;color:var(--ink-secondary);margin-top:4px;">${esc(item.focus_question)}</div></div>`).join("")}</div>`;
+    document.getElementById("digest-scrim").classList.add("open");
+  }
+
+  function switchPartition(part) {
+    state.partition = part;
+    document.querySelectorAll("#partition-nav .nav-item").forEach((b) => b.classList.toggle("active", b.dataset.part === part));
+    ["x_radar", "action_brief", "watchlist", "discovery_hub"].forEach((id) => {
+      const sec = document.getElementById(`part-${id}`);
+      if (sec) sec.style.display = id === part ? "block" : "none";
+    });
+    document.getElementById("left-rail").classList.remove("mobile-open");
+  }
+
+  function renderAll() {
+    updateBadges();
+    renderXRadar();
+    renderActionBrief();
+    renderWatchlist();
+    renderDiscoveryHub();
+  }
+
+  async function loadFeed(manual) {
+    const lbl = document.getElementById("refresh-label");
+    if (manual && lbl) lbl.textContent = "刷新中…";
+    try {
+      const resp = await fetch(`${FEED_URL}?t=${Date.now()}`, { cache: "no-store" });
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const raw = await resp.json();
+      DATA = normalizeFeed(raw);
+      renderAll();
+      if (manual && lbl) lbl.textContent = "已更新";
+    } catch (err) {
+      DATA.meta.health_ok = false;
+      DATA.meta.health_text = "等待云端 Muse 输出 radar_feed.json";
+      updateBadges();
+      if (manual && lbl) lbl.textContent = "刷新失败";
+    } finally {
+      if (manual && lbl) setTimeout(() => { lbl.textContent = "刷新数据"; }, 1400);
+    }
+  }
+
+  document.addEventListener("click", (e) => {
+    const navBtn = e.target.closest("#partition-nav .nav-item");
+    if (navBtn) return switchPartition(navBtn.dataset.part);
+    if (e.target.closest("#btn-mobile-nav")) return document.getElementById("left-rail").classList.toggle("mobile-open");
+    if (e.target.closest("#btn-refresh-feed")) return loadFeed(true);
+    if (e.target.closest("#btn-morning-brief")) return openDigest("morning");
+    if (e.target.closest("#btn-evening-brief")) return openDigest("evening");
+    if (e.target.closest("#btn-close-digest") || e.target.id === "digest-scrim") return document.getElementById("digest-scrim").classList.remove("open");
+
+    const themeBtn = e.target.closest("[data-theme-btn]");
+    if (themeBtn) {
+      state.theme = themeBtn.dataset.themeBtn;
+      savePrefs();
+      return applyTheme();
+    }
+
+    const tagPopover = document.getElementById("tag-popover");
+    const tagToggleBtn = document.getElementById("btn-toggle-tags");
+    if (e.target.closest("#btn-toggle-tags")) {
+      const next = !tagPopover.classList.contains("open");
+      tagPopover.classList.toggle("open", next);
+      tagToggleBtn.setAttribute("aria-expanded", String(next));
+      return;
+    }
+    if (e.target.id === "btn-close-tags") return tagPopover.classList.remove("open");
+    if (e.target.id === "btn-clear-tag" || e.target.id === "btn-inline-clear-tag") {
+      state.xTag = null;
+      tagPopover.classList.remove("open");
+      return renderXRadar();
+    }
+    const pickTag = e.target.closest("[data-pick-tag]");
+    if (pickTag) {
+      state.xTag = state.xTag === pickTag.dataset.pickTag ? null : pickTag.dataset.pickTag;
+      tagPopover.classList.remove("open");
+      return renderXRadar();
+    }
+    if (tagPopover.classList.contains("open") && !e.target.closest("#tag-popover")) tagPopover.classList.remove("open");
+
+    const sortBtn = e.target.closest("[data-x-sort]");
+    if (sortBtn) {
+      state.xSort = sortBtn.dataset.xSort;
+      document.querySelectorAll("[data-x-sort]").forEach((b) => b.classList.toggle("active", b === sortBtn));
+      return renderXRadar();
+    }
+    const paneBtn = e.target.closest("[data-x-pane]");
+    if (paneBtn) {
+      state.xMobilePane = paneBtn.dataset.xPane;
+      document.querySelectorAll("[data-x-pane]").forEach((b) => b.classList.toggle("active", b === paneBtn));
+      document.getElementById("x-stream-list").classList.toggle("mobile-hidden", state.xMobilePane !== "stream");
+      document.getElementById("x-heat-rail").classList.toggle("mobile-hidden", state.xMobilePane !== "top");
+      return;
+    }
+    if (e.target.id === "btn-translate-all") {
+      state.globalShowEn = !state.globalShowEn;
+      return renderXRadar();
+    }
+    const twToggle = e.target.closest("[data-toggle-tw]");
+    if (twToggle) {
+      e.preventDefault();
+      state.tweetShowEn[twToggle.dataset.toggleTw] = !state.tweetShowEn[twToggle.dataset.toggleTw];
+      return renderXRadar();
+    }
+    const expBtn = e.target.closest("[data-expand-slug]");
+    if (expBtn) {
+      state.expandedSlugs[expBtn.dataset.expandSlug] = !state.expandedSlugs[expBtn.dataset.expandSlug];
+      return renderXRadar();
+    }
+    const copyBtn = e.target.closest("[data-copy-ca]");
+    if (copyBtn) {
+      if (navigator.clipboard) navigator.clipboard.writeText(copyBtn.dataset.copyCa).catch(() => {});
+      copyBtn.innerHTML = `${ICONS.check} 已复制`;
+      setTimeout(() => { copyBtn.innerHTML = `${ICONS.copy} 复制`; }, 1400);
+      return;
+    }
+    const jumpEl = e.target.closest("[data-jump-slug]");
+    if (jumpEl) {
+      switchPartition("x_radar");
+      state.xSort = "new";
+      document.querySelectorAll("[data-x-sort]").forEach((b) => b.classList.toggle("active", b.dataset.xSort === "new"));
+      state.xTag = null;
+      renderXRadar();
+      const card = document.getElementById(`xcard-${jumpEl.dataset.jumpSlug}`);
+      if (card) {
+        card.scrollIntoView({ behavior: "smooth", block: "center" });
+        card.classList.add("flash-highlight");
+        setTimeout(() => card.classList.remove("flash-highlight"), 1600);
+      }
+      return;
+    }
+    const wfBtn = e.target.closest("[data-wf]");
+    if (wfBtn) {
+      state.watchFilter = wfBtn.dataset.wf;
+      document.querySelectorAll("[data-wf]").forEach((b) => b.classList.toggle("active", b === wfBtn));
+      return renderWatchlist();
+    }
+    if (e.target.closest("#btn-hide-high-risk")) {
+      state.hideHighRisk = !state.hideHighRisk;
+      savePrefs();
+      applyTheme();
+      renderWatchlist();
+      return updateBadges();
+    }
+    const discBtn = e.target.closest("[data-disc-ch]");
+    if (discBtn) {
+      state.discChannel = discBtn.dataset.discCh;
+      return renderDiscoveryHub();
+    }
+    const drwBtn = e.target.closest("[data-open-drawer]");
+    if (drwBtn && !e.target.closest("a")) return openDrawer(drwBtn.dataset.openDrawer);
+    if (e.target.id === "btn-close-drawer" || e.target.id === "overlay-scrim") return closeOverlays();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      document.getElementById("tag-popover").classList.remove("open");
+      document.getElementById("digest-scrim").classList.remove("open");
+      closeOverlays();
+    }
+  });
+
+  document.getElementById("global-search").addEventListener("input", (e) => {
+    state.query = e.target.value;
+    renderXRadar();
+    renderActionBrief();
+    renderWatchlist();
+  });
+
+  applyTheme();
+  loadFeed(false);
+  setInterval(() => loadFeed(false), REFRESH_MS);
+})();
