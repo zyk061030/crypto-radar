@@ -5,7 +5,7 @@
   {
    "slug": "shibai",
    "name": "SHIBAI",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=SHIBAI",
    "official_handle": "",
@@ -45,7 +45,7 @@
   {
    "slug": "proto",
    "name": "Proto",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/proto_xyz",
    "official_handle": "@proto_xyz",
