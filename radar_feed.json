@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T00:37:30+08:00",
+ "generated_at_iso": "2026-12-11T02:02:09+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -2167,7 +2167,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 8,
    "authors": 8,
    "first_seen_iso": "2026-12-07T23:10:43+08:00",
@@ -8179,7 +8179,7 @@
    "official_handle": "@pocketpad_io",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-11-07T08:29:48+08:00",
@@ -37938,6 +37938,54 @@
      "url": "https://x.com/btc2ai/status/2122909454673088750"
     }
    ]
+  },
+  {
+   "slug": "gobz-punks",
+   "name": "Gobz Punks",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/GobzPunk",
+   "official_handle": "@GobzPunk",
+   "ticker": null,
+   "ca": null,
+   "score": 4,
+   "mentions": 2,
+   "authors": 1,
+   "first_seen_iso": "2026-12-11T01:59:50+08:00",
+   "last_seen_iso": "2026-12-11T02:01:08+08:00",
+   "summary": "Gobz Punks 第 2 次提及：博主称已加入白名单；项目为 2,500 个动态像素哥布林 NFT，在 Robinhood Chain 上免费铸造，官方号 @GobzPunk、官网 gobzpunks.xyz，白名单入口 gobzpunks.xyz/whitelist；mint 时间、ticker 与 CA 未公布。累计 2 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Joeyyy",
+     "id": "@0xLittlejoey"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001614",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-11T01:59:50+08:00",
+     "text_zh": "Gobz Punks 新项目首提：免费铸造白名单已开放，入口 gobzpunks.xyz/whitelist；官方号 @GobzPunk 由第 2 次提及点名，原帖未给 ticker、CA 与 mint 时间。",
+     "text_en": "Gobz Punks Free Mint WL\n\nhttps://gobzpunks.xyz/whitelist",
+     "url": "https://x.com/0xLittlejoey/status/2131086492604989936"
+    },
+    {
+     "id": "tg-978001615",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-11T02:01:08+08:00",
+     "text_zh": "Gobz Punks 第 2 次提及：博主称已加入白名单；项目为 2,500 个动态像素哥布林 NFT，在 Robinhood Chain 上免费铸造，官方号 @GobzPunk、官网 gobzpunks.xyz，白名单入口 gobzpunks.xyz/whitelist；mint 时间、ticker 与 CA 未公布。",
+     "text_en": "I just joined the GobzPunks whitelist. 2,500 animated pixel goblins, free mint on Robinhood Chain. @GobzPunk https://gobzpunks.xyz/",
+     "url": "https://x.com/0xLittlejoey/status/2131086821019000988"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -37963,8 +38011,9 @@
    }
   ],
   "overnight_changes": [
+   "今日新上站项目：Gobz Punks",
    "当前热度最高：OnePump CC（指数 23，7 次提及）",
-   "雷达累计追踪 605 个项目、2067 次有效提及（快照 2026-12-11 00:37）"
+   "雷达累计追踪 606 个项目、2069 次有效提及（快照 2026-12-11 02:02）"
   ]
  }
 }
