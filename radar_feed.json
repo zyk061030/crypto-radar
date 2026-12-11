@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T21:27:23+08:00",
+ "generated_at_iso": "2026-12-11T22:41:42+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1518,11 +1518,11 @@
    "ticker": "$JUMP",
    "ca": null,
    "score": 13,
-   "mentions": 5,
+   "mentions": 6,
    "authors": 5,
    "first_seen_iso": "2026-12-08T22:37:03+08:00",
-   "last_seen_iso": "2026-12-11T19:05:03+08:00",
-   "summary": "Jumper 这次真要 TGE 了，本周将推出空投检查器（yujuhao 称），与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。风险警示：Jumper 第 5 次提及，yujuhao 警告市面上出现大量冒充 @jumperapp 的诈骗账号，正值 $JUMP 空投检查器明日（2026-12-12）上线前夕；查询空投务必认准官方账号 @jumperapp，勿点仿冒检查页，钱没赚到先被骗。",
+   "last_seen_iso": "2026-12-11T21:31:01+08:00",
+   "summary": "Jumper 这次真要 TGE 了，本周将推出空投检查器（yujuhao 称），与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。高风险：Jumper 第 6 次提及，空投份额选择已开启，仅 Loyalty Pass 17 级以上的 7748 名用户有份；蓝药丸为 TGE 先解锁一部分、其余 4 个月释放，红药丸为 TGE 当天全部解锁，选红者越多蓝药丸分到的越多；2026-12-18 21:00 前未选默认红药丸，现仅选份额、币在 TGE 当天再领一次。入口认准 checker.jumper.xyz，勿点仿冒号，参与前经官方号 @jumperapp 核对。",
    "handles": [
     {
      "name": "ETH116688",
@@ -1590,6 +1590,15 @@
      "text_zh": "好多诈骗的 @jumperapp \n\n大家查询空投，千万认准官方账号\n\n钱没赚到，一不小心还要被骗😂",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2131344493664194815"
+    },
+    {
+     "id": "tg-978001829",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T21:31:01+08:00",
+     "text_zh": "Jumper 终于可以领空投了\n\n这次只有 Loyalty Pass 17 级以上的 7748 个用户有份\n\n领的时候还要选药丸🤣\n\n🔵 蓝药丸：TGE 先解锁一部分，剩下的 4 个月释放\n🔴 红药丸：TGE 当天全部解锁\n\n选红药丸的人越多，蓝药丸分到的就越多\n\n12 月 18 日 21:00 前不选的，默认按红药丸算\n\n注意现在只是选份额，币要等 TGE 当天再领一次\n\n入口认准 checker.jumper.xyz，之前那个仿冒号就别点了",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2131381235390005726"
     }
    ]
   },
@@ -1602,7 +1611,7 @@
    "official_handle": "@jennerchain",
    "ticker": null,
    "ca": "0x28ab561fb2d740367d21f625348b3e68ea8e7777",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-08T22:29:38+08:00",
@@ -3241,12 +3250,12 @@
    "official_handle": "@RGBVOX",
    "ticker": null,
    "ca": null,
-   "score": 17,
-   "mentions": 10,
-   "authors": 8,
+   "score": 18,
+   "mentions": 11,
+   "authors": 9,
    "first_seen_iso": "2026-12-07T07:03:32+08:00",
-   "last_seen_iso": "2026-12-11T17:07:41+08:00",
-   "summary": "RGBVOX 第 9 次提及：二姐称已拿到 20 个 GTD 名额，参与需关注 @RGBVOX 与 @erjie22 并在评论区留 bc1p 开头的 BTC 地址；项目为比特币 RGB UDA 像素风头像 NFT，总量 6,666 个、300 种特征、80 个 1/1，白单基本免费（约 1.6 美元封装费），Decode the Vox 猜特征玩法在 mint 当天抽 20 个荣誉版 1/1；二姐同时提醒拿到白单的 KOL 较多、每人约 10-20 个名额，个人担心热度被稀释（自称无实质证据）。累计 9 次提及、8 人提及。RGBVOX 第 10 次提及：今晚（2026-12-11）22:00 在 Masked 平台铸造，GTD 白名单免费、仅付 1,800 sats 封存费，公开发售 7,500 sats 加封存费，查询入口 maskedwallet.com/rgb/launchpad/rgbvox。",
+   "last_seen_iso": "2026-12-11T22:23:44+08:00",
+   "summary": "RGBVOX 第 9 次提及：二姐称已拿到 20 个 GTD 名额，参与需关注 @RGBVOX 与 @erjie22 并在评论区留 bc1p 开头的 BTC 地址；项目为比特币 RGB UDA 像素风头像 NFT，总量 6,666 个、300 种特征、80 个 1/1，白单基本免费（约 1.6 美元封装费），Decode the Vox 猜特征玩法在 mint 当天抽 20 个荣誉版 1/1；二姐同时提醒拿到白单的 KOL 较多、每人约 10-20 个名额，个人担心热度被稀释（自称无实质证据）。累计 9 次提及、8 人提及。RGBVOX 第 11 次提及：二姐称此前铸造过 SecretWiz（巫师）的账号均有 RGBVOX 白名单、无需导入钱包，自己有白名单，计划等 gas 下降后铸造几个；铸造已于今晚（2026-12-11）22:00 开启。",
    "handles": [
     {
      "name": "hai39474390",
@@ -3380,6 +3389,15 @@
      "text_zh": "RGBVOX 第 10 次提及：今晚（2026-12-11）22:00 在 Masked 平台铸造，GTD 白名单免费、仅付 1,800 sats 封存费，公开发售 7,500 sats 加封存费，查询入口 maskedwallet.com/rgb/launchpad/rgbvox。",
      "text_en": "RGBVOX 今晚10点 在Masked @ratsonchain铸造\n\n→ GTD 白名单：免费 + 1,800 sats 封存费   \n→ 公开发售：7,500 sats + 封存费\n\n查询入口：   https://maskedwallet.com/rgb/launchpad/rgbvox",
      "url": "https://x.com/ETH116688/status/2131314960164856096"
+    },
+    {
+     "id": "tg-978001842",
+     "who_name": "二姐",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T22:23:44+08:00",
+     "text_zh": "注意啦，之前打过巫师的号，都有白，不用导钱包了。\n\n我发愁的事情解决了，而且我有白，等会gas下来一点，我就打几个。\n\n@RGBVOX",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2131394491416539253"
     }
    ]
   },
@@ -6314,12 +6332,12 @@
    "official_handle": "@Reind33r1",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 7,
-   "authors": 4,
+   "score": 3,
+   "mentions": 8,
+   "authors": 5,
    "first_seen_iso": "2026-12-04T18:49:52+08:00",
-   "last_seen_iso": "2026-12-07T22:27:30+08:00",
-   "summary": "Reind33r 是新项目：圣诞主题手绘 NFT 收藏系列，共 5300 件、件件手绘，圣诞节前上线。K ∆F I（@kafisayz）12/04 18:49 转推挖出（第 1 次提及，雷达首次收录）。官方账号 @Reind33r1（原帖作者经核实为官方号），卡片链接直链官方号。无 ticker / CA。K ∆F I 12/04 18:51 第 2 次提及（转推）：Reind33r Campaign 正式上线，可加入 Herd，Campaign 入口 reind33r.xyz/campaigns。泼天的富贵（@Ouh_web1）12/04 21:35 第 3 次提及（新提及者）：Superboard 白名单任务，截止 12 月 7 日 12:30，入口 superboard.xyz/quests。lightdyk（@lightdyk）12/05 20:00 第 4 次提及（新提及者，转推 indak88 @indak88）：GTD 白名单抽奖，留 EVM 地址+转推参与，约 2026-12-06 01:00 截止。Chuk$（@0xdonchuks）12/07 22:02 第 5 次提及（新提及者，转推）：转推项目介绍（5300 件手绘、圣诞节前上线）。Chuk$ 12/07 22:22 第 6 次提及（转推）：Campaign 正式上线、可加入 Herd。Chuk$ 12/07 22:27 第 7 次提及（转推）：官方号称 XP 是进入 Herd 的门槛（积分机制与可参与路径）。累计 7 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-11T21:38:18+08:00",
+   "summary": "Reind33r 是新项目：圣诞主题手绘 NFT 收藏系列，共 5300 件、件件手绘，圣诞节前上线。K ∆F I（@kafisayz）12/04 18:49 转推挖出（第 1 次提及，雷达首次收录）。官方账号 @Reind33r1（原帖作者经核实为官方号），卡片链接直链官方号。无 ticker / CA。K ∆F I 12/04 18:51 第 2 次提及（转推）：Reind33r Campaign 正式上线，可加入 Herd，Campaign 入口 reind33r.xyz/campaigns。泼天的富贵（@Ouh_web1）12/04 21:35 第 3 次提及（新提及者）：Superboard 白名单任务，截止 12 月 7 日 12:30，入口 superboard.xyz/quests。lightdyk（@lightdyk）12/05 20:00 第 4 次提及（新提及者，转推 indak88 @indak88）：GTD 白名单抽奖，留 EVM 地址+转推参与，约 2026-12-06 01:00 截止。Chuk$（@0xdonchuks）12/07 22:02 第 5 次提及（新提及者，转推）：转推项目介绍（5300 件手绘、圣诞节前上线）。Chuk$ 12/07 22:22 第 6 次提及（转推）：Campaign 正式上线、可加入 Herd。Chuk$ 12/07 22:27 第 7 次提及（转推）：官方号称 XP 是进入 Herd 的门槛（积分机制与可参与路径）。累计 7 次提及、4 人提及。Reind33r 第 8 次提及：官方号 @Reind33r1 发起找词活动，共 50 个词、每个词对应一个优惠码且每码最多使用 10 次；原帖未说明优惠码用途、截止时间与使用入口，参与前须经官网 reind33r.xyz 核对。项目为 5300 件手绘圣诞主题 NFT 收藏系列。",
    "handles": [
     {
      "name": "K ∆F I",
@@ -6400,6 +6418,15 @@
      "text_zh": "Reind33r 圣诞主题手绘 NFT，官方号发帖说明 XP 是进入 Herd 的门槛，Chuk$ 转推。",
      "text_en": "Reind33r 第 7 次提及（Chuk$ @0xdonchuks 转推）：官方号称 XP 是进入 Herd 的门槛（积分机制与可参与路径）。",
      "url": "https://x.com/0xdonchuks/status/2129945893919133905"
+    },
+    {
+     "id": "tg-978001830",
+     "who_name": "lightdyk",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T21:38:18+08:00",
+     "text_zh": "Reind33r 第 8 次提及：官方号 @Reind33r1 发起找词活动，共 50 个词、每个词对应一个优惠码且每码最多使用 10 次；原帖未说明优惠码用途、截止时间与使用入口，参与前须经官网 reind33r.xyz 核对。项目为 5300 件手绘圣诞主题 NFT 收藏系列。",
+     "text_en": "Find the missing words ❔\n\nThere are 50 words in total, each word represents a coupon code and has a limit of 10 usage max.\n\nBreak a horn 🦌",
+     "url": "https://x.com/indak88/status/2131382978718969867"
     }
    ]
   },
@@ -12101,12 +12128,12 @@
    "official_handle": "@ankou_art",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
-   "authors": 1,
+   "score": 4,
+   "mentions": 3,
+   "authors": 2,
    "first_seen_iso": "2026-11-28T06:41:49+08:00",
-   "last_seen_iso": "2026-11-28T06:41:51+08:00",
-   "summary": "ANKOU 是新项目：复古计算与生成艺术交汇的 NFT 项目，Commodore 64 灵感，代码生成 3333 件独特动画艺术品（代码即艺术，持有人后续有创意工具），总量 3333，100% 免费 mint，免费 GTD + 公开轮，Robinhood 链。lightdyk（@lightdyk）11/28 06:41 转推 indak88（@indak88）发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ankou_art（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-11T21:42:50+08:00",
+   "summary": "ANKOU 是新项目：复古计算与生成艺术交汇的 NFT 项目，Commodore 64 灵感，代码生成 3333 件独特动画艺术品（代码即艺术，持有人后续有创意工具），总量 3333，100% 免费 mint，免费 GTD + 公开轮，Robinhood 链。lightdyk（@lightdyk）11/28 06:41 转推 indak88（@indak88）发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ankou_art（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。Chuk$ 在 ANKOU 官方 Drop EVMs 帖下回复留自己的 EVM 地址参与地址登记；该地址为博主本人钱包地址、非项目 CA，项目未公布铸造日期与资格规则，参与前须经官方号 @ankou_art 核对。",
    "handles": [
     {
      "name": "lightdyk",
@@ -12126,6 +12153,24 @@
      "text_zh": "复古计算与生成艺术交汇的 NFT 项目，Commodore 64 灵感，3333 件独特动画艺术品，代码即艺术；总量 3333，100% 免费 mint，免费 GTD + 公开轮，Robinhood 链。",
      "text_en": "We've always been interested in projects that bring something different to the NFT space.\n\nThat's why @ankou_art caught our attention.\n\nANKOU is exploring the intersection of retro computing, generative art, and technology. Inspired by the Commodore 64 era, it turns code into 3,333 unique animated artworks.\n\nWhat makes this interesting for @CVC_Ventures isn't just the artwork, but the technology behind it.\n\nThe idea of Code as Art opens up exciting possibilities for NFTs, especially with more creative tools planned for holders.\n\nMint Details:\n\n- Supply: 3,333\n- Mint: 100% FREE\n- Access: Free GTD + Public\n- Network: Robinhood Chain\n\nAt Cupang Ventures, we love discovering projects that experiment beyond traditional NFTs.\n\nANKOU feels like one worth keeping an eye on.\n\nThe art is just the beginning.",
      "url": "https://x.com/indak88/status/2126446424997146649"
+    },
+    {
+     "id": "tg-978001832",
+     "who_name": "Chuk$",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T21:42:42+08:00",
+     "text_zh": "复古计算与生成艺术 NFT 项目 ANKOU（总量 3333、免费 mint，官方号 @ankou_art）官方发帖号召留 EVM 地址（Drop EVMs）并称稍后查看，疑为免费铸造的地址收集与资格登记，Chuk$ 转推扩散；原帖未公布铸造日期与登记截止，参与前须经官方号核对入口。",
+     "text_en": "ANKOU\nCode is written and read.  \nArt is seen and admired.\n\nDifferent languages. One vision.\n\nFree Art. Free Code. Drop EVMs. Check later.",
+     "url": "https://x.com/0xdonchuks/status/2131384163416596529"
+    },
+    {
+     "id": "tg-978001833",
+     "who_name": "Chuk$",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T21:42:50+08:00",
+     "text_zh": "🌟监控到CA动态\n你关注的用户: Chuk$(备注:Chuk$)\n用户所属分组: 英文区\nCA地址: 0xAFCc978067852C0C7C12A92a78cf5B74167B6Ffb",
+     "text_en": "",
+     "url": "https://x.com/0xdonchuks/status/2131384210451738898"
     }
    ]
   },
@@ -26136,7 +26181,7 @@
    "official_handle": "@kitthecalico",
    "ticker": "$KIT",
    "ca": null,
-   "score": 7,
+   "score": 6,
    "mentions": 17,
    "authors": 3,
    "first_seen_iso": "2026-11-13T19:27:47+08:00",
@@ -35252,7 +35297,7 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 10,
+   "score": 7,
    "mentions": 36,
    "authors": 7,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
@@ -38929,12 +38974,12 @@
    "official_handle": "",
    "ticker": "$CWC",
    "ca": null,
-   "score": 6,
-   "mentions": 2,
+   "score": 9,
+   "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-12-11T20:12:44+08:00",
-   "last_seen_iso": "2026-12-11T20:41:55+08:00",
-   "summary": "CoinW 第 2 次提及：平台币 CWC 上线后另一博主再次点名，称其合约业务现金流与用户池子可支撑通缩模型，并指向 coinw.com 活动页；本条新给出官方号 @CoinWZH，原帖未给 CA 与活动细则，参与前须经 CoinW 官网核对规则。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-11T21:26:33+08:00",
+   "summary": "CoinW 第 3 次提及：平台币 CWC 开启交易认购，总量 2 亿枚固定不增发，分配为空投 40%、核心贡献者 25%、生态发展基金 25%、团队激励 10%，各部分按规则锁定与释放；早期主要通过邀请挖矿、交易挖矿、交易回撤挖矿和生态贡献挖矿获得，前期流通量有限。原帖附 coinw.com 活动链接（截断显示），未给 CA 与认购细则，参与前须经 CoinW 官网核对活动规则。累计 3 次提及、1 人提及。",
    "handles": [
     {
      "name": "spark🌟",
@@ -38943,7 +38988,8 @@
    ],
    "tags": [
     "mechanism",
-    "TGE"
+    "TGE",
+    "allocation"
    ],
    "tweets": [
     {
@@ -38963,13 +39009,22 @@
      "text_zh": "这么多年币圈一直有个说法，合约前三，必有 @CoinWZH ！\n\n深度和撮合这种东西，开过单的交易员都知道，「合约小币安」不是白叫的。合约本来就是交易所最赚钱的生意，把合约基本盘做稳的交易所，现金流根本不会差！\n\n所以这种老牌交易所发平台币，跟那些纯靠画饼和讲故事的空气项目完全不是一个逻辑，背后是实打实的生意在支撑！\n\n记得17年刚入圈就听说过 #CoinW，名字起得很响亮，币赢，必赢！一晃过去了近10年，币圈经历了94、312、519，多少二三线交易所跑路的跑路、暴雷的暴雷，它能安安稳稳活到现在，用户量和合约体量还在涨，靠的就是风控底线和闷声发大财的定力！\n\n今天它的平台币 $CWC 上线了，10年老台子把现成的赚钱机器、用户池子和通缩模型全摆在台面上，我觉得 $CWC 这一波，十分值得留意！🧐\n\n活动详情👉：coinw.com/zh_CN/event/cw…\n\n非投资建议，DYOR\n#CoinW #CWC",
      "text_en": "",
      "url": "https://x.com/Rocky_Bitcoin/status/2131368877422764532"
+    },
+    {
+     "id": "tg-978001828",
+     "who_name": "陈桂林",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T21:26:33+08:00",
+     "text_zh": "币圈原生，交易挖矿\n\n看到这个活动真的是有一种久违的感觉，仿佛币圈正火，2021\n\nCoinW 平台币 $CWC 开启交易认购，活动链接如下：\n\ncoinw.com/zh_CN/event/cw…\n\nCWC 分配模型：\n\n1，总量 2 亿枚，固定不增发\n\n2，空投：40%\n\n3，核心贡献者：25%\n\n4，生态发展基金：25%\n\n 5，团队激励：10%\n\n各部分均按照明确规则锁定与释放；\n\n早期主要通过邀请挖矿、交易挖矿、交易回撤挖矿和生态贡献挖矿获得，前期流通量有限。\n\n币是币圈原生币，模型一眼币圈原生模型，非常期待这是一颗种子，在熊市种下的，牛市能开大花的种子。",
+     "text_en": "",
+     "url": "https://x.com/Guilin_Chen_/status/2131380112600031442"
     }
    ]
   },
   {
    "slug": "114514",
    "name": "114514",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=114514",
    "official_handle": "",
@@ -39003,6 +39058,43 @@
      "url": "https://x.com/btc2ai/status/2131379988490240026"
     }
    ]
+  },
+  {
+   "slug": "chainworks",
+   "name": "Chainworks",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Chainworks",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-11T22:40:04+08:00",
+   "last_seen_iso": "2026-12-11T22:40:04+08:00",
+   "summary": "Chainworks（OpenSea x BNB 纪念 NFT）首提：4444 名 OpenSea 活跃移动端用户白名单可免费铸造限量纪念 NFT，发行于 BNB Chain、仅支持 OpenSea 移动端铸造，博主报地板价 35U，入口 opensea.io/collection/chainworks-opensea-x-bnb，参与以官方页面为准。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001847",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T22:40:04+08:00",
+     "text_zh": "OpenSea 活跃的赶紧看看\n\n目前地板价 35U \n\n✅ OpenSea 纪念 NFT 活动\n\n- 白名单：4444 名活跃移动端用户，可免费铸造限量纪念 NFT\n\n- 发行链：BNB Chain\n\n链接：https://opensea.io/collection/chainworks-opensea-x-bnb/overview\n\n- 限制：仅支持 OpenSea 移动端铸造\n\n⚠️ 以官方页面为准，不构成投资建议",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2131398611909153155"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -39028,9 +39120,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob、Teneo Protocol、goldhousedotcc、PlayKami、BitFrog、CoinW、114514",
-   "当前热度最高：RGBVOX（指数 17，10 次提及）",
-   "雷达累计追踪 619 个项目、2125 次有效提及（快照 2026-12-11 21:27）"
+   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob、Teneo Protocol、goldhousedotcc、PlayKami、BitFrog、CoinW、114514、Chainworks",
+   "当前热度最高：RGBVOX（指数 18，11 次提及）",
+   "雷达累计追踪 620 个项目、2132 次有效提及（快照 2026-12-11 22:41）"
   ]
  }
 }
