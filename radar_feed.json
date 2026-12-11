@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T18:26:56+08:00",
+ "generated_at_iso": "2026-12-11T19:06:30+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -2548,7 +2548,7 @@
    "official_handle": "@QuBnbShibas",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 9,
    "authors": 6,
    "first_seen_iso": "2026-12-07T18:36:34+08:00",
@@ -4220,7 +4220,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 14,
    "authors": 10,
    "first_seen_iso": "2026-12-06T13:14:49+08:00",
@@ -6466,12 +6466,12 @@
    "official_handle": "@TownSquarexyz",
    "ticker": "$TOWN",
    "ca": null,
-   "score": 3,
-   "mentions": 4,
+   "score": 4,
+   "mentions": 5,
    "authors": 4,
    "first_seen_iso": "2026-12-04T17:03:06+08:00",
-   "last_seen_iso": "2026-12-09T10:59:01+08:00",
-   "summary": "TownSquare 第 4 次提及：Legion 的 TOWN 打新已开，目前 42 人申请、进度 28%，打新价 0.009 美元（博主称比 7 月 Sonar 最便宜档低 40%），北京时间 12 月 12 日 03:00 截止。累计 4 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-11T18:53:23+08:00",
+   "summary": "TownSquare 第 4 次提及：Legion 的 TOWN 打新已开，目前 42 人申请、进度 28%，打新价 0.009 美元（博主称比 7 月 Sonar 最便宜档低 40%），北京时间 12 月 12 日 03:00 截止。累计 4 次提及、3 人提及。TownSquare 在 Legion 的打新申请将于北京时间 12 月 12 日 03:00 截止，目前 157 份申请、认购 76.08 万 U、超募 152%，打新价 0.009 美元而盘前 ASP 价 0.0179 美元。",
    "handles": [
     {
      "name": "yujuhao",
@@ -6484,6 +6484,10 @@
     {
      "name": "kuk47377341",
      "id": ""
+    },
+    {
+     "name": "Kithe",
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -6527,6 +6531,15 @@
      "text_zh": "军团 $TOWN打新已经开了 \n\n目前才42个人申请 进度28%\n\n打新价是 $0.009  比 7 月 Sonar 最便宜那档还低 40%\n\n北京时间 12 月 12 日凌晨 3 点截止\n\n先看看 等快结束再看塞不塞",
      "text_en": "TownSquare 第 4 次提及（Kithe @kuk47377341）：Legion 的 $TOWN 打新已开，目前 42 人申请、进度 28%，打新价 0.009 美元（博主称比 7 月 Sonar 最便宜档低 40%），北京时间 12 月 12 日 03:00 截止。@TownSquarexyz",
      "url": "https://x.com/kuk47377341/status/2130497411151966584"
+    },
+    {
+     "id": "tg-978001799",
+     "who_name": "Kithe",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-11T18:53:23+08:00",
+     "text_zh": "军团打新倒计时啦\n\nTownSquare 这轮北京时间 12 月 12 日凌晨 3 点截止申请\n\n我看目前才157 份申请，以及认购 76.08 万 U了 超募152%\n\n盘前asp的价格 是0.0179 打新价是0.009 这快翻倍了都\n\n但是为啥没人打呢🤔",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2131341565201453460"
     }
    ]
   },
@@ -8546,7 +8559,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 4,
    "authors": 3,
    "first_seen_iso": "2026-12-02T19:43:14+08:00",
@@ -38775,7 +38788,7 @@
   {
    "slug": "playkami",
    "name": "PlayKami",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=PlayKami",
    "official_handle": "",
@@ -38808,6 +38821,42 @@
      "url": "https://x.com/0xCheeezzyyyy/status/2131334620298002754"
     }
    ]
+  },
+  {
+   "slug": "bitfrog",
+   "name": "BitFrog",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=BitFrog",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-11T19:03:57+08:00",
+   "last_seen_iso": "2026-12-11T19:03:57+08:00",
+   "summary": "BitFrog（原合约帝）自营交易平台：不需要 KYC，盘口深度取自币安与 OKX；三种挑战（2-Step、1-Step、Instant），5K 账户 1-Step Classic 收费 60 USDT、Turbo 25 USDT，通过后分 80% 利润，另有首购 8.5 折券；原帖未给官方号、ticker、CA 与入口链接，付费挑战前须经 bitfrog.io 官网核对规则与出金条款。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "乔帮主退休月球收租و 🧛‍♀️",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001800",
+     "who_name": "乔帮主退休月球收租و 🧛‍♀️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T19:03:57+08:00",
+     "text_zh": "如何用几十美金撬动几千美金的交易账户? \n\n自营交易大概就是这轮新玩法的版本答案\n\n自从发了海妖自营的内容，每天问的人真的很多，今天再推一个平台：BitFrog（之前的合约帝）\n\nBitFrog不需要KYC，门槛比较低，盘口深度用的币安和OKX的\n\n三种挑战方式：\n2-Step 两次考核 → 通过后拿80%利润\n1-Step…",
+     "text_en": "",
+     "url": "https://x.com/Joensmoon/status/2131343998057111970"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -38833,9 +38882,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob、Teneo Protocol、goldhousedotcc、PlayKami",
+   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob、Teneo Protocol、goldhousedotcc、PlayKami、BitFrog",
    "当前热度最高：RGBVOX（指数 17，10 次提及）",
-   "雷达累计追踪 616 个项目、2114 次有效提及（快照 2026-12-11 18:26）"
+   "雷达累计追踪 617 个项目、2116 次有效提及（快照 2026-12-11 19:06）"
   ]
  }
 }
