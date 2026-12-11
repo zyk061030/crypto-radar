@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T17:00:24+08:00",
+ "generated_at_iso": "2026-12-11T18:26:56+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1682,7 +1682,7 @@
    "official_handle": "@GiwaSignals",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-08T18:15:59+08:00",
@@ -1719,7 +1719,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-08T17:21:12+08:00",
@@ -2548,7 +2548,7 @@
    "official_handle": "@QuBnbShibas",
    "ticker": null,
    "ca": null,
-   "score": 17,
+   "score": 9,
    "mentions": 9,
    "authors": 6,
    "first_seen_iso": "2026-12-07T18:36:34+08:00",
@@ -3232,12 +3232,12 @@
    "official_handle": "@RGBVOX",
    "ticker": null,
    "ca": null,
-   "score": 16,
-   "mentions": 9,
+   "score": 17,
+   "mentions": 10,
    "authors": 8,
    "first_seen_iso": "2026-12-07T07:03:32+08:00",
-   "last_seen_iso": "2026-12-09T15:32:26+08:00",
-   "summary": "RGBVOX 第 9 次提及：二姐称已拿到 20 个 GTD 名额，参与需关注 @RGBVOX 与 @erjie22 并在评论区留 bc1p 开头的 BTC 地址；项目为比特币 RGB UDA 像素风头像 NFT，总量 6,666 个、300 种特征、80 个 1/1，白单基本免费（约 1.6 美元封装费），Decode the Vox 猜特征玩法在 mint 当天抽 20 个荣誉版 1/1；二姐同时提醒拿到白单的 KOL 较多、每人约 10-20 个名额，个人担心热度被稀释（自称无实质证据）。累计 9 次提及、8 人提及。",
+   "last_seen_iso": "2026-12-11T17:07:41+08:00",
+   "summary": "RGBVOX 第 9 次提及：二姐称已拿到 20 个 GTD 名额，参与需关注 @RGBVOX 与 @erjie22 并在评论区留 bc1p 开头的 BTC 地址；项目为比特币 RGB UDA 像素风头像 NFT，总量 6,666 个、300 种特征、80 个 1/1，白单基本免费（约 1.6 美元封装费），Decode the Vox 猜特征玩法在 mint 当天抽 20 个荣誉版 1/1；二姐同时提醒拿到白单的 KOL 较多、每人约 10-20 个名额，个人担心热度被稀释（自称无实质证据）。累计 9 次提及、8 人提及。RGBVOX 第 10 次提及：今晚（2026-12-11）22:00 在 Masked 平台铸造，GTD 白名单免费、仅付 1,800 sats 封存费，公开发售 7,500 sats 加封存费，查询入口 maskedwallet.com/rgb/launchpad/rgbvox。",
    "handles": [
     {
      "name": "hai39474390",
@@ -3270,6 +3270,10 @@
     {
      "name": "erjie22",
      "id": ""
+    },
+    {
+     "name": "LiuXing",
+     "id": "@ETH116688"
     }
    ],
    "tags": [
@@ -3358,6 +3362,15 @@
      "text_zh": "昨天没来得及研究，着急先占了个坑，要了20个 GTD名额。今天才深挖了RGBVOX 的官网和它用的 #RGB 协议。\n\n参与方式：\n1.  关注 @RGBVOX & @erjie22\n2.  评论区留以 bc1p 开头的BTC地址。\n\n以下是我深研究后的项目情况，只做参考。\n\n比特币上的一个方块像素风头像 NFT。它和 UNSEEN 卖点几乎一样。\n\n都玩的是比特币 RGB 协议上的隐私 NFT，用的都是 UDA 标准，正面所有人都能看，背面只有持有人能看，可以说它基本是照着 UNSEEN 的路子做的。\n\n它最大的优势就是主打\"公开一面、私密一面\"，故事比普通 PFP 好讲。\n\n成本低，白单基本等于免费，主要是个封装费 1.6 美元。\n\n总量 6,666 个，300 种特征，其中 80 个是 1/1 的独款。\n\n还有一个小游戏 Decode the Vox，根据三个提示猜出角色缺的特征，就能抽 20 个荣誉版 1/1，mint 当天开奖。\n\n我对这个项目的看法是：先拿白，后打不打，看开盘后情况再决定打还是不打。\n\n它的好处是宣发很火热，热度有了，我比较担心的是拿到白单的 KOL 人太多，每人都10-20之间。\n\n之前遇到过这种，不好起来。当然只是个人担心，没有实质证据。\n\n注意：项目有风险，仅为个人体验分享，不构成任何投资建议。",
      "text_en": "RGBVOX 第 9 次提及（二姐 @erjie22）：称拿到 20 个 GTD 名额，关注 @RGBVOX 与 @erjie22 并在评论区留 bc1p 地址参与；总量 6,666、300 种特征、80 个 1/1，白单约 1.6 美元封装费，Decode the Vox 抽 20 个荣誉版 1/1。",
      "url": "https://x.com/erjie22/status/2130566217148879231"
+    },
+    {
+     "id": "tg-978001782",
+     "who_name": "LiuXing",
+     "who_id": "@ETH116688",
+     "time": "2026-12-11T17:07:41+08:00",
+     "text_zh": "RGBVOX 第 10 次提及：今晚（2026-12-11）22:00 在 Masked 平台铸造，GTD 白名单免费、仅付 1,800 sats 封存费，公开发售 7,500 sats 加封存费，查询入口 maskedwallet.com/rgb/launchpad/rgbvox。",
+     "text_en": "RGBVOX 今晚10点 在Masked @ratsonchain铸造\n\n→ GTD 白名单：免费 + 1,800 sats 封存费   \n→ 公开发售：7,500 sats + 封存费\n\n查询入口：   https://maskedwallet.com/rgb/launchpad/rgbvox",
+     "url": "https://x.com/ETH116688/status/2131314960164856096"
     }
    ]
   },
@@ -4207,7 +4220,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 15,
+   "score": 9,
    "mentions": 14,
    "authors": 10,
    "first_seen_iso": "2026-12-06T13:14:49+08:00",
@@ -6453,7 +6466,7 @@
    "official_handle": "@TownSquarexyz",
    "ticker": "$TOWN",
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 4,
    "authors": 4,
    "first_seen_iso": "2026-12-04T17:03:06+08:00",
@@ -10913,7 +10926,7 @@
    "official_handle": "@YeNoMarkets",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-29T15:43:01+08:00",
@@ -37881,12 +37894,12 @@
    "official_handle": "@predictdotfun",
    "ticker": "$predict",
    "ca": null,
-   "score": 10,
-   "mentions": 40,
-   "authors": 4,
+   "score": 13,
+   "mentions": 41,
+   "authors": 5,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
-   "last_seen_iso": "2026-12-11T16:59:12+08:00",
-   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。高风险：predict 第 40 次提及，TGE 前平台出 bug，五分钟预测市场全部判平局，博主称 Discord 里多人借此撸了上万 U；原帖未说明 bug 是否已修复、获利是否会被追回，参与五分钟预测前须先确认结算已恢复正常。",
+   "last_seen_iso": "2026-12-11T17:22:45+08:00",
+   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 41 次提及：第一季空投已开放领取，入口 predict.fun/points/airdrop；博主称价格只有 0.58。领取前注意第 40 次提及的结算 bug 尚未见修复确认，认准官网入口、谨防仿冒领取页。",
    "handles": [
     {
      "name": "Asher_0210",
@@ -37931,6 +37944,10 @@
     {
      "name": "鱼泡泡",
      "id": "@yupaopao0"
+    },
+    {
+     "name": "每日空投/New Airdrop",
+     "id": "@yujuhao"
     }
    ],
    "tags": [
@@ -38297,6 +38314,15 @@
      "text_zh": "predict在发币之前，平台出bug了\n五分钟预测全是平局了，看dc好多人撸了上万u\n羡慕麻了，这种bug我碰不到\n这种就是回馈社区吗？🤣",
      "text_en": "",
      "url": "https://x.com/yupaopao0/status/2131312829743681548"
+    },
+    {
+     "id": "tg-978001785",
+     "who_name": "每日空投/New Airdrop",
+     "who_id": "@yujuhao",
+     "time": "2026-12-11T17:22:45+08:00",
+     "text_zh": "空投可以领取了\n\n✅领取：https://predict.fun/points/airdrop \n\n价格只有0.58了",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2131318754177102010"
     }
    ]
   },
@@ -38713,7 +38739,7 @@
   {
    "slug": "goldhousedotcc",
    "name": "goldhousedotcc",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=goldhousedotcc",
    "official_handle": "",
@@ -38745,16 +38771,53 @@
      "url": "https://x.com/yaoyaogm/status/2131304259664978014"
     }
    ]
+  },
+  {
+   "slug": "playkami",
+   "name": "PlayKami",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=PlayKami",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-11T18:25:47+08:00",
+   "last_seen_iso": "2026-12-11T18:25:47+08:00",
+   "summary": "PlayKami 是做实体收藏卡上链卡包的新项目（据域名 playkami.io 识别）：卡包内含 Pokemon 评级卡，加入候补名单 waitlist.playkami.io 可领 3 个免费卡包；原帖未公布 ticker、CA、官方号与截止时间。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Cheeezzyyyy",
+     "id": "@0xCheeezzyyyy"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001797",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@0xCheeezzyyyy",
+     "time": "2026-12-11T18:25:47+08:00",
+     "text_zh": "PlayKami 是做实体收藏卡上链卡包的新项目（据域名 playkami.io 识别）：卡包内含 Pokemon 评级卡，加入候补名单 waitlist.playkami.io 可领 3 个免费卡包；原帖未公布 ticker、CA、官方号与截止时间。",
+     "text_en": "Some Pokemon slabs in our packs\n\nJoin the waitlist to claim 3 FREE packs👇\n\nhttps://waitlist.playkami.io/",
+     "url": "https://x.com/0xCheeezzyyyy/status/2131334620298002754"
+    }
+   ]
   }
  ],
  "morning_brief": {
   "date": "2026/12/11",
   "top3_focus": [
    {
-    "slug": "quantum-shiba",
-    "name": "Quantum Shiba",
-    "archetype": "mint · mechanism",
-    "focus_question": "Quantum Shiba 第 9 次提及：Asahi 称已在 BNB Chain 铸造其第 1 个量子 NFT，点名官方号 @QuBnbShibas 并给出免费铸造入口 qbnbshibas.online/c/zx23884486。"
+    "slug": "rgbvox",
+    "name": "RGBVOX",
+    "archetype": "mechanism · early",
+    "focus_question": "RGBVOX 第 9 次提及：二姐称已拿到 20 个 GTD 名额，参与需关注 @RGBVOX 与 @erjie22 并在评论区留 bc1p 开头的 BTC 地址；项目为比特币 RGB UDA 像素风头像 NFT，总量 6,666 个、300 种特征、80 个 1/1，白单基本免费（约 1.6 美元封装费），Decode the Vox 猜特征玩法在 mint 当天抽 20 个荣誉版 1/1；二姐同时提醒拿到白单的 KOL 较多、每人约 10-20 个名额，个人担心热度被稀释（自称无实质证据）。"
    },
    {
     "slug": "saturn-credit",
@@ -38763,16 +38826,16 @@
     "focus_question": "Saturn Credit 第 11 次提及：STRN 已于 2026-12-09 19:00 上线币安 Alpha（≥240 Alpha 积分可申领 200 STRN），空投领取已开放，入口 claim.saturn.credit，谨防仿冒；按第一、二季积分分配，Pendle 第一季 YT 优先级最高，首日按上线后 3/9/18 小时发放、余自第 3 个月起按 40%/20%/20%/20% 释放（带锁仓）；第 10/11 次博主称领取页卡、繁忙进不去，需预留时间多刷新。"
    },
    {
-    "slug": "rgbvox",
-    "name": "RGBVOX",
-    "archetype": "mechanism · early",
-    "focus_question": "RGBVOX 第 9 次提及：二姐称已拿到 20 个 GTD 名额，参与需关注 @RGBVOX 与 @erjie22 并在评论区留 bc1p 开头的 BTC 地址；项目为比特币 RGB UDA 像素风头像 NFT，总量 6,666 个、300 种特征、80 个 1/1，白单基本免费（约 1.6 美元封装费），Decode the Vox 猜特征玩法在 mint 当天抽 20 个荣誉版 1/1；二姐同时提醒拿到白单的 KOL 较多、每人约 10-20 个名额，个人担心热度被稀释（自称无实质证据）。"
+    "slug": "mask-off",
+    "name": "MASK/OFF",
+    "archetype": "whitelist · mint",
+    "focus_question": "MASK/OFF 新项目首提：比特币 RGB 上首个街头文化 PFP 系列 Night City 即将开放，五大街区面具主题、隐藏身份仅持有者可揭晓；现送出 5 个免费 mint 白名单名额，评论区留 Taproot 钱包并点赞转发参与；官网 maskoff.cc，铸造日期与总供应未公布。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob、Teneo Protocol、goldhousedotcc",
-   "当前热度最高：Quantum Shiba（指数 17，9 次提及）",
-   "雷达累计追踪 615 个项目、2111 次有效提及（快照 2026-12-11 17:00）"
+   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob、Teneo Protocol、goldhousedotcc、PlayKami",
+   "当前热度最高：RGBVOX（指数 17，10 次提及）",
+   "雷达累计追踪 616 个项目、2114 次有效提及（快照 2026-12-11 18:26）"
   ]
  }
 }
