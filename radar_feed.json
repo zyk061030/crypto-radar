@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T19:06:30+08:00",
+ "generated_at_iso": "2026-12-11T19:10:41+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1512,17 +1512,17 @@
    "slug": "jumper",
    "name": "Jumper",
    "is_new": false,
-   "high_risk": false,
+   "high_risk": true,
    "url": "https://x.com/jumperapp",
    "official_handle": "@jumperapp",
    "ticker": "$JUMP",
    "ca": null,
-   "score": 12,
-   "mentions": 4,
-   "authors": 4,
+   "score": 13,
+   "mentions": 5,
+   "authors": 5,
    "first_seen_iso": "2026-12-08T22:37:03+08:00",
-   "last_seen_iso": "2026-12-11T11:44:13+08:00",
-   "summary": "Jumper 这次真要 TGE 了，本周将推出空投检查器（yujuhao 称），与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。Jumper 第 4 次提及：Cheeezzyyyy 转推的宏观盘点称 JUMP 空投检查器明日（2026-12-12）上线，与今晨第 3 次（rektdiomedes）所指日期一致；具体钟点与入口仍未公布，以 @jumperapp 官方为准，谨防仿冒检查页。",
+   "last_seen_iso": "2026-12-11T19:05:03+08:00",
+   "summary": "Jumper 这次真要 TGE 了，本周将推出空投检查器（yujuhao 称），与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。风险警示：Jumper 第 5 次提及，yujuhao 警告市面上出现大量冒充 @jumperapp 的诈骗账号，正值 $JUMP 空投检查器明日（2026-12-12）上线前夕；查询空投务必认准官方账号 @jumperapp，勿点仿冒检查页，钱没赚到先被骗。",
    "handles": [
     {
      "name": "ETH116688",
@@ -1581,6 +1581,15 @@
      "text_zh": "Jumper 第 4 次提及：Cheeezzyyyy 转推的宏观盘点称 JUMP 空投检查器明日（2026-12-12）上线，与今晨第 3 次（rektdiomedes）所指日期一致；具体钟点与入口仍未公布，以 @jumperapp 官方为准，谨防仿冒检查页。",
      "text_en": "Crypto + Macro Stuff I'm Looking At Today\n\n...\n\n- Fed raised 25 bps yesterday\n\n- Core CPI comes in at 2.9% today, and Headline at 3.7%, their highest levels since May of this year\n\n- Assets getting crushed in wake of above\n\n- $QQQ at $632.60\n\n- $JUMP airdrop checker goes live tomorrow (excited for this)\n\n- And continued focus on upcoming $VAR airdrop as well \n\n- Chinese AI startup DeepSeek seeking to list in Shanghai at $250B apparently (h/t zerohedge)\n\n- BOJ apparently going to raise rates from 1.25% to 1.50%\n\n- House Democrats introduce legislation to raise minimum wage from $7.25 to $25.00 per hour (this is actually a fascinating subject if you really dive into it)\n\n- House also just passed a bill to ban Chinese cars from the US until at least 2042\n\n- Perpltrade announces they are shutting down, less than a year after raising 8 figures\n\n- Several former UFC fighters have been indicted for fight-rigging\n\n- US House passes ban on gov officials buying stocks\n\n- CITI forecasts the Fed to pivot later this year, predicting 75 bps of cuts\n\n- Seeing lot of debate about how hawkish vs not-hawkish Warsh's comments were yesterday\n\n- In that same vein, am seeing absolute carnage among RE Bros on the TL, and seeing even the most pro-hike \"real estate is too expensive\" types from the last two years now saying the Fed is making a mistake continuing to hike (I agree obviously, but I do think its going to give us some very interesting opportunities to make money by capilazing on that mistake)\n\n- ExtendedApp announces $7.5M buyback program\n\n- DefiLlama launches 'quantum readiness tracker' (link below)\n\n- My bros at protocol_fx/FX100/AladdinDAO just released the new mobile UI for the FX100 testnet! \n\n- Apparently the death of Ondo Finance's Nathan Allman has created a big mess re: control of the estate/Ondo/etc (link below)\n\n- Also Ondo has introduced Ondo Prime, a platform for enabling users to mint and redeem tokenized stocks and ETF's and etc\n\n- Saw several tweets today full of data on how just poorly most sports betters do, and just how massive the industry is getting... is wild...\n\n- @Mezzanine_fi launches their second market - the OnRe Optimizer\n\n- Venture investments into robotics + physical AI hit $50B in the first 9 months of 2026 (h/t Kobeissi)\n\n- Obscene reports coming out regarding the extent of Medicaid in-home care fraud in NYC and similar places - apparently 11% of all jobs in NYC are now in-home care, many of which are six figures in pay and don't even get taxed, in yet another example of America's public trust and social cohesion evaporating (I do maintain hope/optimism in certain ways though)\n\n- Ethena announced a big new partnership with Tether, including Tether buying up to 3% of the $ENA token supply\n\n- Mantle rolls out their quantum-resistance plans (as have a number of other prominent chains)\n\n- $VVV says token emissions will halve in 2027\n\n- Finally, it looks like lawmakers are seriously considering trying to restrict AI access, shut down open-source stuff, etc - and seeing interesting predictions that this may really allow crypto to shine via decentralized, permissionless crypto-AI synthesis\n\nConclusion\n\nWild times lads!\n\nEasy to get disheartened, but you just gotta remember that every development that looks bad on the surface holds some other layer that can be a blessing...\n\nAs things get crazier and crazier the volatility and fluidity will allow for massive opportunities to capitalize and make money...\n\nBut yeah...\n\nHonored to sail these choppy brypto seas with you as always 💪🫡",
      "url": "https://x.com/0xCheeezzyyyy/status/2131233553111511134"
+    },
+    {
+     "id": "tg-978001801",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T19:05:03+08:00",
+     "text_zh": "好多诈骗的 @jumperapp \n\n大家查询空投，千万认准官方账号\n\n钱没赚到，一不小心还要被骗😂",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2131344493664194815"
     }
    ]
   },
@@ -38831,12 +38840,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-11T19:03:57+08:00",
-   "last_seen_iso": "2026-12-11T19:03:57+08:00",
-   "summary": "BitFrog（原合约帝）自营交易平台：不需要 KYC，盘口深度取自币安与 OKX；三种挑战（2-Step、1-Step、Instant），5K 账户 1-Step Classic 收费 60 USDT、Turbo 25 USDT，通过后分 80% 利润，另有首购 8.5 折券；原帖未给官方号、ticker、CA 与入口链接，付费挑战前须经 bitfrog.io 官网核对规则与出金条款。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-11T19:05:28+08:00",
+   "summary": "BitFrog 第 2 次提及：Joensmoon 同日完整版帖子补齐首提缺失的信息——官方号 @BitFrog_EN、注册入口 bitfrog.io（博主邀请链接）、支持加密/美股/ETF/黄金/原油 200 多个交易对，Instant 无考核模式分 70% 利润（2-Step/1-Step 为 80%），新用户首购挑战账户 8.5 折，另有代理合伙人计划；付费挑战前须经官网核对规则与出金条款。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "乔帮主退休月球收租و 🧛‍♀️",
@@ -38855,6 +38864,15 @@
      "text_zh": "如何用几十美金撬动几千美金的交易账户? \n\n自营交易大概就是这轮新玩法的版本答案\n\n自从发了海妖自营的内容，每天问的人真的很多，今天再推一个平台：BitFrog（之前的合约帝）\n\nBitFrog不需要KYC，门槛比较低，盘口深度用的币安和OKX的\n\n三种挑战方式：\n2-Step 两次考核 → 通过后拿80%利润\n1-Step…",
      "text_en": "",
      "url": "https://x.com/Joensmoon/status/2131343998057111970"
+    },
+    {
+     "id": "tg-978001802",
+     "who_name": "乔帮主退休月球收租و 🧛‍♀️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T19:05:28+08:00",
+     "text_zh": "如何用几十美金撬动几千美金的交易账户? \n\n自营交易大概就是这轮新玩法的版本答案\n\n自从发了海妖自营的内容，每天问的人真的很多，今天再推一个平台：BitFrog @BitFrog_EN （之前的合约帝）\n\nBitFrog不需要KYC，门槛比较低，盘口深度用的币安和OKX的\n\n三种挑战方式：\n2-Step 两次考核 → 通过后拿80%利润\n1-Step 一次考核 → 通过后拿80%利润\nInstant 无需考核 → 直接开始，拿70%利润\n\n支持加密货币、美股、ETF、黄金、原油，200多个交易对\n\n对于不想实名或者没法实名的交易员来说，这个基本上是目前最方便的选择\n\n现在新用户首次购买挑战账户有八五折\n\n🧡注册：http://bitfrog.io/zh-cn/register-h5/MOON2027\n\n有专门想做自营交易代理推广的也可以私信我，他们有合伙人计划",
+     "text_en": "",
+     "url": "https://x.com/Joensmoon/status/2131344408687886512"
     }
    ]
   }
@@ -38884,7 +38902,7 @@
   "overnight_changes": [
    "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob、Teneo Protocol、goldhousedotcc、PlayKami、BitFrog",
    "当前热度最高：RGBVOX（指数 17，10 次提及）",
-   "雷达累计追踪 617 个项目、2116 次有效提及（快照 2026-12-11 19:06）"
+   "雷达累计追踪 617 个项目、2118 次有效提及（快照 2026-12-11 19:10）"
   ]
  }
 }
