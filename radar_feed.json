@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T09:50:27+08:00",
+ "generated_at_iso": "2026-12-11T11:50:04+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1364,12 +1364,12 @@
    "official_handle": "@MaskOff_BTC",
    "ticker": null,
    "ca": null,
-   "score": 11,
-   "mentions": 5,
-   "authors": 4,
+   "score": 14,
+   "mentions": 6,
+   "authors": 5,
    "first_seen_iso": "2026-12-09T00:35:10+08:00",
-   "last_seen_iso": "2026-12-11T07:00:07+08:00",
-   "summary": "MASK/OFF 新项目首提：比特币 RGB 上首个街头文化 PFP 系列 Night City 即将开放，五大街区面具主题、隐藏身份仅持有者可揭晓；现送出 5 个免费 mint 白名单名额，评论区留 Taproot 钱包并点赞转发参与；官网 maskoff.cc，铸造日期与总供应未公布。LiuXing 12/10 11:32 第 2 次提及：比特币隐私头像 NFT 系列，5 个霓虹街区共 8,914 枚，链上戴面具、仅持有者能摘面具看真容；现抽 8 个四折折扣白与 2 个免费白，关注 @MaskOff_BTC 与 @ETH116688、点赞转发置顶帖并留 bc1p 地址参与，约 2026-12-11 11:32 开奖，价格与 mint 日期未公布。累计 2 次提及、2 人提及。MASK/OFF 第 5 次提及：经 RGBStone 盲盒新增分发路径，900 个免费铸造名额（官称占总量一成以上）加数千个四折、八折白名单名额免费送，入口 rgbstone.com/campaigns/mask-off，按 RGBStone 积分分三档盒子开奖。",
+   "last_seen_iso": "2026-12-11T10:35:36+08:00",
+   "summary": "MASK/OFF 新项目首提：比特币 RGB 上首个街头文化 PFP 系列 Night City 即将开放，五大街区面具主题、隐藏身份仅持有者可揭晓；现送出 5 个免费 mint 白名单名额，评论区留 Taproot 钱包并点赞转发参与；官网 maskoff.cc，铸造日期与总供应未公布。LiuXing 12/10 11:32 第 2 次提及：比特币隐私头像 NFT 系列，5 个霓虹街区共 8,914 枚，链上戴面具、仅持有者能摘面具看真容；现抽 8 个四折折扣白与 2 个免费白，关注 @MaskOff_BTC 与 @ETH116688、点赞转发置顶帖并留 bc1p 地址参与，约 2026-12-11 11:32 开奖，价格与 mint 日期未公布。累计 2 次提及、2 人提及。MASK/OFF 第 6 次提及：二姐已开出 RGBStone 合作盲盒，持 RGBStone NFT 可免费开盒抽 @MaskOff_BTC 白单；三档概率为流光盒 70% 免费 mint、30% 六折且不空，精锻盒 8% 免费、20% 六折、34% 八折、38% 空，铁盒 2% 六折、18% 八折、80% 空；公开免费渠道估算约 1000 个（盲盒 900、OG 招募 60、官方抽奖 5），入口 rgbstone.com/campaigns/mask-off，盲盒截止未公布。",
    "handles": [
     {
      "name": "indak88",
@@ -1390,6 +1390,10 @@
     {
      "name": "观心☯️",
      "id": "@8x8x8_x"
+    },
+    {
+     "name": "二姐",
+     "id": "@erjie22"
     }
    ],
    "tags": [
@@ -1442,6 +1446,15 @@
      "text_zh": "BTC 生态日报 No.072｜12.11\n\n今天最大的事：UniSat 开了 RGB 公测，先在 Signet 测试网上试收发和发行 RGB 测试资产，测试到 12 月 17 日。RGBStone 公布第三家合作方 MASK/OFF，盲盒已经能开。\n\n1⃣ UniSat：RGB 公测开了，先在 Signet 上试 @unisat_wallet ⭐⭐⭐\n\n北京 12/10 18:26，@unisat_wallet 发帖：UniSat 钱包现在支持 RGB，可以在 Bitcoin Signet 上收发 RGB 测试资产，也能用 UniSat Inscribe 发行自己的测试资产。测试时间 12 月 10 日到 17 日。\n\n怎么试：把 UniSat 钱包更新到 v1.9.0，右上角切到 Bitcoin Signet，在 Assets → RGB 里点 Enable RGB，再去 Signet 水龙头领点测试币。收的时候不是给地址，是在钱包里生成一张 RGB invoice 发给对方。教程：docs.unisat.io/misc/articles/…\n\n官方的说法是，USDT 会以桥接 RGB 资产的形式上比特币，主网上线后在 UniSat 里收发的步骤跟这次测试的一样。这次测试里的币（包括付手续费用的 BTC）都是测试网资产，没有价值，测试里也没有 USDT。主网 USDT 还是没给新日期。\n\n同一天 19:18，MASKED 开发者 @ratsonchain 发帖，说已经在 Signet 上把 RGB USDT 从 MASKED 转到了 UniSat。（钱包先能试了，主网上的 U 还得等）\n\n官帖：x.com/unisat_wallet/…\n\n2⃣ RGBStone：第三家合作方 MASK/OFF，盲盒已开 @RGB_Stone ⭐⭐⭐\n\n后续。昨天雷达写的是 48 小时内拍快照。快照已在 2026-12-10 03:51:28 UTC（北京 11:51）拍完。北京 12/10 22:13，@RGB_Stone 公布第三家合作方 @MaskOff_BTC：拿到 900 个免费铸造名额（官称占对方总量 10% 以上），另有几千个 40% OFF、20% OFF 白名单名额，都通过盲盒免费送。入口：rgbstone.com/campaigns/mask…\n\n按积分分三档盒子：Flare 盒 100% 中，Forge 盒总中奖率 62.2%，Iron 盒 20%、没有免费铸造。早期白名单支持者就算不持有 RGBStone，也能领 1 个 Iron 盒，先到先得。开盒要签一次 BTC 钱包（0 Gas）。开盒和转赠截止看活动页倒计时，到点没开的盒子销毁，官帖没写具体几点。\n\nSatSea 接口：地板约 36,600 sats（昨约 40,000），封存约 6,050 枚、3,712 人（昨约 6,002／3,676）。\n\n3⃣ The Eyes：铸造临时暂停，要再压图、去掉平台费 @TheEyesBTC ⭐⭐\n\n后续。昨天写的是公开铸已开。北京 12/10 06:29，@TheEyesBTC 发帖说铸造费用太高，先临时暂停铸造，接着压缩作品，并争取把平台费整个去掉。已经铸了的不受影响。第一只 Ape 已经出了，剩下 9 只还按原计划留在这次铸造里。什么时候重开，只说了 More soon。\n\n（12/9 还在开铸，12/10 早上先停了）\n\n4⃣ Satlings：买单墙开了，领取官称 12 月 16 日 @SatlingsRGB ⭐⭐\n\n后续。北京 12/11 04:01，@SatlingsRGB 发帖说买单墙开了：存入 BTC、挂买单，在 12 月 16 日领取开放前看着墙堆起来，第一批卖家会碰上已经在等的买单。入口：trade.satlings.xyz\n\n北京 12/10 22:37 又开了 10 万 $SATLINGS 抽奖，10 人平分、每人 1 万，回复里贴自己的 Satling 就能参加，快照后抽，奖金领取开了再发。12/10 13:40 官号讲了一条规则：快照时，挖矿的钱包得真拿着那个 Satling，挖到的才算；已经看到同一个金色被好几个钱包报上来了。\n\n快照仍是区块 980,000。至交稿时比特币高度 979,602，还差约 398 块（昨约 529）。\n\n凌晨官号连发两条打假：一个叫「SatlingsXyz OFFICIAL SUPPORT」的 Telegram 群，6,515 人，实时复制官方消息装官方，还在推「wallet fix」链接，官号说那是盗币链接。领取只在 trade.satlings.xyz。\n\nSatSea 接口：地板约 9,000 sats（昨约 10,500），封存约 1,919 枚、829 人（昨约 1,863／804）。\n\n📡 雷达\n· Stacks：官号说 4.1 已在比特币区块 979,500 激活，新合约只能用 Clarity 7，持有人不用操作。11 月写过它的升级投票，这次是激活落地\n· UniSat 创始人 @lorenzonical：brc-20 单步转账投票结果，支持开启的是维持现状的三倍，会按结果调开发优先级，没说已经打开\n· SecretWiz：官号说版税攒下的 sats 自己再配一份，翻倍拿去做 $WIZ 流动性，目标 WIZ/USDT 池；自称今天 31 笔成交、累计 400 笔\n· Qrystal（@QrystalRGB）：白名单接口显示铸造已开（北京 12/10 19:00 起），总量 21,000，公售 6,430 sats。站点自己写着实验性、未审计，Qrystal 在钱包和浏览器里看不到，vault 文件丢了资产就冻死。官号帖写过 113 minted，接口没给已铸数\n· $RGB 水龙头：现约已领 203.28M／210M（约 96.8%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nUniSat 这边能在测试网把 RGB 流程走一遍，主网 USDT 还没给日子。The Eyes 嫌费用高先停了。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2131162053004148831"
+    },
+    {
+     "id": "tg-978001691",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-11T10:35:36+08:00",
+     "text_zh": "把这个活给忘记了，RGBStone 跟 MASK/OFF 合作了，有900个盲盒，我刚开出了几个。\n\n有 RGBStone NFT的，可以去看看能不能开出free mint。\n开出来的是 @MaskOff_BTC 的NFT白单。\n\n它也是主打\"隐私\"，双面设计，跟 RGB 的隐私卖点对得上；跟 RGBStone 公开合作，开盲盒、参加抽奖不用花钱。\n\n免费名额，我估算了一下，RGBStone 盲盒900 个，这是最大的；官方 OG 招募，一共 60 个免费的；官方自己的抽奖5 个。\n\n公开渠道差不多1000个，，其他的渠道不知道有没有，官方没说。剩下的是花钱的：\n\n• 流光盒：70% 开出免费 mint，30% 开出 6 折 WL，不会空。\n\n• 精锻盒：8% 免费 mint，20% 6 折，34% 8 折，38% 是空的。\n\n• 铁盒：2% 6 折，18% 8 折，80% 是空的。\n\n这个感觉和 UNSEEN 相像之处还是有的。",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2131216297266720863"
     }
    ]
   },
@@ -1491,12 +1504,12 @@
    "official_handle": "@jumperapp",
    "ticker": "$JUMP",
    "ca": null,
-   "score": 9,
-   "mentions": 3,
-   "authors": 3,
+   "score": 12,
+   "mentions": 4,
+   "authors": 4,
    "first_seen_iso": "2026-12-08T22:37:03+08:00",
-   "last_seen_iso": "2026-12-11T06:37:24+08:00",
-   "summary": "Jumper 这次真要 TGE 了，本周将推出空投检查器（yujuhao 称），与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。Jumper 第 3 次提及：rektdiomedes 称 $JUMP 空投检查器将于明日（2026-12-12）上线，具体钟点与入口未公布；与 12-08 首提的本周开放领取资格查询、12-09 第 2 次的本周推出检查器互相印证并落到具体日期。检查入口与代币 CA 仍以 @jumperapp 官方为准，首提所记 Solana CA 未经官网核实，领取前谨防仿冒检查页。",
+   "last_seen_iso": "2026-12-11T11:44:13+08:00",
+   "summary": "Jumper 这次真要 TGE 了，本周将推出空投检查器（yujuhao 称），与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。Jumper 第 4 次提及：Cheeezzyyyy 转推的宏观盘点称 JUMP 空投检查器明日（2026-12-12）上线，与今晨第 3 次（rektdiomedes）所指日期一致；具体钟点与入口仍未公布，以 @jumperapp 官方为准，谨防仿冒检查页。",
    "handles": [
     {
      "name": "ETH116688",
@@ -1509,6 +1522,10 @@
     {
      "name": "rektdiomedes",
      "id": "@rektdiomedes"
+    },
+    {
+     "name": "Cheeezzyyyy",
+     "id": "@0xCheeezzyyyy"
     }
    ],
    "tags": [
@@ -1542,6 +1559,15 @@
      "text_zh": "Jumper 第 3 次提及：rektdiomedes 称 $JUMP 空投检查器将于明日（2026-12-12）上线，具体钟点与入口未公布；与 12-08 首提的本周开放领取资格查询、12-09 第 2 次的本周推出检查器互相印证并落到具体日期。检查入口与代币 CA 仍以 @jumperapp 官方为准，首提所记 Solana CA 未经官网核实，领取前谨防仿冒检查页。",
      "text_en": "Crypto + Macro Stuff I'm Looking At Today\n\n...\n\n- Fed raised 25 bps yesterday\n\n- Core CPI comes in at 2.9% today, and Headline at 3.7%, their highest levels since May of this year\n\n- Assets getting crushed in wake of above\n\n- $QQQ at $632.60\n\n- $JUMP airdrop checker goes live tomorrow (excited for this)\n\n- And continued focus on upcoming $VAR airdrop as well \n\n- Chinese AI startup DeepSeek seeking to list in Shanghai at $250B apparently (h/t zerohedge)\n\n- BOJ apparently going to raise rates from 1.25% to 1.50%\n\n- House Democrats introduce legislation to raise minimum wage from $7.25 to $25.00 per hour (this is actually a fascinating subject if you really dive into it)\n\n- House also just passed a bill to ban Chinese cars from the US until at least 2042\n\n- Perpltrade announces they are shutting down, less than a year after raising 8 figures\n\n- Several former UFC fighters have been indicted for fight-rigging\n\n- US House passes ban on gov officials buying stocks\n\n- CITI forecasts the Fed to pivot later this year, predicting 75 bps of cuts\n\n- Seeing lot of debate about how hawkish vs not-hawkish Warsh's comments were yesterday\n\n- In that same vein, am seeing absolute carnage among RE Bros on the TL, and seeing even the most pro-hike \"real estate is too expensive\" types from the last two years now saying the Fed is making a mistake continuing to hike (I agree obviously, but I do think its going to give us some very interesting opportunities to make money by capilazing on that mistake)\n\n- ExtendedApp announces $7.5M buyback program\n\n- DefiLlama launches 'quantum readiness tracker' (link below)\n\n- My bros at protocol_fx/FX100/AladdinDAO just released the new mobile UI for the FX100 testnet! \n\n- Apparently the death of Ondo Finance's Nathan Allman has created a big mess re: control of the estate/Ondo/etc (link below)\n\n- Also Ondo has introduced Ondo Prime, a platform for enabling users to mint and redeem tokenized stocks and ETF's and etc\n\n- Saw several tweets today full of data on how just poorly most sports betters do, and just how massive the industry is getting... is wild...\n\n- @Mezzanine_fi launches their second market - the OnRe Optimizer\n\n- Venture investments into robotics + physical AI hit $50B in the first 9 months of 2026 (h/t Kobeissi)\n\n- Obscene reports coming out regarding the extent of Medicaid in-home care fraud in NYC and similar places - apparently 11% of all jobs in NYC are now in-home care, many of which are six figures in pay and don't even get taxed, in yet another example of America's public trust and social cohesion evaporating (I do maintain hope/optimism in certain ways though)\n\n- Ethena announced a big new partnership with Tether, including Tether buying up to 3% of the $ENA token supply\n\n- Mantle rolls out their quantum-resistance plans (as have a number of other prominent chains)\n\n- $VVV says token emissions will halve in 2027\n\n- Finally, it looks like lawmakers are seriously considering trying to restrict AI access, shut down open-source stuff, etc - and seeing interesting predictions that this may really allow crypto to shine via decentralized, permissionless crypto-AI synthesis\n\nConclusion\n\nWild times lads!\n\nEasy to get disheartened, but you just gotta remember that every development that looks bad on the surface holds some other layer that can be a blessing...\n\nAs things get crazier and crazier the volatility and fluidity will allow for massive opportunities to capitalize and make money...\n\nBut yeah...\n\nHonored to sail these choppy brypto seas with you as always 💪🫡",
      "url": "https://x.com/rektdiomedes/status/2131156347970273414"
+    },
+    {
+     "id": "tg-978001708",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@0xCheeezzyyyy",
+     "time": "2026-12-11T11:44:13+08:00",
+     "text_zh": "Jumper 第 4 次提及：Cheeezzyyyy 转推的宏观盘点称 JUMP 空投检查器明日（2026-12-12）上线，与今晨第 3 次（rektdiomedes）所指日期一致；具体钟点与入口仍未公布，以 @jumperapp 官方为准，谨防仿冒检查页。",
+     "text_en": "Crypto + Macro Stuff I'm Looking At Today\n\n...\n\n- Fed raised 25 bps yesterday\n\n- Core CPI comes in at 2.9% today, and Headline at 3.7%, their highest levels since May of this year\n\n- Assets getting crushed in wake of above\n\n- $QQQ at $632.60\n\n- $JUMP airdrop checker goes live tomorrow (excited for this)\n\n- And continued focus on upcoming $VAR airdrop as well \n\n- Chinese AI startup DeepSeek seeking to list in Shanghai at $250B apparently (h/t zerohedge)\n\n- BOJ apparently going to raise rates from 1.25% to 1.50%\n\n- House Democrats introduce legislation to raise minimum wage from $7.25 to $25.00 per hour (this is actually a fascinating subject if you really dive into it)\n\n- House also just passed a bill to ban Chinese cars from the US until at least 2042\n\n- Perpltrade announces they are shutting down, less than a year after raising 8 figures\n\n- Several former UFC fighters have been indicted for fight-rigging\n\n- US House passes ban on gov officials buying stocks\n\n- CITI forecasts the Fed to pivot later this year, predicting 75 bps of cuts\n\n- Seeing lot of debate about how hawkish vs not-hawkish Warsh's comments were yesterday\n\n- In that same vein, am seeing absolute carnage among RE Bros on the TL, and seeing even the most pro-hike \"real estate is too expensive\" types from the last two years now saying the Fed is making a mistake continuing to hike (I agree obviously, but I do think its going to give us some very interesting opportunities to make money by capilazing on that mistake)\n\n- ExtendedApp announces $7.5M buyback program\n\n- DefiLlama launches 'quantum readiness tracker' (link below)\n\n- My bros at protocol_fx/FX100/AladdinDAO just released the new mobile UI for the FX100 testnet! \n\n- Apparently the death of Ondo Finance's Nathan Allman has created a big mess re: control of the estate/Ondo/etc (link below)\n\n- Also Ondo has introduced Ondo Prime, a platform for enabling users to mint and redeem tokenized stocks and ETF's and etc\n\n- Saw several tweets today full of data on how just poorly most sports betters do, and just how massive the industry is getting... is wild...\n\n- @Mezzanine_fi launches their second market - the OnRe Optimizer\n\n- Venture investments into robotics + physical AI hit $50B in the first 9 months of 2026 (h/t Kobeissi)\n\n- Obscene reports coming out regarding the extent of Medicaid in-home care fraud in NYC and similar places - apparently 11% of all jobs in NYC are now in-home care, many of which are six figures in pay and don't even get taxed, in yet another example of America's public trust and social cohesion evaporating (I do maintain hope/optimism in certain ways though)\n\n- Ethena announced a big new partnership with Tether, including Tether buying up to 3% of the $ENA token supply\n\n- Mantle rolls out their quantum-resistance plans (as have a number of other prominent chains)\n\n- $VVV says token emissions will halve in 2027\n\n- Finally, it looks like lawmakers are seriously considering trying to restrict AI access, shut down open-source stuff, etc - and seeing interesting predictions that this may really allow crypto to shine via decentralized, permissionless crypto-AI synthesis\n\nConclusion\n\nWild times lads!\n\nEasy to get disheartened, but you just gotta remember that every development that looks bad on the surface holds some other layer that can be a blessing...\n\nAs things get crazier and crazier the volatility and fluidity will allow for massive opportunities to capitalize and make money...\n\nBut yeah...\n\nHonored to sail these choppy brypto seas with you as always 💪🫡",
+     "url": "https://x.com/0xCheeezzyyyy/status/2131233553111511134"
     }
    ]
   },
@@ -1923,7 +1949,7 @@
    "official_handle": "@badbunnz_",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-08T10:24:07+08:00",
@@ -2140,21 +2166,25 @@
    "slug": "pons",
    "name": "Pons",
    "is_new": false,
-   "high_risk": false,
+   "high_risk": true,
    "url": "https://x.com/ponsdotfamily",
    "official_handle": "@ponsdotfamily",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
-   "authors": 1,
+   "score": 3,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-08T07:06:47+08:00",
-   "last_seen_iso": "2026-12-08T07:06:47+08:00",
-   "summary": "Pons 官方宣布 v3 发射机制：取消 bonding curve 与毕业流程，代币直接在 Uniswap v4 池上线且流动性锁定，不再等待毕业。Eli5DeFi（@Eli5defi）12/08 07:06 转推官方（第 1 次提及，雷达首次收录）。发射台入口 ponsfamily.com/launchpad。无 ticker、无 CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-11T11:48:02+08:00",
+   "summary": "Pons 官方宣布 v3 发射机制：取消 bonding curve 与毕业流程，代币直接在 Uniswap v4 池上线且流动性锁定，不再等待毕业。Eli5DeFi（@Eli5defi）12/08 07:06 转推官方（第 1 次提及，雷达首次收录）。发射台入口 ponsfamily.com/launchpad。无 ticker、无 CA。累计 1 次提及、1 人提及。风险警示：Haotian 指 Pons 上线 Robinhood 后出现老鼠仓事件，称其非但未提振链上情绪，反成压垎不少持仓者心理防线的导火索；原帖未给出老鼠仓的具体证据、地址或官方回应，参与 Pons 相关发射前须核对官方渠道与链上分配。",
    "handles": [
     {
      "name": "Eli5defi",
      "id": ""
+    },
+    {
+     "name": "Haotian",
+     "id": "@tmel0211"
     }
    ],
    "tags": [
@@ -2169,6 +2199,15 @@
      "text_zh": "Pons 官方宣布 v3 发射机制：取消 bonding curve 与毕业流程，代币直接在 Uniswap v4 池上线且流动性锁定，不再等待毕业。",
      "text_en": "Pons 第 1 次提及（Eli5DeFi @Eli5defi 转推官方 @ponsdotfamily）：官方宣布 v3 发射机制，取消 bonding curve 与毕业流程，代币直接在 Uniswap v4 池上线且流动性锁定，不再等待毕业。原帖 https://x.com/ponsdotfamily/status/2130068899828023663，发射台入口 ponsfamily.com/launchpad。无 ticker、无 CA。",
      "url": "https://x.com/Eli5defi/status/2130076574154453377"
+    },
+    {
+     "id": "tg-978001710",
+     "who_name": "Haotian",
+     "who_id": "@tmel0211",
+     "time": "2026-12-11T11:48:02+08:00",
+     "text_zh": "可叹，Pons上线Robinhood非但没成为拯救链上情绪的的救命稻草，反倒因为丑陋的老鼠仓事件成了压垮不少链上Holder心理防线的导火索。哎😑",
+     "text_en": "",
+     "url": "https://x.com/tmel0211/status/2131234522780074145"
     }
    ]
   },
@@ -2852,7 +2891,7 @@
    "official_handle": "@OrdVibeHQ",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-12-07T11:41:36+08:00",
@@ -6338,12 +6377,12 @@
    "official_handle": "@overload_xyz",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 2,
-   "authors": 2,
+   "score": 3,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-12-04T18:28:02+08:00",
-   "last_seen_iso": "2026-12-04T20:03:45+08:00",
-   "summary": "Overload 是新项目：Robinhood 链上的游戏项目，季前赛预热开启；注册并链接钱包、绑定 X 获取邀请链接、邀请好友拿好友产出 5% 分成，入口 overload.build。每日空投（@yujuhao）12/04 18:28 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @overload_xyz（原帖点名），卡片链接直链官方号。无 ticker / CA。BMWmeta（@Eth_qing）12/04 20:03 第 2 次提及（新提及者）：发邀请帖——在 Overload 开始前通过其邀请链接加入，入口 overload.build/@Eth_qing，属参与证明。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-11T10:55:01+08:00",
+   "summary": "Overload 是新项目：Robinhood 链上的游戏项目，季前赛预热开启；注册并链接钱包、绑定 X 获取邀请链接、邀请好友拿好友产出 5% 分成，入口 overload.build。每日空投（@yujuhao）12/04 18:28 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @overload_xyz（原帖点名），卡片链接直链官方号。无 ticker / CA。BMWmeta（@Eth_qing）12/04 20:03 第 2 次提及（新提及者）：发邀请帖——在 Overload 开始前通过其邀请链接加入，入口 overload.build/@Eth_qing，属参与证明。累计 2 次提及、2 人提及。Overload Genesis 白单查询已开放，内测玩家可用当时玩内测的钱包连接 overload.build/checker 查看白单档位。",
    "handles": [
     {
      "name": "yujuhao",
@@ -6352,6 +6391,10 @@
     {
      "name": "Eth_qing",
      "id": ""
+    },
+    {
+     "name": "Kithe",
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -6376,6 +6419,15 @@
      "text_zh": "在 Overload 开始前和我一起加入： https://overload.build/@Eth_qing",
      "text_en": "在 Overload 开始前和我一起加入： https://overload.build/@Eth_qing",
      "url": "https://x.com/Eth_qing/status/2128822558334267490"
+    },
+    {
+     "id": "tg-978001696",
+     "who_name": "Kithe",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-11T10:55:01+08:00",
+     "text_zh": "之前申请过 Overload 的可以去看看，Genesis 白单现在能查了。\n\n@overload_xyz 这轮查的是内测玩家，用当时玩内测的钱包连进去就能看白单档位。\n\n我查了下，不知道为啥没资格😂\n\nhttps://overload.build/checker",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2131221181063651474"
     }
    ]
   },
@@ -6981,7 +7033,7 @@
    "official_handle": "@1024hash",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 3,
    "mentions": 8,
    "authors": 6,
    "first_seen_iso": "2026-12-04T05:06:22+08:00",
@@ -7815,7 +7867,7 @@
    "official_handle": "@hushkinrh",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 9,
    "authors": 6,
    "first_seen_iso": "2026-12-03T00:13:46+08:00",
@@ -28002,16 +28054,20 @@
    "official_handle": "@extendedapp",
    "ticker": "$XTEN",
    "ca": null,
-   "score": 0,
-   "mentions": 5,
-   "authors": 1,
+   "score": 3,
+   "mentions": 6,
+   "authors": 2,
    "first_seen_iso": "2026-11-12T21:30:03+08:00",
-   "last_seen_iso": "2026-12-04T01:36:33+08:00",
-   "summary": "Extended 是新项目：空投签署条款，入口 extended.exchange。每日空投/New Airdrop🪂（@yujuhao）11/12 21:30 在空投汇总帖「这些项目，空投别忘了注册领取」里发帖挖出（第 1 次提及，雷达首次收录）：@extendedapp 空投签署条款，入口 extended.exchange。官方账号 @extendedapp（原帖给出），入口 https://extended.exchange。ticker $XTEN（第 2 次提及原帖给出，首提已回填），无 CA。rektdiomedes（@rektdiomedes）11/12 21:56 第 2 次提及：在宏观清单帖里单列——Extended $XTEN allocation checker 已上线，可查空投分配。每日空投（@yujuhao）11/21 12:14 第 3 次提及：$XTEN TGE 定于 11 月 30 日上线，App 内签分发条款领币，12 月 31 日 23:59 UTC 截止、逾期份额归生态基金，TGE 前签走首批、之后滚动发放，领币不用质押、质押功能 TGE 同步开放，并提醒只在官方 App 操作、谨防钓鱼。每日空投（@yujuhao）11/26 22:02 第 4 次提及：$XTEN TGE 时间线——11 月 29 日分配开启、质押上线，11 月 30 日 UTC15:00 XTEN/USDC 现货开市，首批名额须 11 月 29 日 08:30 前签协议，签署截止 12 月 31 日。The DeFi Investor（@TheDeFinvestor）12/04 01:36 第 5 次提及（新提及者）：Extended 代币 XTEN 已上线、空投已分发，TGE 落地。累计 5 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-11T11:44:13+08:00",
+   "summary": "Extended 是新项目：空投签署条款，入口 extended.exchange。每日空投/New Airdrop🪂（@yujuhao）11/12 21:30 在空投汇总帖「这些项目，空投别忘了注册领取」里发帖挖出（第 1 次提及，雷达首次收录）：@extendedapp 空投签署条款，入口 extended.exchange。官方账号 @extendedapp（原帖给出），入口 https://extended.exchange。ticker $XTEN（第 2 次提及原帖给出，首提已回填），无 CA。rektdiomedes（@rektdiomedes）11/12 21:56 第 2 次提及：在宏观清单帖里单列——Extended $XTEN allocation checker 已上线，可查空投分配。每日空投（@yujuhao）11/21 12:14 第 3 次提及：$XTEN TGE 定于 11 月 30 日上线，App 内签分发条款领币，12 月 31 日 23:59 UTC 截止、逾期份额归生态基金，TGE 前签走首批、之后滚动发放，领币不用质押、质押功能 TGE 同步开放，并提醒只在官方 App 操作、谨防钓鱼。每日空投（@yujuhao）11/26 22:02 第 4 次提及：$XTEN TGE 时间线——11 月 29 日分配开启、质押上线，11 月 30 日 UTC15:00 XTEN/USDC 现货开市，首批名额须 11 月 29 日 08:30 前签协议，签署截止 12 月 31 日。The DeFi Investor（@TheDeFinvestor）12/04 01:36 第 5 次提及（新提及者）：Extended 代币 XTEN 已上线、空投已分发，TGE 落地。累计 5 次提及、2 人提及。Extended 第 6 次提及：ExtendedApp 宣布 750 万美元回购计划；原帖未给回购执行节奏、资金来源与 XTEN 处置方式（销毁或回库），细则以官方公告为准。",
    "handles": [
     {
      "name": "yujuhao",
      "id": "@zsygtbbbbot"
+    },
+    {
+     "name": "Cheeezzyyyy",
+     "id": "@0xCheeezzyyyy"
     }
    ],
    "tags": [
@@ -28063,6 +28119,15 @@
      "text_zh": "Extended 代币 XTEN 已上线，空投已分发。",
      "text_en": "The latest developments in DeFi 👇\n\n@aave launched one-click looping\n\n@Lighter_xyz rolled out a mobile app for using Lighter in the United States\n\n@DeriveXYZ introduced options earn vaults\n\n@LayerZero_Core released ATLAS, a high performance trading and settlement engine built on its L1 blockchain Zero\n\n@Stacks‘s Bitcoin staking bond 4 filled out with 1045 BTC\n\n@Zcash announced it will undergo a post-quantum upgrade within weeks\n\n@monad launched private transactions on the testnet\n\n@SkyEcosystem announced that a Galaxy-led investor group bought $103M of SKY\n\n@bebop_dex launched Bebop Options, a new options trading product\n\n@variational_io released its airdrop registration page\n\n@solana announced it will become quantum-resistant by March 31 2027\n\n@extendedapp launched its token XTEN and distributed its airdrop\n\n@DefiLlama launched new prediction markets in partnership with Trueo\n\nI hope you found this recap helpful🫡",
      "url": "https://x.com/TheDeFinvestor/status/2128543923584880713"
+    },
+    {
+     "id": "tg-978001708",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@0xCheeezzyyyy",
+     "time": "2026-12-11T11:44:13+08:00",
+     "text_zh": "Extended 第 6 次提及：ExtendedApp 宣布 750 万美元回购计划；原帖未给回购执行节奏、资金来源与 XTEN 处置方式（销毁或回库），细则以官方公告为准。",
+     "text_en": "Crypto + Macro Stuff I'm Looking At Today\n\n...\n\n- Fed raised 25 bps yesterday\n\n- Core CPI comes in at 2.9% today, and Headline at 3.7%, their highest levels since May of this year\n\n- Assets getting crushed in wake of above\n\n- $QQQ at $632.60\n\n- $JUMP airdrop checker goes live tomorrow (excited for this)\n\n- And continued focus on upcoming $VAR airdrop as well \n\n- Chinese AI startup DeepSeek seeking to list in Shanghai at $250B apparently (h/t zerohedge)\n\n- BOJ apparently going to raise rates from 1.25% to 1.50%\n\n- House Democrats introduce legislation to raise minimum wage from $7.25 to $25.00 per hour (this is actually a fascinating subject if you really dive into it)\n\n- House also just passed a bill to ban Chinese cars from the US until at least 2042\n\n- Perpltrade announces they are shutting down, less than a year after raising 8 figures\n\n- Several former UFC fighters have been indicted for fight-rigging\n\n- US House passes ban on gov officials buying stocks\n\n- CITI forecasts the Fed to pivot later this year, predicting 75 bps of cuts\n\n- Seeing lot of debate about how hawkish vs not-hawkish Warsh's comments were yesterday\n\n- In that same vein, am seeing absolute carnage among RE Bros on the TL, and seeing even the most pro-hike \"real estate is too expensive\" types from the last two years now saying the Fed is making a mistake continuing to hike (I agree obviously, but I do think its going to give us some very interesting opportunities to make money by capilazing on that mistake)\n\n- ExtendedApp announces $7.5M buyback program\n\n- DefiLlama launches 'quantum readiness tracker' (link below)\n\n- My bros at protocol_fx/FX100/AladdinDAO just released the new mobile UI for the FX100 testnet! \n\n- Apparently the death of Ondo Finance's Nathan Allman has created a big mess re: control of the estate/Ondo/etc (link below)\n\n- Also Ondo has introduced Ondo Prime, a platform for enabling users to mint and redeem tokenized stocks and ETF's and etc\n\n- Saw several tweets today full of data on how just poorly most sports betters do, and just how massive the industry is getting... is wild...\n\n- @Mezzanine_fi launches their second market - the OnRe Optimizer\n\n- Venture investments into robotics + physical AI hit $50B in the first 9 months of 2026 (h/t Kobeissi)\n\n- Obscene reports coming out regarding the extent of Medicaid in-home care fraud in NYC and similar places - apparently 11% of all jobs in NYC are now in-home care, many of which are six figures in pay and don't even get taxed, in yet another example of America's public trust and social cohesion evaporating (I do maintain hope/optimism in certain ways though)\n\n- Ethena announced a big new partnership with Tether, including Tether buying up to 3% of the $ENA token supply\n\n- Mantle rolls out their quantum-resistance plans (as have a number of other prominent chains)\n\n- $VVV says token emissions will halve in 2027\n\n- Finally, it looks like lawmakers are seriously considering trying to restrict AI access, shut down open-source stuff, etc - and seeing interesting predictions that this may really allow crypto to shine via decentralized, permissionless crypto-AI synthesis\n\nConclusion\n\nWild times lads!\n\nEasy to get disheartened, but you just gotta remember that every development that looks bad on the surface holds some other layer that can be a blessing...\n\nAs things get crazier and crazier the volatility and fluidity will allow for massive opportunities to capitalize and make money...\n\nBut yeah...\n\nHonored to sail these choppy brypto seas with you as always 💪🫡",
+     "url": "https://x.com/0xCheeezzyyyy/status/2131233553111511134"
     }
    ]
   },
@@ -29528,12 +29593,12 @@
    "official_handle": "@Infinit_Labs",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 4,
+   "score": 7,
+   "mentions": 5,
    "authors": 4,
    "first_seen_iso": "2026-11-11T13:26:33+08:00",
-   "last_seen_iso": "2026-12-09T18:10:23+08:00",
-   "summary": "APEX 是 Infinit Labs 的策略金库：做多标普 500、纳指与 SPCX，做空 NVDA、HYPE、ZEC、原油与白银，多空两边各约 100 万美元维持美元中性，靠跨资产相对强弱赚钱。Cheeezzyyyy（@0xCheeezzyyyy）11/11 13:26 转推挖出（第 1 次提及）：APEX Phase 2 存款已超 400 万美元，存款于 11 月 11 日 12:00 UTC 截止。原帖点名官方号 @Infinit_Labs，卡片链接直链官方号。无 ticker / CA。0xTindorr 12/07 18:58 第 2 次提及：APEX 2 策略金库当前年化约 6.02%（博主自述读数），多空两边各约 100 万美元维持美元中性账本，团队会盯财报与宏观数据调仓。Cheeezzyyyy（@0xCheeezzyyyy）12/08 16:26 第 3 次提及（转推 Tindorr 原帖）：APEX 2 金库年化约 6.02%，多空各约 100 万美元维持美元中性账本。Eli5DeFi（@Eli5defi）12/09 18:10 第 4 次提及（转推）：APEX MS2 业绩看板——2026-11-11 至 12-07 收益 1.94%（同期标普 500 -5.21%、纳指 100 -6.77%、BTC -35.13%），在 233 万美元存款上做出总盈亏 4.53 万美元、年化 28.35%、最大回撤 1.70%、夏普 2.77，美元中性多空机制。累计 4 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-11T10:04:06+08:00",
+   "summary": "APEX 是 Infinit Labs 的策略金库：做多标普 500、纳指与 SPCX，做空 NVDA、HYPE、ZEC、原油与白银，多空两边各约 100 万美元维持美元中性，靠跨资产相对强弱赚钱。Cheeezzyyyy（@0xCheeezzyyyy）11/11 13:26 转推挖出（第 1 次提及）：APEX Phase 2 存款已超 400 万美元，存款于 11 月 11 日 12:00 UTC 截止。原帖点名官方号 @Infinit_Labs，卡片链接直链官方号。无 ticker / CA。0xTindorr 12/07 18:58 第 2 次提及：APEX 2 策略金库当前年化约 6.02%（博主自述读数），多空两边各约 100 万美元维持美元中性账本，团队会盯财报与宏观数据调仓。Cheeezzyyyy（@0xCheeezzyyyy）12/08 16:26 第 3 次提及（转推 Tindorr 原帖）：APEX 2 金库年化约 6.02%，多空各约 100 万美元维持美元中性账本。Eli5DeFi（@Eli5defi）12/09 18:10 第 4 次提及（转推）：APEX MS2 业绩看板——2026-11-11 至 12-07 收益 1.94%（同期标普 500 -5.21%、纳指 100 -6.77%、BTC -35.13%），在 233 万美元存款上做出总盈亏 4.53 万美元、年化 28.35%、最大回撤 1.70%、夏普 2.77，美元中性多空机制。累计 4 次提及、3 人提及。APEX 第 5 次提及：Infinit Labs 公开 APEX vault 2 在 12 月 4 日大跌后的表现，3 个月金库累计 +0.78%（约 9.5% APR）、1 个月金库 +1.2%（约 15.7% APR）；策略在 Hyperliquid 上跨加密、股票与大宗商品永续合约保持美元中性多空，用空头对冲多头以限制崩盘回撤，官方号 @Infinit_Labs。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -29546,6 +29611,10 @@
     {
      "name": "Eli5defi",
      "id": ""
+    },
+    {
+     "name": "Cheeezzyyyy",
+     "id": "@0xCheeezzyyyy"
     }
    ],
    "tags": [
@@ -29589,6 +29658,15 @@
      "text_zh": "APEX 第 4 次提及：Infinit Labs 的 APEX MS2 在 2026-11-11 至 2026-12-07 期间上涨 1.94%，同期标普 500 跌 5.21%、纳指 100 跌 6.77%、BTC 跌 35.13%；在 233 万美元存款上总盈亏 4.53 万美元，年化 28.35%，最大回撤 1.70%，夏普比率 2.77。策略在 Hyperliquid 上系统化做美元中性多空，跨加密、股票与大宗商品做多相对强势资产、做空相对弱势资产，官方号 @Infinit_Labs。",
      "text_en": "In a bull market, everyone looks like a genius. The real test is how strategies perform when the market turns against them.\n\nA good example is APEX by @Infinit_Labs.\n\nAccording to its latest performance dashboard, here's how APEX MS2 performed against the market (Nov 11–Dec 7):\n\n• APEX: +1.94%\n• S&P 500: −5.21%\n• MTUM: −5.34%\n• Nasdaq 100: −6.77%\n• BTC: −35.13%\n\nAPEX generated $45.3K in total P&L on $2.33M in deposits, delivering a 28.35% annualized return, a 1.70% max drawdown, and a Sharpe ratio of 2.77.  Approximately $38.3K of this was unrealized P&L.\n\nSo how is it doing this?\n\nAPEX runs a systematic USD-neutral long/short strategy on @HyperliquidX It goes long relative winners and shorts relative laggards across crypto, equities and commodities.\n\nRather than betting on the market's next move, it seeks to capture the gap between what's strong and what's weak.\n\nAgainst the momentum ETF (MTUM), APEX outperformed by 7.28 percentage points while limiting its max drawdown to 1.70% versus MTUM's 13.11%.\n\nIt's still early, but this is exactly the kind of market where a dollar-neutral strategy gets put to the test.\n\nAnyone can chase returns. Protecting capital when the market's bleeding is the real skill, and so far APEX is doing it way better than me. :)",
      "url": "https://x.com/Eli5defi/status/2130605960796467331"
+    },
+    {
+     "id": "tg-978001680",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@0xCheeezzyyyy",
+     "time": "2026-12-11T10:04:06+08:00",
+     "text_zh": "APEX 第 5 次提及：Infinit Labs 公开 APEX vault 2 在 12 月 4 日大跌后的表现，3 个月金库累计 +0.78%（约 9.5% APR）、1 个月金库 +1.2%（约 15.7% APR）；策略在 Hyperliquid 上跨加密、股票与大宗商品永续合约保持美元中性多空，用空头对冲多头以限制崩盘回撤，官方号 @Infinit_Labs。",
+     "text_en": "most vaults go quiet when their numbers turn red. @Infinit_Labs posted the drawdown anyway.\n\nrespect for that. depositors can only judge a strategy fairly if they see the bad days too.\n\nand dec 4 was one of the worst days crypto derivatives have ever had:\n\n+ $3.6b+ liquidated in 24h, the 5th largest day on record (coinglass)\n\n+ ~$3.1b of that came from longs\n\n+ btc dropped ~13% in a day\n\napex vault 2 is still green after that:\n\n+ 3-month vault: +0.78% to date (~9.5% apr)\n\n+ 1-month vault: +1.2% to date (~15.7% apr)\n\nthe reason is how the book is built. apex keeps it dollar-neutral, with longs and shorts across crypto, equities and commodity perps on hyperliquid.\n\nwhen everything dumps, the shorts cushion the longs. a long-only book takes the full hit.\n\n➜ dollar-neutral is not risk-free. the total vault still dipped\n\n➜ what it does is limit how deep a crash can cut, so returns come from the manager's edge rather than from guessing which way the market goes",
+     "url": "https://x.com/0xCheeezzyyyy/status/2131208358107725825"
     }
    ]
   },
@@ -38231,6 +38309,56 @@
    ]
   },
   {
+   "slug": "fx100perp",
+   "name": "FX100Perp",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=FX100Perp",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 2,
+   "authors": 2,
+   "first_seen_iso": "2026-12-11T11:44:13+08:00",
+   "last_seen_iso": "2026-12-11T11:44:13+08:00",
+   "summary": "FX100Perp 第 2 次提及：protocol_fx/FX100/AladdinDAO 发布 FX100 测试网新版移动端界面，测试网仍在运行；原帖未给入口链接、任务与 XP 规则，参与前经官方渠道核对测试网入口。累计 2 次提及、2 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@zsygtbbbbot"
+    },
+    {
+     "name": "Cheeezzyyyy",
+     "id": "@0xCheeezzyyyy"
+    }
+   ],
+   "tags": [
+    "testnet",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-977991495",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@zsygtbbbbot",
+     "time": "",
+     "text_zh": "FX100Perp 是预计 11 月主网上线的永续交易产品，每周有测试网挑战可赚 XP，排行榜高名次或有专属机会。",
+     "text_en": "I'm tired of watching noise get more attention than useful projects.\n\nLong stretches where nothing seems to happen, then another hack, another move that feels manipulated. Meanwhile, projects building something useful struggle to get noticed. If you follow this market closely, it wears you down.\n\nSo what do we do with that?\n\nIf we've still got liquidity, the market keeps giving us opportunities in projects we've already researched and put on our watchlists. That's one reason to keep doing the homework, even when following the market gets tiring.\n\nAnd while we're waiting for those entries, there's also the question of making more of the positions we already hold.\n\nethereum:0x365accfca291e7d3914637abf1f7635db165bb09 is one example for me. I've been following @protocol_fx's weekly veFXN revenue, and seeing it grow week after week has been pretty encouraging. The locker was showing 35.13% APR on my recent check.\n\nThen there's aFXN on Concentrator, another AladdinDAO protocol. It auto-compounds rewards from Convex Finance's cvxFXN, and the displayed APY was a very nice 45.04% 🔄\n\nI've also been spending some of that waiting time on @FX100Perp's weekly testnet challenges. There's a product to get familiar with and XP to earn along the way.\n\nThe team has mentioned that a high place on the XP leaderboard could open up opportunities that won't be available to everyone. With FX100 expected to launch this November, I'd like to be ready to make the most of it when mainnet arrives.\n\nClosing a 100x $BTC short at a loss this week got me thinking about the habits I want to carry over from testnet.\n\nThose first 15 minutes of liquidation protection give me time to work with 🛡️\n\nI still want a setup, position size and exit plan I've thought through. That means looking for an entry I actually want, using limit orders where they fit, instead of opening something because of FOMO.\n\nThat also means giving TP and SL more thought. They're easy to leave for later when you're focused on getting the entry right. I'd rather decide those exits before greed starts moving the target or confidence makes me dismiss the downside.\n\nI want to make better use of what I already hold and be better prepared for what comes next. That's what I'm trying to get out of this stretch.",
+     "url": ""
+    },
+    {
+     "id": "tg-978001708",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@0xCheeezzyyyy",
+     "time": "2026-12-11T11:44:13+08:00",
+     "text_zh": "FX100Perp 第 2 次提及：protocol_fx/FX100/AladdinDAO 发布 FX100 测试网新版移动端界面，测试网仍在运行；原帖未给入口链接、任务与 XP 规则，参与前经官方渠道核对测试网入口。",
+     "text_en": "Crypto + Macro Stuff I'm Looking At Today\n\n...\n\n- Fed raised 25 bps yesterday\n\n- Core CPI comes in at 2.9% today, and Headline at 3.7%, their highest levels since May of this year\n\n- Assets getting crushed in wake of above\n\n- $QQQ at $632.60\n\n- $JUMP airdrop checker goes live tomorrow (excited for this)\n\n- And continued focus on upcoming $VAR airdrop as well \n\n- Chinese AI startup DeepSeek seeking to list in Shanghai at $250B apparently (h/t zerohedge)\n\n- BOJ apparently going to raise rates from 1.25% to 1.50%\n\n- House Democrats introduce legislation to raise minimum wage from $7.25 to $25.00 per hour (this is actually a fascinating subject if you really dive into it)\n\n- House also just passed a bill to ban Chinese cars from the US until at least 2042\n\n- Perpltrade announces they are shutting down, less than a year after raising 8 figures\n\n- Several former UFC fighters have been indicted for fight-rigging\n\n- US House passes ban on gov officials buying stocks\n\n- CITI forecasts the Fed to pivot later this year, predicting 75 bps of cuts\n\n- Seeing lot of debate about how hawkish vs not-hawkish Warsh's comments were yesterday\n\n- In that same vein, am seeing absolute carnage among RE Bros on the TL, and seeing even the most pro-hike \"real estate is too expensive\" types from the last two years now saying the Fed is making a mistake continuing to hike (I agree obviously, but I do think its going to give us some very interesting opportunities to make money by capilazing on that mistake)\n\n- ExtendedApp announces $7.5M buyback program\n\n- DefiLlama launches 'quantum readiness tracker' (link below)\n\n- My bros at protocol_fx/FX100/AladdinDAO just released the new mobile UI for the FX100 testnet! \n\n- Apparently the death of Ondo Finance's Nathan Allman has created a big mess re: control of the estate/Ondo/etc (link below)\n\n- Also Ondo has introduced Ondo Prime, a platform for enabling users to mint and redeem tokenized stocks and ETF's and etc\n\n- Saw several tweets today full of data on how just poorly most sports betters do, and just how massive the industry is getting... is wild...\n\n- @Mezzanine_fi launches their second market - the OnRe Optimizer\n\n- Venture investments into robotics + physical AI hit $50B in the first 9 months of 2026 (h/t Kobeissi)\n\n- Obscene reports coming out regarding the extent of Medicaid in-home care fraud in NYC and similar places - apparently 11% of all jobs in NYC are now in-home care, many of which are six figures in pay and don't even get taxed, in yet another example of America's public trust and social cohesion evaporating (I do maintain hope/optimism in certain ways though)\n\n- Ethena announced a big new partnership with Tether, including Tether buying up to 3% of the $ENA token supply\n\n- Mantle rolls out their quantum-resistance plans (as have a number of other prominent chains)\n\n- $VVV says token emissions will halve in 2027\n\n- Finally, it looks like lawmakers are seriously considering trying to restrict AI access, shut down open-source stuff, etc - and seeing interesting predictions that this may really allow crypto to shine via decentralized, permissionless crypto-AI synthesis\n\nConclusion\n\nWild times lads!\n\nEasy to get disheartened, but you just gotta remember that every development that looks bad on the surface holds some other layer that can be a blessing...\n\nAs things get crazier and crazier the volatility and fluidity will allow for massive opportunities to capitalize and make money...\n\nBut yeah...\n\nHonored to sail these choppy brypto seas with you as always 💪🫡",
+     "url": "https://x.com/0xCheeezzyyyy/status/2131233553111511134"
+    }
+   ]
+  },
+  {
    "slug": "gobz-punks",
    "name": "Gobz Punks",
    "is_new": false,
@@ -38356,7 +38484,7 @@
    ]
   },
   {
-   "slug": "project-608",
+   "slug": "project-609",
    "name": "羊来",
    "is_new": false,
    "high_risk": false,
@@ -38455,9 +38583,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE",
+   "今日新上站项目：FX100Perp、Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE",
    "当前热度最高：Saturn Credit（指数 19，11 次提及）",
-   "雷达累计追踪 610 个项目、2096 次有效提及（快照 2026-12-11 09:50）"
+   "雷达累计追踪 611 个项目、2104 次有效提及（快照 2026-12-11 11:50）"
   ]
  }
 }
