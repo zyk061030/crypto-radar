@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T22:41:42+08:00",
+ "generated_at_iso": "2026-12-12T00:01:00+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1480,7 +1480,7 @@
    "official_handle": "@Outcomexyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-08T23:54:32+08:00",
@@ -1517,12 +1517,12 @@
    "official_handle": "@jumperapp",
    "ticker": "$JUMP",
    "ca": null,
-   "score": 13,
-   "mentions": 6,
+   "score": 16,
+   "mentions": 7,
    "authors": 5,
    "first_seen_iso": "2026-12-08T22:37:03+08:00",
-   "last_seen_iso": "2026-12-11T21:31:01+08:00",
-   "summary": "Jumper 这次真要 TGE 了，本周将推出空投检查器（yujuhao 称），与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。高风险：Jumper 第 6 次提及，空投份额选择已开启，仅 Loyalty Pass 17 级以上的 7748 名用户有份；蓝药丸为 TGE 先解锁一部分、其余 4 个月释放，红药丸为 TGE 当天全部解锁，选红者越多蓝药丸分到的越多；2026-12-18 21:00 前未选默认红药丸，现仅选份额、币在 TGE 当天再领一次。入口认准 checker.jumper.xyz，勿点仿冒号，参与前经官方号 @jumperapp 核对。",
+   "last_seen_iso": "2026-12-11T22:59:58+08:00",
+   "summary": "Jumper 这次真要 TGE 了，本周将推出空投检查器（yujuhao 称），与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。高风险：Jumper 第 7 次提及，LiuXing 称只有平台顶级用户才能在 checker.jumper.xyz 领取代币分配、自己没资格，并质疑之后是否还会用该跨链桥；其所写名额数字 77748 与第 6 次的 Loyalty Pass 17 级以上 7748 名不一致，以官方检查页为准；帖中 Solana CA 未经官网核实、ca 不填，认准 @jumperapp 官方渠道、勿点仿冒检查页。",
    "handles": [
     {
      "name": "ETH116688",
@@ -1599,6 +1599,15 @@
      "text_zh": "Jumper 终于可以领空投了\n\n这次只有 Loyalty Pass 17 级以上的 7748 个用户有份\n\n领的时候还要选药丸🤣\n\n🔵 蓝药丸：TGE 先解锁一部分，剩下的 4 个月释放\n🔴 红药丸：TGE 当天全部解锁\n\n选红药丸的人越多，蓝药丸分到的就越多\n\n12 月 18 日 21:00 前不选的，默认按红药丸算\n\n注意现在只是选份额，币要等 TGE 当天再领一次\n\n入口认准 checker.jumper.xyz，之前那个仿冒号就别点了",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2131381235390005726"
+    },
+    {
+     "id": "tg-978001860",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T22:59:58+08:00",
+     "text_zh": "Jumper 平台的顶级用户才能 领取代币分配：https://checker.jumper.xyz\n\n需要前77748名   才可以领取 solana:Aybt5BWuW6kMNt7Jk1UmSgLzpEKev5pEnh82TA5rpump ，我是没资格\n\n老师们我就想问问，以后你们还会用这个跨链桥吗？",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2131403617563443513"
     }
    ]
   },
@@ -2516,12 +2525,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 2,
-   "authors": 2,
+   "score": 3,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-12-07T20:20:55+08:00",
-   "last_seen_iso": "2026-12-07T23:49:05+08:00",
-   "summary": "iBox 首次提及：数字藏品平台 iBox 老用户回归活动，填写钱包地址可领取空投（双方各得 1 个《小羊&胜小希》），老用户绑定地址送 2 个空投；资格为 12 月 1 日至 5 日未登录过、历史消费大于 188，一个号只能绑一个地址。泼天的富贵（@Ouh_web1）12/07 20:20 发帖挖出（第 1 次提及，雷达首次收录）。原帖未点名官方 X 账号，卡片链接用原帖给出的入口 ibox.art。无 ticker / CA。LiuXing（@ETH116688）12/07 23:49 第 2 次提及（新提及者）：下载 APP 绑定邀请人地址，双方各得 1 个《小羊&胜小希》、老用户直接给 2 个；资格为 12 月 1 日至 5 日未登录过且历史消费超过 188，一个号只能绑一个地址，入口 ibox.art（正文地址为博主邀请人地址、非合约）。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-11T23:58:04+08:00",
+   "summary": "iBox 首次提及：数字藏品平台 iBox 老用户回归活动，填写钱包地址可领取空投（双方各得 1 个《小羊&胜小希》），老用户绑定地址送 2 个空投；资格为 12 月 1 日至 5 日未登录过、历史消费大于 188，一个号只能绑一个地址。泼天的富贵（@Ouh_web1）12/07 20:20 发帖挖出（第 1 次提及，雷达首次收录）。原帖未点名官方 X 账号，卡片链接用原帖给出的入口 ibox.art。无 ticker / CA。LiuXing（@ETH116688）12/07 23:49 第 2 次提及（新提及者）：下载 APP 绑定邀请人地址，双方各得 1 个《小羊&胜小希》、老用户直接给 2 个；资格为 12 月 1 日至 5 日未登录过且历史消费超过 188，一个号只能绑一个地址，入口 ibox.art（正文地址为博主邀请人地址、非合约）。累计 2 次提及、2 人提及。数字藏品平台 iBox 老用户回归空投第 3 次提及：绑定地址截止时间为 2026-12-12 00:00，空投称 24 小时内到账；资格为 12 月 1 日至 5 日未登录过且历史消费超过 188，绑定后送 2 个胜小希空投；入口 h5.ibox.art/#/profile。帖中要求填写的区块链地址为博主本人地址，非项目合约。",
    "handles": [
     {
      "name": "Ouh_web1",
@@ -2530,6 +2539,10 @@
     {
      "name": "ETH116688",
      "id": ""
+    },
+    {
+     "name": "泼天的富贵",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -2554,6 +2567,15 @@
      "text_zh": "不懂就问，iBox 老用户回归这波空投，还有人没去领？\n\n兄弟们 填个钱包地址就能拿，双方各 1 个《小羊&胜小希》\n\n老用户更划算，绑定成功直接给 2 个\n\n门槛不高：曾经是Ibox的老用户12.1 到 12.5 之间没登录过，历史消费超过 188 就行\n\n下载Ibox APP，然后绑定邀请人\n\n🔗ibox.art\n\n「我的 - 地址管理 - 新建地址」，一个号只能绑一个，地址别填错了👇👇👇\n\n地址：0xafaf05be13a74819a05d2b53a0a80e8becd1271f",
      "text_en": "",
      "url": "https://x.com/ETH116688/status/2129966430494044479"
+    },
+    {
+     "id": "tg-978001873",
+     "who_name": "泼天的富贵",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T23:58:04+08:00",
+     "text_zh": "🌟监控到CA动态\n你关注的用户: 泼天的富贵(备注:泼天的富贵)\n用户所属分组: 中文区\nCA地址: 0x356e5763cfb25276d1ef4cb15cbdc9d31c29a1db",
+     "text_en": "",
+     "url": "https://x.com/Ouh_web1/status/2131418236927545695"
     }
    ]
   },
@@ -2566,7 +2588,7 @@
    "official_handle": "@QuBnbShibas",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 9,
    "authors": 6,
    "first_seen_iso": "2026-12-07T18:36:34+08:00",
@@ -3250,7 +3272,7 @@
    "official_handle": "@RGBVOX",
    "ticker": null,
    "ca": null,
-   "score": 18,
+   "score": 15,
    "mentions": 11,
    "authors": 9,
    "first_seen_iso": "2026-12-07T07:03:32+08:00",
@@ -4247,7 +4269,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 14,
    "authors": 10,
    "first_seen_iso": "2026-12-06T13:14:49+08:00",
@@ -5758,7 +5780,7 @@
    "official_handle": "@Nylum_xyz",
    "ticker": null,
    "ca": null,
-   "score": 8,
+   "score": 0,
    "mentions": 5,
    "authors": 2,
    "first_seen_iso": "2026-12-05T06:56:16+08:00",
@@ -9989,7 +10011,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 15,
+   "score": 12,
    "mentions": 27,
    "authors": 13,
    "first_seen_iso": "2026-12-01T00:13:17+08:00",
@@ -26181,7 +26203,7 @@
    "official_handle": "@kitthecalico",
    "ticker": "$KIT",
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 17,
    "authors": 3,
    "first_seen_iso": "2026-11-13T19:27:47+08:00",
@@ -27982,7 +28004,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 13,
    "authors": 3,
    "first_seen_iso": "2026-11-12T22:34:54+08:00",
@@ -35179,7 +35201,7 @@
    "official_handle": "@MontraXYZ",
    "ticker": "$MONTRA",
    "ca": "0x063f7cc5339f92a5fd7baf3d22233044fda1f327",
-   "score": 3,
+   "score": 0,
    "mentions": 9,
    "authors": 2,
    "first_seen_iso": "2026-11-07T17:00:09+08:00",
@@ -35297,12 +35319,12 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 7,
-   "mentions": 36,
+   "score": 13,
+   "mentions": 38,
    "authors": 7,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
-   "last_seen_iso": "2026-12-11T08:44:50+08:00",
-   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。Termix 第 36 次提及：官号 @termix_ai 发布安全更新，正在准备全系统升级以加强安全，升级期间请暂停使用 TermiX 全部功能，升级完成后再向社区介绍新的 TermiX；完成时间未公布，升级期间勿使用其功能。",
+   "last_seen_iso": "2026-12-11T23:10:33+08:00",
+   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 38 次提及，补齐 12 月 6 日安全事故细节——恶意版本 1.18.1 在线约 10 小时 32 分钟、中午 12:52 被替换，下午 Quant 暂停；两条攻击路径为服务端入侵致 40 个任务钱包被未授权转出、Skills 分发渠道被污染涉及 372 个预设地址；12 月 8 日索赔通道上线，承诺经核实损失 100% 赔付，博主称索赔入口 claimstatistics.agent.family，跑过 Quant 的用户应先查任务钱包是否在受影响名单，签名看清域名、不要付 Gas、遇到要求转账一律忽略；12 月 11 日核心功能恢复、Quant 继续暂停（第 37 次已记录）。索赔入口为博主所给，参与前须经官方号 @termix_ai 核对域名。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -35686,6 +35708,24 @@
      "text_zh": "12月11日 币安 Agent ID 早报⬇️\n\n羊来昨晚20:00开了创世铸造，今天凌晨已经铸到3000份，Agent Cards的Realm War今晚22:00开售， $JAGENT 从下周起把那25%收进金库再分配😼\n\n1️⃣ 羊来创世铸造开了\n\n@YangLai_BSC 昨天20:00开放羊来创世铸造，只认币安 Agent ID。创世阶段一共10000份，每份0.002 $BNB…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2131188414775263435"
+    },
+    {
+     "id": "tg-978001863",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T23:07:01+08:00",
+     "text_zh": "TermiX 第三季嘴撸榜单出来了\n\n我这期排第 68，占比 0.39%，还在前 150 的奖励线里\n\n简单说说@termix_ai 最近的进展\n\n12 月 9 日官方开放数据 API 提供方，可以直接在 TermiX 上把数据卖给 AI Agent，Agent 按次调用，通过 BNB Chain 上的 x402 付费\n\n12 月 10…",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2131405394589217099"
+    },
+    {
+     "id": "tg-978001865",
+     "who_name": "Eden",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T23:10:33+08:00",
+     "text_zh": "聊聊 TermiX 这事。\n\n我之前在 TermiX @termix_ai 上跑过 Quant 策略，12 月 6 号那天刷推看到安全警报，第一反应就是去查任务钱包。打开转账记录——还好我的钱包不在那 40 个被未授权转出的地址里。但我还是老老实实把 Skills 卸了，装回干净的…",
+     "text_en": "",
+     "url": "https://x.com/Web3Eden01/status/2131406278073434126"
     }
    ]
   },
@@ -39062,18 +39102,18 @@
   {
    "slug": "chainworks",
    "name": "Chainworks",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Chainworks",
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 13,
+   "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-12-11T22:40:04+08:00",
-   "last_seen_iso": "2026-12-11T22:40:04+08:00",
-   "summary": "Chainworks（OpenSea x BNB 纪念 NFT）首提：4444 名 OpenSea 活跃移动端用户白名单可免费铸造限量纪念 NFT，发行于 BNB Chain、仅支持 OpenSea 移动端铸造，博主报地板价 35U，入口 opensea.io/collection/chainworks-opensea-x-bnb，参与以官方页面为准。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-11T22:55:23+08:00",
+   "summary": "Chainworks 第 3 次提及：OpenSea 官方为庆祝 BNB Chain 接入发行的限量纪念 NFT，总量 4444 个、白名单免费铸造、每钱包限 1 个，仅 OpenSea 手机 App 交易量靠前的 4444 名活跃用户有资格且须经手机 App 铸造（网页版不可打）；博主报二级地板约 0.139 BNB（约 60U），现为盲盒，开图后按手机端交易量分钛、铜、铂金或 24K 金四种材质的机械帆船雕塑。累计 3 次提及、1 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -39082,7 +39122,8 @@
    ],
    "tags": [
     "whitelist",
-    "mint"
+    "mint",
+    "mechanism"
    ],
    "tweets": [
     {
@@ -39093,24 +39134,78 @@
      "text_zh": "OpenSea 活跃的赶紧看看\n\n目前地板价 35U \n\n✅ OpenSea 纪念 NFT 活动\n\n- 白名单：4444 名活跃移动端用户，可免费铸造限量纪念 NFT\n\n- 发行链：BNB Chain\n\n链接：https://opensea.io/collection/chainworks-opensea-x-bnb/overview\n\n- 限制：仅支持 OpenSea 移动端铸造\n\n⚠️ 以官方页面为准，不构成投资建议",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2131398611909153155"
+    },
+    {
+     "id": "tg-978001857",
+     "who_name": "K ∆F I",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T22:55:05+08:00",
+     "text_zh": "Chainworks 第 2 次提及：KAFI 提醒 OpenSea 活跃用户查看 Chainworks 纪念 NFT 白名单资格并给出官方合集入口 opensea.io/collection/chainworks-opensea-x-bnb，与首提同为 4444 名活跃移动端用户免费铸造口径。",
+     "text_en": "Free Money 🔥🔥\n\nOpensea active users, don't sleep on this 👀\n\ncheck your eligibility:\n\nhttps://opensea.io/collection/chainworks-opensea-x-bnb?os_ref=elvyo",
+     "url": "https://x.com/kafisayz/status/2131402338976116993"
+    },
+    {
+     "id": "tg-978001858",
+     "who_name": "二姐",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T22:55:23+08:00",
+     "text_zh": "谁有资格？\n\nOpenSea 官方在 BNB Chain 上发的限量纪念 NFT，用来庆祝 BNB Chain 正式接入 OpenSea。\n\n白名单免费打：总量 4,444 个，Free Mint，每个钱包限 1 个，只有 OpenSea 手机 App 交易量靠前的 4,444 名活跃用户在白名单里。\n\n必须通过 OpenSea 手机 App 打开铸造，网页版不能打。\n\n二级地板价约 0.139 BNB，大概60u。\n\n现在还是盲盒状态，开图后会按你在 OpenSea 手机端的交易量给出钛、铜、铂金或 24K 金四种材质的机械帆船雕塑。",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2131402466512289832"
+    }
+   ]
+  },
+  {
+   "slug": "iz",
+   "name": "iz",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=iz",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-11T23:58:04+08:00",
+   "last_seen_iso": "2026-12-11T23:58:04+08:00",
+   "summary": "web2 数字藏品平台 iz 新项目首提：连续签到 5 天送 1 个空投，2026-12-11 为第 1 天、不可断签；签到路径为 App 内「我的」到「我的积分」再到「每日签到」，下载入口 izen.art/download；博主估计空投价值约一杯奶茶钱（博主估计）。原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "泼天的富贵",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001873",
+     "who_name": "泼天的富贵",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T23:58:04+08:00",
+     "text_zh": "🌟监控到CA动态\n你关注的用户: 泼天的富贵(备注:泼天的富贵)\n用户所属分组: 中文区\nCA地址: 0x356e5763cfb25276d1ef4cb15cbdc9d31c29a1db",
+     "text_en": "",
+     "url": "https://x.com/Ouh_web1/status/2131418236927545695"
     }
    ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/11",
+  "date": "2026/12/12",
   "top3_focus": [
-   {
-    "slug": "rgbvox",
-    "name": "RGBVOX",
-    "archetype": "mechanism · early",
-    "focus_question": "RGBVOX 第 9 次提及：二姐称已拿到 20 个 GTD 名额，参与需关注 @RGBVOX 与 @erjie22 并在评论区留 bc1p 开头的 BTC 地址；项目为比特币 RGB UDA 像素风头像 NFT，总量 6,666 个、300 种特征、80 个 1/1，白单基本免费（约 1.6 美元封装费），Decode the Vox 猜特征玩法在 mint 当天抽 20 个荣誉版 1/1；二姐同时提醒拿到白单的 KOL 较多、每人约 10-20 个名额，个人担心热度被稀释（自称无实质证据）。"
-   },
    {
     "slug": "saturn-credit",
     "name": "Saturn Credit",
     "archetype": "airdrop · TGE",
     "focus_question": "Saturn Credit 第 11 次提及：STRN 已于 2026-12-09 19:00 上线币安 Alpha（≥240 Alpha 积分可申领 200 STRN），空投领取已开放，入口 claim.saturn.credit，谨防仿冒；按第一、二季积分分配，Pendle 第一季 YT 优先级最高，首日按上线后 3/9/18 小时发放、余自第 3 个月起按 40%/20%/20%/20% 释放（带锁仓）；第 10/11 次博主称领取页卡、繁忙进不去，需预留时间多刷新。"
+   },
+   {
+    "slug": "rgbvox",
+    "name": "RGBVOX",
+    "archetype": "mechanism · early",
+    "focus_question": "RGBVOX 第 9 次提及：二姐称已拿到 20 个 GTD 名额，参与需关注 @RGBVOX 与 @erjie22 并在评论区留 bc1p 开头的 BTC 地址；项目为比特币 RGB UDA 像素风头像 NFT，总量 6,666 个、300 种特征、80 个 1/1，白单基本免费（约 1.6 美元封装费），Decode the Vox 猜特征玩法在 mint 当天抽 20 个荣誉版 1/1；二姐同时提醒拿到白单的 KOL 较多、每人约 10-20 个名额，个人担心热度被稀释（自称无实质证据）。"
    },
    {
     "slug": "mask-off",
@@ -39120,9 +39215,8 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob、Teneo Protocol、goldhousedotcc、PlayKami、BitFrog、CoinW、114514、Chainworks",
-   "当前热度最高：RGBVOX（指数 18，11 次提及）",
-   "雷达累计追踪 620 个项目、2132 次有效提及（快照 2026-12-11 22:41）"
+   "当前热度最高：Saturn Credit（指数 16，11 次提及）",
+   "雷达累计追踪 621 个项目、2139 次有效提及（快照 2026-12-12 00:01）"
   ]
  }
 }
