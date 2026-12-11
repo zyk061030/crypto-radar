@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T20:28:43+08:00",
+ "generated_at_iso": "2026-12-11T21:27:23+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1641,7 +1641,7 @@
    "official_handle": "",
    "ticker": "$TIDE",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-08T20:06:30+08:00",
@@ -16545,7 +16545,7 @@
    "official_handle": "@Bifu_ZH",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-11-22T01:01:40+08:00",
@@ -18663,16 +18663,20 @@
    "official_handle": "@hoodguins",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
+   "score": 3,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-19T08:23:29+08:00",
-   "last_seen_iso": "2026-11-19T08:23:29+08:00",
-   "summary": "Guins 是新项目：3333 只企鹅 NFT，即将登陆 Robinhood Chain，通过 OpenSea 完全免费 mint。bunny ♡（@bunnykins_eth）11/19 08:23 转推 @hoodguins 原帖挖出（第 1 次提及，雷达首次收录），原帖附 X 文章《Inside The Cold Block》。官方账号 @hoodguins（原帖点名），卡片链接直链官方号（@bunnykins_eth 是发帖博主 bunny ♡ 自己的账号，不是项目官方号）。无卡片入口链接（原帖未给任何网站链接；原帖短链指向 X 文章，不是网站入口）。无 ticker / CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-11T20:52:58+08:00",
+   "summary": "Guins 是新项目：3333 只企鹅 NFT，即将登陆 Robinhood Chain，通过 OpenSea 完全免费 mint。bunny ♡（@bunnykins_eth）11/19 08:23 转推 @hoodguins 原帖挖出（第 1 次提及，雷达首次收录），原帖附 X 文章《Inside The Cold Block》。官方账号 @hoodguins（原帖点名），卡片链接直链官方号（@bunnykins_eth 是发帖博主 bunny ♡ 自己的账号，不是项目官方号）。无卡片入口链接（原帖未给任何网站链接；原帖短链指向 X 文章，不是网站入口）。无 ticker / CA。累计 1 次提及、1 人提及。Guins 第 2 次提及：二姐转推 Guins Society 公告，前 1200 个 OG 钱包可免费铸造，现开放认领 OG 名额，入口为推文所给 guinsofsociety.fun；原帖未给 ticker、CA、官方号与认领截止，认领前须经历史官方号 @hoodguins 核对该域名，谨防仿冒认领页。",
    "handles": [
     {
      "name": "bunny",
      "id": ""
+    },
+    {
+     "name": "二姐",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -18688,6 +18692,15 @@
      "text_zh": "Guins（@hoodguins）3333 只企鹅 NFT 即将上 Robinhood Chain，通过 OpenSea 完全免费 mint。",
      "text_en": "3333 Guins 即将登陆 Robinhood Chain，通过 OpenSea 完全免费 mint。@hoodguins\n\n附 X 文章《Inside The Cold Block》",
      "url": "https://x.com/bunnykins_eth/status/2123210512423067921"
+    },
+    {
+     "id": "tg-978001823",
+     "who_name": "二姐",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T20:52:58+08:00",
+     "text_zh": "Guins 第 2 次提及：二姐转推 Guins Society 公告，前 1200 个 OG 钱包可免费铸造，现开放认领 OG 名额，入口为推文所给 guinsofsociety.fun；原帖未给 ticker、CA、官方号与认领截止，认领前须经历史官方号 @hoodguins 核对该域名，谨防仿冒认领页。",
+     "text_en": "Welcome to Guins Society 🐧\n\nThe first 1,200 OG wallets will secure a FREE MINT.\n\nClaim your OG spot now.\nhttps://guinsofsociety.fun/",
+     "url": "https://x.com/erjie22/status/2131371652445507831"
     }
    ]
   },
@@ -29317,7 +29330,7 @@
    "official_handle": "@Arch_Prime",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-11-11T22:31:01+08:00",
@@ -36712,12 +36725,12 @@
    "official_handle": "@meetmotes",
    "ticker": "$MOTES",
    "ca": null,
-   "score": 7,
-   "mentions": 44,
+   "score": 10,
+   "mentions": 45,
    "authors": 3,
    "first_seen_iso": "2026-11-07T09:13:13+08:00",
-   "last_seen_iso": "2026-12-11T00:36:48+08:00",
-   "summary": "Motes 探索后量子时代的 agent 身份延续机制：身份由 NFT、智能账户、签名密钥与权限组成，提出 crypto-agile 密钥槽与混合授权等路线图方向，使身份可随密码学标准演进而不中断 agent 连续性（尚未落地）。第 42 次提及宣布与 Kalshi 集成，预测市场执行仅在技术与法律支持的地区适用，适配器设计包含交易场所与司法辖区资格检查。Motes 创世抽签将于次日开启：共 1,000 枚创世 NFT，每枚含 100,000 枚 MOTES 并附 Aura 测试网准入，合计 1 亿枚、占此前宣布的 2% 份额；原帖未公布抽签具体钟点与时区，博主称其白名单仍在待定、次日是观察遴选流程是否透明的首次机会。",
+   "last_seen_iso": "2026-12-11T20:57:48+08:00",
+   "summary": "Motes 探索后量子时代的 agent 身份延续机制：身份由 NFT、智能账户、签名密钥与权限组成，提出 crypto-agile 密钥槽与混合授权等路线图方向，使身份可随密码学标准演进而不中断 agent 连续性（尚未落地）。第 42 次提及宣布与 Kalshi 集成，预测市场执行仅在技术与法律支持的地区适用，适配器设计包含交易场所与司法辖区资格检查。Motes 第 45 次提及：创世 NFT 抽签开启后参与度更新，超过 1000 张票才抽签、未满则参与即中，目前仅 13 个钱包参与、共 37 张票，票价 0.1 ETH，博主认为当前行情下偏贵；抽签截止此前有 12-13 与 12-14 两说，以官网 meetmotes.com/raffle 实际显示为准，认准官网、谨防仿冒页。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -37150,6 +37163,15 @@
      "text_zh": "Motes 创世抽签将于次日开启：共 1,000 枚创世 NFT，每枚含 100,000 枚 MOTES 并附 Aura 测试网准入，合计 1 亿枚、占此前宣布的 2% 份额；原帖未公布抽签具体钟点与时区，博主称其白名单仍在待定、次日是观察遴选流程是否透明的首次机会。",
      "text_en": "The motes genesis raffle begins tomorrow \n\n@meetmotes announced\n\n- 1,000 genesis nfts\n- 100,000 $MOTES per nft\n- plus access to the aura testnet\n\n1,000 x 100,000 = 100m $MOTES\nthe same 2% they announced earlier\nso the numbers do add up\n\nmy wl is still pending ☹️\n\nso tomorrow is the first real look at how selection works\n\nhoping the process is transparent\nwatching closely",
      "url": "https://x.com/kafisayz/status/2131065549518258632"
+    },
+    {
+     "id": "tg-978001824",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T20:57:48+08:00",
+     "text_zh": "Motes 在 Robinhood Chain 上抽 1,000 个创世 NFT\n\n超过1k个就抽 超不过就 抽就有\n\n目前我看就13个钱包参与 一共塞了37张票\n\n一张票 0.1 ETH，这行情我怎么感觉有点贵啊",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2131372876603494561"
     }
    ]
   },
@@ -38901,18 +38923,18 @@
   {
    "slug": "coinw",
    "name": "CoinW",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=CoinW",
    "official_handle": "",
    "ticker": "$CWC",
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 6,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-11T20:12:44+08:00",
-   "last_seen_iso": "2026-12-11T20:12:44+08:00",
-   "summary": "CoinW（中文区交易所）平台币 CWC 已于 2026-12-10 正式上线，初始总量 2 亿枚，采用每周不定时回购、每季度固定销毁机制且记录可链上查询，以持续销毁实现通缩；品牌代言人为莫德里奇与康纳，帖中附创世交易活动入口（博主链接），原帖未给官方号、CA 与参与细则，参与前须经 CoinW 官网核对活动规则。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-11T20:41:55+08:00",
+   "summary": "CoinW 第 2 次提及：平台币 CWC 上线后另一博主再次点名，称其合约业务现金流与用户池子可支撑通缩模型，并指向 coinw.com 活动页；本条新给出官方号 @CoinWZH，原帖未给 CA 与活动细则，参与前须经 CoinW 官网核对规则。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "spark🌟",
@@ -38932,6 +38954,53 @@
      "text_zh": "有个中文区比较低调的交易所——CoinW\n\n品牌代言人是熟悉的金球先生莫德里奇和嘴炮康纳\n\n12月10日，平台币CWC正式上线\n\n判断一个平台币长期价值，最重要的要看回购与销毁是否到位和透明。CWC采用每周不定时回购、每季度固定销毁机制，相关记录均可通过链上查询。\n\n代币初始总量为2亿枚，通过持续销毁，实现供应量通缩。\n\n我将研究一下新平台 #CoinW #CWC\n\n活动→ https://bit.ly/cwcgenesistrading_spark888\n\n非投资建议，大家dyor",
      "text_en": "",
      "url": "https://x.com/spark888/status/2131361505757266245"
+    },
+    {
+     "id": "tg-978001822",
+     "who_name": "Rocky",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T20:41:55+08:00",
+     "text_zh": "这么多年币圈一直有个说法，合约前三，必有 @CoinWZH ！\n\n深度和撮合这种东西，开过单的交易员都知道，「合约小币安」不是白叫的。合约本来就是交易所最赚钱的生意，把合约基本盘做稳的交易所，现金流根本不会差！\n\n所以这种老牌交易所发平台币，跟那些纯靠画饼和讲故事的空气项目完全不是一个逻辑，背后是实打实的生意在支撑！\n\n记得17年刚入圈就听说过 #CoinW，名字起得很响亮，币赢，必赢！一晃过去了近10年，币圈经历了94、312、519，多少二三线交易所跑路的跑路、暴雷的暴雷，它能安安稳稳活到现在，用户量和合约体量还在涨，靠的就是风控底线和闷声发大财的定力！\n\n今天它的平台币 $CWC 上线了，10年老台子把现成的赚钱机器、用户池子和通缩模型全摆在台面上，我觉得 $CWC 这一波，十分值得留意！🧐\n\n活动详情👉：coinw.com/zh_CN/event/cw…\n\n非投资建议，DYOR\n#CoinW #CWC",
+     "text_en": "",
+     "url": "https://x.com/Rocky_Bitcoin/status/2131368877422764532"
+    }
+   ]
+  },
+  {
+   "slug": "114514",
+   "name": "114514",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=114514",
+   "official_handle": "",
+   "ticker": "$114514",
+   "ca": "AGdGTQa8iRnSx4fQJehWo4Xwbh1bzTazs55R6Jwupump",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-11T21:26:04+08:00",
+   "last_seen_iso": "2026-12-11T21:26:04+08:00",
+   "summary": "高风险：Solana 博弈型 meme 代币 $114514，源于日本 ACG 经典数字梗，创建者为内容创作者 @kaedeee_you 并附网站；博主称其底部低市值高控、洗盘 9 天后暴涨，属高波动博弈标的，参与前须经官方渠道核对合约与入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001827",
+     "who_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T21:26:04+08:00",
+     "text_zh": "#Memecoin·研判 🧲 | $114514 博弈型Meme\n\n📑CA\nAGdGTQa8iRnSx4fQJehWo4Xwbh1bzTazs55R6Jwupump\n\n🗞️研判：\n\n（1）叙事：\n$114514 源于日本互联网文化，特别是 ACG社区中的经典梗。这个数字常被用作笑话或隐藏代码，源自日语发音“ii yo ko i yo”（意为“好，来好”或带有调侃意味的俏皮话）\n\n（2）DEV背景：日本内容创作者 @kaedeee_you 专注于游戏和 meme 的账号，曾因被网红 Hikakin 提及而知名。@kaedeee_you他公开宣布创建了这个币，单位直接命名为“114514”，网站为 https://t.co/sZJSEIJQwe\n\n这个Meme的一些亮点：\n\n$114514 根植于特定日本/亚洲互联网文化，尤其在 Twitter 和 Bilibili 等平台，能快速吸引 ACG 大量粉丝。\n\n🫴最大的特点也许是：\n底部和 $WhiteWhale 的风格很像，在5K市值内，做了吸筹高控，洗了9天，突然暴涨。\n\n目前属于博弈型meme: 底部低市值高控，庄有拉盘资本。策略：头仓+跌补博弈策略。 群里20来W开始讨论这个IP，前面也是看不准，高波动。",
+     "text_en": "",
+     "url": "https://x.com/btc2ai/status/2131379988490240026"
     }
    ]
   }
@@ -38959,9 +39028,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob、Teneo Protocol、goldhousedotcc、PlayKami、BitFrog、CoinW",
+   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob、Teneo Protocol、goldhousedotcc、PlayKami、BitFrog、CoinW、114514",
    "当前热度最高：RGBVOX（指数 17，10 次提及）",
-   "雷达累计追踪 618 个项目、2121 次有效提及（快照 2026-12-11 20:28）"
+   "雷达累计追踪 619 个项目、2125 次有效提及（快照 2026-12-11 21:27）"
   ]
  }
 }
