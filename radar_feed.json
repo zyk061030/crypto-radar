@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T08:47:18+08:00",
+ "generated_at_iso": "2026-12-11T08:55:05+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -38332,7 +38332,7 @@
   {
    "slug": "project-608",
    "name": "羊来",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/YangLai_BSC",
    "official_handle": "@YangLai_BSC",
@@ -38367,6 +38367,43 @@
      "url": "https://x.com/_mlnbro/status/2131188414775263435"
     }
    ]
+  },
+  {
+   "slug": "mulle",
+   "name": "MULLE",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/MulleProtocol",
+   "official_handle": "@MulleProtocol",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-11T08:53:54+08:00",
+   "last_seen_iso": "2026-12-11T08:53:54+08:00",
+   "summary": "MULLE 新项目首提：结构化真实世界收益项目，Early Access 已开放，用户可加入候补名单、完成任务赚积分、邀请好友冲排行榜，入口 mulle.io/en/points；官方号 @MulleProtocol（同博主下一条推文点名）；原帖未给 ticker、CA 与积分兑换细则，参与前须经官方渠道核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "dandan",
+     "id": "@ariel_sands_dan"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001663",
+     "who_name": "dandan",
+     "who_id": "@ariel_sands_dan",
+     "time": "2026-12-11T08:53:54+08:00",
+     "text_zh": "MULLE 新项目首提：结构化真实世界收益项目，Early Access 已开放，用户可加入候补名单、完成任务赚积分、邀请好友冲排行榜，入口 mulle.io/en/points；官方号 @MulleProtocol（同博主下一条推文点名）；原帖未给 ticker、CA 与积分兑换细则，参与前须经官方渠道核对入口。",
+     "text_en": "The flow starts here. 📷\n\nMULLE Early Access is officially open.\n\n→ Join the waitlist\n→ Complete missions & earn points\n→ Invite friends & climb the leaderboard\n\nYour journey into structured real-world yield starts early.\n\nFind your place in the flow.\n\nhttps://mulle.io/en/points",
+     "url": "https://x.com/ariel_sands_dan/status/2131190681045807382"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -38392,9 +38429,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来",
+   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE",
    "当前热度最高：Saturn Credit（指数 19，11 次提及）",
-   "雷达累计追踪 609 个项目、2093 次有效提及（快照 2026-12-11 08:47）"
+   "雷达累计追踪 610 个项目、2094 次有效提及（快照 2026-12-11 08:55）"
   ]
  }
 }
