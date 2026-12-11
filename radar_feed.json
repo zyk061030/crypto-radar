@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T19:10:41+08:00",
+ "generated_at_iso": "2026-12-11T20:13:37+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1641,7 +1641,7 @@
    "official_handle": "",
    "ticker": "$TIDE",
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-08T20:06:30+08:00",
@@ -1728,7 +1728,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-08T17:21:12+08:00",
@@ -2557,7 +2557,7 @@
    "official_handle": "@QuBnbShibas",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 9,
    "authors": 6,
    "first_seen_iso": "2026-12-07T18:36:34+08:00",
@@ -4229,7 +4229,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 14,
    "authors": 10,
    "first_seen_iso": "2026-12-06T13:14:49+08:00",
@@ -29641,12 +29641,12 @@
    "official_handle": "@Infinit_Labs",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 5,
+   "score": 7,
+   "mentions": 6,
    "authors": 4,
    "first_seen_iso": "2026-11-11T13:26:33+08:00",
-   "last_seen_iso": "2026-12-11T10:04:06+08:00",
-   "summary": "APEX 是 Infinit Labs 的策略金库：做多标普 500、纳指与 SPCX，做空 NVDA、HYPE、ZEC、原油与白银，多空两边各约 100 万美元维持美元中性，靠跨资产相对强弱赚钱。Cheeezzyyyy（@0xCheeezzyyyy）11/11 13:26 转推挖出（第 1 次提及）：APEX Phase 2 存款已超 400 万美元，存款于 11 月 11 日 12:00 UTC 截止。原帖点名官方号 @Infinit_Labs，卡片链接直链官方号。无 ticker / CA。0xTindorr 12/07 18:58 第 2 次提及：APEX 2 策略金库当前年化约 6.02%（博主自述读数），多空两边各约 100 万美元维持美元中性账本，团队会盯财报与宏观数据调仓。Cheeezzyyyy（@0xCheeezzyyyy）12/08 16:26 第 3 次提及（转推 Tindorr 原帖）：APEX 2 金库年化约 6.02%，多空各约 100 万美元维持美元中性账本。Eli5DeFi（@Eli5defi）12/09 18:10 第 4 次提及（转推）：APEX MS2 业绩看板——2026-11-11 至 12-07 收益 1.94%（同期标普 500 -5.21%、纳指 100 -6.77%、BTC -35.13%），在 233 万美元存款上做出总盈亏 4.53 万美元、年化 28.35%、最大回撤 1.70%、夏普 2.77，美元中性多空机制。累计 4 次提及、3 人提及。APEX 第 5 次提及：Infinit Labs 公开 APEX vault 2 在 12 月 4 日大跌后的表现，3 个月金库累计 +0.78%（约 9.5% APR）、1 个月金库 +1.2%（约 15.7% APR）；策略在 Hyperliquid 上跨加密、股票与大宗商品永续合约保持美元中性多空，用空头对冲多头以限制崩盘回撤，官方号 @Infinit_Labs。",
+   "last_seen_iso": "2026-12-11T20:09:05+08:00",
+   "summary": "APEX 是 Infinit Labs 的策略金库：做多标普 500、纳指与 SPCX，做空 NVDA、HYPE、ZEC、原油与白银，多空两边各约 100 万美元维持美元中性，靠跨资产相对强弱赚钱。Cheeezzyyyy（@0xCheeezzyyyy）11/11 13:26 转推挖出（第 1 次提及）：APEX Phase 2 存款已超 400 万美元，存款于 11 月 11 日 12:00 UTC 截止。原帖点名官方号 @Infinit_Labs，卡片链接直链官方号。无 ticker / CA。0xTindorr 12/07 18:58 第 2 次提及：APEX 2 策略金库当前年化约 6.02%（博主自述读数），多空两边各约 100 万美元维持美元中性账本，团队会盯财报与宏观数据调仓。Cheeezzyyyy（@0xCheeezzyyyy）12/08 16:26 第 3 次提及（转推 Tindorr 原帖）：APEX 2 金库年化约 6.02%，多空各约 100 万美元维持美元中性账本。Eli5DeFi（@Eli5defi）12/09 18:10 第 4 次提及（转推）：APEX MS2 业绩看板——2026-11-11 至 12-07 收益 1.94%（同期标普 500 -5.21%、纳指 100 -6.77%、BTC -35.13%），在 233 万美元存款上做出总盈亏 4.53 万美元、年化 28.35%、最大回撤 1.70%、夏普 2.77，美元中性多空机制。累计 4 次提及、3 人提及。APEX 第 6 次提及：Infinit Labs 的 APEX Multi-Strategy 1 个月金库已到期，提现现已开放；该金库整月毛 APR 14.63%、夏普比率 1.98，官方称其 CTA 动量策略在艰难市况下风险调整后仍跑赢，官方号 @Infinit_Labs。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -29663,6 +29663,10 @@
     {
      "name": "Cheeezzyyyy",
      "id": "@0xCheeezzyyyy"
+    },
+    {
+     "name": "Cheeezzyyyy",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -29715,6 +29719,15 @@
      "text_zh": "APEX 第 5 次提及：Infinit Labs 公开 APEX vault 2 在 12 月 4 日大跌后的表现，3 个月金库累计 +0.78%（约 9.5% APR）、1 个月金库 +1.2%（约 15.7% APR）；策略在 Hyperliquid 上跨加密、股票与大宗商品永续合约保持美元中性多空，用空头对冲多头以限制崩盘回撤，官方号 @Infinit_Labs。",
      "text_en": "most vaults go quiet when their numbers turn red. @Infinit_Labs posted the drawdown anyway.\n\nrespect for that. depositors can only judge a strategy fairly if they see the bad days too.\n\nand dec 4 was one of the worst days crypto derivatives have ever had:\n\n+ $3.6b+ liquidated in 24h, the 5th largest day on record (coinglass)\n\n+ ~$3.1b of that came from longs\n\n+ btc dropped ~13% in a day\n\napex vault 2 is still green after that:\n\n+ 3-month vault: +0.78% to date (~9.5% apr)\n\n+ 1-month vault: +1.2% to date (~15.7% apr)\n\nthe reason is how the book is built. apex keeps it dollar-neutral, with longs and shorts across crypto, equities and commodity perps on hyperliquid.\n\nwhen everything dumps, the shorts cushion the longs. a long-only book takes the full hit.\n\n➜ dollar-neutral is not risk-free. the total vault still dipped\n\n➜ what it does is limit how deep a crash can cut, so returns come from the manager's edge rather than from guessing which way the market goes",
      "url": "https://x.com/0xCheeezzyyyy/status/2131208358107725825"
+    },
+    {
+     "id": "tg-978001813",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T20:09:05+08:00",
+     "text_zh": "APEX 第 6 次提及：Infinit Labs 的 APEX Multi-Strategy 1 个月金库已到期，提现现已开放；该金库整月毛 APR 14.63%、夏普比率 1.98，官方称其 CTA 动量策略在艰难市况下风险调整后仍跑赢，官方号 @Infinit_Labs。",
+     "text_en": "The APEX Multi-Strategy 1-Month vault has matured and withdrawals are now open.\n\nOver the month, the vault returned a 14.63% gross APR with a Sharpe ratio of 1.98.\n\nDespite tough market conditions, APEX's CTA momentum strategy continues to outperform on a risk-adjusted basis.",
+     "url": "https://x.com/0xCheeezzyyyy/status/2131360607693877297"
     }
    ]
   },
@@ -37917,11 +37930,11 @@
    "ticker": "$predict",
    "ca": null,
    "score": 13,
-   "mentions": 41,
+   "mentions": 42,
    "authors": 5,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
-   "last_seen_iso": "2026-12-11T17:22:45+08:00",
-   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 41 次提及：第一季空投已开放领取，入口 predict.fun/points/airdrop；博主称价格只有 0.58。领取前注意第 40 次提及的结算 bug 尚未见修复确认，认准官网入口、谨防仿冒领取页。",
+   "last_seen_iso": "2026-12-11T19:15:59+08:00",
+   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 42 次提及：Asher 按链上数据分析 S1 空投解锁结构——持币第一地址即 S1 空投发放地址，下午 3 点领取方式截止时两笔共提走 1000 万枚，即 S1 已解锁份额，仅占币安 Alpha 份额的 1%，抛压较小；17:00 币安 Alpha 开盘一度跌至 0.55 美元，博主称这波卖压已基本消化，并预期后续新功能与代币赋能上新（均未公布细节）；帖中首次给出合约地址 0x8888cef3923385c7f90ade66d09f41fb16668888（博主所给，交易前须经官方渠道核对）。第 40 次的结算 bug 高风险标记保留。",
    "handles": [
     {
      "name": "Asher_0210",
@@ -38345,6 +38358,15 @@
      "text_zh": "空投可以领取了\n\n✅领取：https://predict.fun/points/airdrop \n\n价格只有0.58了",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2131318754177102010"
+    },
+    {
+     "id": "tg-978001804",
+     "who_name": "Asher",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T19:15:59+08:00",
+     "text_zh": "都跟你们说了 $PREDICT 前排大佬都锁仓了。\n\n根据链上数据，predict 持币第一地址就是用来发 S1 空投的，下午 3 点通过 2 笔交易一共提走了 1000 万枚，要知道 3 点是领取方式的截止点，并且根据目前情况这 1000 万枚就是 S1 解锁的份额，空投解锁份额只有币安 Alpha 份额的 1%，抛压很小。\n\n5 点币安 Alpha 开放交易那波跌的确实猛，一度跌至 0.55 美元，但很明显，这帮撸子领到都是要卖的，算是已经消化了这部分抛压。\n\n现在期待 @dingalingts 的下一步计划了，几个新功能要上线，代币赋能估计也快了，盲猜还有其他活动。\n\n最后，必须要吹下 predict 合约，这个 ca 太靓了，开头结尾都是 4 个 8888，冲这个号地址都会有好运的~\n\n合约地址：0x8888cef3923385c7f90ade66d09f41fb16668888",
+     "text_en": "",
+     "url": "https://x.com/Asher_0210/status/2131347244813046192"
     }
    ]
   },
@@ -38834,7 +38856,7 @@
   {
    "slug": "bitfrog",
    "name": "BitFrog",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=BitFrog",
    "official_handle": "",
@@ -38875,6 +38897,43 @@
      "url": "https://x.com/Joensmoon/status/2131344408687886512"
     }
    ]
+  },
+  {
+   "slug": "coinw",
+   "name": "CoinW",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=CoinW",
+   "official_handle": "",
+   "ticker": "$CWC",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-11T20:12:44+08:00",
+   "last_seen_iso": "2026-12-11T20:12:44+08:00",
+   "summary": "CoinW（中文区交易所）平台币 CWC 已于 2026-12-10 正式上线，初始总量 2 亿枚，采用每周不定时回购、每季度固定销毁机制且记录可链上查询，以持续销毁实现通缩；品牌代言人为莫德里奇与康纳，帖中附创世交易活动入口（博主链接），原帖未给官方号、CA 与参与细则，参与前须经 CoinW 官网核对活动规则。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "spark🌟",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "TGE"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001815",
+     "who_name": "spark🌟",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-11T20:12:44+08:00",
+     "text_zh": "有个中文区比较低调的交易所——CoinW\n\n品牌代言人是熟悉的金球先生莫德里奇和嘴炮康纳\n\n12月10日，平台币CWC正式上线\n\n判断一个平台币长期价值，最重要的要看回购与销毁是否到位和透明。CWC采用每周不定时回购、每季度固定销毁机制，相关记录均可通过链上查询。\n\n代币初始总量为2亿枚，通过持续销毁，实现供应量通缩。\n\n我将研究一下新平台 #CoinW #CWC\n\n活动→ https://bit.ly/cwcgenesistrading_spark888\n\n非投资建议，大家dyor",
+     "text_en": "",
+     "url": "https://x.com/spark888/status/2131361505757266245"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -38900,9 +38959,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob、Teneo Protocol、goldhousedotcc、PlayKami、BitFrog",
+   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob、Teneo Protocol、goldhousedotcc、PlayKami、BitFrog、CoinW",
    "当前热度最高：RGBVOX（指数 17，10 次提及）",
-   "雷达累计追踪 617 个项目、2118 次有效提及（快照 2026-12-11 19:10）"
+   "雷达累计追踪 618 个项目、2121 次有效提及（快照 2026-12-11 20:13）"
   ]
  }
 }
