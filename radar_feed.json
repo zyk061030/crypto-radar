@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T11:50:51+08:00",
+ "generated_at_iso": "2026-12-11T14:14:49+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -765,16 +765,20 @@
    "official_handle": "@RaxFinance",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-09T22:40:44+08:00",
-   "last_seen_iso": "2026-12-09T22:40:44+08:00",
-   "summary": "RaxFinance（官方号 @RaxFinance）正在为 GPU 推理算力价差交易从底层构建结算价格：达拉斯两家服务商同日把同一款 H100 分别标为每小时 1.99 美元与 4.36 美元，博主指出这类交易真正应按什么价格结算仍是底层未解问题，RaxFinance 试图先把这个价格做出来；原帖未公布 ticker、CA、官网或参与入口。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-11T12:15:01+08:00",
+   "summary": "RaxFinance（官方号 @RaxFinance）正在为 GPU 推理算力价差交易从底层构建结算价格：达拉斯两家服务商同日把同一款 H100 分别标为每小时 1.99 美元与 4.36 美元，博主指出这类交易真正应按什么价格结算仍是底层未解问题，RaxFinance 试图先把这个价格做出来；原帖未公布 ticker、CA、官网或参与入口。累计 1 次提及、1 人提及。RaxFinance（官方号 @RaxFinance，见原帖点名）第 2 次提及：博主称其奖励页再次上线，历史任务进度同步迁移、数据保留不丢失，并提到第五张卡片难拿；博主给出的入口为 app.rax.finance/rewards（链接带其 ref 参数，参与前须经官方渠道核对），原帖未公布 ticker、CA、卡片规则细节或截止时间。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
      "id": ""
+    },
+    {
+     "name": "每日空投/New Airdrop",
+     "id": "@yujuhao"
     }
    ],
    "tags": [
@@ -790,6 +794,15 @@
      "text_zh": "RaxFinance（官方号 @RaxFinance，见原帖点名）正在为 GPU 推理算力价差交易从底层构建结算价格：达拉斯两家服务商同日把同一款 H100 分别标为每小时 1.99 美元与 4.36 美元，博主指出这类交易真正应按什么价格结算仍是底层未解问题，RaxFinance 试图先把这个价格做出来；原帖未公布 ticker、CA、官网或参与入口。",
      "text_en": "I've written about trading the GPU-inference spread, but there's a problem underneath it.\n\nTwo Dallas providers listed the same H100 on the same day at $1.99 and $4.36 an hour, so what is the \"price\" those trades settle on?\n\n@RaxFinance is building that price from the ground up, and I think it's the more important bet 👇",
      "url": "https://x.com/0xCheeezzyyyy/status/2130673998774321519"
+    },
+    {
+     "id": "tg-978001720",
+     "who_name": "每日空投/New Airdrop",
+     "who_id": "@yujuhao",
+     "time": "2026-12-11T12:15:01+08:00",
+     "text_zh": "RAX Finance 又上线了\n\n历史任务进度同步迁移，数据保留不丢失\n\n✅🔗：https://app.rax.finance/rewards/?ref=uxqdctj2#rewards\n\n这个第五张卡片，这么难拿吗？ @RaxFinance \n\n空投项目存在不确定性，不构成投资建议，DYOR",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2131241313811009784"
     }
    ]
   },
@@ -1756,7 +1769,7 @@
    "official_handle": "",
    "ticker": "$STRN",
    "ca": "0x72934cd27c70f69c55371ee5c744b27a758882e2",
-   "score": 19,
+   "score": 16,
    "mentions": 11,
    "authors": 7,
    "first_seen_iso": "2026-11-07T09:16:01+08:00",
@@ -1903,7 +1916,7 @@
    "official_handle": "@ama_protocol",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-08T12:15:57+08:00",
@@ -7033,7 +7046,7 @@
    "official_handle": "@1024hash",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 8,
    "authors": 6,
    "first_seen_iso": "2026-12-04T05:06:22+08:00",
@@ -7867,7 +7880,7 @@
    "official_handle": "@hushkinrh",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 9,
    "authors": 6,
    "first_seen_iso": "2026-12-03T00:13:46+08:00",
@@ -21210,7 +21223,7 @@
    "official_handle": "@DowProtocol",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-11-16T16:29:02+08:00",
@@ -29769,7 +29782,7 @@
    "official_handle": "@boros_fi",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 12,
    "authors": 2,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
@@ -38525,7 +38538,7 @@
   {
    "slug": "mulle",
    "name": "MULLE",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/MulleProtocol",
    "official_handle": "@MulleProtocol",
@@ -38558,22 +38571,59 @@
      "url": "https://x.com/ariel_sands_dan/status/2131190681045807382"
     }
    ]
+  },
+  {
+   "slug": "the-crypt",
+   "name": "The Crypt",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/playthecrypt",
+   "official_handle": "@playthecrypt",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-11T14:13:53+08:00",
+   "last_seen_iso": "2026-12-11T14:13:53+08:00",
+   "summary": "The Crypt（官方号 @playthecrypt，dev @longwoodlabs）新项目首提：Robinhood 链上的游戏，进 Graveyard 点 Quests 找死神领任务，做任务与开每日宝箱攒经验，升到 3 级可进白名单池，等级越高拿白名单机会越大；入口 thecrypt.game，原帖未公布 ticker、CA、铸造时间与白名单截止。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@kuk47377341"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001746",
+     "who_name": "Kithe",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-11T14:13:53+08:00",
+     "text_zh": "Robinhood 链上的游戏 @playthecrypt\n\n玩游戏可以拿白单\n\n进 Graveyard 点 Quests，先找死神领任务。\n\n做任务、开每日宝箱都能攒经验，升到 3 级就能进白单池，等级越高，拿白的机会越大\n\ndev：@longwoodlabs\n\n游戏链接：https://thecrypt.game/",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2131271225171484857"
+    }
+   ]
   }
  ],
  "morning_brief": {
   "date": "2026/12/11",
   "top3_focus": [
    {
-    "slug": "saturn-credit",
-    "name": "Saturn Credit",
-    "archetype": "airdrop · TGE",
-    "focus_question": "Saturn Credit 第 11 次提及：STRN 已于 2026-12-09 19:00 上线币安 Alpha（≥240 Alpha 积分可申领 200 STRN），空投领取已开放，入口 claim.saturn.credit，谨防仿冒；按第一、二季积分分配，Pendle 第一季 YT 优先级最高，首日按上线后 3/9/18 小时发放、余自第 3 个月起按 40%/20%/20%/20% 释放（带锁仓）；第 10/11 次博主称领取页卡、繁忙进不去，需预留时间多刷新。"
-   },
-   {
     "slug": "quantum-shiba",
     "name": "Quantum Shiba",
     "archetype": "mint · mechanism",
     "focus_question": "Quantum Shiba 第 9 次提及：Asahi 称已在 BNB Chain 铸造其第 1 个量子 NFT，点名官方号 @QuBnbShibas 并给出免费铸造入口 qbnbshibas.online/c/zx23884486。"
+   },
+   {
+    "slug": "saturn-credit",
+    "name": "Saturn Credit",
+    "archetype": "airdrop · TGE",
+    "focus_question": "Saturn Credit 第 11 次提及：STRN 已于 2026-12-09 19:00 上线币安 Alpha（≥240 Alpha 积分可申领 200 STRN），空投领取已开放，入口 claim.saturn.credit，谨防仿冒；按第一、二季积分分配，Pendle 第一季 YT 优先级最高，首日按上线后 3/9/18 小时发放、余自第 3 个月起按 40%/20%/20%/20% 释放（带锁仓）；第 10/11 次博主称领取页卡、繁忙进不去，需预留时间多刷新。"
    },
    {
     "slug": "rgbvox",
@@ -38583,9 +38633,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE",
-   "当前热度最高：Saturn Credit（指数 19，11 次提及）",
-   "雷达累计追踪 611 个项目、2104 次有效提及（快照 2026-12-11 11:50）"
+   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt",
+   "当前热度最高：Quantum Shiba（指数 17，9 次提及）",
+   "雷达累计追踪 612 个项目、2106 次有效提及（快照 2026-12-11 14:14）"
   ]
  }
 }
