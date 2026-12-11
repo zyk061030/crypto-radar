@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T08:55:05+08:00",
+ "generated_at_iso": "2026-12-11T09:50:27+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -379,17 +379,17 @@
    "slug": "ordicomputers",
    "name": "OrdiComputers",
    "is_new": false,
-   "high_risk": false,
+   "high_risk": true,
    "url": "https://x.com/OrdiComputers",
    "official_handle": "@OrdiComputers",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 2,
+   "score": 7,
+   "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-10T12:17:01+08:00",
-   "last_seen_iso": "2026-12-10T20:17:12+08:00",
-   "summary": "OrdiComputers 新项目首提：开放白名单申请，总量 868 个，白单铸造价 0.00042 BTC（约 20 美元），做简单社交任务并填写 bc1p 地址即可，入口 ordicomputers.tech/apply；博主建议先填白单、真到付款时再决定。Kithe（@kuk47377341）12/10 12:17 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @OrdiComputers（原帖点名），卡片链接直链官方号。原帖未给 mint 时间、ticker 或 CA。二姐（@erjie22）12/10 20:17 第 2 次提及（转推官方号）：868 台铭文矿机即将登场、白名单申请已开放，入口 ordicomputers.tech/apply，称只面向 BTC 极端主义者；mint 时间、价格、ticker 与 CA 仍未公布。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-11T09:49:46+08:00",
+   "summary": "OrdiComputers 新项目首提：开放白名单申请，总量 868 个，白单铸造价 0.00042 BTC（约 20 美元），做简单社交任务并填写 bc1p 地址即可，入口 ordicomputers.tech/apply；博主建议先填白单、真到付款时再决定。Kithe（@kuk47377341）12/10 12:17 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @OrdiComputers（原帖点名），卡片链接直链官方号。原帖未给 mint 时间、ticker 或 CA。二姐（@erjie22）12/10 20:17 第 2 次提及（转推官方号）：868 台铭文矿机即将登场、白名单申请已开放，入口 ordicomputers.tech/apply，称只面向 BTC 极端主义者；mint 时间、价格、ticker 与 CA 仍未公布。累计 2 次提及、2 人提及。风险警示：OrdiComputers 第3次提及，二姐研究后放弃跟踪——官方账号12月9日才注册、12月11日才开蓝V、12月13日就mint，仅5天；mint页代码显示WL轮每台20,000 sats（0.0002 BTC，约9.5美元），且须先转BTC到项目方地址、先付钱后发货，追回风险大；博主已申请白单但决定放弃。",
    "handles": [
     {
      "name": "kuk47377341",
@@ -398,6 +398,10 @@
     {
      "name": "erjie22",
      "id": ""
+    },
+    {
+     "name": "二姐",
+     "id": "@erjie22"
     }
    ],
    "tags": [
@@ -423,6 +427,15 @@
      "text_zh": "OrdiComputers 第2次提及：官方号宣布 868 台铭文矿机即将登场、白名单申请已开放，入口 ordicomputers.tech/apply，称只面向 BTC 极端主义者；mint 时间、价格、ticker 与 CA 仍未公布。",
      "text_en": "Ordinal Computers are coming 🟧\n\n868 inscribed miners. Forever running on Bitcoin.\n\nWL applications are now open:\nhttps://t.co/kIWoSNcJxi\nBTC maximalists only.",
      "url": "https://x.com/erjie22/status/2131000261728694743"
+    },
+    {
+     "id": "tg-978001676",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-11T09:49:46+08:00",
+     "text_zh": "这个 OrdiComputers 研究完了，放弃了，不跟踪。\n\n原因：账号 12 月 9 日才注册，今天11号才开蓝V，13号就mint。\n\n我刚才直接看了 mint 页的代码，WL 那一轮写的是每台 20,000 sats，也就是 0.0002 BTC，大约 $9.5，花这么多钱连博的理由我都找不到。\n\n从注册账号到铸造就5天时间，太快，真正要做1个项目这时间根本不够的。\n\n而且先把 BTC 直接转到项目方的收款地址，这种是先付钱、后发货，项目方要是不发，你基本没办法追回来，所以风险更大。\n\n昨天虽然做了，申请了白单，但是我就放弃了。看你们发财。",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2131204757922713674"
     }
    ]
   },
@@ -1948,7 +1961,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-08T09:49:29+08:00",
@@ -1985,7 +1998,7 @@
    "official_handle": "@AgentDuel_hq",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-08T09:09:06+08:00",
@@ -2387,7 +2400,7 @@
    "official_handle": "@Four_FORM_",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-07T21:29:05+08:00",
@@ -33583,7 +33596,7 @@
    "official_handle": "@BortOnBsc",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 3,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -33824,7 +33837,7 @@
    "official_handle": "@gangdotfun",
    "ticker": "$GANG",
    "ca": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
-   "score": 3,
+   "score": 0,
    "mentions": 22,
    "authors": 3,
    "first_seen_iso": "2026-11-08T00:21:17+08:00",
@@ -37765,11 +37778,11 @@
    "ticker": "$predict",
    "ca": null,
    "score": 7,
-   "mentions": 38,
+   "mentions": 39,
    "authors": 4,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
-   "last_seen_iso": "2026-12-10T15:09:40+08:00",
-   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。",
+   "last_seen_iso": "2026-12-11T09:37:24+08:00",
+   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 39 次提及：今日 17:00 TGE，博主拆解开盘抛压不超过总供应量 4%（币安 Alpha 占 2%，第一季空投占 7% 且即时解锁仅 35% 即 2.45%，前排大户多选锁仓）；盘前合约持仓量达 570 万枚创 11 月 16 日以来新高，价格约 0.75 美元，即时解锁模式下每积分价值已不到 0.05 美元。",
    "handles": [
     {
      "name": "Asher_0210",
@@ -37806,6 +37819,10 @@
     {
      "name": "0xLittlejoey",
      "id": ""
+    },
+    {
+     "name": "Asher",
+     "id": "@Asher_0210"
     }
    ],
    "tags": [
@@ -38154,6 +38171,15 @@
      "text_zh": "币安“亲儿子”来了， $PREDICT 已确定 TGE 当日上线币安现货。\n\n就在半小时前，币安发公告宣布，此前因市场状况推迟上线的 predict 现货交易，将于明天下午 6 点正式开启。真不是 predict 团队这边有意拖着不 TGE，S1 赛季早就结束了，更多是在等币安完成被盗事件后的安全整改及善后工作。\n\n其实，推迟事件让 predict 完美避开近期量子危机事件，也算是件延迟 TGE 的好消息，总不能盼着 BTC 天天大跌，predict 还能逆势大涨吧。\n\n回想了今年一年，这类 TGE 当日上线币安现货的项目，真的隔了很远，印象中上次是今年 3 月 5 日的 $OPN ，再上次是 2 月 2 日的 $ZAMA 。前者开盘即高点，持续下跌；后者开盘后拉了超 4 倍后才开始下跌，predict 这次会是哪个剧本？",
      "text_en": "predict 第 38 次提及（Asher @Asher_0210）：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。",
      "url": "https://x.com/Asher_0210/status/2130922863230419358"
+    },
+    {
+     "id": "tg-978001673",
+     "who_name": "Asher",
+     "who_id": "@Asher_0210",
+     "time": "2026-12-11T09:37:24+08:00",
+     "text_zh": "做空 $PREDICT 的兄弟要小心了！\n\n随着 predict 确定新 TGE 时间、币安 Alpha 宣布开盘时间、币安现货上线时间，套保大军在不断涌入。\n\n看了下币安盘前的数据，目前 predict 合约持仓量暴涨，已经达 570 万枚，来看了历史高位（11 月 16 日），当时币价在 1 美元附近，如今跌到了 0.75 美元附近，其实也是受到盘前合约深度的影响，挂单都很薄，市价吃很容易让价格剧烈下跌，因此盘前爆拉也很容易。\n\n今天下午 5 点，就正式 TGE 了，开盘后的抛压来自两个部分，合计不超过代币总供应量的 4%。一是代币总供应量 2% 的币安 Alpha 大军；二是 S1 赛季空投的 7%，就算开盘都选择只领 35% 的代币，也就是 2.45%，但前排大户不少都选择了锁仓，这部分抛压甚至比币安 Alpha 的小。\n\n另外，空投用户要是选择开盘解锁模式，以目前的价格计算，每积分价值已不到 0.05 美元，要是中后期加入的“撸子”，已经是没什么利润了。\n\n或许现在就是底了。",
+     "text_en": "",
+     "url": "https://x.com/Asher_0210/status/2131201636517466588"
     }
    ]
   },
@@ -38431,7 +38457,7 @@
   "overnight_changes": [
    "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE",
    "当前热度最高：Saturn Credit（指数 19，11 次提及）",
-   "雷达累计追踪 610 个项目、2094 次有效提及（快照 2026-12-11 08:55）"
+   "雷达累计追踪 610 个项目、2096 次有效提及（快照 2026-12-11 09:50）"
   ]
  }
 }
