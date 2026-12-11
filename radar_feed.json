@@ -38189,7 +38189,7 @@
   {
    "slug": "spacemoon",
    "name": "SpaceMoon",
-   "is_new": false,
+   "is_new": true,
    "high_risk": true,
    "url": "https://x.com/holdspacemoon",
    "official_handle": "@holdspacemoon",
