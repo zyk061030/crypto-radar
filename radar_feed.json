@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T15:32:09+08:00",
+ "generated_at_iso": "2026-12-11T16:26:25+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -29606,7 +29606,7 @@
    "official_handle": "@Infinit_Labs",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 6,
    "mentions": 5,
    "authors": 4,
    "first_seen_iso": "2026-11-11T13:26:33+08:00",
@@ -38663,7 +38663,7 @@
   {
    "slug": "teneo-protocol",
    "name": "Teneo Protocol",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/teneo_protocol",
    "official_handle": "@teneo_protocol",
@@ -38696,6 +38696,42 @@
      "url": "https://x.com/kuk47377341/status/2131290924986847515"
     }
    ]
+  },
+  {
+   "slug": "goldhousedotcc",
+   "name": "goldhousedotcc",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=goldhousedotcc",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-11T16:25:09+08:00",
+   "last_seen_iso": "2026-12-11T16:25:09+08:00",
+   "summary": "高风险警示：博主撤回上午的 Sign 与黄金屋挖矿帖，称已核实 Sign 并未举办联合活动，挖矿疑为黄金屋（@goldhousedotcc）单方所为、不太靠谱，已删除相关 APP 与推文，提醒参与者注意安全；原帖未公布挖矿机制细节、ticker、CA 与参与入口，参与前须经官方渠道核对，谨防仿冒联合活动。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "YeFan 叶凡",
+     "id": "@yaoyaogm"
+    }
+   ],
+   "tags": [
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001772",
+     "who_name": "YeFan 叶凡",
+     "who_id": "@yaoyaogm",
+     "time": "2026-12-11T16:25:09+08:00",
+     "text_zh": "🥲 上午发了个 @Sign 和  @goldhousedotcc 挖矿的，\n\n然后我问了，Sign那边没有弄联合活动，黄金屋那边单独弄的？ 好像不是很靠谱啊~ 参与的兄弟要注意安全，  我已经删了APP和推了！ 目前来看没发现啥异常 ~",
+     "text_en": "",
+     "url": "https://x.com/yaoyaogm/status/2131304259664978014"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -38721,9 +38757,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob、Teneo Protocol",
+   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob、Teneo Protocol、goldhousedotcc",
    "当前热度最高：Quantum Shiba（指数 17，9 次提及）",
-   "雷达累计追踪 614 个项目、2109 次有效提及（快照 2026-12-11 15:32）"
+   "雷达累计追踪 615 个项目、2110 次有效提及（快照 2026-12-11 16:26）"
   ]
  }
 }
