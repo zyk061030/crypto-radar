@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T11:50:04+08:00",
+ "generated_at_iso": "2026-12-11T11:50:51+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -38311,7 +38311,7 @@
   {
    "slug": "fx100perp",
    "name": "FX100Perp",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=FX100Perp",
    "official_handle": "",
@@ -38320,7 +38320,7 @@
    "score": 3,
    "mentions": 2,
    "authors": 2,
-   "first_seen_iso": "2026-12-11T11:44:13+08:00",
+   "first_seen_iso": "2026-11-09T04:13:22+08:00",
    "last_seen_iso": "2026-12-11T11:44:13+08:00",
    "summary": "FX100Perp 第 2 次提及：protocol_fx/FX100/AladdinDAO 发布 FX100 测试网新版移动端界面，测试网仍在运行；原帖未给入口链接、任务与 XP 规则，参与前经官方渠道核对测试网入口。累计 2 次提及、2 人提及。",
    "handles": [
@@ -38342,7 +38342,7 @@
      "id": "tg-977991495",
      "who_name": "zsygtbbbbot",
      "who_id": "@zsygtbbbbot",
-     "time": "",
+     "time": "2026-11-09T04:13:22+08:00",
      "text_zh": "FX100Perp 是预计 11 月主网上线的永续交易产品，每周有测试网挑战可赚 XP，排行榜高名次或有专属机会。",
      "text_en": "I'm tired of watching noise get more attention than useful projects.\n\nLong stretches where nothing seems to happen, then another hack, another move that feels manipulated. Meanwhile, projects building something useful struggle to get noticed. If you follow this market closely, it wears you down.\n\nSo what do we do with that?\n\nIf we've still got liquidity, the market keeps giving us opportunities in projects we've already researched and put on our watchlists. That's one reason to keep doing the homework, even when following the market gets tiring.\n\nAnd while we're waiting for those entries, there's also the question of making more of the positions we already hold.\n\nethereum:0x365accfca291e7d3914637abf1f7635db165bb09 is one example for me. I've been following @protocol_fx's weekly veFXN revenue, and seeing it grow week after week has been pretty encouraging. The locker was showing 35.13% APR on my recent check.\n\nThen there's aFXN on Concentrator, another AladdinDAO protocol. It auto-compounds rewards from Convex Finance's cvxFXN, and the displayed APY was a very nice 45.04% 🔄\n\nI've also been spending some of that waiting time on @FX100Perp's weekly testnet challenges. There's a product to get familiar with and XP to earn along the way.\n\nThe team has mentioned that a high place on the XP leaderboard could open up opportunities that won't be available to everyone. With FX100 expected to launch this November, I'd like to be ready to make the most of it when mainnet arrives.\n\nClosing a 100x $BTC short at a loss this week got me thinking about the habits I want to carry over from testnet.\n\nThose first 15 minutes of liquidation protection give me time to work with 🛡️\n\nI still want a setup, position size and exit plan I've thought through. That means looking for an entry I actually want, using limit orders where they fit, instead of opening something because of FOMO.\n\nThat also means giving TP and SL more thought. They're easy to leave for later when you're focused on getting the entry right. I'd rather decide those exits before greed starts moving the target or confidence makes me dismiss the downside.\n\nI want to make better use of what I already hold and be better prepared for what comes next. That's what I'm trying to get out of this stretch.",
      "url": ""
@@ -38583,7 +38583,7 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：FX100Perp、Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE",
+   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE",
    "当前热度最高：Saturn Credit（指数 19，11 次提及）",
    "雷达累计追踪 611 个项目、2104 次有效提及（快照 2026-12-11 11:50）"
   ]
