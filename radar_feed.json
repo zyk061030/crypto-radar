@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T14:14:49+08:00",
+ "generated_at_iso": "2026-12-11T14:32:14+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -7880,7 +7880,7 @@
    "official_handle": "@hushkinrh",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 9,
    "authors": 6,
    "first_seen_iso": "2026-12-03T00:13:46+08:00",
@@ -34175,7 +34175,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 34,
    "authors": 8,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -38575,7 +38575,7 @@
   {
    "slug": "the-crypt",
    "name": "The Crypt",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/playthecrypt",
    "official_handle": "@playthecrypt",
@@ -38608,6 +38608,44 @@
      "url": "https://x.com/kuk47377341/status/2131271225171484857"
     }
    ]
+  },
+  {
+   "slug": "bob",
+   "name": "Bob",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=Bob",
+   "official_handle": "",
+   "ticker": "$Bob",
+   "ca": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-11T14:30:13+08:00",
+   "last_seen_iso": "2026-12-11T14:30:13+08:00",
+   "summary": "高风险：Bob 是 Solana 上以戴眼镜的海绵宝宝与“我相信流星”为叙事的新 meme 代币，博主称其 2026 年 12 月在 TikTok 与 X 上走红、参与者以海外 KOL 为主且简中尚未发酵，并给出 SOL CA；原帖未给官方号、官网、供应量或具体机制，纯 meme 叙事波动风险高。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "id": "@btc2ai"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001751",
+     "who_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "who_id": "@btc2ai",
+     "time": "2026-12-11T14:30:13+08:00",
+     "text_zh": "$Bob |  12月Tiktok目前最热的梗\n戴眼镜的海绵宝宝靠「我相信流星」在 TikTok 走红\n\nSOL CA: \nA3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD\n\n$Bob 这个本月，2026年12月正在 TikTok 和 X 上走红的一个新 SpongeBob（海绵宝宝）变体。这个CA，大部分是海外KOL在线，还没在简中发酵\n\n具体热度可以看下X的时间线：\nx.com/search?q=21272…\n\n- 戴眼镜的海绵宝宝（SpongeBob with glasses）。\n- 在 TikTok 上以“spongebob with glasses”搜索能看到大量相关视频。\n\n其实也挺符合BTC/美股跌，大家自己安慰说：我相信流星！\n\n2025 - #ChillGuy \n2026 - #spongebob",
+     "text_en": "",
+     "url": "https://x.com/btc2ai/status/2131275336235294953"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -38633,9 +38671,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt",
+   "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon、羊来、MULLE、The Crypt、Bob",
    "当前热度最高：Quantum Shiba（指数 17，9 次提及）",
-   "雷达累计追踪 612 个项目、2106 次有效提及（快照 2026-12-11 14:14）"
+   "雷达累计追踪 613 个项目、2107 次有效提及（快照 2026-12-11 14:32）"
   ]
  }
 }
