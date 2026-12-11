@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-11T05:59:27+08:00",
+ "generated_at_iso": "2026-12-11T08:26:34+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -88,16 +88,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-10T21:06:39+08:00",
-   "last_seen_iso": "2026-12-10T21:06:39+08:00",
-   "summary": "UniSat 新项目首提：UniSat 钱包 v1.9.0 正式开放 RGB 测试，测试期 2026-12-10 至 12-17；更新后可在钱包切换 Signet 测试网发送和接收 RGB 测试资产，也可用 UniSat Inscribe 发行自己的测试资产，教程见 docs.unisat.io。LiuXing（@ETH116688）12/10 21:06 发帖挖出（第 1 次提及，雷达首次收录）：博主推测 RGB 协议上 USDT 或将到来，此为博主推测、非官方确认。原帖未给官方号，卡片链接走 X 搜索、不编造。无 ticker / CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-11T07:00:07+08:00",
+   "summary": "UniSat 新项目首提：UniSat 钱包 v1.9.0 正式开放 RGB 测试，测试期 2026-12-10 至 12-17；更新后可在钱包切换 Signet 测试网发送和接收 RGB 测试资产，也可用 UniSat Inscribe 发行自己的测试资产，教程见 docs.unisat.io。LiuXing（@ETH116688）12/10 21:06 发帖挖出（第 1 次提及，雷达首次收录）：博主推测 RGB 协议上 USDT 或将到来，此为博主推测、非官方确认。原帖未给官方号，卡片链接走 X 搜索、不编造。无 ticker / CA。累计 1 次提及、1 人提及。UniSat 第 2 次提及：RGB 公测已在 Signet 开放，更新至 v1.9.0 后在 Assets 的 RGB 页启用，收款靠生成 RGB invoice 而非给地址；官方称 USDT 将以桥接 RGB 资产形式上比特币、主网收发步骤与本次测试相同，但主网日期仍未公布，测试资产无价值。测试至 2026-12-17。",
    "handles": [
     {
      "name": "ETH116688",
      "id": ""
+    },
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
     }
    ],
    "tags": [
@@ -113,6 +117,15 @@
      "text_zh": "比特币生态 #RGB 协议上 感觉 #USDT 快来了\n\n因为UniSat 钱包都正式开放 RGB 测试了\n测试日期：2026 年 12 月 10 日至 17 日\n\n将 UniSat 钱包更新至最新版本（v1.9.0）现可以在网钱包中切换测试网（Signet ）发送和接收 RGB 测试资产\n\n也可以使用 UniSat Inscribe 发行自己的测试资产\n\n教程：https://docs.unisat.io/misc/articles/test-rgb-on-bitcoin-signet",
      "text_en": "UniSat 第 1 次提及（LiuXing @ETH116688）：比特币生态 RGB 协议上感觉 USDT 快来了——UniSat 钱包 v1.9.0 正式开放 RGB 测试（12 月 10 日至 17 日），更新后可在钱包中切换 Signet 测试网发送和接收 RGB 测试资产，也可用 UniSat Inscribe 发行自己的测试资产，教程见 docs.unisat.io。",
      "url": "https://x.com/ETH116688/status/2131012687387857128"
+    },
+    {
+     "id": "tg-978001645",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-11T07:00:07+08:00",
+     "text_zh": "BTC 生态日报 No.072｜12.11\n\n今天最大的事：UniSat 开了 RGB 公测，先在 Signet 测试网上试收发和发行 RGB 测试资产，测试到 12 月 17 日。RGBStone 公布第三家合作方 MASK/OFF，盲盒已经能开。\n\n1⃣ UniSat：RGB 公测开了，先在 Signet 上试 @unisat_wallet ⭐⭐⭐\n\n北京 12/10 18:26，@unisat_wallet 发帖：UniSat 钱包现在支持 RGB，可以在 Bitcoin Signet 上收发 RGB 测试资产，也能用 UniSat Inscribe 发行自己的测试资产。测试时间 12 月 10 日到 17 日。\n\n怎么试：把 UniSat 钱包更新到 v1.9.0，右上角切到 Bitcoin Signet，在 Assets → RGB 里点 Enable RGB，再去 Signet 水龙头领点测试币。收的时候不是给地址，是在钱包里生成一张 RGB invoice 发给对方。教程：docs.unisat.io/misc/articles/…\n\n官方的说法是，USDT 会以桥接 RGB 资产的形式上比特币，主网上线后在 UniSat 里收发的步骤跟这次测试的一样。这次测试里的币（包括付手续费用的 BTC）都是测试网资产，没有价值，测试里也没有 USDT。主网 USDT 还是没给新日期。\n\n同一天 19:18，MASKED 开发者 @ratsonchain 发帖，说已经在 Signet 上把 RGB USDT 从 MASKED 转到了 UniSat。（钱包先能试了，主网上的 U 还得等）\n\n官帖：x.com/unisat_wallet/…\n\n2⃣ RGBStone：第三家合作方 MASK/OFF，盲盒已开 @RGB_Stone ⭐⭐⭐\n\n后续。昨天雷达写的是 48 小时内拍快照。快照已在 2026-12-10 03:51:28 UTC（北京 11:51）拍完。北京 12/10 22:13，@RGB_Stone 公布第三家合作方 @MaskOff_BTC：拿到 900 个免费铸造名额（官称占对方总量 10% 以上），另有几千个 40% OFF、20% OFF 白名单名额，都通过盲盒免费送。入口：rgbstone.com/campaigns/mask…\n\n按积分分三档盒子：Flare 盒 100% 中，Forge 盒总中奖率 62.2%，Iron 盒 20%、没有免费铸造。早期白名单支持者就算不持有 RGBStone，也能领 1 个 Iron 盒，先到先得。开盒要签一次 BTC 钱包（0 Gas）。开盒和转赠截止看活动页倒计时，到点没开的盒子销毁，官帖没写具体几点。\n\nSatSea 接口：地板约 36,600 sats（昨约 40,000），封存约 6,050 枚、3,712 人（昨约 6,002／3,676）。\n\n3⃣ The Eyes：铸造临时暂停，要再压图、去掉平台费 @TheEyesBTC ⭐⭐\n\n后续。昨天写的是公开铸已开。北京 12/10 06:29，@TheEyesBTC 发帖说铸造费用太高，先临时暂停铸造，接着压缩作品，并争取把平台费整个去掉。已经铸了的不受影响。第一只 Ape 已经出了，剩下 9 只还按原计划留在这次铸造里。什么时候重开，只说了 More soon。\n\n（12/9 还在开铸，12/10 早上先停了）\n\n4⃣ Satlings：买单墙开了，领取官称 12 月 16 日 @SatlingsRGB ⭐⭐\n\n后续。北京 12/11 04:01，@SatlingsRGB 发帖说买单墙开了：存入 BTC、挂买单，在 12 月 16 日领取开放前看着墙堆起来，第一批卖家会碰上已经在等的买单。入口：trade.satlings.xyz\n\n北京 12/10 22:37 又开了 10 万 $SATLINGS 抽奖，10 人平分、每人 1 万，回复里贴自己的 Satling 就能参加，快照后抽，奖金领取开了再发。12/10 13:40 官号讲了一条规则：快照时，挖矿的钱包得真拿着那个 Satling，挖到的才算；已经看到同一个金色被好几个钱包报上来了。\n\n快照仍是区块 980,000。至交稿时比特币高度 979,602，还差约 398 块（昨约 529）。\n\n凌晨官号连发两条打假：一个叫「SatlingsXyz OFFICIAL SUPPORT」的 Telegram 群，6,515 人，实时复制官方消息装官方，还在推「wallet fix」链接，官号说那是盗币链接。领取只在 trade.satlings.xyz。\n\nSatSea 接口：地板约 9,000 sats（昨约 10,500），封存约 1,919 枚、829 人（昨约 1,863／804）。\n\n📡 雷达\n· Stacks：官号说 4.1 已在比特币区块 979,500 激活，新合约只能用 Clarity 7，持有人不用操作。11 月写过它的升级投票，这次是激活落地\n· UniSat 创始人 @lorenzonical：brc-20 单步转账投票结果，支持开启的是维持现状的三倍，会按结果调开发优先级，没说已经打开\n· SecretWiz：官号说版税攒下的 sats 自己再配一份，翻倍拿去做 $WIZ 流动性，目标 WIZ/USDT 池；自称今天 31 笔成交、累计 400 笔\n· Qrystal（@QrystalRGB）：白名单接口显示铸造已开（北京 12/10 19:00 起），总量 21,000，公售 6,430 sats。站点自己写着实验性、未审计，Qrystal 在钱包和浏览器里看不到，vault 文件丢了资产就冻死。官号帖写过 113 minted，接口没给已铸数\n· $RGB 水龙头：现约已领 203.28M／210M（约 96.8%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nUniSat 这边能在测试网把 RGB 流程走一遍，主网 USDT 还没给日子。The Eyes 嫌费用高先停了。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131162053004148831"
     }
    ]
   },
@@ -1145,17 +1158,17 @@
    "slug": "qrystal",
    "name": "Qrystal",
    "is_new": false,
-   "high_risk": false,
+   "high_risk": true,
    "url": "https://x.com/QrystalRGB",
    "official_handle": "@QrystalRGB",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 2,
+   "score": 7,
+   "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-09T08:22:30+08:00",
-   "last_seen_iso": "2026-12-09T09:13:02+08:00",
-   "summary": "Qrystal 是 RGB 新项目，白名单已开放占坑，共 420 个免费铸造白名单名额，入口 qrystal.fun/whitelist，参与需输入地址并引用原帖；观心（@8x8x8_x）2026-12-09 08:22 发帖称社区 bot 自动抓取、尚未研究，总供应、铸造日期、官方号与 ticker/CA 未公布。Qrystal 第 2 次提及：比特币 RGB 上 21000 颗抗量子水晶，白名单仅 420 个名额、每地址可免费打 5 个，无截止日期、填满即停并开约 24 小时白名单铸造窗口；今早 08:20 官网接口显示已登记 46 个、剩 374 个，登记须引用官号 @QrystalRGB 置顶帖并写上 BTC 地址、再把引用帖链接交到白名单页（qrystal.fun/whitelist）；白名单免费但需出网络费与金库聪，公开铸造每个约 6430 聪。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-11T07:00:07+08:00",
+   "summary": "Qrystal 是 RGB 新项目，白名单已开放占坑，共 420 个免费铸造白名单名额，入口 qrystal.fun/whitelist，参与需输入地址并引用原帖；观心（@8x8x8_x）2026-12-09 08:22 发帖称社区 bot 自动抓取、尚未研究，总供应、铸造日期、官方号与 ticker/CA 未公布。Qrystal 第 2 次提及：比特币 RGB 上 21000 颗抗量子水晶，白名单仅 420 个名额、每地址可免费打 5 个，无截止日期、填满即停并开约 24 小时白名单铸造窗口；今早 08:20 官网接口显示已登记 46 个、剩 374 个，登记须引用官号 @QrystalRGB 置顶帖并写上 BTC 地址、再把引用帖链接交到白名单页（qrystal.fun/whitelist）；白名单免费但需出网络费与金库聪，公开铸造每个约 6430 聪。累计 2 次提及、2 人提及。风险警示：Qrystal 第 3 次提及，铸造已于 2026-12-10 19:00 开放，总量 21,000 颗、公售 6,430 sats，官号帖称已铸 113 颗；站点自称实验性、未审计，Qrystal 在钱包与浏览器里看不到，vault 文件丢失资产即冻结，参与前须备份。",
    "handles": [
     {
      "name": "8x8x8_x",
@@ -1164,6 +1177,10 @@
     {
      "name": "_mlnbro",
      "id": ""
+    },
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
     }
    ],
    "tags": [
@@ -1189,6 +1206,15 @@
      "text_zh": "兄弟们，The Eyes 开打之后，这几天比特币上又冒出来几个免费或者低成本的铸造，我整理了4个现在还能参与或者马上要开的，有已经在公开打的，也有还在放白名单的，想蹲免费铸造的可以按顺序看一遍。\n\n1️⃣ Quantum Koala 公开铸造已经开了\n\n@Quantum_koala01 是比特币上的5000只像素考拉，今天早上07:00公开铸造已经开了，不用白名单，每个钱包最多5只。\n官号说是免费铸造，不过官网上一查，打到自己 bc1p 钱包1只大约要6356聪，打进量子金库1只大约要8810聪，按现在的 $BTC 价格算大概3到4美元。\n官网接口显示目前才铸了5只，还有4991只没人打，几乎没人抢，打完之后会去 Ord Dropz 开二级。\n\n2️⃣ RGBVOX 12月11日晚上开铸\n\n@RGBVOX 是比特币 RGB 上的体素头像，总量6666个，里面有80个1/1，12月11日22:00开铸。\n官网的 Decode the Vox 玩法是先解开角色的3条线索，再连上 X 关注官号、给抽奖帖点赞转发，最后提交钱包报名。\n铸造当天会抽20个荣誉1/1空投出去，没抽中的也会拿到免费铸造的白名单。按 eth116688 的说法，白名单铸造只要1800聪封装费，公售是5美元加封装费。\n\n3️⃣ Qrystal 白名单还剩一大半\n\n@QrystalRGB 是比特币 RGB 上的21000颗抗量子水晶，白名单只有420个名额，每个地址能免费打5个。\n官网写的是没有截止日期，420个名额填满就停止登记，然后开大约24小时的白名单铸造窗口。\n今天早上08:20官网接口显示登记了46个，还剩374个。登记方式是引用官号置顶帖并在帖子里写上自己的 $BTC 地址，再把引用帖链接交到白名单页。\n白名单免费，但网络费和锁在金库里的聪还是要出，公开铸造每个大约6430聪。\n\n4️⃣ Vibe Coders 第二波12月15日开打\n\n@OrdVibeHQ 第一波只有150个，第二波一共2850个免费铸造，其中1850个在比特币主链的 ord.net 上打，1000个在 Robinhood 链的 OpenSea 上打，两边只能选一边。\n白名单在12月15日23:00先打，公开铸造在12月16日00:00开，每个钱包最多3个。铸造价是0，比特币这边要付 ord.net 固定的2000聪平台费加矿工费。\n最近好几位博主都在抽第二波的 GTD 白名单，想要名额的可以去碰碰运气。\n\nThe Eyes 今天早上06:00开了白名单铸造，官号说公开铸造在09:00开，不过算上铭刻费和平台费一个要11美元左右，官号也发帖承认有人看到的铭刻成本比预期高。\n另一边 QuantomGrid 公开铸造也开着，但公开价每个5000聪，只有 GTD 那档是免费的。\n\n这几天量子铭文这条线的免费铸造确实一个接一个，不过说是免费，网络费和平台费加起来还是要算一下，我自己会先盯着白名单还能登记的 Qrystal 和周五开铸的 RGBVOX😼\n\n#Bitcoin #Ordinals #RGB\n@Quantum_koala01 @RGBVOX @QrystalRGB @OrdVibeHQ",
      "text_en": "Qrystal 第 2 次提及（melo₿oy｜甜瓜男孩 @_mlnbro）：比特币 RGB 上 21000 颗抗量子水晶，白名单仅 420 个名额、每地址可免费打 5 个，无截止日期、填满即停并开约 24 小时白名单铸造窗口；今早 08:20 官网接口显示已登记 46 个、剩 374 个，登记须引用官号 @QrystalRGB 置顶帖并写上 BTC 地址、再把引用帖链接交到白名单页（qrystal.fun/whitelist）；白名单免费但需出网络费与金库聪，公开铸造每个约 6430 聪。",
      "url": "https://x.com/_mlnbro/status/2130470737769386063"
+    },
+    {
+     "id": "tg-978001645",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-11T07:00:07+08:00",
+     "text_zh": "BTC 生态日报 No.072｜12.11\n\n今天最大的事：UniSat 开了 RGB 公测，先在 Signet 测试网上试收发和发行 RGB 测试资产，测试到 12 月 17 日。RGBStone 公布第三家合作方 MASK/OFF，盲盒已经能开。\n\n1⃣ UniSat：RGB 公测开了，先在 Signet 上试 @unisat_wallet ⭐⭐⭐\n\n北京 12/10 18:26，@unisat_wallet 发帖：UniSat 钱包现在支持 RGB，可以在 Bitcoin Signet 上收发 RGB 测试资产，也能用 UniSat Inscribe 发行自己的测试资产。测试时间 12 月 10 日到 17 日。\n\n怎么试：把 UniSat 钱包更新到 v1.9.0，右上角切到 Bitcoin Signet，在 Assets → RGB 里点 Enable RGB，再去 Signet 水龙头领点测试币。收的时候不是给地址，是在钱包里生成一张 RGB invoice 发给对方。教程：docs.unisat.io/misc/articles/…\n\n官方的说法是，USDT 会以桥接 RGB 资产的形式上比特币，主网上线后在 UniSat 里收发的步骤跟这次测试的一样。这次测试里的币（包括付手续费用的 BTC）都是测试网资产，没有价值，测试里也没有 USDT。主网 USDT 还是没给新日期。\n\n同一天 19:18，MASKED 开发者 @ratsonchain 发帖，说已经在 Signet 上把 RGB USDT 从 MASKED 转到了 UniSat。（钱包先能试了，主网上的 U 还得等）\n\n官帖：x.com/unisat_wallet/…\n\n2⃣ RGBStone：第三家合作方 MASK/OFF，盲盒已开 @RGB_Stone ⭐⭐⭐\n\n后续。昨天雷达写的是 48 小时内拍快照。快照已在 2026-12-10 03:51:28 UTC（北京 11:51）拍完。北京 12/10 22:13，@RGB_Stone 公布第三家合作方 @MaskOff_BTC：拿到 900 个免费铸造名额（官称占对方总量 10% 以上），另有几千个 40% OFF、20% OFF 白名单名额，都通过盲盒免费送。入口：rgbstone.com/campaigns/mask…\n\n按积分分三档盒子：Flare 盒 100% 中，Forge 盒总中奖率 62.2%，Iron 盒 20%、没有免费铸造。早期白名单支持者就算不持有 RGBStone，也能领 1 个 Iron 盒，先到先得。开盒要签一次 BTC 钱包（0 Gas）。开盒和转赠截止看活动页倒计时，到点没开的盒子销毁，官帖没写具体几点。\n\nSatSea 接口：地板约 36,600 sats（昨约 40,000），封存约 6,050 枚、3,712 人（昨约 6,002／3,676）。\n\n3⃣ The Eyes：铸造临时暂停，要再压图、去掉平台费 @TheEyesBTC ⭐⭐\n\n后续。昨天写的是公开铸已开。北京 12/10 06:29，@TheEyesBTC 发帖说铸造费用太高，先临时暂停铸造，接着压缩作品，并争取把平台费整个去掉。已经铸了的不受影响。第一只 Ape 已经出了，剩下 9 只还按原计划留在这次铸造里。什么时候重开，只说了 More soon。\n\n（12/9 还在开铸，12/10 早上先停了）\n\n4⃣ Satlings：买单墙开了，领取官称 12 月 16 日 @SatlingsRGB ⭐⭐\n\n后续。北京 12/11 04:01，@SatlingsRGB 发帖说买单墙开了：存入 BTC、挂买单，在 12 月 16 日领取开放前看着墙堆起来，第一批卖家会碰上已经在等的买单。入口：trade.satlings.xyz\n\n北京 12/10 22:37 又开了 10 万 $SATLINGS 抽奖，10 人平分、每人 1 万，回复里贴自己的 Satling 就能参加，快照后抽，奖金领取开了再发。12/10 13:40 官号讲了一条规则：快照时，挖矿的钱包得真拿着那个 Satling，挖到的才算；已经看到同一个金色被好几个钱包报上来了。\n\n快照仍是区块 980,000。至交稿时比特币高度 979,602，还差约 398 块（昨约 529）。\n\n凌晨官号连发两条打假：一个叫「SatlingsXyz OFFICIAL SUPPORT」的 Telegram 群，6,515 人，实时复制官方消息装官方，还在推「wallet fix」链接，官号说那是盗币链接。领取只在 trade.satlings.xyz。\n\nSatSea 接口：地板约 9,000 sats（昨约 10,500），封存约 1,919 枚、829 人（昨约 1,863／804）。\n\n📡 雷达\n· Stacks：官号说 4.1 已在比特币区块 979,500 激活，新合约只能用 Clarity 7，持有人不用操作。11 月写过它的升级投票，这次是激活落地\n· UniSat 创始人 @lorenzonical：brc-20 单步转账投票结果，支持开启的是维持现状的三倍，会按结果调开发优先级，没说已经打开\n· SecretWiz：官号说版税攒下的 sats 自己再配一份，翻倍拿去做 $WIZ 流动性，目标 WIZ/USDT 池；自称今天 31 笔成交、累计 400 笔\n· Qrystal（@QrystalRGB）：白名单接口显示铸造已开（北京 12/10 19:00 起），总量 21,000，公售 6,430 sats。站点自己写着实验性、未审计，Qrystal 在钱包和浏览器里看不到，vault 文件丢了资产就冻死。官号帖写过 113 minted，接口没给已铸数\n· $RGB 水龙头：现约已领 203.28M／210M（约 96.8%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nUniSat 这边能在测试网把 RGB 流程走一遍，主网 USDT 还没给日子。The Eyes 嫌费用高先停了。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131162053004148831"
     }
    ]
   },
@@ -1325,12 +1351,12 @@
    "official_handle": "@MaskOff_BTC",
    "ticker": null,
    "ca": null,
-   "score": 8,
-   "mentions": 4,
-   "authors": 3,
+   "score": 11,
+   "mentions": 5,
+   "authors": 4,
    "first_seen_iso": "2026-12-09T00:35:10+08:00",
-   "last_seen_iso": "2026-12-10T22:23:00+08:00",
-   "summary": "MASK/OFF 新项目首提：比特币 RGB 上首个街头文化 PFP 系列 Night City 即将开放，五大街区面具主题、隐藏身份仅持有者可揭晓；现送出 5 个免费 mint 白名单名额，评论区留 Taproot 钱包并点赞转发参与；官网 maskoff.cc，铸造日期与总供应未公布。LiuXing 12/10 11:32 第 2 次提及：比特币隐私头像 NFT 系列，5 个霓虹街区共 8,914 枚，链上戴面具、仅持有者能摘面具看真容；现抽 8 个四折折扣白与 2 个免费白，关注 @MaskOff_BTC 与 @ETH116688、点赞转发置顶帖并留 bc1p 地址参与，约 2026-12-11 11:32 开奖，价格与 mint 日期未公布。累计 2 次提及、2 人提及。MASK/OFF 第 4 次提及：新增经 RGBStone 的盲盒分发路径，2026-12-10 03:51:28 UTC（北京时间 11:51:28）前 @RGB_Stone 持有者与质押者按积分解锁分层 @MaskOff_BTC 盲盒，入口 rgbstone.com/campaigns/mask-off；原帖未给盲盒领取截止时间、ticker 或 CA。",
+   "last_seen_iso": "2026-12-11T07:00:07+08:00",
+   "summary": "MASK/OFF 新项目首提：比特币 RGB 上首个街头文化 PFP 系列 Night City 即将开放，五大街区面具主题、隐藏身份仅持有者可揭晓；现送出 5 个免费 mint 白名单名额，评论区留 Taproot 钱包并点赞转发参与；官网 maskoff.cc，铸造日期与总供应未公布。LiuXing 12/10 11:32 第 2 次提及：比特币隐私头像 NFT 系列，5 个霓虹街区共 8,914 枚，链上戴面具、仅持有者能摘面具看真容；现抽 8 个四折折扣白与 2 个免费白，关注 @MaskOff_BTC 与 @ETH116688、点赞转发置顶帖并留 bc1p 地址参与，约 2026-12-11 11:32 开奖，价格与 mint 日期未公布。累计 2 次提及、2 人提及。MASK/OFF 第 5 次提及：经 RGBStone 盲盒新增分发路径，900 个免费铸造名额（官称占总量一成以上）加数千个四折、八折白名单名额免费送，入口 rgbstone.com/campaigns/mask-off，按 RGBStone 积分分三档盒子开奖。",
    "handles": [
     {
      "name": "indak88",
@@ -1347,6 +1373,10 @@
     {
      "name": "LiuXing",
      "id": "@ETH116688"
+    },
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
     }
    ],
    "tags": [
@@ -1390,6 +1420,15 @@
      "text_zh": "RGBStone 的赋能又来了    抽 @MaskOff_BTC盲盒\n\n12 月 10 日 03:51:28 UTC 之前  @RGB_Stone 的持有者和质押者会根据积分解锁分层盲盒\n\n查资格开盲盒：\nhttps://rgbstone.com/campaigns/mask-off",
      "text_en": "",
      "url": "https://x.com/ETH116688/status/2131031927935377736"
+    },
+    {
+     "id": "tg-978001645",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-11T07:00:07+08:00",
+     "text_zh": "BTC 生态日报 No.072｜12.11\n\n今天最大的事：UniSat 开了 RGB 公测，先在 Signet 测试网上试收发和发行 RGB 测试资产，测试到 12 月 17 日。RGBStone 公布第三家合作方 MASK/OFF，盲盒已经能开。\n\n1⃣ UniSat：RGB 公测开了，先在 Signet 上试 @unisat_wallet ⭐⭐⭐\n\n北京 12/10 18:26，@unisat_wallet 发帖：UniSat 钱包现在支持 RGB，可以在 Bitcoin Signet 上收发 RGB 测试资产，也能用 UniSat Inscribe 发行自己的测试资产。测试时间 12 月 10 日到 17 日。\n\n怎么试：把 UniSat 钱包更新到 v1.9.0，右上角切到 Bitcoin Signet，在 Assets → RGB 里点 Enable RGB，再去 Signet 水龙头领点测试币。收的时候不是给地址，是在钱包里生成一张 RGB invoice 发给对方。教程：docs.unisat.io/misc/articles/…\n\n官方的说法是，USDT 会以桥接 RGB 资产的形式上比特币，主网上线后在 UniSat 里收发的步骤跟这次测试的一样。这次测试里的币（包括付手续费用的 BTC）都是测试网资产，没有价值，测试里也没有 USDT。主网 USDT 还是没给新日期。\n\n同一天 19:18，MASKED 开发者 @ratsonchain 发帖，说已经在 Signet 上把 RGB USDT 从 MASKED 转到了 UniSat。（钱包先能试了，主网上的 U 还得等）\n\n官帖：x.com/unisat_wallet/…\n\n2⃣ RGBStone：第三家合作方 MASK/OFF，盲盒已开 @RGB_Stone ⭐⭐⭐\n\n后续。昨天雷达写的是 48 小时内拍快照。快照已在 2026-12-10 03:51:28 UTC（北京 11:51）拍完。北京 12/10 22:13，@RGB_Stone 公布第三家合作方 @MaskOff_BTC：拿到 900 个免费铸造名额（官称占对方总量 10% 以上），另有几千个 40% OFF、20% OFF 白名单名额，都通过盲盒免费送。入口：rgbstone.com/campaigns/mask…\n\n按积分分三档盒子：Flare 盒 100% 中，Forge 盒总中奖率 62.2%，Iron 盒 20%、没有免费铸造。早期白名单支持者就算不持有 RGBStone，也能领 1 个 Iron 盒，先到先得。开盒要签一次 BTC 钱包（0 Gas）。开盒和转赠截止看活动页倒计时，到点没开的盒子销毁，官帖没写具体几点。\n\nSatSea 接口：地板约 36,600 sats（昨约 40,000），封存约 6,050 枚、3,712 人（昨约 6,002／3,676）。\n\n3⃣ The Eyes：铸造临时暂停，要再压图、去掉平台费 @TheEyesBTC ⭐⭐\n\n后续。昨天写的是公开铸已开。北京 12/10 06:29，@TheEyesBTC 发帖说铸造费用太高，先临时暂停铸造，接着压缩作品，并争取把平台费整个去掉。已经铸了的不受影响。第一只 Ape 已经出了，剩下 9 只还按原计划留在这次铸造里。什么时候重开，只说了 More soon。\n\n（12/9 还在开铸，12/10 早上先停了）\n\n4⃣ Satlings：买单墙开了，领取官称 12 月 16 日 @SatlingsRGB ⭐⭐\n\n后续。北京 12/11 04:01，@SatlingsRGB 发帖说买单墙开了：存入 BTC、挂买单，在 12 月 16 日领取开放前看着墙堆起来，第一批卖家会碰上已经在等的买单。入口：trade.satlings.xyz\n\n北京 12/10 22:37 又开了 10 万 $SATLINGS 抽奖，10 人平分、每人 1 万，回复里贴自己的 Satling 就能参加，快照后抽，奖金领取开了再发。12/10 13:40 官号讲了一条规则：快照时，挖矿的钱包得真拿着那个 Satling，挖到的才算；已经看到同一个金色被好几个钱包报上来了。\n\n快照仍是区块 980,000。至交稿时比特币高度 979,602，还差约 398 块（昨约 529）。\n\n凌晨官号连发两条打假：一个叫「SatlingsXyz OFFICIAL SUPPORT」的 Telegram 群，6,515 人，实时复制官方消息装官方，还在推「wallet fix」链接，官号说那是盗币链接。领取只在 trade.satlings.xyz。\n\nSatSea 接口：地板约 9,000 sats（昨约 10,500），封存约 1,919 枚、829 人（昨约 1,863／804）。\n\n📡 雷达\n· Stacks：官号说 4.1 已在比特币区块 979,500 激活，新合约只能用 Clarity 7，持有人不用操作。11 月写过它的升级投票，这次是激活落地\n· UniSat 创始人 @lorenzonical：brc-20 单步转账投票结果，支持开启的是维持现状的三倍，会按结果调开发优先级，没说已经打开\n· SecretWiz：官号说版税攒下的 sats 自己再配一份，翻倍拿去做 $WIZ 流动性，目标 WIZ/USDT 池；自称今天 31 笔成交、累计 400 笔\n· Qrystal（@QrystalRGB）：白名单接口显示铸造已开（北京 12/10 19:00 起），总量 21,000，公售 6,430 sats。站点自己写着实验性、未审计，Qrystal 在钱包和浏览器里看不到，vault 文件丢了资产就冻死。官号帖写过 113 minted，接口没给已铸数\n· $RGB 水龙头：现约已领 203.28M／210M（约 96.8%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nUniSat 这边能在测试网把 RGB 流程走一遍，主网 USDT 还没给日子。The Eyes 嫌费用高先停了。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131162053004148831"
     }
    ]
   },
@@ -1437,14 +1476,14 @@
    "high_risk": false,
    "url": "https://x.com/jumperapp",
    "official_handle": "@jumperapp",
-   "ticker": null,
+   "ticker": "$JUMP",
    "ca": null,
-   "score": 6,
-   "mentions": 2,
-   "authors": 2,
+   "score": 9,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-12-08T22:37:03+08:00",
-   "last_seen_iso": "2026-12-09T09:08:02+08:00",
-   "summary": "Jumper 这次真要 TGE 了，本周将推出空投检查器（yujuhao 称），与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。",
+   "last_seen_iso": "2026-12-11T06:37:24+08:00",
+   "summary": "Jumper 这次真要 TGE 了，本周将推出空投检查器（yujuhao 称），与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。Jumper 第 3 次提及：rektdiomedes 称 $JUMP 空投检查器将于明日（2026-12-12）上线，具体钟点与入口未公布；与 12-08 首提的本周开放领取资格查询、12-09 第 2 次的本周推出检查器互相印证并落到具体日期。检查入口与代币 CA 仍以 @jumperapp 官方为准，首提所记 Solana CA 未经官网核实，领取前谨防仿冒检查页。",
    "handles": [
     {
      "name": "ETH116688",
@@ -1453,6 +1492,10 @@
     {
      "name": "yujuhao",
      "id": "@zsygtbbbbot"
+    },
+    {
+     "name": "rektdiomedes",
+     "id": "@rektdiomedes"
     }
    ],
    "tags": [
@@ -1477,6 +1520,15 @@
      "text_zh": "jump 这次真的是要 TGE 了\n\n这周将推出空投检查器\n\n急需回血啊，饿晕过去了",
      "text_en": "Jumper 第 2 次提及（每日空投/New Airdrop🪂 @yujuhao）：称 Jumper 这次真要 TGE 了，本周将推出空投检查器，与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。",
      "url": "https://x.com/yujuhao/status/2130469477141917727"
+    },
+    {
+     "id": "tg-978001644",
+     "who_name": "rektdiomedes",
+     "who_id": "@rektdiomedes",
+     "time": "2026-12-11T06:37:24+08:00",
+     "text_zh": "Jumper 第 3 次提及：rektdiomedes 称 $JUMP 空投检查器将于明日（2026-12-12）上线，具体钟点与入口未公布；与 12-08 首提的本周开放领取资格查询、12-09 第 2 次的本周推出检查器互相印证并落到具体日期。检查入口与代币 CA 仍以 @jumperapp 官方为准，首提所记 Solana CA 未经官网核实，领取前谨防仿冒检查页。",
+     "text_en": "Crypto + Macro Stuff I'm Looking At Today\n\n...\n\n- Fed raised 25 bps yesterday\n\n- Core CPI comes in at 2.9% today, and Headline at 3.7%, their highest levels since May of this year\n\n- Assets getting crushed in wake of above\n\n- $QQQ at $632.60\n\n- $JUMP airdrop checker goes live tomorrow (excited for this)\n\n- And continued focus on upcoming $VAR airdrop as well \n\n- Chinese AI startup DeepSeek seeking to list in Shanghai at $250B apparently (h/t zerohedge)\n\n- BOJ apparently going to raise rates from 1.25% to 1.50%\n\n- House Democrats introduce legislation to raise minimum wage from $7.25 to $25.00 per hour (this is actually a fascinating subject if you really dive into it)\n\n- House also just passed a bill to ban Chinese cars from the US until at least 2042\n\n- Perpltrade announces they are shutting down, less than a year after raising 8 figures\n\n- Several former UFC fighters have been indicted for fight-rigging\n\n- US House passes ban on gov officials buying stocks\n\n- CITI forecasts the Fed to pivot later this year, predicting 75 bps of cuts\n\n- Seeing lot of debate about how hawkish vs not-hawkish Warsh's comments were yesterday\n\n- In that same vein, am seeing absolute carnage among RE Bros on the TL, and seeing even the most pro-hike \"real estate is too expensive\" types from the last two years now saying the Fed is making a mistake continuing to hike (I agree obviously, but I do think its going to give us some very interesting opportunities to make money by capilazing on that mistake)\n\n- ExtendedApp announces $7.5M buyback program\n\n- DefiLlama launches 'quantum readiness tracker' (link below)\n\n- My bros at protocol_fx/FX100/AladdinDAO just released the new mobile UI for the FX100 testnet! \n\n- Apparently the death of Ondo Finance's Nathan Allman has created a big mess re: control of the estate/Ondo/etc (link below)\n\n- Also Ondo has introduced Ondo Prime, a platform for enabling users to mint and redeem tokenized stocks and ETF's and etc\n\n- Saw several tweets today full of data on how just poorly most sports betters do, and just how massive the industry is getting... is wild...\n\n- @Mezzanine_fi launches their second market - the OnRe Optimizer\n\n- Venture investments into robotics + physical AI hit $50B in the first 9 months of 2026 (h/t Kobeissi)\n\n- Obscene reports coming out regarding the extent of Medicaid in-home care fraud in NYC and similar places - apparently 11% of all jobs in NYC are now in-home care, many of which are six figures in pay and don't even get taxed, in yet another example of America's public trust and social cohesion evaporating (I do maintain hope/optimism in certain ways though)\n\n- Ethena announced a big new partnership with Tether, including Tether buying up to 3% of the $ENA token supply\n\n- Mantle rolls out their quantum-resistance plans (as have a number of other prominent chains)\n\n- $VVV says token emissions will halve in 2027\n\n- Finally, it looks like lawmakers are seriously considering trying to restrict AI access, shut down open-source stuff, etc - and seeing interesting predictions that this may really allow crypto to shine via decentralized, permissionless crypto-AI synthesis\n\nConclusion\n\nWild times lads!\n\nEasy to get disheartened, but you just gotta remember that every development that looks bad on the surface holds some other layer that can be a blessing...\n\nAs things get crazier and crazier the volatility and fluidity will allow for massive opportunities to capitalize and make money...\n\nBut yeah...\n\nHonored to sail these choppy brypto seas with you as always 💪🫡",
+     "url": "https://x.com/rektdiomedes/status/2131156347970273414"
     }
    ]
   },
@@ -1970,7 +2022,7 @@
    "official_handle": "@BullpenFi",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-08T07:46:06+08:00",
@@ -2007,7 +2059,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-08T07:46:06+08:00",
@@ -2044,7 +2096,7 @@
    "official_handle": "@xverse",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-08T07:30:03+08:00",
@@ -2080,7 +2132,7 @@
    "official_handle": "@ponsdotfamily",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-08T07:06:47+08:00",
@@ -4282,11 +4334,11 @@
    "ticker": null,
    "ca": null,
    "score": 7,
-   "mentions": 8,
+   "mentions": 9,
    "authors": 4,
    "first_seen_iso": "2026-12-06T11:53:05+08:00",
-   "last_seen_iso": "2026-12-10T06:09:29+08:00",
-   "summary": "The Eyes 第 2 次提及：21k Bitcoin Ordinals 免费铸造白名单申请将于明天截止，入口 eyes4384.com/whitelist，官方号 @TheEyesBTC。观心（@8x8x8_x）12/07 18:39 第 3 次提及（新提及者）：Free Mint 12 月 9 日 07:00 开铸（白名单轮先行，白单申请 12 月 7 日截止），2.1 万张中藏 10 张传奇图可领 BAYC/MAYC。LiuXing（@ETH116688）12/07 22:10 第 4 次提及：称与项目方私信拿到 15 个社区白名单名额抽给社区，参与须关注官方号、点赞转推、加入 Discord 并留 BTC Taproot 地址，12 月 8 日 19:00 前开奖收地址交表；奖池细化为 4 只 BAYC 加 6 只 MAYC，铸到 10 张传奇之眼之一可领一只；LiuXing 称 12 月 8 日开打，与此前 12 月 9 日 07:00 开铸说法冲突、两说法并存。观心（@8x8x8_x）12/08 07:30 第 5 次提及：官称周二（12 月 8 日）Free Mint 21,000 枚 Ordinals，10 张传奇图对应 Ape 奖池，细则在 Discord、具体开铸钟点官帖尚未写死；与第 3 次提及的北京时间 12 月 9 日 07:00 开铸口径仍并存，今日 19:00 前 LiuXing 社区 15 个白名单开奖收地址照旧。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 6 次提及：官方铸造链接已于 2026-12-09 06:00（2PM PST）放出、白名单已关，21,000 枚中 10 只传奇对应 4 BAYC/6 MAYC；平台费用杂项合计约 11U（博主口径）；06:00 口径与此前官网倒计时 07:00 不一致，入口以官方渠道为准。风险警示：The Eyes 第 7 次提及，今早 06:00 已开白名单铸造、官号称公开铸造 09:00 开，但算上铭刻费与平台费每个约 11 美元，官号也发帖承认有人看到的铭刻成本比预期高；参与前先核对官方入口与实际总成本。风险警示：The Eyes 第 8 次提及（观心☯️ @8x8x8_x，12/10 06:09，BTC 生态日报）：公开铸已于 12/9 09:03 开放，第一只传奇 Eye #2120 持有人拿到 Mutant Ape #13552 并已转到中奖者钱包，10 只传奇已出 1 只剩 9 只；项目免费铸但铭文费比预想高，另付铭文费与平台费。累计 8 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-11T07:00:07+08:00",
+   "summary": "The Eyes 第 2 次提及：21k Bitcoin Ordinals 免费铸造白名单申请将于明天截止，入口 eyes4384.com/whitelist，官方号 @TheEyesBTC。观心（@8x8x8_x）12/07 18:39 第 3 次提及（新提及者）：Free Mint 12 月 9 日 07:00 开铸（白名单轮先行，白单申请 12 月 7 日截止），2.1 万张中藏 10 张传奇图可领 BAYC/MAYC。LiuXing（@ETH116688）12/07 22:10 第 4 次提及：称与项目方私信拿到 15 个社区白名单名额抽给社区，参与须关注官方号、点赞转推、加入 Discord 并留 BTC Taproot 地址，12 月 8 日 19:00 前开奖收地址交表；奖池细化为 4 只 BAYC 加 6 只 MAYC，铸到 10 张传奇之眼之一可领一只；LiuXing 称 12 月 8 日开打，与此前 12 月 9 日 07:00 开铸说法冲突、两说法并存。观心（@8x8x8_x）12/08 07:30 第 5 次提及：官称周二（12 月 8 日）Free Mint 21,000 枚 Ordinals，10 张传奇图对应 Ape 奖池，细则在 Discord、具体开铸钟点官帖尚未写死；与第 3 次提及的北京时间 12 月 9 日 07:00 开铸口径仍并存，今日 19:00 前 LiuXing 社区 15 个白名单开奖收地址照旧。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 6 次提及：官方铸造链接已于 2026-12-09 06:00（2PM PST）放出、白名单已关，21,000 枚中 10 只传奇对应 4 BAYC/6 MAYC；平台费用杂项合计约 11U（博主口径）；06:00 口径与此前官网倒计时 07:00 不一致，入口以官方渠道为准。风险警示：The Eyes 第 7 次提及，今早 06:00 已开白名单铸造、官号称公开铸造 09:00 开，但算上铭刻费与平台费每个约 11 美元，官号也发帖承认有人看到的铭刻成本比预期高；参与前先核对官方入口与实际总成本。风险警示：The Eyes 第 8 次提及（观心☯️ @8x8x8_x，12/10 06:09，BTC 生态日报）：公开铸已于 12/9 09:03 开放，第一只传奇 Eye #2120 持有人拿到 Mutant Ape #13552 并已转到中奖者钱包，10 只传奇已出 1 只剩 9 只；项目免费铸但铭文费比预想高，另付铭文费与平台费。累计 8 次提及、4 人提及。风险警示：The Eyes 第 9 次提及，铸造因费用太高于 2026-12-10 06:29 临时暂停，项目方压缩作品并争取去掉平台费，已铸造的不受影响，第一只 Ape 已出、余 9 只仍留在此次铸造，重开时间只说尽快。",
    "handles": [
     {
      "name": "gn_zebraleyuan",
@@ -4303,6 +4355,10 @@
     {
      "name": "_mlnbro",
      "id": ""
+    },
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
     }
    ],
    "tags": [
@@ -4383,6 +4439,15 @@
      "text_zh": "BTC 生态日报 No.071｜12.10\n\n今天最大的事：The Eyes 白名单和公开铸都开了，第一只传奇对应的 Mutant Ape 已经转到中奖者钱包。Satlings 交易市场也上线了，不过交易要等快照后领取开了才跟着开。\n\n1⃣ The Eyes：公开铸已开，第一只 Ape 已到账 @TheEyesBTC ⭐⭐⭐\n\n后续。昨天交稿时铸造链接还没放。北京 12/9 06:00，@TheEyesBTC 发帖说白名单铸造已开；Gamma 发射台有限制，先放 10,000 枚，剩下的另开一页。09:03 官号说公开铸已开，不用白名单。\n\n06:14 官号说第一只传奇出来了：Eye #2120 的持有人拿到 Mutant Ape #13552，当时 1 只已出、还剩 9 只。23:00 官号祝贺 @Powerwizard420，称这只 Ape 已转到他钱包。\n\n官号 12/9 也承认铭文费比预想的高，项目本身仍是免费铸，另付铭文费和平台费。（说是免费，链上那笔不便宜）\n\n公开铸官帖：x.com/TheEyesBTC/sta…\n\n2⃣ Satlings：交易市场上线，前十挖矿再分 40 万 @SatlingsRGB ⭐⭐⭐\n\n后续。北京 12/9 13:23，@SatlingsRGB 发帖，投票里 72.9% 想要能交易的市场，市场已上线：trade.satlings.xyz 。充值已开，board 已开。领取仍在区块 980,000 快照之后，交易跟着领取走。交稿时比特币高度 979,471，离快照还差约 529 块（昨约 665）。\n\n22:21 又公布 Season Zero 前十挖矿赛：快照时 board 上前 10 个钱包分 40 万 $SATLINGS，从生态份额出，叠在平时 1 ore = 1 $SATLINGS 上面。第 1 名 10 万，第 2 名 7.5 万，第 3 名 5 万，第 4 到 10 名各 2.5 万。官称当前第 1 名 139,510 ore。\n\n3⃣ Quantum：铸造已开，接口只显示已铸 14 枚 @OrdPqsb ⭐⭐\n\n后续。昨天写的是 999 个预约席卖完，铸造日期还没说。北京 12/9 11:27，@OrdPqsb 发帖「Quantum mint is LIVE」，@t_wixie 转发了。入口 ordpqsb.com/quantum 。\n\n同一天 10:50，@OrdPqsb 说对所有人再开 48 小时，然后烧掉剩下的，并给预约席空投。回复里说要用持有预约席的钱包签名，再提交金库，不另收费；市场要等预约席都拿到 NFT 才开。\n\nordpqsb 的 drop 接口：状态 live，总量 10,000，已铸 14，还剩 8,986，标价 6,491 sats。预约接口仍是已付 1,000、上限 999。（公开铸开了，铸出来的很少，预约席空投也还没看到结果）\n\n📡 雷达\n· RGBStone：官号说接下来 48 小时内拍一次快照，只有质押的进画面，还带一堆盲盒。地板约 40,000 sats（昨约 33,300），封存约 6,002 枚、3,676 人（昨约 5,594／3,387）\n· UNSEEN：官号说有个合作方上门，没点名。Sparks 快照最早今天 12/10（官帖是北京 12/9 晚发的，原话是最早明天）\n· Ord Dropz：官号确认，挂在 ord-dropz 上的 Ordinals 会出现在 OpenSea\n· $RGB 水龙头：现约已领 202.80M／210M（约 96.6%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nThe Eyes 那只 Ape 已经到账，Satlings 市场先开着给人测，领取还在快照后面。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
      "text_en": "The Eyes 第 8 次提及（观心☯️ @8x8x8_x，BTC 生态日报，风险警示）：公开铸已于 12/9 09:03 开放，第一只传奇 Eye #2120 持有人拿到 Mutant Ape #13552 并已转到中奖者钱包，10 只传奇已出 1 只剩 9 只；项目免费铸但铭文费比预想高，另付铭文费与平台费。@TheEyesBTC",
      "url": "https://x.com/8x8x8_x/status/2130786930799661518"
+    },
+    {
+     "id": "tg-978001645",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-11T07:00:07+08:00",
+     "text_zh": "BTC 生态日报 No.072｜12.11\n\n今天最大的事：UniSat 开了 RGB 公测，先在 Signet 测试网上试收发和发行 RGB 测试资产，测试到 12 月 17 日。RGBStone 公布第三家合作方 MASK/OFF，盲盒已经能开。\n\n1⃣ UniSat：RGB 公测开了，先在 Signet 上试 @unisat_wallet ⭐⭐⭐\n\n北京 12/10 18:26，@unisat_wallet 发帖：UniSat 钱包现在支持 RGB，可以在 Bitcoin Signet 上收发 RGB 测试资产，也能用 UniSat Inscribe 发行自己的测试资产。测试时间 12 月 10 日到 17 日。\n\n怎么试：把 UniSat 钱包更新到 v1.9.0，右上角切到 Bitcoin Signet，在 Assets → RGB 里点 Enable RGB，再去 Signet 水龙头领点测试币。收的时候不是给地址，是在钱包里生成一张 RGB invoice 发给对方。教程：docs.unisat.io/misc/articles/…\n\n官方的说法是，USDT 会以桥接 RGB 资产的形式上比特币，主网上线后在 UniSat 里收发的步骤跟这次测试的一样。这次测试里的币（包括付手续费用的 BTC）都是测试网资产，没有价值，测试里也没有 USDT。主网 USDT 还是没给新日期。\n\n同一天 19:18，MASKED 开发者 @ratsonchain 发帖，说已经在 Signet 上把 RGB USDT 从 MASKED 转到了 UniSat。（钱包先能试了，主网上的 U 还得等）\n\n官帖：x.com/unisat_wallet/…\n\n2⃣ RGBStone：第三家合作方 MASK/OFF，盲盒已开 @RGB_Stone ⭐⭐⭐\n\n后续。昨天雷达写的是 48 小时内拍快照。快照已在 2026-12-10 03:51:28 UTC（北京 11:51）拍完。北京 12/10 22:13，@RGB_Stone 公布第三家合作方 @MaskOff_BTC：拿到 900 个免费铸造名额（官称占对方总量 10% 以上），另有几千个 40% OFF、20% OFF 白名单名额，都通过盲盒免费送。入口：rgbstone.com/campaigns/mask…\n\n按积分分三档盒子：Flare 盒 100% 中，Forge 盒总中奖率 62.2%，Iron 盒 20%、没有免费铸造。早期白名单支持者就算不持有 RGBStone，也能领 1 个 Iron 盒，先到先得。开盒要签一次 BTC 钱包（0 Gas）。开盒和转赠截止看活动页倒计时，到点没开的盒子销毁，官帖没写具体几点。\n\nSatSea 接口：地板约 36,600 sats（昨约 40,000），封存约 6,050 枚、3,712 人（昨约 6,002／3,676）。\n\n3⃣ The Eyes：铸造临时暂停，要再压图、去掉平台费 @TheEyesBTC ⭐⭐\n\n后续。昨天写的是公开铸已开。北京 12/10 06:29，@TheEyesBTC 发帖说铸造费用太高，先临时暂停铸造，接着压缩作品，并争取把平台费整个去掉。已经铸了的不受影响。第一只 Ape 已经出了，剩下 9 只还按原计划留在这次铸造里。什么时候重开，只说了 More soon。\n\n（12/9 还在开铸，12/10 早上先停了）\n\n4⃣ Satlings：买单墙开了，领取官称 12 月 16 日 @SatlingsRGB ⭐⭐\n\n后续。北京 12/11 04:01，@SatlingsRGB 发帖说买单墙开了：存入 BTC、挂买单，在 12 月 16 日领取开放前看着墙堆起来，第一批卖家会碰上已经在等的买单。入口：trade.satlings.xyz\n\n北京 12/10 22:37 又开了 10 万 $SATLINGS 抽奖，10 人平分、每人 1 万，回复里贴自己的 Satling 就能参加，快照后抽，奖金领取开了再发。12/10 13:40 官号讲了一条规则：快照时，挖矿的钱包得真拿着那个 Satling，挖到的才算；已经看到同一个金色被好几个钱包报上来了。\n\n快照仍是区块 980,000。至交稿时比特币高度 979,602，还差约 398 块（昨约 529）。\n\n凌晨官号连发两条打假：一个叫「SatlingsXyz OFFICIAL SUPPORT」的 Telegram 群，6,515 人，实时复制官方消息装官方，还在推「wallet fix」链接，官号说那是盗币链接。领取只在 trade.satlings.xyz。\n\nSatSea 接口：地板约 9,000 sats（昨约 10,500），封存约 1,919 枚、829 人（昨约 1,863／804）。\n\n📡 雷达\n· Stacks：官号说 4.1 已在比特币区块 979,500 激活，新合约只能用 Clarity 7，持有人不用操作。11 月写过它的升级投票，这次是激活落地\n· UniSat 创始人 @lorenzonical：brc-20 单步转账投票结果，支持开启的是维持现状的三倍，会按结果调开发优先级，没说已经打开\n· SecretWiz：官号说版税攒下的 sats 自己再配一份，翻倍拿去做 $WIZ 流动性，目标 WIZ/USDT 池；自称今天 31 笔成交、累计 400 笔\n· Qrystal（@QrystalRGB）：白名单接口显示铸造已开（北京 12/10 19:00 起），总量 21,000，公售 6,430 sats。站点自己写着实验性、未审计，Qrystal 在钱包和浏览器里看不到，vault 文件丢了资产就冻死。官号帖写过 113 minted，接口没给已铸数\n· $RGB 水龙头：现约已领 203.28M／210M（约 96.8%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nUniSat 这边能在测试网把 RGB 流程走一遍，主网 USDT 还没给日子。The Eyes 嫌费用高先停了。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131162053004148831"
     }
    ]
   },
@@ -6357,7 +6422,7 @@
    "official_handle": "@ForecastFDN",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-12-04T13:10:28+08:00",
@@ -6548,11 +6613,11 @@
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 25,
+   "mentions": 26,
    "authors": 5,
    "first_seen_iso": "2026-12-04T07:30:37+08:00",
-   "last_seen_iso": "2026-12-11T05:28:22+08:00",
-   "summary": "Satlings 向 RGBStone Diamond Hands 快照抽出的 150 个免费铸造名额已公布结果：以区块 979,000 哈希为种子、按 Stone Honor 积分分层独立抽签（S/A/B 各 40、C 档 30，快照 3,278 个活跃封存地址），可在 satlings.xyz/check 核对钱包；白名单免费铸造已于 12/7 00:00 在 SatSea 开铸。观心 12/07 07:30 在 BTC 生态日报 No.068 里第 14 次提及：白名单免费铸造提前到 12 月 7 日北京时间中午 12:00 截止（原定 24 小时档期缩短）、过期作废，随后切公售（6,000 sats/个、每地址限 3 个、持续到 12 月 9 日 24:00）；开铸后约已铸 1,191/3,333、持有人 1,037，白单查询页须显示 SPOT BANKED 才算中白单。观心 12/07 08:28 第 15 次提及：已持有的可去 satlings.xyz/dig 挖矿（填持有 NFT 的钱包地址、编号 1–3333 与对应物种，每只每个区块挖一次并登记 Book of Finds，同物种矿脉产量翻倍，可用官网提示词交 AI 代理按区块哈希补挖）；现在挖的是矿石积分，比特币区块 980,000（约 6 天后）做持仓快照，之后开放 $SATLINGS 领取与矿石兑换，快照只认届时持仓钱包；稀有度黄金 10 只最稀、幽灵 366 只次之。二姐（@erjie22）12/07 08:54 第 16 次提及：复盘昨日抢 Satlings NFT 实测，用 Muse 与 Claude 各以 20 个号抢、各自只抢到 1 个，群内用 Grok Bot 的 20 个号抢到 18 个。二姐（@erjie22）12/07 11:34 第 17 次提及：免费领取今天中午 12:00 截止，12:00 开公售（每个钱包最多买 3 个、1 个约 2.8 美元）；挖矿已开始、只有持有 Satling 才能挖（每个区块挖一次、填持有 Satling 的钱包地址），比特币挖到第 980,000 个区块时官方快照、届时持有人可领 $SATLINGS 代币。Kithe（@kuk47377341）12/07 11:46 第 18 次提及：挖矿教程（satlings.xyz/dig 填地址、编号与种族点 Dig，种族与矿脉对上产量翻倍，出结果点 Record My Find 提交；现在挖 Ore、开放领取后换 $SATLINGS），今日 12:00 公售 6,000 sats 一只、每钱包最多 3 只。观心☯️（@8x8x8_x）12/07 12:01 第 19 次提及：公售正式开启，单价约 2.82 美元、单地址限铸 3 个，目前仍有余量、无白名单也可打，入口 satsea.xyz。二姐（@erjie22）12/07 20:47 第 20 次提及：⚠️风险警示：979,000 区块 300 个白名单 38 秒被脚本抢满、今日公售 3 分钟售罄且筹码集中于个别人（一人几百个），配图二级挂单 0.00013 BTC（约 6.13 美元），持有人表示再等三天不行就撤。观心☯️（@8x8x8_x）12/08 07:00 第 21 次提及：12/8 日报——已铸完 3,333 枚、持有人 1,763；Diamond Hands 已封存 1,369 枚、652 人参与，早鸟加成 25% 至 12 月 13 日；官方已在 RGBmap 注册合集，下一步为区块 980,000 快照；挖矿 Book of Finds 已验证矿石 1,047,128、1,989 只 Satling 在矿中，数据同步至区块 979,152。观心☯️（@8x8x8_x）12/09 07:00 第 22 次提及：12/9 日报称 $SATLINGS 已在比特币上线、发行 1 亿枚硬顶，领取在区块 980,000 快照后开放（每钱包一次、30 天内领取、交易在领取后打开，挖矿继续）；Satlings board 测试版已展示钱包登录、领取、订单簿与公开账本（演示数据）；Diamond Hands 已封存 1,582 枚、731 人参与，早鸟 +25% 至 12 月 14 日（本帖口径，前帖为 12 月 13 日）；已铸完 3,333 枚、持有人 1,720、地板约 5.36 美元。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 23 次提及：$SATLINGS 分配为持有空投 25%、挖矿池 20%、board 流动性 15%、金库 30%、团队 10%（genesis 五笔，首笔转账在区块 979,297 确认）；交稿时链高 979,335、距 980,000 快照约 665 块，board 为托管测试版；SatSea 地板约 11,300 sats、持有人约 1,720、封存约 1,582 枚；Diamond Hands 早鸟 +25% 本帖口径至 2026-12-13（与第 22 次 2026-12-14 口径冲突，以项目方为准）。观心☯️（@8x8x8_x）12/10 06:07 第 24 次提及：Season Zero 头号挖矿竞赛在区块 980,000 落地时按榜单前 10 名分 400,000 枚奖金池，Agent kit 已上线可按每个新比特币区块自动挖矿记录，交易市场开放测试、存款已开放，领取仍在区块 980,000 快照之后。累计 24 次提及、7 人提及。风险警示：Satlings 第 25 次提及，观心 12/11 日报称自称官方支持的 Telegram 群为假冒、其 wallet fix 链接为盗币链接，唯一官方 Telegram 以官方简介为准、官方不会先私信；同帖新动态包括今 04:01 买单墙开放（存 BTC 挂买单，12 月 16 日领取开放时第一批卖家先遇买单墙）、Satlings Lens 上线可查地址的 Book of Finds 排名与矿石/挖掘次数及合约与 1 亿固定总量、快照只计持有该 satling 的钱包挖出的发现、100,000 枚抽奖在区块 980,000 快照后选出并于 12 月 16 日领取开放时发放；Diamond Hands 已封存 1,919 枚、829 人参与，早鸟 +25% 至 12 月 14 日；地板约 0.000090 BTC、持有人 1,676、挂单 287 枚。",
+   "last_seen_iso": "2026-12-11T07:00:07+08:00",
+   "summary": "Satlings 向 RGBStone Diamond Hands 快照抽出的 150 个免费铸造名额已公布结果：以区块 979,000 哈希为种子、按 Stone Honor 积分分层独立抽签（S/A/B 各 40、C 档 30，快照 3,278 个活跃封存地址），可在 satlings.xyz/check 核对钱包；白名单免费铸造已于 12/7 00:00 在 SatSea 开铸。观心 12/07 07:30 在 BTC 生态日报 No.068 里第 14 次提及：白名单免费铸造提前到 12 月 7 日北京时间中午 12:00 截止（原定 24 小时档期缩短）、过期作废，随后切公售（6,000 sats/个、每地址限 3 个、持续到 12 月 9 日 24:00）；开铸后约已铸 1,191/3,333、持有人 1,037，白单查询页须显示 SPOT BANKED 才算中白单。观心 12/07 08:28 第 15 次提及：已持有的可去 satlings.xyz/dig 挖矿（填持有 NFT 的钱包地址、编号 1–3333 与对应物种，每只每个区块挖一次并登记 Book of Finds，同物种矿脉产量翻倍，可用官网提示词交 AI 代理按区块哈希补挖）；现在挖的是矿石积分，比特币区块 980,000（约 6 天后）做持仓快照，之后开放 $SATLINGS 领取与矿石兑换，快照只认届时持仓钱包；稀有度黄金 10 只最稀、幽灵 366 只次之。二姐（@erjie22）12/07 08:54 第 16 次提及：复盘昨日抢 Satlings NFT 实测，用 Muse 与 Claude 各以 20 个号抢、各自只抢到 1 个，群内用 Grok Bot 的 20 个号抢到 18 个。二姐（@erjie22）12/07 11:34 第 17 次提及：免费领取今天中午 12:00 截止，12:00 开公售（每个钱包最多买 3 个、1 个约 2.8 美元）；挖矿已开始、只有持有 Satling 才能挖（每个区块挖一次、填持有 Satling 的钱包地址），比特币挖到第 980,000 个区块时官方快照、届时持有人可领 $SATLINGS 代币。Kithe（@kuk47377341）12/07 11:46 第 18 次提及：挖矿教程（satlings.xyz/dig 填地址、编号与种族点 Dig，种族与矿脉对上产量翻倍，出结果点 Record My Find 提交；现在挖 Ore、开放领取后换 $SATLINGS），今日 12:00 公售 6,000 sats 一只、每钱包最多 3 只。观心☯️（@8x8x8_x）12/07 12:01 第 19 次提及：公售正式开启，单价约 2.82 美元、单地址限铸 3 个，目前仍有余量、无白名单也可打，入口 satsea.xyz。二姐（@erjie22）12/07 20:47 第 20 次提及：⚠️风险警示：979,000 区块 300 个白名单 38 秒被脚本抢满、今日公售 3 分钟售罄且筹码集中于个别人（一人几百个），配图二级挂单 0.00013 BTC（约 6.13 美元），持有人表示再等三天不行就撤。观心☯️（@8x8x8_x）12/08 07:00 第 21 次提及：12/8 日报——已铸完 3,333 枚、持有人 1,763；Diamond Hands 已封存 1,369 枚、652 人参与，早鸟加成 25% 至 12 月 13 日；官方已在 RGBmap 注册合集，下一步为区块 980,000 快照；挖矿 Book of Finds 已验证矿石 1,047,128、1,989 只 Satling 在矿中，数据同步至区块 979,152。观心☯️（@8x8x8_x）12/09 07:00 第 22 次提及：12/9 日报称 $SATLINGS 已在比特币上线、发行 1 亿枚硬顶，领取在区块 980,000 快照后开放（每钱包一次、30 天内领取、交易在领取后打开，挖矿继续）；Satlings board 测试版已展示钱包登录、领取、订单簿与公开账本（演示数据）；Diamond Hands 已封存 1,582 枚、731 人参与，早鸟 +25% 至 12 月 14 日（本帖口径，前帖为 12 月 13 日）；已铸完 3,333 枚、持有人 1,720、地板约 5.36 美元。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 23 次提及：$SATLINGS 分配为持有空投 25%、挖矿池 20%、board 流动性 15%、金库 30%、团队 10%（genesis 五笔，首笔转账在区块 979,297 确认）；交稿时链高 979,335、距 980,000 快照约 665 块，board 为托管测试版；SatSea 地板约 11,300 sats、持有人约 1,720、封存约 1,582 枚；Diamond Hands 早鸟 +25% 本帖口径至 2026-12-13（与第 22 次 2026-12-14 口径冲突，以项目方为准）。观心☯️（@8x8x8_x）12/10 06:07 第 24 次提及：Season Zero 头号挖矿竞赛在区块 980,000 落地时按榜单前 10 名分 400,000 枚奖金池，Agent kit 已上线可按每个新比特币区块自动挖矿记录，交易市场开放测试、存款已开放，领取仍在区块 980,000 快照之后。累计 24 次提及、7 人提及。风险警示：Satlings 第 26 次提及，买单墙已于 2026-12-11 04:01 开放（trade.satlings.xyz，存 BTC 挂买单等 12-16 领取开放）；另开 10 万枚抽奖，10 人平分、回复贴自己的 Satling 参加、快照后抽；快照时挖矿钱包须真持有该 Satling 才计入。假冒官方支持 Telegram 群与 wallet fix 盗币链接警告与第 25 次相同，领取只认 trade.satlings.xyz。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -6819,6 +6884,15 @@
      "text_zh": "Satlings 日报 · 12/11\n\n✅ 市场：地板 0.000090 BTC（约 $4.25）\n▪️市值约 0.3000 BTC（约 $1.42 万）\n▪️累计成交约 0.2903 BTC（约 $1.37 万）\n▪️已铸完 3,333 / 3,333；持有人 1,676；挂单 287（8.6%）\n▪️SatSea 上目前 3,322 枚，另有 11 枚不在该平台\n\n💱 近况\n▪️最近 24 小时（昨 05:22–今 05:22）：43 笔成交，合计约 0.0044 BTC\n▪️成交多在 0.000098–0.000103 BTC；最高出价低于地板，价差不小，仅供参考\n▪️Diamond Hands 此刻已封存 1,919 枚、829 人参与，早鸟 +25% 至 12 月 14 日，入口：https://satsea.xyz/?ref=TBUPG\n\n📢 Satlings 动态\n👉 今 04:01 买单墙开放：存入 BTC、挂买单，在 12 月 16 日领取开放前看买单墙堆起来；第一批卖家会遇到已经在等的买单\nhttps://x.com/SatlingsRGB/status/2131117027972841940\n\n👉 今 01:27 官方提醒：自称「SatlingsXyz OFFICIAL SUPPORT」的 Telegram 群是假冒的，唯一官方 Telegram 在官方简介里，官方不会先私信。今 01:35 再提醒该假群推的「wallet fix」链接是盗币链接，不要连接钱包\nhttps://x.com/SatlingsRGB/status/2131078248490762615\nhttps://x.com/SatlingsRGB/status/2131080275203690899\n\n👉 昨 22:37 抽奖 100,000 $SATLINGS：10 个名额，每个 10,000。回复自己的 satling 即可参加；区块 980,000 快照后选出获奖者，12 月 16 日领取开放时发放\nhttps://x.com/SatlingsRGB/status/2131035590141571200\n\n👉 昨 19:25 Satlings Lens 上线：贴任意比特币地址，可看 Book of Finds 排名、矿石和挖掘次数；同页还有 $SATLINGS 合约、固定总量 100,000,000 和五个封印的实时状态\nhttps://x.com/SatlingsRGB/status/2130987233431986521\n\n👉 昨 13:40 快照规则：一次挖掘只有在挖它的钱包确实持有那只 satling 时才计数；用别人的 satling 挖出的发现会在快照时剔除\nhttps://x.com/SatlingsRGB/status/2130900489231540441\n\n👉 昨 11:43 不用把 satlings 提到别处：快照统计每一只 satling，不论在 SatSea、挂单、封存还是自己钱包里\nhttps://x.com/SatlingsRGB/status/2130871112091537494\n\n👉 昨 10:12 市场内可把 $SATLINGS 或 BTC 转给其他用户，即时、免费；还在 SatSea 上的 satling 可以开平台领取工单\nhttps://x.com/SatlingsRGB/status/2130848060406440376",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2131138967705981048"
+    },
+    {
+     "id": "tg-978001645",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-11T07:00:07+08:00",
+     "text_zh": "BTC 生态日报 No.072｜12.11\n\n今天最大的事：UniSat 开了 RGB 公测，先在 Signet 测试网上试收发和发行 RGB 测试资产，测试到 12 月 17 日。RGBStone 公布第三家合作方 MASK/OFF，盲盒已经能开。\n\n1⃣ UniSat：RGB 公测开了，先在 Signet 上试 @unisat_wallet ⭐⭐⭐\n\n北京 12/10 18:26，@unisat_wallet 发帖：UniSat 钱包现在支持 RGB，可以在 Bitcoin Signet 上收发 RGB 测试资产，也能用 UniSat Inscribe 发行自己的测试资产。测试时间 12 月 10 日到 17 日。\n\n怎么试：把 UniSat 钱包更新到 v1.9.0，右上角切到 Bitcoin Signet，在 Assets → RGB 里点 Enable RGB，再去 Signet 水龙头领点测试币。收的时候不是给地址，是在钱包里生成一张 RGB invoice 发给对方。教程：docs.unisat.io/misc/articles/…\n\n官方的说法是，USDT 会以桥接 RGB 资产的形式上比特币，主网上线后在 UniSat 里收发的步骤跟这次测试的一样。这次测试里的币（包括付手续费用的 BTC）都是测试网资产，没有价值，测试里也没有 USDT。主网 USDT 还是没给新日期。\n\n同一天 19:18，MASKED 开发者 @ratsonchain 发帖，说已经在 Signet 上把 RGB USDT 从 MASKED 转到了 UniSat。（钱包先能试了，主网上的 U 还得等）\n\n官帖：x.com/unisat_wallet/…\n\n2⃣ RGBStone：第三家合作方 MASK/OFF，盲盒已开 @RGB_Stone ⭐⭐⭐\n\n后续。昨天雷达写的是 48 小时内拍快照。快照已在 2026-12-10 03:51:28 UTC（北京 11:51）拍完。北京 12/10 22:13，@RGB_Stone 公布第三家合作方 @MaskOff_BTC：拿到 900 个免费铸造名额（官称占对方总量 10% 以上），另有几千个 40% OFF、20% OFF 白名单名额，都通过盲盒免费送。入口：rgbstone.com/campaigns/mask…\n\n按积分分三档盒子：Flare 盒 100% 中，Forge 盒总中奖率 62.2%，Iron 盒 20%、没有免费铸造。早期白名单支持者就算不持有 RGBStone，也能领 1 个 Iron 盒，先到先得。开盒要签一次 BTC 钱包（0 Gas）。开盒和转赠截止看活动页倒计时，到点没开的盒子销毁，官帖没写具体几点。\n\nSatSea 接口：地板约 36,600 sats（昨约 40,000），封存约 6,050 枚、3,712 人（昨约 6,002／3,676）。\n\n3⃣ The Eyes：铸造临时暂停，要再压图、去掉平台费 @TheEyesBTC ⭐⭐\n\n后续。昨天写的是公开铸已开。北京 12/10 06:29，@TheEyesBTC 发帖说铸造费用太高，先临时暂停铸造，接着压缩作品，并争取把平台费整个去掉。已经铸了的不受影响。第一只 Ape 已经出了，剩下 9 只还按原计划留在这次铸造里。什么时候重开，只说了 More soon。\n\n（12/9 还在开铸，12/10 早上先停了）\n\n4⃣ Satlings：买单墙开了，领取官称 12 月 16 日 @SatlingsRGB ⭐⭐\n\n后续。北京 12/11 04:01，@SatlingsRGB 发帖说买单墙开了：存入 BTC、挂买单，在 12 月 16 日领取开放前看着墙堆起来，第一批卖家会碰上已经在等的买单。入口：trade.satlings.xyz\n\n北京 12/10 22:37 又开了 10 万 $SATLINGS 抽奖，10 人平分、每人 1 万，回复里贴自己的 Satling 就能参加，快照后抽，奖金领取开了再发。12/10 13:40 官号讲了一条规则：快照时，挖矿的钱包得真拿着那个 Satling，挖到的才算；已经看到同一个金色被好几个钱包报上来了。\n\n快照仍是区块 980,000。至交稿时比特币高度 979,602，还差约 398 块（昨约 529）。\n\n凌晨官号连发两条打假：一个叫「SatlingsXyz OFFICIAL SUPPORT」的 Telegram 群，6,515 人，实时复制官方消息装官方，还在推「wallet fix」链接，官号说那是盗币链接。领取只在 trade.satlings.xyz。\n\nSatSea 接口：地板约 9,000 sats（昨约 10,500），封存约 1,919 枚、829 人（昨约 1,863／804）。\n\n📡 雷达\n· Stacks：官号说 4.1 已在比特币区块 979,500 激活，新合约只能用 Clarity 7，持有人不用操作。11 月写过它的升级投票，这次是激活落地\n· UniSat 创始人 @lorenzonical：brc-20 单步转账投票结果，支持开启的是维持现状的三倍，会按结果调开发优先级，没说已经打开\n· SecretWiz：官号说版税攒下的 sats 自己再配一份，翻倍拿去做 $WIZ 流动性，目标 WIZ/USDT 池；自称今天 31 笔成交、累计 400 笔\n· Qrystal（@QrystalRGB）：白名单接口显示铸造已开（北京 12/10 19:00 起），总量 21,000，公售 6,430 sats。站点自己写着实验性、未审计，Qrystal 在钱包和浏览器里看不到，vault 文件丢了资产就冻死。官号帖写过 113 minted，接口没给已铸数\n· $RGB 水龙头：现约已领 203.28M／210M（约 96.8%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nUniSat 这边能在测试网把 RGB 流程走一遍，主网 USDT 还没给日子。The Eyes 嫌费用高先停了。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131162053004148831"
     }
    ]
   },
@@ -7877,7 +7951,7 @@
    "official_handle": "@nullsxyz",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 0,
    "mentions": 12,
    "authors": 6,
    "first_seen_iso": "2026-11-11T03:43:51+08:00",
@@ -13053,12 +13127,12 @@
    "official_handle": "@secretwiz_rgb",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 11,
+   "score": 4,
+   "mentions": 12,
    "authors": 2,
    "first_seen_iso": "2026-11-26T05:54:09+08:00",
-   "last_seen_iso": "2026-12-09T07:36:01+08:00",
-   "summary": "【高风险】SecretWiz 是新项目：RGB 像素巫师 UDA NFT，白名单免费铸预告 11/28，官网 secretwiz.xyz 已开放白名单登记。观心☯️（@8x8x8_x）11/26 05:54 在 BTC 生态日报 No.057 里发帖挖出（第 1 次提及，雷达首次收录）。⚠️ 混淆警示：日报明确警告切勿与 Shielded Wizards（@ShieldedWizBTC）混淆，称其为山寨新盘；参与前务必核对官方账号 @secretwiz_rgb 与官网 secretwiz.xyz。官方账号 @secretwiz_rgb（日报点名），卡片链接直链官方号。无 ticker / CA。第 2、3 次提及已随攒批计入。二姐（@erjie22）12/02 20:01 第 4 次提及：打 SecretWiz 需用 MASKED 钱包把公开余额转入 RGB 余额，公售 3u＋封装费 1.5u，入口 maskedwallet.com/rgb/launchpad/secretwiz。LiuXing（@ETH116688）12/02 20:39 第 5 次提及（新提及者）：开铸前 20 多分钟提醒——充值到 MASKED 钱包，别忘了同步区块、转入 RGB 余额，mint 直达链接 maskedwallet.com/rgb/launchpad/secretwiz。Cloris牛输记（@CLORIS88888）12/03 03:06 第 6 次提及已随攒批计入。观心☯️（@8x8x8_x）12/03 07:33 在 BTC 生态日报 No.064 里第 7 次提及：SecretWiz 已在 MASKED 开铸，4888 张、每钱包最多 2 张。LiuXing（@ETH116688）12/03 07:50 第 8 次提及：mint 只剩几百个，$WIZ 按稀有度分配——巫师越稀有、分配越多。LiuXing（@ETH116688）12/03 23:07 第 9 次提及：$WIZ 空投额度查询已开放，secretwiz.xyz 可查分配，MASKED NFT 市场已开。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 10 次提及：已售罄（12/3 14:39，4,888 张铸完），Grimoire 已上线，可查特质、稀有度与 $WIZ 份额；总量 2100 万枚、90% 按稀有度分给持有人。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 11 次提及：$WIZ 快照定在 2026-12-15 13:00 UTC（北京 21:00），按快照时持有的 SecretWiz NFT 算份额、可查预计份额，领取未开。累计 11 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-11T07:00:07+08:00",
+   "summary": "【高风险】SecretWiz 是新项目：RGB 像素巫师 UDA NFT，白名单免费铸预告 11/28，官网 secretwiz.xyz 已开放白名单登记。观心☯️（@8x8x8_x）11/26 05:54 在 BTC 生态日报 No.057 里发帖挖出（第 1 次提及，雷达首次收录）。⚠️ 混淆警示：日报明确警告切勿与 Shielded Wizards（@ShieldedWizBTC）混淆，称其为山寨新盘；参与前务必核对官方账号 @secretwiz_rgb 与官网 secretwiz.xyz。官方账号 @secretwiz_rgb（日报点名），卡片链接直链官方号。无 ticker / CA。第 2、3 次提及已随攒批计入。二姐（@erjie22）12/02 20:01 第 4 次提及：打 SecretWiz 需用 MASKED 钱包把公开余额转入 RGB 余额，公售 3u＋封装费 1.5u，入口 maskedwallet.com/rgb/launchpad/secretwiz。LiuXing（@ETH116688）12/02 20:39 第 5 次提及（新提及者）：开铸前 20 多分钟提醒——充值到 MASKED 钱包，别忘了同步区块、转入 RGB 余额，mint 直达链接 maskedwallet.com/rgb/launchpad/secretwiz。Cloris牛输记（@CLORIS88888）12/03 03:06 第 6 次提及已随攒批计入。观心☯️（@8x8x8_x）12/03 07:33 在 BTC 生态日报 No.064 里第 7 次提及：SecretWiz 已在 MASKED 开铸，4888 张、每钱包最多 2 张。LiuXing（@ETH116688）12/03 07:50 第 8 次提及：mint 只剩几百个，$WIZ 按稀有度分配——巫师越稀有、分配越多。LiuXing（@ETH116688）12/03 23:07 第 9 次提及：$WIZ 空投额度查询已开放，secretwiz.xyz 可查分配，MASKED NFT 市场已开。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 10 次提及：已售罄（12/3 14:39，4,888 张铸完），Grimoire 已上线，可查特质、稀有度与 $WIZ 份额；总量 2100 万枚、90% 按稀有度分给持有人。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 11 次提及：$WIZ 快照定在 2026-12-15 13:00 UTC（北京 21:00），按快照时持有的 SecretWiz NFT 算份额、可查预计份额，领取未开。累计 11 次提及、4 人提及。SecretWiz 第 12 次提及：官号称把版税攒下的 sats 自行再配一份、翻倍投入 WIZ 流动性，目标 WIZ/USDT 池；自称当日 31 笔成交、累计 400 笔。快照仍为 2026-12-15 21:00（北京）。",
    "handles": [
     {
      "name": "guanxin",
@@ -13075,6 +13149,10 @@
     {
      "name": "CLORIS88888",
      "id": ""
+    },
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
     }
    ],
    "tags": [
@@ -13180,6 +13258,15 @@
      "text_zh": "BTC 生态日报 No.070｜12.9\n\n今天最大的事：Satlings 的 $SATLINGS 已经在比特币上发出来了，总量 1 亿。The Eyes 北京今天 06:00 放铸造链接；Quantum 的 999 个预约席卖完了。\n\n1⃣ Satlings：$SATLINGS 已发行，快照还差约 665 块 @SatlingsRGB ⭐⭐⭐\n后续。北京 12/9 00:20，@SatlingsRGB 发帖称 $SATLINGS 已在比特币上线，发行 100,000,000，硬顶，首笔转账在区块 979,297 确认。分配在帖下回复里说了：持有空投 25%、挖矿池 20%、自家 board 流动性 15%、金库 30%、团队 10%。genesis 文件里正好是 25M／20M／15M／30M／10M 五笔。\n\n领取流程：区块 980,000 快照，之后在 Satlings board 用挖矿那个 BTC 地址登录领，每个钱包一次，期限 30 天，交易等领取开了再开。交稿时比特币高度 979,335，离快照还差约 665 块。board 目前是测试版、演示数据，官号自己说是托管的，好处是账本和提现队列公开可查。\n\nSatSea 接口：地板约 11,300 sats（昨约 12,800），持有人约 1,720（昨约 1,763），封存约 1,582 枚（昨约 1,368）。Diamond Hands 早鸟 +25% 到 12/13。\n\n2⃣ The Eyes：铸造链接北京今天 06:00 放出 @TheEyesBTC ⭐⭐\n\n后续。之前官称周二免费铸 21,000 枚。按美国太平洋时间算，周二下午 2 点就是北京今天 06:00。官号 05:00 那条帖写明，官方铸造链接 2PM PST／10PM GMT 在官方渠道放出。北京 01:15 官号说白名单已关。21,000 枚里藏 10 只传奇，4 只配 BAYC、6 只配 MAYC，铸到传奇就拿对应的 Ape。\n⚠️平台费用实际乱七八糟费用加起来11U了，有白的自己斟酌\n\n3⃣ Quantum：999 个预约席已卖完 @t_wixie ⭐⭐\n后续。昨天接口还剩约 81 席。@t_wixie 北京 12/8 08:31 发帖「999 Presale seats Sold out」。交稿时预约接口显示已付 1,000、剩 0，上限写的 999，比上限多 1，官号没解释。单价仍是 5,500 sats。这只是预约席，铸造日期官号还没说。（未实测）\n\n📡 雷达\n· SecretWiz：官号定 $WIZ 快照在 12/15 13:00 UTC（北京 21:00），按当时持有的 SecretWiz NFT 算份额，能查预计份额，领取还没开\n· Utexo：官号称与 ChangeNOW 合作，扩大比特币上 USDT 的入口；主网 USDT 日期仍没说\n· UNSEEN：第三期空投（20%）北京今天 10:00 开领\n· RGBStone：封存约 5,594 枚、3,387 人，地板约 33,300 sats（昨约 37,000）\n· $RGB 水龙头：现约已领 202.38M／210M（约 96.4%），接口结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n快照前先看好自己手里有几只，护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
      "text_en": "BTC 生态日报 No.070｜12.9\n\nSecretWiz 第 11 次提及（观心☯️ @8x8x8_x）：$WIZ 快照定在 2026-12-15 13:00 UTC（北京 21:00），按快照时持有的 SecretWiz NFT 算份额、可查预计份额，领取未开。@secretwiz_rgb",
      "url": "https://x.com/8x8x8_x/status/2130446325510529196"
+    },
+    {
+     "id": "tg-978001645",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-11T07:00:07+08:00",
+     "text_zh": "BTC 生态日报 No.072｜12.11\n\n今天最大的事：UniSat 开了 RGB 公测，先在 Signet 测试网上试收发和发行 RGB 测试资产，测试到 12 月 17 日。RGBStone 公布第三家合作方 MASK/OFF，盲盒已经能开。\n\n1⃣ UniSat：RGB 公测开了，先在 Signet 上试 @unisat_wallet ⭐⭐⭐\n\n北京 12/10 18:26，@unisat_wallet 发帖：UniSat 钱包现在支持 RGB，可以在 Bitcoin Signet 上收发 RGB 测试资产，也能用 UniSat Inscribe 发行自己的测试资产。测试时间 12 月 10 日到 17 日。\n\n怎么试：把 UniSat 钱包更新到 v1.9.0，右上角切到 Bitcoin Signet，在 Assets → RGB 里点 Enable RGB，再去 Signet 水龙头领点测试币。收的时候不是给地址，是在钱包里生成一张 RGB invoice 发给对方。教程：docs.unisat.io/misc/articles/…\n\n官方的说法是，USDT 会以桥接 RGB 资产的形式上比特币，主网上线后在 UniSat 里收发的步骤跟这次测试的一样。这次测试里的币（包括付手续费用的 BTC）都是测试网资产，没有价值，测试里也没有 USDT。主网 USDT 还是没给新日期。\n\n同一天 19:18，MASKED 开发者 @ratsonchain 发帖，说已经在 Signet 上把 RGB USDT 从 MASKED 转到了 UniSat。（钱包先能试了，主网上的 U 还得等）\n\n官帖：x.com/unisat_wallet/…\n\n2⃣ RGBStone：第三家合作方 MASK/OFF，盲盒已开 @RGB_Stone ⭐⭐⭐\n\n后续。昨天雷达写的是 48 小时内拍快照。快照已在 2026-12-10 03:51:28 UTC（北京 11:51）拍完。北京 12/10 22:13，@RGB_Stone 公布第三家合作方 @MaskOff_BTC：拿到 900 个免费铸造名额（官称占对方总量 10% 以上），另有几千个 40% OFF、20% OFF 白名单名额，都通过盲盒免费送。入口：rgbstone.com/campaigns/mask…\n\n按积分分三档盒子：Flare 盒 100% 中，Forge 盒总中奖率 62.2%，Iron 盒 20%、没有免费铸造。早期白名单支持者就算不持有 RGBStone，也能领 1 个 Iron 盒，先到先得。开盒要签一次 BTC 钱包（0 Gas）。开盒和转赠截止看活动页倒计时，到点没开的盒子销毁，官帖没写具体几点。\n\nSatSea 接口：地板约 36,600 sats（昨约 40,000），封存约 6,050 枚、3,712 人（昨约 6,002／3,676）。\n\n3⃣ The Eyes：铸造临时暂停，要再压图、去掉平台费 @TheEyesBTC ⭐⭐\n\n后续。昨天写的是公开铸已开。北京 12/10 06:29，@TheEyesBTC 发帖说铸造费用太高，先临时暂停铸造，接着压缩作品，并争取把平台费整个去掉。已经铸了的不受影响。第一只 Ape 已经出了，剩下 9 只还按原计划留在这次铸造里。什么时候重开，只说了 More soon。\n\n（12/9 还在开铸，12/10 早上先停了）\n\n4⃣ Satlings：买单墙开了，领取官称 12 月 16 日 @SatlingsRGB ⭐⭐\n\n后续。北京 12/11 04:01，@SatlingsRGB 发帖说买单墙开了：存入 BTC、挂买单，在 12 月 16 日领取开放前看着墙堆起来，第一批卖家会碰上已经在等的买单。入口：trade.satlings.xyz\n\n北京 12/10 22:37 又开了 10 万 $SATLINGS 抽奖，10 人平分、每人 1 万，回复里贴自己的 Satling 就能参加，快照后抽，奖金领取开了再发。12/10 13:40 官号讲了一条规则：快照时，挖矿的钱包得真拿着那个 Satling，挖到的才算；已经看到同一个金色被好几个钱包报上来了。\n\n快照仍是区块 980,000。至交稿时比特币高度 979,602，还差约 398 块（昨约 529）。\n\n凌晨官号连发两条打假：一个叫「SatlingsXyz OFFICIAL SUPPORT」的 Telegram 群，6,515 人，实时复制官方消息装官方，还在推「wallet fix」链接，官号说那是盗币链接。领取只在 trade.satlings.xyz。\n\nSatSea 接口：地板约 9,000 sats（昨约 10,500），封存约 1,919 枚、829 人（昨约 1,863／804）。\n\n📡 雷达\n· Stacks：官号说 4.1 已在比特币区块 979,500 激活，新合约只能用 Clarity 7，持有人不用操作。11 月写过它的升级投票，这次是激活落地\n· UniSat 创始人 @lorenzonical：brc-20 单步转账投票结果，支持开启的是维持现状的三倍，会按结果调开发优先级，没说已经打开\n· SecretWiz：官号说版税攒下的 sats 自己再配一份，翻倍拿去做 $WIZ 流动性，目标 WIZ/USDT 池；自称今天 31 笔成交、累计 400 笔\n· Qrystal（@QrystalRGB）：白名单接口显示铸造已开（北京 12/10 19:00 起），总量 21,000，公售 6,430 sats。站点自己写着实验性、未审计，Qrystal 在钱包和浏览器里看不到，vault 文件丢了资产就冻死。官号帖写过 113 minted，接口没给已铸数\n· $RGB 水龙头：现约已领 203.28M／210M（约 96.8%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nUniSat 这边能在测试网把 RGB 流程走一遍，主网 USDT 还没给日子。The Eyes 嫌费用高先停了。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131162053004148831"
     }
    ]
   },
@@ -15618,11 +15705,11 @@
    "ticker": null,
    "ca": null,
    "score": 10,
-   "mentions": 37,
+   "mentions": 38,
    "authors": 4,
    "first_seen_iso": "2026-11-23T06:04:57+08:00",
-   "last_seen_iso": "2026-12-10T22:23:00+08:00",
-   "summary": "RGBStone 是新项目：SatSea 上的首个 RGB NFT 合集，9,000 份全部免费铸造。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里发帖挖出（第 1 次提及，雷达首次收录）：SatSea 首个 RGB NFT 合集，9,000 份全部免费铸、无预售、无团队份额、每地址限 1 个，主打 Ordinals 与 Runes 时期入场的老玩家。官方账号 @RGB_Stone（原帖点名），卡片链接直链官方号。铸造日期与入口尚未公布（官站 satsea.xyz 上暂无铸造页），无卡片入口链接、不编造。无 ticker / CA。流星（@0xliuxing）11/23 22:51 第 2 次提及（新提及者，转推）：补充白名单快照覆盖范围——Ordinals 头部收藏、Runes 活跃地址、BRC-20、LNFi 社区、主网活跃钱包；首发在 @thesatsea，免费铸造资格可查。Kithe（@kuk47377341）第 4 次提及（新提及者）：白名单可查、老 BTC 钱包或有白名单、免费铸 gas 约 2u、铸后可卖约 6u；入口 rgbstone.com。二姐（@erjie22）第 5 次提及（新提及者）：地板价 10 多 u、已回本。Kithe（@kuk47377341）第 6 次提及：地板价约 9u、gas 约 1u。鱼泡泡（@yupaopao0）第 7 次提及（新提及者）：地板价 8u、需要白名单，集合页 satsea.xyz/collection/1。AKAKAY.eth（@AKAKAY04）第 8 次提及（新提及者）：几乎所有玩过铭文的 BTC 钱包都有白名单，查白入口 rgbstone.com，mint 链接 satsea.xyz/mint/1，成本约 1u、可卖约 10u。观心☯️ 11/25 06:53 在 BTC 生态日报 No.056 里第 10 次提及：9,000 份 24 小时内售罄、平台显示已铸完，地板 32,900 sats、持有人约 7,416 个；SatSea 充提修复进行中，预计 24 小时内修完，二级入口 satsea.xyz/mint/1。观心☯️ 11/25 09:46 第 11 次提及：在 RGB 生态重点埋伏清单里复盘——开打前就提醒参与，mint 成本仅约 2U、地板已冲到约 19U，约 10 倍收益；11 月 28 日 USDT 上线 RGB 是核心催化。第 12、13 次提及随攒批补入：第 13 次为迪尔复盘 mint 战绩——成本约 1U 多（含 gas），地板已涨到约 40U。第 14 次提及（观心☯️）：报了新地板价，约 32.8U，成交量 0.6 BTC。观心☯️ 11/26 在 BTC 生态日报 No.057 里第 15 次提及：新地板约 $26.93（上次约 $32.8）、累计成交 0.7103 BTC、持有人 6,963；官方称空投与优先参与机会两周内公布、持有人权益即将推出。观心☯️ 11/27 在 BTC 生态日报里第 16 次提及：昨晚官宣首个合作项目 UNSEEN 隐私 NFT、官网开放合作申请；24 小时内会介绍一种前所未有的效用机制；今早 01:30 完成第一次持有人快照（挂单者与 SatSea 持有者均计入）；新地板 0.00064501 BTC（约 $39.23），持有人 6,658。观心☯️ 11/27 在 BTC 生态日报 No.058 里第 17 次提及：盲盒已开，首个合作方是 UNSEEN，600 个免费铸造名额经盲盒送出，快照计入的每颗石头可开 10 个盲盒，开盒窗口 72 小时、到约 11/30 05:35。二姐（@erjie22）11/27 09:04 第 18 次提及：Unseen 给 RGBStone 社区 600 个 Free Mint 白单，快照持有 1 枚石头可开 10 个盲盒。LiuXing（@ETH116688）11/27 09:27 第 19 次提及：参加 Unseen 抽奖、一个钱包抽 10 次，本人抽中 Free Mint。RK_Rocky（@RK_Bitcoin）11/27 09:35 第 20 次提及（新提及者）：提醒持有石头去开盒子，入口 rgbstone.com/campaigns/s1-unseen#rewards；开盒窗口 72 小时至约 11/30 05:35，逾期作废。第 21 次提及：S1 UNSEEN 开盒新细节——1 石头换 10 盒子、仅流光盒可开 free mint 资格。观心☯️ 11/28 在 BTC 生态日报里第 22 次提及：首个合作项目 UnseenOrdo，600 个免费铸名额、1 石头开 10 盲盒、72 小时窗口。第 23 次提及随攒批补入。观心☯️ 11/30 在 BTC 生态日报里第 24 次提及。观心☯️ 12/01 在 BTC 生态日报里第 25 次提及：合作方 UNSEEN 已开铸 + UniSat 支持信号。第 26 次提及随攒批补入。观心☯️ 12/03 06:28 在 BTC 生态日报里第 27 次提及：Diamond Hands 已封存 4134 枚、2458 人参与。二姐（@erjie22）12/03 11:58 第 28 次提及。观心☯️（@8x8x8_x）12/04 06:00 在 BTC 生态日报 No.065 里第 29 次提及：Diamond Hands 封存首次过半（53.0%，4,773 枚、2,951 人），Paper-Hands 奖池已积累 9,281 Stone Honor。观心☯️ 12/05 07:09 第 30 次提及：日报 12/5——Diamond Hands 封存增至 5,296 枚、3,258 人（占总量 58.8%），官方称过去 24 小时地板涨约 20% 到约 30 美元。观心☯️ 12/06 07:39 第 31 次提及：日报 12/6——封存增至 5,441 枚、3,300 人（占总量 60.5%），地板 0.000509 BTC（约 $22.15），已铸完 9,000/9,000，持有人 6,090。观心 12/07 07:02 第 32 次提及：日报 12/7——Diamond Hands 已封存 5,433 枚、3,344 人参与；Satlings 向 Diamond Hands 快照抽出的 150 个免费铸造名额已公布结果（S/A/B 各 40、C 档 30），satlings.xyz/check 核对钱包。观心 12/08 07:30 第 33 次提及：日报 12/8——Diamond Hands 已封存约 5,495 枚、3,355 人参与（较第 32 次的 5,433 枚、3,344 人继续增长），地板约 37,000 sats（昨约 45,000）。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 34 次提及：Diamond Hands 封存约 5,594 枚、3,387 人，地板约 33,300 sats。二姐（@erjie22）12/09 17:29 第 35 次提及：持有 Stone NFT 需尽快质押，项目方将在 48 小时内某个时间点快照（约至 2026-12-11 17:29 前），快照后发放神秘盒子。观心☯️（@8x8x8_x）12/10 06:09 在 BTC 生态日报里第 36 次提及：官号称接下来 48 小时内拍一次快照，只有质押的进画面、还带盲盒；Diamond Hands 封存约 6,002 枚、3,676 人，持有 Stone 未质押的需尽快质押赶快照。累计 36 次提及、7 人提及。RGBStone 第 37 次提及：2026-12-10 03:51:28 UTC（北京时间 11:51:28）之前持有或质押 @RGB_Stone 的用户，可按积分解锁分层 MASK/OFF 盲盒，现可在 rgbstone.com/campaigns/mask-off 查资格并开盲盒；原帖未给盲盒领取截止时间、ticker 或 CA。",
+   "last_seen_iso": "2026-12-11T07:00:07+08:00",
+   "summary": "RGBStone 是新项目：SatSea 上的首个 RGB NFT 合集，9,000 份全部免费铸造。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里发帖挖出（第 1 次提及，雷达首次收录）：SatSea 首个 RGB NFT 合集，9,000 份全部免费铸、无预售、无团队份额、每地址限 1 个，主打 Ordinals 与 Runes 时期入场的老玩家。官方账号 @RGB_Stone（原帖点名），卡片链接直链官方号。铸造日期与入口尚未公布（官站 satsea.xyz 上暂无铸造页），无卡片入口链接、不编造。无 ticker / CA。流星（@0xliuxing）11/23 22:51 第 2 次提及（新提及者，转推）：补充白名单快照覆盖范围——Ordinals 头部收藏、Runes 活跃地址、BRC-20、LNFi 社区、主网活跃钱包；首发在 @thesatsea，免费铸造资格可查。Kithe（@kuk47377341）第 4 次提及（新提及者）：白名单可查、老 BTC 钱包或有白名单、免费铸 gas 约 2u、铸后可卖约 6u；入口 rgbstone.com。二姐（@erjie22）第 5 次提及（新提及者）：地板价 10 多 u、已回本。Kithe（@kuk47377341）第 6 次提及：地板价约 9u、gas 约 1u。鱼泡泡（@yupaopao0）第 7 次提及（新提及者）：地板价 8u、需要白名单，集合页 satsea.xyz/collection/1。AKAKAY.eth（@AKAKAY04）第 8 次提及（新提及者）：几乎所有玩过铭文的 BTC 钱包都有白名单，查白入口 rgbstone.com，mint 链接 satsea.xyz/mint/1，成本约 1u、可卖约 10u。观心☯️ 11/25 06:53 在 BTC 生态日报 No.056 里第 10 次提及：9,000 份 24 小时内售罄、平台显示已铸完，地板 32,900 sats、持有人约 7,416 个；SatSea 充提修复进行中，预计 24 小时内修完，二级入口 satsea.xyz/mint/1。观心☯️ 11/25 09:46 第 11 次提及：在 RGB 生态重点埋伏清单里复盘——开打前就提醒参与，mint 成本仅约 2U、地板已冲到约 19U，约 10 倍收益；11 月 28 日 USDT 上线 RGB 是核心催化。第 12、13 次提及随攒批补入：第 13 次为迪尔复盘 mint 战绩——成本约 1U 多（含 gas），地板已涨到约 40U。第 14 次提及（观心☯️）：报了新地板价，约 32.8U，成交量 0.6 BTC。观心☯️ 11/26 在 BTC 生态日报 No.057 里第 15 次提及：新地板约 $26.93（上次约 $32.8）、累计成交 0.7103 BTC、持有人 6,963；官方称空投与优先参与机会两周内公布、持有人权益即将推出。观心☯️ 11/27 在 BTC 生态日报里第 16 次提及：昨晚官宣首个合作项目 UNSEEN 隐私 NFT、官网开放合作申请；24 小时内会介绍一种前所未有的效用机制；今早 01:30 完成第一次持有人快照（挂单者与 SatSea 持有者均计入）；新地板 0.00064501 BTC（约 $39.23），持有人 6,658。观心☯️ 11/27 在 BTC 生态日报 No.058 里第 17 次提及：盲盒已开，首个合作方是 UNSEEN，600 个免费铸造名额经盲盒送出，快照计入的每颗石头可开 10 个盲盒，开盒窗口 72 小时、到约 11/30 05:35。二姐（@erjie22）11/27 09:04 第 18 次提及：Unseen 给 RGBStone 社区 600 个 Free Mint 白单，快照持有 1 枚石头可开 10 个盲盒。LiuXing（@ETH116688）11/27 09:27 第 19 次提及：参加 Unseen 抽奖、一个钱包抽 10 次，本人抽中 Free Mint。RK_Rocky（@RK_Bitcoin）11/27 09:35 第 20 次提及（新提及者）：提醒持有石头去开盒子，入口 rgbstone.com/campaigns/s1-unseen#rewards；开盒窗口 72 小时至约 11/30 05:35，逾期作废。第 21 次提及：S1 UNSEEN 开盒新细节——1 石头换 10 盒子、仅流光盒可开 free mint 资格。观心☯️ 11/28 在 BTC 生态日报里第 22 次提及：首个合作项目 UnseenOrdo，600 个免费铸名额、1 石头开 10 盲盒、72 小时窗口。第 23 次提及随攒批补入。观心☯️ 11/30 在 BTC 生态日报里第 24 次提及。观心☯️ 12/01 在 BTC 生态日报里第 25 次提及：合作方 UNSEEN 已开铸 + UniSat 支持信号。第 26 次提及随攒批补入。观心☯️ 12/03 06:28 在 BTC 生态日报里第 27 次提及：Diamond Hands 已封存 4134 枚、2458 人参与。二姐（@erjie22）12/03 11:58 第 28 次提及。观心☯️（@8x8x8_x）12/04 06:00 在 BTC 生态日报 No.065 里第 29 次提及：Diamond Hands 封存首次过半（53.0%，4,773 枚、2,951 人），Paper-Hands 奖池已积累 9,281 Stone Honor。观心☯️ 12/05 07:09 第 30 次提及：日报 12/5——Diamond Hands 封存增至 5,296 枚、3,258 人（占总量 58.8%），官方称过去 24 小时地板涨约 20% 到约 30 美元。观心☯️ 12/06 07:39 第 31 次提及：日报 12/6——封存增至 5,441 枚、3,300 人（占总量 60.5%），地板 0.000509 BTC（约 $22.15），已铸完 9,000/9,000，持有人 6,090。观心 12/07 07:02 第 32 次提及：日报 12/7——Diamond Hands 已封存 5,433 枚、3,344 人参与；Satlings 向 Diamond Hands 快照抽出的 150 个免费铸造名额已公布结果（S/A/B 各 40、C 档 30），satlings.xyz/check 核对钱包。观心 12/08 07:30 第 33 次提及：日报 12/8——Diamond Hands 已封存约 5,495 枚、3,355 人参与（较第 32 次的 5,433 枚、3,344 人继续增长），地板约 37,000 sats（昨约 45,000）。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 34 次提及：Diamond Hands 封存约 5,594 枚、3,387 人，地板约 33,300 sats。二姐（@erjie22）12/09 17:29 第 35 次提及：持有 Stone NFT 需尽快质押，项目方将在 48 小时内某个时间点快照（约至 2026-12-11 17:29 前），快照后发放神秘盒子。观心☯️（@8x8x8_x）12/10 06:09 在 BTC 生态日报里第 36 次提及：官号称接下来 48 小时内拍一次快照，只有质押的进画面、还带盲盒；Diamond Hands 封存约 6,002 枚、3,676 人，持有 Stone 未质押的需尽快质押赶快照。累计 36 次提及、7 人提及。RGBStone 第 38 次提及：快照已于 2026-12-10 03:51:28 UTC 拍完，第三家合作方 MASK/OFF 的 900 个免费铸造名额与数千个四折、八折白名单名额经盲盒发放；Flare 盒必中、Forge 盒总中奖率 62.2%、Iron 盒 20% 且无免费铸造，早期白名单支持者不持 Stone 也可领 1 个 Iron 盒，开盒签一次 BTC 钱包零 Gas，未开盒子到截止销毁，截止看活动页倒计时。",
    "handles": [
     {
      "name": "guanxin",
@@ -15655,6 +15742,10 @@
     {
      "name": "LiuXing",
      "id": "@ETH116688"
+    },
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
     }
    ],
    "tags": [
@@ -15995,6 +16086,15 @@
      "text_zh": "RGBStone 的赋能又来了    抽 @MaskOff_BTC盲盒\n\n12 月 10 日 03:51:28 UTC 之前  @RGB_Stone 的持有者和质押者会根据积分解锁分层盲盒\n\n查资格开盲盒：\nhttps://rgbstone.com/campaigns/mask-off",
      "text_en": "",
      "url": "https://x.com/ETH116688/status/2131031927935377736"
+    },
+    {
+     "id": "tg-978001645",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-11T07:00:07+08:00",
+     "text_zh": "BTC 生态日报 No.072｜12.11\n\n今天最大的事：UniSat 开了 RGB 公测，先在 Signet 测试网上试收发和发行 RGB 测试资产，测试到 12 月 17 日。RGBStone 公布第三家合作方 MASK/OFF，盲盒已经能开。\n\n1⃣ UniSat：RGB 公测开了，先在 Signet 上试 @unisat_wallet ⭐⭐⭐\n\n北京 12/10 18:26，@unisat_wallet 发帖：UniSat 钱包现在支持 RGB，可以在 Bitcoin Signet 上收发 RGB 测试资产，也能用 UniSat Inscribe 发行自己的测试资产。测试时间 12 月 10 日到 17 日。\n\n怎么试：把 UniSat 钱包更新到 v1.9.0，右上角切到 Bitcoin Signet，在 Assets → RGB 里点 Enable RGB，再去 Signet 水龙头领点测试币。收的时候不是给地址，是在钱包里生成一张 RGB invoice 发给对方。教程：docs.unisat.io/misc/articles/…\n\n官方的说法是，USDT 会以桥接 RGB 资产的形式上比特币，主网上线后在 UniSat 里收发的步骤跟这次测试的一样。这次测试里的币（包括付手续费用的 BTC）都是测试网资产，没有价值，测试里也没有 USDT。主网 USDT 还是没给新日期。\n\n同一天 19:18，MASKED 开发者 @ratsonchain 发帖，说已经在 Signet 上把 RGB USDT 从 MASKED 转到了 UniSat。（钱包先能试了，主网上的 U 还得等）\n\n官帖：x.com/unisat_wallet/…\n\n2⃣ RGBStone：第三家合作方 MASK/OFF，盲盒已开 @RGB_Stone ⭐⭐⭐\n\n后续。昨天雷达写的是 48 小时内拍快照。快照已在 2026-12-10 03:51:28 UTC（北京 11:51）拍完。北京 12/10 22:13，@RGB_Stone 公布第三家合作方 @MaskOff_BTC：拿到 900 个免费铸造名额（官称占对方总量 10% 以上），另有几千个 40% OFF、20% OFF 白名单名额，都通过盲盒免费送。入口：rgbstone.com/campaigns/mask…\n\n按积分分三档盒子：Flare 盒 100% 中，Forge 盒总中奖率 62.2%，Iron 盒 20%、没有免费铸造。早期白名单支持者就算不持有 RGBStone，也能领 1 个 Iron 盒，先到先得。开盒要签一次 BTC 钱包（0 Gas）。开盒和转赠截止看活动页倒计时，到点没开的盒子销毁，官帖没写具体几点。\n\nSatSea 接口：地板约 36,600 sats（昨约 40,000），封存约 6,050 枚、3,712 人（昨约 6,002／3,676）。\n\n3⃣ The Eyes：铸造临时暂停，要再压图、去掉平台费 @TheEyesBTC ⭐⭐\n\n后续。昨天写的是公开铸已开。北京 12/10 06:29，@TheEyesBTC 发帖说铸造费用太高，先临时暂停铸造，接着压缩作品，并争取把平台费整个去掉。已经铸了的不受影响。第一只 Ape 已经出了，剩下 9 只还按原计划留在这次铸造里。什么时候重开，只说了 More soon。\n\n（12/9 还在开铸，12/10 早上先停了）\n\n4⃣ Satlings：买单墙开了，领取官称 12 月 16 日 @SatlingsRGB ⭐⭐\n\n后续。北京 12/11 04:01，@SatlingsRGB 发帖说买单墙开了：存入 BTC、挂买单，在 12 月 16 日领取开放前看着墙堆起来，第一批卖家会碰上已经在等的买单。入口：trade.satlings.xyz\n\n北京 12/10 22:37 又开了 10 万 $SATLINGS 抽奖，10 人平分、每人 1 万，回复里贴自己的 Satling 就能参加，快照后抽，奖金领取开了再发。12/10 13:40 官号讲了一条规则：快照时，挖矿的钱包得真拿着那个 Satling，挖到的才算；已经看到同一个金色被好几个钱包报上来了。\n\n快照仍是区块 980,000。至交稿时比特币高度 979,602，还差约 398 块（昨约 529）。\n\n凌晨官号连发两条打假：一个叫「SatlingsXyz OFFICIAL SUPPORT」的 Telegram 群，6,515 人，实时复制官方消息装官方，还在推「wallet fix」链接，官号说那是盗币链接。领取只在 trade.satlings.xyz。\n\nSatSea 接口：地板约 9,000 sats（昨约 10,500），封存约 1,919 枚、829 人（昨约 1,863／804）。\n\n📡 雷达\n· Stacks：官号说 4.1 已在比特币区块 979,500 激活，新合约只能用 Clarity 7，持有人不用操作。11 月写过它的升级投票，这次是激活落地\n· UniSat 创始人 @lorenzonical：brc-20 单步转账投票结果，支持开启的是维持现状的三倍，会按结果调开发优先级，没说已经打开\n· SecretWiz：官号说版税攒下的 sats 自己再配一份，翻倍拿去做 $WIZ 流动性，目标 WIZ/USDT 池；自称今天 31 笔成交、累计 400 笔\n· Qrystal（@QrystalRGB）：白名单接口显示铸造已开（北京 12/10 19:00 起），总量 21,000，公售 6,430 sats。站点自己写着实验性、未审计，Qrystal 在钱包和浏览器里看不到，vault 文件丢了资产就冻死。官号帖写过 113 minted，接口没给已铸数\n· $RGB 水龙头：现约已领 203.28M／210M（约 96.8%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nUniSat 这边能在测试网把 RGB 流程走一遍，主网 USDT 还没给日子。The Eyes 嫌费用高先停了。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131162053004148831"
     }
    ]
   },
@@ -22573,16 +22673,20 @@
    "official_handle": "@masked_wallet",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 2,
-   "authors": 1,
+   "score": 3,
+   "mentions": 3,
+   "authors": 2,
    "first_seen_iso": "2026-11-15T07:56:11+08:00",
-   "last_seen_iso": "2026-11-30T07:30:02+08:00",
-   "summary": "MASKED 是新项目：独立开源自托管钱包。观心☯️（@8x8x8_x）11/15 07:56 在 BTC 生态日报 No.046 里发帖挖出（第 1 次提及，雷达首次收录）：@masked_wallet 发布首个 Android 版（v2.29.14），与现有 Chrome 扩展是同一套钱包：公开地址和静默收款、BRC-20、铭文，也接 RGB；应用里已有 RGB 市场和发射台，目前是在 Signet 测试网，每一步都要自己确认；还没上 Google Play，要去官方 GitHub 发版页下 APK，并核对给出的 SHA-256。这不是 BitMask，也不是 UniSat 官方钱包。$SPPT 是在其市场挂单的另一代币，不是本项目 ticker。官方账号 @masked_wallet（原帖给出），卡片链接直链官方号。无卡片入口链接：原帖给出的 GitHub 链接在原帖转发里被截断（只剩 github.com/buildOrDie/mas…），不猜测补全。无 ticker / CA。观心☯️ 11/30 在 BTC 生态日报 No.061 里第 2 次提及。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-11T07:00:07+08:00",
+   "summary": "MASKED 是新项目：独立开源自托管钱包。观心☯️（@8x8x8_x）11/15 07:56 在 BTC 生态日报 No.046 里发帖挖出（第 1 次提及，雷达首次收录）：@masked_wallet 发布首个 Android 版（v2.29.14），与现有 Chrome 扩展是同一套钱包：公开地址和静默收款、BRC-20、铭文，也接 RGB；应用里已有 RGB 市场和发射台，目前是在 Signet 测试网，每一步都要自己确认；还没上 Google Play，要去官方 GitHub 发版页下 APK，并核对给出的 SHA-256。这不是 BitMask，也不是 UniSat 官方钱包。$SPPT 是在其市场挂单的另一代币，不是本项目 ticker。官方账号 @masked_wallet（原帖给出），卡片链接直链官方号。无卡片入口链接：原帖给出的 GitHub 链接在原帖转发里被截断（只剩 github.com/buildOrDie/mas…），不猜测补全。无 ticker / CA。观心☯️ 11/30 在 BTC 生态日报 No.061 里第 2 次提及。累计 2 次提及、1 人提及。MASKED 第 3 次提及：开发者称已在 Signet 上把 RGB USDT 从 MASKED 钱包转到 UniSat，跨钱包 RGB 资产互转在测试网跑通；主网可用时间未公布。",
    "handles": [
     {
      "name": "8x8x8_x",
      "id": ""
+    },
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
     }
    ],
    "tags": [
@@ -22607,6 +22711,15 @@
      "text_zh": "BTC 生态日报 No.061｜11.30\n\n🧵 今日速览\n📌 Shielded Wizards：单账户铸造上限调到 5 个，已生效\n📌 UNSEEN：官网活动超 6,000 人参与，放出本轮 6 个免费铸造名额\n📌 RGBStone：盲盒开盒已在昨晚 0 点截止\n📌 UniSat：创始人回应，技术可行就会支持 RGB21 UDA\n👇\n\n1⃣ 巫师铸造上限改成 5 个，已生效 @ShieldedWizBTC ⭐⭐\n@ShieldedWizBTC 凌晨（11/30 04:41）发帖，确认投票决定把单账户铸造上限提到 5 个，目前已经生效；同时称 Discord 正在搭，过几天开放。我核对了铸造接口，公开铸仍开着，现约 170／3,333，单钱包上限已从 1 变成 5，手续费还是 4,000 sats，但已铸数量跟昨天交稿时一样，还没见明显新增。另一边的方向票还在投，接口显示约到北京时间 12/5 02:00，目前加权赞成约 36% 尚未通过。\n投票页：brimhollow.app/voting\n铸造：brimhollow.app/mint\n官帖：x.com/ShieldedWizBTC…\n⚠️ 上限投票实际参与的持有人不多，官方按结果改成了 5 个。目前路线还没定，Discord 也没开，别把“过几天”当成今天就能进。\n\n2⃣ UNSEEN：活动超 6,000 人，公布 6 个免费铸造名额 @UnseenOrdo ⭐⭐\n@UnseenOrdo 昨下午（11/29 17:17）发帖，表示官网活动已超过 6,000 人参与，顺便公布了本轮帖文评选的 6 个 Free Mint 名单，铸造准备工作还在推进。评论区有人问开铸时间和价格，官方回复时间定了立刻通知、价格仍是 TBA。我刚看了眼官网 unseen.am 还是白名单申请页，unseen.am/mint 依然 404；白名单还是 Lv.1 到 Lv.7 七档，折扣和中高稀有概率按等级走，细节以官网为准。\n官帖：x.com/UnseenOrdo/sta…\n⚠️ 拿到名额不等于现在就能打，开铸时间和价格都还没定。\n\n3⃣ RGBStone：盲盒开盒已截止 @RGB_Stone ⭐⭐\n按 @RGB_Stone 此前公告，盲盒开盒在昨晚北京时间 0 点（11/29 16:00 UTC）截止，过期未开直接销毁。目前活动公开接口已显示这期创世开盒状态为 ended，跟公告时间一致；截止交稿前，官号还没发开盒汇总，也没公布具体开了多少、销毁多少。二级现报地板约 48,800 sats、累计成交约 1.173 BTC、持有人约 6,407、挂单 805（对比昨天：地板 44,000 sats、成交约 1.141 BTC、持有人 6,459、挂单 817）。\n活动页：rgbstone.com/campaigns/s1-u…\n合集：satsea.xyz/collection/1\n\n4⃣ UniSat：创始人回应是否支持 RGB21 UDA  ⭐⭐\nUniSat 创始人 @lorenzonical 昨天中午（11/29 11:43）回复开发者 @ratsonchain 关于“会不会支持 RGB21 UDA（NFT）以及用什么传输格式”的提问：只要技术上验证可行就会支持，上线计划用 RGB Proxy Protocol 1.0 来传 consignment，但这条回复没提备份和恢复方案。这是对之前 UniSat 钱包 $USDT 预告的补充，不代表现在主网就能用 $USDT 或 UDA。\n回复：x.com/lorenzonical/s…\n⚠️ 属于“技术可行才做”的表态，不是已上线功能；Utexo 主网 $USDT 也还没公布新日期。\n\n📡 雷达\n· RGBStone：地板约 48,800 sats、累计成交约 1.173 BTC、持有人约 6,407、挂单 805；开盒截止见正文。\n· $RGB 水龙头：已领约 190.70M／210M（约 90.8%），约 12.81 万人；倒计时仍显东八 12/7 12:00，领完提前关。入口：rgb.dhorse.fun/?ref=DHORSE-HW…\n· DOG CITY：已铭刻约 828 块，公开铸仍开。入口：mint.dogcity.space\n· UniSat：黑五周末年付 API 折上八折已在昨晚 22:00 结束，目前接口里常规五折还在，显示做到 UTC 12/31 16:00（北京时间 1/1 00:00）。入口：unisat.io/open-api\n· MASKED：开发者 @ratsonchain 11/28 下午预告，钱包计划先上 BRC-20 和 RGB 的原子交换——单笔 BTC 交易两边同步成交，不成则全退，不走桥也不托管。官网目前仍标预告，尚未开放。入口：maskedwallet.com\n\n───\n今天就这些~\n巫师上限改好了但铸出量还没动；UNSEEN 和盲盒这边，该截止的已经关窗，该开铸的还在等通知~\n保管好助记词~\n\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
      "text_en": "BTC 生态日报 No.061｜11.30\n\nMASKED 第 2 次提及：收录于观心☯️ BTC 生态日报 No.061。@masked_wallet",
      "url": "https://x.com/8x8x8_x/status/2127183324632510946"
+    },
+    {
+     "id": "tg-978001645",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-11T07:00:07+08:00",
+     "text_zh": "BTC 生态日报 No.072｜12.11\n\n今天最大的事：UniSat 开了 RGB 公测，先在 Signet 测试网上试收发和发行 RGB 测试资产，测试到 12 月 17 日。RGBStone 公布第三家合作方 MASK/OFF，盲盒已经能开。\n\n1⃣ UniSat：RGB 公测开了，先在 Signet 上试 @unisat_wallet ⭐⭐⭐\n\n北京 12/10 18:26，@unisat_wallet 发帖：UniSat 钱包现在支持 RGB，可以在 Bitcoin Signet 上收发 RGB 测试资产，也能用 UniSat Inscribe 发行自己的测试资产。测试时间 12 月 10 日到 17 日。\n\n怎么试：把 UniSat 钱包更新到 v1.9.0，右上角切到 Bitcoin Signet，在 Assets → RGB 里点 Enable RGB，再去 Signet 水龙头领点测试币。收的时候不是给地址，是在钱包里生成一张 RGB invoice 发给对方。教程：docs.unisat.io/misc/articles/…\n\n官方的说法是，USDT 会以桥接 RGB 资产的形式上比特币，主网上线后在 UniSat 里收发的步骤跟这次测试的一样。这次测试里的币（包括付手续费用的 BTC）都是测试网资产，没有价值，测试里也没有 USDT。主网 USDT 还是没给新日期。\n\n同一天 19:18，MASKED 开发者 @ratsonchain 发帖，说已经在 Signet 上把 RGB USDT 从 MASKED 转到了 UniSat。（钱包先能试了，主网上的 U 还得等）\n\n官帖：x.com/unisat_wallet/…\n\n2⃣ RGBStone：第三家合作方 MASK/OFF，盲盒已开 @RGB_Stone ⭐⭐⭐\n\n后续。昨天雷达写的是 48 小时内拍快照。快照已在 2026-12-10 03:51:28 UTC（北京 11:51）拍完。北京 12/10 22:13，@RGB_Stone 公布第三家合作方 @MaskOff_BTC：拿到 900 个免费铸造名额（官称占对方总量 10% 以上），另有几千个 40% OFF、20% OFF 白名单名额，都通过盲盒免费送。入口：rgbstone.com/campaigns/mask…\n\n按积分分三档盒子：Flare 盒 100% 中，Forge 盒总中奖率 62.2%，Iron 盒 20%、没有免费铸造。早期白名单支持者就算不持有 RGBStone，也能领 1 个 Iron 盒，先到先得。开盒要签一次 BTC 钱包（0 Gas）。开盒和转赠截止看活动页倒计时，到点没开的盒子销毁，官帖没写具体几点。\n\nSatSea 接口：地板约 36,600 sats（昨约 40,000），封存约 6,050 枚、3,712 人（昨约 6,002／3,676）。\n\n3⃣ The Eyes：铸造临时暂停，要再压图、去掉平台费 @TheEyesBTC ⭐⭐\n\n后续。昨天写的是公开铸已开。北京 12/10 06:29，@TheEyesBTC 发帖说铸造费用太高，先临时暂停铸造，接着压缩作品，并争取把平台费整个去掉。已经铸了的不受影响。第一只 Ape 已经出了，剩下 9 只还按原计划留在这次铸造里。什么时候重开，只说了 More soon。\n\n（12/9 还在开铸，12/10 早上先停了）\n\n4⃣ Satlings：买单墙开了，领取官称 12 月 16 日 @SatlingsRGB ⭐⭐\n\n后续。北京 12/11 04:01，@SatlingsRGB 发帖说买单墙开了：存入 BTC、挂买单，在 12 月 16 日领取开放前看着墙堆起来，第一批卖家会碰上已经在等的买单。入口：trade.satlings.xyz\n\n北京 12/10 22:37 又开了 10 万 $SATLINGS 抽奖，10 人平分、每人 1 万，回复里贴自己的 Satling 就能参加，快照后抽，奖金领取开了再发。12/10 13:40 官号讲了一条规则：快照时，挖矿的钱包得真拿着那个 Satling，挖到的才算；已经看到同一个金色被好几个钱包报上来了。\n\n快照仍是区块 980,000。至交稿时比特币高度 979,602，还差约 398 块（昨约 529）。\n\n凌晨官号连发两条打假：一个叫「SatlingsXyz OFFICIAL SUPPORT」的 Telegram 群，6,515 人，实时复制官方消息装官方，还在推「wallet fix」链接，官号说那是盗币链接。领取只在 trade.satlings.xyz。\n\nSatSea 接口：地板约 9,000 sats（昨约 10,500），封存约 1,919 枚、829 人（昨约 1,863／804）。\n\n📡 雷达\n· Stacks：官号说 4.1 已在比特币区块 979,500 激活，新合约只能用 Clarity 7，持有人不用操作。11 月写过它的升级投票，这次是激活落地\n· UniSat 创始人 @lorenzonical：brc-20 单步转账投票结果，支持开启的是维持现状的三倍，会按结果调开发优先级，没说已经打开\n· SecretWiz：官号说版税攒下的 sats 自己再配一份，翻倍拿去做 $WIZ 流动性，目标 WIZ/USDT 池；自称今天 31 笔成交、累计 400 笔\n· Qrystal（@QrystalRGB）：白名单接口显示铸造已开（北京 12/10 19:00 起），总量 21,000，公售 6,430 sats。站点自己写着实验性、未审计，Qrystal 在钱包和浏览器里看不到，vault 文件丢了资产就冻死。官号帖写过 113 minted，接口没给已铸数\n· $RGB 水龙头：现约已领 203.28M／210M（约 96.8%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nUniSat 这边能在测试网把 RGB 流程走一遍，主网 USDT 还没给日子。The Eyes 嫌费用高先停了。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131162053004148831"
     }
    ]
   },
@@ -23739,7 +23852,7 @@
    "official_handle": "@BedrockZero",
    "ticker": "$BDRK",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-15T01:32:23+08:00",
@@ -23775,7 +23888,7 @@
    "official_handle": "@groundzero_app",
    "ticker": "$GRND",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-15T01:32:23+08:00",
@@ -23811,7 +23924,7 @@
    "official_handle": "@fiefxyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-15T01:32:23+08:00",
@@ -23847,7 +23960,7 @@
    "official_handle": "@Accrue_Finance",
    "ticker": "$ACRU",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-15T01:32:23+08:00",
@@ -23883,7 +23996,7 @@
    "official_handle": "@PsyProtocol",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-15T01:02:21+08:00",
@@ -23987,7 +24100,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T22:25:15+08:00",
@@ -24024,7 +24137,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x5be75e3b0aff5d1a042a5363ae36acb1d6d755ea",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T22:18:42+08:00",
@@ -24113,7 +24226,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T21:42:37+08:00",
@@ -24150,7 +24263,7 @@
    "official_handle": "@noisedotxyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T21:13:02+08:00",
@@ -24231,7 +24344,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T20:54:56+08:00",
@@ -24268,7 +24381,7 @@
    "official_handle": "@CLUCKagentai",
    "ticker": "$CLUCK",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T20:46:52+08:00",
@@ -24304,7 +24417,7 @@
    "official_handle": "",
    "ticker": "$ELN",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T19:33:26+08:00",
@@ -24341,7 +24454,7 @@
    "official_handle": "@daydreamsagents",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T17:00:29+08:00",
@@ -24378,7 +24491,7 @@
    "official_handle": "@phylaxsystems",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T17:00:29+08:00",
@@ -24415,7 +24528,7 @@
    "official_handle": "@furgexyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T17:00:29+08:00",
@@ -24452,7 +24565,7 @@
    "official_handle": "@Paymentscan",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T17:00:29+08:00",
@@ -24489,7 +24602,7 @@
    "official_handle": "@fairdotclub",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T17:00:29+08:00",
@@ -24526,7 +24639,7 @@
    "official_handle": "@RatioFX",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T17:00:29+08:00",
@@ -24636,7 +24749,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 0,
    "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-11-14T16:55:43+08:00",
@@ -24836,7 +24949,7 @@
    "official_handle": "@69mememine",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T14:05:48+08:00",
@@ -24872,7 +24985,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T12:36:07+08:00",
@@ -25368,7 +25481,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T08:29:29+08:00",
@@ -25405,7 +25518,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-14T03:35:43+08:00",
@@ -25442,7 +25555,7 @@
    "official_handle": "",
    "ticker": "$CPEPE",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T23:02:01+08:00",
@@ -25544,7 +25657,7 @@
    "official_handle": "",
    "ticker": "$food",
    "ca": "FTu55MyigXns96jz4nTCDDiTCjYJjyrHSceCgG9Upump",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T21:59:53+08:00",
@@ -25581,7 +25694,7 @@
    "official_handle": "@otomato_xyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T21:54:01+08:00",
@@ -25668,7 +25781,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-13T20:57:42+08:00",
@@ -25718,7 +25831,7 @@
    "official_handle": "@liqiely",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T20:36:25+08:00",
@@ -26088,7 +26201,7 @@
    "official_handle": "@zxoxocash",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 23,
    "authors": 3,
    "first_seen_iso": "2026-11-13T19:15:00+08:00",
@@ -26387,7 +26500,7 @@
    "official_handle": "@DecibelTrade",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T18:11:32+08:00",
@@ -26514,7 +26627,7 @@
    "official_handle": "@hoodgremlinrh",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-13T17:52:17+08:00",
@@ -26560,7 +26673,7 @@
    "official_handle": "@tmachinroBot",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T17:39:48+08:00",
@@ -26598,7 +26711,7 @@
    "official_handle": "@pfp_arena",
    "ticker": "$PEW",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T16:50:03+08:00",
@@ -26635,7 +26748,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T15:49:57+08:00",
@@ -26671,7 +26784,7 @@
    "official_handle": "@PennysiaLabs",
    "ticker": null,
    "ca": "0x3aad97e5a91b8e43b7dc830aceb004307678795e",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T14:58:28+08:00",
@@ -26707,7 +26820,7 @@
    "official_handle": "@nym",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T14:14:42+08:00",
@@ -26744,7 +26857,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T12:55:29+08:00",
@@ -26782,7 +26895,7 @@
    "official_handle": "@VOICECC",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T12:32:33+08:00",
@@ -26880,7 +26993,7 @@
    "official_handle": "@GTE_XYZ",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T11:50:16+08:00",
@@ -26916,7 +27029,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T11:50:16+08:00",
@@ -26952,7 +27065,7 @@
    "official_handle": "@ZeroVaultxyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T11:50:16+08:00",
@@ -27038,7 +27151,7 @@
    "official_handle": "@Story91_",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T10:23:38+08:00",
@@ -27294,7 +27407,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-13T08:55:22+08:00",
@@ -27561,7 +27674,7 @@
    "official_handle": "@onepumpcc",
    "ticker": null,
    "ca": null,
-   "score": 23,
+   "score": 0,
    "mentions": 7,
    "authors": 1,
    "first_seen_iso": "2026-11-13T04:51:11+08:00",
@@ -27985,7 +28098,7 @@
    "official_handle": "@backtrade_xyz",
    "ticker": "$BACK",
    "ca": null,
-   "score": 6,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-12T20:00:09+08:00",
@@ -28036,7 +28149,7 @@
    "official_handle": "@LamportRobotics",
    "ticker": "$LAMPORT",
    "ca": null,
-   "score": 6,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-12T19:44:38+08:00",
@@ -28330,7 +28443,7 @@
    "official_handle": "@eloscapeHQ",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-12T19:24:30+08:00",
@@ -28902,7 +29015,7 @@
    "official_handle": "@onlystreetsfun",
    "ticker": null,
    "ca": null,
-   "score": 13,
+   "score": 0,
    "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-11-12T01:34:03+08:00",
@@ -30539,7 +30652,7 @@
    "official_handle": "@PlunderPort",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-11-09T18:35:06+08:00",
@@ -31819,7 +31932,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "5s5GwwaLh8Xq6s3SQYPDyhLH8eL6AN6zkiLQx8zepump",
-   "score": 9,
+   "score": 0,
    "mentions": 6,
    "authors": 1,
    "first_seen_iso": "2026-11-09T02:46:50+08:00",
@@ -31918,7 +32031,7 @@
    "official_handle": "@giraffies_nft",
    "ticker": null,
    "ca": null,
-   "score": 19,
+   "score": 0,
    "mentions": 12,
    "authors": 1,
    "first_seen_iso": "2026-11-08T22:41:43+08:00",
@@ -35660,7 +35773,7 @@
    "official_handle": "@SpacerzNFT",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 0,
    "mentions": 39,
    "authors": 2,
    "first_seen_iso": "2026-11-07T11:52:12+08:00",
@@ -36831,11 +36944,11 @@
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 11,
+   "mentions": 12,
    "authors": 2,
    "first_seen_iso": "2026-11-07T06:02:50+08:00",
-   "last_seen_iso": "2026-12-11T03:53:54+08:00",
-   "summary": "Kalos（@kalosfun）测试网今日收官，最终季积分已更新：真实用户的测试网积分转为 Mainnet 积分，刷量 / 机器人积分被削减并重新分配，帖子还带了排名信息。sanyi.eth 11/8 16:15 第 2 次提及：前几天开了 NFT 的 MINT，主网开后 Season 1 就开始，过去测试网上的所有数据都会分别计积分算到 S1 里面，等 S1 结束之后就发币。Cloris牛输记（@CLORIS88888）11/9 20:30 第 3 次提及：在 Elysium 链 21 点上线值得盯的项目整理里称 Kalos 是生态内最主要的 NFT 平台，被选为官方孵化器第一个项目，是未上线台子里热度爬升最明显的一个。Chuk$（@0xdonchuks）11/15 12:18 第 4 次提及（转推）：Kalos（@kalosfun）在 Elysium（@Enter_Elysium）上推出新的 Uniswap V4 Hook——按需动态选费、单资产收手续费（$USDC / $HYPE / $KNTQ，均为手续费资产、不是 Kalos 的 ticker）、提供流动性更简单，Discord 随后公开。Chuk$（@0xdonchuks）11/16 20:37 第 5 次提及：NFT 质押新机制——只有质押者才能靠持有 NFT 赚积分，质押 3 张以上每小时分 Kalos NFT 收入，已有 200+ 质押、在售仅 100+。Chuk$（@0xdonchuks）12/01 06:30 第 6 次提及：Elysium 链 HYPE/USDC 池约 558% APR、做市赚空投积分。Chuk$（@0xdonchuks）12/01 18:23 第 7 次提及（转推）：Kalos NFT 供应小、已做碎片化，现可分数交易，附 Dexscreener 链接（Elysium 链）。Chuk$（@0xdonchuks）12/07 06:13 第 8 次提及（转推）：为 Kalos 打磨两周的新收入产品已就绪、本周上线，收入大头回流用户与持有人，可能加快积分季并让 $KALOS 更早推出，另抽一部分收入在 Elysium 上回购 $KNTQ。Chuk$（@0xdonchuks）12/10 04:45 第 9 次提及（转推）：全链发射台已上线，入口 kalos.fun/launch，可在多达 5 条链同步发射；称系赚 Season 1 积分最后机会，截止未公布。Chuk$（@0xdonchuks）12/10 17:21 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币，帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。累计 10 次提及、3 人提及。无 ticker / CA（$KALOS、$KNTQ 仅为推文提及的未来代币与回购对象，不是卡片 ticker）。Kalos 第 11 次提及：多链一键发射已上线（官方号 @kalosfun），代币跨链保持同一资产与共享供应；帖子称其代币昨日已在五条链上线并可在 FOMO 交易，与其配对且市值达 3 万美元的代币可获 Kalos 收入回购、回购代币永久销毁；早期测试网与主网用户空投将在不到两周内进行（具体日期未公布），仍可参与交互；另有与 @TradeEvermor 合作的策略代币，以及 Genesis NFT 质押改进（质押单个 NFT 即可赚奖励、新增倍率）。",
+   "last_seen_iso": "2026-12-11T07:41:26+08:00",
+   "summary": "Kalos（@kalosfun）测试网今日收官，最终季积分已更新：真实用户的测试网积分转为 Mainnet 积分，刷量 / 机器人积分被削减并重新分配，帖子还带了排名信息。sanyi.eth 11/8 16:15 第 2 次提及：前几天开了 NFT 的 MINT，主网开后 Season 1 就开始，过去测试网上的所有数据都会分别计积分算到 S1 里面，等 S1 结束之后就发币。Cloris牛输记（@CLORIS88888）11/9 20:30 第 3 次提及：在 Elysium 链 21 点上线值得盯的项目整理里称 Kalos 是生态内最主要的 NFT 平台，被选为官方孵化器第一个项目，是未上线台子里热度爬升最明显的一个。Chuk$（@0xdonchuks）11/15 12:18 第 4 次提及（转推）：Kalos（@kalosfun）在 Elysium（@Enter_Elysium）上推出新的 Uniswap V4 Hook——按需动态选费、单资产收手续费（$USDC / $HYPE / $KNTQ，均为手续费资产、不是 Kalos 的 ticker）、提供流动性更简单，Discord 随后公开。Chuk$（@0xdonchuks）11/16 20:37 第 5 次提及：NFT 质押新机制——只有质押者才能靠持有 NFT 赚积分，质押 3 张以上每小时分 Kalos NFT 收入，已有 200+ 质押、在售仅 100+。Chuk$（@0xdonchuks）12/01 06:30 第 6 次提及：Elysium 链 HYPE/USDC 池约 558% APR、做市赚空投积分。Chuk$（@0xdonchuks）12/01 18:23 第 7 次提及（转推）：Kalos NFT 供应小、已做碎片化，现可分数交易，附 Dexscreener 链接（Elysium 链）。Chuk$（@0xdonchuks）12/07 06:13 第 8 次提及（转推）：为 Kalos 打磨两周的新收入产品已就绪、本周上线，收入大头回流用户与持有人，可能加快积分季并让 $KALOS 更早推出，另抽一部分收入在 Elysium 上回购 $KNTQ。Chuk$（@0xdonchuks）12/10 04:45 第 9 次提及（转推）：全链发射台已上线，入口 kalos.fun/launch，可在多达 5 条链同步发射；称系赚 Season 1 积分最后机会，截止未公布。Chuk$（@0xdonchuks）12/10 17:21 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币，帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。累计 10 次提及、3 人提及。无 ticker / CA（$KALOS、$KNTQ 仅为推文提及的未来代币与回购对象，不是卡片 ticker）。Kalos 第 12 次提及：官方称刚销毁 KALOS 供应量的 50%，累计销毁达 50.478%；剩余开发者持仓将在 13 天后（约 2026-12-24，具体钟点未公布）分配给活跃交易者。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -36960,6 +37073,15 @@
      "text_zh": "Kalos 第 11 次提及：多链一键发射已上线（官方号 @kalosfun），代币跨链保持同一资产与共享供应；帖子称其代币昨日已在五条链上线并可在 FOMO 交易，与其配对且市值达 3 万美元的代币可获 Kalos 收入回购、回购代币永久销毁；早期测试网与主网用户空投将在不到两周内进行（具体日期未公布），仍可参与交互；另有与 @TradeEvermor 合作的策略代币，以及 Genesis NFT 质押改进（质押单个 NFT 即可赚奖励、新增倍率）。",
      "text_en": "You can now launch on several chains at once with just one click on @kalosfun\n\nYour token stays connected across chains as a single asset with shared supply across every chain.\n\n$KALOS also went live yesterday on five chains and is already tradable on FOMO.\n\nAny token launched with a $KALOS pair that reaches a $30K market cap is eligible for buybacks from Kalos revenue.\n\nAll purchased tokens would be permanently burned.\n\nI launched $KATBAL, the first token paired with $KALOS\n\n0x924c3312c44831b704a906766270d00b6fd70ca5\n\nI just feel as we have \"Catbalio\" community on HL, we should have one on Elysium as \"Katbalio\"\n\nMeanwhile $KALOS airdop for early testnet and mainnet users is in less than 2 weeks\n\nYou`ve still got time to interact!\n\nKalos also introduced $STRKALOS on @TradeEvermor, a strategy designed to benefit both Kalos Genesis NFT holders and $KALOS holders.\n\nNFT staking has also improved, you now only need to stake a single Genesis NFT to earn rewards, with new multipliers added.\n\nKalos has been shipping non-stop since testnet.\n\nI think a platform like @kalosfun is what @0xBroze envisioned during Kinetiq's early days as the \"People's Exchange.\"",
      "url": "https://x.com/0xdonchuks/status/2131115200757559502"
+    },
+    {
+     "id": "tg-978001649",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-11T07:41:26+08:00",
+     "text_zh": "Kalos 第 12 次提及：官方称刚销毁 KALOS 供应量的 50%，累计销毁达 50.478%；剩余开发者持仓将在 13 天后（约 2026-12-24，具体钟点未公布）分配给活跃交易者。",
+     "text_en": "F*ck it.\n\nWe just burnt 50% of the $KALOS supply, bringing the total burn to 50.478%.\n\nThe rest of our dev holdings will go to active traders in 13 days.\n\nKalos mode.",
+     "url": "https://x.com/0xdonchuks/status/2131172459164454991"
     }
    ]
   },
@@ -36972,7 +37094,7 @@
    "official_handle": "@CashmereLabs",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 0,
    "mentions": 40,
    "authors": 3,
    "first_seen_iso": "2026-11-07T05:04:38+08:00",
@@ -38067,7 +38189,7 @@
   {
    "slug": "spacemoon",
    "name": "SpaceMoon",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/holdspacemoon",
    "official_handle": "@holdspacemoon",
@@ -38108,28 +38230,28 @@
   "date": "2026/12/11",
   "top3_focus": [
    {
-    "slug": "onepump-cc",
-    "name": "OnePump CC",
-    "archetype": "launchpad · early",
-    "focus_question": "OnePump CC 是新项目：OneSwap 上即将上线的新 launchpad「CC 台子」，目前还没有代币。"
-   },
-   {
-    "slug": "giraffies",
-    "name": "Giraffies",
-    "archetype": "whitelist",
-    "focus_question": "Giraffies（@giraffies_nft）白名单任务开放：关注 @giraffies_nft 与 @loculus_xyz、点赞转推、留 EVM 钱包地址参与 WL。"
-   },
-   {
     "slug": "saturn-credit",
     "name": "Saturn Credit",
     "archetype": "airdrop · TGE",
     "focus_question": "Saturn Credit 第 11 次提及：STRN 已于 2026-12-09 19:00 上线币安 Alpha（≥240 Alpha 积分可申领 200 STRN），空投领取已开放，入口 claim.saturn.credit，谨防仿冒；按第一、二季积分分配，Pendle 第一季 YT 优先级最高，首日按上线后 3/9/18 小时发放、余自第 3 个月起按 40%/20%/20%/20% 释放（带锁仓）；第 10/11 次博主称领取页卡、繁忙进不去，需预留时间多刷新。"
+   },
+   {
+    "slug": "quantum-shiba",
+    "name": "Quantum Shiba",
+    "archetype": "mint · mechanism",
+    "focus_question": "Quantum Shiba 第 9 次提及：Asahi 称已在 BNB Chain 铸造其第 1 个量子 NFT，点名官方号 @QuBnbShibas 并给出免费铸造入口 qbnbshibas.online/c/zx23884486。"
+   },
+   {
+    "slug": "rgbvox",
+    "name": "RGBVOX",
+    "archetype": "mechanism · early",
+    "focus_question": "RGBVOX 第 9 次提及：二姐称已拿到 20 个 GTD 名额，参与需关注 @RGBVOX 与 @erjie22 并在评论区留 bc1p 开头的 BTC 地址；项目为比特币 RGB UDA 像素风头像 NFT，总量 6,666 个、300 种特征、80 个 1/1，白单基本免费（约 1.6 美元封装费），Decode the Vox 猜特征玩法在 mint 当天抽 20 个荣誉版 1/1；二姐同时提醒拿到白单的 KOL 较多、每人约 10-20 个名额，个人担心热度被稀释（自称无实质证据）。"
    }
   ],
   "overnight_changes": [
    "今日新上站项目：Gobz Punks、KATBAL、SpaceMoon",
-   "当前热度最高：OnePump CC（指数 23，7 次提及）",
-   "雷达累计追踪 608 个项目、2074 次有效提及（快照 2026-12-11 05:59）"
+   "当前热度最高：Saturn Credit（指数 19，11 次提及）",
+   "雷达累计追踪 608 个项目、2084 次有效提及（快照 2026-12-11 08:26）"
   ]
  }
 }
