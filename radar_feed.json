@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-12T15:57:48+08:00",
+ "generated_at_iso": "2026-12-12T16:49:53+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1836,7 +1836,7 @@
    "official_handle": "",
    "ticker": "$STRN",
    "ca": "0x72934cd27c70f69c55371ee5c744b27a758882e2",
-   "score": 13,
+   "score": 12,
    "mentions": 11,
    "authors": 7,
    "first_seen_iso": "2026-11-07T09:16:01+08:00",
@@ -39647,18 +39647,18 @@
   {
    "slug": "big-n-blocky",
    "name": "Big N Blocky",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
-   "url": "https://x.com/search?q=Big%20N%20Blocky",
-   "official_handle": "",
+   "url": "https://x.com/bignblocky",
+   "official_handle": "@bignblocky",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-12T15:57:06+08:00",
-   "last_seen_iso": "2026-12-12T15:57:06+08:00",
-   "summary": "Big N Blocky 新项目首提：BNB Chain 上 2,621 个方块巨人角色 NFT，白名单申请已开放（官网 bignblocky.xyz），GTD 轮免费、白名单轮 0.0034 BNB、FCFS 与公开轮 0.0045 BNB，在 OpenSea 铸造，各轮具体时间未公布；原帖未给官方号、ticker 或 CA，参与前经官网核对入口。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-12T15:57:23+08:00",
+   "summary": "Big N Blocky 第 2 次提及：frank 称 BNB Chain 上有大动作，给出官方号 @bignblocky 与白名单参与链接 bignblocky.xyz/c/iT0MqpYDEK；首提称白名单已开放、2,621 个角色 NFT、各轮铸造时间未公布，原帖未给 ticker 或 CA，参与前经官方号核对链接。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "frank",
@@ -39679,6 +39679,54 @@
      "text_zh": "Big N Blocky 新项目首提：BNB Chain 上 2,621 个方块巨人角色 NFT，白名单申请已开放（官网 bignblocky.xyz），GTD 轮免费、白名单轮 0.0034 BNB、FCFS 与公开轮 0.0045 BNB，在 OpenSea 铸造，各轮具体时间未公布；原帖未给官方号、ticker 或 CA，参与前经官网核对入口。",
      "text_en": "one builder. one block.\nthen it opened its eyes. \n\nBNB  🔨\n\nThe whitelist is open. https://bignblocky.xyz",
      "url": "https://x.com/Gunzvzz/status/2131659584771391937"
+    },
+    {
+     "id": "tg-978001999",
+     "who_name": "frank",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T15:57:23+08:00",
+     "text_zh": "Big N Blocky 第 2 次提及：frank 称 BNB Chain 上有大动作，给出官方号 @bignblocky 与白名单参与链接 bignblocky.xyz/c/iT0MqpYDEK；首提称白名单已开放、2,621 个角色 NFT、各轮铸造时间未公布，原帖未给 ticker 或 CA，参与前经官方号核对链接。",
+     "text_en": "Something huge is going up on BNB Chain. @bignblocky https://bignblocky.xyz/c/iT0MqpYDEK",
+     "url": "https://x.com/Gunzvzz/status/2131659663561404561"
+    }
+   ]
+  },
+  {
+   "slug": "nori",
+   "name": "NORI",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/NORIGIWA",
+   "official_handle": "@NORIGIWA",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-12T16:48:41+08:00",
+   "last_seen_iso": "2026-12-12T16:48:41+08:00",
+   "summary": "NORI 新项目首提：Upbit 旗下 L2 GIWA 生态的原生 Meme 发射平台，官方号 @NORIGIWA，主打一键发币、Bonding Curve 交易与自动毕业锁池，已在测试网运行，后续计划推出支持 nTSLA、nNVDA 等的 NORI STOCK；QuantumPass 权益卡按官方规划在主网上线后质押可分享平台交易手续费池的 ETH 收益。博主抽 8 个 QuantumPass 白名单，关注官方号与博主、点赞转发并留 EVM 地址，48 小时开奖；原帖未给 ticker 或 CA，参与前经官方号核对，勿向陌生私信交助记词。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "LiuXing",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mechanism",
+    "early",
+    "testnet"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002009",
+     "who_name": "LiuXing",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T16:48:41+08:00",
+     "text_zh": "最近在关注韩国 Upbit 旗下的 L2 项目@GIWA_by_Upbit，发现生态里有个原生 Meme 发射平台 @NORIGIWA，值得提前关注一下\n\nNORI 基于 GIWA 构建，主打一键发币、Bonding Curve 联合曲线交易和自动毕业锁池。目前已经在测试网上运行，后续还计划推出 NORI STOCK，支持 nTSLA、nNVDA 等交易玩法\n\n比较有意思的是它的 QuantumPass 权益卡，按照目前官方规划，主网上线后持卡质押可以分享平台交易手续费池里的 ETH 收益\n\n帮兄弟们舔了 8 个 QuantumPass 白名单，拿出来抽奖\n\n🎁 参与方式：\n1. 关注 @NORIGIWA & @ETH116688\n2. 点赞 + 转发本帖\n3. 留EVM 钱包地址\n\n⏰ 48 H 开奖\n\n目前还属于早期阶段，先零成本拿个白单，后续等 GIWA 主网上线再看具体权益和规则\n\n#GIWA #Upbit #NORI #Web3",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2131672565605130647"
     }
    ]
   }
@@ -39706,9 +39754,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod、Big N Blocky",
+   "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod、Big N Blocky、NORI",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 626 个项目、2172 次有效提及（快照 2026-12-12 15:57）"
+   "雷达累计追踪 627 个项目、2174 次有效提及（快照 2026-12-12 16:49）"
   ]
  }
 }
