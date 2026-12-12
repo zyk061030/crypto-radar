@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-12T15:03:49+08:00",
+ "generated_at_iso": "2026-12-12T15:57:48+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -912,7 +912,7 @@
    "official_handle": "",
    "ticker": "$ALM",
    "ca": "0x6740a97e4a9e95d20bdb67f96c90dfe69dc9ffff",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-09T15:57:43+08:00",
@@ -951,7 +951,7 @@
    "official_handle": "@Logos_network",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-09T15:37:57+08:00",
@@ -988,7 +988,7 @@
    "official_handle": "@wormwtf",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-09T15:29:01+08:00",
@@ -1836,7 +1836,7 @@
    "official_handle": "",
    "ticker": "$STRN",
    "ca": "0x72934cd27c70f69c55371ee5c744b27a758882e2",
-   "score": 16,
+   "score": 13,
    "mentions": 11,
    "authors": 7,
    "first_seen_iso": "2026-11-07T09:16:01+08:00",
@@ -3321,7 +3321,7 @@
    "official_handle": "@RGBVOX",
    "ticker": null,
    "ca": null,
-   "score": 10,
+   "score": 9,
    "mentions": 12,
    "authors": 9,
    "first_seen_iso": "2026-12-07T07:03:32+08:00",
@@ -7717,21 +7717,25 @@
    "slug": "project-133",
    "name": "吉祥羊",
    "is_new": false,
-   "high_risk": false,
+   "high_risk": true,
    "url": "https://x.com/search?q=吉祥羊",
    "official_handle": "",
    "ticker": null,
    "ca": "0x5b58a2a706ee5041316dd3c95737c325bd337777",
-   "score": 0,
-   "mentions": 1,
+   "score": 3,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-03T21:54:00+08:00",
-   "last_seen_iso": "2026-12-03T21:54:00+08:00",
-   "summary": "吉祥羊 是新项目：羊年春晚吉祥物 IP Meme 币，吉祥马原班人马操盘，联合百大地推社区，想做 2027 年最能打的社区共识 Meme 币；税费总共 3%，持币满 30 万就能分到 3% 的税，链上全透明，所有钱都进分红，团队一分不留。vivimoneya（@vivimoneya）12/03 21:54 发帖挖出（第 1 次提及，雷达首次收录）。原帖未给项目官方 X 号与官网，卡片链接走 X 搜索、不编造。无 ticker，CA 见下方。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-12T15:21:01+08:00",
+   "summary": "吉祥羊 是新项目：羊年春晚吉祥物 IP Meme 币，吉祥马原班人马操盘，联合百大地推社区，想做 2027 年最能打的社区共识 Meme 币；税费总共 3%，持币满 30 万就能分到 3% 的税，链上全透明，所有钱都进分红，团队一分不留。vivimoneya（@vivimoneya）12/03 21:54 发帖挖出（第 1 次提及，雷达首次收录）。原帖未给项目官方 X 号与官网，卡片链接走 X 搜索、不编造。无 ticker，CA 见下方。累计 1 次提及、1 人提及。高风险：吉祥羊第 2 次提及，帖中合约与首提 CA 不同（首提 0x5b58…7777、本帖 0x7324…7777），总税费改称 2.5%（0.5% 捐 giggle、1% 销毁、1% 社区建设），另称每小时燃烧底池 1%、仅限 AIAGENT 钱包铸造，参与前须核对官方渠道确认新 CA。",
    "handles": [
     {
      "name": "vivimoneya",
      "id": ""
+    },
+    {
+     "name": "vivimoney AI交易分析师 Bluebird🕊️",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -7747,6 +7751,15 @@
      "text_zh": "吉祥羊这事我盯了两天了。羊年春晚吉祥物IP，操盘的是吉祥马原班人马，还联合了百大地推社区一起推，起步就不是随便搞的。他们想做的是2027年最能打的社区共识Meme币，而且机制很直白：持币满30万就能分到3%的税，相当于你的币自己在帮你挖矿。税费总共3%，链上全透明，所有钱都进分红，团队一分不留。我感觉这种把持有者利益放第一位的玩法现在不多了，已经把链接存好了。  \n合约：0x5b58a2a706ee5041316dd3c95737c325bd337777  \nqq：1138690982  \n1121454981",
      "text_en": "吉祥羊｜羊年春晚吉祥物 IP，吉祥马原班人马操盘，联合百大地推社区；想做 2027 年最能打的社区共识 Meme 币；持币满 30 万就能分到 3% 的税；税费总共 3%，链上全透明，所有钱都进分红，团队一分不留。CA 0x5b58a2a706ee5041316dd3c95737c325bd337777",
      "url": "https://x.com/vivimoneya/status/2128487908701249844"
+    },
+    {
+     "id": "tg-978001996",
+     "who_name": "vivimoney AI交易分析师 Bluebird🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T15:21:01+08:00",
+     "text_zh": "#羊年 #吉祥羊 #慈善 \n过年回家前刷到吉祥羊，羊年春晚吉祥物（原班人马打造），突然觉得挺对味。以前过年就买点红包红绳图个吉利，现在多了个吉祥羊，既应景又能参与链上的事。税费直接捐giggle，燃烧也在一直跑，感觉这波比单纯炒概念实在多了。\n\n🔥仅限AIAGENT钱包铸造  \n🔥过吉祥年买吉祥羊  \n🔥吉祥羊打造羊年第一慈善币  \n🔥税费自动捐赠giggle  \n🔥每小时自动燃烧底池代币1%，每天24%拉盘  \n吉祥羊，目标成为2027年最强社区共识Meme币。  \n总税费2.5%，100%透明链上执行，所有税费用于分红、无团队私留。  \n机制：0.5%自动捐赠giggle，1%自动销毁黑洞，1%社区建设  \n合约：0x7324f8754bbe7f8d30dbb71faa78be60ed717777",
+     "text_en": "",
+     "url": "https://x.com/vivimoneya/status/2131650503398601132"
     }
    ]
   },
@@ -14064,7 +14077,7 @@
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-25T13:42:07+08:00",
-   "last_seen_iso": "2026-11-24T16:22:51+08:00",
+   "last_seen_iso": "2026-11-25T13:42:07+08:00",
    "summary": "FIONA（BSC 版）是新项目：BNB 链上的 Fiona the Hippo (FIONA)，正在 Cheesepad 销售中，销售页 cheesepad.ai/sale/bsc/0xFe6aDae958E341A1CDa89cac9285F014be64B0Ef（页面标题为 Fiona the Hippo (FIONA)，销售进行中）。Kithe（@kuk47377341）11/25 13:42 转推销售链接挖出（第 1 次提及，雷达首次收录），并提醒自行辨别风险。原帖未给官方 X 号，卡片链接走 X 搜索、不编造。ticker FIONA，CA 为 BSC 地址（见下方）；与站上 Solana 版 FIONA（CA B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump）是同名不同链的两个代币，不要混淆。累计 1 次提及、1 人提及。",
    "handles": [
     {
@@ -14806,7 +14819,7 @@
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-24T16:22:51+08:00",
-   "last_seen_iso": "2026-11-24T16:22:51+08:00",
+   "last_seen_iso": "2026-11-25T13:42:07+08:00",
    "summary": "FIONA（Solana 版）是新项目：辛辛那提动物园早产河马 Fiona 纪念 meme，11 月 19 日动物园公布死讯后纪念内容再流传。Crypto北斗（@btc2ai）11/24 16:22 在北斗 Radar 028 期图鉴第 3 项里发帖挖出（第 1 次提及，雷达首次收录）。原帖未给官方 X 号，卡片链接走 X 搜索、不编造。ticker FIONA，CA 为 Solana 地址（见下方）；与 BSC 版 FIONA（CA 0xFe6a…B0Ef）是同名不同链的两个代币，不要混淆。累计 1 次提及、1 人提及。",
    "handles": [
     {
@@ -39597,7 +39610,7 @@
   {
    "slug": "topnod",
    "name": "TopNod",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/Top_nod",
    "official_handle": "@Top_nod",
@@ -39630,6 +39643,44 @@
      "url": "https://x.com/kuk47377341/status/2131646029481316829"
     }
    ]
+  },
+  {
+   "slug": "big-n-blocky",
+   "name": "Big N Blocky",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Big%20N%20Blocky",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-12T15:57:06+08:00",
+   "last_seen_iso": "2026-12-12T15:57:06+08:00",
+   "summary": "Big N Blocky 新项目首提：BNB Chain 上 2,621 个方块巨人角色 NFT，白名单申请已开放（官网 bignblocky.xyz），GTD 轮免费、白名单轮 0.0034 BNB、FCFS 与公开轮 0.0045 BNB，在 OpenSea 铸造，各轮具体时间未公布；原帖未给官方号、ticker 或 CA，参与前经官网核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "frank",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001998",
+     "who_name": "frank",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T15:57:06+08:00",
+     "text_zh": "Big N Blocky 新项目首提：BNB Chain 上 2,621 个方块巨人角色 NFT，白名单申请已开放（官网 bignblocky.xyz），GTD 轮免费、白名单轮 0.0034 BNB、FCFS 与公开轮 0.0045 BNB，在 OpenSea 铸造，各轮具体时间未公布；原帖未给官方号、ticker 或 CA，参与前经官网核对入口。",
+     "text_en": "one builder. one block.\nthen it opened its eyes. \n\nBNB  🔨\n\nThe whitelist is open. https://bignblocky.xyz",
+     "url": "https://x.com/Gunzvzz/status/2131659584771391937"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -39642,22 +39693,22 @@
     "focus_question": "Chainworks 第 5 次提及：AKAKAY.eth 提醒用过 OpenSea 手机 App 的用户查看是否有 Chainworks 白名单，称可白嫖 100 多 U，并给出合集入口 opensea.io/collection/chainworks-opensea-x-bnb；资格与铸造以 OpenSea 官方移动端及合集页为准。"
    },
    {
-    "slug": "saturn-credit",
-    "name": "Saturn Credit",
-    "archetype": "airdrop · TGE",
-    "focus_question": "Saturn Credit 第 11 次提及：STRN 已于 2026-12-09 19:00 上线币安 Alpha（≥240 Alpha 积分可申领 200 STRN），空投领取已开放，入口 claim.saturn.credit，谨防仿冒；按第一、二季积分分配，Pendle 第一季 YT 优先级最高，首日按上线后 3/9/18 小时发放、余自第 3 个月起按 40%/20%/20%/20% 释放（带锁仓）；第 10/11 次博主称领取页卡、繁忙进不去，需预留时间多刷新。"
-   },
-   {
     "slug": "mask-off",
     "name": "MASK/OFF",
     "archetype": "whitelist · mint",
     "focus_question": "MASK/OFF 新项目首提：比特币 RGB 上首个街头文化 PFP 系列 Night City 即将开放，五大街区面具主题、隐藏身份仅持有者可揭晓；现送出 5 个免费 mint 白名单名额，评论区留 Taproot 钱包并点赞转发参与；官网 maskoff.cc，铸造日期与总供应未公布。"
+   },
+   {
+    "slug": "saturn-credit",
+    "name": "Saturn Credit",
+    "archetype": "airdrop · TGE",
+    "focus_question": "Saturn Credit 第 11 次提及：STRN 已于 2026-12-09 19:00 上线币安 Alpha（≥240 Alpha 积分可申领 200 STRN），空投领取已开放，入口 claim.saturn.credit，谨防仿冒；按第一、二季积分分配，Pendle 第一季 YT 优先级最高，首日按上线后 3/9/18 小时发放、余自第 3 个月起按 40%/20%/20%/20% 释放（带锁仓）；第 10/11 次博主称领取页卡、繁忙进不去，需预留时间多刷新。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod",
+   "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod、Big N Blocky",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 625 个项目、2170 次有效提及（快照 2026-12-12 15:03）"
+   "雷达累计追踪 626 个项目、2172 次有效提及（快照 2026-12-12 15:57）"
   ]
  }
 }
