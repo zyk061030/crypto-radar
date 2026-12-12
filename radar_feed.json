@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-12T20:27:53+08:00",
+ "generated_at_iso": "2026-12-12T20:46:14+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1858,7 +1858,7 @@
    "official_handle": "",
    "ticker": "$STRN",
    "ca": "0x72934cd27c70f69c55371ee5c744b27a758882e2",
-   "score": 12,
+   "score": 6,
    "mentions": 11,
    "authors": 7,
    "first_seen_iso": "2026-11-07T09:16:01+08:00",
@@ -40054,7 +40054,7 @@
   {
    "slug": "nodeplay",
    "name": "Nodeplay",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Nodeplay",
    "official_handle": "",
@@ -40086,6 +40086,43 @@
      "url": "https://x.com/kuk47377341/status/2131722232833659300"
     }
    ]
+  },
+  {
+   "slug": "2factor",
+   "name": "2Factor",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/2FactorFinance",
+   "official_handle": "@2FactorFinance",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-12T20:45:04+08:00",
+   "last_seen_iso": "2026-12-12T20:45:04+08:00",
+   "summary": "2Factor 是部署在 Base 上的杠杆协议（官方号 @2FactorFinance），第一季积分任务已开：入口 points.2factor.finance，一次性任务含读白皮书 +50、白皮书测验 +300、订阅通讯 +50、绑定钱包 +25，循环任务含打卡 GM、转发回复邀请额度推文 +25、阅读第二季公告预留钱包 +50、原创长文 +50；原帖未给 ticker 或 CA，参与认准官方号核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002063",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T20:45:04+08:00",
+     "text_zh": "2Factor 第一季任务\n\n参与：points.2factor.finance/r/6ysflhjf\n\n✅ 一次性任务\n\n- 阅读白皮书：+50\n- 通过白皮书测验：+300（就是刚才那 8 道题）\n- 订阅通讯：+50\n- 绑定钱包：+25\n\n🔁 循环任务（重复做拿分）\n\n- 打卡 GM：\n- 转发 / 回复邀请额度相关推文：+25\n- 阅读公告：2Factor 第二季即将上线，预留钱包：+50\n- 原创长文帖子：+50\n\n@2FactorFinance 是部署在 Base 上的杠杆协议",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2131732047567958495"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -40111,9 +40148,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod、Big N Blocky、NORI、SpaceComputer、Garuda Markets、Yutori、Portals、Good Terms、Frosh、Brier、Nodeplay",
+   "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod、Big N Blocky、NORI、SpaceComputer、Garuda Markets、Yutori、Portals、Good Terms、Frosh、Brier、Nodeplay、2Factor",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 635 个项目、2188 次有效提及（快照 2026-12-12 20:27）"
+   "雷达累计追踪 636 个项目、2189 次有效提及（快照 2026-12-12 20:46）"
   ]
  }
 }
