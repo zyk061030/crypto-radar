@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-12T12:43:22+08:00",
+ "generated_at_iso": "2026-12-12T15:03:49+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1025,7 +1025,7 @@
    "official_handle": "@ethena",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-09T14:57:26+08:00",
@@ -1061,7 +1061,7 @@
    "official_handle": "@CloudflareMode",
    "ticker": "$CLOUDFLARE",
    "ca": "AnJc855A23Ep64uvR88wFKtYbkZ1TNZmAsz9n6q8BAGS",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-09T14:28:06+08:00",
@@ -1548,12 +1548,12 @@
    "official_handle": "@jumperapp",
    "ticker": "$JUMP",
    "ca": null,
-   "score": 15,
-   "mentions": 7,
+   "score": 18,
+   "mentions": 8,
    "authors": 5,
    "first_seen_iso": "2026-12-08T22:37:03+08:00",
-   "last_seen_iso": "2026-12-11T22:59:58+08:00",
-   "summary": "Jumper 这次真要 TGE 了，本周将推出空投检查器（yujuhao 称），与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。高风险：Jumper 第 7 次提及，LiuXing 称只有平台顶级用户才能在 checker.jumper.xyz 领取代币分配、自己没资格，并质疑之后是否还会用该跨链桥；其所写名额数字 77748 与第 6 次的 Loyalty Pass 17 级以上 7748 名不一致，以官方检查页为准；帖中 Solana CA 未经官网核实、ca 不填，认准 @jumperapp 官方渠道、勿点仿冒检查页。",
+   "last_seen_iso": "2026-12-12T13:56:26+08:00",
+   "summary": "Jumper 这次真要 TGE 了，本周将推出空投检查器（yujuhao 称），与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。高风险：Jumper 第 8 次提及，空投结果已出，5000 万枚分给 7748 人，按此前公售 FDV 人均接近 500 美元、按首期回本人均接近 1000 美元，评论区有资格者多拿到约 4000–20000 枚（约 600–3000 美元）；博主常用跨链的 12 级与 8 级两号均无资格，未刻意刷基本没机会。份额选择 2026-12-18 21:00 截止，认准官方号 @jumperapp 与 checker.jumper.xyz，勿点仿冒检查页。",
    "handles": [
     {
      "name": "ETH116688",
@@ -1639,6 +1639,15 @@
      "text_zh": "Jumper 平台的顶级用户才能 领取代币分配：https://checker.jumper.xyz\n\n需要前77748名   才可以领取 solana:Aybt5BWuW6kMNt7Jk1UmSgLzpEKev5pEnh82TA5rpump ，我是没资格\n\n老师们我就想问问，以后你们还会用这个跨链桥吗？",
      "text_en": "",
      "url": "https://x.com/ETH116688/status/2131403617563443513"
+    },
+    {
+     "id": "tg-978001979",
+     "who_name": "人在币圈（Lovecity） (小爱)./",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T13:56:26+08:00",
+     "text_zh": "撸毛还是有很大机会的，只是以后要越来越往精品号上靠了\n\nJumper 的空投结果出来了，这次如果没有刻意刷，基本没什么机会。\n\n我平时跨链基本都用 Jumper，一个 12 级号、一个 8 级号，当然两个号都没资格🤣\n\n但这次 Jumper5,000万分给了7748个人，按照此前公售的 FDV 计算，人均接近 500U，按照首期回本人均接近 1000U\n\n翻了一下评论区，不少有资格的用户都拿到了2万枚左右，少一些的也有 4000 枚，那就是 600～3,000U\n\n上一次没有刻意刷却拿到空投的是 Citrea，投入了2000U 做 LP，拿到了1000U的空投。后续看了一下链上数据，2000ULP排到 400多名，放在以前都不敢想……\n\n挑选一些大融资没发币的项目，进行一些赌博式交互，屏蔽市场噪音......\n\n是时候去寻找下一批项目了。",
+     "text_en": "",
+     "url": "https://x.com/lovecity0088/status/2131629226054807821"
     }
    ]
   },
@@ -8414,7 +8423,7 @@
    "official_handle": "@vibevibefun",
    "ticker": "$VIBEVIBE",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 11,
    "authors": 2,
    "first_seen_iso": "2026-11-10T20:12:51+08:00",
@@ -29820,17 +29829,17 @@
    "slug": "flap-550",
    "name": "Flap",
    "is_new": false,
-   "high_risk": false,
+   "high_risk": true,
    "url": "https://x.com/flapdotsh",
    "official_handle": "@flapdotsh",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 2,
+   "score": 6,
+   "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-11-11T15:29:45+08:00",
-   "last_seen_iso": "2026-12-01T11:23:16+08:00",
-   "summary": "Flap（@flapdotsh）是刚出来不到一个月的 Agent 发射台，随币安钱包本批一起接入获官方入口，钱包内可直接打新；此前雷达未收录。melo₿oy（@_mlnbro）11/11 15:29 发帖挖出（第 1 次提及）：币安钱包这次上新的 6 个 dApp 里，真正该盯的不是 Four.meme 这种老牌，是刚出来不到一个月的 Agent 发射台已经被官方收编了；这次一口气接了 Four.meme、@flapdotsh、@gangdotfun、@jagerbnb_、@Corla_5555 五个 launchpad，币安钱包里直接就能点进去打新，以后 BSC 上发币、冲土狗基本不用出钱包了；GANG 和 JAGER 都是 Agent ID 这波起来的，号才开了二十来天就进了币安钱包。官方号 @flapdotsh（出自原帖）。无 ticker / CA。Asher（@Asher_0210）12/01 11:23 第 2 次提及（新提及者）：推出宝可梦卡牌分红新机制——Meme 币交易税进入卡牌金库，每累计 128 USDT 生成抽卡凭证并按持币比例分红，回购比例 90%/85%/50% 递减，约 65% 概率分红缩水，引发社区争议。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-12T14:11:03+08:00",
+   "summary": "Flap（@flapdotsh）是刚出来不到一个月的 Agent 发射台，随币安钱包本批一起接入获官方入口，钱包内可直接打新；此前雷达未收录。melo₿oy（@_mlnbro）11/11 15:29 发帖挖出（第 1 次提及）：币安钱包这次上新的 6 个 dApp 里，真正该盯的不是 Four.meme 这种老牌，是刚出来不到一个月的 Agent 发射台已经被官方收编了；这次一口气接了 Four.meme、@flapdotsh、@gangdotfun、@jagerbnb_、@Corla_5555 五个 launchpad，币安钱包里直接就能点进去打新，以后 BSC 上发币、冲土狗基本不用出钱包了；GANG 和 JAGER 都是 Agent ID 这波起来的，号才开了二十来天就进了币安钱包。官方号 @flapdotsh（出自原帖）。无 ticker / CA。Asher（@Asher_0210）12/01 11:23 第 2 次提及（新提及者）：推出宝可梦卡牌分红新机制——Meme 币交易税进入卡牌金库，每累计 128 USDT 生成抽卡凭证并按持币比例分红，回购比例 90%/85%/50% 递减，约 65% 概率分红缩水，引发社区争议。累计 2 次提及、2 人提及。高风险：Flap 的 SqueezePad 多空对赌发射台机制拆解：BSC 上用 BNB 多空下注募资，目标 200 BNB、进度约 10%，入口 flap.sh/apps/squeezepad，官方号 @useSqueezepad；募满毕业上 PancakeSwap V2，空头本金进国库回购轧空、最多获 5% 代币补偿分 7 天解锁，未募满则多头分走 98% 剩余储备；博主称先看进度再玩，参与前须经官方渠道核对入口与规则。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -29839,6 +29848,10 @@
     {
      "name": "Asher_0210",
      "id": ""
+    },
+    {
+     "name": "Mojito",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -29863,6 +29876,24 @@
      "text_zh": "🔥从美股分红到宝可梦卡牌分红，Flap @flapdotsh 又玩出了新花样，但这次 Meme 玩家可能要吃亏了\n\nMeme 币交易税自动进入卡牌金库，每累计 128 USDT 生成一枚抽卡凭证，再按持币比例分红。\n\n📊算一笔抽卡的账：\n▪️卡包价格：128 USDT；\n▪️约 65% 概率抽中估值 85 至 142 美元的卡牌；\n▪️1 小时内回购比例为 90%，24 小时内降至 85%，超过 24 小时进一步降至 50%（72 小时内）。\n▪️至少抽中价值 142.23 美元的卡牌，才能按 90% 的回购比例回本。\n\n不考虑额外回购加成，分红资金经过抽卡及回购，有约 65% 的概率缩水。\n\n⚠️这也是此次社区争议的核心：\n▪️炒 Meme 币已经承担了一次交易税，分红变现还可能再亏一次；\n▪️没有卡牌收藏需求的玩家，却要为卡牌消费提供资金；\n▪️原本可以直接获得的稳定币分红，如今却变成了可能具有负 EV 的抽卡游戏。\n\nMeme 币本就越来越难赚钱，Flap 却在不断为其他资产寻找新的消费群体。这样的分红创新，最终牺牲的可能还是 Meme 币玩家的利益。\n\n@renaissxyz @BinanceWallet",
      "text_en": "Flap 推出宝可梦卡牌分红新机制：Meme 币交易税进入卡牌金库，每累计 128 USDT 生成抽卡凭证并按持币比例分红，回购比例 90%/85%/50% 递减，约 65% 概率分红缩水，引发社区争议。@flapdotsh",
      "url": "https://x.com/Asher_0210/status/2127604410725564619"
+    },
+    {
+     "id": "tg-978001975",
+     "who_name": "Mojito",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T13:30:49+08:00",
+     "text_zh": "https://flap.sh/apps/squeezepad?launcher=0x59056218484c66fcab4121a6a3026124c54b968d&lang=zh\n\n蝴蝶新模式 看着挺新的 还有多空博弈 你们自己看看要不要玩吧",
+     "text_en": "",
+     "url": "https://x.com/Mojito_cx/status/2131622777874682218"
+    },
+    {
+     "id": "tg-978001985",
+     "who_name": "RK_Rocky",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T14:11:03+08:00",
+     "text_zh": "蝴蝶新上得小程序，项目方 @useSqueezepad\n\n链接：flap.sh/apps/squeezepa…\n\n总共收200BNB 属于大卡车了\n\n目前进度 10% 没什么人打 \n\n看个热闹就好，看进度再玩~\n\nSqueezePad 是 Flap 在 BSC 上出的一个多空对赌型发射台，核心口号是 \"Make the FUD buy\"（让看空的人买单），用 BNB 参与。\n\n1. 募资期：多空各自下注\n做多（买币）： 正常买进募资，买卖按设定税率收费。\n做空（赌募资失败）： 往空头池存 BNB，扣 1% 手续费，本金锁定到结算。越早做空权重越高（从 1.5x 线性降到 1.0x）。\n募资期手续费按 20% Flap / 40% 项目国库 / 40% 结算奖池 分配。新版发射器在募资时间过 75% 后会关闭新空单（1.0.2 还会同时禁止多头卖出，只能买）。\n\n2. 两种结局\n到期没募满（空头赢）： 多头按未卖出持仓对应的净本金比例，分走剩余多头储备的 98%；空头拿回净本金，并按权重瓜分剩下的 2% 和结算奖池。（如果没人做空，多头拿回 100%。）\n募满毕业（多头赢，上 PancakeSwap V2）：\n多头储备里 79.2% 加 V2 流动性，19.8% 进回购国库，1% 是毕业费。\n空头本金不退，全部净本金加上结算奖池直接进国库，用来在 PancakeSwap 上回购拉盘（字面意义上的轧空）。\n空头不是完全归零，会有代币补偿：最多分配总量的 5%（5,000 万枚，按空头净本金占募资目标的比例给，没分完的销毁），毕业 24 小时后分 7 天线性解锁；回购也附带补偿（上限 50 倍净本金，每次回购分 7 天线性释放）。\n\n3. 毕业后 24 小时“竞技场”\n毕业后的交易税 70% 进国库（项目方抽国库的 20%，若是项目方自己发的币则抽 2/3）、15% 分红 BNB、15% 销毁。前 24 小时内，国库剩余资金 60% 回购、40% 进竞技场奖池。\n24 小时后对比 24h TWAP（时间加权均价） 是否达到开盘价的 1.5 倍：\n达到 1.5 倍： 最后一个打满募资的多头拿 10% 奖池，其余 90% 回购。\n没达到 1.5 倍： 空头按权重分掉竞技场奖池。\n\n4. 代币分配与目前盘面\n总量 10 亿枚：40% 流动性、54% 多头领取、最多 5% 空头补偿、1% 母币质押者。",
+     "text_en": "",
+     "url": "https://x.com/RK_Bitcoin/status/2131632904035807295"
     }
    ]
   },
@@ -39342,12 +39373,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 16,
-   "mentions": 4,
+   "score": 19,
+   "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-11T22:40:04+08:00",
-   "last_seen_iso": "2026-12-12T04:03:04+08:00",
-   "summary": "Chainworks 第 4 次提及：博主称清晨收到 OpenSea 移动端通知，钱包进入排行榜前列并获得 Chainworks NFT 铸造资格，已铸造并卖出、免费铸造变现约 83 美元；与既有口径一致，为 OpenSea 活跃移动端用户限量纪念 NFT，资格与入口以 OpenSea 官方移动端及合集页为准。累计 4 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-12T12:59:25+08:00",
+   "summary": "Chainworks 第 5 次提及：AKAKAY.eth 提醒用过 OpenSea 手机 App 的用户查看是否有 Chainworks 白名单，称可白嫖 100 多 U，并给出合集入口 opensea.io/collection/chainworks-opensea-x-bnb；资格与铸造以 OpenSea 官方移动端及合集页为准。累计 5 次提及、1 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -39395,6 +39426,15 @@
      "text_zh": "Chainworks 第 4 次提及：博主称清晨收到 OpenSea 移动端通知，钱包进入排行榜前列并获得 Chainworks NFT 铸造资格，已铸造并卖出、免费铸造变现约 83 美元；与既有口径一致，为 OpenSea 活跃移动端用户限量纪念 NFT，资格与入口以 OpenSea 官方移动端及合集页为准。",
      "text_en": "Subuh-subuh dapet notif dari Open Sea Mobile broo\n\nWallet gw masuk top leaderboard dan elig buat mint Chain Works NFT\n\nAuto Mint dan auto Sell\n\nFree to 83$\n\nModal bisa dipake upgrade Model DeepSeek biar makin gacor Bug Bounty nya 😁",
      "url": "https://x.com/indak88/status/2131479863970386380"
+    },
+    {
+     "id": "tg-978001971",
+     "who_name": "AKAKAY.eth",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T12:59:25+08:00",
+     "text_zh": "用过手机oensea app的 可以看一下有没有白名单\n\n可以白嫖100多u\n\nhttps://opensea.io/collection/chainworks-opensea-x-bnb/overview",
+     "text_en": "",
+     "url": "https://x.com/AKAKAY04/status/2131614876258972108"
     }
    ]
   },
@@ -39520,7 +39560,7 @@
   {
    "slug": "oftfun",
    "name": "OFTFUN",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=OFTFUN",
    "official_handle": "",
@@ -39553,22 +39593,59 @@
      "url": "https://x.com/Mojito_cx/status/2131610747939753984"
     }
    ]
+  },
+  {
+   "slug": "topnod",
+   "name": "TopNod",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Top_nod",
+   "official_handle": "@Top_nod",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-12T15:03:13+08:00",
+   "last_seen_iso": "2026-12-12T15:03:13+08:00",
+   "summary": "TopNod 新项目首提：与 Ondo 合办首期永续合约大赛，在 TopNod Perps 选 Ondo、创建只读 API Key 并充 USDC 开单（每日须重新 Log in 才计交互）；阶梯奖池初始 1000U，累计交易额达 5000 万美元解锁最高 8000U，前 20 名分奖、第一名最高 1440U，并可同时计入 Ondo 官方 30 万美元激励计划。官方号 @Top_nod，原帖未给 ticker/CA，入口为博主邀请链接，参与前须经官方号核对；永续合约有爆仓风险。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001991",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T15:03:13+08:00",
+     "text_zh": "兄弟们，别去那些乱七八糟的野鸡所玩合约了。\n\nTopNod 这次拉着 Ondo 搞的首期永续合约大赛，我是真觉得可以冲一下。\n\n怕有的兄弟不知道怎么弄，我简单捋一下。\n\n你打开TopNod进Perps选Ondo，先点Log in创建一个只读的API Key，然后点Deposit充USDC进去。这里注意，入金大概需要两分钟，别急。\n\n等Available显示余额了，你就可以去开单了，像XAU、BTC、ETH随便你选。\n\n这次活动的奖池是阶梯式的，初始就有1000U，只要大家累计交易额到了5000万美金，就能把最高8000U的满额奖池砸开，前20名分钱，第一名最高拿1440U。\n\n而且你在这里交易，还能算进Ondo官方30万美金的激励计划里，直接吃双份。\n\n我实测了一下，交易挺丝滑的。\n\n但是！有个极其重要的细节，每天必须点一下Log in！\n\n这玩意儿每天都要重新登入一下才算交互，你千万别充值完直接开单，不然不算成绩你哭都没地方哭。\n\n拿好不谢：\ntopnod.onelink.me/orvm/events?in…\n\n我的邀请码：TRTN1_9WQK4MX7BL\n\n@Top_nod @Ondo #TopNod #Trading",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2131646029481316829"
+    }
+   ]
   }
  ],
  "morning_brief": {
   "date": "2026/12/12",
   "top3_focus": [
    {
+    "slug": "chainworks",
+    "name": "Chainworks",
+    "archetype": "whitelist · mint",
+    "focus_question": "Chainworks 第 5 次提及：AKAKAY.eth 提醒用过 OpenSea 手机 App 的用户查看是否有 Chainworks 白名单，称可白嫖 100 多 U，并给出合集入口 opensea.io/collection/chainworks-opensea-x-bnb；资格与铸造以 OpenSea 官方移动端及合集页为准。"
+   },
+   {
     "slug": "saturn-credit",
     "name": "Saturn Credit",
     "archetype": "airdrop · TGE",
     "focus_question": "Saturn Credit 第 11 次提及：STRN 已于 2026-12-09 19:00 上线币安 Alpha（≥240 Alpha 积分可申领 200 STRN），空投领取已开放，入口 claim.saturn.credit，谨防仿冒；按第一、二季积分分配，Pendle 第一季 YT 优先级最高，首日按上线后 3/9/18 小时发放、余自第 3 个月起按 40%/20%/20%/20% 释放（带锁仓）；第 10/11 次博主称领取页卡、繁忙进不去，需预留时间多刷新。"
-   },
-   {
-    "slug": "chainworks",
-    "name": "Chainworks",
-    "archetype": "whitelist · mint",
-    "focus_question": "Chainworks 第 4 次提及：博主称清晨收到 OpenSea 移动端通知，钱包进入排行榜前列并获得 Chainworks NFT 铸造资格，已铸造并卖出、免费铸造变现约 83 美元；与既有口径一致，为 OpenSea 活跃移动端用户限量纪念 NFT，资格与入口以 OpenSea 官方移动端及合集页为准。"
    },
    {
     "slug": "mask-off",
@@ -39578,9 +39655,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Signum Art、X Layer、OFTFUN",
-   "当前热度最高：Saturn Credit（指数 16，11 次提及）",
-   "雷达累计追踪 624 个项目、2165 次有效提及（快照 2026-12-12 12:43）"
+   "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod",
+   "当前热度最高：Chainworks（指数 19，5 次提及）",
+   "雷达累计追踪 625 个项目、2170 次有效提及（快照 2026-12-12 15:03）"
   ]
  }
 }
