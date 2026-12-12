@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-12T20:07:14+08:00",
+ "generated_at_iso": "2026-12-12T20:27:53+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -846,7 +846,7 @@
    "official_handle": "@Firelightfi",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-09T20:09:57+08:00",
@@ -40113,7 +40113,7 @@
   "overnight_changes": [
    "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod、Big N Blocky、NORI、SpaceComputer、Garuda Markets、Yutori、Portals、Good Terms、Frosh、Brier、Nodeplay",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 635 个项目、2188 次有效提及（快照 2026-12-12 20:07）"
+   "雷达累计追踪 635 个项目、2188 次有效提及（快照 2026-12-12 20:27）"
   ]
  }
 }
