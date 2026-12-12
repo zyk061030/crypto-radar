@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-12T16:49:53+08:00",
+ "generated_at_iso": "2026-12-12T17:01:29+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -51,12 +51,12 @@
    "official_handle": "@proto_xyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-10T21:22:01+08:00",
-   "last_seen_iso": "2026-12-10T21:22:01+08:00",
-   "summary": "Proto 是面向现实世界指标的交易市场，用户可交易与现实指标挂钩的行情；种子轮融资 500 万美元，Multicoin 领投，cbventures、Reverie 参投；内测候补名单已开放，入口 useproto.xyz/waitlist，完成邮箱验证、社交任务并提交钱包地址。每日空投（@yujuhao）12/10 21:22 发帖（第 1 次提及，雷达首次收录）。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-12T17:00:08+08:00",
+   "summary": "Proto 是面向现实世界指标的交易市场，用户可交易与现实指标挂钩的行情；种子轮融资 500 万美元，Multicoin 领投，cbventures、Reverie 参投；内测候补名单已开放，入口 useproto.xyz/waitlist，完成邮箱验证、社交任务并提交钱包地址。每日空投（@yujuhao）12/10 21:22 发帖（第 1 次提及，雷达首次收录）。累计 1 次提及、1 人提及。Proto 第 2 次提及：可对公司营收等现实数字做多做空，宣传杠杆最高 10 倍，合约按公布的指标结算；Multicoin 确认领投 500 万美元，beta 访问正在开放。官方号 @proto_xyz，原帖未给 ticker 或 CA；高杠杆产品，参与前先核对官方渠道与结算规则。",
    "handles": [
     {
      "name": "yujuhao",
@@ -76,6 +76,15 @@
      "text_zh": "种子轮 500 万美刀\n\n融资：Multicoin 领投，cbventures、Reverie 参投\n\n内测候补名单开放\n\n入口：https://useproto.xyz/waitlist\n\n邮箱验证 → 社交任务 → 提交钱包地址\n\n@proto_xyz 是面向现实世界指标的交易市场，用户可交易与现实指标挂钩的行情",
      "text_en": "Proto 面向现实世界指标的交易市场，种子轮 500 万美元 Multicoin 领投，内测候补名单开放，入口 useproto.xyz/waitlist 做邮箱验证、社交任务并提交钱包地址。",
      "url": "https://x.com/yujuhao/status/2131016582524760531"
+    },
+    {
+     "id": "tg-978002011",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T17:00:08+08:00",
+     "text_zh": "Proto 第 2 次提及：可对公司营收等现实数字做多做空，宣传杠杆最高 10 倍，合约按公布的指标结算；Multicoin 确认领投 500 万美元，beta 访问正在开放。官方号 @proto_xyz，原帖未给 ticker 或 CA；高杠杆产品，参与前先核对官方渠道与结算规则。",
+     "text_en": "➥ Project Spotlight - Week 50/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @SpaceComputerIO\n➢ @garuda_markets\n➢ @proto_xyz\n➢ @opengameio\n➢ @fateondotfun\n➢ @yutori_trade\n➢ @Portals_xyz\n➢ @goodtermsxyz\n➢ @froshonmosh\n\nHere’s what they do, and what could set them apart.\n\n…\n\n— | SpaceComputer\n\nBuilds satellite hardware and software for private, verifiable computing in orbit, including key management and onchain randomness. It announced a $10M seed co-led by @Maven11Capital and Lattice, with an Aptos Orbital demo planned for 2027.\n\n— | Garuda Markets\n\nA gamified prop trading firm on Solana, built on @PhoenixTrade perps. Mint a knight, complete a trading challenge, and qualify for funding. It’s still early, with beta access and limited public details.\n\n— | Proto\n\nLets you go long or short numbers such as company revenue, with advertised leverage up to 10x. Contracts settle against the reported metric. Multicoin confirms it led a $5M investment, and beta access is opening.\n\n— | OpenGame\n\nA non-crypto platform for hosting and discovering browser games, including games built with AI. Creators get an SDK, leaderboards, analytics and community tools.\n\n— | Fateon\n\nA bonding-curve token launchpad on RISE Chain, with a quick-buy discovery feed and a $FATE buyback-and-burn mechanism. It also pitches upcoming perps and a quantum-resistant vault. Very early, with limited reported activity.\n\n— | Yutori\n\nUses @HyperliquidX perps to recreate options-style exposure, adjusting position size as prices move. $YTR on Elysium pays for the engine. Its loss floor can be exceeded during price gaps, and coverage from staked YTR has a daily cap.\n\n— | Portals\n\nBuilding a prediction-markets app on Hyperliquid using HIP-4 to deploy markets for real-world outcomes. Public product details are still sparse. Hyperliquid’s user base could help it get started, but other deployers can reach that audience too.\n\n— | Good Terms\n\nPackages options on @DeriveXYZ into plain-language strategies: earn income, protect holdings, or take a market view from your own wallet. Access is currently through a closed beta.\n\n— | Frosh\n\nA community memecoin tied to the @Moshdottrade ecosystem. The team pitches bundle sales, community shows, rewards, a planned 1.5% trading fee and donations to Save The Frogs.",
+     "url": "https://x.com/Eli5defi/status/2131675448581243069"
     }
    ]
   },
@@ -1099,16 +1108,20 @@
    "official_handle": "@Fateondotfun",
    "ticker": "$FATE",
    "ca": "0x317805FE047d11b2a0b93e4869ACdfD3B63905Cb",
-   "score": 0,
-   "mentions": 1,
-   "authors": 1,
+   "score": 3,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-09T11:47:56+08:00",
-   "last_seen_iso": "2026-12-09T11:47:56+08:00",
-   "summary": "Fateon 新项目首提：RISE 链上曲线发射台 Fateon 的平台币 FATE 今日凌晨 01:26 开盘，总量 10 亿，曲线进度 96.39%、池内 5.38 ETH，打满后毕业进 Icarus；买卖各收 2%（60% 给创建者、20% 销毁、20% 加流动性），平台另收 1%，创建代币免费；参与需先跨链 ETH 到 RISE 再在 fateon.fun 曲线买入，博主称其成本约 27K 附近、现价约 30K 附近且随时可能回落。守拙（@zenyield）2026-12-09 11:47 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @Fateondotfun（原帖点名），卡片链接直链官方号。ticker FATE，CA 见卡片。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-12T17:00:08+08:00",
+   "summary": "Fateon 新项目首提：RISE 链上曲线发射台 Fateon 的平台币 FATE 今日凌晨 01:26 开盘，总量 10 亿，曲线进度 96.39%、池内 5.38 ETH，打满后毕业进 Icarus；买卖各收 2%（60% 给创建者、20% 销毁、20% 加流动性），平台另收 1%，创建代币免费；参与需先跨链 ETH 到 RISE 再在 fateon.fun 曲线买入，博主称其成本约 27K 附近、现价约 30K 附近且随时可能回落。守拙（@zenyield）2026-12-09 11:47 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @Fateondotfun（原帖点名），卡片链接直链官方号。ticker FATE，CA 见卡片。累计 1 次提及、1 人提及。Fateon 第 2 次提及：RISE Chain 上的 bonding curve 代币发射台，官方号 @fateondotfun，带快速买入发现流与 FATE 回购销毁机制，并预告将推永续合约与抗量子金库；仍非常早期、公开活动有限。本帖未给 CA，ticker 与历史一致为 FATE。",
    "handles": [
     {
      "name": "zenyield",
      "id": ""
+    },
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -1125,6 +1138,15 @@
      "text_zh": "买了点这个台子币 @Fateondotfun\n\n凌晨开的台子\n盈亏应该不错 刚接了点\n实际成本在27K附近\n现在30K附近\n随时可能挨揍\n想玩先自行研究一下\n\nRISE 上的曲线发射台\n平台币 FATE 今天 1 点 26 分开的\n总量 10 亿\n曲线还没满 进度 96.39%\n池子里 5.38 ETH 满池大约 6.11 ETH\n还差大约 0.73 ETH 就进 @Icarus_Fi\n现在还没毕业\n\n市值大约 23.4 ETH\n合计 3.3 万 U 市值\n成交大约 23.6 ETH\n368 笔 129 个地址\n已经烧掉大约 927 万枚\n\n买卖各收 2%\n这 2% 里 60% 给创建者\n20% 销毁 20% 加流动性\n平台另外收 1%\n创建代币不收费\n\n步骤：\n1. 打开跨链桥 从主网把 ETH 跨到 RISE\n2. 打开购买页连钱包\n3. 用 ETH 在曲线上买\n4. 曲线打满后自动去 Icarus\n\n跨链 https://portal.risechain.com/bridge\n交易 https://fateon.fun/token/0x317805FE047d11b2a0b93e4869ACdfD3B63905Cb",
      "text_en": "Fateon 新项目首提（守拙 @zenyield）：买了点这个台子币 @Fateondotfun，凌晨开的台子，成本约 27K 附近、现价约 30K 附近、随时可能回落；RISE 上的曲线发射台，平台币 FATE 今天 01:26 开盘，总量 10 亿，曲线进度 96.39%、池内 5.38 ETH，打满后毕业进 Icarus；买卖各收 2%（60% 给创建者、20% 销毁、20% 加流动性），平台另收 1%，创建代币免费；参与需先跨链 ETH 到 RISE 再在 fateon.fun 曲线买入。",
      "url": "https://x.com/zenyield/status/2130509718682796423"
+    },
+    {
+     "id": "tg-978002011",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T17:00:08+08:00",
+     "text_zh": "Fateon 第 2 次提及：RISE Chain 上的 bonding curve 代币发射台，官方号 @fateondotfun，带快速买入发现流与 FATE 回购销毁机制，并预告将推永续合约与抗量子金库；仍非常早期、公开活动有限。本帖未给 CA，ticker 与历史一致为 FATE。",
+     "text_en": "➥ Project Spotlight - Week 50/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @SpaceComputerIO\n➢ @garuda_markets\n➢ @proto_xyz\n➢ @opengameio\n➢ @fateondotfun\n➢ @yutori_trade\n➢ @Portals_xyz\n➢ @goodtermsxyz\n➢ @froshonmosh\n\nHere’s what they do, and what could set them apart.\n\n…\n\n— | SpaceComputer\n\nBuilds satellite hardware and software for private, verifiable computing in orbit, including key management and onchain randomness. It announced a $10M seed co-led by @Maven11Capital and Lattice, with an Aptos Orbital demo planned for 2027.\n\n— | Garuda Markets\n\nA gamified prop trading firm on Solana, built on @PhoenixTrade perps. Mint a knight, complete a trading challenge, and qualify for funding. It’s still early, with beta access and limited public details.\n\n— | Proto\n\nLets you go long or short numbers such as company revenue, with advertised leverage up to 10x. Contracts settle against the reported metric. Multicoin confirms it led a $5M investment, and beta access is opening.\n\n— | OpenGame\n\nA non-crypto platform for hosting and discovering browser games, including games built with AI. Creators get an SDK, leaderboards, analytics and community tools.\n\n— | Fateon\n\nA bonding-curve token launchpad on RISE Chain, with a quick-buy discovery feed and a $FATE buyback-and-burn mechanism. It also pitches upcoming perps and a quantum-resistant vault. Very early, with limited reported activity.\n\n— | Yutori\n\nUses @HyperliquidX perps to recreate options-style exposure, adjusting position size as prices move. $YTR on Elysium pays for the engine. Its loss floor can be exceeded during price gaps, and coverage from staked YTR has a daily cap.\n\n— | Portals\n\nBuilding a prediction-markets app on Hyperliquid using HIP-4 to deploy markets for real-world outcomes. Public product details are still sparse. Hyperliquid’s user base could help it get started, but other deployers can reach that audience too.\n\n— | Good Terms\n\nPackages options on @DeriveXYZ into plain-language strategies: earn income, protect holdings, or take a market view from your own wallet. Access is currently through a closed beta.\n\n— | Frosh\n\nA community memecoin tied to the @Moshdottrade ecosystem. The team pitches bundle sales, community shows, rewards, a planned 1.5% trading fee and donations to Save The Frogs.",
+     "url": "https://x.com/Eli5defi/status/2131675448581243069"
     }
    ]
   },
@@ -10161,7 +10183,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 27,
    "authors": 13,
    "first_seen_iso": "2026-12-01T00:13:17+08:00",
@@ -39694,7 +39716,7 @@
   {
    "slug": "nori",
    "name": "NORI",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/NORIGIWA",
    "official_handle": "@NORIGIWA",
@@ -39729,6 +39751,231 @@
      "url": "https://x.com/ETH116688/status/2131672565605130647"
     }
    ]
+  },
+  {
+   "slug": "spacecomputer",
+   "name": "SpaceComputer",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/SpaceComputerIO",
+   "official_handle": "@SpaceComputerIO",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-12T17:00:08+08:00",
+   "last_seen_iso": "2026-12-12T17:00:08+08:00",
+   "summary": "SpaceComputer 新项目首提：做卫星硬件与软件，在轨提供私密、可验证计算，包括密钥管理与链上随机数；官方号 @SpaceComputerIO，已宣布 1000 万美元种子轮（Maven11 Capital 与 Lattice 联合领投），计划 2027 年做 Aptos Orbital 演示。原帖未给 ticker、CA 或可参与入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002011",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T17:00:08+08:00",
+     "text_zh": "SpaceComputer 新项目首提：做卫星硬件与软件，在轨提供私密、可验证计算，包括密钥管理与链上随机数；官方号 @SpaceComputerIO，已宣布 1000 万美元种子轮（Maven11 Capital 与 Lattice 联合领投），计划 2027 年做 Aptos Orbital 演示。原帖未给 ticker、CA 或可参与入口。",
+     "text_en": "➥ Project Spotlight - Week 50/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @SpaceComputerIO\n➢ @garuda_markets\n➢ @proto_xyz\n➢ @opengameio\n➢ @fateondotfun\n➢ @yutori_trade\n➢ @Portals_xyz\n➢ @goodtermsxyz\n➢ @froshonmosh\n\nHere’s what they do, and what could set them apart.\n\n…\n\n— | SpaceComputer\n\nBuilds satellite hardware and software for private, verifiable computing in orbit, including key management and onchain randomness. It announced a $10M seed co-led by @Maven11Capital and Lattice, with an Aptos Orbital demo planned for 2027.\n\n— | Garuda Markets\n\nA gamified prop trading firm on Solana, built on @PhoenixTrade perps. Mint a knight, complete a trading challenge, and qualify for funding. It’s still early, with beta access and limited public details.\n\n— | Proto\n\nLets you go long or short numbers such as company revenue, with advertised leverage up to 10x. Contracts settle against the reported metric. Multicoin confirms it led a $5M investment, and beta access is opening.\n\n— | OpenGame\n\nA non-crypto platform for hosting and discovering browser games, including games built with AI. Creators get an SDK, leaderboards, analytics and community tools.\n\n— | Fateon\n\nA bonding-curve token launchpad on RISE Chain, with a quick-buy discovery feed and a $FATE buyback-and-burn mechanism. It also pitches upcoming perps and a quantum-resistant vault. Very early, with limited reported activity.\n\n— | Yutori\n\nUses @HyperliquidX perps to recreate options-style exposure, adjusting position size as prices move. $YTR on Elysium pays for the engine. Its loss floor can be exceeded during price gaps, and coverage from staked YTR has a daily cap.\n\n— | Portals\n\nBuilding a prediction-markets app on Hyperliquid using HIP-4 to deploy markets for real-world outcomes. Public product details are still sparse. Hyperliquid’s user base could help it get started, but other deployers can reach that audience too.\n\n— | Good Terms\n\nPackages options on @DeriveXYZ into plain-language strategies: earn income, protect holdings, or take a market view from your own wallet. Access is currently through a closed beta.\n\n— | Frosh\n\nA community memecoin tied to the @Moshdottrade ecosystem. The team pitches bundle sales, community shows, rewards, a planned 1.5% trading fee and donations to Save The Frogs.",
+     "url": "https://x.com/Eli5defi/status/2131675448581243069"
+    }
+   ]
+  },
+  {
+   "slug": "garuda-markets",
+   "name": "Garuda Markets",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/garuda_markets",
+   "official_handle": "@garuda_markets",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-12T17:00:08+08:00",
+   "last_seen_iso": "2026-12-12T17:00:08+08:00",
+   "summary": "Garuda Markets 新项目首提：Solana 上的游戏化自营交易（prop trading）平台，基于 Phoenix 永续合约，官方号 @garuda_markets；玩法为铸造一个骑士、完成交易挑战以获得资金资格，目前仍早期、beta 访问中，公开细节有限。原帖未给 ticker、CA 或铸造入口，参与前经官方号核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002011",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T17:00:08+08:00",
+     "text_zh": "Garuda Markets 新项目首提：Solana 上的游戏化自营交易（prop trading）平台，基于 Phoenix 永续合约，官方号 @garuda_markets；玩法为铸造一个骑士、完成交易挑战以获得资金资格，目前仍早期、beta 访问中，公开细节有限。原帖未给 ticker、CA 或铸造入口，参与前经官方号核对。",
+     "text_en": "➥ Project Spotlight - Week 50/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @SpaceComputerIO\n➢ @garuda_markets\n➢ @proto_xyz\n➢ @opengameio\n➢ @fateondotfun\n➢ @yutori_trade\n➢ @Portals_xyz\n➢ @goodtermsxyz\n➢ @froshonmosh\n\nHere’s what they do, and what could set them apart.\n\n…\n\n— | SpaceComputer\n\nBuilds satellite hardware and software for private, verifiable computing in orbit, including key management and onchain randomness. It announced a $10M seed co-led by @Maven11Capital and Lattice, with an Aptos Orbital demo planned for 2027.\n\n— | Garuda Markets\n\nA gamified prop trading firm on Solana, built on @PhoenixTrade perps. Mint a knight, complete a trading challenge, and qualify for funding. It’s still early, with beta access and limited public details.\n\n— | Proto\n\nLets you go long or short numbers such as company revenue, with advertised leverage up to 10x. Contracts settle against the reported metric. Multicoin confirms it led a $5M investment, and beta access is opening.\n\n— | OpenGame\n\nA non-crypto platform for hosting and discovering browser games, including games built with AI. Creators get an SDK, leaderboards, analytics and community tools.\n\n— | Fateon\n\nA bonding-curve token launchpad on RISE Chain, with a quick-buy discovery feed and a $FATE buyback-and-burn mechanism. It also pitches upcoming perps and a quantum-resistant vault. Very early, with limited reported activity.\n\n— | Yutori\n\nUses @HyperliquidX perps to recreate options-style exposure, adjusting position size as prices move. $YTR on Elysium pays for the engine. Its loss floor can be exceeded during price gaps, and coverage from staked YTR has a daily cap.\n\n— | Portals\n\nBuilding a prediction-markets app on Hyperliquid using HIP-4 to deploy markets for real-world outcomes. Public product details are still sparse. Hyperliquid’s user base could help it get started, but other deployers can reach that audience too.\n\n— | Good Terms\n\nPackages options on @DeriveXYZ into plain-language strategies: earn income, protect holdings, or take a market view from your own wallet. Access is currently through a closed beta.\n\n— | Frosh\n\nA community memecoin tied to the @Moshdottrade ecosystem. The team pitches bundle sales, community shows, rewards, a planned 1.5% trading fee and donations to Save The Frogs.",
+     "url": "https://x.com/Eli5defi/status/2131675448581243069"
+    }
+   ]
+  },
+  {
+   "slug": "yutori",
+   "name": "Yutori",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/yutori_trade",
+   "official_handle": "@yutori_trade",
+   "ticker": "$YTR",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-12T17:00:08+08:00",
+   "last_seen_iso": "2026-12-12T17:00:08+08:00",
+   "summary": "高风险：Yutori 新项目首提，用 Hyperliquid 永续合约复刻期权式敞口、随价格变动调整仓位，官方号 @yutori_trade，Elysium 上的 YTR 为引擎付费代币；原帖明确提示价格跳空时损失下限可能被突破，质押 YTR 的赔付覆盖有每日上限。原帖未给 CA，参与前先核对官方渠道与覆盖规则，不要向陌生私信交助记词。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002011",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T17:00:08+08:00",
+     "text_zh": "高风险：Yutori 新项目首提，用 Hyperliquid 永续合约复刻期权式敞口、随价格变动调整仓位，官方号 @yutori_trade，Elysium 上的 YTR 为引擎付费代币；原帖明确提示价格跳空时损失下限可能被突破，质押 YTR 的赔付覆盖有每日上限。原帖未给 CA，参与前先核对官方渠道与覆盖规则，不要向陌生私信交助记词。",
+     "text_en": "➥ Project Spotlight - Week 50/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @SpaceComputerIO\n➢ @garuda_markets\n➢ @proto_xyz\n➢ @opengameio\n➢ @fateondotfun\n➢ @yutori_trade\n➢ @Portals_xyz\n➢ @goodtermsxyz\n➢ @froshonmosh\n\nHere’s what they do, and what could set them apart.\n\n…\n\n— | SpaceComputer\n\nBuilds satellite hardware and software for private, verifiable computing in orbit, including key management and onchain randomness. It announced a $10M seed co-led by @Maven11Capital and Lattice, with an Aptos Orbital demo planned for 2027.\n\n— | Garuda Markets\n\nA gamified prop trading firm on Solana, built on @PhoenixTrade perps. Mint a knight, complete a trading challenge, and qualify for funding. It’s still early, with beta access and limited public details.\n\n— | Proto\n\nLets you go long or short numbers such as company revenue, with advertised leverage up to 10x. Contracts settle against the reported metric. Multicoin confirms it led a $5M investment, and beta access is opening.\n\n— | OpenGame\n\nA non-crypto platform for hosting and discovering browser games, including games built with AI. Creators get an SDK, leaderboards, analytics and community tools.\n\n— | Fateon\n\nA bonding-curve token launchpad on RISE Chain, with a quick-buy discovery feed and a $FATE buyback-and-burn mechanism. It also pitches upcoming perps and a quantum-resistant vault. Very early, with limited reported activity.\n\n— | Yutori\n\nUses @HyperliquidX perps to recreate options-style exposure, adjusting position size as prices move. $YTR on Elysium pays for the engine. Its loss floor can be exceeded during price gaps, and coverage from staked YTR has a daily cap.\n\n— | Portals\n\nBuilding a prediction-markets app on Hyperliquid using HIP-4 to deploy markets for real-world outcomes. Public product details are still sparse. Hyperliquid’s user base could help it get started, but other deployers can reach that audience too.\n\n— | Good Terms\n\nPackages options on @DeriveXYZ into plain-language strategies: earn income, protect holdings, or take a market view from your own wallet. Access is currently through a closed beta.\n\n— | Frosh\n\nA community memecoin tied to the @Moshdottrade ecosystem. The team pitches bundle sales, community shows, rewards, a planned 1.5% trading fee and donations to Save The Frogs.",
+     "url": "https://x.com/Eli5defi/status/2131675448581243069"
+    }
+   ]
+  },
+  {
+   "slug": "portals",
+   "name": "Portals",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Portals_xyz",
+   "official_handle": "@Portals_xyz",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-12T17:00:08+08:00",
+   "last_seen_iso": "2026-12-12T17:00:08+08:00",
+   "summary": "Portals 新项目首提：在 Hyperliquid 上用 HIP-4 部署现实结果预测市场应用，官方号 @Portals_xyz；公开产品细节仍很少，且其他部署者同样能触达 Hyperliquid 用户群。原帖未给 ticker、CA 或可参与入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002011",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T17:00:08+08:00",
+     "text_zh": "Portals 新项目首提：在 Hyperliquid 上用 HIP-4 部署现实结果预测市场应用，官方号 @Portals_xyz；公开产品细节仍很少，且其他部署者同样能触达 Hyperliquid 用户群。原帖未给 ticker、CA 或可参与入口。",
+     "text_en": "➥ Project Spotlight - Week 50/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @SpaceComputerIO\n➢ @garuda_markets\n➢ @proto_xyz\n➢ @opengameio\n➢ @fateondotfun\n➢ @yutori_trade\n➢ @Portals_xyz\n➢ @goodtermsxyz\n➢ @froshonmosh\n\nHere’s what they do, and what could set them apart.\n\n…\n\n— | SpaceComputer\n\nBuilds satellite hardware and software for private, verifiable computing in orbit, including key management and onchain randomness. It announced a $10M seed co-led by @Maven11Capital and Lattice, with an Aptos Orbital demo planned for 2027.\n\n— | Garuda Markets\n\nA gamified prop trading firm on Solana, built on @PhoenixTrade perps. Mint a knight, complete a trading challenge, and qualify for funding. It’s still early, with beta access and limited public details.\n\n— | Proto\n\nLets you go long or short numbers such as company revenue, with advertised leverage up to 10x. Contracts settle against the reported metric. Multicoin confirms it led a $5M investment, and beta access is opening.\n\n— | OpenGame\n\nA non-crypto platform for hosting and discovering browser games, including games built with AI. Creators get an SDK, leaderboards, analytics and community tools.\n\n— | Fateon\n\nA bonding-curve token launchpad on RISE Chain, with a quick-buy discovery feed and a $FATE buyback-and-burn mechanism. It also pitches upcoming perps and a quantum-resistant vault. Very early, with limited reported activity.\n\n— | Yutori\n\nUses @HyperliquidX perps to recreate options-style exposure, adjusting position size as prices move. $YTR on Elysium pays for the engine. Its loss floor can be exceeded during price gaps, and coverage from staked YTR has a daily cap.\n\n— | Portals\n\nBuilding a prediction-markets app on Hyperliquid using HIP-4 to deploy markets for real-world outcomes. Public product details are still sparse. Hyperliquid’s user base could help it get started, but other deployers can reach that audience too.\n\n— | Good Terms\n\nPackages options on @DeriveXYZ into plain-language strategies: earn income, protect holdings, or take a market view from your own wallet. Access is currently through a closed beta.\n\n— | Frosh\n\nA community memecoin tied to the @Moshdottrade ecosystem. The team pitches bundle sales, community shows, rewards, a planned 1.5% trading fee and donations to Save The Frogs.",
+     "url": "https://x.com/Eli5defi/status/2131675448581243069"
+    }
+   ]
+  },
+  {
+   "slug": "good-terms",
+   "name": "Good Terms",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/goodtermsxyz",
+   "official_handle": "@goodtermsxyz",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-12T17:00:08+08:00",
+   "last_seen_iso": "2026-12-12T17:00:08+08:00",
+   "summary": "Good Terms 新项目首提：把 Derive 上的期权打包成通俗易懂的策略（赚收益、保持仓或表达市场观点），从自己钱包操作，官方号 @goodtermsxyz；目前为封闭 beta。原帖未给 ticker、CA 或 beta 入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002011",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T17:00:08+08:00",
+     "text_zh": "Good Terms 新项目首提：把 Derive 上的期权打包成通俗易懂的策略（赚收益、保持仓或表达市场观点），从自己钱包操作，官方号 @goodtermsxyz；目前为封闭 beta。原帖未给 ticker、CA 或 beta 入口。",
+     "text_en": "➥ Project Spotlight - Week 50/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @SpaceComputerIO\n➢ @garuda_markets\n➢ @proto_xyz\n➢ @opengameio\n➢ @fateondotfun\n➢ @yutori_trade\n➢ @Portals_xyz\n➢ @goodtermsxyz\n➢ @froshonmosh\n\nHere’s what they do, and what could set them apart.\n\n…\n\n— | SpaceComputer\n\nBuilds satellite hardware and software for private, verifiable computing in orbit, including key management and onchain randomness. It announced a $10M seed co-led by @Maven11Capital and Lattice, with an Aptos Orbital demo planned for 2027.\n\n— | Garuda Markets\n\nA gamified prop trading firm on Solana, built on @PhoenixTrade perps. Mint a knight, complete a trading challenge, and qualify for funding. It’s still early, with beta access and limited public details.\n\n— | Proto\n\nLets you go long or short numbers such as company revenue, with advertised leverage up to 10x. Contracts settle against the reported metric. Multicoin confirms it led a $5M investment, and beta access is opening.\n\n— | OpenGame\n\nA non-crypto platform for hosting and discovering browser games, including games built with AI. Creators get an SDK, leaderboards, analytics and community tools.\n\n— | Fateon\n\nA bonding-curve token launchpad on RISE Chain, with a quick-buy discovery feed and a $FATE buyback-and-burn mechanism. It also pitches upcoming perps and a quantum-resistant vault. Very early, with limited reported activity.\n\n— | Yutori\n\nUses @HyperliquidX perps to recreate options-style exposure, adjusting position size as prices move. $YTR on Elysium pays for the engine. Its loss floor can be exceeded during price gaps, and coverage from staked YTR has a daily cap.\n\n— | Portals\n\nBuilding a prediction-markets app on Hyperliquid using HIP-4 to deploy markets for real-world outcomes. Public product details are still sparse. Hyperliquid’s user base could help it get started, but other deployers can reach that audience too.\n\n— | Good Terms\n\nPackages options on @DeriveXYZ into plain-language strategies: earn income, protect holdings, or take a market view from your own wallet. Access is currently through a closed beta.\n\n— | Frosh\n\nA community memecoin tied to the @Moshdottrade ecosystem. The team pitches bundle sales, community shows, rewards, a planned 1.5% trading fee and donations to Save The Frogs.",
+     "url": "https://x.com/Eli5defi/status/2131675448581243069"
+    }
+   ]
+  },
+  {
+   "slug": "frosh",
+   "name": "Frosh",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/froshonmosh",
+   "official_handle": "@froshonmosh",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-12T17:00:08+08:00",
+   "last_seen_iso": "2026-12-12T17:00:08+08:00",
+   "summary": "高风险：Frosh 新项目首提，与 Mosh 生态绑定的社区 memecoin，官方号 @froshonmosh；团队主打捆绑销售、社区节目与奖励，计划收 1.5% 交易费并向 Save The Frogs 捐款。原帖未给 ticker 或 CA，meme 波动大，参与前经官方号核对合约，谨防仿冒币。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002011",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T17:00:08+08:00",
+     "text_zh": "高风险：Frosh 新项目首提，与 Mosh 生态绑定的社区 memecoin，官方号 @froshonmosh；团队主打捆绑销售、社区节目与奖励，计划收 1.5% 交易费并向 Save The Frogs 捐款。原帖未给 ticker 或 CA，meme 波动大，参与前经官方号核对合约，谨防仿冒币。",
+     "text_en": "➥ Project Spotlight - Week 50/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @SpaceComputerIO\n➢ @garuda_markets\n➢ @proto_xyz\n➢ @opengameio\n➢ @fateondotfun\n➢ @yutori_trade\n➢ @Portals_xyz\n➢ @goodtermsxyz\n➢ @froshonmosh\n\nHere’s what they do, and what could set them apart.\n\n…\n\n— | SpaceComputer\n\nBuilds satellite hardware and software for private, verifiable computing in orbit, including key management and onchain randomness. It announced a $10M seed co-led by @Maven11Capital and Lattice, with an Aptos Orbital demo planned for 2027.\n\n— | Garuda Markets\n\nA gamified prop trading firm on Solana, built on @PhoenixTrade perps. Mint a knight, complete a trading challenge, and qualify for funding. It’s still early, with beta access and limited public details.\n\n— | Proto\n\nLets you go long or short numbers such as company revenue, with advertised leverage up to 10x. Contracts settle against the reported metric. Multicoin confirms it led a $5M investment, and beta access is opening.\n\n— | OpenGame\n\nA non-crypto platform for hosting and discovering browser games, including games built with AI. Creators get an SDK, leaderboards, analytics and community tools.\n\n— | Fateon\n\nA bonding-curve token launchpad on RISE Chain, with a quick-buy discovery feed and a $FATE buyback-and-burn mechanism. It also pitches upcoming perps and a quantum-resistant vault. Very early, with limited reported activity.\n\n— | Yutori\n\nUses @HyperliquidX perps to recreate options-style exposure, adjusting position size as prices move. $YTR on Elysium pays for the engine. Its loss floor can be exceeded during price gaps, and coverage from staked YTR has a daily cap.\n\n— | Portals\n\nBuilding a prediction-markets app on Hyperliquid using HIP-4 to deploy markets for real-world outcomes. Public product details are still sparse. Hyperliquid’s user base could help it get started, but other deployers can reach that audience too.\n\n— | Good Terms\n\nPackages options on @DeriveXYZ into plain-language strategies: earn income, protect holdings, or take a market view from your own wallet. Access is currently through a closed beta.\n\n— | Frosh\n\nA community memecoin tied to the @Moshdottrade ecosystem. The team pitches bundle sales, community shows, rewards, a planned 1.5% trading fee and donations to Save The Frogs.",
+     "url": "https://x.com/Eli5defi/status/2131675448581243069"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -39754,9 +40001,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod、Big N Blocky、NORI",
+   "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod、Big N Blocky、NORI、SpaceComputer、Garuda Markets、Yutori、Portals、Good Terms、Frosh",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 627 个项目、2174 次有效提及（快照 2026-12-12 16:49）"
+   "雷达累计追踪 633 个项目、2182 次有效提及（快照 2026-12-12 17:01）"
   ]
  }
 }
