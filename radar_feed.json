@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-13T03:20:13+08:00",
+ "generated_at_iso": "2026-12-13T07:41:09+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -3080,7 +3080,7 @@
    "official_handle": "@Ord_Dropz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-07T11:41:36+08:00",
@@ -3343,12 +3343,12 @@
    "official_handle": "@RGBVOX",
    "ticker": null,
    "ca": null,
-   "score": 9,
-   "mentions": 12,
+   "score": 10,
+   "mentions": 13,
    "authors": 9,
    "first_seen_iso": "2026-12-07T07:03:32+08:00",
-   "last_seen_iso": "2026-12-12T07:22:12+08:00",
-   "summary": "RGBVOX 第 9 次提及：二姐称已拿到 20 个 GTD 名额，参与需关注 @RGBVOX 与 @erjie22 并在评论区留 bc1p 开头的 BTC 地址；项目为比特币 RGB UDA 像素风头像 NFT，总量 6,666 个、300 种特征、80 个 1/1，白单基本免费（约 1.6 美元封装费），Decode the Vox 猜特征玩法在 mint 当天抽 20 个荣誉版 1/1；二姐同时提醒拿到白单的 KOL 较多、每人约 10-20 个名额，个人担心热度被稀释（自称无实质证据）。累计 9 次提及、8 人提及。风险警示：RGBVOX 第 12 次提及，MASKED 发射台铸造已于 2026-12-11 22:00 开 GTD 白名单、23:00 转公售，至交稿已铸 1,108/6,666、1,017 个买家、还剩 5,558，公售仍开着；GTD 免费另付 1,800 sats 封装费，公售 7,500 sats 加封装费，每钱包最多 4 张，GTD 名单 6,792 个地址，入口 maskedwallet.com/rgb/launchpad/rgbvox。发射台页面自标实验性并提示小额开始，官号开铸前让恢复钱包遇问题者私信 MASKED 地址，参与前先核对官方渠道、不要向陌生私信交地址或助记词。",
+   "last_seen_iso": "2026-12-13T07:38:53+08:00",
+   "summary": "RGBVOX 第 9 次提及：二姐称已拿到 20 个 GTD 名额，参与需关注 @RGBVOX 与 @erjie22 并在评论区留 bc1p 开头的 BTC 地址；项目为比特币 RGB UDA 像素风头像 NFT，总量 6,666 个、300 种特征、80 个 1/1，白单基本免费（约 1.6 美元封装费），Decode the Vox 猜特征玩法在 mint 当天抽 20 个荣誉版 1/1；二姐同时提醒拿到白单的 KOL 较多、每人约 10-20 个名额，个人担心热度被稀释（自称无实质证据）。累计 9 次提及、8 人提及。风险警示：RGBVOX 第 13 次提及，MASKED 发射台接口显示已铸 1,241/6,666（昨 1,108），公售仍开；官号 2026-12-12 23:22 称可在官网登记 MASKED 公开地址拿免费铸造名额，入口 maskedwallet.com/rgb/launchpad。沿第 12 次发射台实验性与小额开始警告，参与前先核对官方渠道，不要向陌生私信交地址或助记词。",
    "handles": [
     {
      "name": "hai39474390",
@@ -3500,6 +3500,15 @@
      "text_zh": "BTC 生态日报 No.073｜12.12\n\n今天最大的事：Ledger 承认旧版 Bitcoin app 有签名随机数问题，用低于 2.6.0 的版本从 Taproot（bc1p）地址发过币的，整个账户都可能有风险，Xverse 和 Stacks 都发了提醒。MASKED 发射台上的新 RGB 合集 RGBVOX 昨晚开铸，6,666 张。\n\n1⃣ Ledger：旧版 Bitcoin app 的 Taproot 签名有问题 @Ledger ⭐⭐⭐⭐\n\n北京 12/11 11:02，@xverse 发帖说在查一个可能影响 Ledger 设备配比特币 Taproot（bc1p）地址的问题，让用 Ledger 的人马上更新 Ledger OS，Bitcoin app 升到 v2.6.0 以上，并把 Taproot 地址上的资产转到新生成的账户。3 分钟后 @Stacks 也提醒了用 Ledger 的人。\n\nLedger 自己的说法：用低于 2.6.0 的 Ledger Bitcoin app 从 Taproot 地址发过币的，就算之后更新了，也把整个账户当有风险。先把 Bitcoin app 升到 2.6.0，再转到别的账户或 bc1q 地址，同一个 Taproot 账户里的下一个地址不算数。助记词不受影响。\n\n北京 12/12 00:55，Ledger 说调查结束，根子在 Ledger SDK 的一个随机数接口，签名用的一次性秘密不够均匀，同一把钥匙签得多了，就可能被反推出私钥。另外还有 Kaspa、Qtum、Acre、Babylon Vault、Core、Hashi、Solar 这些设备应用受影响，修复已经放出。完整技术报告还没出。\n\nUniSat 创始人 @lorenzonical 回复说，查过 UniSat 钱包的 Taproot 签名，随机数按 BIP340 生成，没发现 UniSat 受这个问题影响。\n\n（铭文和 RGB 资产大多放在 Taproot 地址上。用 Ledger 的先看 Bitcoin app 版本；更新只在 Ledger Wallet 里装，别点别人发来的更新链接）\n\n2⃣ RGBVOX：MASKED 发射台开铸，已铸 1,108／6,666 @RGBVOX ⭐⭐\n\n新项目。RGBVOX 是 6,666 张的体素风 PFP，在 MASKED 发射台上铸，直接进自己的 MASKED 钱包。北京 12/11 22:00 GTD／白名单阶段开，23:00 转公售。入口：maskedwallet.com/rgb/launchpad/…\n\n官帖写 GTD 白名单免费，另付 1,800 sats 封装费；公售 7,500 sats 加封装费。发射台接口显示每个钱包最多 4 张，GTD 名单 6,792 个地址。至交稿时已铸 1,108 张、1,017 个买家，还剩 5,558，公售还开着。铸造那阵有社区帖说服务器挂了、内存池也堵。\n\nMASKED 开发者 @ratsonchain 说，RGBVOX 选 MASKED 是冲着链上点对点换币来的：钱包对钱包，一笔原子交易，不托管，0% 手续费。凌晨他又讲了做法：RGB21 的图和 RGB20 的资产放在同一个一次性封印上，卖家先签，买家补完，两边要么都换成功要么都不换。VOX ⇄ USDT 的交换现在能不能用、入口在哪，官帖没说。（先当宣传看）\n\n发射台页面自己写着 Experimental: start small。官号在开铸前还让恢复钱包遇到问题的人私信 MASKED 地址，这种事先问清楚再说。\n\n3⃣ Satlings：预售开了，1 个 $SATLINGS 卖 1 sat @SatlingsRGB ⭐⭐\n\n后续。昨天写的是买单墙开了。北京 12/11 21:01（13:00 UTC），@SatlingsRGB 发帖说预售开了：从流动性份额里拿出 1,000,000 个 $SATLINGS，每个 1 sat，认证持有人先买 24 小时，之后公开。官号强调这不是募资，整批最多收 0.01 BTC，目的是在领取开放前先定个开盘价。买到的币马上进市场余额，卖出要等 12 月 16 日跟领取一起开。\n\n北京 12/12 03:14，官号说 1 sat 价位已卖出 83,500 个，订单簿还剩 916,500 个。入口：trade.satlings.xyz\n\n快照仍是区块 980,000。至交稿时比特币高度 979,723，还差约 277 块（昨约 398）。\n\nSatSea 接口：地板约 8,000 sats（昨约 9,000），封存约 1,952 枚、847 人（昨约 1,919／829）。\n\n4⃣ Bitlight：RGB 闪电节点 v0.0.10.1，加上 RFQ 换币 @BitlightLabs ⭐⭐\n\n北京 12/11 22:22，@BitlightLabs 发了 RGB Lightning Node v0.0.10.1 的更新说明。LSP 那边加了取消未付款订单、防止重复下单；开 RGB 通道时可以把 RGB 资产推给对方。\n\n新加的是 RFQ（询价）：用户付一张 BTC 闪电发票就能买 RGB 资产，外面付钱的人不用支持 RGB；反过来也能用 RGB 资产去付外面商家开的 BTC 闪电发票。成交前能先看报价和手续费。这是给节点跑的软件更新，普通用户暂时用不上。（RGB 在闪电上的买卖，先在节点这层打通）\n\n📡 雷达\n· DarkHorse（@RGBHorse）：发了「12 / ██ / 26」，让大家猜上线日期，猜中并写理由的随机抽 5 人，每人 500 马蹄铁。具体哪天没公布\n· Utexo：官号发「Coming (very) soon to all your favorite wallets. $ on ₿」，还是没给日期，主网 USDT 不能当成已经上了\n· RGBStone × MASK/OFF：盲盒还开着。官号补了资格顺序：质押快照看积分档；没质押的持有人 3 个 Iron 盒；创世白名单 1 个 Iron 盒；V1（4,000+ 分）起 Iron 盒直接升成 Flare 盒。活动接口没给截止时间。地板约 33,000 sats（昨约 36,600）\n· Quantum（@OrdPqsb）：北京 12/11 16:00 发帖道歉，说想做点东西但市场死了；接口 status 为 paused，已铸仍 14\n· UniScan：加了 Satoshi Addresses 页，官称跟踪 21,900+ 个地址、超过 1.09 million BTC，地址和交易页也支持解析 P2PK\n· $RGB 水龙头：现约已领 203.73M／210M（约 97.0%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nLedger 这件事跟 Taproot 地址直接相关，用硬件钱包的今天先查一下版本。RGBVOX 一晚上铸了一千多张，后面的交换能不能用还得看。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2131530010796478577"
+    },
+    {
+     "id": "tg-978002135",
+     "who_name": "观心☯️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-13T07:38:53+08:00",
+     "text_zh": "BTC 生态日报 No.074｜12.13\n\n今天最大的事：Ledger 那件事还在发酵，社区一直在报铭文、$DOG 这些 Runes 被掏，Ledger 在回复里补了一句，铭文和 Runes 要先用能识别的钱包转到新助记词。UniHexa 也因为 DOG 和 MAGIC•INTERNET•MONEY 两个交易对的异常流动，暂停了这两对交易。\n\n1⃣ Ledger：被掏的铭文和 Runes 还在被数，完整技术报告仍没出 @Ledger ⭐⭐⭐\n\n后续。昨天写的是旧版 Bitcoin app 签名随机数有问题。今天 Ledger 没有发新的主帖，北京 12/12 17:17 那条只是说调查已完成、修复已放出，完整技术报告还没看到。\n\n变化在社区这边。Ordinals 这边的 @LeonidasNFT 转了一条统计，称约 20,841 个 Ordinals、约 1 亿 $DOG 被盗，事情还在继续。@cryptolution101 在 12/12 中午发损失报告，说追到 9 个收款钱包，14,547 个铭文被拿走。这些都是社区自己统计的，Ledger 没公布损失数。\n\nLedger 在回复里给了铭文用户的做法：把 Taproot 资金转到 Native SegWit（bc1q）账户；有 Ordinals、铭文和 Runes 的，先用能识别铭文的钱包（比如 Xverse）把它们转到新助记词，再转剩下的 BTC，不然铭文可能永久丢掉。还提醒别信自称 Ledger 员工、说能帮你找回资产的账号。\n\n（铭文大多就在 bc1p 上，用 Ledger 的今天再查一遍有没有被动过）\n\n2⃣ UniHexa：DOG、MAGIC 两个交易对异常流动，已暂停交易 @Uni_Hexa ⭐⭐⭐\n\n北京 12/12 19:46，@Uni_Hexa 发帖说，当天发现 DOG•GO•TO•THE•MOON/BTC 和 MAGIC•INTERNET•MONEY/BTC 两个交易对有异常的链上资产流动和交易，并说 UniHexa 自己的系统没被攻破。初步判断可能涉及未经授权的资产转移，这些资产从哪来、归谁，还在查。\n\n他们先暂停了这两个交易对，把识别出的高风险地址拉黑、停掉交易，帖子末尾也提醒受影响的 Ledger Taproot 用户先升级再迁移。北京 12/12 21:19，@unisat_wallet 跟进，把相关高风险地址也拉黑，限制这些地址用 UniSat 钱包、Marketplace 和 InSwap，说只针对已识别的地址。\n\nUniHexa 是 UniSat 系的流动性市场，不是 @unisat_wallet 官方钱包本身，这次也不是上币或新交易窗口。帖子没直接说这些资产是不是 Ledger 被盗的，不过时间跟 Ledger 那件事挨得很近。\n\n3⃣ Satlings：1 sat 预售卖完，又加了集齐物种的奖励 @SatlingsRGB ⭐⭐\n\n后续。昨天 1 sat 价位卖出 83,500 个。北京 12/12 18:04，@SatlingsRGB 说预售售罄，1,000,000 个 $SATLINGS 都按 1 sat 卖完了。之后买单开着，卖出仍等 12 月 16 日跟领取一起开。入口：trade.satlings.xyz\n\n领取规则官号也写清楚了：区块 980,000 快照时拿着一只 Satling，约 7,300 个 $SATLINGS 空投，金色款约 73,000，挖到的矿石按 1:1 另算。\n\n北京 12/12 23:38 官号加了新奖励：快照时集齐 8 个物种，另给 50,000 个；12/13 01:27 又放宽，至少 5 个不同物种给 10,000 个。\n\n至交稿时比特币高度 979,874，离快照 980,000 还差约 126 块（昨约 277）。SatSea 接口：地板约 8,000 sats（持平），封存约 2,016 枚、849 人（昨约 1,952／847）。（想凑物种的，注意地板挂单本来就不多）\n\n4⃣ OrdiLink：BRC-20 可以用 SOL 买了 @OrdiLinkTrade ⭐⭐\n\n北京 12/12 23:41，@OrdiLinkTrade 发帖说 BRC-20 可以用 SOL 买。选一个 ticker，用 SOL 付款，订单发到 UniSat，代币落到自己的比特币地址。SOL 先放托管，比特币那边确认后才结算，比特币那边失败就原路退回。不用先准备 BTC，也不用 UniSat 账号。入口：ordilink.trade/brc20\n\n同一天他们还上了用 SOL 一次签名完成铭刻，并发了回购销毁，称第一轮 16,000,000 个 $ORDILINK 已买回烧掉。（跨链买，中间多了一层托管，先小额试）\n\n📡 雷达\n· RGBVOX（@RGBVOX）：发射台接口显示已铸 1,241／6,666（昨 1,108），公售还开着。官号北京 12/12 23:22 说可以在官网登记 MASKED 公开地址拿免费铸造名额。MASKED 开发者回复质疑时说，这套交换是挂单式的，不是 AMM，并让人去 Signet 试：signet.maskedwallet.com/rgb/tokens/sppt 。主网 VOX ⇄ USDT 能不能直接换，仍没看到明确说法。入口：maskedwallet.com/rgb/launchpad/…\n· UNSEEN（@UnseenOrdo）：北京 12/12 15:30 发帖说已把铸造募到的钱 100% 退回社区，超过 10.4 万美元的 BTC，正在做一个能自己赚钱的产品，NFT 持有人和早期支持者优先体验，产品是什么没说。地板约 40,400 sats（昨约 41,880）\n· DarkHorse（@RGBHorse）：发了一篇长文讲 UTEXO 12 月 11 日放出的 rgb-lib-wasm 1.0.0-beta.8，说 DarkHorse 暂时不直接接入，现有用户不用迁移。上线日期仍没公布\n· RGBStone × MASK/OFF：盲盒活动接口仍是 open，没给截止时间。地板约 26,800 sats（昨约 33,000）\n· $RGB 水龙头：现约已领 204.23M／210M（约 97.3%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nLedger 这件事还没完，被掏的铭文和 Runes 还在被社区一笔笔数。用 Ledger 放铭文的，今天再看一眼地址。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131896588738138426"
     }
    ]
   },
@@ -4540,7 +4549,7 @@
    "official_handle": "@TheEyesBTC",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 9,
    "authors": 4,
    "first_seen_iso": "2026-12-06T11:53:05+08:00",
@@ -5082,7 +5091,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 24,
    "authors": 19,
    "first_seen_iso": "2026-12-05T18:03:28+08:00",
@@ -6938,11 +6947,11 @@
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 28,
+   "mentions": 29,
    "authors": 5,
    "first_seen_iso": "2026-12-04T07:30:37+08:00",
-   "last_seen_iso": "2026-12-12T07:23:54+08:00",
-   "summary": "Satlings 向 RGBStone Diamond Hands 快照抽出的 150 个免费铸造名额已公布结果：以区块 979,000 哈希为种子、按 Stone Honor 积分分层独立抽签（S/A/B 各 40、C 档 30，快照 3,278 个活跃封存地址），可在 satlings.xyz/check 核对钱包；白名单免费铸造已于 12/7 00:00 在 SatSea 开铸。观心 12/07 07:30 在 BTC 生态日报 No.068 里第 14 次提及：白名单免费铸造提前到 12 月 7 日北京时间中午 12:00 截止（原定 24 小时档期缩短）、过期作废，随后切公售（6,000 sats/个、每地址限 3 个、持续到 12 月 9 日 24:00）；开铸后约已铸 1,191/3,333、持有人 1,037，白单查询页须显示 SPOT BANKED 才算中白单。观心 12/07 08:28 第 15 次提及：已持有的可去 satlings.xyz/dig 挖矿（填持有 NFT 的钱包地址、编号 1–3333 与对应物种，每只每个区块挖一次并登记 Book of Finds，同物种矿脉产量翻倍，可用官网提示词交 AI 代理按区块哈希补挖）；现在挖的是矿石积分，比特币区块 980,000（约 6 天后）做持仓快照，之后开放 $SATLINGS 领取与矿石兑换，快照只认届时持仓钱包；稀有度黄金 10 只最稀、幽灵 366 只次之。二姐（@erjie22）12/07 08:54 第 16 次提及：复盘昨日抢 Satlings NFT 实测，用 Muse 与 Claude 各以 20 个号抢、各自只抢到 1 个，群内用 Grok Bot 的 20 个号抢到 18 个。二姐（@erjie22）12/07 11:34 第 17 次提及：免费领取今天中午 12:00 截止，12:00 开公售（每个钱包最多买 3 个、1 个约 2.8 美元）；挖矿已开始、只有持有 Satling 才能挖（每个区块挖一次、填持有 Satling 的钱包地址），比特币挖到第 980,000 个区块时官方快照、届时持有人可领 $SATLINGS 代币。Kithe（@kuk47377341）12/07 11:46 第 18 次提及：挖矿教程（satlings.xyz/dig 填地址、编号与种族点 Dig，种族与矿脉对上产量翻倍，出结果点 Record My Find 提交；现在挖 Ore、开放领取后换 $SATLINGS），今日 12:00 公售 6,000 sats 一只、每钱包最多 3 只。观心☯️（@8x8x8_x）12/07 12:01 第 19 次提及：公售正式开启，单价约 2.82 美元、单地址限铸 3 个，目前仍有余量、无白名单也可打，入口 satsea.xyz。二姐（@erjie22）12/07 20:47 第 20 次提及：⚠️风险警示：979,000 区块 300 个白名单 38 秒被脚本抢满、今日公售 3 分钟售罄且筹码集中于个别人（一人几百个），配图二级挂单 0.00013 BTC（约 6.13 美元），持有人表示再等三天不行就撤。观心☯️（@8x8x8_x）12/08 07:00 第 21 次提及：12/8 日报——已铸完 3,333 枚、持有人 1,763；Diamond Hands 已封存 1,369 枚、652 人参与，早鸟加成 25% 至 12 月 13 日；官方已在 RGBmap 注册合集，下一步为区块 980,000 快照；挖矿 Book of Finds 已验证矿石 1,047,128、1,989 只 Satling 在矿中，数据同步至区块 979,152。观心☯️（@8x8x8_x）12/09 07:00 第 22 次提及：12/9 日报称 $SATLINGS 已在比特币上线、发行 1 亿枚硬顶，领取在区块 980,000 快照后开放（每钱包一次、30 天内领取、交易在领取后打开，挖矿继续）；Satlings board 测试版已展示钱包登录、领取、订单簿与公开账本（演示数据）；Diamond Hands 已封存 1,582 枚、731 人参与，早鸟 +25% 至 12 月 14 日（本帖口径，前帖为 12 月 13 日）；已铸完 3,333 枚、持有人 1,720、地板约 5.36 美元。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 23 次提及：$SATLINGS 分配为持有空投 25%、挖矿池 20%、board 流动性 15%、金库 30%、团队 10%（genesis 五笔，首笔转账在区块 979,297 确认）；交稿时链高 979,335、距 980,000 快照约 665 块，board 为托管测试版；SatSea 地板约 11,300 sats、持有人约 1,720、封存约 1,582 枚；Diamond Hands 早鸟 +25% 本帖口径至 2026-12-13（与第 22 次 2026-12-14 口径冲突，以项目方为准）。观心☯️（@8x8x8_x）12/10 06:07 第 24 次提及：Season Zero 头号挖矿竞赛在区块 980,000 落地时按榜单前 10 名分 400,000 枚奖金池，Agent kit 已上线可按每个新比特币区块自动挖矿记录，交易市场开放测试、存款已开放，领取仍在区块 980,000 快照之后。累计 24 次提及、7 人提及。风险警示：Satlings 第 28 次提及，观心 Satlings 日报补齐 12-11 全天动态：预售 23:09 改挂订单簿，团队卖单 1,000,000 枚、每枚 1 sat，按普通订单买即可（当时已成交 72,000，今 03:14 为 83,500、还剩 916,500）；领取不用充值，矿石按 1 ore 兑 1 枚免费兑换另加空投，2026-12-16 用挖矿钱包登录市场领取；市场钱包连接已修复，Darkhorse、UniSat、OKX 可连接签名；Diamond Hands 已封存 1,952 枚、847 人，早鸟加成 25% 至 2026-12-14（入口 satsea.xyz 带博主推荐参数，认准官方渠道）。市场面已铸完 3,333/3,333，持有人 1,662，地板 0.000080 BTC。快照仍为区块 980,000，卖出随 12-16 领取开放。",
+   "last_seen_iso": "2026-12-13T07:36:14+08:00",
+   "summary": "Satlings 向 RGBStone Diamond Hands 快照抽出的 150 个免费铸造名额已公布结果：以区块 979,000 哈希为种子、按 Stone Honor 积分分层独立抽签（S/A/B 各 40、C 档 30，快照 3,278 个活跃封存地址），可在 satlings.xyz/check 核对钱包；白名单免费铸造已于 12/7 00:00 在 SatSea 开铸。观心 12/07 07:30 在 BTC 生态日报 No.068 里第 14 次提及：白名单免费铸造提前到 12 月 7 日北京时间中午 12:00 截止（原定 24 小时档期缩短）、过期作废，随后切公售（6,000 sats/个、每地址限 3 个、持续到 12 月 9 日 24:00）；开铸后约已铸 1,191/3,333、持有人 1,037，白单查询页须显示 SPOT BANKED 才算中白单。观心 12/07 08:28 第 15 次提及：已持有的可去 satlings.xyz/dig 挖矿（填持有 NFT 的钱包地址、编号 1–3333 与对应物种，每只每个区块挖一次并登记 Book of Finds，同物种矿脉产量翻倍，可用官网提示词交 AI 代理按区块哈希补挖）；现在挖的是矿石积分，比特币区块 980,000（约 6 天后）做持仓快照，之后开放 $SATLINGS 领取与矿石兑换，快照只认届时持仓钱包；稀有度黄金 10 只最稀、幽灵 366 只次之。二姐（@erjie22）12/07 08:54 第 16 次提及：复盘昨日抢 Satlings NFT 实测，用 Muse 与 Claude 各以 20 个号抢、各自只抢到 1 个，群内用 Grok Bot 的 20 个号抢到 18 个。二姐（@erjie22）12/07 11:34 第 17 次提及：免费领取今天中午 12:00 截止，12:00 开公售（每个钱包最多买 3 个、1 个约 2.8 美元）；挖矿已开始、只有持有 Satling 才能挖（每个区块挖一次、填持有 Satling 的钱包地址），比特币挖到第 980,000 个区块时官方快照、届时持有人可领 $SATLINGS 代币。Kithe（@kuk47377341）12/07 11:46 第 18 次提及：挖矿教程（satlings.xyz/dig 填地址、编号与种族点 Dig，种族与矿脉对上产量翻倍，出结果点 Record My Find 提交；现在挖 Ore、开放领取后换 $SATLINGS），今日 12:00 公售 6,000 sats 一只、每钱包最多 3 只。观心☯️（@8x8x8_x）12/07 12:01 第 19 次提及：公售正式开启，单价约 2.82 美元、单地址限铸 3 个，目前仍有余量、无白名单也可打，入口 satsea.xyz。二姐（@erjie22）12/07 20:47 第 20 次提及：⚠️风险警示：979,000 区块 300 个白名单 38 秒被脚本抢满、今日公售 3 分钟售罄且筹码集中于个别人（一人几百个），配图二级挂单 0.00013 BTC（约 6.13 美元），持有人表示再等三天不行就撤。观心☯️（@8x8x8_x）12/08 07:00 第 21 次提及：12/8 日报——已铸完 3,333 枚、持有人 1,763；Diamond Hands 已封存 1,369 枚、652 人参与，早鸟加成 25% 至 12 月 13 日；官方已在 RGBmap 注册合集，下一步为区块 980,000 快照；挖矿 Book of Finds 已验证矿石 1,047,128、1,989 只 Satling 在矿中，数据同步至区块 979,152。观心☯️（@8x8x8_x）12/09 07:00 第 22 次提及：12/9 日报称 $SATLINGS 已在比特币上线、发行 1 亿枚硬顶，领取在区块 980,000 快照后开放（每钱包一次、30 天内领取、交易在领取后打开，挖矿继续）；Satlings board 测试版已展示钱包登录、领取、订单簿与公开账本（演示数据）；Diamond Hands 已封存 1,582 枚、731 人参与，早鸟 +25% 至 12 月 14 日（本帖口径，前帖为 12 月 13 日）；已铸完 3,333 枚、持有人 1,720、地板约 5.36 美元。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 23 次提及：$SATLINGS 分配为持有空投 25%、挖矿池 20%、board 流动性 15%、金库 30%、团队 10%（genesis 五笔，首笔转账在区块 979,297 确认）；交稿时链高 979,335、距 980,000 快照约 665 块，board 为托管测试版；SatSea 地板约 11,300 sats、持有人约 1,720、封存约 1,582 枚；Diamond Hands 早鸟 +25% 本帖口径至 2026-12-13（与第 22 次 2026-12-14 口径冲突，以项目方为准）。观心☯️（@8x8x8_x）12/10 06:07 第 24 次提及：Season Zero 头号挖矿竞赛在区块 980,000 落地时按榜单前 10 名分 400,000 枚奖金池，Agent kit 已上线可按每个新比特币区块自动挖矿记录，交易市场开放测试、存款已开放，领取仍在区块 980,000 快照之后。累计 24 次提及、7 人提及。风险警示：Satlings 第 29 次提及，12/13 日报更新：套装奖励放宽，快照时持有至少 5 种不同物种额外得 10,000 枚、集齐 8 种得 50,000 枚（空投与矿石之外叠加）；预售 1,000,000 枚已按 1 sat 售罄，下一步为区块 980,000 快照（昨 18:41 距快照 199 块，挖掘 1,206,013 次、矿石 14,216,038、挖掘者 1,532 名），领取与交易 2026-12-16 开放；领取说明为快照持有一只 Satling 空投约 7,300 枚、Golden 持有人约 73,000 枚，矿石另按 1:1 叠加；买单已开放可自定价挂单，卖出 12-16 随领取开放。Diamond Hands 已封存 2,016 枚、849 人参与，早鸟 +25% 至 12-14（入口 satsea.xyz 带博主推荐参数，认准官方渠道）；市场已铸完 3,333/3,333、持有人 1,648、地板 0.000080 BTC。沿第 25 至 28 次假冒官方支持群与 wallet fix 盗币链接警告，唯一官方 Telegram 以官方简介为准、官方不会先私信。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -7240,6 +7249,15 @@
      "text_zh": "Satlings 日报 · 12/12\n\n✅ 市场：地板 0.000080 BTC（约 $3.74）\n▪️市值约 0.2666 BTC（约 $1.25 万）\n▪️累计成交约 0.2935 BTC（约 $1.37 万）\n▪️已铸完 3,333 / 3,333；持有人 1,662；挂单 302（9.1%）\n▪️SatSea 上目前 3,322 枚，另有 11 枚不在该平台\n\n💱 近况\n▪️最近 24 小时（昨 05:18–今 05:18）：37 笔成交，合计约 0.0032 BTC\n▪️成交多在 0.000080–0.000095 BTC\n▪️Diamond Hands 此刻已封存 1,952 枚、847 人参与，早鸟 +25% 至 12 月 14 日，入口：satsea.xyz/?ref=TBUPG\n\n📢 Satlings 动态\n👉 今 03:14 预售进度：83,500 $SATLINGS 已按 1 sat 成交，订单簿还剩 916,500。快照在区块 980,000\nx.com/SatlingsRGB/st…\n\n👉 昨 23:09 预售改挂订单簿：团队卖单 1,000,000 $SATLINGS、每个 1 sat，按普通订单买即可；当时已成交 72,000。持有人卖出仍随 12 月 16 日领取开放\nx.com/SatlingsRGB/st…\n\n👉 昨 21:01 预售上线：1,000,000 $SATLINGS，每个 1 sat，来自流动性分配。已验证持有人优先 24 小时，然后公开。买入后代币进入市场余额，卖出要等 12 月 16 日领取开放\nx.com/SatlingsRGB/st…\n\n👉 昨 11:31 市场钱包连接已修复：Darkhorse、UniSat、OKX 可连接并签名\nx.com/SatlingsRGB/st…\n\n👉 昨 10:40 领取不用充值：矿石按 1 ore = 1 $SATLINGS 免费兑换，另加空投。12 月 16 日用挖矿钱包登录市场领取\nx.com/SatlingsRGB/st…\n\n👉 昨 10:10 官方说明预售不是募资：整批最多 0.01 BTC，所得进市场金库作为流动性，用来在领取开放前定开盘价\nx.com/SatlingsRGB/st…\n\n👉 昨 09:21 预售预告：12 月 11 日 21:00（北京时间）开预售，1 $SATLINGS = 1 sat，第一批 1,000,000 枚；持有人优先 24 小时\nx.com/SatlingsRGB/st…",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2131530431954932148"
+    },
+    {
+     "id": "tg-978002134",
+     "who_name": "观心☯️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-13T07:36:14+08:00",
+     "text_zh": "Satlings 日报 · 12/13\n\n✅ 市场：地板 0.000080 BTC（约 $3.83）\n▪️市值约 0.2666 BTC（约 $1.28 万）\n▪️累计成交约 0.2984 BTC（约 $1.43 万）\n▪️已铸完 3,333 / 3,333；持有人 1,648；挂单 285（8.6%）\n▪️SatSea 上目前 3,322 枚，另有 11 枚不在该平台\n\n💱 近况\n▪️最近 24 小时（昨 05:17–今 05:17）：62 笔成交，合计约 0.0049 BTC\n▪️成交多在地板或略低于地板；最高出价低于地板，价差不小，仅供参考\n▪️Diamond Hands 此刻已封存 2,016 枚、849 人参与，早鸟 +25% 至 12 月 14 日，入口：satsea.xyz/?ref=TBUPG\n\n📢 Satlings 动态\n👉 今 01:27 套装奖励放宽：快照时持有至少 5 种不同物种，额外 10,000 $SATLINGS；集齐 8 种仍是 50,000\nx.com/SatlingsRGB/st…\n\n👉 昨 23:38 集齐 8 种物种：快照时持有全部 8 种，在空投和矿石之外再得 50,000 $SATLINGS\nx.com/SatlingsRGB/st…\n\n👉 昨 18:41 距快照还有 199 个区块。帖中写 1,206,013 次挖掘、14,216,038 矿石、1,532 名挖掘者。第零季在区块 980,000 冻结\nx.com/SatlingsRGB/st…\n\n👉 昨 18:18 买单已开放，可按自己的价格挂买单。卖出在 12 月 16 日随领取开放\nx.com/SatlingsRGB/st…\n\n👉 昨 18:04 预售售罄：1,000,000 $SATLINGS 已按 1 sat 卖完。下一步是区块 980,000 快照，领取和交易 12 月 16 日开放\nx.com/SatlingsRGB/st…\n\n👉 昨 13:44 领取说明：快照时持有一只 Satling，空投约 7,300 $SATLINGS，不用挖；Golden 持有人约 73,000。矿石另按 1:1 叠加。12 月 16 日开放领取\nx.com/SatlingsRGB/st…",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131895925048250765"
     }
    ]
   },
@@ -7247,21 +7265,25 @@
    "slug": "unihexa",
    "name": "UniHexa",
    "is_new": false,
-   "high_risk": false,
+   "high_risk": true,
    "url": "https://x.com/Uni_Hexa",
    "official_handle": "@Uni_Hexa",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
+   "score": 3,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-04T07:11:02+08:00",
-   "last_seen_iso": "2026-12-04T07:11:02+08:00",
-   "summary": "UniHexa 是新项目：12 月可申请为 brc-20 或 Runes 开现货市场，半自动上架系统在做最后测试。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里发帖挖出（第 1 次提及，雷达首次收录）：带流动性金库开市场——用 BTC 与代币注资，平台提供按设定下单的机器人、资金仍归申请人；同月还计划推出不交初始流动性也能申请，2027 年一季度目标同一交易对允许多人申请金库。官方账号 @Uni_Hexa（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-13T07:38:53+08:00",
+   "summary": "UniHexa 是新项目：12 月可申请为 brc-20 或 Runes 开现货市场，半自动上架系统在做最后测试。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里发帖挖出（第 1 次提及，雷达首次收录）：带流动性金库开市场——用 BTC 与代币注资，平台提供按设定下单的机器人、资金仍归申请人；同月还计划推出不交初始流动性也能申请，2027 年一季度目标同一交易对允许多人申请金库。官方账号 @Uni_Hexa（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。风险警示：UniHexa 第 2 次提及，2026-12-12 19:46 官号称发现 DOG GO TO THE MOON/BTC 与 MAGIC INTERNET MONEY/BTC 两个交易对异常链上资产流动与交易，初步判断可能涉及未经授权的资产转移，来源与归属仍在查，已暂停两对交易、拉黑识别出的高风险地址并停掉其交易；官号称 UniHexa 自身系统未被攻破，帖中未直接确认资产是否来自 Ledger 被盗事件。受影响的 Ledger Taproot 用户先升级再迁移，交易恢复时间未公布。",
    "handles": [
     {
      "name": "8x8x8_x",
      "id": ""
+    },
+    {
+     "name": "观心☯️",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -7277,6 +7299,15 @@
      "text_zh": "BTC 生态日报 No.065｜12.4\n\n🧵 今日速览\n📌 UNSEEN：Diamond Hands 已上线\n📌 SecretWiz：已售罄，Grimoire 可查\n📌 SatSea：付费窥探已上线\n📌 UniHexa：12 月可申请开现货市场\n👇\n\n今天最大的事：UNSEEN 的 Diamond Hands 已经开了，可以开始攒 Sparks。SecretWiz 也铸完了👇\n\n1⃣ UNSEEN Diamond Hands 已上线 @UnseenOrdo ⭐⭐⭐\n▪️把 UNSEEN 封进去攒 Sparks，官称零矿工费、零手续费，NFT 不会离开你的账户。\n▪️随时可取，提前取只丢掉这期还没结算的分；\n▪️做完整期的人，官方说能分 Paper Hands 赏金池。\n▪️ Sparks 是贡献积分，计划用来拿 RGB 项目空投、白名单和以后投票，这些还是规划。\n入口：satsea.xyz/?ref=TBUPG\n\n2⃣ SecretWiz 已售罄，Grimoire 可查 @secretwiz_rgb ⭐⭐\n后续。北京时间 12/3 14:39，4,888 张已经铸完，下一步在 MASKED 交易。后来上线了 Grimoire，可以查特质、稀有度和预览 $WIZ 份额。官称总量 2,100 万枚，90%（1,890 万）按稀有度分给持有人，二级成交 5% 版税做流动性。官号说会去跟 SatSea 等平台谈上架。\nsecretwiz.xyz/grimoire\n\n3⃣ SatSea 付费窥探已上线 @thesatsea ⭐⭐⭐\nPaid Peek 已经上线。持有人自己决定开不开、收多少，上限大约 1 美元等值的 BTC；别人付完只能看暗面 30 秒，带 ID 水印，最后 5 秒出现购买按钮。费用 95% 归持有人，SatSea 收 5%。挂单或放在 Diamond Vault 里都可以开，卖掉或提到站外会自动关。没挂单也能开，别人看完仍可以出价。暗面上还加了 Obsidian Seal，是这张藏品的 SHA-256 创世指纹。\nsatsea.xyz/?ref=TBUPG\n\n4⃣ UniHexa：12 月可申请上现货市场 @Uni_Hexa ⭐⭐\n▪️半自动上架系统正在做最后测试\n▪️ 12 月将可以申请给某个 brc-20 或 Runes 开现货市场▪️分三步：12 月先是带着流动性金库开市场，用 BTC 和代币注资，平台提供按你设定下单的机器人，资金还是你的；同月还打算做不交初始流动性也能申请；2027 年一季度目标是同一交易对允许多人申请金库。\nx.com/Uni_Hexa/statu…\n\n📡 雷达\n\n· RGBStone Diamond Hands：现约已封 4,954 枚、3,033 人（昨天 4,143／2,461），地板约 59,400 sats（昨天 45,000）。\n· $RGB 水龙头：现约已领 200.11M／210M（约 95.3%），约 13.04 万人。接口把结束时间改到了东八 12/25 12:00（之前一直显示 12/7 12:00），官号我还没刷到说明。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n· DOG CITY：铸造页仍约 890 块，但公开铸暂时停了（费率约 8 sat/vB，超过页面 5 sat/vB 上限）。\n· Shielded Wizards：公开铸仍开，现约 183／3,333（昨天 182），每账户上限仍是 5；方向票仍开，约到北京时间 12/5 02:00，加权赞成约 39.6%，还没通过。这跟已售罄的 SecretWiz 不是同一个项目。\n· Stacks Bond 4：第 4 期比特币质押债券已售罄，1,045 BTC；官称约在 12/5、比特币区块 978,950 起息，目标年化 3%、以 BTC 支付。前四期合计约 2,780 BTC。下一期报名官称 1 月开。这是售罄后的起息安排，不是今天新开的额度。\n\n───\n今天就到这~\nUNSEEN 一边还能领第一期空投，一边已经能封进去攒分；SecretWiz 铸完了，别跟 Shielded Wizards 搞混。\n保护好助记词~\n\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
      "text_en": "BTC 生态日报 No.065｜12.4\n\nUniHexa（@Uni_Hexa）：12 月可申请为 brc-20 或 Runes 开现货市场，半自动上架系统在做最后测试；带流动性金库开市场（用 BTC 与代币注资，平台提供按设定下单的机器人、资金仍归申请人），同月还计划推出不交初始流动性也能申请，2027 年一季度目标同一交易对允许多人申请金库。",
      "url": "https://x.com/8x8x8_x/status/2128628094957240464"
+    },
+    {
+     "id": "tg-978002135",
+     "who_name": "观心☯️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-13T07:38:53+08:00",
+     "text_zh": "BTC 生态日报 No.074｜12.13\n\n今天最大的事：Ledger 那件事还在发酵，社区一直在报铭文、$DOG 这些 Runes 被掏，Ledger 在回复里补了一句，铭文和 Runes 要先用能识别的钱包转到新助记词。UniHexa 也因为 DOG 和 MAGIC•INTERNET•MONEY 两个交易对的异常流动，暂停了这两对交易。\n\n1⃣ Ledger：被掏的铭文和 Runes 还在被数，完整技术报告仍没出 @Ledger ⭐⭐⭐\n\n后续。昨天写的是旧版 Bitcoin app 签名随机数有问题。今天 Ledger 没有发新的主帖，北京 12/12 17:17 那条只是说调查已完成、修复已放出，完整技术报告还没看到。\n\n变化在社区这边。Ordinals 这边的 @LeonidasNFT 转了一条统计，称约 20,841 个 Ordinals、约 1 亿 $DOG 被盗，事情还在继续。@cryptolution101 在 12/12 中午发损失报告，说追到 9 个收款钱包，14,547 个铭文被拿走。这些都是社区自己统计的，Ledger 没公布损失数。\n\nLedger 在回复里给了铭文用户的做法：把 Taproot 资金转到 Native SegWit（bc1q）账户；有 Ordinals、铭文和 Runes 的，先用能识别铭文的钱包（比如 Xverse）把它们转到新助记词，再转剩下的 BTC，不然铭文可能永久丢掉。还提醒别信自称 Ledger 员工、说能帮你找回资产的账号。\n\n（铭文大多就在 bc1p 上，用 Ledger 的今天再查一遍有没有被动过）\n\n2⃣ UniHexa：DOG、MAGIC 两个交易对异常流动，已暂停交易 @Uni_Hexa ⭐⭐⭐\n\n北京 12/12 19:46，@Uni_Hexa 发帖说，当天发现 DOG•GO•TO•THE•MOON/BTC 和 MAGIC•INTERNET•MONEY/BTC 两个交易对有异常的链上资产流动和交易，并说 UniHexa 自己的系统没被攻破。初步判断可能涉及未经授权的资产转移，这些资产从哪来、归谁，还在查。\n\n他们先暂停了这两个交易对，把识别出的高风险地址拉黑、停掉交易，帖子末尾也提醒受影响的 Ledger Taproot 用户先升级再迁移。北京 12/12 21:19，@unisat_wallet 跟进，把相关高风险地址也拉黑，限制这些地址用 UniSat 钱包、Marketplace 和 InSwap，说只针对已识别的地址。\n\nUniHexa 是 UniSat 系的流动性市场，不是 @unisat_wallet 官方钱包本身，这次也不是上币或新交易窗口。帖子没直接说这些资产是不是 Ledger 被盗的，不过时间跟 Ledger 那件事挨得很近。\n\n3⃣ Satlings：1 sat 预售卖完，又加了集齐物种的奖励 @SatlingsRGB ⭐⭐\n\n后续。昨天 1 sat 价位卖出 83,500 个。北京 12/12 18:04，@SatlingsRGB 说预售售罄，1,000,000 个 $SATLINGS 都按 1 sat 卖完了。之后买单开着，卖出仍等 12 月 16 日跟领取一起开。入口：trade.satlings.xyz\n\n领取规则官号也写清楚了：区块 980,000 快照时拿着一只 Satling，约 7,300 个 $SATLINGS 空投，金色款约 73,000，挖到的矿石按 1:1 另算。\n\n北京 12/12 23:38 官号加了新奖励：快照时集齐 8 个物种，另给 50,000 个；12/13 01:27 又放宽，至少 5 个不同物种给 10,000 个。\n\n至交稿时比特币高度 979,874，离快照 980,000 还差约 126 块（昨约 277）。SatSea 接口：地板约 8,000 sats（持平），封存约 2,016 枚、849 人（昨约 1,952／847）。（想凑物种的，注意地板挂单本来就不多）\n\n4⃣ OrdiLink：BRC-20 可以用 SOL 买了 @OrdiLinkTrade ⭐⭐\n\n北京 12/12 23:41，@OrdiLinkTrade 发帖说 BRC-20 可以用 SOL 买。选一个 ticker，用 SOL 付款，订单发到 UniSat，代币落到自己的比特币地址。SOL 先放托管，比特币那边确认后才结算，比特币那边失败就原路退回。不用先准备 BTC，也不用 UniSat 账号。入口：ordilink.trade/brc20\n\n同一天他们还上了用 SOL 一次签名完成铭刻，并发了回购销毁，称第一轮 16,000,000 个 $ORDILINK 已买回烧掉。（跨链买，中间多了一层托管，先小额试）\n\n📡 雷达\n· RGBVOX（@RGBVOX）：发射台接口显示已铸 1,241／6,666（昨 1,108），公售还开着。官号北京 12/12 23:22 说可以在官网登记 MASKED 公开地址拿免费铸造名额。MASKED 开发者回复质疑时说，这套交换是挂单式的，不是 AMM，并让人去 Signet 试：signet.maskedwallet.com/rgb/tokens/sppt 。主网 VOX ⇄ USDT 能不能直接换，仍没看到明确说法。入口：maskedwallet.com/rgb/launchpad/…\n· UNSEEN（@UnseenOrdo）：北京 12/12 15:30 发帖说已把铸造募到的钱 100% 退回社区，超过 10.4 万美元的 BTC，正在做一个能自己赚钱的产品，NFT 持有人和早期支持者优先体验，产品是什么没说。地板约 40,400 sats（昨约 41,880）\n· DarkHorse（@RGBHorse）：发了一篇长文讲 UTEXO 12 月 11 日放出的 rgb-lib-wasm 1.0.0-beta.8，说 DarkHorse 暂时不直接接入，现有用户不用迁移。上线日期仍没公布\n· RGBStone × MASK/OFF：盲盒活动接口仍是 open，没给截止时间。地板约 26,800 sats（昨约 33,000）\n· $RGB 水龙头：现约已领 204.23M／210M（约 97.3%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nLedger 这件事还没完，被掏的铭文和 Runes 还在被社区一笔笔数。用 Ledger 放铭文的，今天再看一眼地址。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131896588738138426"
     }
    ]
   },
@@ -23105,11 +23136,11 @@
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 4,
+   "mentions": 5,
    "authors": 2,
    "first_seen_iso": "2026-11-15T07:56:11+08:00",
-   "last_seen_iso": "2026-12-12T07:22:12+08:00",
-   "summary": "MASKED 是新项目：独立开源自托管钱包。观心☯️（@8x8x8_x）11/15 07:56 在 BTC 生态日报 No.046 里发帖挖出（第 1 次提及，雷达首次收录）：@masked_wallet 发布首个 Android 版（v2.29.14），与现有 Chrome 扩展是同一套钱包：公开地址和静默收款、BRC-20、铭文，也接 RGB；应用里已有 RGB 市场和发射台，目前是在 Signet 测试网，每一步都要自己确认；还没上 Google Play，要去官方 GitHub 发版页下 APK，并核对给出的 SHA-256。这不是 BitMask，也不是 UniSat 官方钱包。$SPPT 是在其市场挂单的另一代币，不是本项目 ticker。官方账号 @masked_wallet（原帖给出），卡片链接直链官方号。无卡片入口链接：原帖给出的 GitHub 链接在原帖转发里被截断（只剩 github.com/buildOrDie/mas…），不猜测补全。无 ticker / CA。观心☯️ 11/30 在 BTC 生态日报 No.061 里第 2 次提及。累计 2 次提及、1 人提及。MASKED 第 4 次提及：开发者称 RGBVOX 选 MASKED 是冲着链上点对点换币，钱包对钱包一笔原子交易、不托管、0% 手续费，做法是把 RGB21 的图与 RGB20 的资产放在同一个一次性封印上，卖家先签、买家补完，要么都换成功要么都不换；VOX 与 USDT 的交换现在能否使用、入口在哪，官帖未说，先当宣传看。",
+   "last_seen_iso": "2026-12-13T07:38:53+08:00",
+   "summary": "MASKED 是新项目：独立开源自托管钱包。观心☯️（@8x8x8_x）11/15 07:56 在 BTC 生态日报 No.046 里发帖挖出（第 1 次提及，雷达首次收录）：@masked_wallet 发布首个 Android 版（v2.29.14），与现有 Chrome 扩展是同一套钱包：公开地址和静默收款、BRC-20、铭文，也接 RGB；应用里已有 RGB 市场和发射台，目前是在 Signet 测试网，每一步都要自己确认；还没上 Google Play，要去官方 GitHub 发版页下 APK，并核对给出的 SHA-256。这不是 BitMask，也不是 UniSat 官方钱包。$SPPT 是在其市场挂单的另一代币，不是本项目 ticker。官方账号 @masked_wallet（原帖给出），卡片链接直链官方号。无卡片入口链接：原帖给出的 GitHub 链接在原帖转发里被截断（只剩 github.com/buildOrDie/mas…），不猜测补全。无 ticker / CA。观心☯️ 11/30 在 BTC 生态日报 No.061 里第 2 次提及。累计 2 次提及、1 人提及。MASKED 第 5 次提及：开发者回复质疑称其交换为挂单式而非 AMM，并给出 Signet 试用入口 signet.maskedwallet.com/rgb/tokens/sppt；主网 VOX 与 USDT 能否直接换仍无明确说法，不要把测试网试用当成主网已上线。",
    "handles": [
     {
      "name": "8x8x8_x",
@@ -23164,6 +23195,15 @@
      "text_zh": "BTC 生态日报 No.073｜12.12\n\n今天最大的事：Ledger 承认旧版 Bitcoin app 有签名随机数问题，用低于 2.6.0 的版本从 Taproot（bc1p）地址发过币的，整个账户都可能有风险，Xverse 和 Stacks 都发了提醒。MASKED 发射台上的新 RGB 合集 RGBVOX 昨晚开铸，6,666 张。\n\n1⃣ Ledger：旧版 Bitcoin app 的 Taproot 签名有问题 @Ledger ⭐⭐⭐⭐\n\n北京 12/11 11:02，@xverse 发帖说在查一个可能影响 Ledger 设备配比特币 Taproot（bc1p）地址的问题，让用 Ledger 的人马上更新 Ledger OS，Bitcoin app 升到 v2.6.0 以上，并把 Taproot 地址上的资产转到新生成的账户。3 分钟后 @Stacks 也提醒了用 Ledger 的人。\n\nLedger 自己的说法：用低于 2.6.0 的 Ledger Bitcoin app 从 Taproot 地址发过币的，就算之后更新了，也把整个账户当有风险。先把 Bitcoin app 升到 2.6.0，再转到别的账户或 bc1q 地址，同一个 Taproot 账户里的下一个地址不算数。助记词不受影响。\n\n北京 12/12 00:55，Ledger 说调查结束，根子在 Ledger SDK 的一个随机数接口，签名用的一次性秘密不够均匀，同一把钥匙签得多了，就可能被反推出私钥。另外还有 Kaspa、Qtum、Acre、Babylon Vault、Core、Hashi、Solar 这些设备应用受影响，修复已经放出。完整技术报告还没出。\n\nUniSat 创始人 @lorenzonical 回复说，查过 UniSat 钱包的 Taproot 签名，随机数按 BIP340 生成，没发现 UniSat 受这个问题影响。\n\n（铭文和 RGB 资产大多放在 Taproot 地址上。用 Ledger 的先看 Bitcoin app 版本；更新只在 Ledger Wallet 里装，别点别人发来的更新链接）\n\n2⃣ RGBVOX：MASKED 发射台开铸，已铸 1,108／6,666 @RGBVOX ⭐⭐\n\n新项目。RGBVOX 是 6,666 张的体素风 PFP，在 MASKED 发射台上铸，直接进自己的 MASKED 钱包。北京 12/11 22:00 GTD／白名单阶段开，23:00 转公售。入口：maskedwallet.com/rgb/launchpad/…\n\n官帖写 GTD 白名单免费，另付 1,800 sats 封装费；公售 7,500 sats 加封装费。发射台接口显示每个钱包最多 4 张，GTD 名单 6,792 个地址。至交稿时已铸 1,108 张、1,017 个买家，还剩 5,558，公售还开着。铸造那阵有社区帖说服务器挂了、内存池也堵。\n\nMASKED 开发者 @ratsonchain 说，RGBVOX 选 MASKED 是冲着链上点对点换币来的：钱包对钱包，一笔原子交易，不托管，0% 手续费。凌晨他又讲了做法：RGB21 的图和 RGB20 的资产放在同一个一次性封印上，卖家先签，买家补完，两边要么都换成功要么都不换。VOX ⇄ USDT 的交换现在能不能用、入口在哪，官帖没说。（先当宣传看）\n\n发射台页面自己写着 Experimental: start small。官号在开铸前还让恢复钱包遇到问题的人私信 MASKED 地址，这种事先问清楚再说。\n\n3⃣ Satlings：预售开了，1 个 $SATLINGS 卖 1 sat @SatlingsRGB ⭐⭐\n\n后续。昨天写的是买单墙开了。北京 12/11 21:01（13:00 UTC），@SatlingsRGB 发帖说预售开了：从流动性份额里拿出 1,000,000 个 $SATLINGS，每个 1 sat，认证持有人先买 24 小时，之后公开。官号强调这不是募资，整批最多收 0.01 BTC，目的是在领取开放前先定个开盘价。买到的币马上进市场余额，卖出要等 12 月 16 日跟领取一起开。\n\n北京 12/12 03:14，官号说 1 sat 价位已卖出 83,500 个，订单簿还剩 916,500 个。入口：trade.satlings.xyz\n\n快照仍是区块 980,000。至交稿时比特币高度 979,723，还差约 277 块（昨约 398）。\n\nSatSea 接口：地板约 8,000 sats（昨约 9,000），封存约 1,952 枚、847 人（昨约 1,919／829）。\n\n4⃣ Bitlight：RGB 闪电节点 v0.0.10.1，加上 RFQ 换币 @BitlightLabs ⭐⭐\n\n北京 12/11 22:22，@BitlightLabs 发了 RGB Lightning Node v0.0.10.1 的更新说明。LSP 那边加了取消未付款订单、防止重复下单；开 RGB 通道时可以把 RGB 资产推给对方。\n\n新加的是 RFQ（询价）：用户付一张 BTC 闪电发票就能买 RGB 资产，外面付钱的人不用支持 RGB；反过来也能用 RGB 资产去付外面商家开的 BTC 闪电发票。成交前能先看报价和手续费。这是给节点跑的软件更新，普通用户暂时用不上。（RGB 在闪电上的买卖，先在节点这层打通）\n\n📡 雷达\n· DarkHorse（@RGBHorse）：发了「12 / ██ / 26」，让大家猜上线日期，猜中并写理由的随机抽 5 人，每人 500 马蹄铁。具体哪天没公布\n· Utexo：官号发「Coming (very) soon to all your favorite wallets. $ on ₿」，还是没给日期，主网 USDT 不能当成已经上了\n· RGBStone × MASK/OFF：盲盒还开着。官号补了资格顺序：质押快照看积分档；没质押的持有人 3 个 Iron 盒；创世白名单 1 个 Iron 盒；V1（4,000+ 分）起 Iron 盒直接升成 Flare 盒。活动接口没给截止时间。地板约 33,000 sats（昨约 36,600）\n· Quantum（@OrdPqsb）：北京 12/11 16:00 发帖道歉，说想做点东西但市场死了；接口 status 为 paused，已铸仍 14\n· UniScan：加了 Satoshi Addresses 页，官称跟踪 21,900+ 个地址、超过 1.09 million BTC，地址和交易页也支持解析 P2PK\n· $RGB 水龙头：现约已领 203.73M／210M（约 97.0%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nLedger 这件事跟 Taproot 地址直接相关，用硬件钱包的今天先查一下版本。RGBVOX 一晚上铸了一千多张，后面的交换能不能用还得看。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2131530010796478577"
+    },
+    {
+     "id": "tg-978002135",
+     "who_name": "观心☯️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-13T07:38:53+08:00",
+     "text_zh": "BTC 生态日报 No.074｜12.13\n\n今天最大的事：Ledger 那件事还在发酵，社区一直在报铭文、$DOG 这些 Runes 被掏，Ledger 在回复里补了一句，铭文和 Runes 要先用能识别的钱包转到新助记词。UniHexa 也因为 DOG 和 MAGIC•INTERNET•MONEY 两个交易对的异常流动，暂停了这两对交易。\n\n1⃣ Ledger：被掏的铭文和 Runes 还在被数，完整技术报告仍没出 @Ledger ⭐⭐⭐\n\n后续。昨天写的是旧版 Bitcoin app 签名随机数有问题。今天 Ledger 没有发新的主帖，北京 12/12 17:17 那条只是说调查已完成、修复已放出，完整技术报告还没看到。\n\n变化在社区这边。Ordinals 这边的 @LeonidasNFT 转了一条统计，称约 20,841 个 Ordinals、约 1 亿 $DOG 被盗，事情还在继续。@cryptolution101 在 12/12 中午发损失报告，说追到 9 个收款钱包，14,547 个铭文被拿走。这些都是社区自己统计的，Ledger 没公布损失数。\n\nLedger 在回复里给了铭文用户的做法：把 Taproot 资金转到 Native SegWit（bc1q）账户；有 Ordinals、铭文和 Runes 的，先用能识别铭文的钱包（比如 Xverse）把它们转到新助记词，再转剩下的 BTC，不然铭文可能永久丢掉。还提醒别信自称 Ledger 员工、说能帮你找回资产的账号。\n\n（铭文大多就在 bc1p 上，用 Ledger 的今天再查一遍有没有被动过）\n\n2⃣ UniHexa：DOG、MAGIC 两个交易对异常流动，已暂停交易 @Uni_Hexa ⭐⭐⭐\n\n北京 12/12 19:46，@Uni_Hexa 发帖说，当天发现 DOG•GO•TO•THE•MOON/BTC 和 MAGIC•INTERNET•MONEY/BTC 两个交易对有异常的链上资产流动和交易，并说 UniHexa 自己的系统没被攻破。初步判断可能涉及未经授权的资产转移，这些资产从哪来、归谁，还在查。\n\n他们先暂停了这两个交易对，把识别出的高风险地址拉黑、停掉交易，帖子末尾也提醒受影响的 Ledger Taproot 用户先升级再迁移。北京 12/12 21:19，@unisat_wallet 跟进，把相关高风险地址也拉黑，限制这些地址用 UniSat 钱包、Marketplace 和 InSwap，说只针对已识别的地址。\n\nUniHexa 是 UniSat 系的流动性市场，不是 @unisat_wallet 官方钱包本身，这次也不是上币或新交易窗口。帖子没直接说这些资产是不是 Ledger 被盗的，不过时间跟 Ledger 那件事挨得很近。\n\n3⃣ Satlings：1 sat 预售卖完，又加了集齐物种的奖励 @SatlingsRGB ⭐⭐\n\n后续。昨天 1 sat 价位卖出 83,500 个。北京 12/12 18:04，@SatlingsRGB 说预售售罄，1,000,000 个 $SATLINGS 都按 1 sat 卖完了。之后买单开着，卖出仍等 12 月 16 日跟领取一起开。入口：trade.satlings.xyz\n\n领取规则官号也写清楚了：区块 980,000 快照时拿着一只 Satling，约 7,300 个 $SATLINGS 空投，金色款约 73,000，挖到的矿石按 1:1 另算。\n\n北京 12/12 23:38 官号加了新奖励：快照时集齐 8 个物种，另给 50,000 个；12/13 01:27 又放宽，至少 5 个不同物种给 10,000 个。\n\n至交稿时比特币高度 979,874，离快照 980,000 还差约 126 块（昨约 277）。SatSea 接口：地板约 8,000 sats（持平），封存约 2,016 枚、849 人（昨约 1,952／847）。（想凑物种的，注意地板挂单本来就不多）\n\n4⃣ OrdiLink：BRC-20 可以用 SOL 买了 @OrdiLinkTrade ⭐⭐\n\n北京 12/12 23:41，@OrdiLinkTrade 发帖说 BRC-20 可以用 SOL 买。选一个 ticker，用 SOL 付款，订单发到 UniSat，代币落到自己的比特币地址。SOL 先放托管，比特币那边确认后才结算，比特币那边失败就原路退回。不用先准备 BTC，也不用 UniSat 账号。入口：ordilink.trade/brc20\n\n同一天他们还上了用 SOL 一次签名完成铭刻，并发了回购销毁，称第一轮 16,000,000 个 $ORDILINK 已买回烧掉。（跨链买，中间多了一层托管，先小额试）\n\n📡 雷达\n· RGBVOX（@RGBVOX）：发射台接口显示已铸 1,241／6,666（昨 1,108），公售还开着。官号北京 12/12 23:22 说可以在官网登记 MASKED 公开地址拿免费铸造名额。MASKED 开发者回复质疑时说，这套交换是挂单式的，不是 AMM，并让人去 Signet 试：signet.maskedwallet.com/rgb/tokens/sppt 。主网 VOX ⇄ USDT 能不能直接换，仍没看到明确说法。入口：maskedwallet.com/rgb/launchpad/…\n· UNSEEN（@UnseenOrdo）：北京 12/12 15:30 发帖说已把铸造募到的钱 100% 退回社区，超过 10.4 万美元的 BTC，正在做一个能自己赚钱的产品，NFT 持有人和早期支持者优先体验，产品是什么没说。地板约 40,400 sats（昨约 41,880）\n· DarkHorse（@RGBHorse）：发了一篇长文讲 UTEXO 12 月 11 日放出的 rgb-lib-wasm 1.0.0-beta.8，说 DarkHorse 暂时不直接接入，现有用户不用迁移。上线日期仍没公布\n· RGBStone × MASK/OFF：盲盒活动接口仍是 open，没给截止时间。地板约 26,800 sats（昨约 33,000）\n· $RGB 水龙头：现约已领 204.23M／210M（约 97.3%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nLedger 这件事还没完，被掏的铭文和 Runes 还在被社区一笔笔数。用 Ledger 放铭文的，今天再看一眼地址。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131896588738138426"
     }
    ]
   },
@@ -27888,7 +27928,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-11-13T08:27:20+08:00",
@@ -35345,7 +35385,7 @@
    "official_handle": "@mezzanine_fi",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-11-07T06:58:54+08:00",
@@ -36173,11 +36213,11 @@
    "ticker": null,
    "ca": null,
    "score": 3,
-   "mentions": 20,
+   "mentions": 21,
    "authors": 3,
    "first_seen_iso": "2026-11-07T14:03:55+08:00",
-   "last_seen_iso": "2026-12-10T06:09:29+08:00",
-   "summary": "UnseenOrdo（@UnseenOrdo）是比特币 RGB 上的首个电影级 UDA 收藏系列，现已开放白名单，入口 unseen.am/whitelist。jonze（@jonze100）11/11 05:24 第 2 次提及：在转推 RGBHorse 空投帖时带到可 mint Unseen NFT。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 雷达栏第 3 次提及（新提及者）：免费铸投稿仍在收、评审已开始，提交入口 unseen.am/whitelist。jonze（@jonze100）第 5 次提及：转推 UNSEEN 官方 WAYFARER 帖（比特币 RGB 首个真正隐私 NFT 收藏、首个 UDA 系列），评论晒图参与抽 1 个免费 mint + 3 个 Lv.3 白名单名额。卡片入口保持 unseen.am/whitelist。观心☯️ 11/25 09:46 第 6 次提及：在 RGB 生态重点埋伏清单里列 @UnseenOrdo 为隐私 UDA（NFT）赛道标的——核心催化是 11 月 28 日 USDT 正式上线 RGB，资金与流量将迎来第一波爆发。每日空投（@yujuhao）11/27 19:22 第 8 次提及（新提及者）：白名单申请仍在开放——填 bc1p 开头 BTC 自托管地址、加官方 TG 群、关注 @UnseenOrdo、点赞转发创世公告帖、发分享帖贴链接，入口 unseen.am/whitelist。观心☯️ 11/30 在 BTC 生态日报 No.061 里第 9 次提及。观心☯️（@8x8x8_x）12/01 07:50 第 10 次提及：已在 SatSea 开铸，原价 0.000479 BTC，Free Mint 免费限 1 张，白名单 Lv.1–Lv.7 按 10%–50% 打折；二级锁至售罄或开铸满 72 小时（约 12 月 4 日 00:00）。第 11 次提及随攒批补入。观心☯️（@8x8x8_x）12/03 07:33 在 BTC 生态日报 No.064 里第 12 次提及：UNSEEN 空投第一期 40% 已开领，四期均须在 12/19 10:00 前领完。二姐（@erjie22）12/03 12:30 第 13 次提及（新提及者）。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 14 次提及：UNSEEN Diamond Hands 已上线，把 UNSEEN 封进去攒 Sparks，官称零矿工费、零手续费，NFT 不离开账户；随时可取，做完整期可分 Paper Hands 赏金池。观心☯️（@8x8x8_x）12/05 08:00 第 15 次提及：UNSEEN 封存一天涨到约 4,571 枚、2,567 人，地板约 77,500 sats，持有人约 3,450，封存入口 satsea.xyz。观心☯️（@8x8x8_x）12/05 10:39 第 16 次提及：提醒领取 UNSEEN 铸造费第二期返还，入口 SatSea rewards 页（satsea.xyz/collection/76?tab=rewards）。LiuXing（@ETH116688）12/05 21:29 第 17 次提及：UNSEEN NFT 新赋能——持有者可质押，一共给了 150 个 @SatlingsRGB 白名单，查白入口 unseen-sparks.vercel.app。观心☯️（@8x8x8_x）12/06 08:00 第 18 次提及：UNSEEN 第二期空投已开领（30%）、规则不变，封存约 4,646 枚、2,597 人，SatSea 改两条防刷规则。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 19 次提及：UNSEEN 第三期空投（20%）2026-12-09 10:00 开领。观心☯️（@8x8x8_x）12/10 06:09 在 BTC 生态日报里第 20 次提及：Sparks 快照最早 12/10，封存攒 Sparks 的持有者留意快照时点；官号另称有个合作方上门但未点名。累计 20 次提及、5 人提及。无 ticker / CA。",
+   "last_seen_iso": "2026-12-13T07:38:53+08:00",
+   "summary": "UnseenOrdo（@UnseenOrdo）是比特币 RGB 上的首个电影级 UDA 收藏系列，现已开放白名单，入口 unseen.am/whitelist。jonze（@jonze100）11/11 05:24 第 2 次提及：在转推 RGBHorse 空投帖时带到可 mint Unseen NFT。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 雷达栏第 3 次提及（新提及者）：免费铸投稿仍在收、评审已开始，提交入口 unseen.am/whitelist。jonze（@jonze100）第 5 次提及：转推 UNSEEN 官方 WAYFARER 帖（比特币 RGB 首个真正隐私 NFT 收藏、首个 UDA 系列），评论晒图参与抽 1 个免费 mint + 3 个 Lv.3 白名单名额。卡片入口保持 unseen.am/whitelist。观心☯️ 11/25 09:46 第 6 次提及：在 RGB 生态重点埋伏清单里列 @UnseenOrdo 为隐私 UDA（NFT）赛道标的——核心催化是 11 月 28 日 USDT 正式上线 RGB，资金与流量将迎来第一波爆发。每日空投（@yujuhao）11/27 19:22 第 8 次提及（新提及者）：白名单申请仍在开放——填 bc1p 开头 BTC 自托管地址、加官方 TG 群、关注 @UnseenOrdo、点赞转发创世公告帖、发分享帖贴链接，入口 unseen.am/whitelist。观心☯️ 11/30 在 BTC 生态日报 No.061 里第 9 次提及。观心☯️（@8x8x8_x）12/01 07:50 第 10 次提及：已在 SatSea 开铸，原价 0.000479 BTC，Free Mint 免费限 1 张，白名单 Lv.1–Lv.7 按 10%–50% 打折；二级锁至售罄或开铸满 72 小时（约 12 月 4 日 00:00）。第 11 次提及随攒批补入。观心☯️（@8x8x8_x）12/03 07:33 在 BTC 生态日报 No.064 里第 12 次提及：UNSEEN 空投第一期 40% 已开领，四期均须在 12/19 10:00 前领完。二姐（@erjie22）12/03 12:30 第 13 次提及（新提及者）。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 14 次提及：UNSEEN Diamond Hands 已上线，把 UNSEEN 封进去攒 Sparks，官称零矿工费、零手续费，NFT 不离开账户；随时可取，做完整期可分 Paper Hands 赏金池。观心☯️（@8x8x8_x）12/05 08:00 第 15 次提及：UNSEEN 封存一天涨到约 4,571 枚、2,567 人，地板约 77,500 sats，持有人约 3,450，封存入口 satsea.xyz。观心☯️（@8x8x8_x）12/05 10:39 第 16 次提及：提醒领取 UNSEEN 铸造费第二期返还，入口 SatSea rewards 页（satsea.xyz/collection/76?tab=rewards）。LiuXing（@ETH116688）12/05 21:29 第 17 次提及：UNSEEN NFT 新赋能——持有者可质押，一共给了 150 个 @SatlingsRGB 白名单，查白入口 unseen-sparks.vercel.app。观心☯️（@8x8x8_x）12/06 08:00 第 18 次提及：UNSEEN 第二期空投已开领（30%）、规则不变，封存约 4,646 枚、2,597 人，SatSea 改两条防刷规则。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 19 次提及：UNSEEN 第三期空投（20%）2026-12-09 10:00 开领。观心☯️（@8x8x8_x）12/10 06:09 在 BTC 生态日报里第 20 次提及：Sparks 快照最早 12/10，封存攒 Sparks 的持有者留意快照时点；官号另称有个合作方上门但未点名。累计 20 次提及、5 人提及。无 ticker / CA。UnseenOrdo 第 21 次提及：官号 2026-12-12 15:30 称已把铸造募到的钱 100% 退回社区，超过 10.4 万美元的 BTC，正在做一个能自己赚钱的产品，NFT 持有人与早期支持者优先体验；产品是什么、退款到账核对方式与优先体验时间均未公布。地板约 40,400 sats。",
    "handles": [
     {
      "name": "zx23884486",
@@ -36384,6 +36424,15 @@
      "text_zh": "BTC 生态日报 No.071｜12.10\n\n今天最大的事：The Eyes 白名单和公开铸都开了，第一只传奇对应的 Mutant Ape 已经转到中奖者钱包。Satlings 交易市场也上线了，不过交易要等快照后领取开了才跟着开。\n\n1⃣ The Eyes：公开铸已开，第一只 Ape 已到账 @TheEyesBTC ⭐⭐⭐\n\n后续。昨天交稿时铸造链接还没放。北京 12/9 06:00，@TheEyesBTC 发帖说白名单铸造已开；Gamma 发射台有限制，先放 10,000 枚，剩下的另开一页。09:03 官号说公开铸已开，不用白名单。\n\n06:14 官号说第一只传奇出来了：Eye #2120 的持有人拿到 Mutant Ape #13552，当时 1 只已出、还剩 9 只。23:00 官号祝贺 @Powerwizard420，称这只 Ape 已转到他钱包。\n\n官号 12/9 也承认铭文费比预想的高，项目本身仍是免费铸，另付铭文费和平台费。（说是免费，链上那笔不便宜）\n\n公开铸官帖：x.com/TheEyesBTC/sta…\n\n2⃣ Satlings：交易市场上线，前十挖矿再分 40 万 @SatlingsRGB ⭐⭐⭐\n\n后续。北京 12/9 13:23，@SatlingsRGB 发帖，投票里 72.9% 想要能交易的市场，市场已上线：trade.satlings.xyz 。充值已开，board 已开。领取仍在区块 980,000 快照之后，交易跟着领取走。交稿时比特币高度 979,471，离快照还差约 529 块（昨约 665）。\n\n22:21 又公布 Season Zero 前十挖矿赛：快照时 board 上前 10 个钱包分 40 万 $SATLINGS，从生态份额出，叠在平时 1 ore = 1 $SATLINGS 上面。第 1 名 10 万，第 2 名 7.5 万，第 3 名 5 万，第 4 到 10 名各 2.5 万。官称当前第 1 名 139,510 ore。\n\n3⃣ Quantum：铸造已开，接口只显示已铸 14 枚 @OrdPqsb ⭐⭐\n\n后续。昨天写的是 999 个预约席卖完，铸造日期还没说。北京 12/9 11:27，@OrdPqsb 发帖「Quantum mint is LIVE」，@t_wixie 转发了。入口 ordpqsb.com/quantum 。\n\n同一天 10:50，@OrdPqsb 说对所有人再开 48 小时，然后烧掉剩下的，并给预约席空投。回复里说要用持有预约席的钱包签名，再提交金库，不另收费；市场要等预约席都拿到 NFT 才开。\n\nordpqsb 的 drop 接口：状态 live，总量 10,000，已铸 14，还剩 8,986，标价 6,491 sats。预约接口仍是已付 1,000、上限 999。（公开铸开了，铸出来的很少，预约席空投也还没看到结果）\n\n📡 雷达\n· RGBStone：官号说接下来 48 小时内拍一次快照，只有质押的进画面，还带一堆盲盒。地板约 40,000 sats（昨约 33,300），封存约 6,002 枚、3,676 人（昨约 5,594／3,387）\n· UNSEEN：官号说有个合作方上门，没点名。Sparks 快照最早今天 12/10（官帖是北京 12/9 晚发的，原话是最早明天）\n· Ord Dropz：官号确认，挂在 ord-dropz 上的 Ordinals 会出现在 OpenSea\n· $RGB 水龙头：现约已领 202.80M／210M（约 96.6%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nThe Eyes 那只 Ape 已经到账，Satlings 市场先开着给人测，领取还在快照后面。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
      "text_en": "UnseenOrdo 第 20 次提及（观心☯️ @8x8x8_x，BTC 生态日报）：Sparks 快照最早 12/10，封存攒 Sparks 的持有者留意快照时点；官号另称有个合作方上门但未点名。@UnseenOrdo",
      "url": "https://x.com/8x8x8_x/status/2130786930799661518"
+    },
+    {
+     "id": "tg-978002135",
+     "who_name": "观心☯️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-13T07:38:53+08:00",
+     "text_zh": "BTC 生态日报 No.074｜12.13\n\n今天最大的事：Ledger 那件事还在发酵，社区一直在报铭文、$DOG 这些 Runes 被掏，Ledger 在回复里补了一句，铭文和 Runes 要先用能识别的钱包转到新助记词。UniHexa 也因为 DOG 和 MAGIC•INTERNET•MONEY 两个交易对的异常流动，暂停了这两对交易。\n\n1⃣ Ledger：被掏的铭文和 Runes 还在被数，完整技术报告仍没出 @Ledger ⭐⭐⭐\n\n后续。昨天写的是旧版 Bitcoin app 签名随机数有问题。今天 Ledger 没有发新的主帖，北京 12/12 17:17 那条只是说调查已完成、修复已放出，完整技术报告还没看到。\n\n变化在社区这边。Ordinals 这边的 @LeonidasNFT 转了一条统计，称约 20,841 个 Ordinals、约 1 亿 $DOG 被盗，事情还在继续。@cryptolution101 在 12/12 中午发损失报告，说追到 9 个收款钱包，14,547 个铭文被拿走。这些都是社区自己统计的，Ledger 没公布损失数。\n\nLedger 在回复里给了铭文用户的做法：把 Taproot 资金转到 Native SegWit（bc1q）账户；有 Ordinals、铭文和 Runes 的，先用能识别铭文的钱包（比如 Xverse）把它们转到新助记词，再转剩下的 BTC，不然铭文可能永久丢掉。还提醒别信自称 Ledger 员工、说能帮你找回资产的账号。\n\n（铭文大多就在 bc1p 上，用 Ledger 的今天再查一遍有没有被动过）\n\n2⃣ UniHexa：DOG、MAGIC 两个交易对异常流动，已暂停交易 @Uni_Hexa ⭐⭐⭐\n\n北京 12/12 19:46，@Uni_Hexa 发帖说，当天发现 DOG•GO•TO•THE•MOON/BTC 和 MAGIC•INTERNET•MONEY/BTC 两个交易对有异常的链上资产流动和交易，并说 UniHexa 自己的系统没被攻破。初步判断可能涉及未经授权的资产转移，这些资产从哪来、归谁，还在查。\n\n他们先暂停了这两个交易对，把识别出的高风险地址拉黑、停掉交易，帖子末尾也提醒受影响的 Ledger Taproot 用户先升级再迁移。北京 12/12 21:19，@unisat_wallet 跟进，把相关高风险地址也拉黑，限制这些地址用 UniSat 钱包、Marketplace 和 InSwap，说只针对已识别的地址。\n\nUniHexa 是 UniSat 系的流动性市场，不是 @unisat_wallet 官方钱包本身，这次也不是上币或新交易窗口。帖子没直接说这些资产是不是 Ledger 被盗的，不过时间跟 Ledger 那件事挨得很近。\n\n3⃣ Satlings：1 sat 预售卖完，又加了集齐物种的奖励 @SatlingsRGB ⭐⭐\n\n后续。昨天 1 sat 价位卖出 83,500 个。北京 12/12 18:04，@SatlingsRGB 说预售售罄，1,000,000 个 $SATLINGS 都按 1 sat 卖完了。之后买单开着，卖出仍等 12 月 16 日跟领取一起开。入口：trade.satlings.xyz\n\n领取规则官号也写清楚了：区块 980,000 快照时拿着一只 Satling，约 7,300 个 $SATLINGS 空投，金色款约 73,000，挖到的矿石按 1:1 另算。\n\n北京 12/12 23:38 官号加了新奖励：快照时集齐 8 个物种，另给 50,000 个；12/13 01:27 又放宽，至少 5 个不同物种给 10,000 个。\n\n至交稿时比特币高度 979,874，离快照 980,000 还差约 126 块（昨约 277）。SatSea 接口：地板约 8,000 sats（持平），封存约 2,016 枚、849 人（昨约 1,952／847）。（想凑物种的，注意地板挂单本来就不多）\n\n4⃣ OrdiLink：BRC-20 可以用 SOL 买了 @OrdiLinkTrade ⭐⭐\n\n北京 12/12 23:41，@OrdiLinkTrade 发帖说 BRC-20 可以用 SOL 买。选一个 ticker，用 SOL 付款，订单发到 UniSat，代币落到自己的比特币地址。SOL 先放托管，比特币那边确认后才结算，比特币那边失败就原路退回。不用先准备 BTC，也不用 UniSat 账号。入口：ordilink.trade/brc20\n\n同一天他们还上了用 SOL 一次签名完成铭刻，并发了回购销毁，称第一轮 16,000,000 个 $ORDILINK 已买回烧掉。（跨链买，中间多了一层托管，先小额试）\n\n📡 雷达\n· RGBVOX（@RGBVOX）：发射台接口显示已铸 1,241／6,666（昨 1,108），公售还开着。官号北京 12/12 23:22 说可以在官网登记 MASKED 公开地址拿免费铸造名额。MASKED 开发者回复质疑时说，这套交换是挂单式的，不是 AMM，并让人去 Signet 试：signet.maskedwallet.com/rgb/tokens/sppt 。主网 VOX ⇄ USDT 能不能直接换，仍没看到明确说法。入口：maskedwallet.com/rgb/launchpad/…\n· UNSEEN（@UnseenOrdo）：北京 12/12 15:30 发帖说已把铸造募到的钱 100% 退回社区，超过 10.4 万美元的 BTC，正在做一个能自己赚钱的产品，NFT 持有人和早期支持者优先体验，产品是什么没说。地板约 40,400 sats（昨约 41,880）\n· DarkHorse（@RGBHorse）：发了一篇长文讲 UTEXO 12 月 11 日放出的 rgb-lib-wasm 1.0.0-beta.8，说 DarkHorse 暂时不直接接入，现有用户不用迁移。上线日期仍没公布\n· RGBStone × MASK/OFF：盲盒活动接口仍是 open，没给截止时间。地板约 26,800 sats（昨约 33,000）\n· $RGB 水龙头：现约已领 204.23M／210M（约 97.3%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nLedger 这件事还没完，被掏的铭文和 Runes 还在被社区一笔笔数。用 Ledger 放铭文的，今天再看一眼地址。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131896588738138426"
     }
    ]
   },
@@ -40154,7 +40203,7 @@
   {
    "slug": "unicity",
    "name": "Unicity",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/unicity_labs",
    "official_handle": "@unicity_labs",
@@ -40187,6 +40236,43 @@
      "url": "https://x.com/jonze100/status/2131829802394931560"
     }
    ]
+  },
+  {
+   "slug": "ordilink",
+   "name": "OrdiLink",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/OrdiLinkTrade",
+   "official_handle": "@OrdiLinkTrade",
+   "ticker": "$ORDILINK",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-13T07:38:53+08:00",
+   "last_seen_iso": "2026-12-13T07:38:53+08:00",
+   "summary": "OrdiLink 首提：BRC-20 可用 SOL 购买，选 ticker 后以 SOL 付款、订单发到 UniSat、代币落到自己的比特币地址，SOL 先放托管、比特币侧确认后结算、失败原路退回，无需先准备 BTC 或 UniSat 账号，入口 ordilink.trade/brc20；同日还上线用 SOL 一次签名完成铭刻，并称第一轮 16,000,000 枚 ORDILINK 已回购销毁。跨链购买多一层托管，参与前先小额试并经官方号 @OrdiLinkTrade 核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "观心☯️",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002135",
+     "who_name": "观心☯️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-13T07:38:53+08:00",
+     "text_zh": "BTC 生态日报 No.074｜12.13\n\n今天最大的事：Ledger 那件事还在发酵，社区一直在报铭文、$DOG 这些 Runes 被掏，Ledger 在回复里补了一句，铭文和 Runes 要先用能识别的钱包转到新助记词。UniHexa 也因为 DOG 和 MAGIC•INTERNET•MONEY 两个交易对的异常流动，暂停了这两对交易。\n\n1⃣ Ledger：被掏的铭文和 Runes 还在被数，完整技术报告仍没出 @Ledger ⭐⭐⭐\n\n后续。昨天写的是旧版 Bitcoin app 签名随机数有问题。今天 Ledger 没有发新的主帖，北京 12/12 17:17 那条只是说调查已完成、修复已放出，完整技术报告还没看到。\n\n变化在社区这边。Ordinals 这边的 @LeonidasNFT 转了一条统计，称约 20,841 个 Ordinals、约 1 亿 $DOG 被盗，事情还在继续。@cryptolution101 在 12/12 中午发损失报告，说追到 9 个收款钱包，14,547 个铭文被拿走。这些都是社区自己统计的，Ledger 没公布损失数。\n\nLedger 在回复里给了铭文用户的做法：把 Taproot 资金转到 Native SegWit（bc1q）账户；有 Ordinals、铭文和 Runes 的，先用能识别铭文的钱包（比如 Xverse）把它们转到新助记词，再转剩下的 BTC，不然铭文可能永久丢掉。还提醒别信自称 Ledger 员工、说能帮你找回资产的账号。\n\n（铭文大多就在 bc1p 上，用 Ledger 的今天再查一遍有没有被动过）\n\n2⃣ UniHexa：DOG、MAGIC 两个交易对异常流动，已暂停交易 @Uni_Hexa ⭐⭐⭐\n\n北京 12/12 19:46，@Uni_Hexa 发帖说，当天发现 DOG•GO•TO•THE•MOON/BTC 和 MAGIC•INTERNET•MONEY/BTC 两个交易对有异常的链上资产流动和交易，并说 UniHexa 自己的系统没被攻破。初步判断可能涉及未经授权的资产转移，这些资产从哪来、归谁，还在查。\n\n他们先暂停了这两个交易对，把识别出的高风险地址拉黑、停掉交易，帖子末尾也提醒受影响的 Ledger Taproot 用户先升级再迁移。北京 12/12 21:19，@unisat_wallet 跟进，把相关高风险地址也拉黑，限制这些地址用 UniSat 钱包、Marketplace 和 InSwap，说只针对已识别的地址。\n\nUniHexa 是 UniSat 系的流动性市场，不是 @unisat_wallet 官方钱包本身，这次也不是上币或新交易窗口。帖子没直接说这些资产是不是 Ledger 被盗的，不过时间跟 Ledger 那件事挨得很近。\n\n3⃣ Satlings：1 sat 预售卖完，又加了集齐物种的奖励 @SatlingsRGB ⭐⭐\n\n后续。昨天 1 sat 价位卖出 83,500 个。北京 12/12 18:04，@SatlingsRGB 说预售售罄，1,000,000 个 $SATLINGS 都按 1 sat 卖完了。之后买单开着，卖出仍等 12 月 16 日跟领取一起开。入口：trade.satlings.xyz\n\n领取规则官号也写清楚了：区块 980,000 快照时拿着一只 Satling，约 7,300 个 $SATLINGS 空投，金色款约 73,000，挖到的矿石按 1:1 另算。\n\n北京 12/12 23:38 官号加了新奖励：快照时集齐 8 个物种，另给 50,000 个；12/13 01:27 又放宽，至少 5 个不同物种给 10,000 个。\n\n至交稿时比特币高度 979,874，离快照 980,000 还差约 126 块（昨约 277）。SatSea 接口：地板约 8,000 sats（持平），封存约 2,016 枚、849 人（昨约 1,952／847）。（想凑物种的，注意地板挂单本来就不多）\n\n4⃣ OrdiLink：BRC-20 可以用 SOL 买了 @OrdiLinkTrade ⭐⭐\n\n北京 12/12 23:41，@OrdiLinkTrade 发帖说 BRC-20 可以用 SOL 买。选一个 ticker，用 SOL 付款，订单发到 UniSat，代币落到自己的比特币地址。SOL 先放托管，比特币那边确认后才结算，比特币那边失败就原路退回。不用先准备 BTC，也不用 UniSat 账号。入口：ordilink.trade/brc20\n\n同一天他们还上了用 SOL 一次签名完成铭刻，并发了回购销毁，称第一轮 16,000,000 个 $ORDILINK 已买回烧掉。（跨链买，中间多了一层托管，先小额试）\n\n📡 雷达\n· RGBVOX（@RGBVOX）：发射台接口显示已铸 1,241／6,666（昨 1,108），公售还开着。官号北京 12/12 23:22 说可以在官网登记 MASKED 公开地址拿免费铸造名额。MASKED 开发者回复质疑时说，这套交换是挂单式的，不是 AMM，并让人去 Signet 试：signet.maskedwallet.com/rgb/tokens/sppt 。主网 VOX ⇄ USDT 能不能直接换，仍没看到明确说法。入口：maskedwallet.com/rgb/launchpad/…\n· UNSEEN（@UnseenOrdo）：北京 12/12 15:30 发帖说已把铸造募到的钱 100% 退回社区，超过 10.4 万美元的 BTC，正在做一个能自己赚钱的产品，NFT 持有人和早期支持者优先体验，产品是什么没说。地板约 40,400 sats（昨约 41,880）\n· DarkHorse（@RGBHorse）：发了一篇长文讲 UTEXO 12 月 11 日放出的 rgb-lib-wasm 1.0.0-beta.8，说 DarkHorse 暂时不直接接入，现有用户不用迁移。上线日期仍没公布\n· RGBStone × MASK/OFF：盲盒活动接口仍是 open，没给截止时间。地板约 26,800 sats（昨约 33,000）\n· $RGB 水龙头：现约已领 204.23M／210M（约 97.3%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nLedger 这件事还没完，被掏的铭文和 Runes 还在被社区一笔笔数。用 Ledger 放铭文的，今天再看一眼地址。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131896588738138426"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -40212,9 +40298,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Unicity",
+   "今日新上站项目：Unicity、OrdiLink",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 637 个项目、2193 次有效提及（快照 2026-12-13 03:20）"
+   "雷达累计追踪 638 个项目、2199 次有效提及（快照 2026-12-13 07:41）"
   ]
  }
 }
