@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-12T07:36:04+08:00",
+ "generated_at_iso": "2026-12-12T08:25:24+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1198,7 +1198,7 @@
    "official_handle": "@QrystalRGB",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 6,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-09T08:22:30+08:00",
@@ -38899,16 +38899,20 @@
    "official_handle": "@playthecrypt",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-11T14:13:53+08:00",
-   "last_seen_iso": "2026-12-11T14:13:53+08:00",
-   "summary": "The Crypt（官方号 @playthecrypt，dev @longwoodlabs）新项目首提：Robinhood 链上的游戏，进 Graveyard 点 Quests 找死神领任务，做任务与开每日宝箱攒经验，升到 3 级可进白名单池，等级越高拿白名单机会越大；入口 thecrypt.game，原帖未公布 ticker、CA、铸造时间与白名单截止。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-12T08:09:11+08:00",
+   "summary": "The Crypt 第 2 次提及：官方号 @playthecrypt 公告 Hallowvale 大门开启，提示去 The Graveyard 抢占位置，入口 thecrypt.game；与首提的做任务升 3 级进白名单池呼应，属白名单位置争夺信号，原帖未给 ticker、CA 与截止时间。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "Kithe",
      "id": "@kuk47377341"
+    },
+    {
+     "name": "二姐",
+     "id": "@erjie22"
     }
    ],
    "tags": [
@@ -38924,6 +38928,15 @@
      "text_zh": "Robinhood 链上的游戏 @playthecrypt\n\n玩游戏可以拿白单\n\n进 Graveyard 点 Quests，先找死神领任务。\n\n做任务、开每日宝箱都能攒经验，升到 3 级就能进白单池，等级越高，拿白的机会越大\n\ndev：@longwoodlabs\n\n游戏链接：https://thecrypt.game/",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2131271225171484857"
+    },
+    {
+     "id": "tg-978001929",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-12T08:09:11+08:00",
+     "text_zh": "The Crypt 第 2 次提及：官方号 @playthecrypt 公告 Hallowvale 大门开启，提示去 The Graveyard 抢占位置，入口 thecrypt.game；与首提的做任务升 3 级进白名单池呼应，属白名单位置争夺信号，原帖未给 ticker、CA 与截止时间。",
+     "text_en": "The gates to Hallowvale are opening.\n\nSecure your spot in The Graveyard.\n\nhttps://thecrypt.game",
+     "url": "https://x.com/erjie22/status/2131541833213952422"
     }
    ]
   },
@@ -39378,7 +39391,7 @@
   "overnight_changes": [
    "今日新上站项目：Signum Art",
    "当前热度最高：RGBVOX（指数 17，12 次提及）",
-   "雷达累计追踪 622 个项目、2152 次有效提及（快照 2026-12-12 07:36）"
+   "雷达累计追踪 622 个项目、2153 次有效提及（快照 2026-12-12 08:25）"
   ]
  }
 }
