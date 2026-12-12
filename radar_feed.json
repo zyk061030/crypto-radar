@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-12T19:12:00+08:00",
+ "generated_at_iso": "2026-12-12T20:07:14+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -40016,7 +40016,7 @@
   {
    "slug": "brier",
    "name": "Brier",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Brier",
    "official_handle": "",
@@ -40050,6 +40050,42 @@
      "url": "https://x.com/jonze100/status/2131708337238798677"
     }
    ]
+  },
+  {
+   "slug": "nodeplay",
+   "name": "Nodeplay",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Nodeplay",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-12T20:06:01+08:00",
+   "last_seen_iso": "2026-12-12T20:06:01+08:00",
+   "summary": "Nodepay 改名为 Nodeplay，此前完成验证的用户可用当时邮箱登录 claim.nodeplay.com 查询额度并领取到 Nodeplay 钱包，未验证者目前只能排候补；原帖未给官方号、ticker 或 CA，登录前先经官方渠道核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002055",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T20:06:01+08:00",
+     "text_zh": "以前撸过 Nodepay、做过验证的，去看看能领空投了\n\nNodepay 现在改叫 Nodeplay，用当时验证的邮箱登录，查额度，领到 Nodeplay 钱包。\n\n没验证的目前只能先排候补\n\n入口：https://claim.nodeplay.com/",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2131722232833659300"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -40075,9 +40111,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod、Big N Blocky、NORI、SpaceComputer、Garuda Markets、Yutori、Portals、Good Terms、Frosh、Brier",
+   "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod、Big N Blocky、NORI、SpaceComputer、Garuda Markets、Yutori、Portals、Good Terms、Frosh、Brier、Nodeplay",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 634 个项目、2187 次有效提及（快照 2026-12-12 19:12）"
+   "雷达累计追踪 635 个项目、2188 次有效提及（快照 2026-12-12 20:07）"
   ]
  }
 }
