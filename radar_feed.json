@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-12T20:46:14+08:00",
+ "generated_at_iso": "2026-12-13T03:20:13+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -712,7 +712,7 @@
    "official_handle": "@Ordcraft_World",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-10T00:22:55+08:00",
@@ -757,7 +757,7 @@
    "official_handle": "@StepUPLauncher",
    "ticker": "$STEPUP",
    "ca": "0x883E7BD515a7A6CeCE7c58F9D214d66036267467",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-09T23:00:25+08:00",
@@ -796,7 +796,7 @@
    "official_handle": "@RaxFinance",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-09T22:40:44+08:00",
@@ -1858,7 +1858,7 @@
    "official_handle": "",
    "ticker": "$STRN",
    "ca": "0x72934cd27c70f69c55371ee5c744b27a758882e2",
-   "score": 6,
+   "score": 0,
    "mentions": 11,
    "authors": 7,
    "first_seen_iso": "2026-11-07T09:16:01+08:00",
@@ -4855,11 +4855,11 @@
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 6,
+   "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-12-06T05:11:30+08:00",
-   "last_seen_iso": "2026-12-12T03:07:41+08:00",
-   "summary": "Yoraku 是新项目：NFT 艺术收藏系列，融合传统日式美学与现代街头风；角色包括持刀浪人 The Ronin、狐面 The Fox、戴耳机兜帽的 The Listener；分 Old Road 与 New Road 两个系列。Joeyyy（@0xLittlejoey）12/06 05:11 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @yorakustudios（原帖点名），卡片链接直链官方号。无 ticker / CA。Joeyyy（@0xLittlejoey）12/07 02:13 第 2 次提及：共 3,333 枚 Wanderer，并设 Banzuke 排行榜机制，可通过内容与社区参与爬榜赢取免费铸造保证名额，排行榜无确切截止。Joeyyy（@0xLittlejoey）12/08 02:56 第 3 次提及：3333 个 wanderers 各有独立性格与故事，引用官方号角色台词。Joeyyy（@0xLittlejoey）12/10 02:17 第 5 次提及：3,333 名 Wanderer NFT 将作其股票代币交易应用通行证，持有人交易免应用费，平台每月将 50% 收入分配给持有人。累计 5 次提及、1 人提及。Yoraku 第 6 次提及：官方号 @yorakustudios 公布 3,333 名 Wanderer NFT 将于 2026-12-13 在 OpenSea 免费铸造（具体钟点未公布），铸造前最终互动仍在考虑中；原帖未给 CA、ticker 与铸造入口直达链接，参与前须经官方号核对入口。",
+   "last_seen_iso": "2026-12-13T01:31:43+08:00",
+   "summary": "Yoraku 是新项目：NFT 艺术收藏系列，融合传统日式美学与现代街头风；角色包括持刀浪人 The Ronin、狐面 The Fox、戴耳机兜帽的 The Listener；分 Old Road 与 New Road 两个系列。Joeyyy（@0xLittlejoey）12/06 05:11 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @yorakustudios（原帖点名），卡片链接直链官方号。无 ticker / CA。Joeyyy（@0xLittlejoey）12/07 02:13 第 2 次提及：共 3,333 枚 Wanderer，并设 Banzuke 排行榜机制，可通过内容与社区参与爬榜赢取免费铸造保证名额，排行榜无确切截止。Joeyyy（@0xLittlejoey）12/08 02:56 第 3 次提及：3333 个 wanderers 各有独立性格与故事，引用官方号角色台词。Joeyyy（@0xLittlejoey）12/10 02:17 第 5 次提及：3,333 名 Wanderer NFT 将作其股票代币交易应用通行证，持有人交易免应用费，平台每月将 50% 收入分配给持有人。累计 5 次提及、1 人提及。Yoraku 第 7 次提及：3,333 名 Wanderer NFT 今日在 OpenSea 免费铸造（只付 gas），时段为 GTD 北京时间 2026-12-13 23:00、FCFS 12-14 00:00、Public 12-14 00:30；原帖未给 CA、ticker 与铸造入口直达链接，参与前须经官方号 @yorakustudios 核对入口。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -4923,6 +4923,15 @@
      "text_zh": "Yoraku 第 6 次提及：官方号 @yorakustudios 公布 3,333 名 Wanderer NFT 将于 2026-12-13 在 OpenSea 免费铸造（具体钟点未公布），铸造前最终互动仍在考虑中；原帖未给 CA、ticker 与铸造入口直达链接，参与前须经官方号核对入口。",
      "text_en": "the journey is getting closer to its first destination.\n\n@yorakustudios just shared an update that caught my attention.\n\ndecember 13. opensea. free mint.\n\nafter following the project through its character designs, different collection themes, and the banzuke leaderboard, things are finally starting to move toward the mint.\n\nwhat i like about yoraku is that it isn't trying to build its identity around artwork alone.\n\n3,333 wanderers, each with their own visual identity, connected to an ecosystem that aims to give NFT ownership a bigger purpose.\n\nnow the interesting part begins.\n\nfinal interactions are also being considered for the mint, so i'll keep showing up and following the journey.\n\none more step on the road with yoraku.\n\n余楽 @yorakustudios #Yoraku\nyoraku.xyz/?ref=0xLittlej…",
      "url": "https://x.com/0xLittlejoey/status/2131465951732515127"
+    },
+    {
+     "id": "tg-978002110",
+     "who_name": "Joeyyy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-13T01:31:43+08:00",
+     "text_zh": "Yoraku 第 7 次提及：3,333 名 Wanderer NFT 今日在 OpenSea 免费铸造（只付 gas），时段为 GTD 北京时间 2026-12-13 23:00、FCFS 12-14 00:00、Public 12-14 00:30；原帖未给 CA、ticker 与铸造入口直达链接，参与前须经官方号 @yorakustudios 核对入口。",
+     "text_en": "the waiting is almost over. ⛩️\n\ntoday is a big day for @yorakustudios \n\n3,333 wanderers are getting ready to make their way onto @opensea\n\nwhat started with exploring character designs, learning about the yoraku ecosystem, and climbing the banzuke leaderboard is finally reaching the mint stage.\n\nhere's the schedule:\n• GTD: 15:00 UTC\n• FCFS: 16:00 UTC\n• Public: 16:30 UTC\n\nall free mint, gas only.\n\ni've enjoyed following this journey because yoraku has been giving the community different ways to get involved before the launch.\n\nnow it's time to see these wanderers find their first homes.\ngood luck to everyone joining the mint.\n\n余楽 @yorakustudios #Yoraku \nyoraku.xyz/?ref=0xLittlej…",
+     "url": "https://x.com/0xLittlejoey/status/2131804188946698655"
     }
    ]
   },
@@ -8467,12 +8476,12 @@
    "official_handle": "@vibevibefun",
    "ticker": "$VIBEVIBE",
    "ca": null,
-   "score": 0,
-   "mentions": 11,
+   "score": 3,
+   "mentions": 12,
    "authors": 2,
    "first_seen_iso": "2026-11-10T20:12:51+08:00",
-   "last_seen_iso": "2026-12-09T14:20:01+08:00",
-   "summary": "vibevibefun（@vibevibefun）公售细节出来了：总共只募 $300k，其中 $200k 进流动性；发售 FDV $6M，上线 $7.5M；要 KYC，通过就能参加，周四 11-12 开卖。注册方式说今天公布，刚才查了还没出，今晚盯着，有链接第一时间告诉你，KYC 可以先备着。AKAKAY.eth（@AKAKAY04）11/10 20:12 发帖挖出（第 1 次提及）。流星 11/10 20:53 第 2 次提及：$VIBEVIBE 这周四（11 月 12 日）公售，需要 KYC，具体细节还没有公布；公售估值 600W，TGE 起始估值 750W；计划募 30W，拿 20W 去加池，公售份额发币时全解锁；这个项目内测已经几个月了，博主搞了一批号冲空投和 NFT。XXLB（@xxlb_）11/10 22:09 在「11.10 土狗节目单」第 3 次提及：11/12 vibe vibe 公售，前 Seedify 团队做的 Robinhood 链发射台，募 30 万 U（其中 20 万进池子），发售估值 600 万、上线 750 万 U，要 KYC。melo₿oy｜甜瓜男孩（@_mlnbro）11/11 07:49 第 4 次提及：公售页已上线，2026-11-12 21:00 开售，需 KYC。币天天（@xiaofeilong99）11/11 10:13 在 Alpha 日报第 5 次提及：公售登记已开放，分配为社区 47.5%、$SPARK 持有人 25%、公售 5%、测试网 5%，公售 600 万 FDV、TGE 750 万 FDV，公售份额 TGE 基本全解锁。spark🌟（@spark888）11/11 17:29 第 6 次提及：公售细节——明晚 2026-11-12 21:00 开售，公售价 $0.006（600 万 FDV），TGE 按 750 万 FDV 起；代币经济学：公售 5%、生态增长 1.8%（TGE 释放 20%）、SPARK 持有人 25%（TGE 100% 释放，快照尚未做）；参加需 KYC；NFT 待 TGE 后开启。星辰（@xinchne_eth）11/11 21:18 第 7 次提及（与 Squeekchain 第 15 次同一条推文）：$VIBEVIBE 公售 2026-11-12 21:00 开，总量 10 亿、发售按 600 万估值、开盘 750 万；可以先登记意向，不用先付钱也不用白名单；买完再 KYC，公售部分开盘全部解锁；TGE 还要等 Uniswap 过 hooks，具体日期未定；测网还开着，官方说测网用户能拿 5% 供给；入口 vibevibe.fun。Joeyyy（@0xLittlejoey）12/03 05:13 第 8 次提及：转推 $VIBEVIBE 公售白名单活动——质押 $1,000 以上并分享质押卡，可抢 250 个免费 WL，质押截止 13:00 UTC（北京时间 21:00）。zhiluo（@zhiluo12138）12/03 13:39 第 9 次提及（新提及者）：已认购 1000 美元，Rare 档暂列前 12%。每日空投（@yujuhao）12/03 18:48 第 10 次提及（新提及者）：第一季玩家可领取密封盒子。每日空投（@yujuhao）12/09 14:20 第 11 次提及：第 2 赛季开启，常规排行榜奖励为代币总量 1%、公会榜 0.5%（公会前 50 名重点奖励），本周上线钱包提交系统，可申领第 1、2 赛季奖励。累计 11 次提及、10 人提及。官方号 @vibevibefun（出自原帖）。ticker $VIBEVIBE，无 CA。",
+   "last_seen_iso": "2026-12-13T02:23:21+08:00",
+   "summary": "vibevibefun（@vibevibefun）公售细节出来了：总共只募 $300k，其中 $200k 进流动性；发售 FDV $6M，上线 $7.5M；要 KYC，通过就能参加，周四 11-12 开卖。注册方式说今天公布，刚才查了还没出，今晚盯着，有链接第一时间告诉你，KYC 可以先备着。AKAKAY.eth（@AKAKAY04）11/10 20:12 发帖挖出（第 1 次提及）。流星 11/10 20:53 第 2 次提及：$VIBEVIBE 这周四（11 月 12 日）公售，需要 KYC，具体细节还没有公布；公售估值 600W，TGE 起始估值 750W；计划募 30W，拿 20W 去加池，公售份额发币时全解锁；这个项目内测已经几个月了，博主搞了一批号冲空投和 NFT。XXLB（@xxlb_）11/10 22:09 在「11.10 土狗节目单」第 3 次提及：11/12 vibe vibe 公售，前 Seedify 团队做的 Robinhood 链发射台，募 30 万 U（其中 20 万进池子），发售估值 600 万、上线 750 万 U，要 KYC。melo₿oy｜甜瓜男孩（@_mlnbro）11/11 07:49 第 4 次提及：公售页已上线，2026-11-12 21:00 开售，需 KYC。币天天（@xiaofeilong99）11/11 10:13 在 Alpha 日报第 5 次提及：公售登记已开放，分配为社区 47.5%、$SPARK 持有人 25%、公售 5%、测试网 5%，公售 600 万 FDV、TGE 750 万 FDV，公售份额 TGE 基本全解锁。spark🌟（@spark888）11/11 17:29 第 6 次提及：公售细节——明晚 2026-11-12 21:00 开售，公售价 $0.006（600 万 FDV），TGE 按 750 万 FDV 起；代币经济学：公售 5%、生态增长 1.8%（TGE 释放 20%）、SPARK 持有人 25%（TGE 100% 释放，快照尚未做）；参加需 KYC；NFT 待 TGE 后开启。星辰（@xinchne_eth）11/11 21:18 第 7 次提及（与 Squeekchain 第 15 次同一条推文）：$VIBEVIBE 公售 2026-11-12 21:00 开，总量 10 亿、发售按 600 万估值、开盘 750 万；可以先登记意向，不用先付钱也不用白名单；买完再 KYC，公售部分开盘全部解锁；TGE 还要等 Uniswap 过 hooks，具体日期未定；测网还开着，官方说测网用户能拿 5% 供给；入口 vibevibe.fun。Joeyyy（@0xLittlejoey）12/03 05:13 第 8 次提及：转推 $VIBEVIBE 公售白名单活动——质押 $1,000 以上并分享质押卡，可抢 250 个免费 WL，质押截止 13:00 UTC（北京时间 21:00）。zhiluo（@zhiluo12138）12/03 13:39 第 9 次提及（新提及者）：已认购 1000 美元，Rare 档暂列前 12%。每日空投（@yujuhao）12/03 18:48 第 10 次提及（新提及者）：第一季玩家可领取密封盒子。每日空投（@yujuhao）12/09 14:20 第 11 次提及：第 2 赛季开启，常规排行榜奖励为代币总量 1%、公会榜 0.5%（公会前 50 名重点奖励），本周上线钱包提交系统，可申领第 1、2 赛季奖励。累计 11 次提及、10 人提及。官方号 @vibevibefun（出自原帖）。ticker $VIBEVIBE，无 CA。vibevibefun 第 12 次提及：Builder Foundry 构建入口 vibevibe.fun/foundry 开放参与，Joeyyy 已在其中做出可选角色、币种与情绪并下载分享卡片的工具。",
    "handles": [
     {
      "name": "AKAKAY04",
@@ -8614,6 +8623,15 @@
      "text_zh": "vibe @vibevibefun 第 2 赛季开始了\n\n奖励榜单：常规排行榜奖励为代币总量 1%\n\n公会榜 0.5%，公会前 50 名重点奖励\n\n本周上线钱包提交系统，可申领第 1、2 赛季奖励\n\n新地图存在优化空间，可在 Discord / 发帖反馈问题",
      "text_en": "vibevibefun 第 11 次提及（每日空投 @yujuhao）：第 2 赛季开启，常规排行榜奖励为代币总量 1%、公会榜 0.5%（公会前 50 名重点奖励），本周上线钱包提交系统，可申领第 1、2 赛季奖励。@vibevibefun",
      "url": "https://x.com/yujuhao/status/2130547994487410747"
+    },
+    {
+     "id": "tg-978002117",
+     "who_name": "Joeyyy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-13T02:23:21+08:00",
+     "text_zh": "vibevibefun 第 12 次提及：Builder Foundry 构建入口 vibevibe.fun/foundry 开放参与，Joeyyy 已在其中做出可选角色、币种与情绪并下载分享卡片的工具。",
+     "text_en": "built a little thing for the v/v fam!\n\npick your viber, pick your coin, pick your mood.\ndownload the card and post your call\n\nBTC maxis, SOL degens, HYPE enjoyers, all welcome. no stablecoins allowed tho\n\nmake yours here: muse.ai/s/kartu-saham-…\n\nbuilding this inside the @vibevibefun Builder Foundry, come build with us: vibevibe.fun/foundry",
+     "url": "https://x.com/0xLittlejoey/status/2131817186440388798"
     }
    ]
   },
@@ -37071,11 +37089,11 @@
    "ticker": "$MOTES",
    "ca": null,
    "score": 10,
-   "mentions": 46,
+   "mentions": 47,
    "authors": 3,
    "first_seen_iso": "2026-11-07T09:13:13+08:00",
-   "last_seen_iso": "2026-12-12T01:52:35+08:00",
-   "summary": "Motes 探索后量子时代的 agent 身份延续机制：身份由 NFT、智能账户、签名密钥与权限组成，提出 crypto-agile 密钥槽与混合授权等路线图方向，使身份可随密码学标准演进而不中断 agent 连续性（尚未落地）。第 42 次提及宣布与 Kalshi 集成，预测市场执行仅在技术与法律支持的地区适用，适配器设计包含交易场所与司法辖区资格检查。Motes 第 46 次提及：Joeyyy 解读 @meetmotes 最新结算理念，提议每个 Agent 动作都留下结构化记录（批准内容、执行内容、执行场所、适用限额与结果），使历史在底层密码学变化后仍可独立验证；博主明确这是提议方向、尚未上线，无参与入口与时间点。",
+   "last_seen_iso": "2026-12-13T01:19:44+08:00",
+   "summary": "Motes 探索后量子时代的 agent 身份延续机制：身份由 NFT、智能账户、签名密钥与权限组成，提出 crypto-agile 密钥槽与混合授权等路线图方向，使身份可随密码学标准演进而不中断 agent 连续性（尚未落地）。第 42 次提及宣布与 Kalshi 集成，预测市场执行仅在技术与法律支持的地区适用，适配器设计包含交易场所与司法辖区资格检查。Motes 第 47 次提及：Joeyyy 称创世抽签开放至 12 月 14 日，购票后抽签选出中奖者、未中奖票可领回；他提醒抽签期间假链接多，只应通过官方 @meetmotes 渠道核对地址、不要签看不懂的交易。原帖未公布截止钟点，以官网 meetmotes.com/raffle 为准，认准官网、谨防仿冒页。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -37526,6 +37544,15 @@
      "text_zh": "Motes 第 46 次提及：Joeyyy 解读 @meetmotes 最新结算理念，提议每个 Agent 动作都留下结构化记录（批准内容、执行内容、执行场所、适用限额与结果），使历史在底层密码学变化后仍可独立验证；博主明确这是提议方向、尚未上线，无参与入口与时间点。",
      "text_en": "Everyone asks whether an agent's trade was secure. Fewer ask whether anyone can prove, years later, what that agent actually did.\n\nThat's the settlement idea in the latest @meetmotes piece, and it's the part I found most practical. The proposal is for every action to leave a structured record of what was approved, what was executed, where, under which limits and with what outcome, so the history stays verifiable even if the cryptography underneath changes.\n\nIt fits something Motes already says about execution, that economically consequential settlement must be independently verifiable.\n\nIt's a proposed direction, not something shipped, but I like the mindset. A system shouldn't only stay secure, it should stay provable.",
      "url": "https://x.com/0xLittlejoey/status/2131447057915551831"
+    },
+    {
+     "id": "tg-978002108",
+     "who_name": "Joeyyy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-13T01:19:44+08:00",
+     "text_zh": "Motes 第 47 次提及：Joeyyy 称创世抽签开放至 12 月 14 日，购票后抽签选出中奖者、未中奖票可领回；他提醒抽签期间假链接多，只应通过官方 @meetmotes 渠道核对地址、不要签看不懂的交易。原帖未公布截止钟点，以官网 meetmotes.com/raffle 为准，认准官网、谨防仿冒页。",
+     "text_en": "The Motes Genesis raffle is open until 14 December, and what I like is that the rules are visible before you put anything in.\n\nThe way it's laid out, you buy tickets, a draw picks the winners, and tickets that don't win can be claimed back. Before I enter anything like this I run a quick checklist. When does it close, what exactly is a ticket, what happens if it doesn't win, which network is it on, and is the page I'm on the official one.\n\nThat last one matters most. Every raffle week brings fake links, so I only trust the address I find through the official @meetmotes channels, and I never sign anything I can't read.\n\nNot advice to enter or skip, just a habit worth having.",
+     "url": "https://x.com/0xLittlejoey/status/2131801173833465971"
     }
    ]
   },
@@ -38305,7 +38332,7 @@
    "official_handle": "@predictdotfun",
    "ticker": "$predict",
    "ca": null,
-   "score": 13,
+   "score": 10,
    "mentions": 42,
    "authors": 5,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
@@ -40090,7 +40117,7 @@
   {
    "slug": "2factor",
    "name": "2Factor",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/2FactorFinance",
    "official_handle": "@2FactorFinance",
@@ -40123,10 +40150,47 @@
      "url": "https://x.com/yujuhao/status/2131732047567958495"
     }
    ]
+  },
+  {
+   "slug": "unicity",
+   "name": "Unicity",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/unicity_labs",
+   "official_handle": "@unicity_labs",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-13T03:13:27+08:00",
+   "last_seen_iso": "2026-12-13T03:13:27+08:00",
+   "summary": "新项目 Unicity（官方号 @unicity_labs，官网 unicity.ai）：universal proof infrastructure，资产与数据自带可独立验证的证明、本地执行验证，共享层只保证状态转移唯一性防双花；含面向 AI agent 的 AOS 与审计组件，native token 拟按 proof capacity 计价。暂无 ticker、CA 与 mint/白名单/空投/测试网等可参与动作，白皮书已于 2026-12-09 发布。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "jonze.",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002121",
+     "who_name": "jonze.",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-13T03:13:27+08:00",
+     "text_zh": "新项目 Unicity（官方号 @unicity_labs，官网 unicity.ai）：universal proof infrastructure，资产与数据自带可独立验证的证明、本地执行验证，共享层只保证状态转移唯一性防双花；含面向 AI agent 的 AOS 与审计组件，native token 拟按 proof capacity 计价。暂无 ticker、CA 与 mint/白名单/空投/测试网等可参与动作，白皮书已于 2026-12-09 发布。",
+     "text_en": "https://x.com/i/article/2131620122523516928",
+     "url": "https://x.com/jonze100/status/2131829802394931560"
+    }
+   ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/12",
+  "date": "2026/12/13",
   "top3_focus": [
    {
     "slug": "chainworks",
@@ -40148,9 +40212,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod、Big N Blocky、NORI、SpaceComputer、Garuda Markets、Yutori、Portals、Good Terms、Frosh、Brier、Nodeplay、2Factor",
+   "今日新上站项目：Unicity",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 636 个项目、2189 次有效提及（快照 2026-12-12 20:46）"
+   "雷达累计追踪 637 个项目、2193 次有效提及（快照 2026-12-13 03:20）"
   ]
  }
 }
