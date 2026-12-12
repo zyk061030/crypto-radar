@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-12T12:16:08+08:00",
+ "generated_at_iso": "2026-12-12T12:43:22+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1974,12 +1974,12 @@
    "official_handle": "@ama_protocol",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 2,
-   "authors": 1,
+   "score": 4,
+   "mentions": 3,
+   "authors": 2,
    "first_seen_iso": "2026-12-08T12:15:57+08:00",
-   "last_seen_iso": "2026-12-10T12:09:21+08:00",
-   "summary": "Amadeus Protocol 新项目首提：AMA Hub 任务与推荐机制——被邀者质押 AMA 或支付费用时推荐人才有收益、仅注册不计；入口 amahub.ama.one/quests，第一步打开 Wolfie 做价格查询。K ∆F I（@kafisayz）12/08 12:15 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol，卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/10 12:09 第 2 次提及：披露 800 万美元 pre-seed 与 seed 融资及自报运营数据（月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、逾 200 万个 agent），AMA Hub 与 Amadeus Embed 已上线，底层为 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-12T12:41:18+08:00",
+   "summary": "Amadeus Protocol 新项目首提：AMA Hub 任务与推荐机制——被邀者质押 AMA 或支付费用时推荐人才有收益、仅注册不计；入口 amahub.ama.one/quests，第一步打开 Wolfie 做价格查询。K ∆F I（@kafisayz）12/08 12:15 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol，卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/10 12:09 第 2 次提及：披露 800 万美元 pre-seed 与 seed 融资及自报运营数据（月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、逾 200 万个 agent），AMA Hub 与 Amadeus Embed 已上线，底层为 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报。累计 2 次提及、1 人提及。Amadeus Protocol（官方号 @ama_protocol）Hub 的 Perps 标签页按加密、股票、商品三类筛选 Hyperliquid 市场，三类资产可在同一屏幕并排查看、无需切换应用；原帖注明部分地区（含美国与英国零售用户）不可用，未给 ticker 与 CA。",
    "handles": [
     {
      "name": "K ∆F I",
@@ -2008,6 +2008,15 @@
      "text_zh": "Amadeus Protocol（官方号 @ama_protocol）披露 800 万美元 pre-seed 与 seed 融资及自报运营数据：月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、已创建逾 200 万个 agent；AMA Hub 与 Amadeus Embed 两款产品已上线，底层为基于 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报、需自行核对。",
      "text_en": "most ai agent projects i see\nget a token before they get users\n\nso when @ama_protocol announced its raise\ni went straight to the numbers\n\n𝗔𝗺𝗮𝗱𝗲𝘂𝘀 raised $8M across pre-seed and seed\n\nbacked by Fundamental Labs, Figment Capital and Lyrik Ventures\nwith CodeCraft Capital as a key stakeholder\n\nthe traction they shared\n\n▸ 1.1M+ monthly users\n▸ 670K+ daily active users\n▸ 350M+ onchain transactions\n▸ 2M+ agents created\n▸ $75M+ in agent volume\n\ntwo products are live\n\n▸ AMA Hub: build and use agents for swaps, bridging, portfolio management and defi strategies\n▸ Amadeus Embed: the same inside wallets, exchanges and finance platforms\n\nunder the hood\nan L1 on AMD SEV-SNP TEEs with hardware attestation\nsecured by 𝗨𝘀𝗲𝗳𝘂𝗹 𝗣𝗿𝗼𝗼𝗳 𝗼𝗳 𝗪𝗼𝗿𝗸\n\nso sensitive agent workflows stay confidential\nand the execution stays verifiable\n\nit's also integrated with Base, Solana and NEAR Intents\n\nthe part that stood out\nlyrik called real volume before a token rare\nand i agree\n\nthese numbers are self reported\nso check them yourself\n\nbut i'm watching this one",
      "url": "https://x.com/kafisayz/status/2130877433310306340"
+    },
+    {
+     "id": "tg-978001964",
+     "who_name": "K ∆F I",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T12:41:18+08:00",
+     "text_zh": "Amadeus Protocol（官方号 @ama_protocol）Hub 的 Perps 标签页按加密、股票、商品三类筛选 Hyperliquid 市场，三类资产可在同一屏幕并排查看、无需切换应用；原帖注明部分地区（含美国与英国零售用户）不可用，未给 ticker 与 CA。",
+     "text_en": "your money isn't only in crypto\n\nbut your trading app usually is\n\nthat's the gap @ama_protocol hub is going after\n\nit's 𝗣𝗲𝗿𝗽𝘀 𝘁𝗮𝗯 filters @HyperliquidX markets by\n\n▸ crypto\n▸ stocks\n▸ commodities\n\nall three, one screen\nno app switching\n\nso you can watch bitcoin, a stock and a commodity side by side\n\nnot available in all regions, including US and UK retail\n\nnot financial advice https://x.com/ama_protocol/status/2130317653013094517/video/1",
+     "url": "https://x.com/kafisayz/status/2131610308833628191"
     }
    ]
   },
@@ -9148,7 +9157,7 @@
    "official_handle": "@ama_protocol",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-02T10:43:00+08:00",
@@ -39465,18 +39474,18 @@
   {
    "slug": "x-layer",
    "name": "X Layer",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/XLayerOfficial",
    "official_handle": "@XLayerOfficial",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 6,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-12T12:15:29+08:00",
-   "last_seen_iso": "2026-12-12T12:15:29+08:00",
-   "summary": "X Layer（官方号 @XLayerOfficial）测试网上线可自主验证的抗量子签名：无需代码即可创建抗量子钱包、领取测试币并发起可在浏览器核验的后量子签名转账，预编译层原生支持 ML-DSA-65 与 SLH-DSA 两种 NIST 标准算法，并提供 PQ SDK 供开发者生成与验证后量子签名；体验入口为 web3.okx.com 的 xlayer 页面，原帖未给 ticker 与 CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-12T12:31:59+08:00",
+   "summary": "X Layer（官方号 @XLayerOfficial）测试网上线可自主验证的抗量子签名：无需代码即可创建抗量子钱包、领取测试币并发起可在浏览器核验的后量子签名转账，预编译层原生支持 ML-DSA-65 与 SLH-DSA 两种 NIST 标准算法，并提供 PQ SDK 供开发者生成与验证后量子签名；体验入口为 web3.okx.com 的 xlayer 页面，原帖未给 ticker 与 CA。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "就叫19",
@@ -39496,6 +39505,52 @@
      "text_zh": "安全防护，始终先行。\n\n@XLayerOfficial 测试网率先实现全网首个可自主验证的抗量子签名，我们携手生态伙伴，迈出系列安全升级计划的第一步：\n▪️ 无需代码，创建抗量子钱包、领取测试币，发起可在浏览器核验的后量子签名转账\n▪️ 预编译层原生支持 ML-DSA-65、SLH-DSA 两种 NIST 标准后量子签名算法\n▪️ 提供 PQ SDK，开发者可生成并验证后量子签名\n\n量子计算对钱包安全的威胁尚未迫近，但我们已开始为未来做准备。去体验：web3.okx.com/zh-hans/xlayer…",
      "text_en": "",
      "url": "https://x.com/nineteen_888/status/2131603817842311426"
+    },
+    {
+     "id": "tg-978001962",
+     "who_name": "Daaa",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T12:31:59+08:00",
+     "text_zh": "安全防护，始终先行。\n\n@XLayerOfficial 测试网率先实现全网首个可自主验证的抗量子签名，我们携手生态伙伴，迈出系列安全升级计划的第一步：\n▪️ 无需代码，创建抗量子钱包、领取测试币，发起可在浏览器核验的后量子签名转账\n▪️ 预编译层原生支持 ML-DSA-65、SLH-DSA 两种 NIST 标准后量子签名算法\n▪️ 提供 PQ SDK，开发者可生成并验证后量子签名\n\n量子计算对钱包安全的威胁尚未迫近，但我们已开始为未来做准备。去体验：web3.okx.com/zh-hans/xlayer…",
+     "text_en": "",
+     "url": "https://x.com/0xDaaa/status/2131607968273834189"
+    }
+   ]
+  },
+  {
+   "slug": "oftfun",
+   "name": "OFTFUN",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=OFTFUN",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-12T12:43:02+08:00",
+   "last_seen_iso": "2026-12-12T12:43:02+08:00",
+   "summary": "OFTFUN 新项目候补名单已开放加入，博主 Mojito 称已加入并给出 oft.fun 邀请入口，项目主张每个 Meme 都值得第二次生命；原帖未给官方号、ticker 与 CA，参与前须经官方渠道核对域名、谨防仿冒候补页。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Mojito",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978001965",
+     "who_name": "Mojito",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T12:43:02+08:00",
+     "text_zh": "我已加入 OFTFUN 候补名单。每个 Meme 都值得第二次生命。用我的邀请加入：https://oft.fun/?invite=V28UD8WD",
+     "text_en": "",
+     "url": "https://x.com/Mojito_cx/status/2131610747939753984"
     }
    ]
   }
@@ -39523,9 +39578,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Signum Art、X Layer",
+   "今日新上站项目：Signum Art、X Layer、OFTFUN",
    "当前热度最高：Saturn Credit（指数 16，11 次提及）",
-   "雷达累计追踪 623 个项目、2162 次有效提及（快照 2026-12-12 12:16）"
+   "雷达累计追踪 624 个项目、2165 次有效提及（快照 2026-12-12 12:43）"
   ]
  }
 }
