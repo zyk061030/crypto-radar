@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-12T17:01:29+08:00",
+ "generated_at_iso": "2026-12-12T19:12:00+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -883,7 +883,7 @@
    "official_handle": "",
    "ticker": "$BCAT",
    "ca": "0xb50873efd8f9d1869d9b9488ee1b9c4b1fa18b01",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-09T17:45:16+08:00",
@@ -7744,12 +7744,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x5b58a2a706ee5041316dd3c95737c325bd337777",
-   "score": 3,
-   "mentions": 2,
+   "score": 6,
+   "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-12-03T21:54:00+08:00",
-   "last_seen_iso": "2026-12-12T15:21:01+08:00",
-   "summary": "吉祥羊 是新项目：羊年春晚吉祥物 IP Meme 币，吉祥马原班人马操盘，联合百大地推社区，想做 2027 年最能打的社区共识 Meme 币；税费总共 3%，持币满 30 万就能分到 3% 的税，链上全透明，所有钱都进分红，团队一分不留。vivimoneya（@vivimoneya）12/03 21:54 发帖挖出（第 1 次提及，雷达首次收录）。原帖未给项目官方 X 号与官网，卡片链接走 X 搜索、不编造。无 ticker，CA 见下方。累计 1 次提及、1 人提及。高风险：吉祥羊第 2 次提及，帖中合约与首提 CA 不同（首提 0x5b58…7777、本帖 0x7324…7777），总税费改称 2.5%（0.5% 捐 giggle、1% 销毁、1% 社区建设），另称每小时燃烧底池 1%、仅限 AIAGENT 钱包铸造，参与前须核对官方渠道确认新 CA。",
+   "last_seen_iso": "2026-12-12T18:56:29+08:00",
+   "summary": "吉祥羊 是新项目：羊年春晚吉祥物 IP Meme 币，吉祥马原班人马操盘，联合百大地推社区，想做 2027 年最能打的社区共识 Meme 币；税费总共 3%，持币满 30 万就能分到 3% 的税，链上全透明，所有钱都进分红，团队一分不留。vivimoneya（@vivimoneya）12/03 21:54 发帖挖出（第 1 次提及，雷达首次收录）。原帖未给项目官方 X 号与官网，卡片链接走 X 搜索、不编造。无 ticker，CA 见下方。累计 1 次提及、1 人提及。高风险：吉祥羊第 3 次提及，agent 入口 aiwalletlumao.fun/#jixiangyang 已可打，单号返 2.7U、磨损约 0.5U、利润约 2-2.1U/号，博主称现在不怎么容易打到；参与前须核对官方渠道确认 CA（第 2 次帖中 CA 与首提不同）。",
    "handles": [
     {
      "name": "vivimoneya",
@@ -7782,6 +7782,15 @@
      "text_zh": "#羊年 #吉祥羊 #慈善 \n过年回家前刷到吉祥羊，羊年春晚吉祥物（原班人马打造），突然觉得挺对味。以前过年就买点红包红绳图个吉利，现在多了个吉祥羊，既应景又能参与链上的事。税费直接捐giggle，燃烧也在一直跑，感觉这波比单纯炒概念实在多了。\n\n🔥仅限AIAGENT钱包铸造  \n🔥过吉祥年买吉祥羊  \n🔥吉祥羊打造羊年第一慈善币  \n🔥税费自动捐赠giggle  \n🔥每小时自动燃烧底池代币1%，每天24%拉盘  \n吉祥羊，目标成为2027年最强社区共识Meme币。  \n总税费2.5%，100%透明链上执行，所有税费用于分红、无团队私留。  \n机制：0.5%自动捐赠giggle，1%自动销毁黑洞，1%社区建设  \n合约：0x7324f8754bbe7f8d30dbb71faa78be60ed717777",
      "text_en": "",
      "url": "https://x.com/vivimoneya/status/2131650503398601132"
+    },
+    {
+     "id": "tg-978002034",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T18:56:29+08:00",
+     "text_zh": "agent能打的来了\n\n单号目前反2.7U 实测磨损0.5u左右\n\n利润在2-2.1u单号\n\n号多的启动去侬！\n\n但是现在好像不怎么容易打到\n\n入口：https://aiwalletlumao.fun/#jixiangyang",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2131704733941534763"
     }
    ]
   },
@@ -11057,7 +11066,7 @@
    "official_handle": "",
    "ticker": "$O",
    "ca": null,
-   "score": 6,
+   "score": 0,
    "mentions": 4,
    "authors": 4,
    "first_seen_iso": "2026-11-29T00:53:53+08:00",
@@ -16082,7 +16091,7 @@
    "official_handle": "@RGB_Stone",
    "ticker": null,
    "ca": null,
-   "score": 10,
+   "score": 7,
    "mentions": 39,
    "authors": 4,
    "first_seen_iso": "2026-11-23T06:04:57+08:00",
@@ -26401,7 +26410,7 @@
    "official_handle": "@kitthecalico",
    "ticker": "$KIT",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 17,
    "authors": 3,
    "first_seen_iso": "2026-11-13T19:27:47+08:00",
@@ -29941,7 +29950,7 @@
    "official_handle": "@Infinit_Labs",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 6,
    "authors": 4,
    "first_seen_iso": "2026-11-11T13:26:33+08:00",
@@ -39675,12 +39684,12 @@
    "official_handle": "@bignblocky",
    "ticker": null,
    "ca": null,
-   "score": 4,
-   "mentions": 2,
+   "score": 13,
+   "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-12T15:57:06+08:00",
-   "last_seen_iso": "2026-12-12T15:57:23+08:00",
-   "summary": "Big N Blocky 第 2 次提及：frank 称 BNB Chain 上有大动作，给出官方号 @bignblocky 与白名单参与链接 bignblocky.xyz/c/iT0MqpYDEK；首提称白名单已开放、2,621 个角色 NFT、各轮铸造时间未公布，原帖未给 ticker 或 CA，参与前经官方号核对链接。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-12T18:24:55+08:00",
+   "summary": "Big N Blocky 第 5 次提及：K ∆F I 转推称白名单已开放，官网 bignblocky.xyz、BNB 链；此前信息为 2,621 个角色 NFT、GTD 轮免费、白名单轮 0.0034 BNB、FCFS 与公开轮 0.0045 BNB、OpenSea 铸造、各轮时间未公布，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对链接。累计 5 次提及、1 人提及。",
    "handles": [
     {
      "name": "frank",
@@ -39710,6 +39719,33 @@
      "text_zh": "Big N Blocky 第 2 次提及：frank 称 BNB Chain 上有大动作，给出官方号 @bignblocky 与白名单参与链接 bignblocky.xyz/c/iT0MqpYDEK；首提称白名单已开放、2,621 个角色 NFT、各轮铸造时间未公布，原帖未给 ticker 或 CA，参与前经官方号核对链接。",
      "text_en": "Something huge is going up on BNB Chain. @bignblocky https://bignblocky.xyz/c/iT0MqpYDEK",
      "url": "https://x.com/Gunzvzz/status/2131659663561404561"
+    },
+    {
+     "id": "tg-978002012",
+     "who_name": "LiuXing",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T17:07:15+08:00",
+     "text_zh": "Big N Blocky 第 3 次提及：LiuXing 称 BNB 链免费 NFT 白名单先拿白再说，步骤为关注官方号 @bignblocky、留 BNB 钱包地址、点赞并转发，参与链接 bignblocky.xyz/c/50kpHb77wV；首提称 2,621 个角色、GTD 轮免费、白名单轮 0.0034 BNB、各轮时间未公布，原帖未给 ticker 或 CA，参与前经官方号核对链接。",
+     "text_en": "BNB 链 免费 NFT 白名单,先拿白再说\n\n1.关注官方 X  \n2.留 BNB 钱包地址  \n3.点赞并转发\n4.分享x\nSomething huge is going up on BNB Chain. @bignblocky \n https://bignblocky.xyz/c/50kpHb77wV",
+     "url": "https://x.com/ETH116688/status/2131677242426306640"
+    },
+    {
+     "id": "tg-978002015",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T17:14:32+08:00",
+     "text_zh": "申请下这个 @bignblocky\n\nbsc上的NFT\n\n填个 X 用户名和 BNB 钱包\n关注 点赞转发一下就行\n\nGTD 免费 白名单大概 1.5U 后面两轮大概 2U\n铸造时间还没出\n\n白单先拿 打不打到时候再看\n\n链接：https://bignblocky.xyz/#apply\n\ndyor⚠️",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2131679075907617249"
+    },
+    {
+     "id": "tg-978002027",
+     "who_name": "K ∆F I",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T18:24:55+08:00",
+     "text_zh": "Big N Blocky 第 5 次提及：K ∆F I 转推称白名单已开放，官网 bignblocky.xyz、BNB 链；此前信息为 2,621 个角色 NFT、GTD 轮免费、白名单轮 0.0034 BNB、FCFS 与公开轮 0.0045 BNB、OpenSea 铸造、各轮时间未公布，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对链接。",
+     "text_en": "one builder. one block.\nthen it opened its eyes. \n\nBNB  🔨\n\nThe whitelist is open. https://bignblocky.xyz",
+     "url": "https://x.com/kafisayz/status/2131696779792204165"
     }
    ]
   },
@@ -39755,7 +39791,7 @@
   {
    "slug": "spacecomputer",
    "name": "SpaceComputer",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/SpaceComputerIO",
    "official_handle": "@SpaceComputerIO",
@@ -39792,7 +39828,7 @@
   {
    "slug": "garuda-markets",
    "name": "Garuda Markets",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/garuda_markets",
    "official_handle": "@garuda_markets",
@@ -39830,7 +39866,7 @@
   {
    "slug": "yutori",
    "name": "Yutori",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/yutori_trade",
    "official_handle": "@yutori_trade",
@@ -39868,7 +39904,7 @@
   {
    "slug": "portals",
    "name": "Portals",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/Portals_xyz",
    "official_handle": "@Portals_xyz",
@@ -39905,7 +39941,7 @@
   {
    "slug": "good-terms",
    "name": "Good Terms",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/goodtermsxyz",
    "official_handle": "@goodtermsxyz",
@@ -39942,7 +39978,7 @@
   {
    "slug": "frosh",
    "name": "Frosh",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/froshonmosh",
    "official_handle": "@froshonmosh",
@@ -39976,6 +40012,44 @@
      "url": "https://x.com/Eli5defi/status/2131675448581243069"
     }
    ]
+  },
+  {
+   "slug": "brier",
+   "name": "Brier",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Brier",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-12T19:10:57+08:00",
+   "last_seen_iso": "2026-12-12T19:10:57+08:00",
+   "summary": "Brier 新项目首提：Solana 上的 AI 交易竞技应用，用户用一句话写市场观点并定期限，AI 模型建纸面组合公开交易（或 2-4 个模型同场竞技），他人可押注 AI 判断、押竞技胜者或一键跟单，到期由 Solana 自动结算并更新模型链上 Brier 分；已在 Solana devnet 上线，入口 brierv1.vercel.app，代码在 GitHub drained69/brier，为 Superteam 与 CoinGecko Long Tail 黑客松参赛作品；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "jonze.",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "testnet",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002041",
+     "who_name": "jonze.",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-12T19:10:57+08:00",
+     "text_zh": "Brier 新项目首提：Solana 上的 AI 交易竞技应用，用户用一句话写市场观点并定期限，AI 模型建纸面组合公开交易（或 2-4 个模型同场竞技），他人可押注 AI 判断、押竞技胜者或一键跟单，到期由 Solana 自动结算并更新模型链上 Brier 分；已在 Solana devnet 上线，入口 brierv1.vercel.app，代码在 GitHub drained69/brier，为 Superteam 与 CoinGecko Long Tail 黑客松参赛作品；原帖未给官方号、ticker 或 CA。",
+     "text_en": "Submitting Brier to the Long Tail hackathon by Superteam × CoinGecko\n\nBrier is a trading app on Solana where AI models trade in public and compete to be right.\n\nHere's how it works:\n➛ You write a market idea in one sentence, like \"SOL will outperform BTC this week,\" and pick a…",
+     "url": "https://x.com/jonze100/status/2131708337238798677"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -39994,16 +40068,16 @@
     "focus_question": "MASK/OFF 新项目首提：比特币 RGB 上首个街头文化 PFP 系列 Night City 即将开放，五大街区面具主题、隐藏身份仅持有者可揭晓；现送出 5 个免费 mint 白名单名额，评论区留 Taproot 钱包并点赞转发参与；官网 maskoff.cc，铸造日期与总供应未公布。"
    },
    {
-    "slug": "saturn-credit",
-    "name": "Saturn Credit",
-    "archetype": "airdrop · TGE",
-    "focus_question": "Saturn Credit 第 11 次提及：STRN 已于 2026-12-09 19:00 上线币安 Alpha（≥240 Alpha 积分可申领 200 STRN），空投领取已开放，入口 claim.saturn.credit，谨防仿冒；按第一、二季积分分配，Pendle 第一季 YT 优先级最高，首日按上线后 3/9/18 小时发放、余自第 3 个月起按 40%/20%/20%/20% 释放（带锁仓）；第 10/11 次博主称领取页卡、繁忙进不去，需预留时间多刷新。"
+    "slug": "big-n-blocky",
+    "name": "Big N Blocky",
+    "archetype": "whitelist · mint",
+    "focus_question": "Big N Blocky 第 5 次提及：K ∆F I 转推称白名单已开放，官网 bignblocky.xyz、BNB 链；此前信息为 2,621 个角色 NFT、GTD 轮免费、白名单轮 0.0034 BNB、FCFS 与公开轮 0.0045 BNB、OpenSea 铸造、各轮时间未公布，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对链接。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod、Big N Blocky、NORI、SpaceComputer、Garuda Markets、Yutori、Portals、Good Terms、Frosh",
+   "今日新上站项目：Signum Art、X Layer、OFTFUN、TopNod、Big N Blocky、NORI、SpaceComputer、Garuda Markets、Yutori、Portals、Good Terms、Frosh、Brier",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 633 个项目、2182 次有效提及（快照 2026-12-12 17:01）"
+   "雷达累计追踪 634 个项目、2187 次有效提及（快照 2026-12-12 19:12）"
   ]
  }
 }
