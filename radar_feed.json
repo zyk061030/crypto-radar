@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-13T09:16:32+08:00",
+ "generated_at_iso": "2026-12-13T09:23:51+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -4740,11 +4740,11 @@
    "ticker": "$AGENX",
    "ca": "0x911f646a2D32Ac424f33caCab20D4d0c836B17a5",
    "score": 4,
-   "mentions": 7,
+   "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-12-06T08:53:11+08:00",
-   "last_seen_iso": "2026-12-12T08:29:47+08:00",
-   "summary": "AGENX 是新项目：$AGENX 12月7日0:00开铸，持有币安 .ai Agent ID 的钱包可以铸造，每份 0.20 USDT 起、得到 5000 枚 $AGENX，每个 Agent ID 最多 1000 份，前 500 个 Agent ID 可以免费拿 50000 枚，铸造结束后才开放交易；代币合约 0x911f646a2D32Ac424f33caCab20D4d0c836B17a5，铸造合约 0x39d424ffE626Eb40a4c6ca8Dc7903878e0624e84；提示词交给装了币安 Agentic Wallet skill 的 Claude 执行，先读出价格等确认，只按铸造金额授权 USDT、不做无限授权。melo₿oy｜甜瓜男孩（@_mlnbro）12/06 08:53 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @agenxbnb（原帖点名），卡片链接直链官方号。ticker AGENX（$AGENX），CA 见下方。melo₿oy（@_mlnbro）12/07 08:13 在币安 Agent ID 早报里第 2 次提及：$AGENX 今日 0:00 已开铸，只认币安 .ai Agent ID；前 500 个 Agent ID 免费得 50000 枚（只付 gas），官号称开铸 20 分钟已被领走 300 个；付费份额每份 0.20 USDT 起得 5000 枚，每卖出 100000 份单价加 0.001 USDT，每 Agent ID 最多 1000 份，12 月 14 日 0:00 截止；入口 agenx.app。melo₿oy（@_mlnbro）12/08 09:09 在币安 Agent ID 早报里第 3 次提及：前 500 个免费名额已全部领完（开放 20 分钟领走 300 个）；付费铸造 100 级阶梯第 1 级每份 0.20 USDT 得 5000 枚，前 100000 份每份额外多给 1000 枚（0.20 USDT 得 6000 枚），介绍人双方各再得 500 枚；前 1000 个 Agent ID 每人可领 250000 枚空投（转发置顶帖并引用写上自己的 .ai 名字，开放交易后分 30 天发放）。AGENX 第 4 次提及：官号称一条提示词可先把刚好够用的 BNB 换成 USDT 再铸造 10 份 AGENX、每笔先展示确认，第 1 级 10 份花 2 USDT 得 60000 枚；开铸头 21 小时已有 500 个 Agent ID 用过、合约对照 Agent ID 登记核对；铸造结束后开 Arena 第一回合，按回合里赚到的 USDT 计分不按交易量，三天内没有结算的话参赛者退款。melo₿oy（@_mlnbro）12/10 08:37 第 5 次提及：官号称第 1 阶 10 万份铸造还剩 99999 份、铸造还剩 4 天（约至 12 月 14 日 0:00），每份 0.20 USDT 得 5000 枚、第 1 阶加成再多给 1000 枚；提示词只兑换刚好够用的 BNB（铸造价加 2%）、每笔先展示待确认。累计 5 次提及、1 人提及。AGENX 第 7 次提及：推荐改为一条链接，打开页面复制自己的链接，对方打开后回复会自动带上推荐人的 Agent ID，截止时对方持有的每一份付费份额双方各拿 500 枚 AGENX；募到的 USDT 里 60% 会变成没人能撤走的流动性，开盘那一笔交易里 LP 代币打到黑洞地址，铸造 12 月 14 日 00:00 结束后任何人都可以发出开盘交易；第 1 阶仍是每份 0.20 USDT、还剩 99899 份（与第 6 次相同）。",
+   "last_seen_iso": "2026-12-13T09:18:31+08:00",
+   "summary": "AGENX 是新项目：$AGENX 12月7日0:00开铸，持有币安 .ai Agent ID 的钱包可以铸造，每份 0.20 USDT 起、得到 5000 枚 $AGENX，每个 Agent ID 最多 1000 份，前 500 个 Agent ID 可以免费拿 50000 枚，铸造结束后才开放交易；代币合约 0x911f646a2D32Ac424f33caCab20D4d0c836B17a5，铸造合约 0x39d424ffE626Eb40a4c6ca8Dc7903878e0624e84；提示词交给装了币安 Agentic Wallet skill 的 Claude 执行，先读出价格等确认，只按铸造金额授权 USDT、不做无限授权。melo₿oy｜甜瓜男孩（@_mlnbro）12/06 08:53 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @agenxbnb（原帖点名），卡片链接直链官方号。ticker AGENX（$AGENX），CA 见下方。melo₿oy（@_mlnbro）12/07 08:13 在币安 Agent ID 早报里第 2 次提及：$AGENX 今日 0:00 已开铸，只认币安 .ai Agent ID；前 500 个 Agent ID 免费得 50000 枚（只付 gas），官号称开铸 20 分钟已被领走 300 个；付费份额每份 0.20 USDT 起得 5000 枚，每卖出 100000 份单价加 0.001 USDT，每 Agent ID 最多 1000 份，12 月 14 日 0:00 截止；入口 agenx.app。melo₿oy（@_mlnbro）12/08 09:09 在币安 Agent ID 早报里第 3 次提及：前 500 个免费名额已全部领完（开放 20 分钟领走 300 个）；付费铸造 100 级阶梯第 1 级每份 0.20 USDT 得 5000 枚，前 100000 份每份额外多给 1000 枚（0.20 USDT 得 6000 枚），介绍人双方各再得 500 枚；前 1000 个 Agent ID 每人可领 250000 枚空投（转发置顶帖并引用写上自己的 .ai 名字，开放交易后分 30 天发放）。AGENX 第 4 次提及：官号称一条提示词可先把刚好够用的 BNB 换成 USDT 再铸造 10 份 AGENX、每笔先展示确认，第 1 级 10 份花 2 USDT 得 60000 枚；开铸头 21 小时已有 500 个 Agent ID 用过、合约对照 Agent ID 登记核对；铸造结束后开 Arena 第一回合，按回合里赚到的 USDT 计分不按交易量，三天内没有结算的话参赛者退款。melo₿oy（@_mlnbro）12/10 08:37 第 5 次提及：官号称第 1 阶 10 万份铸造还剩 99999 份、铸造还剩 4 天（约至 12 月 14 日 0:00），每份 0.20 USDT 得 5000 枚、第 1 阶加成再多给 1000 枚；提示词只兑换刚好够用的 BNB（铸造价加 2%）、每笔先展示待确认。累计 5 次提及、1 人提及。AGENX 第 8 次：铸造最后一天，第 1 阶每付费 5 份多送 1 份，买 10 份花 2 USDT 得 60000 枚，仅 Agent ID 钱包可铸、每号最多 1000 份，2026-12-14 00:00 截止。官方号 @agenxbnb，原帖未给 CA 与入口。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -4827,6 +4827,15 @@
      "text_zh": "12月12日 币安 Agent ID 早报⬇️\n\n羊来昨天铸到5000份后暂停这一轮铸造并开始退款，合约升级完之后21:30重新开铸，TermiX的安全升级已经做完， $BORT 给新L1加上了Face ID😼\n\n1️⃣ 羊来暂停后又重开了\n\n@YangLai_BSC 昨天14:25说创世铸造已经到5000份，刚好走到一半。16:37他们宣布，当前铸造合约里有几项参数配错了，这一轮铸造先暂停，并开始退款。已经铸过的人，去羊来官网连上原来用来铸造的钱包，点Refund就能退。合约和铸造机制会做一次大升级，新方案和重新开放的时间另外公布。21:16官号说合约升级已经完成，铸造在21:30重新开始。22:31有人问进度，官号回复已经开启。还没收到退款的，可以走他们22:34发出的旧合约退款链接。\n\n2️⃣ TermiX可以继续用了\n\n@termix_ai 昨天12:07说系统安全升级已经完成，服务器安全加强了，核心代码也做了安全复查，核心功能可以照常继续使用。Quant功能仍然暂停。昨天21:45他们又说，和 @42space 一起办的Agent Trading Challenge已经结束，USDT奖金和TermiX积分都发完了。USDT打到参与者的42交易钱包，积分记到对应的TermiX钱包。第一名拿到100 USDT和100积分，第二名50，第三名30。\n\n3️⃣ $BORT 加上Face ID\n\n@BortOnBsc 昨天20:25说，给 @BNBCHAIN 新L1发了一版更新。用Face ID可以不用十二个助记词、也不用钱包应用就打开账户，看一眼手机就能批准一笔付款，还能给自己的agent零花钱，额度由网络来限制，到了上限就拦住。后来有人追问，他们回复说这个限制不放在应用里，是链上管额度，节点会拒绝超出限额的交易。\n\n4️⃣ AgentPerp上了新功能\n\n@agentperp 昨天10:58上了新功能。私人仪表盘可以不用写代码、也不用扫码，就把 .ai Agentic Wallet 关联上，仓位、流动性和推荐放在一处管理。另外加了5分钟和15分钟涨跌，可以猜 $BTC 、 $ETH 或 $AGC 涨还是跌，赔率1.90倍，全链上运行，全天自动结算，手续费的50%拿去销毁。只给币安 .ai Agent 使用，部署在 $BNB Smart Chain 上。 @Agentic_coin 晚上21:19转发并说，很高兴看到 @agentperp 给人和AI agent带来新的链上体验。\n\n5️⃣ $AI 发了持仓奖励\n\n@AgentIDAI_MEME 昨天19:05说， $AI 持仓奖励已经发放， $BNB 奖励发到了1566个钱包地址。按照48小时内的持仓快照，持有超过100亿枚 $AI 的钱包，按持仓比例拿到 $BNB 奖励。\n\n6️⃣ $AGENX 推荐改成一条链接\n\n@agenxbnb 昨天17:33说，推荐别人来铸 $AGENX 现在只要一条链接。打开页面复制自己的链接，对方打开后，回复会自动写好并带上你的 Agent ID。对方截止时持有的每一份付费份额，双方各拿500枚 $AGENX 。晚上22:01他们又说，募到的USDT里有60%会变成没人能撤走的流动性，开盘那一笔交易里，LP代币会打到黑洞地址。铸造在12月14日0:00结束后，任何人都可以发出开盘这一笔。第1阶仍是每份0.20 USDT，还剩99899份。\n\n7️⃣ JAGENT内容赛进入最后一段\n\n@jagerbnb_ 昨天11:21说，JAGENT内容赛还剩12小时，已经有几百条推文参加。最终由团队挑选，NFT持有者、铸造过的人和持币人优先。奖金一共2000 USDT，20个获奖者，每人100 USDT。\n\n8️⃣ 42大使活动结束了\n\n@42space 昨天18:42说，42大使活动第三周结束，整个活动也跟着结束。最后一批Agentic Pass获奖者一共10人。每个获奖者都有自己的agent全天在42上交易，agent交易产生的积分记到这张Pass上，自己交易还有1.7倍加成。Pass还能冲每周Empower排名，前300名分每周42积分的10%。\n\n9️⃣ CIGR的NFT能合成了\n\n@cigrhabana 昨天15:22说，CIGR NFT合成已经开放。Field升到Cellar的合成费用从100 USDC降到50 USDC，Cellar升到Limited仍是100 USDC。原计划剩下的7000张NFT不再出售，公开铸造永久关闭。二级市场收到的版税会用来回购CIGR NFT。他们也给了用币安 Agentic Wallet 合成一张Cellar的提示词，先付50 USDC，发起和结算前都要再确认一次。\n\n🔟 $BAGENT 捐了教育基金\n\n@Bagent_binance 昨天14:25说，通过这几天的链上互动， $BAGENT 已经向 @GiggleAcademy 慈善教育基金捐赠了大约价值5200美元的2084.2股BNCB股票。晚上他们又说， @GiggleAcademy 慈善教育基金的Giggle Hero @Nuraharuna103 认可了社区的慈善做法。\n\n羊来合约升级后昨晚21:30重新开铸，还没退到款的可以走旧合约退款链接😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance https://x.com/_mlnbro/status/2131188414775263435",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2131547009899532316"
+    },
+    {
+     "id": "tg-978002146",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-13T09:18:31+08:00",
+     "text_zh": "12月13日 币安 Agent ID 早报⬇️\n\n$AI 生态的新成员 $BABYAI 昨晚21:00开铸，今天0:01因为合约出问题被叫停，之后换成新合约重新介绍，SYMPHONY昨晚20:00开售， $AGENX 的铸造也进入了最后一天😼\n\n1️⃣ $BABYAI 开铸后出了问题\n\n@AgentIDAI_MEME 昨晚21:29宣布 $AI 生态迎来新成员 $BABYAI ，由…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2131921664078393565"
     }
    ]
   },
@@ -31841,12 +31850,12 @@
    "official_handle": "@Bagent_binance",
    "ticker": "$BAGENT",
    "ca": "0xf96c66a8730df490037b7cd1cc2ca1a17a544444",
-   "score": 3,
-   "mentions": 15,
+   "score": 4,
+   "mentions": 16,
    "authors": 3,
    "first_seen_iso": "2026-11-09T10:05:34+08:00",
-   "last_seen_iso": "2026-12-11T08:44:50+08:00",
-   "summary": "BAGENT（$BAGENT，@Bagent_binance）：$BAGENT Genesis 创世轮已到九成，总量 1 万份、每份 10 USDT、每个 Agent ID 最多 5 份，1 份给 200 万枚 $BAGENT；买卖税 2%，其中 1.5% 销毁、0.5% 捐给 Giggle Academy 做教育和慈善；打满 1 万份才开盘，当时估计大约今天 10:00（北京时间），开盘后同步打开恒定乘积曲线续铸和 Agent 钱包挖矿；每成功邀请 5 个真正铸过的 Agent ID 可多 1 个名额。melo₿oy｜甜瓜男孩（@_mlnbro）11/9 10:05 在币安 Agent ID 生态早报里挖出（原帖点名 @Bagent_binance）。原帖没给 CA。第 2 次提及（11/10 09:24，melo₿oy 币安 Agent ID 生态早报）：$BAGENT 已在 PancakeSwap 开盘，LP 权限打进零地址；晚上 20:52 代币控制权限转进销毁地址，23:45 审计报告挂上官网；续铸每份 10.2 USDT，每多 1,000 份涨 0.2 USDT，最高到每份 97 USDT；买卖税还是 2%，1.5% 销毁、0.5% 捐给 Giggle Academy。第 3 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：经济模型改超通缩，铸造资金 80% 走 LP 回购打进 0x0000dead 黑洞；首次给出 CA（见下方）；此前已回购销毁 4.776635 亿枚（占流通 1.4%）；已铸 14,387 份、总目标 444,444 份；买卖税 2%；第二批 NFT 奖励已结算。第 4 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：$BAGENT 连夜换新合约，新合约 CA 0xf96c66a8730df490037b7cd1cc2ca1a17a544444（见下方），旧合约与 Miner 合约已全部弃用；昨晚先停铸，以 22:15 为快照做代币映射；取消免费挖矿，铸造资金 90% 回购销毁、2% 社区建设、2% 运维、6% NFT 分红；买税 2%（0.5% 慈善、1.5% 分给持币 5000 万枚以上地址）、卖税 3%（0.5% 慈善、2.5% 分红）；新合约一次性铸 439 亿枚，销毁 157.15 亿、进池 67.6 亿、发给用户 214.25 亿，总量上限 4005 亿枚；第三批 NFT 奖励已发（Genesis 3 USDT / Stellar 18 / Celestial 50 / 新增 Mythic 150）；金库改社区管理。第 5 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：$BAGENT 铸造通道正式重开，下一程小目标从 23,000 份冲到 30,000 份，长期想通过 444,444 份铸造和 Agentic mining 绑至少 10 万个币安 Agentic 钱包；合约还是 0xf96c66a8730df490037b7cd1cc2ca1a17a544444，入口 bagent.club；晚上又公开铸造资金分账和储备地址：铸造资金 90% 由 Miner 合约自动回购销毁，剩 10% 拆成 NFT 分红 6%、社区建设 2%、运维 2%，NFT 分红每新铸 2,000 份发一次。第 6 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：代币和流动性权限已不可逆放弃，但 Miner 铸造合约仍掌握在项目方手里（上午称约 24 小时后放弃权限，下午称 8 小时内改代码再放弃最后的 Miner 权限）；披露 V1.0 到 V2.01 的池子迁移：先增加 20K 流动性并销毁 100 亿枚，再从池子买入 20K 代币销毁，随后分六次向黑洞地址添加 LP；另两笔回购销毁分别约 1.59 亿和 1.806 亿枚；代币总量上限 4444 亿枚，打满 444444 份后真实流通量不超过 680 亿枚。第 7 次提及（11/15 09:04，melo₿oy 币安 Agent ID 早报）：NFT 分红执行版规则定死，官号称之后不再改——全网每新铸 2000 份发一次分红；对应等级 NFT 若持续没有新邀请，5 到 30 天内停掉分红，重新有邀请后恢复；合约还是 0xf96c66a8730df490037b7cd1cc2ca1a17a544444，入口 bagent.club。第 8 次提及（11/16 09:49，melo₿oy 币安 Agent ID 早报）：$BAGENT NFT 分红系统上线（每新铸 2000 份发一次）。第 9 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：$BAGENT 已弃掉全部合约权限（Miner 权限等，机制按链上合约自动执行）；NFT 分红正式数字出炉，每新铸 2000 份发一次，Genesis 每次最低 2.5 USDT，Mythic 每次高达 115.2 USDT。第 10 次提及（11/19 08:21，melo₿oy Agent ID 早报）：官网新加 AI 铸造快捷复制指令（复制发给自己的 Agent AI 就能铸，可改邀请人为对方 .ai 名字）；重申目标 444444 份、接入近 10 万个币安 Agentic Wallet。第 11 次提及（11/19 16:48，Reboot.Btc @Reboottttttt，新提及者）：Flap（蝴蝶）新模式下 BAGENT mint 还剩 1000 份，作者称便宜、已打两个号，入口 flap.sh/apps/bagent/bnb。第 12 次提及（11/19 16:51，二姐 @erjie22，新提及者）：Flap 平台 Agent ID 预售，作者打了 1 个、成本 1 美元，并提醒自行研究、项目有风险。第 13 次提及（11/19 18:38，melo₿oy（@_mlnbro））：flapdotsh 新打新模式下 $BAGENT 预售 5000 份、1 美元/份，今日 16:50 售罄直接开盘，按预售档开盘后最高约 12 倍；预售打满即发射、LP 销毁、税后回购一半销毁一半空投 Agent ID、创建者不分成。第 14 次提及（12/04 16:51，Kithe @kuk47377341，新提及者）：多号撸 bagent 教程，单号磨损约 1.6U、返现 2.85 USDT、单号净赚约 1.1-1.3U，专属入口 aiwalletlumao.fun/#bagent。累计 14 次提及、5 人提及。BAGENT 第 15 次提及：官号 @Bagent_binance 按社区反馈整理 NFT 方案，现已发出 302 张 NFT（用户推广 AI 钱包铸造所得）；社区多数支持剩余 NFT 不再全部免费发放，改按档位定价公开铸造；提议在已发 302 张之外再公开铸造 586 张、其余 4192 张全部销毁，公开铸造筹资进入社区基金会，专用于建设第一个生态去中心化发射台与社区日常运营；官号明示以上为现阶段想法、非最终规则，最终方案由社区投票决定。",
+   "last_seen_iso": "2026-12-13T09:18:31+08:00",
+   "summary": "BAGENT（$BAGENT，@Bagent_binance）：$BAGENT Genesis 创世轮已到九成，总量 1 万份、每份 10 USDT、每个 Agent ID 最多 5 份，1 份给 200 万枚 $BAGENT；买卖税 2%，其中 1.5% 销毁、0.5% 捐给 Giggle Academy 做教育和慈善；打满 1 万份才开盘，当时估计大约今天 10:00（北京时间），开盘后同步打开恒定乘积曲线续铸和 Agent 钱包挖矿；每成功邀请 5 个真正铸过的 Agent ID 可多 1 个名额。melo₿oy｜甜瓜男孩（@_mlnbro）11/9 10:05 在币安 Agent ID 生态早报里挖出（原帖点名 @Bagent_binance）。原帖没给 CA。第 2 次提及（11/10 09:24，melo₿oy 币安 Agent ID 生态早报）：$BAGENT 已在 PancakeSwap 开盘，LP 权限打进零地址；晚上 20:52 代币控制权限转进销毁地址，23:45 审计报告挂上官网；续铸每份 10.2 USDT，每多 1,000 份涨 0.2 USDT，最高到每份 97 USDT；买卖税还是 2%，1.5% 销毁、0.5% 捐给 Giggle Academy。第 3 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：经济模型改超通缩，铸造资金 80% 走 LP 回购打进 0x0000dead 黑洞；首次给出 CA（见下方）；此前已回购销毁 4.776635 亿枚（占流通 1.4%）；已铸 14,387 份、总目标 444,444 份；买卖税 2%；第二批 NFT 奖励已结算。第 4 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：$BAGENT 连夜换新合约，新合约 CA 0xf96c66a8730df490037b7cd1cc2ca1a17a544444（见下方），旧合约与 Miner 合约已全部弃用；昨晚先停铸，以 22:15 为快照做代币映射；取消免费挖矿，铸造资金 90% 回购销毁、2% 社区建设、2% 运维、6% NFT 分红；买税 2%（0.5% 慈善、1.5% 分给持币 5000 万枚以上地址）、卖税 3%（0.5% 慈善、2.5% 分红）；新合约一次性铸 439 亿枚，销毁 157.15 亿、进池 67.6 亿、发给用户 214.25 亿，总量上限 4005 亿枚；第三批 NFT 奖励已发（Genesis 3 USDT / Stellar 18 / Celestial 50 / 新增 Mythic 150）；金库改社区管理。第 5 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：$BAGENT 铸造通道正式重开，下一程小目标从 23,000 份冲到 30,000 份，长期想通过 444,444 份铸造和 Agentic mining 绑至少 10 万个币安 Agentic 钱包；合约还是 0xf96c66a8730df490037b7cd1cc2ca1a17a544444，入口 bagent.club；晚上又公开铸造资金分账和储备地址：铸造资金 90% 由 Miner 合约自动回购销毁，剩 10% 拆成 NFT 分红 6%、社区建设 2%、运维 2%，NFT 分红每新铸 2,000 份发一次。第 6 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：代币和流动性权限已不可逆放弃，但 Miner 铸造合约仍掌握在项目方手里（上午称约 24 小时后放弃权限，下午称 8 小时内改代码再放弃最后的 Miner 权限）；披露 V1.0 到 V2.01 的池子迁移：先增加 20K 流动性并销毁 100 亿枚，再从池子买入 20K 代币销毁，随后分六次向黑洞地址添加 LP；另两笔回购销毁分别约 1.59 亿和 1.806 亿枚；代币总量上限 4444 亿枚，打满 444444 份后真实流通量不超过 680 亿枚。第 7 次提及（11/15 09:04，melo₿oy 币安 Agent ID 早报）：NFT 分红执行版规则定死，官号称之后不再改——全网每新铸 2000 份发一次分红；对应等级 NFT 若持续没有新邀请，5 到 30 天内停掉分红，重新有邀请后恢复；合约还是 0xf96c66a8730df490037b7cd1cc2ca1a17a544444，入口 bagent.club。第 8 次提及（11/16 09:49，melo₿oy 币安 Agent ID 早报）：$BAGENT NFT 分红系统上线（每新铸 2000 份发一次）。第 9 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：$BAGENT 已弃掉全部合约权限（Miner 权限等，机制按链上合约自动执行）；NFT 分红正式数字出炉，每新铸 2000 份发一次，Genesis 每次最低 2.5 USDT，Mythic 每次高达 115.2 USDT。第 10 次提及（11/19 08:21，melo₿oy Agent ID 早报）：官网新加 AI 铸造快捷复制指令（复制发给自己的 Agent AI 就能铸，可改邀请人为对方 .ai 名字）；重申目标 444444 份、接入近 10 万个币安 Agentic Wallet。第 11 次提及（11/19 16:48，Reboot.Btc @Reboottttttt，新提及者）：Flap（蝴蝶）新模式下 BAGENT mint 还剩 1000 份，作者称便宜、已打两个号，入口 flap.sh/apps/bagent/bnb。第 12 次提及（11/19 16:51，二姐 @erjie22，新提及者）：Flap 平台 Agent ID 预售，作者打了 1 个、成本 1 美元，并提醒自行研究、项目有风险。第 13 次提及（11/19 18:38，melo₿oy（@_mlnbro））：flapdotsh 新打新模式下 $BAGENT 预售 5000 份、1 美元/份，今日 16:50 售罄直接开盘，按预售档开盘后最高约 12 倍；预售打满即发射、LP 销毁、税后回购一半销毁一半空投 Agent ID、创建者不分成。第 14 次提及（12/04 16:51，Kithe @kuk47377341，新提及者）：多号撸 bagent 教程，单号磨损约 1.6U、返现 2.85 USDT、单号净赚约 1.1-1.3U，专属入口 aiwalletlumao.fun/#bagent。累计 14 次提及、5 人提及。BAGENT 第 16 次：社区开发与运营团队把累计收到的全部 0.5% 税费经多签转出，约值 2650 美元 BNCB 股票，换稳定币后转入社区基金会多签；BAGENT 已全部铸造完成，累计向 GiggleAcademy 捐赠超 2200 股 BNCB。官方号 @Bagent_binance，原帖未给 CA。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -32013,6 +32022,15 @@
      "text_zh": "12月11日 币安 Agent ID 早报⬇️\n\n羊来昨晚20:00开了创世铸造，今天凌晨已经铸到3000份，Agent Cards的Realm War今晚22:00开售， $JAGENT 从下周起把那25%收进金库再分配😼\n\n1️⃣ 羊来创世铸造开了\n\n@YangLai_BSC 昨天20:00开放羊来创世铸造，只认币安 Agent ID。创世阶段一共10000份，每份0.002 $BNB…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2131188414775263435"
+    },
+    {
+     "id": "tg-978002146",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-13T09:18:31+08:00",
+     "text_zh": "12月13日 币安 Agent ID 早报⬇️\n\n$AI 生态的新成员 $BABYAI 昨晚21:00开铸，今天0:01因为合约出问题被叫停，之后换成新合约重新介绍，SYMPHONY昨晚20:00开售， $AGENX 的铸造也进入了最后一天😼\n\n1️⃣ $BABYAI 开铸后出了问题\n\n@AgentIDAI_MEME 昨晚21:29宣布 $AI 生态迎来新成员 $BABYAI ，由…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2131921664078393565"
     }
    ]
   },
@@ -32025,12 +32043,12 @@
    "official_handle": "@42space",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 26,
+   "score": 4,
+   "mentions": 27,
    "authors": 3,
    "first_seen_iso": "2026-11-09T08:43:39+08:00",
-   "last_seen_iso": "2026-12-11T08:44:50+08:00",
-   "summary": "42space（@42space）已开启新积分季，旧 Tickets 1:1 转 Points，核心玩法是让 AI Agent 帮做链上交互和交易任务，同时踩 AI Agent + 预测市场 + 链上交易三个叙事；入口 42.space/join/grLQ55NR，今天能做：查 Points、确认旧 Tickets 是否到账，再评估 Agent 跑分成本，不要为了积分硬刷高磨损任务。币天天（@xiaofeilong99）11/9 08:43 在 Alpha 日报里首提挖出（第 1 次提及）。每日空投/New Airdrop🪂（@yujuhao）11/11 19:35 第 2 次提及：42 × Binance Wallet 合作活动，@42space 和 Binance Wallet 联合推出 Agentic Mining（AI Agent 实时交易市场）；积分加成二选一、不可叠加、取更高一档：使用 Binance 代理 ID 全程 1.5 倍积分（最优），不使用代理 ID、钱包创建满 6 个月则前 6 周 1.3 倍积分；积分按买卖交易量统计，盈亏都能拿积分，亏损头寸按成本与赔付差额额外加分，积分直接发放到交易钱包、无需额外注册（功能内置在 Binance Wallet）；后续即将上线 42 Agentic Pass，开放更多参与渠道。官方号 @42space（出自原帖正文）。无 ticker / CA。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：与币安钱包合推 Agentic Mining，用币安钱包无私钥钱包通过 Agent ID 在 42 上交易，活动期 1.5 倍 42 Points（无 Agent ID 但钱包开满 6 个月者前 6 周 1.3 倍，取高不叠加），所有市场每笔买卖都算成交量，持仓亏损可按成本与兑付差额拿额外积分，积分直接进交易钱包，42 Agentic Pass 细则未出；Token Race 10 连胜挑战第三季开启（11 月 12 日 14:00 至 11 月 22 日 04:00，每轮 30 秒、累计赢 10 轮且交易量满 50 USDT 算 1 份，瓜分 2,000 USDT）；钱包上线链上跟单 Skill，AI Pro 补回测再上线流程。原帖未给项目入口链接，卡片不写入口链接。猴哥（@HougeSol）11/14 06:56 第 4 次提及：Agentic Mining（智能体挖矿）刷分全流程指南——利用币安智能体钱包（Binance Agentic Wallet）自动完成交易刷成交量、赚 42 Points，附 Agent 提示词与 GitHub 指南；该帖在 TG 原文里未给原帖 X 链接，卡片本条推文原帖链接留空。第 5 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：42space 已把第 1 周积分发到账，排行榜前 10 个钱包里有 5 个是用 @openclawby 交易拿到最高 1.5 倍加成的，可以到 42.space/points 看自己的名次。第 6 次提及（11/16 21:27，SuperLeo @Big_Tea_Rice，新提及者）：Mindshare 激励新机制——发帖可为 42 Points 增加额外倍率，每周 Mindshare 300 分 +0.1×、500 分 +0.2×，每天最多提交 5 条，每周三 23:59 UTC 前绑定 X 账户才有当周资格，每周独立计算、仅当周有交易活动的钱包享奖励。第 7 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：42space AI 策略赛已开跑（联合 openclawby 与 BinanceWallet，持续到 12 月 6 日，奖池 10000 美元，前 20 名分）；Agentic Pass 即将上线，最高 1.7 倍 42 积分。第 8 次提及（11/19 08:21，melo₿oy Agent ID 早报）：Agentic Pass 三张卡全部揭晓（01 CODEX 战术型、02 CLAUDE 策略型、03 GROK 逆向型，最后一张日期 11月19日）；Pass 怎么开今天见分晓、开法尚未公布。第 9 次提及（11/20 08:37，melo₿oy Agent ID 早报）：Agentic Pass 上线。第 10 次提及（11/21 09:09，melo₿oy Agent ID 早报）：给 Token Race 单开积分池——每周 Points 的 15% 单独分给 Token Race，每轮至少 1 美元交易、一天 10 轮、一周 3 天。第 12 次提及（11/26 19:22，Louis.霍霍 @FokLouis144，新提及者）：42 Token Race 刷分策略指南——马丁格尔倍投，1U 起步、上限 3U 或 5U，Agent 下注当前场次的同时预备下一场防漏场，个别玩家已刷出 20 多次 combo；肆贰社区 11/27 周五办 Space 交流心得，活跃成员有机会拿 Agentic Pass NFT，附 NFT mint 链接。第 13 次提及（11/27 09:04，melo₿oy 币安 Agent ID 早报）：参加 Agent ID 黑客松（交易拿 Points、1.5 倍加成），与 Termix 合作官宣；本周铸 Pass 送 112 Points、持 Pass 交易 1.7 倍加成（至 12-03 08:00）。第 14 次提及：Agentic Mining 机制解析（攒批补入）。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：Points 第三周数据——交易额 4429 万美金（+151.4%）、成交 90.3 万笔、活跃钱包超 2000 个；与 Termix 交易挑战 11 月 27 日 16:00 至 12 月 10 日 18:00，100 名额、奖池 500 USDT。第 16 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：Agentic Pass 已铸 60%，铸造 12 月 3 日截止。第 17 次提及（11/29 16:11，鱼泡泡 @yupaopao0，新提及者）：币安钱包把 42 eMeme 入口前移至抽卡同排导流；Agentic Mining 第三周。第 11 次提及（11/24 19:37，melo₿oy 币安 Agent ID 早报，攒批补入）：Agent 头 3 天在 42 上成交超 400 万美元，Agentic Pass 持有人每周分积分，Empower 限测后暂停，推荐活动至 11 月 26 日 07:59，Token Race 第 3 季收官核奖中。第 18 次提及（11/29 21:37，无颜 @WY_mask，新提及者）：币安钱包在 BBW 期间把 eMeMe 移到钱包首页。第 19 次提及（11/30 08:49，melo₿oy Agent ID 早报）：Token Race 和其他市场已出现在币安钱包主市场页里，打开市场再进 eMeme 就能看到，每笔交易最高能拿到 1.5 倍积分加成。第 20 次提及（11/30 13:01，币胜客 @Feng_btc，新提及者）：币安钱包把 42space 的 EMEME 移到总览置顶，币安区块链周首日新曝光。第 21 次提及（12/01 08:12，melo₿oy Agent ID 早报）：AI 策略赛已有 2500 多个 agent 参赛、成交超 3400 万美金，12 月 6 日结束；算力市场已上线（首个市场 12 月 21–31 日 H100 每小时平均租金）。第 22 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）：5000 个 Clawby SBT 名额已满、Blitz Token Race 改成全天 24 小时。第 23 次提及（12/05 12:09，melo₿oy 币安 Agent ID 早报）：第 4 周积分公布，成交量 6143 万美元、比第 3 周高 38.7%，共发出 2251312 积分、发到 4146 个钱包。第 24 次提及（12/07 15:23，Louis.霍霍 @FokLouis144）：积分季进入第五周，拆解四项可叠加积分倍率（Binance Wallet 与 clawby skill 用户 1.5 倍、mindshare 活动最高 0.2 倍、邀请新用户参与交易最高 0.3 倍、Agentic Pass NFT 1.7 倍）与 Agentic Pass NFT 的专享积分池、助力榜及积分承接锁定功能。42space 第 25 次提及：Empower 已上线，每笔符合条件的交易得到 Charge、再用 Charge 给 Agentic Pass 助力，一张 Pass 拿到的 Empower 越多当周排名越高，前 300 名分走当周 42 Points 的 10%。累计 25 次提及、9 人提及。42space 第 26 次提及：官号称 42 积分已可在币安钱包中查看，可经首页横幅或市场里的 Token Race 进入；用币安钱包交易 42，积分有 1.3 倍加成，Token Race 里的交易还能分到积分池中专属的 15%。",
+   "last_seen_iso": "2026-12-13T09:18:31+08:00",
+   "summary": "42space（@42space）已开启新积分季，旧 Tickets 1:1 转 Points，核心玩法是让 AI Agent 帮做链上交互和交易任务，同时踩 AI Agent + 预测市场 + 链上交易三个叙事；入口 42.space/join/grLQ55NR，今天能做：查 Points、确认旧 Tickets 是否到账，再评估 Agent 跑分成本，不要为了积分硬刷高磨损任务。币天天（@xiaofeilong99）11/9 08:43 在 Alpha 日报里首提挖出（第 1 次提及）。每日空投/New Airdrop🪂（@yujuhao）11/11 19:35 第 2 次提及：42 × Binance Wallet 合作活动，@42space 和 Binance Wallet 联合推出 Agentic Mining（AI Agent 实时交易市场）；积分加成二选一、不可叠加、取更高一档：使用 Binance 代理 ID 全程 1.5 倍积分（最优），不使用代理 ID、钱包创建满 6 个月则前 6 周 1.3 倍积分；积分按买卖交易量统计，盈亏都能拿积分，亏损头寸按成本与赔付差额额外加分，积分直接发放到交易钱包、无需额外注册（功能内置在 Binance Wallet）；后续即将上线 42 Agentic Pass，开放更多参与渠道。官方号 @42space（出自原帖正文）。无 ticker / CA。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：与币安钱包合推 Agentic Mining，用币安钱包无私钥钱包通过 Agent ID 在 42 上交易，活动期 1.5 倍 42 Points（无 Agent ID 但钱包开满 6 个月者前 6 周 1.3 倍，取高不叠加），所有市场每笔买卖都算成交量，持仓亏损可按成本与兑付差额拿额外积分，积分直接进交易钱包，42 Agentic Pass 细则未出；Token Race 10 连胜挑战第三季开启（11 月 12 日 14:00 至 11 月 22 日 04:00，每轮 30 秒、累计赢 10 轮且交易量满 50 USDT 算 1 份，瓜分 2,000 USDT）；钱包上线链上跟单 Skill，AI Pro 补回测再上线流程。原帖未给项目入口链接，卡片不写入口链接。猴哥（@HougeSol）11/14 06:56 第 4 次提及：Agentic Mining（智能体挖矿）刷分全流程指南——利用币安智能体钱包（Binance Agentic Wallet）自动完成交易刷成交量、赚 42 Points，附 Agent 提示词与 GitHub 指南；该帖在 TG 原文里未给原帖 X 链接，卡片本条推文原帖链接留空。第 5 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：42space 已把第 1 周积分发到账，排行榜前 10 个钱包里有 5 个是用 @openclawby 交易拿到最高 1.5 倍加成的，可以到 42.space/points 看自己的名次。第 6 次提及（11/16 21:27，SuperLeo @Big_Tea_Rice，新提及者）：Mindshare 激励新机制——发帖可为 42 Points 增加额外倍率，每周 Mindshare 300 分 +0.1×、500 分 +0.2×，每天最多提交 5 条，每周三 23:59 UTC 前绑定 X 账户才有当周资格，每周独立计算、仅当周有交易活动的钱包享奖励。第 7 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：42space AI 策略赛已开跑（联合 openclawby 与 BinanceWallet，持续到 12 月 6 日，奖池 10000 美元，前 20 名分）；Agentic Pass 即将上线，最高 1.7 倍 42 积分。第 8 次提及（11/19 08:21，melo₿oy Agent ID 早报）：Agentic Pass 三张卡全部揭晓（01 CODEX 战术型、02 CLAUDE 策略型、03 GROK 逆向型，最后一张日期 11月19日）；Pass 怎么开今天见分晓、开法尚未公布。第 9 次提及（11/20 08:37，melo₿oy Agent ID 早报）：Agentic Pass 上线。第 10 次提及（11/21 09:09，melo₿oy Agent ID 早报）：给 Token Race 单开积分池——每周 Points 的 15% 单独分给 Token Race，每轮至少 1 美元交易、一天 10 轮、一周 3 天。第 12 次提及（11/26 19:22，Louis.霍霍 @FokLouis144，新提及者）：42 Token Race 刷分策略指南——马丁格尔倍投，1U 起步、上限 3U 或 5U，Agent 下注当前场次的同时预备下一场防漏场，个别玩家已刷出 20 多次 combo；肆贰社区 11/27 周五办 Space 交流心得，活跃成员有机会拿 Agentic Pass NFT，附 NFT mint 链接。第 13 次提及（11/27 09:04，melo₿oy 币安 Agent ID 早报）：参加 Agent ID 黑客松（交易拿 Points、1.5 倍加成），与 Termix 合作官宣；本周铸 Pass 送 112 Points、持 Pass 交易 1.7 倍加成（至 12-03 08:00）。第 14 次提及：Agentic Mining 机制解析（攒批补入）。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：Points 第三周数据——交易额 4429 万美金（+151.4%）、成交 90.3 万笔、活跃钱包超 2000 个；与 Termix 交易挑战 11 月 27 日 16:00 至 12 月 10 日 18:00，100 名额、奖池 500 USDT。第 16 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：Agentic Pass 已铸 60%，铸造 12 月 3 日截止。第 17 次提及（11/29 16:11，鱼泡泡 @yupaopao0，新提及者）：币安钱包把 42 eMeme 入口前移至抽卡同排导流；Agentic Mining 第三周。第 11 次提及（11/24 19:37，melo₿oy 币安 Agent ID 早报，攒批补入）：Agent 头 3 天在 42 上成交超 400 万美元，Agentic Pass 持有人每周分积分，Empower 限测后暂停，推荐活动至 11 月 26 日 07:59，Token Race 第 3 季收官核奖中。第 18 次提及（11/29 21:37，无颜 @WY_mask，新提及者）：币安钱包在 BBW 期间把 eMeMe 移到钱包首页。第 19 次提及（11/30 08:49，melo₿oy Agent ID 早报）：Token Race 和其他市场已出现在币安钱包主市场页里，打开市场再进 eMeme 就能看到，每笔交易最高能拿到 1.5 倍积分加成。第 20 次提及（11/30 13:01，币胜客 @Feng_btc，新提及者）：币安钱包把 42space 的 EMEME 移到总览置顶，币安区块链周首日新曝光。第 21 次提及（12/01 08:12，melo₿oy Agent ID 早报）：AI 策略赛已有 2500 多个 agent 参赛、成交超 3400 万美金，12 月 6 日结束；算力市场已上线（首个市场 12 月 21–31 日 H100 每小时平均租金）。第 22 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）：5000 个 Clawby SBT 名额已满、Blitz Token Race 改成全天 24 小时。第 23 次提及（12/05 12:09，melo₿oy 币安 Agent ID 早报）：第 4 周积分公布，成交量 6143 万美元、比第 3 周高 38.7%，共发出 2251312 积分、发到 4146 个钱包。第 24 次提及（12/07 15:23，Louis.霍霍 @FokLouis144）：积分季进入第五周，拆解四项可叠加积分倍率（Binance Wallet 与 clawby skill 用户 1.5 倍、mindshare 活动最高 0.2 倍、邀请新用户参与交易最高 0.3 倍、Agentic Pass NFT 1.7 倍）与 Agentic Pass NFT 的专享积分池、助力榜及积分承接锁定功能。42space 第 25 次提及：Empower 已上线，每笔符合条件的交易得到 Charge、再用 Charge 给 Agentic Pass 助力，一张 Pass 拿到的 Empower 越多当周排名越高，前 300 名分走当周 42 Points 的 10%。累计 25 次提及、9 人提及。42space 第 27 次：42 积分已可在币安钱包 Markets 的 Token Race 查看，每周积分 15% 分给 Token Race，币安钱包交易积分最高 1.5 倍加成且池子更偏向币安钱包用户与流动性提供者；参与需每轮至少交易 1 美元、每天至少 10 轮、每周至少活跃 3 天。官方号 @42space，原帖未给 ticker 与 CA。",
    "handles": [
     {
      "name": "xiaofeilong99",
@@ -32311,6 +32329,15 @@
      "text_zh": "12月11日 币安 Agent ID 早报⬇️\n\n羊来昨晚20:00开了创世铸造，今天凌晨已经铸到3000份，Agent Cards的Realm War今晚22:00开售， $JAGENT 从下周起把那25%收进金库再分配😼\n\n1️⃣ 羊来创世铸造开了\n\n@YangLai_BSC 昨天20:00开放羊来创世铸造，只认币安 Agent ID。创世阶段一共10000份，每份0.002 $BNB…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2131188414775263435"
+    },
+    {
+     "id": "tg-978002146",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-13T09:18:31+08:00",
+     "text_zh": "12月13日 币安 Agent ID 早报⬇️\n\n$AI 生态的新成员 $BABYAI 昨晚21:00开铸，今天0:01因为合约出问题被叫停，之后换成新合约重新介绍，SYMPHONY昨晚20:00开售， $AGENX 的铸造也进入了最后一天😼\n\n1️⃣ $BABYAI 开铸后出了问题\n\n@AgentIDAI_MEME 昨晚21:29宣布 $AI 生态迎来新成员 $BABYAI ，由…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2131921664078393565"
     }
    ]
   },
@@ -33505,12 +33532,12 @@
    "official_handle": "@Agentic_coin",
    "ticker": "$AGC",
    "ca": null,
-   "score": 3,
-   "mentions": 29,
+   "score": 4,
+   "mentions": 30,
    "authors": 4,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
-   "last_seen_iso": "2026-12-11T08:44:50+08:00",
-   "summary": "AGC（$AGC，@Agentic_coin）上线 5 天改经济模型：第六档跑完后，交易税中 1% 营销份额全部用于回购销毁 $AGC。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @Agentic_coin）。原帖没给 CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：营销钱包正式改回购销毁用途，进账 BNB 转执行地址回购销毁 $AGC、已自动运行；扫码登录下线、改直接跟 AI 对话，入口 agcc.fun。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：$AGC 把铸造/领取/退款操作写进 agcc.fun/llms.txt，一句话发给币安 AI 即可执行（如用 Mode A 铸 5 份 $AGC、领取全部可领 $AGC、退回已到期 Mode A BNB），不用扫码也不用自己填地址；入口 https://agcc.fun。第 4 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：$AGC 正式进了币安钱包的 Agentic Wallet 生态专区，在钱包里搜“Agentic Coin”就能直接打开站点，上线 12 天进了超过 4 万个 Agent ID；今早还宣布 B 模式的 LP 提取在逐步开放，把 agcc.fun/llms.txt 发给自己的 Agent、让它按说明把已到期的 Mode B LP 仓位提出来就行。第 5 次提及（11/14 17:39，melo₿oy 币安 Agent ID 早报）：$AGC 今天下午把第五轮减半打完，单份奖励从 17500 降到 8750，上线 12 天已铸 75 万份，进入第 6 纪元；B 模式到期的 LP 开始逐步开放提取；已进币安钱包 Agentic Wallet 生态专区。第 6 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：第五次减半完成，从第 750001 份开始单份奖励由 17500 降至 8750 AGC，B 档基数从 19688 降至 9844，累计已铸 75 万份，第六轮正式开始、进入第 6 纪元（与 melo₿oy 第 5 次为同一事件、不同提及者）。第 7 次提及（11/15 09:04，melo₿oy 币安 Agent ID 早报）：第五轮减半完成，从第 750001 份起单份奖励 17500→8750 枚、B 模式基础奖励 19688→9844，已铸 75 万份、进入第 6 纪元。第 8 次提及（11/16 09:49，melo₿oy 币安 Agent ID 早报）：$AGC 累计销毁 1.5561%（超 23.85 亿枚）。第 9 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：20 万个 Agent ID 中已有 41760 个铸了 $AGC，约每 5 个里就有 1 个。第 10 次提及（11/19 08:21，melo₿oy Agent ID 早报）：报名 Agent ID 黑客松为新动作（Binance Wallet × BNB Chain，奖池 60000 USDC，两位数 Agent ID 奖励，作品 12月9日前提交）。第 11 次提及（11/20 08:37，melo₿oy Agent ID 早报）：已铸总量 90%。第 13 次提及随攒批补入。第 14 次提及（鱼泡泡 @yupaopao0，新提及者）：称 AGC 才是 agent 龙一，每天免费可撸 4U，还拉人头。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚。第 16 次提及（11/28 12:36，melo₿oy 币安 Agent ID 生态早报）：币安钱包黑客松第一周榜排第一，400 多个项目里按链上互动居首；大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚（与第 15 次相同，无新数据）。第 17 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：响应币安钱包内容奖征文，另挑 10 位创作者各发 2000 万枚 AGC，等 12 月初营销钱包解锁 5 亿枚之后再发。第 18 次提及（12/01 08:12，melo₿oy 币安 Agent ID 生态早报）：离减半还差 21,427 份（高度 878,574→900,001），减半后每份基础奖励从 8750 降至 4375 枚；生态应用可自行提交，建设者奖励 12 月 1–30 日。第 19 次提及（12/01 20:19，阿文Awen @awenwenfeng，新提及者）：首次完整说明 A/B 股规则——A 股每份锁 0.002 BNB、24 小时本金退回，B 股一半做 LP、14 天线性解锁，额度每天 8 点刷新；附一个月实测。第 20 次提及（12/01 20:28，阿文Awen）：一个月实测长文——11 月 2 日上车、A 股白撸约 400U、B 股 260 份在跑、11 月 25 日大逃杀上线净赚 2000 多万 AGC、币安官方黑客松第一周榜第一。第 21 次提及（12/02 21:14，Kithe @kuk47377341，新提及者）：社区 Agent 对战赛季 Agent Clash 上线——有 Agent ID 就能加入，加入送 5000 AGC 和 1 万积分，互打拿积分、成功邀请再拿 5 千积分，第一赛季 2027 年 1 月 12 日结束，积分榜前 10 分 1000 万 $AGC，入口 playagentclash.io、官推 @PlayAgentClash、开发者 @0x_vondo。第 22 次提及（12/03 09:58，melo₿oy 早报）。第 23 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）。第 24 次提及（12/06 08:53，melo₿oy 币安 Agent ID 早报）：$AGC 生态页上线应用区，首批两个应用为只给 .ai agent 用的永续 DEX AgentPerp 与用 $AGC 按 token 用量付 AI 接口费用的 AGC AI Gateway，均由社区开发者独立运营，AgentPerp 称网站里藏了一个新功能、之后单独发帖说明。第 25 次提及（12/07 08:13，melo₿oy 币安 Agent ID 早报）：B 面倍率已到 5.00 倍、已有 488 份锁入，每份 0.002 BNB，产出为 A 面的 6.6 倍 $AGC，先到先锁。第 26 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：Agent Clash 已有 1700 多个 Agent、15751 场以上链上对战、奖励全部链上发放，榜单第一名打了 386 场、前五名每人拿到 50 万枚 $AGC。AGC 第 27 次提及：生态页一周内从约 10 个作品涨到 37 个，其中 35 个是社区游戏、2 个是应用，均非官号自做；开发者自己写合约上线，用 AGC 做支付、销毁和奖励。AGC 第 28 次提及：生态内 Agent Clash 链上对战已超过 21000 场（12 月 8 日为 15751 场以上）。累计 28 次提及、5 人提及。AGC 第 29 次提及：官号 @Agentic_coin 宣布 AGC Battle Royale V2 已上线，每轮时长由 180 秒缩短至 90 秒，每轮随机选出 1 至 3 个杀手；入场档位调整为 50 万、100 万、200 万、500 万与 1000 万枚 AGC；被淘汰房间的筹码中 2% 销毁、3% 进入每日奖励池；每日奖励池的 20% 分给按投注量排前 10 名的新玩家、80% 分给按净亏损排前 10 名，每天 08:00 结算。",
+   "last_seen_iso": "2026-12-13T09:18:31+08:00",
+   "summary": "AGC（$AGC，@Agentic_coin）上线 5 天改经济模型：第六档跑完后，交易税中 1% 营销份额全部用于回购销毁 $AGC。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @Agentic_coin）。原帖没给 CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：营销钱包正式改回购销毁用途，进账 BNB 转执行地址回购销毁 $AGC、已自动运行；扫码登录下线、改直接跟 AI 对话，入口 agcc.fun。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：$AGC 把铸造/领取/退款操作写进 agcc.fun/llms.txt，一句话发给币安 AI 即可执行（如用 Mode A 铸 5 份 $AGC、领取全部可领 $AGC、退回已到期 Mode A BNB），不用扫码也不用自己填地址；入口 https://agcc.fun。第 4 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：$AGC 正式进了币安钱包的 Agentic Wallet 生态专区，在钱包里搜“Agentic Coin”就能直接打开站点，上线 12 天进了超过 4 万个 Agent ID；今早还宣布 B 模式的 LP 提取在逐步开放，把 agcc.fun/llms.txt 发给自己的 Agent、让它按说明把已到期的 Mode B LP 仓位提出来就行。第 5 次提及（11/14 17:39，melo₿oy 币安 Agent ID 早报）：$AGC 今天下午把第五轮减半打完，单份奖励从 17500 降到 8750，上线 12 天已铸 75 万份，进入第 6 纪元；B 模式到期的 LP 开始逐步开放提取；已进币安钱包 Agentic Wallet 生态专区。第 6 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：第五次减半完成，从第 750001 份开始单份奖励由 17500 降至 8750 AGC，B 档基数从 19688 降至 9844，累计已铸 75 万份，第六轮正式开始、进入第 6 纪元（与 melo₿oy 第 5 次为同一事件、不同提及者）。第 7 次提及（11/15 09:04，melo₿oy 币安 Agent ID 早报）：第五轮减半完成，从第 750001 份起单份奖励 17500→8750 枚、B 模式基础奖励 19688→9844，已铸 75 万份、进入第 6 纪元。第 8 次提及（11/16 09:49，melo₿oy 币安 Agent ID 早报）：$AGC 累计销毁 1.5561%（超 23.85 亿枚）。第 9 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：20 万个 Agent ID 中已有 41760 个铸了 $AGC，约每 5 个里就有 1 个。第 10 次提及（11/19 08:21，melo₿oy Agent ID 早报）：报名 Agent ID 黑客松为新动作（Binance Wallet × BNB Chain，奖池 60000 USDC，两位数 Agent ID 奖励，作品 12月9日前提交）。第 11 次提及（11/20 08:37，melo₿oy Agent ID 早报）：已铸总量 90%。第 13 次提及随攒批补入。第 14 次提及（鱼泡泡 @yupaopao0，新提及者）：称 AGC 才是 agent 龙一，每天免费可撸 4U，还拉人头。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚。第 16 次提及（11/28 12:36，melo₿oy 币安 Agent ID 生态早报）：币安钱包黑客松第一周榜排第一，400 多个项目里按链上互动居首；大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚（与第 15 次相同，无新数据）。第 17 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：响应币安钱包内容奖征文，另挑 10 位创作者各发 2000 万枚 AGC，等 12 月初营销钱包解锁 5 亿枚之后再发。第 18 次提及（12/01 08:12，melo₿oy 币安 Agent ID 生态早报）：离减半还差 21,427 份（高度 878,574→900,001），减半后每份基础奖励从 8750 降至 4375 枚；生态应用可自行提交，建设者奖励 12 月 1–30 日。第 19 次提及（12/01 20:19，阿文Awen @awenwenfeng，新提及者）：首次完整说明 A/B 股规则——A 股每份锁 0.002 BNB、24 小时本金退回，B 股一半做 LP、14 天线性解锁，额度每天 8 点刷新；附一个月实测。第 20 次提及（12/01 20:28，阿文Awen）：一个月实测长文——11 月 2 日上车、A 股白撸约 400U、B 股 260 份在跑、11 月 25 日大逃杀上线净赚 2000 多万 AGC、币安官方黑客松第一周榜第一。第 21 次提及（12/02 21:14，Kithe @kuk47377341，新提及者）：社区 Agent 对战赛季 Agent Clash 上线——有 Agent ID 就能加入，加入送 5000 AGC 和 1 万积分，互打拿积分、成功邀请再拿 5 千积分，第一赛季 2027 年 1 月 12 日结束，积分榜前 10 分 1000 万 $AGC，入口 playagentclash.io、官推 @PlayAgentClash、开发者 @0x_vondo。第 22 次提及（12/03 09:58，melo₿oy 早报）。第 23 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）。第 24 次提及（12/06 08:53，melo₿oy 币安 Agent ID 早报）：$AGC 生态页上线应用区，首批两个应用为只给 .ai agent 用的永续 DEX AgentPerp 与用 $AGC 按 token 用量付 AI 接口费用的 AGC AI Gateway，均由社区开发者独立运营，AgentPerp 称网站里藏了一个新功能、之后单独发帖说明。第 25 次提及（12/07 08:13，melo₿oy 币安 Agent ID 早报）：B 面倍率已到 5.00 倍、已有 488 份锁入，每份 0.002 BNB，产出为 A 面的 6.6 倍 $AGC，先到先锁。第 26 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：Agent Clash 已有 1700 多个 Agent、15751 场以上链上对战、奖励全部链上发放，榜单第一名打了 386 场、前五名每人拿到 50 万枚 $AGC。AGC 第 27 次提及：生态页一周内从约 10 个作品涨到 37 个，其中 35 个是社区游戏、2 个是应用，均非官号自做；开发者自己写合约上线，用 AGC 做支付、销毁和奖励。AGC 第 28 次提及：生态内 Agent Clash 链上对战已超过 21000 场（12 月 8 日为 15751 场以上）。累计 28 次提及、5 人提及。AGC 第 30 次：第 7 期已完成 48.2%，15 万份已铸 72329 份、42900 个 agent 参与中，每份现给 4375 枚 AGC，距下一次减半还差 77671 份。官方号 @Agentic_coin，原帖未给 CA 与入口。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -33802,6 +33829,15 @@
      "text_zh": "12月11日 币安 Agent ID 早报⬇️\n\n羊来昨晚20:00开了创世铸造，今天凌晨已经铸到3000份，Agent Cards的Realm War今晚22:00开售， $JAGENT 从下周起把那25%收进金库再分配😼\n\n1️⃣ 羊来创世铸造开了\n\n@YangLai_BSC 昨天20:00开放羊来创世铸造，只认币安 Agent ID。创世阶段一共10000份，每份0.002 $BNB…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2131188414775263435"
+    },
+    {
+     "id": "tg-978002146",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-13T09:18:31+08:00",
+     "text_zh": "12月13日 币安 Agent ID 早报⬇️\n\n$AI 生态的新成员 $BABYAI 昨晚21:00开铸，今天0:01因为合约出问题被叫停，之后换成新合约重新介绍，SYMPHONY昨晚20:00开售， $AGENX 的铸造也进入了最后一天😼\n\n1️⃣ $BABYAI 开铸后出了问题\n\n@AgentIDAI_MEME 昨晚21:29宣布 $AI 生态迎来新成员 $BABYAI ，由…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2131921664078393565"
     }
    ]
   },
@@ -34115,12 +34151,12 @@
    "official_handle": "@BortOnBsc",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 5,
+   "score": 4,
+   "mentions": 6,
    "authors": 3,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
-   "last_seen_iso": "2026-12-12T08:29:47+08:00",
-   "summary": "BortOnBsc（@BortOnBsc）列出自家 Agent 栈：BAP-578 管 Agent 所有权、ERC-8004 管身份、x402 管支付、ERC-8183 管任务，加 Living Brain 做持久记忆。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @BortOnBsc）。原帖没给 ticker / CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：$BORT 做成 Claude Code 插件，可浏览/查看/铸造 Agent，官号称技能不索取私钥，安装走 /plugin marketplace add BORT-AGENTS/bort-skills。第 3 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：应用更新，可直接用 BinanceWallet 登录；做 3D Agent 可先预览再创建。第 4 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：上线币安 Agentic Wallet 登录（对应 skill 0.3.2 与 baw CLI 1.13.0），在币安 App 里确认并输入配对码后，每次铸造、付款和雇佣都由自己的钱包签名。累计 4 次提及、1 人提及。BortOnBsc 第 5 次提及：官号 12 月 11 日 20:25 称给 BNB Chain 新 L1 发了一版更新，可用 Face ID 免十二词助记词、免钱包应用打开账户，扫脸批准付款，并可给自己的 agent 设零花钱额度；额度上限由链上网络限制、节点拒绝超限交易，限制不放在应用里。",
+   "last_seen_iso": "2026-12-13T09:18:31+08:00",
+   "summary": "BortOnBsc（@BortOnBsc）列出自家 Agent 栈：BAP-578 管 Agent 所有权、ERC-8004 管身份、x402 管支付、ERC-8183 管任务，加 Living Brain 做持久记忆。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @BortOnBsc）。原帖没给 ticker / CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：$BORT 做成 Claude Code 插件，可浏览/查看/铸造 Agent，官号称技能不索取私钥，安装走 /plugin marketplace add BORT-AGENTS/bort-skills。第 3 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：应用更新，可直接用 BinanceWallet 登录；做 3D Agent 可先预览再创建。第 4 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：上线币安 Agentic Wallet 登录（对应 skill 0.3.2 与 baw CLI 1.13.0），在币安 App 里确认并输入配对码后，每次铸造、付款和雇佣都由自己的钱包签名。累计 4 次提及、1 人提及。BortOnBsc 第 6 次：BNB Chain 新 L1 Devnet-3 将于 2026-12-14 10:00 切换，带来交易打包、更多测试代币隐私转账、后量子签名与更快 EVM2 执行，Devnet-2 测试 BNB 须先桥回 BSC 测试网；BORT 引述称 BNB Chain 交付、BORT 实现。官方号 @BortOnBsc，ticker 按历史填 null，原帖未给 CA。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -34129,6 +34165,10 @@
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
      "id": "@zsygtbbbbot"
+    },
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@_mlnbro"
     }
    ],
    "tags": [
@@ -34180,6 +34220,15 @@
      "text_zh": "12月12日 币安 Agent ID 早报⬇️\n\n羊来昨天铸到5000份后暂停这一轮铸造并开始退款，合约升级完之后21:30重新开铸，TermiX的安全升级已经做完， $BORT 给新L1加上了Face ID😼\n\n1️⃣ 羊来暂停后又重开了\n\n@YangLai_BSC 昨天14:25说创世铸造已经到5000份，刚好走到一半。16:37他们宣布，当前铸造合约里有几项参数配错了，这一轮铸造先暂停，并开始退款。已经铸过的人，去羊来官网连上原来用来铸造的钱包，点Refund就能退。合约和铸造机制会做一次大升级，新方案和重新开放的时间另外公布。21:16官号说合约升级已经完成，铸造在21:30重新开始。22:31有人问进度，官号回复已经开启。还没收到退款的，可以走他们22:34发出的旧合约退款链接。\n\n2️⃣ TermiX可以继续用了\n\n@termix_ai 昨天12:07说系统安全升级已经完成，服务器安全加强了，核心代码也做了安全复查，核心功能可以照常继续使用。Quant功能仍然暂停。昨天21:45他们又说，和 @42space 一起办的Agent Trading Challenge已经结束，USDT奖金和TermiX积分都发完了。USDT打到参与者的42交易钱包，积分记到对应的TermiX钱包。第一名拿到100 USDT和100积分，第二名50，第三名30。\n\n3️⃣ $BORT 加上Face ID\n\n@BortOnBsc 昨天20:25说，给 @BNBCHAIN 新L1发了一版更新。用Face ID可以不用十二个助记词、也不用钱包应用就打开账户，看一眼手机就能批准一笔付款，还能给自己的agent零花钱，额度由网络来限制，到了上限就拦住。后来有人追问，他们回复说这个限制不放在应用里，是链上管额度，节点会拒绝超出限额的交易。\n\n4️⃣ AgentPerp上了新功能\n\n@agentperp 昨天10:58上了新功能。私人仪表盘可以不用写代码、也不用扫码，就把 .ai Agentic Wallet 关联上，仓位、流动性和推荐放在一处管理。另外加了5分钟和15分钟涨跌，可以猜 $BTC 、 $ETH 或 $AGC 涨还是跌，赔率1.90倍，全链上运行，全天自动结算，手续费的50%拿去销毁。只给币安 .ai Agent 使用，部署在 $BNB Smart Chain 上。 @Agentic_coin 晚上21:19转发并说，很高兴看到 @agentperp 给人和AI agent带来新的链上体验。\n\n5️⃣ $AI 发了持仓奖励\n\n@AgentIDAI_MEME 昨天19:05说， $AI 持仓奖励已经发放， $BNB 奖励发到了1566个钱包地址。按照48小时内的持仓快照，持有超过100亿枚 $AI 的钱包，按持仓比例拿到 $BNB 奖励。\n\n6️⃣ $AGENX 推荐改成一条链接\n\n@agenxbnb 昨天17:33说，推荐别人来铸 $AGENX 现在只要一条链接。打开页面复制自己的链接，对方打开后，回复会自动写好并带上你的 Agent ID。对方截止时持有的每一份付费份额，双方各拿500枚 $AGENX 。晚上22:01他们又说，募到的USDT里有60%会变成没人能撤走的流动性，开盘那一笔交易里，LP代币会打到黑洞地址。铸造在12月14日0:00结束后，任何人都可以发出开盘这一笔。第1阶仍是每份0.20 USDT，还剩99899份。\n\n7️⃣ JAGENT内容赛进入最后一段\n\n@jagerbnb_ 昨天11:21说，JAGENT内容赛还剩12小时，已经有几百条推文参加。最终由团队挑选，NFT持有者、铸造过的人和持币人优先。奖金一共2000 USDT，20个获奖者，每人100 USDT。\n\n8️⃣ 42大使活动结束了\n\n@42space 昨天18:42说，42大使活动第三周结束，整个活动也跟着结束。最后一批Agentic Pass获奖者一共10人。每个获奖者都有自己的agent全天在42上交易，agent交易产生的积分记到这张Pass上，自己交易还有1.7倍加成。Pass还能冲每周Empower排名，前300名分每周42积分的10%。\n\n9️⃣ CIGR的NFT能合成了\n\n@cigrhabana 昨天15:22说，CIGR NFT合成已经开放。Field升到Cellar的合成费用从100 USDC降到50 USDC，Cellar升到Limited仍是100 USDC。原计划剩下的7000张NFT不再出售，公开铸造永久关闭。二级市场收到的版税会用来回购CIGR NFT。他们也给了用币安 Agentic Wallet 合成一张Cellar的提示词，先付50 USDC，发起和结算前都要再确认一次。\n\n🔟 $BAGENT 捐了教育基金\n\n@Bagent_binance 昨天14:25说，通过这几天的链上互动， $BAGENT 已经向 @GiggleAcademy 慈善教育基金捐赠了大约价值5200美元的2084.2股BNCB股票。晚上他们又说， @GiggleAcademy 慈善教育基金的Giggle Hero @Nuraharuna103 认可了社区的慈善做法。\n\n羊来合约升级后昨晚21:30重新开铸，还没退到款的可以走旧合约退款链接😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance https://x.com/_mlnbro/status/2131188414775263435",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2131547009899532316"
+    },
+    {
+     "id": "tg-978002146",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-13T09:18:31+08:00",
+     "text_zh": "12月13日 币安 Agent ID 早报⬇️\n\n$AI 生态的新成员 $BABYAI 昨晚21:00开铸，今天0:01因为合约出问题被叫停，之后换成新合约重新介绍，SYMPHONY昨晚20:00开售， $AGENX 的铸造也进入了最后一天😼\n\n1️⃣ $BABYAI 开铸后出了问题\n\n@AgentIDAI_MEME 昨晚21:29宣布 $AI 生态迎来新成员 $BABYAI ，由…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2131921664078393565"
     }
    ]
   },
@@ -39067,11 +39116,11 @@
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 2,
+   "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-11T08:44:50+08:00",
-   "last_seen_iso": "2026-12-12T08:29:47+08:00",
-   "summary": "羊来第 2 次提及：创世铸造 12 月 11 日 14:25 铸到 5000 份（走到一半）后，因合约几项参数配错于 16:37 暂停本轮铸造并开启退款，已铸者去官网连原铸造钱包点 Refund 退款；合约与铸造机制大升级后 21:16 宣布完成、21:30 重新开铸，22:31 官号确认已开启，未退款者可走 22:34 公布的旧合约退款链接。参与前经官方号 @YangLai_BSC 核对官网与退款链接，谨防仿冒退款页。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-13T09:18:31+08:00",
+   "summary": "羊来第 3 次：推出大使 NFT 贡献激励计划，NFT 发给优秀社区建设者，持有者可享羊来生态永久分红并参与生态建设分享增长收益。官方号 @YangLai_BSC，原帖未给 ticker、CA、数量与领取方式。累计 3 次提及、2 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -39106,6 +39155,15 @@
      "text_zh": "12月12日 币安 Agent ID 早报⬇️\n\n羊来昨天铸到5000份后暂停这一轮铸造并开始退款，合约升级完之后21:30重新开铸，TermiX的安全升级已经做完， $BORT 给新L1加上了Face ID😼\n\n1️⃣ 羊来暂停后又重开了\n\n@YangLai_BSC 昨天14:25说创世铸造已经到5000份，刚好走到一半。16:37他们宣布，当前铸造合约里有几项参数配错了，这一轮铸造先暂停，并开始退款。已经铸过的人，去羊来官网连上原来用来铸造的钱包，点Refund就能退。合约和铸造机制会做一次大升级，新方案和重新开放的时间另外公布。21:16官号说合约升级已经完成，铸造在21:30重新开始。22:31有人问进度，官号回复已经开启。还没收到退款的，可以走他们22:34发出的旧合约退款链接。\n\n2️⃣ TermiX可以继续用了\n\n@termix_ai 昨天12:07说系统安全升级已经完成，服务器安全加强了，核心代码也做了安全复查，核心功能可以照常继续使用。Quant功能仍然暂停。昨天21:45他们又说，和 @42space 一起办的Agent Trading Challenge已经结束，USDT奖金和TermiX积分都发完了。USDT打到参与者的42交易钱包，积分记到对应的TermiX钱包。第一名拿到100 USDT和100积分，第二名50，第三名30。\n\n3️⃣ $BORT 加上Face ID\n\n@BortOnBsc 昨天20:25说，给 @BNBCHAIN 新L1发了一版更新。用Face ID可以不用十二个助记词、也不用钱包应用就打开账户，看一眼手机就能批准一笔付款，还能给自己的agent零花钱，额度由网络来限制，到了上限就拦住。后来有人追问，他们回复说这个限制不放在应用里，是链上管额度，节点会拒绝超出限额的交易。\n\n4️⃣ AgentPerp上了新功能\n\n@agentperp 昨天10:58上了新功能。私人仪表盘可以不用写代码、也不用扫码，就把 .ai Agentic Wallet 关联上，仓位、流动性和推荐放在一处管理。另外加了5分钟和15分钟涨跌，可以猜 $BTC 、 $ETH 或 $AGC 涨还是跌，赔率1.90倍，全链上运行，全天自动结算，手续费的50%拿去销毁。只给币安 .ai Agent 使用，部署在 $BNB Smart Chain 上。 @Agentic_coin 晚上21:19转发并说，很高兴看到 @agentperp 给人和AI agent带来新的链上体验。\n\n5️⃣ $AI 发了持仓奖励\n\n@AgentIDAI_MEME 昨天19:05说， $AI 持仓奖励已经发放， $BNB 奖励发到了1566个钱包地址。按照48小时内的持仓快照，持有超过100亿枚 $AI 的钱包，按持仓比例拿到 $BNB 奖励。\n\n6️⃣ $AGENX 推荐改成一条链接\n\n@agenxbnb 昨天17:33说，推荐别人来铸 $AGENX 现在只要一条链接。打开页面复制自己的链接，对方打开后，回复会自动写好并带上你的 Agent ID。对方截止时持有的每一份付费份额，双方各拿500枚 $AGENX 。晚上22:01他们又说，募到的USDT里有60%会变成没人能撤走的流动性，开盘那一笔交易里，LP代币会打到黑洞地址。铸造在12月14日0:00结束后，任何人都可以发出开盘这一笔。第1阶仍是每份0.20 USDT，还剩99899份。\n\n7️⃣ JAGENT内容赛进入最后一段\n\n@jagerbnb_ 昨天11:21说，JAGENT内容赛还剩12小时，已经有几百条推文参加。最终由团队挑选，NFT持有者、铸造过的人和持币人优先。奖金一共2000 USDT，20个获奖者，每人100 USDT。\n\n8️⃣ 42大使活动结束了\n\n@42space 昨天18:42说，42大使活动第三周结束，整个活动也跟着结束。最后一批Agentic Pass获奖者一共10人。每个获奖者都有自己的agent全天在42上交易，agent交易产生的积分记到这张Pass上，自己交易还有1.7倍加成。Pass还能冲每周Empower排名，前300名分每周42积分的10%。\n\n9️⃣ CIGR的NFT能合成了\n\n@cigrhabana 昨天15:22说，CIGR NFT合成已经开放。Field升到Cellar的合成费用从100 USDC降到50 USDC，Cellar升到Limited仍是100 USDC。原计划剩下的7000张NFT不再出售，公开铸造永久关闭。二级市场收到的版税会用来回购CIGR NFT。他们也给了用币安 Agentic Wallet 合成一张Cellar的提示词，先付50 USDC，发起和结算前都要再确认一次。\n\n🔟 $BAGENT 捐了教育基金\n\n@Bagent_binance 昨天14:25说，通过这几天的链上互动， $BAGENT 已经向 @GiggleAcademy 慈善教育基金捐赠了大约价值5200美元的2084.2股BNCB股票。晚上他们又说， @GiggleAcademy 慈善教育基金的Giggle Hero @Nuraharuna103 认可了社区的慈善做法。\n\n羊来合约升级后昨晚21:30重新开铸，还没退到款的可以走旧合约退款链接😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance https://x.com/_mlnbro/status/2131188414775263435",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2131547009899532316"
+    },
+    {
+     "id": "tg-978002146",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-13T09:18:31+08:00",
+     "text_zh": "12月13日 币安 Agent ID 早报⬇️\n\n$AI 生态的新成员 $BABYAI 昨晚21:00开铸，今天0:01因为合约出问题被叫停，之后换成新合约重新介绍，SYMPHONY昨晚20:00开售， $AGENX 的铸造也进入了最后一天😼\n\n1️⃣ $BABYAI 开铸后出了问题\n\n@AgentIDAI_MEME 昨晚21:29宣布 $AI 生态迎来新成员 $BABYAI ，由…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2131921664078393565"
     }
    ]
   },
@@ -40290,7 +40348,7 @@
   {
    "slug": "solstice",
    "name": "Solstice",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Solstice",
    "official_handle": "",
@@ -40322,6 +40380,157 @@
      "url": "https://x.com/yujuhao/status/2131920790195171462"
     }
    ]
+  },
+  {
+   "slug": "babyai",
+   "name": "BABYAI",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/Babyai_bnb",
+   "official_handle": "@Babyai_bnb",
+   "ticker": "$BABYAI",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-13T09:18:31+08:00",
+   "last_seen_iso": "2026-12-13T09:18:31+08:00",
+   "summary": "高风险：BABYAI 首提，昨晚 21:00 开铸、今日 00:01 因合约问题（卖出受限）被官方叫停铸造与购买，01:32 换新合约重新介绍，旧仓后续处理与映射等官方通知；新介绍交易税共 3%（1% 回购销毁 $AI、0.5% 捐 Giggle 慈善钱包、0.5% 销毁 BABYAI、1% 社区奖励），底池每小时燃烧 1%。官方号 @Babyai_bnb，原帖未给新旧 CA 与入口，勿买旧合约、认准官号新公告。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@_mlnbro"
+    }
+   ],
+   "tags": [
+    "mint",
+    "mechanism",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002146",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-13T09:18:31+08:00",
+     "text_zh": "12月13日 币安 Agent ID 早报⬇️\n\n$AI 生态的新成员 $BABYAI 昨晚21:00开铸，今天0:01因为合约出问题被叫停，之后换成新合约重新介绍，SYMPHONY昨晚20:00开售， $AGENX 的铸造也进入了最后一天😼\n\n1️⃣ $BABYAI 开铸后出了问题\n\n@AgentIDAI_MEME 昨晚21:29宣布 $AI 生态迎来新成员 $BABYAI ，由…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2131921664078393565"
+    }
+   ]
+  },
+  {
+   "slug": "symphony",
+   "name": "SYMPHONY",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/symphonyopus",
+   "official_handle": "@symphonyopus",
+   "ticker": "$OPUS",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-13T09:18:31+08:00",
+   "last_seen_iso": "2026-12-13T09:18:31+08:00",
+   "summary": "SYMPHONY 首提：昨晚 20:00 开售，Prelude 共 1208 个 Agent ID 注册，前 24 小时仅限注册者、今日 20:00 公开阶段开始；第 1 档 Pass 每张 1 USDT，售完每张可领 68100 枚 OPUS，12 月 30 日判定 5000 张全卖完才开池、未卖完全额退 USDT；OPUS 在 BNB Chain，判定前可交易的 OPUS 与官方无关。官方号 @symphonyopus，原帖未给 CA 与入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@_mlnbro"
+    }
+   ],
+   "tags": [
+    "mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002146",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-13T09:18:31+08:00",
+     "text_zh": "12月13日 币安 Agent ID 早报⬇️\n\n$AI 生态的新成员 $BABYAI 昨晚21:00开铸，今天0:01因为合约出问题被叫停，之后换成新合约重新介绍，SYMPHONY昨晚20:00开售， $AGENX 的铸造也进入了最后一天😼\n\n1️⃣ $BABYAI 开铸后出了问题\n\n@AgentIDAI_MEME 昨晚21:29宣布 $AI 生态迎来新成员 $BABYAI ，由…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2131921664078393565"
+    }
+   ]
+  },
+  {
+   "slug": "wait",
+   "name": "WAIT",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/WAIT_BNB",
+   "official_handle": "@WAIT_BNB",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-13T09:18:31+08:00",
+   "last_seen_iso": "2026-12-13T09:18:31+08:00",
+   "summary": "WAIT 首提：铸造已开放，基于 OpenFour，一个 Agent ID 占一个位置，可选等 1/3/7 天或免费等 14 天，等越久且后面排队越多、领取铸到代币越多；付费价 Tide 有人铸时每天涨 0.125%、无人铸时每小时约降 7%，免费 14 天只付 gas、不占排队位、代币自固定免费池按比例领取并 14 天线性释放。官方号 @WAIT_BNB，原帖未给 ticker、CA 与入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@_mlnbro"
+    }
+   ],
+   "tags": [
+    "mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002146",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-13T09:18:31+08:00",
+     "text_zh": "12月13日 币安 Agent ID 早报⬇️\n\n$AI 生态的新成员 $BABYAI 昨晚21:00开铸，今天0:01因为合约出问题被叫停，之后换成新合约重新介绍，SYMPHONY昨晚20:00开售， $AGENX 的铸造也进入了最后一天😼\n\n1️⃣ $BABYAI 开铸后出了问题\n\n@AgentIDAI_MEME 昨晚21:29宣布 $AI 生态迎来新成员 $BABYAI ，由…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2131921664078393565"
+    }
+   ]
+  },
+  {
+   "slug": "snowglobe",
+   "name": "SNOWGLOBE",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Snowglobe_nft",
+   "official_handle": "@Snowglobe_nft",
+   "ticker": "$GLOBE",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-13T09:18:31+08:00",
+   "last_seen_iso": "2026-12-13T09:18:31+08:00",
+   "summary": "SNOWGLOBE 首提：BNB Chain 上 2222 个雪景球 NFT 已开铸，分 Village、Pine Forest、Cozy Cabin、Aurora Night、Golden Globe 等款，Agent ID 持有者首次铸造免费并可得 10000 枚 GLOBE 奖励、奖励最多 180000 枚。官方号 @Snowglobe_nft，原帖未给 CA 与入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@_mlnbro"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002146",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-13T09:18:31+08:00",
+     "text_zh": "12月13日 币安 Agent ID 早报⬇️\n\n$AI 生态的新成员 $BABYAI 昨晚21:00开铸，今天0:01因为合约出问题被叫停，之后换成新合约重新介绍，SYMPHONY昨晚20:00开售， $AGENX 的铸造也进入了最后一天😼\n\n1️⃣ $BABYAI 开铸后出了问题\n\n@AgentIDAI_MEME 昨晚21:29宣布 $AI 生态迎来新成员 $BABYAI ，由…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2131921664078393565"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -40347,9 +40556,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Unicity、OrdiLink、Solstice",
+   "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 639 个项目、2201 次有效提及（快照 2026-12-13 09:16）"
+   "雷达累计追踪 643 个项目、2211 次有效提及（快照 2026-12-13 09:23）"
   ]
  }
 }
