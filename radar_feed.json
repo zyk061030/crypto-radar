@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-13T15:54:18+08:00",
+ "generated_at_iso": "2026-12-13T16:45:25+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -195,7 +195,7 @@
    "official_handle": "@AssetoFinance",
    "ticker": "$NGI+",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-11-10T15:46:01+08:00",
@@ -290,7 +290,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-10T15:58:07+08:00",
@@ -10263,7 +10263,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 27,
    "authors": 13,
    "first_seen_iso": "2026-12-01T00:13:17+08:00",
@@ -34717,7 +34717,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 34,
    "authors": 8,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -35733,12 +35733,12 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 10,
-   "mentions": 39,
+   "score": 13,
+   "mentions": 40,
    "authors": 7,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
-   "last_seen_iso": "2026-12-12T08:29:47+08:00",
-   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 39 次提及，官号 12 月 11 日 12:07 称系统安全升级已完成、服务器安全加强、核心代码完成安全复查，核心功能可照常使用，Quant 仍暂停；与 42space 合办的 Agent Trading Challenge 已结束，USDT 奖金打到参与者的 42 交易钱包、TermiX 积分记到对应钱包，第一名 100 USDT 加 100 积分、第二名 50、第三名 30。第 38 次记录的 12 月 6 日安全事故与索赔事项仍有效，Quant 恢复前不要跑 Quant 任务。",
+   "last_seen_iso": "2026-12-13T15:58:56+08:00",
+   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第40次提及，Quant 攻击事件赔付接近尾声，绝大部分索赔已处理，只剩两个地址未提交，受影响者须尽快认领（入口与截止未在可见文本中给出，认领前经官方号 @termix_ai 核对）。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -35791,6 +35791,10 @@
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
      "id": "@_mlnbro"
+    },
+    {
+     "name": "YeFan 叶凡",
+     "id": "@yaoyaogm"
     }
    ],
    "tags": [
@@ -36149,6 +36153,15 @@
      "text_zh": "12月12日 币安 Agent ID 早报⬇️\n\n羊来昨天铸到5000份后暂停这一轮铸造并开始退款，合约升级完之后21:30重新开铸，TermiX的安全升级已经做完， $BORT 给新L1加上了Face ID😼\n\n1️⃣ 羊来暂停后又重开了\n\n@YangLai_BSC 昨天14:25说创世铸造已经到5000份，刚好走到一半。16:37他们宣布，当前铸造合约里有几项参数配错了，这一轮铸造先暂停，并开始退款。已经铸过的人，去羊来官网连上原来用来铸造的钱包，点Refund就能退。合约和铸造机制会做一次大升级，新方案和重新开放的时间另外公布。21:16官号说合约升级已经完成，铸造在21:30重新开始。22:31有人问进度，官号回复已经开启。还没收到退款的，可以走他们22:34发出的旧合约退款链接。\n\n2️⃣ TermiX可以继续用了\n\n@termix_ai 昨天12:07说系统安全升级已经完成，服务器安全加强了，核心代码也做了安全复查，核心功能可以照常继续使用。Quant功能仍然暂停。昨天21:45他们又说，和 @42space 一起办的Agent Trading Challenge已经结束，USDT奖金和TermiX积分都发完了。USDT打到参与者的42交易钱包，积分记到对应的TermiX钱包。第一名拿到100 USDT和100积分，第二名50，第三名30。\n\n3️⃣ $BORT 加上Face ID\n\n@BortOnBsc 昨天20:25说，给 @BNBCHAIN 新L1发了一版更新。用Face ID可以不用十二个助记词、也不用钱包应用就打开账户，看一眼手机就能批准一笔付款，还能给自己的agent零花钱，额度由网络来限制，到了上限就拦住。后来有人追问，他们回复说这个限制不放在应用里，是链上管额度，节点会拒绝超出限额的交易。\n\n4️⃣ AgentPerp上了新功能\n\n@agentperp 昨天10:58上了新功能。私人仪表盘可以不用写代码、也不用扫码，就把 .ai Agentic Wallet 关联上，仓位、流动性和推荐放在一处管理。另外加了5分钟和15分钟涨跌，可以猜 $BTC 、 $ETH 或 $AGC 涨还是跌，赔率1.90倍，全链上运行，全天自动结算，手续费的50%拿去销毁。只给币安 .ai Agent 使用，部署在 $BNB Smart Chain 上。 @Agentic_coin 晚上21:19转发并说，很高兴看到 @agentperp 给人和AI agent带来新的链上体验。\n\n5️⃣ $AI 发了持仓奖励\n\n@AgentIDAI_MEME 昨天19:05说， $AI 持仓奖励已经发放， $BNB 奖励发到了1566个钱包地址。按照48小时内的持仓快照，持有超过100亿枚 $AI 的钱包，按持仓比例拿到 $BNB 奖励。\n\n6️⃣ $AGENX 推荐改成一条链接\n\n@agenxbnb 昨天17:33说，推荐别人来铸 $AGENX 现在只要一条链接。打开页面复制自己的链接，对方打开后，回复会自动写好并带上你的 Agent ID。对方截止时持有的每一份付费份额，双方各拿500枚 $AGENX 。晚上22:01他们又说，募到的USDT里有60%会变成没人能撤走的流动性，开盘那一笔交易里，LP代币会打到黑洞地址。铸造在12月14日0:00结束后，任何人都可以发出开盘这一笔。第1阶仍是每份0.20 USDT，还剩99899份。\n\n7️⃣ JAGENT内容赛进入最后一段\n\n@jagerbnb_ 昨天11:21说，JAGENT内容赛还剩12小时，已经有几百条推文参加。最终由团队挑选，NFT持有者、铸造过的人和持币人优先。奖金一共2000 USDT，20个获奖者，每人100 USDT。\n\n8️⃣ 42大使活动结束了\n\n@42space 昨天18:42说，42大使活动第三周结束，整个活动也跟着结束。最后一批Agentic Pass获奖者一共10人。每个获奖者都有自己的agent全天在42上交易，agent交易产生的积分记到这张Pass上，自己交易还有1.7倍加成。Pass还能冲每周Empower排名，前300名分每周42积分的10%。\n\n9️⃣ CIGR的NFT能合成了\n\n@cigrhabana 昨天15:22说，CIGR NFT合成已经开放。Field升到Cellar的合成费用从100 USDC降到50 USDC，Cellar升到Limited仍是100 USDC。原计划剩下的7000张NFT不再出售，公开铸造永久关闭。二级市场收到的版税会用来回购CIGR NFT。他们也给了用币安 Agentic Wallet 合成一张Cellar的提示词，先付50 USDC，发起和结算前都要再确认一次。\n\n🔟 $BAGENT 捐了教育基金\n\n@Bagent_binance 昨天14:25说，通过这几天的链上互动， $BAGENT 已经向 @GiggleAcademy 慈善教育基金捐赠了大约价值5200美元的2084.2股BNCB股票。晚上他们又说， @GiggleAcademy 慈善教育基金的Giggle Hero @Nuraharuna103 认可了社区的慈善做法。\n\n羊来合约升级后昨晚21:30重新开铸，还没退到款的可以走旧合约退款链接😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance https://x.com/_mlnbro/status/2131188414775263435",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2131547009899532316"
+    },
+    {
+     "id": "tg-978002213",
+     "who_name": "YeFan 叶凡",
+     "who_id": "@yaoyaogm",
+     "time": "2026-12-13T15:58:56+08:00",
+     "text_zh": "在 Kaito 上撸 Termix，本来想以王者姿态出场，结果现在王小二过年，一年不如一年，直接成了路边一条~\n\nTermix 前段时间 Quant 服务器遭到攻击，导致 Skill 被植入恶意代码，目前赔付工作正在进行，绝大部分索赔已经处理完，只剩两个地址还没提交，受影响的朋友记得赶紧去认领~…",
+     "text_en": "",
+     "url": "https://x.com/yaoyaogm/status/2132022434492784741"
     }
    ]
   },
@@ -40675,7 +40688,7 @@
   {
    "slug": "bitroot",
    "name": "Bitroot",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Bitroot",
    "official_handle": "",
@@ -40708,6 +40721,44 @@
      "url": "https://x.com/Gunzvzz/status/2132020877655220715"
     }
    ]
+  },
+  {
+   "slug": "pressmarks",
+   "name": "Pressmarks",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Pressmarks",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-13T16:43:29+08:00",
+   "last_seen_iso": "2026-12-13T16:43:29+08:00",
+   "summary": "Pressmarks 是 Ordinals 早期画师 Hammadbtc（@Hammadbtc）的新作：总量 10,000 张比特币链上生成 NFT，轻量 JS 绘图引擎与数字种子铭刻上链、每张种子决定 8 个外观细节，现场免费 mint、gas 约 0.3U，已铸 500 多张；原帖未给项目官方号、ticker、CA 与 mint 入口链接，参与前须经创作者 @Hammadbtc 核对入口，纯艺术收藏、无赋能叙事且总量偏大。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "二姐",
+     "id": "@erjie22"
+    }
+   ],
+   "tags": [
+    "mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002228",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-13T16:43:29+08:00",
+     "text_zh": "最近几个 BTC 链的 NFT 都没打，不太看好。这个本来也不想打了，犹豫再三，刚才打了三组号。\n\n先说这个 @Hammadbtc  到底是什么？它不是某个大机构项目，而是比特币 Ordinals 早期个人画师兼创始人。\n\n以前做过 OrdinalEggs 和 oh_no_club，现在正在推自己的新作品 Pressmarks。\n\n总量1万张，发在比特币链上、靠代码现场画出来的电子画，而且永远不会因为官网倒闭而消失。\n\n1️⃣当时犹豫的原因：纯艺术收藏属性，缺少能引爆炒作的新叙事或赋能。\n\n总量偏大、目前只打了 500 多张，短期很难卖完的。加上现在整个 Ordinals 市场冷，大概率不好出手。这就是我犹豫的原因。\n\n2️⃣刚才又决定打了，是因为纯链上生成，不是像其他 NFT 只传张图片上去的，\n\n而是把一套轻量级 JS 画图引擎直接刻在比特币链上，每张铭文只存一个“数字种子”。\n\n同一种子永远画出同一张图、完全不依赖任何外部服务器、而且放大多少倍边缘都很清晰，这属于纯比特币原生极客做法。\n\n作者是早期真画师、背景干净，没查到跑路或骗局黑料。现场Mint免费，gas大概0.3u左右。\n\n你打到一张画时，里面自带一个固定数字，直接决定了这张画的 8 个外观细节，跟抽盲盒一样出隐藏款，大概每 10 张里有 1 张会抽到少见的特殊效果。\n\n打出来的那一刻就永久刻在比特币链上了，谁都能查到，项目方事后改不了，不用担心官方偷偷暗箱操作改稀有度。\n\n所以我打三组防一下，亏的话，亏多少，我算清楚了。亏了我认。主要今天周日，打的话也不贵。\n\n这个我查完所有信息，能确认的是不是草台板子，它确实扎实、有诚意；但是话说回来了，NFT 涨不涨主要看名气、热度和有没有人接盘。\n\n光靠技术干净不会自动涨价，不过花 0.3U 放心防身收藏是没问题的，但是能不能起来，就看项目方了。\n\n注意：项目有风险，仅为个人体验分享，不构成任何投资建议。",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2132033641224220939"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -40733,9 +40784,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE、BUNTOOAGENT、Nodepay、Bitroot",
+   "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE、BUNTOOAGENT、Nodepay、Bitroot、Pressmarks",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 646 个项目、2219 次有效提及（快照 2026-12-13 15:54）"
+   "雷达累计追踪 647 个项目、2221 次有效提及（快照 2026-12-13 16:45）"
   ]
  }
 }
