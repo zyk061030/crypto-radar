@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-13T14:16:10+08:00",
+ "generated_at_iso": "2026-12-13T15:54:18+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -254,7 +254,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-10T15:41:23+08:00",
@@ -12712,7 +12712,7 @@
    "official_handle": "",
    "ticker": "$CAP",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-11-27T16:03:22+08:00",
@@ -30219,12 +30219,12 @@
    "official_handle": "@boros_fi",
    "ticker": null,
    "ca": null,
-   "score": 4,
-   "mentions": 13,
-   "authors": 2,
+   "score": 7,
+   "mentions": 14,
+   "authors": 3,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
-   "last_seen_iso": "2026-12-13T11:53:32+08:00",
-   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 13 次提及：Cheeezzyyyy 转推称两周前做多 Boros 价差 YU 的保证金收益约 +27%；12 月 25 日 HL-Gate 价差市场定价为 ETH 固定 2.25%/隐含 4.07%、BTC 固定 2.17%/隐含 4.10%，每 8 小时可收取接近所付两倍的金额（TG 正文在此截断）。",
+   "last_seen_iso": "2026-12-13T14:52:08+08:00",
+   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 14 次提及：Crypto Linn 转推称两周前做多 Boros 价差 YU 的保证金收益约 +27%；12 月 25 日 HL-Gate 价差市场定价为 ETH 固定 2.25%/隐含 4.07%、BTC 固定 2.17%/隐含 4.10%，每 8 小时可收取接近所付两倍的金额，13 天保证金收益约 +26.8%（ETH）/+26.5%（BTC）。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -30241,6 +30241,10 @@
     {
      "name": "Cheeezzyyyy",
      "id": "@0xCheeezzyyyy"
+    },
+    {
+     "name": "🉐 Crypto Linn",
+     "id": "@crypto_linn"
     }
    ],
    "tags": [
@@ -30364,6 +30368,15 @@
      "text_zh": "BOROS 第 13 次提及：Cheeezzyyyy 转推称两周前做多 Boros 价差 YU 的保证金收益约 +27%；12 月 25 日 HL-Gate 价差市场定价为 ETH 固定 2.25%/隐含 4.07%、BTC 固定 2.17%/隐含 4.10%，每 8 小时可收取接近所付两倍的金额（TG 正文在此截断）。",
      "text_en": "If you longed the spread YU on Boros two weeks ago, you'd be up about 27% on your margin\n\nThe Dec 25 spread markets (HL-Gate) were priced at \n- 2.25% fixed, 4.07% implied on ETH\n- 2.17% fixed, 4.10% implied on BTC\nYou collect close to double what you paid at every 8 hour…",
      "url": "https://x.com/0xCheeezzyyyy/status/2131960676629573985"
+    },
+    {
+     "id": "tg-978002204",
+     "who_name": "🉐 Crypto Linn",
+     "who_id": "@crypto_linn",
+     "time": "2026-12-13T14:52:08+08:00",
+     "text_zh": "BOROS 第 14 次提及：Crypto Linn 转推称两周前做多 Boros 价差 YU 的保证金收益约 +27%；12 月 25 日 HL-Gate 价差市场定价为 ETH 固定 2.25%/隐含 4.07%、BTC 固定 2.17%/隐含 4.10%，每 8 小时可收取接近所付两倍的金额，13 天保证金收益约 +26.8%（ETH）/+26.5%（BTC）。",
+     "text_en": "If you longed the spread YU on Boros two weeks ago, you'd be up about 27% on your margin\n\nThe Dec 25 spread markets (HL-Gate) were priced at \n- 2.25% fixed, 4.07% implied on ETH\n- 2.17% fixed, 4.10% implied on BTC\nYou collect close to double what you paid at every 8 hour settlement.\nThat's +26.8% ROI on ETH and +26.5% on BTC in 13 days :)",
+     "url": "https://x.com/crypto_linn/status/2132005624351441015"
     }
    ]
   },
@@ -40580,16 +40593,20 @@
    "official_handle": "@BUNTOOAGENT",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-13T13:00:26+08:00",
-   "last_seen_iso": "2026-12-13T13:00:26+08:00",
-   "summary": "BUNTOOAGENT 是 BNB 链上的涂鸦兔子 NFT，总量 3578 个，白名单申请开放中，排行榜前 300 名拿 GTD，邀请一人加 100 XP，入口 buntoo.xyz/whitelist。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-13T15:42:12+08:00",
+   "summary": "BUNTOOAGENT 第2次提及：3,578 个基于 BAP-578 的 Agent 即将登陆 BNB Chain，白名单开放中，入口 buntoo.xyz。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "Kithe",
      "id": "@kuk47377341"
+    },
+    {
+     "name": "二姐",
+     "id": "@erjie22"
     }
    ],
    "tags": [
@@ -40605,13 +40622,22 @@
      "text_zh": "继续继续申请下这个 @BUNTOOAGENT\n\nbnb链上的涂鸦兔子 NFT 总量 3578 个\n\n排行榜前 300 拿 GTD\n\n邀请一个人还能加 100 XP\n\n链接：https://buntoo.xyz/whitelist",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2131977518991523983"
+    },
+    {
+     "id": "tg-978002210",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-13T15:42:12+08:00",
+     "text_zh": "BUNTOOAGENT 第2次提及：3,578 个基于 BAP-578 的 Agent 即将登陆 BNB Chain，白名单开放中，入口 buntoo.xyz。",
+     "text_en": "3,578 BUNTOO Agents built on BAP-578 coming to @BNBCHAIN \n\nWhitelist is open : https://buntoo.xyz",
+     "url": "https://x.com/erjie22/status/2132018224573394965"
     }
    ]
   },
   {
    "slug": "nodepay",
    "name": "Nodepay",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=Nodepay",
    "official_handle": "",
@@ -40645,6 +40671,43 @@
      "url": "https://x.com/yujuhao/status/2131996288149340426"
     }
    ]
+  },
+  {
+   "slug": "bitroot",
+   "name": "Bitroot",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Bitroot",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-13T15:52:45+08:00",
+   "last_seen_iso": "2026-12-13T15:52:45+08:00",
+   "summary": "Bitroot 新项目首提：与 TaskOn 联合圣诞活动，40,000 美元奖励池，2026-12-09 至 2027-01-08 完成任务赚奖励。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "frank",
+     "id": "@Gunzvzz"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002212",
+     "who_name": "frank",
+     "who_id": "@Gunzvzz",
+     "time": "2026-12-13T15:52:45+08:00",
+     "text_zh": "Bitroot 新项目首提：与 TaskOn 联合圣诞活动，40,000 美元奖励池，2026-12-09 至 2027-01-08 完成任务赚奖励。",
+     "text_en": "🎄 Bitroot Christmas Carnival Is Coming! 🎁\n\nWe're excited to announce a special Christmas campaign in collaboration with @taskonxyz!\n\n🔥 $40,000 in rewards are up for grabs!\n\n📅 Campaign Period: December 9, 2026 – January 8, 2027\n\nJoin the celebration, complete quests, earn rewards, and celebrate the holiday season with the Bitroot community!\n\nDon't miss your chance to be part of the Christmas excitement! 🚀\n\n👇 Join Now:\nhttps://t.co/dFMpwzVmch\nLet's make this Christmas unforgettable! ❤️\n\n#Bitroot #TaskOn #ChristmasCampaign #Giveaway",
+     "url": "https://x.com/Gunzvzz/status/2132020877655220715"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -40670,9 +40733,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE、BUNTOOAGENT、Nodepay",
+   "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE、BUNTOOAGENT、Nodepay、Bitroot",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 645 个项目、2216 次有效提及（快照 2026-12-13 14:16）"
+   "雷达累计追踪 646 个项目、2219 次有效提及（快照 2026-12-13 15:54）"
   ]
  }
 }
