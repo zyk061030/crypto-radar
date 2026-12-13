@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-13T20:27:59+08:00",
+ "generated_at_iso": "2026-12-13T20:29:00+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -40861,7 +40861,7 @@
   {
    "slug": "kozmo-rebels",
    "name": "Kozmo Rebels",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Kozmo%20Rebels",
    "official_handle": "",
@@ -40894,6 +40894,44 @@
      "url": "https://x.com/kuk47377341/status/2132074301952049364"
     }
    ]
+  },
+  {
+   "slug": "chatevm",
+   "name": "ChatEVM",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=ChatEVM",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-13T20:28:07+08:00",
+   "last_seen_iso": "2026-12-13T20:28:07+08:00",
+   "summary": "ChatEVM 在以太坊主网上运行小模型，用户输入一句话、模型回复一句，两句对话可铸成 NFT；总量 1 万个、公开铸 9490 个，发帖时已铸 1757 个，入口 chatevm.abxfs.app，单次铸造约耗 1100 万至 1400 万 gas（约 0.0065 至 0.0082 ETH，小费另算）。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@kuk47377341"
+    }
+   ],
+   "tags": [
+    "mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002283",
+     "who_name": "Kithe",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-13T20:28:07+08:00",
+     "text_zh": "补个前几天 @RyleyOh 发的 ChatEVM\n\n在以太坊主网上跑了个小模型，你说一句，它回一句，这两句话就能铸成一个 NFT\n\n点 mint，写一句话，连 ETH 钱包确认\n\n总量 1 万个 公开铸 9490 个\n\n刚看了下，链上目前铸了 1757 个\n\n不过模型是在你铸的这笔交易里跑的，得消耗 1100 万到 1400 万 gas。\n\n刚算了下，铸一个光 gas 就要 0.0065 到 0.0082 ETH，差不多 9.5 到 12 刀，小费另算！\n\n链接：chatevm.abxfs.app",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2132090184627835198"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -40919,9 +40957,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE、BUNTOOAGENT、Nodepay、Bitroot、Pressmarks、Strata、Kozmo Rebels",
+   "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE、BUNTOOAGENT、Nodepay、Bitroot、Pressmarks、Strata、Kozmo Rebels、ChatEVM",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 649 个项目、2228 次有效提及（快照 2026-12-13 20:27）"
+   "雷达累计追踪 650 个项目、2229 次有效提及（快照 2026-12-13 20:29）"
   ]
  }
 }
