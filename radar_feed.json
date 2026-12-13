@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-13T17:54:42+08:00",
+ "generated_at_iso": "2026-12-13T19:26:38+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -6509,12 +6509,12 @@
    "official_handle": "@Reind33r1",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 8,
-   "authors": 5,
+   "score": 4,
+   "mentions": 9,
+   "authors": 6,
    "first_seen_iso": "2026-12-04T18:49:52+08:00",
-   "last_seen_iso": "2026-12-11T21:38:18+08:00",
-   "summary": "Reind33r 是新项目：圣诞主题手绘 NFT 收藏系列，共 5300 件、件件手绘，圣诞节前上线。K ∆F I（@kafisayz）12/04 18:49 转推挖出（第 1 次提及，雷达首次收录）。官方账号 @Reind33r1（原帖作者经核实为官方号），卡片链接直链官方号。无 ticker / CA。K ∆F I 12/04 18:51 第 2 次提及（转推）：Reind33r Campaign 正式上线，可加入 Herd，Campaign 入口 reind33r.xyz/campaigns。泼天的富贵（@Ouh_web1）12/04 21:35 第 3 次提及（新提及者）：Superboard 白名单任务，截止 12 月 7 日 12:30，入口 superboard.xyz/quests。lightdyk（@lightdyk）12/05 20:00 第 4 次提及（新提及者，转推 indak88 @indak88）：GTD 白名单抽奖，留 EVM 地址+转推参与，约 2026-12-06 01:00 截止。Chuk$（@0xdonchuks）12/07 22:02 第 5 次提及（新提及者，转推）：转推项目介绍（5300 件手绘、圣诞节前上线）。Chuk$ 12/07 22:22 第 6 次提及（转推）：Campaign 正式上线、可加入 Herd。Chuk$ 12/07 22:27 第 7 次提及（转推）：官方号称 XP 是进入 Herd 的门槛（积分机制与可参与路径）。累计 7 次提及、4 人提及。Reind33r 第 8 次提及：官方号 @Reind33r1 发起找词活动，共 50 个词、每个词对应一个优惠码且每码最多使用 10 次；原帖未说明优惠码用途、截止时间与使用入口，参与前须经官网 reind33r.xyz 核对。项目为 5300 件手绘圣诞主题 NFT 收藏系列。",
+   "last_seen_iso": "2026-12-13T18:09:22+08:00",
+   "summary": "Reind33r 是新项目：圣诞主题手绘 NFT 收藏系列，共 5300 件、件件手绘，圣诞节前上线。K ∆F I（@kafisayz）12/04 18:49 转推挖出（第 1 次提及，雷达首次收录）。官方账号 @Reind33r1（原帖作者经核实为官方号），卡片链接直链官方号。无 ticker / CA。K ∆F I 12/04 18:51 第 2 次提及（转推）：Reind33r Campaign 正式上线，可加入 Herd，Campaign 入口 reind33r.xyz/campaigns。泼天的富贵（@Ouh_web1）12/04 21:35 第 3 次提及（新提及者）：Superboard 白名单任务，截止 12 月 7 日 12:30，入口 superboard.xyz/quests。lightdyk（@lightdyk）12/05 20:00 第 4 次提及（新提及者，转推 indak88 @indak88）：GTD 白名单抽奖，留 EVM 地址+转推参与，约 2026-12-06 01:00 截止。Chuk$（@0xdonchuks）12/07 22:02 第 5 次提及（新提及者，转推）：转推项目介绍（5300 件手绘、圣诞节前上线）。Chuk$ 12/07 22:22 第 6 次提及（转推）：Campaign 正式上线、可加入 Herd。Chuk$ 12/07 22:27 第 7 次提及（转推）：官方号称 XP 是进入 Herd 的门槛（积分机制与可参与路径）。累计 7 次提及、4 人提及。Reind33r 第 9 次提及：推出 Dora the explorer 特别款，抽中该 1/1 者可从项目金库任选一件 NFT；原帖未给 mint 入口与截止。项目为 5300 件手绘圣诞主题 NFT 收藏系列，圣诞节前上线。",
    "handles": [
     {
      "name": "K ∆F I",
@@ -6527,6 +6527,10 @@
     {
      "name": "0xdonchuks",
      "id": ""
+    },
+    {
+     "name": "lightdyk",
+     "id": "@indak88"
     }
    ],
    "tags": [
@@ -6604,6 +6608,15 @@
      "text_zh": "Reind33r 第 8 次提及：官方号 @Reind33r1 发起找词活动，共 50 个词、每个词对应一个优惠码且每码最多使用 10 次；原帖未说明优惠码用途、截止时间与使用入口，参与前须经官网 reind33r.xyz 核对。项目为 5300 件手绘圣诞主题 NFT 收藏系列。",
      "text_en": "Find the missing words ❔\n\nThere are 50 words in total, each word represents a coupon code and has a limit of 10 usage max.\n\nBreak a horn 🦌",
      "url": "https://x.com/indak88/status/2131382978718969867"
+    },
+    {
+     "id": "tg-978002248",
+     "who_name": "lightdyk",
+     "who_id": "@indak88",
+     "time": "2026-12-13T18:09:22+08:00",
+     "text_zh": "Reind33r 第 9 次提及：推出 Dora the explorer 特别款，抽中该 1/1 者可从项目金库任选一件 NFT；原帖未给 mint 入口与截止。项目为 5300 件手绘圣诞主题 NFT 收藏系列，圣诞节前上线。",
+     "text_en": "Reind33r Dora the explorer Special\n\nWho ever pulls this 1/1 can choose one NFT to swipe from our vault\n\nBreak a horn 🦌",
+     "url": "https://x.com/indak88/status/2132055257240985668"
     }
    ]
   },
@@ -40606,12 +40619,12 @@
    "official_handle": "@BUNTOOAGENT",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 2,
-   "authors": 2,
+   "score": 9,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-12-13T13:00:26+08:00",
-   "last_seen_iso": "2026-12-13T15:42:12+08:00",
-   "summary": "BUNTOOAGENT 第2次提及：3,578 个基于 BAP-578 的 Agent 即将登陆 BNB Chain，白名单开放中，入口 buntoo.xyz。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-13T19:08:43+08:00",
+   "summary": "BUNTOOAGENT 第3次提及：Chuk$ 已加入其 BNB Chain 白名单，入口 buntoo.xyz/whitelist（博主邀请链接）。累计 3 次提及、3 人提及。",
    "handles": [
     {
      "name": "Kithe",
@@ -40620,6 +40633,10 @@
     {
      "name": "二姐",
      "id": "@erjie22"
+    },
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
     }
    ],
    "tags": [
@@ -40644,6 +40661,15 @@
      "text_zh": "BUNTOOAGENT 第2次提及：3,578 个基于 BAP-578 的 Agent 即将登陆 BNB Chain，白名单开放中，入口 buntoo.xyz。",
      "text_en": "3,578 BUNTOO Agents built on BAP-578 coming to @BNBCHAIN \n\nWhitelist is open : https://buntoo.xyz",
      "url": "https://x.com/erjie22/status/2132018224573394965"
+    },
+    {
+     "id": "tg-978002259",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-13T19:08:43+08:00",
+     "text_zh": "BUNTOOAGENT 第3次提及：Chuk$ 已加入其 BNB Chain 白名单，入口 buntoo.xyz/whitelist（博主邀请链接）。",
+     "text_en": "I just joined the BUNTOO whitelist on BNB Chain. @BUNTOOAGENT\n\nJoin with my link: https://buntoo.xyz/whitelist/?ref=0xdonchuks",
+     "url": "https://x.com/0xdonchuks/status/2132070201470464245"
     }
    ]
   },
@@ -40763,7 +40789,7 @@
   {
    "slug": "strata",
    "name": "Strata",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Strata",
    "official_handle": "",
@@ -40796,6 +40822,43 @@
      "url": "https://x.com/jonze100/status/2132051394127380859"
     }
    ]
+  },
+  {
+   "slug": "kozmo-rebels",
+   "name": "Kozmo Rebels",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Kozmo%20Rebels",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-13T19:25:01+08:00",
+   "last_seen_iso": "2026-12-13T19:25:01+08:00",
+   "summary": "Kozmo Rebels 白名单查询已开：填过白单者贴钱包可查 GTD/FCFS 资格，合格钱包开铸前 24 小时加入 OpenSea，铸造价 0.001 ETH，入口 kozmorebels.xyz/checker。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@kuk47377341"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002263",
+     "who_name": "Kithe",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-13T19:25:01+08:00",
+     "text_zh": "Kozmo Rebels 可以查白了 去看看\n\n之前填过白单的 贴上钱包地址就能查\n\n能看到自己是 GTD 还是 FCFS\n\n合格的钱包 开铸前 24 小时会加到 OpenSea\n\n很遗憾没有拿到白🤣 价格是0.001 ETH 有资格的老师们自辨了！\n\n链接：https://kozmorebels.xyz/checker",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2132074301952049364"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -40821,9 +40884,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE、BUNTOOAGENT、Nodepay、Bitroot、Pressmarks、Strata",
+   "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE、BUNTOOAGENT、Nodepay、Bitroot、Pressmarks、Strata、Kozmo Rebels",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 648 个项目、2222 次有效提及（快照 2026-12-13 17:54）"
+   "雷达累计追踪 649 个项目、2225 次有效提及（快照 2026-12-13 19:26）"
   ]
  }
 }
