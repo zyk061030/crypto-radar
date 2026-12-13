@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-13T16:45:25+08:00",
+ "generated_at_iso": "2026-12-13T17:54:42+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -40725,7 +40725,7 @@
   {
    "slug": "pressmarks",
    "name": "Pressmarks",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Pressmarks",
    "official_handle": "",
@@ -40759,6 +40759,43 @@
      "url": "https://x.com/erjie22/status/2132033641224220939"
     }
    ]
+  },
+  {
+   "slug": "strata",
+   "name": "Strata",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Strata",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-13T17:54:05+08:00",
+   "last_seen_iso": "2026-12-13T17:54:05+08:00",
+   "summary": "Strata 是 Solana 代币组队竞速游戏，将参加 CoinGecko 与 Superteam Longtail 黑客松，已可通过 strata.greyy.cc 游玩；每 2 小时一轮，玩家押注四支代币队伍（Vault、Trend、Micro 等），靠判断风险而非只看价格取胜。原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "jonze.",
+     "id": "@jonze100"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002243",
+     "who_name": "jonze.",
+     "who_id": "@jonze100",
+     "time": "2026-12-13T17:54:05+08:00",
+     "text_zh": "Strata 是 Solana 代币组队竞速游戏，将参加 CoinGecko 与 Superteam Longtail 黑客松，已可通过 strata.greyy.cc 游玩；每 2 小时一轮，玩家押注四支代币队伍（Vault、Trend、Micro 等），靠判断风险而非只看价格取胜。原帖未给官方号、ticker 或 CA。",
+     "text_en": "I'll be submitting Strata for the Coingecko & Superteam Longtail hackathon. \n\nPlay: https://strata.greyy.cc\n\nStrata is a Solana game where players back a team of tokens and win by reading risk, not just price.\n\nEvery 2 hours a new race starts. Four teams (Vault, Trend, Micro,…",
+     "url": "https://x.com/jonze100/status/2132051394127380859"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -40784,9 +40821,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE、BUNTOOAGENT、Nodepay、Bitroot、Pressmarks",
+   "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE、BUNTOOAGENT、Nodepay、Bitroot、Pressmarks、Strata",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 647 个项目、2221 次有效提及（快照 2026-12-13 16:45）"
+   "雷达累计追踪 648 个项目、2222 次有效提及（快照 2026-12-13 17:54）"
   ]
  }
 }
