@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-13T08:25:35+08:00",
+ "generated_at_iso": "2026-12-13T09:16:32+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -579,7 +579,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-10T09:04:53+08:00",
@@ -616,7 +616,7 @@
    "official_handle": "@AgentIDAI_MEME",
    "ticker": "$AI",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-10T08:37:51+08:00",
@@ -712,16 +712,20 @@
    "official_handle": "@Ordcraft_World",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 2,
-   "authors": 1,
+   "score": 3,
+   "mentions": 3,
+   "authors": 2,
    "first_seen_iso": "2026-12-10T00:22:55+08:00",
-   "last_seen_iso": "2026-12-10T00:23:48+08:00",
-   "summary": "Ordcraft 新项目首提：官方号 @Ordcraft_World 以泰坦 lore 预告其世界观并给出入口 ordcraft.world；供应量、mint 价格与日期等细节尚未公布。Chuk$（@0xdonchuks）12/10 00:23 第 2 次提及：已加入 The Fall of Vaelor 并领取 Frostcrown 席位，入口 ordcraft.world，席位总量、领取截止与后续 mint 细节未公布。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-13T08:33:19+08:00",
+   "summary": "Ordcraft 新项目首提：官方号 @Ordcraft_World 以泰坦 lore 预告其世界观并给出入口 ordcraft.world；供应量、mint 价格与日期等细节尚未公布。Chuk$（@0xdonchuks）12/10 00:23 第 2 次提及：已加入 The Fall of Vaelor 并领取 Frostcrown 席位，入口 ordcraft.world，席位总量、领取截止与后续 mint 细节未公布。累计 2 次提及、1 人提及。Ordcraft 第 3 次提及：观心合作抽 6 个白名单名额，点赞转发评论、关注 @8x8x8_x 与 @Ordcraft_World 并留 bc1p 地址参与，发布后 24 小时开奖；项目为比特币 Ordinals 像素风 PFP，总量 3333 个 Souls 分属四个阵营，白名单与公开铸造价格官方尚未公布。",
    "handles": [
     {
      "name": "0xdonchuks",
      "id": ""
+    },
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
     }
    ],
    "tags": [
@@ -745,6 +749,15 @@
      "text_zh": "Ordcraft 第 2 次提及：Chuk$ 自述已加入其 The Fall of Vaelor 并领取 Frostcrown 席位，参与入口 ordcraft.world，项目账号 @Ordcraft_World 由原帖正文确认；席位总量、领取截止与后续 mint 细节未公布。",
      "text_en": "Joined @Ordcraft_World: The Fall of Vaelor\n\nI have claimed my seat in Frostcrown. I kneel to no living king!\n\nHave you claimed yours? https://ordcraft.world",
      "url": "https://x.com/0xdonchuks/status/2130699939000770875"
+    },
+    {
+     "id": "tg-978002138",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-13T08:33:19+08:00",
+     "text_zh": "抽6个WL\n\nOrdcraft 是比特币 Ordinals 上的像素风 PFP，故事是暗黑奇幻「The Fall of Vaelor」，3333 个 Souls 分属四个阵营。\n\n铸造信息：\n· 总量：3333\n· 白名单权益：获得白名单铸造资格\n· 费用：官方尚未公布白名单和公开铸造的价格\n\n这次合作抽出 6 个白名单，发布后 24 小时开奖。\n\n参与方式：\n· 一键三连：点赞、转发、评论\n· 关注 @8x8x8_x 和 @Ordcraft_World\n· 评论区留下 bc1p 地址 x.com/Ordcraft_World…",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2131910291860721771"
     }
    ]
   },
@@ -8838,7 +8851,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 5,
    "authors": 3,
    "first_seen_iso": "2026-12-02T19:43:14+08:00",
@@ -10241,7 +10254,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 27,
    "authors": 13,
    "first_seen_iso": "2026-12-01T00:13:17+08:00",
@@ -33073,7 +33086,7 @@
    "official_handle": "@jagerbnb_",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 42,
    "authors": 3,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -33492,7 +33505,7 @@
    "official_handle": "@Agentic_coin",
    "ticker": "$AGC",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 29,
    "authors": 4,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -40240,7 +40253,7 @@
   {
    "slug": "ordilink",
    "name": "OrdiLink",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/OrdiLinkTrade",
    "official_handle": "@OrdiLinkTrade",
@@ -40273,6 +40286,42 @@
      "url": "https://x.com/8x8x8_x/status/2131896588738138426"
     }
    ]
+  },
+  {
+   "slug": "solstice",
+   "name": "Solstice",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Solstice",
+   "official_handle": "",
+   "ticker": "$SLX",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-13T09:15:01+08:00",
+   "last_seen_iso": "2026-12-13T09:15:01+08:00",
+   "summary": "Solstice 首提：第 3 季 SLX 开放申领，须使用之前领取过 SLX 的钱包，入口 claim.solstice.finance；博主称价格已跌、FDV 仅 2200 万美元。原帖未给官方号与 CA，领取前认准该域名、谨防仿冒申领页。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "airdrop"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002144",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-13T09:15:01+08:00",
+     "text_zh": "Solstice 第 3 季 SLX 开放申领\n\n要求：使用之前领取过 SLX 的钱包\n\n领取地址：https://claim.solstice.finance\n\n价格已跌麻，FDV仅：2200万美元",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2131920790195171462"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -40298,9 +40347,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Unicity、OrdiLink",
+   "今日新上站项目：Unicity、OrdiLink、Solstice",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 638 个项目、2199 次有效提及（快照 2026-12-13 08:25）"
+   "雷达累计追踪 639 个项目、2201 次有效提及（快照 2026-12-13 09:16）"
   ]
  }
 }
