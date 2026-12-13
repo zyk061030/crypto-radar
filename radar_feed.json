@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-13T20:29:00+08:00",
+ "generated_at_iso": "2026-12-14T01:44:39+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -11,7 +11,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x4cc079b58a6977760953ae2dfe38fd74a2fe7777",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-10T21:22:09+08:00",
@@ -51,7 +51,7 @@
    "official_handle": "@proto_xyz",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-10T21:22:01+08:00",
@@ -97,7 +97,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-10T21:06:39+08:00",
@@ -1434,7 +1434,7 @@
    "official_handle": "@MaskOff_BTC",
    "ticker": null,
    "ca": null,
-   "score": 13,
+   "score": 7,
    "mentions": 7,
    "authors": 6,
    "first_seen_iso": "2026-12-09T00:35:10+08:00",
@@ -8551,12 +8551,12 @@
    "official_handle": "@vibevibefun",
    "ticker": "$VIBEVIBE",
    "ca": null,
-   "score": 3,
-   "mentions": 12,
-   "authors": 2,
+   "score": 7,
+   "mentions": 14,
+   "authors": 3,
    "first_seen_iso": "2026-11-10T20:12:51+08:00",
-   "last_seen_iso": "2026-12-13T02:23:21+08:00",
-   "summary": "vibevibefun（@vibevibefun）公售细节出来了：总共只募 $300k，其中 $200k 进流动性；发售 FDV $6M，上线 $7.5M；要 KYC，通过就能参加，周四 11-12 开卖。注册方式说今天公布，刚才查了还没出，今晚盯着，有链接第一时间告诉你，KYC 可以先备着。AKAKAY.eth（@AKAKAY04）11/10 20:12 发帖挖出（第 1 次提及）。流星 11/10 20:53 第 2 次提及：$VIBEVIBE 这周四（11 月 12 日）公售，需要 KYC，具体细节还没有公布；公售估值 600W，TGE 起始估值 750W；计划募 30W，拿 20W 去加池，公售份额发币时全解锁；这个项目内测已经几个月了，博主搞了一批号冲空投和 NFT。XXLB（@xxlb_）11/10 22:09 在「11.10 土狗节目单」第 3 次提及：11/12 vibe vibe 公售，前 Seedify 团队做的 Robinhood 链发射台，募 30 万 U（其中 20 万进池子），发售估值 600 万、上线 750 万 U，要 KYC。melo₿oy｜甜瓜男孩（@_mlnbro）11/11 07:49 第 4 次提及：公售页已上线，2026-11-12 21:00 开售，需 KYC。币天天（@xiaofeilong99）11/11 10:13 在 Alpha 日报第 5 次提及：公售登记已开放，分配为社区 47.5%、$SPARK 持有人 25%、公售 5%、测试网 5%，公售 600 万 FDV、TGE 750 万 FDV，公售份额 TGE 基本全解锁。spark🌟（@spark888）11/11 17:29 第 6 次提及：公售细节——明晚 2026-11-12 21:00 开售，公售价 $0.006（600 万 FDV），TGE 按 750 万 FDV 起；代币经济学：公售 5%、生态增长 1.8%（TGE 释放 20%）、SPARK 持有人 25%（TGE 100% 释放，快照尚未做）；参加需 KYC；NFT 待 TGE 后开启。星辰（@xinchne_eth）11/11 21:18 第 7 次提及（与 Squeekchain 第 15 次同一条推文）：$VIBEVIBE 公售 2026-11-12 21:00 开，总量 10 亿、发售按 600 万估值、开盘 750 万；可以先登记意向，不用先付钱也不用白名单；买完再 KYC，公售部分开盘全部解锁；TGE 还要等 Uniswap 过 hooks，具体日期未定；测网还开着，官方说测网用户能拿 5% 供给；入口 vibevibe.fun。Joeyyy（@0xLittlejoey）12/03 05:13 第 8 次提及：转推 $VIBEVIBE 公售白名单活动——质押 $1,000 以上并分享质押卡，可抢 250 个免费 WL，质押截止 13:00 UTC（北京时间 21:00）。zhiluo（@zhiluo12138）12/03 13:39 第 9 次提及（新提及者）：已认购 1000 美元，Rare 档暂列前 12%。每日空投（@yujuhao）12/03 18:48 第 10 次提及（新提及者）：第一季玩家可领取密封盒子。每日空投（@yujuhao）12/09 14:20 第 11 次提及：第 2 赛季开启，常规排行榜奖励为代币总量 1%、公会榜 0.5%（公会前 50 名重点奖励），本周上线钱包提交系统，可申领第 1、2 赛季奖励。累计 11 次提及、10 人提及。官方号 @vibevibefun（出自原帖）。ticker $VIBEVIBE，无 CA。vibevibefun 第 12 次提及：Builder Foundry 构建入口 vibevibe.fun/foundry 开放参与，Joeyyy 已在其中做出可选角色、币种与情绪并下载分享卡片的工具。",
+   "last_seen_iso": "2026-12-13T22:22:04+08:00",
+   "summary": "vibevibefun（@vibevibefun）公售细节出来了：总共只募 $300k，其中 $200k 进流动性；发售 FDV $6M，上线 $7.5M；要 KYC，通过就能参加，周四 11-12 开卖。注册方式说今天公布，刚才查了还没出，今晚盯着，有链接第一时间告诉你，KYC 可以先备着。AKAKAY.eth（@AKAKAY04）11/10 20:12 发帖挖出（第 1 次提及）。流星 11/10 20:53 第 2 次提及：$VIBEVIBE 这周四（11 月 12 日）公售，需要 KYC，具体细节还没有公布；公售估值 600W，TGE 起始估值 750W；计划募 30W，拿 20W 去加池，公售份额发币时全解锁；这个项目内测已经几个月了，博主搞了一批号冲空投和 NFT。XXLB（@xxlb_）11/10 22:09 在「11.10 土狗节目单」第 3 次提及：11/12 vibe vibe 公售，前 Seedify 团队做的 Robinhood 链发射台，募 30 万 U（其中 20 万进池子），发售估值 600 万、上线 750 万 U，要 KYC。melo₿oy｜甜瓜男孩（@_mlnbro）11/11 07:49 第 4 次提及：公售页已上线，2026-11-12 21:00 开售，需 KYC。币天天（@xiaofeilong99）11/11 10:13 在 Alpha 日报第 5 次提及：公售登记已开放，分配为社区 47.5%、$SPARK 持有人 25%、公售 5%、测试网 5%，公售 600 万 FDV、TGE 750 万 FDV，公售份额 TGE 基本全解锁。spark🌟（@spark888）11/11 17:29 第 6 次提及：公售细节——明晚 2026-11-12 21:00 开售，公售价 $0.006（600 万 FDV），TGE 按 750 万 FDV 起；代币经济学：公售 5%、生态增长 1.8%（TGE 释放 20%）、SPARK 持有人 25%（TGE 100% 释放，快照尚未做）；参加需 KYC；NFT 待 TGE 后开启。星辰（@xinchne_eth）11/11 21:18 第 7 次提及（与 Squeekchain 第 15 次同一条推文）：$VIBEVIBE 公售 2026-11-12 21:00 开，总量 10 亿、发售按 600 万估值、开盘 750 万；可以先登记意向，不用先付钱也不用白名单；买完再 KYC，公售部分开盘全部解锁；TGE 还要等 Uniswap 过 hooks，具体日期未定；测网还开着，官方说测网用户能拿 5% 供给；入口 vibevibe.fun。Joeyyy（@0xLittlejoey）12/03 05:13 第 8 次提及：转推 $VIBEVIBE 公售白名单活动——质押 $1,000 以上并分享质押卡，可抢 250 个免费 WL，质押截止 13:00 UTC（北京时间 21:00）。zhiluo（@zhiluo12138）12/03 13:39 第 9 次提及（新提及者）：已认购 1000 美元，Rare 档暂列前 12%。每日空投（@yujuhao）12/03 18:48 第 10 次提及（新提及者）：第一季玩家可领取密封盒子。每日空投（@yujuhao）12/09 14:20 第 11 次提及：第 2 赛季开启，常规排行榜奖励为代币总量 1%、公会榜 0.5%（公会前 50 名重点奖励），本周上线钱包提交系统，可申领第 1、2 赛季奖励。累计 11 次提及、10 人提及。官方号 @vibevibefun（出自原帖）。ticker $VIBEVIBE，无 CA。vibevibefun 第 14 次提及：钱包提交入口已开放（bg.vibevibe.fun 左下角），第一季玩家可提交钱包，第二季进行中；原帖未给提交截止。",
    "handles": [
     {
      "name": "AKAKAY04",
@@ -8593,6 +8593,14 @@
     {
      "name": "zhiluo12138",
      "id": ""
+    },
+    {
+     "name": "Joeyyy",
+     "id": "@0xLittlejoey"
+    },
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
     }
    ],
    "tags": [
@@ -8707,6 +8715,24 @@
      "text_zh": "vibevibefun 第 12 次提及：Builder Foundry 构建入口 vibevibe.fun/foundry 开放参与，Joeyyy 已在其中做出可选角色、币种与情绪并下载分享卡片的工具。",
      "text_en": "built a little thing for the v/v fam!\n\npick your viber, pick your coin, pick your mood.\ndownload the card and post your call\n\nBTC maxis, SOL degens, HYPE enjoyers, all welcome. no stablecoins allowed tho\n\nmake yours here: muse.ai/s/kartu-saham-…\n\nbuilding this inside the @vibevibefun Builder Foundry, come build with us: vibevibe.fun/foundry",
      "url": "https://x.com/0xLittlejoey/status/2131817186440388798"
+    },
+    {
+     "id": "tg-978002287",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-13T20:44:57+08:00",
+     "text_zh": "vibevibefun 第 13 次提及：今日宠物箱活动共 23 个白名单名额——从岛屿包裹（或稀有度提升的 leprechaun 包）开出宠物箱、游戏结束保存卡片并分享到 X 并标记官方，其中 20 个名额至少 10 个给 battlepass 皮肤佩戴者（由 Grok 挑选），另 3 个给今日开出 Mythic 宠物箱者（超 3 人由 Grok 挑选）；入口 bg.vibevibe.fun，截止 2026-12-13 23:59 UTC（北京时间 12-14 07:59）。",
+     "text_en": "vibe vibers, we got something for pet crate hunters today until 23:59 UTC\n\n1. get a pet crate from island packages (or rarity boosted leprechaun packes)\n2. at the end of the game save your card\n3. share it on X tagging us\n\nthere will be 20 WLs for this, with minimum 10 for battlepass skin wearers (picked by Grok)\n\nas well as 3 WLs for those finding a Mythic pet crate within today (if more than 3 people find, will be picked by Grok)\n\naltogether 23 WLs!\n\nplay now at bg.vibevibe.fun\nno downloads / just vibes",
+     "url": "https://x.com/0xLittlejoey/status/2132094416768926059"
+    },
+    {
+     "id": "tg-978002309",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-13T22:22:04+08:00",
+     "text_zh": "赶紧去提交你的钱包\n\n@vibevibefun 开放了钱包提交入口\n\n提交：https://bg.vibevibe.fun/\n\n进去左下角就可以看到提交的入口\n\n玩了第一季的可以去提交了\n\n现在是第二季进行中\n\n每天就是没事干，玩玩游戏",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2132118806978080804"
     }
    ]
   },
@@ -8963,7 +8989,7 @@
    "official_handle": "@nillion",
    "ticker": "$NIL",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-02T19:30:25+08:00",
@@ -16184,7 +16210,7 @@
    "official_handle": "@RGB_Stone",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 39,
    "authors": 4,
    "first_seen_iso": "2026-11-23T06:04:57+08:00",
@@ -30241,7 +30267,7 @@
    "official_handle": "@boros_fi",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 6,
    "mentions": 14,
    "authors": 3,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
@@ -37286,7 +37312,7 @@
    "official_handle": "@meetmotes",
    "ticker": "$MOTES",
    "ca": null,
-   "score": 10,
+   "score": 7,
    "mentions": 47,
    "authors": 3,
    "first_seen_iso": "2026-11-07T09:13:13+08:00",
@@ -39918,12 +39944,12 @@
    "official_handle": "@bignblocky",
    "ticker": null,
    "ca": null,
-   "score": 16,
-   "mentions": 6,
-   "authors": 2,
+   "score": 19,
+   "mentions": 7,
+   "authors": 3,
    "first_seen_iso": "2026-12-12T15:57:06+08:00",
-   "last_seen_iso": "2026-12-13T19:37:57+08:00",
-   "summary": "Big N Blocky 第6次提及：铸造日已定，2026-12-14 20:30（北京时间，12:30 UTC）在 OpenSea launchpad 上线，白名单于同日 19:30（北京时间，11:30 UTC）关闭，价格见官网；配套游戏 Block Time 已上线，2,000+ 玩家、468,000+ 层堆叠，升级路径 FCFS 到 Whitelist 到 GTD，靠在 X 发真实内容、玩游戏、使用生态升级，团队人工审核、无机器人与自动批准；此前信息为 BNB Chain 2,621 个角色、GTD 免费/白名单 0.0034 BNB/FCFS 与公开 0.0045 BNB，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对入口。累计 6 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-13T20:39:38+08:00",
+   "summary": "Big N Blocky 第7次提及：vivimoney 称 BNB Chain 上有大动作，给出官方号 @bignblocky 与白名单参与链接 bignblocky.xyz/c/FJyrZmhsJS；第6次已定铸造日为2026-12-14 20:30（北京时间）OpenSea launchpad 上线、白名单同日19:30关闭，2,621个角色、GTD免费/白名单0.0034 BNB/FCFS与公开0.0045 BNB，原帖未给 ticker 或 CA，参与前经官方号核对链接。累计 7 次提及、3 人提及。",
    "handles": [
     {
      "name": "frank",
@@ -39932,6 +39958,10 @@
     {
      "name": "二姐",
      "id": "@erjie22"
+    },
+    {
+     "name": "vivimoney AI交易分析师 Bluebird🕊️",
+     "id": "@vivimoneya"
     }
    ],
    "tags": [
@@ -39993,6 +40023,15 @@
      "text_zh": "Big N Blocky 第6次提及：铸造日已定，2026-12-14 20:30（北京时间，12:30 UTC）在 OpenSea launchpad 上线，白名单于同日 19:30（北京时间，11:30 UTC）关闭，价格见官网；配套游戏 Block Time 已上线，2,000+ 玩家、468,000+ 层堆叠，升级路径 FCFS 到 Whitelist 到 GTD，靠在 X 发真实内容、玩游戏、使用生态升级，团队人工审核、无机器人与自动批准；此前信息为 BNB Chain 2,621 个角色、GTD 免费/白名单 0.0034 BNB/FCFS 与公开 0.0045 BNB，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对入口。",
      "text_en": "Mint day is set. \n\nBig N Blocky goes live on the OpenSea launchpad. \n14 Dec, 12:30 UTC .\n\nWhitelist closes 1 hour before, at 11:30 UTC. Prices are on the site.\n\nBlock Time is live: 2,000+ players, 468,000+ floors stacked. The giants can plug into the game. \nWe're upgrading it every day.\n\nWant a better round? Climb it. \nFCFS → Whitelist → GTD. \n\nPost real content on X, play the game, use the blocky ecosystem.\n\nEvery upgrade is reviewed by hand by our team. \nNo bots. \nNo auto-approvals. \nNo AI. \n\nWe're watching everything.",
      "url": "https://x.com/erjie22/status/2132077551308939763"
+    },
+    {
+     "id": "tg-978002285",
+     "who_name": "vivimoney AI交易分析师 Bluebird🕊️",
+     "who_id": "@vivimoneya",
+     "time": "2026-12-13T20:39:38+08:00",
+     "text_zh": "Big N Blocky 第7次提及：vivimoney 称 BNB Chain 上有大动作，给出官方号 @bignblocky 与白名单参与链接 bignblocky.xyz/c/FJyrZmhsJS；第6次已定铸造日为2026-12-14 20:30（北京时间）OpenSea launchpad 上线、白名单同日19:30关闭，2,621个角色、GTD免费/白名单0.0034 BNB/FCFS与公开0.0045 BNB，原帖未给 ticker 或 CA，参与前经官方号核对链接。",
+     "text_en": "Something huge is going up on BNB Chain. @bignblocky https://bignblocky.xyz/c/FJyrZmhsJS",
+     "url": "https://x.com/vivimoneya/status/2132093077389214151"
     }
    ]
   },
@@ -40898,7 +40937,7 @@
   {
    "slug": "chatevm",
    "name": "ChatEVM",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=ChatEVM",
    "official_handle": "",
@@ -40932,11 +40971,54 @@
      "url": "https://x.com/kuk47377341/status/2132090184627835198"
     }
    ]
+  },
+  {
+   "slug": "tallyproof",
+   "name": "tallyproof",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=tallyproof",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-14T01:43:18+08:00",
+   "last_seen_iso": "2026-12-14T01:43:18+08:00",
+   "summary": "tallyproof 是新上线的 Solana USDC 付款核对工具，可将到账金额与奈拉、美元、英镑或欧元发票逐笔核对，并识别重复付款链接；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "jonze.",
+     "id": "@jonze100"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002324",
+     "who_name": "jonze.",
+     "who_id": "@jonze100",
+     "time": "2026-12-14T01:43:18+08:00",
+     "text_zh": "tallyproof 是新上线的 Solana USDC 付款核对工具，可将到账金额与奈拉、美元、英镑或欧元发票逐笔核对，并识别重复付款链接；原帖未给官方号、ticker 或 CA。",
+     "text_en": "a client sends you a successful transaction. did you get the full amount?\n\ni built tallyproof to check solana usdc payments against invoices in naira, dollars, pounds or euros. it also catches duplicate links.\n\nhttps://t.co/395H2Fnll1\n@coingecko_api @superteam",
+     "url": "https://x.com/jonze100/status/2132169491056611605"
+    }
+   ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/13",
+  "date": "2026/12/14",
   "top3_focus": [
+   {
+    "slug": "big-n-blocky",
+    "name": "Big N Blocky",
+    "archetype": "whitelist · mint",
+    "focus_question": "Big N Blocky 第7次提及：vivimoney 称 BNB Chain 上有大动作，给出官方号 @bignblocky 与白名单参与链接 bignblocky.xyz/c/FJyrZmhsJS；第6次已定铸造日为2026-12-14 20:30（北京时间）OpenSea launchpad 上线、白名单同日19:30关闭，2,621个角色、GTD免费/白名单0.0034 BNB/FCFS与公开0.0045 BNB，原帖未给 ticker 或 CA，参与前经官方号核对链接。"
+   },
    {
     "slug": "chainworks",
     "name": "Chainworks",
@@ -40944,22 +41026,16 @@
     "focus_question": "Chainworks 第 5 次提及：AKAKAY.eth 提醒用过 OpenSea 手机 App 的用户查看是否有 Chainworks 白名单，称可白嫖 100 多 U，并给出合集入口 opensea.io/collection/chainworks-opensea-x-bnb；资格与铸造以 OpenSea 官方移动端及合集页为准。"
    },
    {
-    "slug": "big-n-blocky",
-    "name": "Big N Blocky",
-    "archetype": "whitelist · mint",
-    "focus_question": "Big N Blocky 第6次提及：铸造日已定，2026-12-14 20:30（北京时间，12:30 UTC）在 OpenSea launchpad 上线，白名单于同日 19:30（北京时间，11:30 UTC）关闭，价格见官网；配套游戏 Block Time 已上线，2,000+ 玩家、468,000+ 层堆叠，升级路径 FCFS 到 Whitelist 到 GTD，靠在 X 发真实内容、玩游戏、使用生态升级，团队人工审核、无机器人与自动批准；此前信息为 BNB Chain 2,621 个角色、GTD 免费/白名单 0.0034 BNB/FCFS 与公开 0.0045 BNB，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对入口。"
-   },
-   {
-    "slug": "mask-off",
-    "name": "MASK/OFF",
-    "archetype": "whitelist · mint",
-    "focus_question": "MASK/OFF 新项目首提：比特币 RGB 上首个街头文化 PFP 系列 Night City 即将开放，五大街区面具主题、隐藏身份仅持有者可揭晓；现送出 5 个免费 mint 白名单名额，评论区留 Taproot 钱包并点赞转发参与；官网 maskoff.cc，铸造日期与总供应未公布。"
+    "slug": "coinw",
+    "name": "CoinW",
+    "archetype": "mechanism · TGE",
+    "focus_question": "CoinW 第 3 次提及：平台币 CWC 开启交易认购，总量 2 亿枚固定不增发，分配为空投 40%、核心贡献者 25%、生态发展基金 25%、团队激励 10%，各部分按规则锁定与释放；早期主要通过邀请挖矿、交易挖矿、交易回撤挖矿和生态贡献挖矿获得，前期流通量有限。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE、BUNTOOAGENT、Nodepay、Bitroot、Pressmarks、Strata、Kozmo Rebels、ChatEVM",
-   "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 650 个项目、2229 次有效提及（快照 2026-12-13 20:29）"
+   "今日新上站项目：tallyproof",
+   "当前热度最高：Big N Blocky（指数 19，7 次提及）",
+   "雷达累计追踪 651 个项目、2233 次有效提及（快照 2026-12-14 01:44）"
   ]
  }
 }
