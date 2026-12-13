@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-14T01:44:39+08:00",
+ "generated_at_iso": "2026-12-14T05:58:32+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -6991,11 +6991,11 @@
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 29,
+   "mentions": 30,
    "authors": 5,
    "first_seen_iso": "2026-12-04T07:30:37+08:00",
-   "last_seen_iso": "2026-12-13T07:36:14+08:00",
-   "summary": "Satlings 向 RGBStone Diamond Hands 快照抽出的 150 个免费铸造名额已公布结果：以区块 979,000 哈希为种子、按 Stone Honor 积分分层独立抽签（S/A/B 各 40、C 档 30，快照 3,278 个活跃封存地址），可在 satlings.xyz/check 核对钱包；白名单免费铸造已于 12/7 00:00 在 SatSea 开铸。观心 12/07 07:30 在 BTC 生态日报 No.068 里第 14 次提及：白名单免费铸造提前到 12 月 7 日北京时间中午 12:00 截止（原定 24 小时档期缩短）、过期作废，随后切公售（6,000 sats/个、每地址限 3 个、持续到 12 月 9 日 24:00）；开铸后约已铸 1,191/3,333、持有人 1,037，白单查询页须显示 SPOT BANKED 才算中白单。观心 12/07 08:28 第 15 次提及：已持有的可去 satlings.xyz/dig 挖矿（填持有 NFT 的钱包地址、编号 1–3333 与对应物种，每只每个区块挖一次并登记 Book of Finds，同物种矿脉产量翻倍，可用官网提示词交 AI 代理按区块哈希补挖）；现在挖的是矿石积分，比特币区块 980,000（约 6 天后）做持仓快照，之后开放 $SATLINGS 领取与矿石兑换，快照只认届时持仓钱包；稀有度黄金 10 只最稀、幽灵 366 只次之。二姐（@erjie22）12/07 08:54 第 16 次提及：复盘昨日抢 Satlings NFT 实测，用 Muse 与 Claude 各以 20 个号抢、各自只抢到 1 个，群内用 Grok Bot 的 20 个号抢到 18 个。二姐（@erjie22）12/07 11:34 第 17 次提及：免费领取今天中午 12:00 截止，12:00 开公售（每个钱包最多买 3 个、1 个约 2.8 美元）；挖矿已开始、只有持有 Satling 才能挖（每个区块挖一次、填持有 Satling 的钱包地址），比特币挖到第 980,000 个区块时官方快照、届时持有人可领 $SATLINGS 代币。Kithe（@kuk47377341）12/07 11:46 第 18 次提及：挖矿教程（satlings.xyz/dig 填地址、编号与种族点 Dig，种族与矿脉对上产量翻倍，出结果点 Record My Find 提交；现在挖 Ore、开放领取后换 $SATLINGS），今日 12:00 公售 6,000 sats 一只、每钱包最多 3 只。观心☯️（@8x8x8_x）12/07 12:01 第 19 次提及：公售正式开启，单价约 2.82 美元、单地址限铸 3 个，目前仍有余量、无白名单也可打，入口 satsea.xyz。二姐（@erjie22）12/07 20:47 第 20 次提及：⚠️风险警示：979,000 区块 300 个白名单 38 秒被脚本抢满、今日公售 3 分钟售罄且筹码集中于个别人（一人几百个），配图二级挂单 0.00013 BTC（约 6.13 美元），持有人表示再等三天不行就撤。观心☯️（@8x8x8_x）12/08 07:00 第 21 次提及：12/8 日报——已铸完 3,333 枚、持有人 1,763；Diamond Hands 已封存 1,369 枚、652 人参与，早鸟加成 25% 至 12 月 13 日；官方已在 RGBmap 注册合集，下一步为区块 980,000 快照；挖矿 Book of Finds 已验证矿石 1,047,128、1,989 只 Satling 在矿中，数据同步至区块 979,152。观心☯️（@8x8x8_x）12/09 07:00 第 22 次提及：12/9 日报称 $SATLINGS 已在比特币上线、发行 1 亿枚硬顶，领取在区块 980,000 快照后开放（每钱包一次、30 天内领取、交易在领取后打开，挖矿继续）；Satlings board 测试版已展示钱包登录、领取、订单簿与公开账本（演示数据）；Diamond Hands 已封存 1,582 枚、731 人参与，早鸟 +25% 至 12 月 14 日（本帖口径，前帖为 12 月 13 日）；已铸完 3,333 枚、持有人 1,720、地板约 5.36 美元。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 23 次提及：$SATLINGS 分配为持有空投 25%、挖矿池 20%、board 流动性 15%、金库 30%、团队 10%（genesis 五笔，首笔转账在区块 979,297 确认）；交稿时链高 979,335、距 980,000 快照约 665 块，board 为托管测试版；SatSea 地板约 11,300 sats、持有人约 1,720、封存约 1,582 枚；Diamond Hands 早鸟 +25% 本帖口径至 2026-12-13（与第 22 次 2026-12-14 口径冲突，以项目方为准）。观心☯️（@8x8x8_x）12/10 06:07 第 24 次提及：Season Zero 头号挖矿竞赛在区块 980,000 落地时按榜单前 10 名分 400,000 枚奖金池，Agent kit 已上线可按每个新比特币区块自动挖矿记录，交易市场开放测试、存款已开放，领取仍在区块 980,000 快照之后。累计 24 次提及、7 人提及。风险警示：Satlings 第 29 次提及，12/13 日报更新：套装奖励放宽，快照时持有至少 5 种不同物种额外得 10,000 枚、集齐 8 种得 50,000 枚（空投与矿石之外叠加）；预售 1,000,000 枚已按 1 sat 售罄，下一步为区块 980,000 快照（昨 18:41 距快照 199 块，挖掘 1,206,013 次、矿石 14,216,038、挖掘者 1,532 名），领取与交易 2026-12-16 开放；领取说明为快照持有一只 Satling 空投约 7,300 枚、Golden 持有人约 73,000 枚，矿石另按 1:1 叠加；买单已开放可自定价挂单，卖出 12-16 随领取开放。Diamond Hands 已封存 2,016 枚、849 人参与，早鸟 +25% 至 12-14（入口 satsea.xyz 带博主推荐参数，认准官方渠道）；市场已铸完 3,333/3,333、持有人 1,648、地板 0.000080 BTC。沿第 25 至 28 次假冒官方支持群与 wallet fix 盗币链接警告，唯一官方 Telegram 以官方简介为准、官方不会先私信。",
+   "last_seen_iso": "2026-12-14T05:56:20+08:00",
+   "summary": "Satlings 向 RGBStone Diamond Hands 快照抽出的 150 个免费铸造名额已公布结果：以区块 979,000 哈希为种子、按 Stone Honor 积分分层独立抽签（S/A/B 各 40、C 档 30，快照 3,278 个活跃封存地址），可在 satlings.xyz/check 核对钱包；白名单免费铸造已于 12/7 00:00 在 SatSea 开铸。观心 12/07 07:30 在 BTC 生态日报 No.068 里第 14 次提及：白名单免费铸造提前到 12 月 7 日北京时间中午 12:00 截止（原定 24 小时档期缩短）、过期作废，随后切公售（6,000 sats/个、每地址限 3 个、持续到 12 月 9 日 24:00）；开铸后约已铸 1,191/3,333、持有人 1,037，白单查询页须显示 SPOT BANKED 才算中白单。观心 12/07 08:28 第 15 次提及：已持有的可去 satlings.xyz/dig 挖矿（填持有 NFT 的钱包地址、编号 1–3333 与对应物种，每只每个区块挖一次并登记 Book of Finds，同物种矿脉产量翻倍，可用官网提示词交 AI 代理按区块哈希补挖）；现在挖的是矿石积分，比特币区块 980,000（约 6 天后）做持仓快照，之后开放 $SATLINGS 领取与矿石兑换，快照只认届时持仓钱包；稀有度黄金 10 只最稀、幽灵 366 只次之。二姐（@erjie22）12/07 08:54 第 16 次提及：复盘昨日抢 Satlings NFT 实测，用 Muse 与 Claude 各以 20 个号抢、各自只抢到 1 个，群内用 Grok Bot 的 20 个号抢到 18 个。二姐（@erjie22）12/07 11:34 第 17 次提及：免费领取今天中午 12:00 截止，12:00 开公售（每个钱包最多买 3 个、1 个约 2.8 美元）；挖矿已开始、只有持有 Satling 才能挖（每个区块挖一次、填持有 Satling 的钱包地址），比特币挖到第 980,000 个区块时官方快照、届时持有人可领 $SATLINGS 代币。Kithe（@kuk47377341）12/07 11:46 第 18 次提及：挖矿教程（satlings.xyz/dig 填地址、编号与种族点 Dig，种族与矿脉对上产量翻倍，出结果点 Record My Find 提交；现在挖 Ore、开放领取后换 $SATLINGS），今日 12:00 公售 6,000 sats 一只、每钱包最多 3 只。观心☯️（@8x8x8_x）12/07 12:01 第 19 次提及：公售正式开启，单价约 2.82 美元、单地址限铸 3 个，目前仍有余量、无白名单也可打，入口 satsea.xyz。二姐（@erjie22）12/07 20:47 第 20 次提及：⚠️风险警示：979,000 区块 300 个白名单 38 秒被脚本抢满、今日公售 3 分钟售罄且筹码集中于个别人（一人几百个），配图二级挂单 0.00013 BTC（约 6.13 美元），持有人表示再等三天不行就撤。观心☯️（@8x8x8_x）12/08 07:00 第 21 次提及：12/8 日报——已铸完 3,333 枚、持有人 1,763；Diamond Hands 已封存 1,369 枚、652 人参与，早鸟加成 25% 至 12 月 13 日；官方已在 RGBmap 注册合集，下一步为区块 980,000 快照；挖矿 Book of Finds 已验证矿石 1,047,128、1,989 只 Satling 在矿中，数据同步至区块 979,152。观心☯️（@8x8x8_x）12/09 07:00 第 22 次提及：12/9 日报称 $SATLINGS 已在比特币上线、发行 1 亿枚硬顶，领取在区块 980,000 快照后开放（每钱包一次、30 天内领取、交易在领取后打开，挖矿继续）；Satlings board 测试版已展示钱包登录、领取、订单簿与公开账本（演示数据）；Diamond Hands 已封存 1,582 枚、731 人参与，早鸟 +25% 至 12 月 14 日（本帖口径，前帖为 12 月 13 日）；已铸完 3,333 枚、持有人 1,720、地板约 5.36 美元。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 23 次提及：$SATLINGS 分配为持有空投 25%、挖矿池 20%、board 流动性 15%、金库 30%、团队 10%（genesis 五笔，首笔转账在区块 979,297 确认）；交稿时链高 979,335、距 980,000 快照约 665 块，board 为托管测试版；SatSea 地板约 11,300 sats、持有人约 1,720、封存约 1,582 枚；Diamond Hands 早鸟 +25% 本帖口径至 2026-12-13（与第 22 次 2026-12-14 口径冲突，以项目方为准）。观心☯️（@8x8x8_x）12/10 06:07 第 24 次提及：Season Zero 头号挖矿竞赛在区块 980,000 落地时按榜单前 10 名分 400,000 枚奖金池，Agent kit 已上线可按每个新比特币区块自动挖矿记录，交易市场开放测试、存款已开放，领取仍在区块 980,000 快照之后。累计 24 次提及、7 人提及。风险警示：Satlings 第 30 次提及，区块 980,000 快照已完成，1,545 名挖矿者共挖 18,732,108 矿石、第零季冻结；领取定于 2026-12-16 00:00 UTC（北京时间 12-16 08:00）开放、交易同日开，入口 trade.satlings.xyz；市场将扩成 RGB 发射台供其他项目发行，另有第一季挖矿，SATLINGS 持有人优先参加预售，10 名抽奖中奖者各 10,000 枚随领取发放。物种奖励按快照持仓算、现在再买不影响本次空投；假冒官方支持群与 wallet fix 盗币警告仍有效，勿点修复钱包链接。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -7302,6 +7302,15 @@
      "text_zh": "Satlings 日报 · 12/13\n\n✅ 市场：地板 0.000080 BTC（约 $3.83）\n▪️市值约 0.2666 BTC（约 $1.28 万）\n▪️累计成交约 0.2984 BTC（约 $1.43 万）\n▪️已铸完 3,333 / 3,333；持有人 1,648；挂单 285（8.6%）\n▪️SatSea 上目前 3,322 枚，另有 11 枚不在该平台\n\n💱 近况\n▪️最近 24 小时（昨 05:17–今 05:17）：62 笔成交，合计约 0.0049 BTC\n▪️成交多在地板或略低于地板；最高出价低于地板，价差不小，仅供参考\n▪️Diamond Hands 此刻已封存 2,016 枚、849 人参与，早鸟 +25% 至 12 月 14 日，入口：satsea.xyz/?ref=TBUPG\n\n📢 Satlings 动态\n👉 今 01:27 套装奖励放宽：快照时持有至少 5 种不同物种，额外 10,000 $SATLINGS；集齐 8 种仍是 50,000\nx.com/SatlingsRGB/st…\n\n👉 昨 23:38 集齐 8 种物种：快照时持有全部 8 种，在空投和矿石之外再得 50,000 $SATLINGS\nx.com/SatlingsRGB/st…\n\n👉 昨 18:41 距快照还有 199 个区块。帖中写 1,206,013 次挖掘、14,216,038 矿石、1,532 名挖掘者。第零季在区块 980,000 冻结\nx.com/SatlingsRGB/st…\n\n👉 昨 18:18 买单已开放，可按自己的价格挂买单。卖出在 12 月 16 日随领取开放\nx.com/SatlingsRGB/st…\n\n👉 昨 18:04 预售售罄：1,000,000 $SATLINGS 已按 1 sat 卖完。下一步是区块 980,000 快照，领取和交易 12 月 16 日开放\nx.com/SatlingsRGB/st…\n\n👉 昨 13:44 领取说明：快照时持有一只 Satling，空投约 7,300 $SATLINGS，不用挖；Golden 持有人约 73,000。矿石另按 1:1 叠加。12 月 16 日开放领取\nx.com/SatlingsRGB/st…",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2131895925048250765"
+    },
+    {
+     "id": "tg-978002339",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-14T05:56:20+08:00",
+     "text_zh": "BTC 生态日报 No.075｜12.14\n\n今天最大的事：区块 980,000 到了，Runes 的四字母名字从这一块开始逐块开放，第一批 ZZZA 到 ZZZZ 里，ZZZZ 已经在同一块被蚀刻。Satlings 也在这块拍了快照，领取定在 12 月 16 日。\n\n1⃣ Runes：四字母名字从区块 980,000 开始开放 @EtchydotFun ⭐⭐⭐\n\n北京 12/14 00:46，比特币出到区块 980,000，Runes 的四字母名字从这里开始放开。@EtchydotFun 说一共 456,976 个，每个新块大约开 26–27 个，从 Z 往前排，第一批是 ZZZA 到 ZZZZ。\n\n我在 ordinals.com 上查了，ZZZZ 确实在 980,000 被蚀刻，编号 980000:292，全部预挖。ZZZA 到 ZZZY 这几个页面还显示没被蚀刻。\n\n热门名字还得等一阵，Etchy 给的估计是 XMAS 约 12/25（块 981,707），SATS 约 1/19，ORDI 约 2/4，DOGE 约 3/28，日期会随出块速度变。Etchy 是把比特币 Runes 接到 Solana 上交易的发射台，同期还挂着 0.35 BTC 的开发者赏金。\n\n⚠️ 短名字谁先蚀刻归谁，抢名字容易出高手续费，刷出来的「四字母新盘」也多，先看蚀刻交易再动。\n\n2⃣ Ledger：发主帖承认有用户报损失，让受损的人找官方客服 @Ledger ⭐⭐⭐\n\n后续。北京 12/13 18:10，@Ledger 发主帖说，知道有用户在这次安全问题里丢了资金和数字资产，技术调查已完成、修复已放出，但还在评估对用户的影响。觉得自己有损失的，直接找 @Ledger_Support 提交。赔不赔、怎么赔没说，完整技术报告也还没看到。\n\nSatflow 联创 Robert Clarke 的统计被不少媒体转了：警告后 48 小时里，109 个钱包转走 6,300 多枚铭文，保住的资产估至少 25 BTC；被盗约 11.5 BTC，铭文和 Runes 按地板价另估约 22 BTC。社区另有口径说约 385 个钱包、约 17,200 个 Ordinals 被掏。Ledger 自己没公布损失数。\n\n⚠️ 用低于 2.6.0 的 Bitcoin app 从 bc1p 转过币的，先更新再把资产迁到新账户，铭文和 Runes 用能识别的钱包先转。\n\n3⃣ Satlings：980,000 快照已拍，说要把市场做成 RGB 发射台 @SatlingsRGB ⭐⭐\n\n后续。北京 12/14 00:54，@SatlingsRGB 说区块 980,000 快照已完成，1,545 个挖矿的人一共挖了 18,732,108 矿石，第零季冻结。领取 12 月 16 日 00:00 UTC 开，也就是北京 12/16 08:00，交易同一天开。\n\n北京 12/14 03:29 官号写了后面的安排：Satlings 市场要扩成 RGB 发射台，让别的项目来发；还有第一季挖矿；$SATLINGS 持有人优先参加预售。抽奖 10 个中奖者各 10,000 个，也等领取时一起发。入口：trade.satlings.xyz\n\nSatSea 接口：地板约 8,000 sats（持平），封存约 2,068 枚、852 人（昨约 2,016／849）。\n\n⚠️ 物种奖励按快照时的持仓算，现在再买不影响这次空投。\n\n4⃣ Xverse：App 整体改版，各平台已上线 @xverse ⭐⭐\n\n北京 12/13 19:56，@xverse 说从头重新设计了 Xverse，加密资产、现金、藏品、交易、Earn 和贷款放进一个 App，各平台都已上线。帖子没细说改了哪些功能，也没提新的铭文或质押规则。\n\n⚠️ 改版主要是界面和入口，先更新看看常用功能在哪，别把它当成新玩法。\n\n📡 雷达\n· OrdiLink（@OrdiLinkTrade）：后续。北京 12/14 01:10 说主网上了安全更新，铭文在储备里时对应 NFT 不能转手，提币等 10 分钟，储备页公开余额和对账。02:39 说 2% 手续费关 72 小时，到周三，这三天也不回购销毁。\n· RGBVOX（@RGBVOX）：发射台接口已铸 1,268／6,666（昨 1,241），公售还开着。主网 VOX ⇄ USDT 能不能直接换，仍没看到明确说法。\n· RGBStone：SatSea 地板约 32,800 sats（昨约 26,800），封存约 5,931 枚。MASK/OFF 盲盒接口仍是 open，没给截止时间。\n· UNSEEN（@UnseenOrdo）：地板约 37,890 sats（昨约 40,400），本窗官号没新帖，说要做的新产品还没露面。\n· $RGB 水龙头：现约已领 204.57M／210M（约 97.4%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n四字母名字开了个头，热门的还排在后面几个月。Ledger 那边赔不赔还没下文，用旧版 Ledger 的再确认一次资产挪了没。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2132233167927193950"
     }
    ]
   },
@@ -35547,7 +35556,7 @@
    "official_handle": "@mezzanine_fi",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-11-07T06:58:54+08:00",
@@ -37839,7 +37848,7 @@
    "official_handle": "@kalosfun",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 12,
    "authors": 2,
    "first_seen_iso": "2026-11-07T06:02:50+08:00",
@@ -39103,7 +39112,7 @@
    "official_handle": "@GobzPunk",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-11T01:59:50+08:00",
@@ -39151,7 +39160,7 @@
    "official_handle": "",
    "ticker": "$KATBAL",
    "ca": "0x924c3312c44831b704a906766270d00b6fd70ca5",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-11T03:53:54+08:00",
@@ -39189,7 +39198,7 @@
    "official_handle": "@holdspacemoon",
    "ticker": null,
    "ca": "0x0b767a053ac9ebfb3800d6e7cc26be5446f57777",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-11T05:57:46+08:00",
@@ -39944,12 +39953,12 @@
    "official_handle": "@bignblocky",
    "ticker": null,
    "ca": null,
-   "score": 19,
-   "mentions": 7,
-   "authors": 3,
+   "score": 24,
+   "mentions": 11,
+   "authors": 4,
    "first_seen_iso": "2026-12-12T15:57:06+08:00",
-   "last_seen_iso": "2026-12-13T20:39:38+08:00",
-   "summary": "Big N Blocky 第7次提及：vivimoney 称 BNB Chain 上有大动作，给出官方号 @bignblocky 与白名单参与链接 bignblocky.xyz/c/FJyrZmhsJS；第6次已定铸造日为2026-12-14 20:30（北京时间）OpenSea launchpad 上线、白名单同日19:30关闭，2,621个角色、GTD免费/白名单0.0034 BNB/FCFS与公开0.0045 BNB，原帖未给 ticker 或 CA，参与前经官方号核对链接。累计 7 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-14T02:26:02+08:00",
+   "summary": "Big N Blocky 第11次提及：KAFI 原帖称铸造日当天在研究该项目，升级不只是钱包空投，靠在 X 发内容、玩 Block Time 游戏、使用生态升级，全部人工审核、无机器人与 AI；Block Time 已有 2,000+ 玩家、468,000+ 层堆叠，路径 FCFS 到 Whitelist 到 GTD；今日2026-12-14 20:30（北京时间，12:30 UTC）在 OpenSea 铸造、白名单19:30（11:30 UTC）关闭；BNB Chain 2,621个角色、GTD免费/白名单0.0034 BNB/FCFS与公开0.0045 BNB，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对入口。累计 11 次提及、4 人提及。",
    "handles": [
     {
      "name": "frank",
@@ -39962,12 +39971,18 @@
     {
      "name": "vivimoney AI交易分析师 Bluebird🕊️",
      "id": "@vivimoneya"
+    },
+    {
+     "name": "K ∆F I",
+     "id": "@kafisayz"
     }
    ],
    "tags": [
     "whitelist",
     "mint",
-    "early"
+    "early",
+    "airdrop",
+    "mechanism"
    ],
    "tweets": [
     {
@@ -40032,6 +40047,42 @@
      "text_zh": "Big N Blocky 第7次提及：vivimoney 称 BNB Chain 上有大动作，给出官方号 @bignblocky 与白名单参与链接 bignblocky.xyz/c/FJyrZmhsJS；第6次已定铸造日为2026-12-14 20:30（北京时间）OpenSea launchpad 上线、白名单同日19:30关闭，2,621个角色、GTD免费/白名单0.0034 BNB/FCFS与公开0.0045 BNB，原帖未给 ticker 或 CA，参与前经官方号核对链接。",
      "text_en": "Something huge is going up on BNB Chain. @bignblocky https://bignblocky.xyz/c/FJyrZmhsJS",
      "url": "https://x.com/vivimoneya/status/2132093077389214151"
+    },
+    {
+     "id": "tg-978002330",
+     "who_name": "K ∆F I",
+     "who_id": "@kafisayz",
+     "time": "2026-12-14T02:16:35+08:00",
+     "text_zh": "Big N Blocky 第8次提及：KAFI 转推称 Block Time 奖励已上线，累计堆叠 725K+ 层、每一轮都已核对，可在官网 bignblocky.xyz/rewards 领取后继续堆叠；第6次已定铸造日为2026-12-14 20:30（北京时间）OpenSea launchpad 上线、白名单同日19:30关闭，BNB Chain 2,621个角色、GTD免费/白名单0.0034 BNB/FCFS与公开0.0045 BNB，官方号 @bignblocky，原帖未给 ticker 或 CA，领取前经官方号核对入口。",
+     "text_en": "Block Time rewards are live.\n\n725K+ floors stacked. We checked every run.\n\nClaim yours on the site, then keep stacking. \n\nhttps://bignblocky.xyz/rewards",
+     "url": "https://x.com/kafisayz/status/2132177839005081875"
+    },
+    {
+     "id": "tg-978002331",
+     "who_name": "K ∆F I",
+     "who_id": "@kafisayz",
+     "time": "2026-12-14T02:18:43+08:00",
+     "text_zh": "Big N Blocky 第9次提及：KAFI 转推铸造日公告（与第6次同原帖），今日2026-12-14 20:30（北京时间，12:30 UTC）在 OpenSea launchpad 上线铸造，白名单同日19:30（11:30 UTC）关闭，价格见官网；配套游戏 Block Time 已上线，公告时2,000+玩家、468,000+层堆叠，升级路径 FCFS 到 Whitelist 到 GTD，靠在 X 发真实内容、玩游戏、使用生态升级，团队人工审核；BNB Chain 2,621个角色、GTD免费/白名单0.0034 BNB/FCFS与公开0.0045 BNB，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对入口。",
+     "text_en": "Mint day is set. \n\nBig N Blocky goes live on the OpenSea launchpad. \n14 Dec, 12:30 UTC .\n\nWhitelist closes 1 hour before, at 11:30 UTC. Prices are on the site.\n\nBlock Time is live: 2,000+ players, 468,000+ floors stacked. The giants can plug into the game. \nWe're upgrading it every day.\n\nWant a better round? Climb it. \nFCFS → Whitelist → GTD. \n\nPost real content on X, play the game, use the blocky ecosystem.\n\nEvery upgrade is reviewed by hand by our team. \nNo bots. \nNo auto-approvals. \nNo AI. \n\nWe're watching everything.",
+     "url": "https://x.com/kafisayz/status/2132178412039270763"
+    },
+    {
+     "id": "tg-978002332",
+     "who_name": "K ∆F I",
+     "who_id": "@kafisayz",
+     "time": "2026-12-14T02:20:03+08:00",
+     "text_zh": "Big N Blocky 第10次提及：KAFI 转推称 Block Time 游戏已上线，可在 bignblocky.xyz/play 堆塔游玩，GTD 免费空投、无需铸造也无需 gas，可在 bignblocky.xyz/status 查询状态；今日2026-12-14 20:30（北京时间）OpenSea launchpad 铸造上线、白名单19:30关闭，BNB Chain 2,621个角色、GTD免费/白名单0.0034 BNB/FCFS与公开0.0045 BNB，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对入口。",
+     "text_en": "Block Time Game is live. \nStack your tower.\n\nPlay: https://bignblocky.xyz/play\n\nGTD is FREE. We airdrop it.\nNo mint. No gas.\n\nCheck your status: https://bignblocky.xyz/status",
+     "url": "https://x.com/kafisayz/status/2132178745046048806"
+    },
+    {
+     "id": "tg-978002333",
+     "who_name": "K ∆F I",
+     "who_id": "@kafisayz",
+     "time": "2026-12-14T02:26:02+08:00",
+     "text_zh": "Big N Blocky 第11次提及：KAFI 原帖称铸造日当天在研究该项目，升级不只是钱包空投，靠在 X 发内容、玩 Block Time 游戏、使用生态升级，全部人工审核、无机器人与 AI；Block Time 已有 2,000+ 玩家、468,000+ 层堆叠，路径 FCFS 到 Whitelist 到 GTD；今日2026-12-14 20:30（北京时间，12:30 UTC）在 OpenSea 铸造、白名单19:30（11:30 UTC）关闭；BNB Chain 2,621个角色、GTD免费/白名单0.0034 BNB/FCFS与公开0.0045 BNB，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对入口。",
+     "text_en": "been digging into @bignblocky before today's mint\n\nthis isn't just a wallet drop\n\nyou post content\nplay the game\nuse the blocky ecosystem\n\nevery upgrade is reviewed by hand\nno bots, no ai\n\nblock time already has 2,000+ players\n468,000+ floors stacked\n\nfcfs → whitelist → gtd\n\nmint: 14 dec, 12:30 utc on opensea\nwl closes 11:30 utc\n\nearn your spot",
+     "url": "https://x.com/kafisayz/status/2132180227686355132"
     }
    ]
   },
@@ -40456,16 +40507,20 @@
    "official_handle": "@OrdiLinkTrade",
    "ticker": "$ORDILINK",
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 4,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-13T07:38:53+08:00",
-   "last_seen_iso": "2026-12-13T07:38:53+08:00",
-   "summary": "OrdiLink 首提：BRC-20 可用 SOL 购买，选 ticker 后以 SOL 付款、订单发到 UniSat、代币落到自己的比特币地址，SOL 先放托管、比特币侧确认后结算、失败原路退回，无需先准备 BTC 或 UniSat 账号，入口 ordilink.trade/brc20；同日还上线用 SOL 一次签名完成铭刻，并称第一轮 16,000,000 枚 ORDILINK 已回购销毁。跨链购买多一层托管，参与前先小额试并经官方号 @OrdiLinkTrade 核对入口。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-14T05:56:20+08:00",
+   "summary": "OrdiLink 第 2 次提及：主网上线安全更新，铭文在储备里时对应 NFT 不能转手、提币等 10 分钟，储备页公开余额与对账；2% 手续费关 72 小时至周三、期间不回购销毁。官方号 @OrdiLinkTrade，参与前先经官方号核对入口。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "观心☯️",
      "id": "@zsygtbbbbot"
+    },
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
     }
    ],
    "tags": [
@@ -40481,6 +40536,15 @@
      "text_zh": "BTC 生态日报 No.074｜12.13\n\n今天最大的事：Ledger 那件事还在发酵，社区一直在报铭文、$DOG 这些 Runes 被掏，Ledger 在回复里补了一句，铭文和 Runes 要先用能识别的钱包转到新助记词。UniHexa 也因为 DOG 和 MAGIC•INTERNET•MONEY 两个交易对的异常流动，暂停了这两对交易。\n\n1⃣ Ledger：被掏的铭文和 Runes 还在被数，完整技术报告仍没出 @Ledger ⭐⭐⭐\n\n后续。昨天写的是旧版 Bitcoin app 签名随机数有问题。今天 Ledger 没有发新的主帖，北京 12/12 17:17 那条只是说调查已完成、修复已放出，完整技术报告还没看到。\n\n变化在社区这边。Ordinals 这边的 @LeonidasNFT 转了一条统计，称约 20,841 个 Ordinals、约 1 亿 $DOG 被盗，事情还在继续。@cryptolution101 在 12/12 中午发损失报告，说追到 9 个收款钱包，14,547 个铭文被拿走。这些都是社区自己统计的，Ledger 没公布损失数。\n\nLedger 在回复里给了铭文用户的做法：把 Taproot 资金转到 Native SegWit（bc1q）账户；有 Ordinals、铭文和 Runes 的，先用能识别铭文的钱包（比如 Xverse）把它们转到新助记词，再转剩下的 BTC，不然铭文可能永久丢掉。还提醒别信自称 Ledger 员工、说能帮你找回资产的账号。\n\n（铭文大多就在 bc1p 上，用 Ledger 的今天再查一遍有没有被动过）\n\n2⃣ UniHexa：DOG、MAGIC 两个交易对异常流动，已暂停交易 @Uni_Hexa ⭐⭐⭐\n\n北京 12/12 19:46，@Uni_Hexa 发帖说，当天发现 DOG•GO•TO•THE•MOON/BTC 和 MAGIC•INTERNET•MONEY/BTC 两个交易对有异常的链上资产流动和交易，并说 UniHexa 自己的系统没被攻破。初步判断可能涉及未经授权的资产转移，这些资产从哪来、归谁，还在查。\n\n他们先暂停了这两个交易对，把识别出的高风险地址拉黑、停掉交易，帖子末尾也提醒受影响的 Ledger Taproot 用户先升级再迁移。北京 12/12 21:19，@unisat_wallet 跟进，把相关高风险地址也拉黑，限制这些地址用 UniSat 钱包、Marketplace 和 InSwap，说只针对已识别的地址。\n\nUniHexa 是 UniSat 系的流动性市场，不是 @unisat_wallet 官方钱包本身，这次也不是上币或新交易窗口。帖子没直接说这些资产是不是 Ledger 被盗的，不过时间跟 Ledger 那件事挨得很近。\n\n3⃣ Satlings：1 sat 预售卖完，又加了集齐物种的奖励 @SatlingsRGB ⭐⭐\n\n后续。昨天 1 sat 价位卖出 83,500 个。北京 12/12 18:04，@SatlingsRGB 说预售售罄，1,000,000 个 $SATLINGS 都按 1 sat 卖完了。之后买单开着，卖出仍等 12 月 16 日跟领取一起开。入口：trade.satlings.xyz\n\n领取规则官号也写清楚了：区块 980,000 快照时拿着一只 Satling，约 7,300 个 $SATLINGS 空投，金色款约 73,000，挖到的矿石按 1:1 另算。\n\n北京 12/12 23:38 官号加了新奖励：快照时集齐 8 个物种，另给 50,000 个；12/13 01:27 又放宽，至少 5 个不同物种给 10,000 个。\n\n至交稿时比特币高度 979,874，离快照 980,000 还差约 126 块（昨约 277）。SatSea 接口：地板约 8,000 sats（持平），封存约 2,016 枚、849 人（昨约 1,952／847）。（想凑物种的，注意地板挂单本来就不多）\n\n4⃣ OrdiLink：BRC-20 可以用 SOL 买了 @OrdiLinkTrade ⭐⭐\n\n北京 12/12 23:41，@OrdiLinkTrade 发帖说 BRC-20 可以用 SOL 买。选一个 ticker，用 SOL 付款，订单发到 UniSat，代币落到自己的比特币地址。SOL 先放托管，比特币那边确认后才结算，比特币那边失败就原路退回。不用先准备 BTC，也不用 UniSat 账号。入口：ordilink.trade/brc20\n\n同一天他们还上了用 SOL 一次签名完成铭刻，并发了回购销毁，称第一轮 16,000,000 个 $ORDILINK 已买回烧掉。（跨链买，中间多了一层托管，先小额试）\n\n📡 雷达\n· RGBVOX（@RGBVOX）：发射台接口显示已铸 1,241／6,666（昨 1,108），公售还开着。官号北京 12/12 23:22 说可以在官网登记 MASKED 公开地址拿免费铸造名额。MASKED 开发者回复质疑时说，这套交换是挂单式的，不是 AMM，并让人去 Signet 试：signet.maskedwallet.com/rgb/tokens/sppt 。主网 VOX ⇄ USDT 能不能直接换，仍没看到明确说法。入口：maskedwallet.com/rgb/launchpad/…\n· UNSEEN（@UnseenOrdo）：北京 12/12 15:30 发帖说已把铸造募到的钱 100% 退回社区，超过 10.4 万美元的 BTC，正在做一个能自己赚钱的产品，NFT 持有人和早期支持者优先体验，产品是什么没说。地板约 40,400 sats（昨约 41,880）\n· DarkHorse（@RGBHorse）：发了一篇长文讲 UTEXO 12 月 11 日放出的 rgb-lib-wasm 1.0.0-beta.8，说 DarkHorse 暂时不直接接入，现有用户不用迁移。上线日期仍没公布\n· RGBStone × MASK/OFF：盲盒活动接口仍是 open，没给截止时间。地板约 26,800 sats（昨约 33,000）\n· $RGB 水龙头：现约已领 204.23M／210M（约 97.3%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nLedger 这件事还没完，被掏的铭文和 Runes 还在被社区一笔笔数。用 Ledger 放铭文的，今天再看一眼地址。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2131896588738138426"
+    },
+    {
+     "id": "tg-978002339",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-14T05:56:20+08:00",
+     "text_zh": "BTC 生态日报 No.075｜12.14\n\n今天最大的事：区块 980,000 到了，Runes 的四字母名字从这一块开始逐块开放，第一批 ZZZA 到 ZZZZ 里，ZZZZ 已经在同一块被蚀刻。Satlings 也在这块拍了快照，领取定在 12 月 16 日。\n\n1⃣ Runes：四字母名字从区块 980,000 开始开放 @EtchydotFun ⭐⭐⭐\n\n北京 12/14 00:46，比特币出到区块 980,000，Runes 的四字母名字从这里开始放开。@EtchydotFun 说一共 456,976 个，每个新块大约开 26–27 个，从 Z 往前排，第一批是 ZZZA 到 ZZZZ。\n\n我在 ordinals.com 上查了，ZZZZ 确实在 980,000 被蚀刻，编号 980000:292，全部预挖。ZZZA 到 ZZZY 这几个页面还显示没被蚀刻。\n\n热门名字还得等一阵，Etchy 给的估计是 XMAS 约 12/25（块 981,707），SATS 约 1/19，ORDI 约 2/4，DOGE 约 3/28，日期会随出块速度变。Etchy 是把比特币 Runes 接到 Solana 上交易的发射台，同期还挂着 0.35 BTC 的开发者赏金。\n\n⚠️ 短名字谁先蚀刻归谁，抢名字容易出高手续费，刷出来的「四字母新盘」也多，先看蚀刻交易再动。\n\n2⃣ Ledger：发主帖承认有用户报损失，让受损的人找官方客服 @Ledger ⭐⭐⭐\n\n后续。北京 12/13 18:10，@Ledger 发主帖说，知道有用户在这次安全问题里丢了资金和数字资产，技术调查已完成、修复已放出，但还在评估对用户的影响。觉得自己有损失的，直接找 @Ledger_Support 提交。赔不赔、怎么赔没说，完整技术报告也还没看到。\n\nSatflow 联创 Robert Clarke 的统计被不少媒体转了：警告后 48 小时里，109 个钱包转走 6,300 多枚铭文，保住的资产估至少 25 BTC；被盗约 11.5 BTC，铭文和 Runes 按地板价另估约 22 BTC。社区另有口径说约 385 个钱包、约 17,200 个 Ordinals 被掏。Ledger 自己没公布损失数。\n\n⚠️ 用低于 2.6.0 的 Bitcoin app 从 bc1p 转过币的，先更新再把资产迁到新账户，铭文和 Runes 用能识别的钱包先转。\n\n3⃣ Satlings：980,000 快照已拍，说要把市场做成 RGB 发射台 @SatlingsRGB ⭐⭐\n\n后续。北京 12/14 00:54，@SatlingsRGB 说区块 980,000 快照已完成，1,545 个挖矿的人一共挖了 18,732,108 矿石，第零季冻结。领取 12 月 16 日 00:00 UTC 开，也就是北京 12/16 08:00，交易同一天开。\n\n北京 12/14 03:29 官号写了后面的安排：Satlings 市场要扩成 RGB 发射台，让别的项目来发；还有第一季挖矿；$SATLINGS 持有人优先参加预售。抽奖 10 个中奖者各 10,000 个，也等领取时一起发。入口：trade.satlings.xyz\n\nSatSea 接口：地板约 8,000 sats（持平），封存约 2,068 枚、852 人（昨约 2,016／849）。\n\n⚠️ 物种奖励按快照时的持仓算，现在再买不影响这次空投。\n\n4⃣ Xverse：App 整体改版，各平台已上线 @xverse ⭐⭐\n\n北京 12/13 19:56，@xverse 说从头重新设计了 Xverse，加密资产、现金、藏品、交易、Earn 和贷款放进一个 App，各平台都已上线。帖子没细说改了哪些功能，也没提新的铭文或质押规则。\n\n⚠️ 改版主要是界面和入口，先更新看看常用功能在哪，别把它当成新玩法。\n\n📡 雷达\n· OrdiLink（@OrdiLinkTrade）：后续。北京 12/14 01:10 说主网上了安全更新，铭文在储备里时对应 NFT 不能转手，提币等 10 分钟，储备页公开余额和对账。02:39 说 2% 手续费关 72 小时，到周三，这三天也不回购销毁。\n· RGBVOX（@RGBVOX）：发射台接口已铸 1,268／6,666（昨 1,241），公售还开着。主网 VOX ⇄ USDT 能不能直接换，仍没看到明确说法。\n· RGBStone：SatSea 地板约 32,800 sats（昨约 26,800），封存约 5,931 枚。MASK/OFF 盲盒接口仍是 open，没给截止时间。\n· UNSEEN（@UnseenOrdo）：地板约 37,890 sats（昨约 40,400），本窗官号没新帖，说要做的新产品还没露面。\n· $RGB 水龙头：现约已领 204.57M／210M（约 97.4%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n四字母名字开了个头，热门的还排在后面几个月。Ledger 那边赔不赔还没下文，用旧版 Ledger 的再确认一次资产挪了没。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2132233167927193950"
     }
    ]
   },
@@ -40680,12 +40744,12 @@
    "official_handle": "@BUNTOOAGENT",
    "ticker": null,
    "ca": null,
-   "score": 9,
-   "mentions": 3,
-   "authors": 3,
+   "score": 12,
+   "mentions": 4,
+   "authors": 4,
    "first_seen_iso": "2026-12-13T13:00:26+08:00",
-   "last_seen_iso": "2026-12-13T19:08:43+08:00",
-   "summary": "BUNTOOAGENT 第3次提及：Chuk$ 已加入其 BNB Chain 白名单，入口 buntoo.xyz/whitelist（博主邀请链接）。累计 3 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-14T01:44:33+08:00",
+   "summary": "BUNTOOAGENT 第4次提及：3,578 个基于 BAP-578 的 Agent 即将登陆 BNB Chain，白名单开放中。累计 4 次提及、4 人提及。",
    "handles": [
     {
      "name": "Kithe",
@@ -40698,6 +40762,10 @@
     {
      "name": "Chuk$",
      "id": "@0xdonchuks"
+    },
+    {
+     "name": "lightdyk",
+     "id": "@indak88"
     }
    ],
    "tags": [
@@ -40731,6 +40799,15 @@
      "text_zh": "BUNTOOAGENT 第3次提及：Chuk$ 已加入其 BNB Chain 白名单，入口 buntoo.xyz/whitelist（博主邀请链接）。",
      "text_en": "I just joined the BUNTOO whitelist on BNB Chain. @BUNTOOAGENT\n\nJoin with my link: https://buntoo.xyz/whitelist/?ref=0xdonchuks",
      "url": "https://x.com/0xdonchuks/status/2132070201470464245"
+    },
+    {
+     "id": "tg-978002325",
+     "who_name": "lightdyk",
+     "who_id": "@indak88",
+     "time": "2026-12-14T01:44:33+08:00",
+     "text_zh": "BUNTOOAGENT 第4次提及：3,578 个基于 BAP-578 的 Agent 即将登陆 BNB Chain，白名单开放中。",
+     "text_en": "3,578 BUNTOO Agents built on BAP-578 coming to @BNBCHAIN \n\nWhitelist is open : https://t.co/h0wPZUvHJs",
+     "url": "https://x.com/indak88/status/2132169804635341181"
     }
    ]
   },
@@ -40975,7 +41052,7 @@
   {
    "slug": "tallyproof",
    "name": "tallyproof",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=tallyproof",
    "official_handle": "",
@@ -41008,6 +41085,44 @@
      "url": "https://x.com/jonze100/status/2132169491056611605"
     }
    ]
+  },
+  {
+   "slug": "etchy",
+   "name": "Etchy",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/EtchydotFun",
+   "official_handle": "@EtchydotFun",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-14T05:56:20+08:00",
+   "last_seen_iso": "2026-12-14T05:56:20+08:00",
+   "summary": "Etchy 首提：比特币 Runes 四字母名字自区块 980,000 起逐块开放，共 456,976 个、每块约开 26-27 个、从 Z 往前排，首批 ZZZA 至 ZZZZ 中 ZZZZ 已在 980,000 块被蚀刻（编号 980000:292、全部预挖），热门名估计 XMAS 约 12/25、SATS 约 1/19、ORDI 约 2/4、DOGE 约 3/28（随出块速度变）；Etchy 为把 Runes 接到 Solana 交易的发射台，官方号 @EtchydotFun，同期挂 0.35 BTC 开发者赏金。短名字先蚀刻先得、抢名易出高手续费，先核对蚀刻交易再动，原帖未给 ticker/CA/入口直达链接。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
+    }
+   ],
+   "tags": [
+    "mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002339",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-14T05:56:20+08:00",
+     "text_zh": "BTC 生态日报 No.075｜12.14\n\n今天最大的事：区块 980,000 到了，Runes 的四字母名字从这一块开始逐块开放，第一批 ZZZA 到 ZZZZ 里，ZZZZ 已经在同一块被蚀刻。Satlings 也在这块拍了快照，领取定在 12 月 16 日。\n\n1⃣ Runes：四字母名字从区块 980,000 开始开放 @EtchydotFun ⭐⭐⭐\n\n北京 12/14 00:46，比特币出到区块 980,000，Runes 的四字母名字从这里开始放开。@EtchydotFun 说一共 456,976 个，每个新块大约开 26–27 个，从 Z 往前排，第一批是 ZZZA 到 ZZZZ。\n\n我在 ordinals.com 上查了，ZZZZ 确实在 980,000 被蚀刻，编号 980000:292，全部预挖。ZZZA 到 ZZZY 这几个页面还显示没被蚀刻。\n\n热门名字还得等一阵，Etchy 给的估计是 XMAS 约 12/25（块 981,707），SATS 约 1/19，ORDI 约 2/4，DOGE 约 3/28，日期会随出块速度变。Etchy 是把比特币 Runes 接到 Solana 上交易的发射台，同期还挂着 0.35 BTC 的开发者赏金。\n\n⚠️ 短名字谁先蚀刻归谁，抢名字容易出高手续费，刷出来的「四字母新盘」也多，先看蚀刻交易再动。\n\n2⃣ Ledger：发主帖承认有用户报损失，让受损的人找官方客服 @Ledger ⭐⭐⭐\n\n后续。北京 12/13 18:10，@Ledger 发主帖说，知道有用户在这次安全问题里丢了资金和数字资产，技术调查已完成、修复已放出，但还在评估对用户的影响。觉得自己有损失的，直接找 @Ledger_Support 提交。赔不赔、怎么赔没说，完整技术报告也还没看到。\n\nSatflow 联创 Robert Clarke 的统计被不少媒体转了：警告后 48 小时里，109 个钱包转走 6,300 多枚铭文，保住的资产估至少 25 BTC；被盗约 11.5 BTC，铭文和 Runes 按地板价另估约 22 BTC。社区另有口径说约 385 个钱包、约 17,200 个 Ordinals 被掏。Ledger 自己没公布损失数。\n\n⚠️ 用低于 2.6.0 的 Bitcoin app 从 bc1p 转过币的，先更新再把资产迁到新账户，铭文和 Runes 用能识别的钱包先转。\n\n3⃣ Satlings：980,000 快照已拍，说要把市场做成 RGB 发射台 @SatlingsRGB ⭐⭐\n\n后续。北京 12/14 00:54，@SatlingsRGB 说区块 980,000 快照已完成，1,545 个挖矿的人一共挖了 18,732,108 矿石，第零季冻结。领取 12 月 16 日 00:00 UTC 开，也就是北京 12/16 08:00，交易同一天开。\n\n北京 12/14 03:29 官号写了后面的安排：Satlings 市场要扩成 RGB 发射台，让别的项目来发；还有第一季挖矿；$SATLINGS 持有人优先参加预售。抽奖 10 个中奖者各 10,000 个，也等领取时一起发。入口：trade.satlings.xyz\n\nSatSea 接口：地板约 8,000 sats（持平），封存约 2,068 枚、852 人（昨约 2,016／849）。\n\n⚠️ 物种奖励按快照时的持仓算，现在再买不影响这次空投。\n\n4⃣ Xverse：App 整体改版，各平台已上线 @xverse ⭐⭐\n\n北京 12/13 19:56，@xverse 说从头重新设计了 Xverse，加密资产、现金、藏品、交易、Earn 和贷款放进一个 App，各平台都已上线。帖子没细说改了哪些功能，也没提新的铭文或质押规则。\n\n⚠️ 改版主要是界面和入口，先更新看看常用功能在哪，别把它当成新玩法。\n\n📡 雷达\n· OrdiLink（@OrdiLinkTrade）：后续。北京 12/14 01:10 说主网上了安全更新，铭文在储备里时对应 NFT 不能转手，提币等 10 分钟，储备页公开余额和对账。02:39 说 2% 手续费关 72 小时，到周三，这三天也不回购销毁。\n· RGBVOX（@RGBVOX）：发射台接口已铸 1,268／6,666（昨 1,241），公售还开着。主网 VOX ⇄ USDT 能不能直接换，仍没看到明确说法。\n· RGBStone：SatSea 地板约 32,800 sats（昨约 26,800），封存约 5,931 枚。MASK/OFF 盲盒接口仍是 open，没给截止时间。\n· UNSEEN（@UnseenOrdo）：地板约 37,890 sats（昨约 40,400），本窗官号没新帖，说要做的新产品还没露面。\n· $RGB 水龙头：现约已领 204.57M／210M（约 97.4%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n四字母名字开了个头，热门的还排在后面几个月。Ledger 那边赔不赔还没下文，用旧版 Ledger 的再确认一次资产挪了没。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2132233167927193950"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -41017,7 +41132,7 @@
     "slug": "big-n-blocky",
     "name": "Big N Blocky",
     "archetype": "whitelist · mint",
-    "focus_question": "Big N Blocky 第7次提及：vivimoney 称 BNB Chain 上有大动作，给出官方号 @bignblocky 与白名单参与链接 bignblocky.xyz/c/FJyrZmhsJS；第6次已定铸造日为2026-12-14 20:30（北京时间）OpenSea launchpad 上线、白名单同日19:30关闭，2,621个角色、GTD免费/白名单0.0034 BNB/FCFS与公开0.0045 BNB，原帖未给 ticker 或 CA，参与前经官方号核对链接。"
+    "focus_question": "Big N Blocky 第11次提及：KAFI 原帖称铸造日当天在研究该项目，升级不只是钱包空投，靠在 X 发内容、玩 Block Time 游戏、使用生态升级，全部人工审核、无机器人与 AI；Block Time 已有 2,000+ 玩家、468,000+ 层堆叠，路径 FCFS 到 Whitelist 到 GTD；今日2026-12-14 20:30（北京时间，12:30 UTC）在 OpenSea 铸造、白名单19:30（11:30 UTC）关闭；BNB Chain 2,621个角色、GTD免费/白名单0.0034 BNB/FCFS与公开0.0045 BNB，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对入口。"
    },
    {
     "slug": "chainworks",
@@ -41026,16 +41141,16 @@
     "focus_question": "Chainworks 第 5 次提及：AKAKAY.eth 提醒用过 OpenSea 手机 App 的用户查看是否有 Chainworks 白名单，称可白嫖 100 多 U，并给出合集入口 opensea.io/collection/chainworks-opensea-x-bnb；资格与铸造以 OpenSea 官方移动端及合集页为准。"
    },
    {
-    "slug": "coinw",
-    "name": "CoinW",
-    "archetype": "mechanism · TGE",
-    "focus_question": "CoinW 第 3 次提及：平台币 CWC 开启交易认购，总量 2 亿枚固定不增发，分配为空投 40%、核心贡献者 25%、生态发展基金 25%、团队激励 10%，各部分按规则锁定与释放；早期主要通过邀请挖矿、交易挖矿、交易回撤挖矿和生态贡献挖矿获得，前期流通量有限。"
+    "slug": "buntooagent",
+    "name": "BUNTOOAGENT",
+    "archetype": "whitelist · early",
+    "focus_question": "BUNTOOAGENT 第4次提及：3,578 个基于 BAP-578 的 Agent 即将登陆 BNB Chain，白名单开放中。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：tallyproof",
-   "当前热度最高：Big N Blocky（指数 19，7 次提及）",
-   "雷达累计追踪 651 个项目、2233 次有效提及（快照 2026-12-14 01:44）"
+   "今日新上站项目：tallyproof、Etchy",
+   "当前热度最高：Big N Blocky（指数 24，11 次提及）",
+   "雷达累计追踪 652 个项目、2241 次有效提及（快照 2026-12-14 05:58）"
   ]
  }
 }
