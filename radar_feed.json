@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-13T19:26:38+08:00",
+ "generated_at_iso": "2026-12-13T20:27:59+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -147,7 +147,7 @@
    "official_handle": "@Cancore",
    "ticker": "$CNRX",
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-10T19:46:11+08:00",
@@ -402,7 +402,7 @@
    "official_handle": "@OrdiComputers",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-10T12:17:01+08:00",
@@ -6510,11 +6510,11 @@
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 9,
+   "mentions": 10,
    "authors": 6,
    "first_seen_iso": "2026-12-04T18:49:52+08:00",
-   "last_seen_iso": "2026-12-13T18:09:22+08:00",
-   "summary": "Reind33r 是新项目：圣诞主题手绘 NFT 收藏系列，共 5300 件、件件手绘，圣诞节前上线。K ∆F I（@kafisayz）12/04 18:49 转推挖出（第 1 次提及，雷达首次收录）。官方账号 @Reind33r1（原帖作者经核实为官方号），卡片链接直链官方号。无 ticker / CA。K ∆F I 12/04 18:51 第 2 次提及（转推）：Reind33r Campaign 正式上线，可加入 Herd，Campaign 入口 reind33r.xyz/campaigns。泼天的富贵（@Ouh_web1）12/04 21:35 第 3 次提及（新提及者）：Superboard 白名单任务，截止 12 月 7 日 12:30，入口 superboard.xyz/quests。lightdyk（@lightdyk）12/05 20:00 第 4 次提及（新提及者，转推 indak88 @indak88）：GTD 白名单抽奖，留 EVM 地址+转推参与，约 2026-12-06 01:00 截止。Chuk$（@0xdonchuks）12/07 22:02 第 5 次提及（新提及者，转推）：转推项目介绍（5300 件手绘、圣诞节前上线）。Chuk$ 12/07 22:22 第 6 次提及（转推）：Campaign 正式上线、可加入 Herd。Chuk$ 12/07 22:27 第 7 次提及（转推）：官方号称 XP 是进入 Herd 的门槛（积分机制与可参与路径）。累计 7 次提及、4 人提及。Reind33r 第 9 次提及：推出 Dora the explorer 特别款，抽中该 1/1 者可从项目金库任选一件 NFT；原帖未给 mint 入口与截止。项目为 5300 件手绘圣诞主题 NFT 收藏系列，圣诞节前上线。",
+   "last_seen_iso": "2026-12-13T19:51:43+08:00",
+   "summary": "Reind33r 是新项目：圣诞主题手绘 NFT 收藏系列，共 5300 件、件件手绘，圣诞节前上线。K ∆F I（@kafisayz）12/04 18:49 转推挖出（第 1 次提及，雷达首次收录）。官方账号 @Reind33r1（原帖作者经核实为官方号），卡片链接直链官方号。无 ticker / CA。K ∆F I 12/04 18:51 第 2 次提及（转推）：Reind33r Campaign 正式上线，可加入 Herd，Campaign 入口 reind33r.xyz/campaigns。泼天的富贵（@Ouh_web1）12/04 21:35 第 3 次提及（新提及者）：Superboard 白名单任务，截止 12 月 7 日 12:30，入口 superboard.xyz/quests。lightdyk（@lightdyk）12/05 20:00 第 4 次提及（新提及者，转推 indak88 @indak88）：GTD 白名单抽奖，留 EVM 地址+转推参与，约 2026-12-06 01:00 截止。Chuk$（@0xdonchuks）12/07 22:02 第 5 次提及（新提及者，转推）：转推项目介绍（5300 件手绘、圣诞节前上线）。Chuk$ 12/07 22:22 第 6 次提及（转推）：Campaign 正式上线、可加入 Herd。Chuk$ 12/07 22:27 第 7 次提及（转推）：官方号称 XP 是进入 Herd 的门槛（积分机制与可参与路径）。累计 7 次提及、4 人提及。Reind33r 第10次提及：推出 Spartan Special 特别款，抽中该 1/1 者将从项目金库获得特别出价；原帖未给 mint 入口与截止。项目为 5300 件手绘圣诞主题 NFT 收藏系列，圣诞节前上线，官方号此前为 @Reind33r1，参与前经官方渠道核对入口。",
    "handles": [
     {
      "name": "K ∆F I",
@@ -6617,6 +6617,15 @@
      "text_zh": "Reind33r 第 9 次提及：推出 Dora the explorer 特别款，抽中该 1/1 者可从项目金库任选一件 NFT；原帖未给 mint 入口与截止。项目为 5300 件手绘圣诞主题 NFT 收藏系列，圣诞节前上线。",
      "text_en": "Reind33r Dora the explorer Special\n\nWho ever pulls this 1/1 can choose one NFT to swipe from our vault\n\nBreak a horn 🦌",
      "url": "https://x.com/indak88/status/2132055257240985668"
+    },
+    {
+     "id": "tg-978002274",
+     "who_name": "lightdyk",
+     "who_id": "@indak88",
+     "time": "2026-12-13T19:51:43+08:00",
+     "text_zh": "Reind33r 第10次提及：推出 Spartan Special 特别款，抽中该 1/1 者将从项目金库获得特别出价；原帖未给 mint 入口与截止。项目为 5300 件手绘圣诞主题 NFT 收藏系列，圣诞节前上线，官方号此前为 @Reind33r1，参与前经官方渠道核对入口。",
+     "text_en": "Reind33r Spartan Special\n\nWho ever pulls this 1/1 will receive a special bid from our vault.\n\nBreak A horn 🦌",
+     "url": "https://x.com/indak88/status/2132081017016168722"
     }
    ]
   },
@@ -39909,16 +39918,20 @@
    "official_handle": "@bignblocky",
    "ticker": null,
    "ca": null,
-   "score": 13,
-   "mentions": 5,
-   "authors": 1,
+   "score": 16,
+   "mentions": 6,
+   "authors": 2,
    "first_seen_iso": "2026-12-12T15:57:06+08:00",
-   "last_seen_iso": "2026-12-12T18:24:55+08:00",
-   "summary": "Big N Blocky 第 5 次提及：K ∆F I 转推称白名单已开放，官网 bignblocky.xyz、BNB 链；此前信息为 2,621 个角色 NFT、GTD 轮免费、白名单轮 0.0034 BNB、FCFS 与公开轮 0.0045 BNB、OpenSea 铸造、各轮时间未公布，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对链接。累计 5 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-13T19:37:57+08:00",
+   "summary": "Big N Blocky 第6次提及：铸造日已定，2026-12-14 20:30（北京时间，12:30 UTC）在 OpenSea launchpad 上线，白名单于同日 19:30（北京时间，11:30 UTC）关闭，价格见官网；配套游戏 Block Time 已上线，2,000+ 玩家、468,000+ 层堆叠，升级路径 FCFS 到 Whitelist 到 GTD，靠在 X 发真实内容、玩游戏、使用生态升级，团队人工审核、无机器人与自动批准；此前信息为 BNB Chain 2,621 个角色、GTD 免费/白名单 0.0034 BNB/FCFS 与公开 0.0045 BNB，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对入口。累计 6 次提及、2 人提及。",
    "handles": [
     {
      "name": "frank",
      "id": "@zsygtbbbbot"
+    },
+    {
+     "name": "二姐",
+     "id": "@erjie22"
     }
    ],
    "tags": [
@@ -39971,6 +39984,15 @@
      "text_zh": "Big N Blocky 第 5 次提及：K ∆F I 转推称白名单已开放，官网 bignblocky.xyz、BNB 链；此前信息为 2,621 个角色 NFT、GTD 轮免费、白名单轮 0.0034 BNB、FCFS 与公开轮 0.0045 BNB、OpenSea 铸造、各轮时间未公布，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对链接。",
      "text_en": "one builder. one block.\nthen it opened its eyes. \n\nBNB  🔨\n\nThe whitelist is open. https://bignblocky.xyz",
      "url": "https://x.com/kafisayz/status/2131696779792204165"
+    },
+    {
+     "id": "tg-978002267",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-13T19:37:57+08:00",
+     "text_zh": "Big N Blocky 第6次提及：铸造日已定，2026-12-14 20:30（北京时间，12:30 UTC）在 OpenSea launchpad 上线，白名单于同日 19:30（北京时间，11:30 UTC）关闭，价格见官网；配套游戏 Block Time 已上线，2,000+ 玩家、468,000+ 层堆叠，升级路径 FCFS 到 Whitelist 到 GTD，靠在 X 发真实内容、玩游戏、使用生态升级，团队人工审核、无机器人与自动批准；此前信息为 BNB Chain 2,621 个角色、GTD 免费/白名单 0.0034 BNB/FCFS 与公开 0.0045 BNB，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对入口。",
+     "text_en": "Mint day is set. \n\nBig N Blocky goes live on the OpenSea launchpad. \n14 Dec, 12:30 UTC .\n\nWhitelist closes 1 hour before, at 11:30 UTC. Prices are on the site.\n\nBlock Time is live: 2,000+ players, 468,000+ floors stacked. The giants can plug into the game. \nWe're upgrading it every day.\n\nWant a better round? Climb it. \nFCFS → Whitelist → GTD. \n\nPost real content on X, play the game, use the blocky ecosystem.\n\nEvery upgrade is reviewed by hand by our team. \nNo bots. \nNo auto-approvals. \nNo AI. \n\nWe're watching everything.",
+     "url": "https://x.com/erjie22/status/2132077551308939763"
     }
    ]
   },
@@ -40757,16 +40779,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-13T16:43:29+08:00",
-   "last_seen_iso": "2026-12-13T16:43:29+08:00",
-   "summary": "Pressmarks 是 Ordinals 早期画师 Hammadbtc（@Hammadbtc）的新作：总量 10,000 张比特币链上生成 NFT，轻量 JS 绘图引擎与数字种子铭刻上链、每张种子决定 8 个外观细节，现场免费 mint、gas 约 0.3U，已铸 500 多张；原帖未给项目官方号、ticker、CA 与 mint 入口链接，参与前须经创作者 @Hammadbtc 核对入口，纯艺术收藏、无赋能叙事且总量偏大。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-13T19:33:05+08:00",
+   "summary": "Pressmarks 第2次提及：比特币链上生成艺术 NFT 总量10,000张，开发者为 @Hammadbtc（此前做过 @OrdinalEggs），昨天改免费、只付约0.25U网络gas、每张含330聪；进度4,674、确认上链2,399、项目自留300、约还能新开5,300，每钱包最多5张，须用 Taproot 地址（UniSat/Xverse）经 pressmarks.xyz 签名铸造，揭开钥匙在浏览器本地、未打完勿清站点数据；原帖未给 ticker/CA，@Hammadbtc 为创作者号、非已确认官方号。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "二姐",
      "id": "@erjie22"
+    },
+    {
+     "name": "守拙",
+     "id": "@zenyield"
     }
    ],
    "tags": [
@@ -40783,6 +40809,15 @@
      "text_zh": "最近几个 BTC 链的 NFT 都没打，不太看好。这个本来也不想打了，犹豫再三，刚才打了三组号。\n\n先说这个 @Hammadbtc  到底是什么？它不是某个大机构项目，而是比特币 Ordinals 早期个人画师兼创始人。\n\n以前做过 OrdinalEggs 和 oh_no_club，现在正在推自己的新作品 Pressmarks。\n\n总量1万张，发在比特币链上、靠代码现场画出来的电子画，而且永远不会因为官网倒闭而消失。\n\n1️⃣当时犹豫的原因：纯艺术收藏属性，缺少能引爆炒作的新叙事或赋能。\n\n总量偏大、目前只打了 500 多张，短期很难卖完的。加上现在整个 Ordinals 市场冷，大概率不好出手。这就是我犹豫的原因。\n\n2️⃣刚才又决定打了，是因为纯链上生成，不是像其他 NFT 只传张图片上去的，\n\n而是把一套轻量级 JS 画图引擎直接刻在比特币链上，每张铭文只存一个“数字种子”。\n\n同一种子永远画出同一张图、完全不依赖任何外部服务器、而且放大多少倍边缘都很清晰，这属于纯比特币原生极客做法。\n\n作者是早期真画师、背景干净，没查到跑路或骗局黑料。现场Mint免费，gas大概0.3u左右。\n\n你打到一张画时，里面自带一个固定数字，直接决定了这张画的 8 个外观细节，跟抽盲盒一样出隐藏款，大概每 10 张里有 1 张会抽到少见的特殊效果。\n\n打出来的那一刻就永久刻在比特币链上了，谁都能查到，项目方事后改不了，不用担心官方偷偷暗箱操作改稀有度。\n\n所以我打三组防一下，亏的话，亏多少，我算清楚了。亏了我认。主要今天周日，打的话也不贵。\n\n这个我查完所有信息，能确认的是不是草台板子，它确实扎实、有诚意；但是话说回来了，NFT 涨不涨主要看名气、热度和有没有人接盘。\n\n光靠技术干净不会自动涨价，不过花 0.3U 放心防身收藏是没问题的，但是能不能起来，就看项目方了。\n\n注意：项目有风险，仅为个人体验分享，不构成任何投资建议。",
      "text_en": "",
      "url": "https://x.com/erjie22/status/2132033641224220939"
+    },
+    {
+     "id": "tg-978002266",
+     "who_name": "守拙",
+     "who_id": "@zenyield",
+     "time": "2026-12-13T19:33:05+08:00",
+     "text_zh": "打了点 @Hammadbtc 的 Pressmarks\n\n不收费 Gas成本0.25u\n\n比特币上的生成艺术\n一共 1 万张\n开发者之前做了 @OrdinalEggs\n昨天改成免费\n不收打的钱 也不收服务费\n只出网络gas费\n每张包含 330 聪在铭文上\n\n截止目前进度 4674\n确认上链 2399\n项目自留 300\n还能新开大约 5300\n一个钱包最多 5 张\n签完才看得到自己那张NFT\n地址必须是 Taproot\n\n步骤：\n1. UniSat 先把地址改成 Taproot 再连 也可以用 Xverse\n2. 选张数 一个钱包最多 5\n3. 选费率 页面上慢 0.3 普通 0.5 快 1\n4. 签名发出\n5. 等页面揭开 打到你的 Taproot 地址\n6. 没打完别清这个网站的数据 揭开用的钥匙在浏览器里\n\n网址 pressmarks.xyz",
+     "text_en": "",
+     "url": "https://x.com/zenyield/status/2132076330812367115"
     }
    ]
   },
@@ -40871,22 +40906,22 @@
     "focus_question": "Chainworks 第 5 次提及：AKAKAY.eth 提醒用过 OpenSea 手机 App 的用户查看是否有 Chainworks 白名单，称可白嫖 100 多 U，并给出合集入口 opensea.io/collection/chainworks-opensea-x-bnb；资格与铸造以 OpenSea 官方移动端及合集页为准。"
    },
    {
+    "slug": "big-n-blocky",
+    "name": "Big N Blocky",
+    "archetype": "whitelist · mint",
+    "focus_question": "Big N Blocky 第6次提及：铸造日已定，2026-12-14 20:30（北京时间，12:30 UTC）在 OpenSea launchpad 上线，白名单于同日 19:30（北京时间，11:30 UTC）关闭，价格见官网；配套游戏 Block Time 已上线，2,000+ 玩家、468,000+ 层堆叠，升级路径 FCFS 到 Whitelist 到 GTD，靠在 X 发真实内容、玩游戏、使用生态升级，团队人工审核、无机器人与自动批准；此前信息为 BNB Chain 2,621 个角色、GTD 免费/白名单 0.0034 BNB/FCFS 与公开 0.0045 BNB，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对入口。"
+   },
+   {
     "slug": "mask-off",
     "name": "MASK/OFF",
     "archetype": "whitelist · mint",
     "focus_question": "MASK/OFF 新项目首提：比特币 RGB 上首个街头文化 PFP 系列 Night City 即将开放，五大街区面具主题、隐藏身份仅持有者可揭晓；现送出 5 个免费 mint 白名单名额，评论区留 Taproot 钱包并点赞转发参与；官网 maskoff.cc，铸造日期与总供应未公布。"
-   },
-   {
-    "slug": "big-n-blocky",
-    "name": "Big N Blocky",
-    "archetype": "whitelist · mint",
-    "focus_question": "Big N Blocky 第 5 次提及：K ∆F I 转推称白名单已开放，官网 bignblocky.xyz、BNB 链；此前信息为 2,621 个角色 NFT、GTD 轮免费、白名单轮 0.0034 BNB、FCFS 与公开轮 0.0045 BNB、OpenSea 铸造、各轮时间未公布，官方号 @bignblocky，原帖未给 ticker 或 CA，参与前经官方号核对链接。"
    }
   ],
   "overnight_changes": [
    "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE、BUNTOOAGENT、Nodepay、Bitroot、Pressmarks、Strata、Kozmo Rebels",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 649 个项目、2225 次有效提及（快照 2026-12-13 19:26）"
+   "雷达累计追踪 649 个项目、2228 次有效提及（快照 2026-12-13 20:27）"
   ]
  }
 }
