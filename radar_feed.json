@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-13T07:41:09+08:00",
+ "generated_at_iso": "2026-12-13T08:25:35+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -666,7 +666,7 @@
    "official_handle": "@Writ_Fi",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-10T08:21:55+08:00",
@@ -40300,7 +40300,7 @@
   "overnight_changes": [
    "今日新上站项目：Unicity、OrdiLink",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 638 个项目、2199 次有效提及（快照 2026-12-13 07:41）"
+   "雷达累计追踪 638 个项目、2199 次有效提及（快照 2026-12-13 08:25）"
   ]
  }
 }
