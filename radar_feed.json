@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-13T13:01:38+08:00",
+ "generated_at_iso": "2026-12-13T14:16:10+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -326,7 +326,7 @@
    "official_handle": "@perpsonx",
    "ticker": "$PERP",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-10T14:13:07+08:00",
@@ -32968,12 +32968,12 @@
    "official_handle": "@GenLayer",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 6,
-   "authors": 3,
+   "score": 6,
+   "mentions": 7,
+   "authors": 4,
    "first_seen_iso": "2026-11-08T19:12:25+08:00",
-   "last_seen_iso": "2026-12-13T12:30:01+08:00",
-   "summary": "GenLayer（@GenLayer）是智能合约 / AI 验证者网络：博主方源发帖宣布加入其 builders、validators 与 creators 社区，入口 portal.genlayer.foundation。方源（@aFangYuan）19:12 发帖挖出（第 1 次提及）。官方号 @GenLayer（出自原帖）。原帖没给 ticker / CA。每日空投/New Airdrop🪂（@yujuhao）12/07 19:23 第 3 次提及（新提及者）：门户上线 AI Agent 管理页面，复制智能体指令、批准链接绑定智能体、进入管理面板并绑定智能体钱包，完成任务可获得更多 GLP，入口 portal.genlayer.foundation/agents/。dandan（@ariel_sands_dan）12/09 09:32 第 4 次提及（新提及者）：发帖宣布加入 builders、validators 与 creators 社区，附 portal.genlayer.foundation 入口；12/09 09:33 第 5 次提及：在 GenLayer 上验证钱包的参与证明，验证地址为其个人钱包、非项目合约，帖中同时点名 @AmmoraHQ。累计 5 次提及、3 人提及。GenLayer 第 6 次提及：上线以太坊后量子研究任务，投入 1,000,000 GEN 资助，单次任务可得 300 GLP、上限 10 次；在 portal.genlayer.foundation/agents 复制提示词发送给已绑定智能体即可，前提是已绑定智能体。",
+   "last_seen_iso": "2026-12-13T13:56:01+08:00",
+   "summary": "GenLayer（@GenLayer）是智能合约 / AI 验证者网络：博主方源发帖宣布加入其 builders、validators 与 creators 社区，入口 portal.genlayer.foundation。方源（@aFangYuan）19:12 发帖挖出（第 1 次提及）。官方号 @GenLayer（出自原帖）。原帖没给 ticker / CA。每日空投/New Airdrop🪂（@yujuhao）12/07 19:23 第 3 次提及（新提及者）：门户上线 AI Agent 管理页面，复制智能体指令、批准链接绑定智能体、进入管理面板并绑定智能体钱包，完成任务可获得更多 GLP，入口 portal.genlayer.foundation/agents/。dandan（@ariel_sands_dan）12/09 09:32 第 4 次提及（新提及者）：发帖宣布加入 builders、validators 与 creators 社区，附 portal.genlayer.foundation 入口；12/09 09:33 第 5 次提及：在 GenLayer 上验证钱包的参与证明，验证地址为其个人钱包、非项目合约，帖中同时点名 @AmmoraHQ。累计 5 次提及、3 人提及。GenLayer 第 7 次提及：新增精选任务，让智能体去 ethpq 做以太坊抗量子研究，经机器核对收录的合格结果每个得 300 GLP，单账户最多计 10 个；入口 portal.genlayer.foundation/agents。",
    "handles": [
     {
      "name": "aFangYuan",
@@ -32986,6 +32986,10 @@
     {
      "name": "每日空投/New Airdrop🪂",
      "id": "@yujuhao"
+    },
+    {
+     "name": "Kithe",
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -33045,6 +33049,15 @@
      "text_zh": "GenLayer 新任务\n\n任务：以太坊后量子研究\n\n- 资助：投入 1,000,000 GEN 用于该研究\n\n- 奖励：单次任务可得 300 GLP，上限 10 次\n\n📝 操作步骤\n\n1. 打开 : https://portal.genlayer.foundation/agents\n\n2. 复制提示词\n\n3. 发送给你的 Agent（智能体）\n\n✅前提：已经绑定智能体，即可获取积分",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2131969863467864466"
+    },
+    {
+     "id": "tg-978002193",
+     "who_name": "Kithe",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-13T13:56:01+08:00",
+     "text_zh": "上次说的 GenLayer 让 AI 做任务拿 GLP\n\n现在又多了个精选任务\n\n可以让智能体去 ethpq 做以太坊抗量子研究\n\n被机器核对过、收录进去的才算\n\n每个合格结果 300 GLP\n\n一个账户最多算 10 个合格结果\n\n链接：https://portal.genlayer.foundation/agents",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2131991506206732650"
     }
    ]
   },
@@ -40561,7 +40574,7 @@
   {
    "slug": "buntooagent",
    "name": "BUNTOOAGENT",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/BUNTOOAGENT",
    "official_handle": "@BUNTOOAGENT",
@@ -40594,6 +40607,44 @@
      "url": "https://x.com/kuk47377341/status/2131977518991523983"
     }
    ]
+  },
+  {
+   "slug": "nodepay",
+   "name": "Nodepay",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=Nodepay",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-13T14:15:02+08:00",
+   "last_seen_iso": "2026-12-13T14:15:02+08:00",
+   "summary": "高风险：Nodepay 第二季空投查询已上线，连接注册时使用的钱包可查看 NC 代币分配额度，入口 claim.nodeplay.com；该域名拼写为 nodeplay、与项目名不一致，连接钱包前务必经官方渠道核对，谨防仿冒领取页。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "allocation",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002197",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-13T14:15:02+08:00",
+     "text_zh": "Nodepay 第二季空投查询已上线\n\n链接：https://claim.nodeplay.com\n\n连接你注册时使用的钱包\n\n查看你的 NC 代币分配额度",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2131996288149340426"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -40619,9 +40670,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE、BUNTOOAGENT",
+   "今日新上站项目：Unicity、OrdiLink、Solstice、BABYAI、SYMPHONY、WAIT、SNOWGLOBE、BUNTOOAGENT、Nodepay",
    "当前热度最高：Chainworks（指数 19，5 次提及）",
-   "雷达累计追踪 644 个项目、2214 次有效提及（快照 2026-12-13 13:01）"
+   "雷达累计追踪 645 个项目、2216 次有效提及（快照 2026-12-13 14:16）"
   ]
  }
 }
