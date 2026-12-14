@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-14T13:36:54+08:00",
+ "generated_at_iso": "2026-12-14T13:59:23+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -41589,7 +41589,7 @@
   {
    "slug": "pquantum",
    "name": "PQuantum",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/pquantumxyz",
    "official_handle": "@pquantumxyz",
@@ -41623,6 +41623,44 @@
      "url": "https://x.com/kuk47377341/status/2132348964238495837"
     }
    ]
+  },
+  {
+   "slug": "whiskrchain",
+   "name": "Whiskrchain",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Whiskrchain",
+   "official_handle": "@Whiskrchain",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-14T13:59:01+08:00",
+   "last_seen_iso": "2026-12-14T13:59:01+08:00",
+   "summary": "Whiskrchain 免费铸名额申请开放：仅 500 个名额、12-11 已有 1500 多人申请，预计 12-15 早上 7 点截止；官网 whiskrchain.xyz 是控制小猫边走边做任务的小游戏，申请需拉 3 人通过邀请链接连上 X（页面显示 3/3 joined）后填 EVM 钱包公开地址提交，官方号 @Whiskrchain，原帖未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@kuk47377341"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002437",
+     "who_name": "Kithe",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-14T13:59:01+08:00",
+     "text_zh": "申请下这个 @Whiskrchain\n\n免费铸名额只有 500 个 11 号就有 1500 多人申请了\n\n大概 15 号早上 7 点截止\n\n官网是个小游戏 控制小猫边走边做任务\n\n麻烦点的是后面还得拉 3 个人\n\n得让他们通过你的邀请链接连上 X\n\n页面显示 3 / 3 joined 才能继续\n\n最后填个 EVM 钱包公开地址就能交了\n\n链接：whiskrchain.xyz",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2132354649219068079"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -41648,9 +41686,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum",
+   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 661 个项目、2264 次有效提及（快照 2026-12-14 13:36）"
+   "雷达累计追踪 662 个项目、2265 次有效提及（快照 2026-12-14 13:59）"
   ]
  }
 }
