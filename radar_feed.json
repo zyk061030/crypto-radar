@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-14T19:16:15+08:00",
+ "generated_at_iso": "2026-12-14T20:10:38+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -30187,7 +30187,7 @@
    "official_handle": "@Infinit_Labs",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 6,
    "authors": 4,
    "first_seen_iso": "2026-11-11T13:26:33+08:00",
@@ -41887,7 +41887,7 @@
   {
    "slug": "tugou-games",
    "name": "tugou.games",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=tugou.games",
    "official_handle": "",
@@ -41921,6 +41921,44 @@
      "url": "https://x.com/yujuhao/status/2132434186023969116"
     }
    ]
+  },
+  {
+   "slug": "bitkuo",
+   "name": "BITKUO",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=BITKUO",
+   "official_handle": "",
+   "ticker": "$BKO",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-14T20:10:12+08:00",
+   "last_seen_iso": "2026-12-14T20:10:12+08:00",
+   "summary": "BITKUO 新项目首提：开放 BKO 空投，奖励池 3000 万枚 BKO，TGE 定于 2027-01-01 14:00 UTC（北京时间 22:00）；入口 bitkuo.com 为博主邀请链接，原帖未给官方号或 CA，参与前须经官方渠道核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "frank",
+     "id": "@Gunzvzz"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "TGE",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002514",
+     "who_name": "frank",
+     "who_id": "@Gunzvzz",
+     "time": "2026-12-14T20:10:12+08:00",
+     "text_zh": "BITKUO 新项目首提：开放 BKO 空投，奖励池 3000 万枚 BKO，TGE 定于 2027-01-01 14:00 UTC（北京时间 22:00）；入口 bitkuo.com 为博主邀请链接，原帖未给官方号或 CA，参与前须经官方渠道核对。",
+     "text_en": "Join the BITKUO $BKO Airdrop! 30M $BKO rewards pool. TGE: January 1st at 2PM UTC. https://bitkuo.com/auth?ref=95ECD4C1 #BKO #Airdrop",
+     "url": "https://x.com/Gunzvzz/status/2132448059002966402"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -41946,9 +41984,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain、羊墩墩、Greendale、spawn、Precedent、Nullkin、tugou.games",
+   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain、羊墩墩、Greendale、spawn、Precedent、Nullkin、tugou.games、BITKUO",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 668 个项目、2274 次有效提及（快照 2026-12-14 19:16）"
+   "雷达累计追踪 669 个项目、2275 次有效提及（快照 2026-12-14 20:10）"
   ]
  }
 }
