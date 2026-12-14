@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-14T13:59:23+08:00",
+ "generated_at_iso": "2026-12-14T15:17:31+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -39453,7 +39453,7 @@
    "official_handle": "@playthecrypt",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-12-11T14:13:53+08:00",
@@ -39517,7 +39517,7 @@
    "official_handle": "",
    "ticker": "$Bob",
    "ca": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-11T14:30:13+08:00",
@@ -41627,7 +41627,7 @@
   {
    "slug": "whiskrchain",
    "name": "Whiskrchain",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/Whiskrchain",
    "official_handle": "@Whiskrchain",
@@ -41661,6 +41661,44 @@
      "url": "https://x.com/kuk47377341/status/2132354649219068079"
     }
    ]
+  },
+  {
+   "slug": "project-662",
+   "name": "羊墩墩",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=羊墩墩",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-14T15:16:53+08:00",
+   "last_seen_iso": "2026-12-14T15:16:53+08:00",
+   "summary": "羊墩墩新项目：agent 内盘现在有 2u 补贴，成本 9u、返 2u 后实际 7u，开盘后还可再打再拿一份返奖，进度已 8k+，入口 aiwalletlumao.fun/#yangdundun；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@kuk47377341"
+    }
+   ],
+   "tags": [
+    "agent-mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002448",
+     "who_name": "Kithe",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-14T15:16:53+08:00",
+     "text_zh": "这个agent 羊墩墩 内盘现在有2u的补贴\n\n成本9u 再反2u等于7u 开盘后还可以再打 也就是还可以在拿一份反的奖励\n\n或者等开盘 再打吃 稳定的奖励\n\n进度8k+了 自己看吧\n\n链接：https://aiwalletlumao.fun/#yangdundun",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2132374243602223502"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -41686,9 +41724,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain",
+   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain、羊墩墩",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 662 个项目、2265 次有效提及（快照 2026-12-14 13:59）"
+   "雷达累计追踪 663 个项目、2266 次有效提及（快照 2026-12-14 15:17）"
   ]
  }
 }
