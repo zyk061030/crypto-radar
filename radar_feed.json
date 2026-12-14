@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-14T18:31:58+08:00",
+ "generated_at_iso": "2026-12-14T19:16:15+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1622,7 +1622,7 @@
    "official_handle": "@jumperapp",
    "ticker": "$JUMP",
    "ca": null,
-   "score": 12,
+   "score": 9,
    "mentions": 8,
    "authors": 5,
    "first_seen_iso": "2026-12-08T22:37:03+08:00",
@@ -6753,7 +6753,7 @@
    "official_handle": "@TownSquarexyz",
    "ticker": "$TOWN",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 4,
    "first_seen_iso": "2026-12-04T17:03:06+08:00",
@@ -38718,7 +38718,7 @@
    "official_handle": "@predictdotfun",
    "ticker": "$predict",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 42,
    "authors": 5,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
@@ -39700,7 +39700,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-11T19:03:57+08:00",
@@ -41850,7 +41850,7 @@
   {
    "slug": "nullkin",
    "name": "Nullkin",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/nullkin_NFT",
    "official_handle": "@nullkin_NFT",
@@ -41883,6 +41883,44 @@
      "url": "https://x.com/kuk47377341/status/2132423107025760580"
     }
    ]
+  },
+  {
+   "slug": "tugou-games",
+   "name": "tugou.games",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=tugou.games",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-14T19:15:04+08:00",
+   "last_seen_iso": "2026-12-14T19:15:04+08:00",
+   "summary": "高风险：tugou.games 为 BSC 刚上线的短局博弈游戏，1U 可玩、30 秒一局、可 3 秒做空 DEV，每晚 8 点有免费红包；原帖未给官方号、ticker 或 CA，参与前须经官方渠道核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002507",
+     "who_name": "每日空投",
+     "who_id": "@yujuhao",
+     "time": "2026-12-14T19:15:04+08:00",
+     "text_zh": "兄弟们最近无聊可以试试这个\n\nBSC 刚上的，1U 就能玩，30 秒一局还能 3 秒做空 DEV\n\n每天都有千倍币、每晚 8 点有免费红包领\n\n我刚试完确实丝滑：https://tugou.games",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2132434186023969116"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -41908,9 +41946,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain、羊墩墩、Greendale、spawn、Precedent、Nullkin",
+   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain、羊墩墩、Greendale、spawn、Precedent、Nullkin、tugou.games",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 667 个项目、2273 次有效提及（快照 2026-12-14 18:31）"
+   "雷达累计追踪 668 个项目、2274 次有效提及（快照 2026-12-14 19:16）"
   ]
  }
 }
