@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-14T17:10:51+08:00",
+ "generated_at_iso": "2026-12-14T18:19:27+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -986,12 +986,12 @@
    "official_handle": "@Logos_network",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 2,
-   "authors": 2,
+   "score": 6,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-12-09T15:37:57+08:00",
-   "last_seen_iso": "2026-12-14T08:09:36+08:00",
-   "summary": "Logos 新项目：隐私金融 PriFi 基础设施，主张选择性披露（不向全网展示持仓、必要时向监管证明合规）；博主称已在 Basecamp 跑模块，工具回到本地、可在本地运行 Zcash 与以太坊节点，交易离开电脑前不被外界感知；研究报告入口 logos.co/prifi，官方号 @Logos_network，代币 ticker 与合约地址未公布。累计 1 次提及、1 人提及。Logos 第2次提及：博主入选 KaitoAI 单独报价项目并计划撰写介绍；Castle Labs 隐私协议报告将交易拆为找对手方至执行的七步逐项评分，11 个受评协议中包含 Logos，官方号 @Logos_network，ticker 与合约地址仍未公布。",
+   "last_seen_iso": "2026-12-14T18:13:07+08:00",
+   "summary": "Logos 新项目：隐私金融 PriFi 基础设施，主张选择性披露（不向全网展示持仓、必要时向监管证明合规）；博主称已在 Basecamp 跑模块，工具回到本地、可在本地运行 Zcash 与以太坊节点，交易离开电脑前不被外界感知；研究报告入口 logos.co/prifi，官方号 @Logos_network，代币 ticker 与合约地址未公布。累计 1 次提及、1 人提及。Logos 第3次提及：全链路隐私基础设施，把链、私密消息与存储叠加并在本地运行，P2P 加密房间传消息、内容哈希验证文件与界面、隐藏块提议者；Castle 报告给其设计分 16/21 为 11 个隐私项目最高、成熟度 3/15，仍在测试网阶段，官方号 @Logos_network，ticker 与合约地址未公布。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -1000,6 +1000,10 @@
     {
      "name": "乔帮主退休月球收租و 🧛‍♀️",
      "id": "@Joensmoon"
+    },
+    {
+     "name": "币胜客",
+     "id": "@Feng_btc"
     }
    ],
    "tags": [
@@ -1024,6 +1028,15 @@
      "text_zh": "选上了@KaitoAI 的单独报价项目@Logos_network 抽空把它写一下\n\n前两天刷到Castle Labs出的一份隐私协议报告，提到一笔交易从找对手方开始拆，尽调、谈判、签约、排序、结算、执行，七步，每一步的隐私状况都打了分。\n\n这个角度之前没太留意。\n\n报告评了11个协议 ，其中 @Logos_network…",
      "text_en": "",
      "url": "https://x.com/Joensmoon/status/2132266709860208689"
+    },
+    {
+     "id": "tg-978002490",
+     "who_name": "币胜客",
+     "who_id": "@Feng_btc",
+     "time": "2026-12-14T18:13:07+08:00",
+     "text_zh": "谁才是隐私赛道上真正的王？ @Logos_network \n\n说白了，现在做交易，很多人都会在结算那一步藏起来，但是前面找人、聊条件、核对身份、签东西，基本都是在浏览器、Telegram、托管页面上完成。这些地方随便留点痕迹，很多信息早就漏了\n\n所以 @Logos_network  就是想把这件事从头到尾管住，不只是最后那笔转账。他们把链、私密消息、存储这些东西叠在一起，还让你自己电脑上跑，而不是全丢给别人的服务器。消息会走P2P加密房间，文件和界面用内容哈希验证，改一个字节哈希就对不上，块提议者也尽量藏起来\n\n我看到Castle那份审核报告给它设计分打得最高，大概也是因为这个——它不是只优化结算，而是把发现、谈判、排序这些环节都考虑进去通通隐私起来\n\n这份报告它建立了一个打分框架，从“设计完整度”和“当前成熟度”两个维度对比了包括 Logos、Zcash、Monero、Aztec、Railgun、DarkFi 等在内的 11 个项目。Logos 在设计分上拿到最高（16/21），尤其在排序隐私和协调隐私上是满分，但成熟度分较低（3/15），估计因为它还在测试网阶段\n\n所以真正的私人金融（PriFi）应该做到的是需要覆盖整条交易供应链，而不是只藏最后一笔钱！我比较看好logos\n这个隐私赛道的项目",
+     "text_en": "",
+     "url": "https://x.com/Feng_btc/status/2132418592700616968"
     }
    ]
   },
@@ -38705,7 +38718,7 @@
    "official_handle": "@predictdotfun",
    "ticker": "$predict",
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 42,
    "authors": 5,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
@@ -41725,7 +41738,7 @@
   {
    "slug": "greendale",
    "name": "Greendale",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/Greendalegame",
    "official_handle": "@Greendalegame",
@@ -41759,6 +41772,43 @@
      "url": "https://x.com/kuk47377341/status/2132402715963847079"
     }
    ]
+  },
+  {
+   "slug": "spawn",
+   "name": "spawn",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/spawn",
+   "official_handle": "@spawn",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-14T18:18:03+08:00",
+   "last_seen_iso": "2026-12-14T18:18:03+08:00",
+   "summary": "spawn 新项目首提：游戏共创平台，官方号 @spawn；战神与烈火战车之父 David Jaffe 正在平台上开发载具格斗大逃杀游戏，已放出极早期实机演示，30 车同场混战并构思每角色可玩结局故事，演示直接跑在 spawn 平台内；本帖未给 ticker、合约地址与参与入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "观心",
+     "id": "@8x8x8_x"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002491",
+     "who_name": "观心",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-14T18:18:03+08:00",
+     "text_zh": "《战神》与《烈火战车》之父 David Jaffe（@davidscottjaffe）亲自下场，正在用 @spawn 开发一款全新的载具格斗大逃杀游戏——他刚刚放出了极早期的实机演示。\\n\\n从画面氛围到核心设定，满满都是当年《烈火战车》的硬核基因：\\n\\n· 30 车同场大逃杀：主打载具武装对抗的大逃杀玩法（虽然目前规模是 30 辆车同场混战，但节奏和破坏感已经初具雏形）\\n· 经典角色可玩结局：Jaffe 透露正在构思给每个角色加入“可玩结局故事”（当然，他笑着补充不会真做 30 个那么多）\\n· 早期实机暗黑风拉满：演示直接跑在 @spawn 平台里，阴郁的哥特风街区背景配上改装战车狂飙，左上角还能看到名为“THE WIDOW”的角色信息与车速仪表\\n\\n老牌 3A 制作人开始借助新一代游戏共创平台快速跑原型，这波《烈火战车》精神续作的味道确实对味了。\\n\\n#游戏开发 #烈火战车 #大逃杀 #独立游戏 #GameDev x.com/davidscottjaff…",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2132419829038481726"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -41784,9 +41834,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain、羊墩墩、Greendale",
+   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain、羊墩墩、Greendale、spawn",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 664 个项目、2269 次有效提及（快照 2026-12-14 17:10）"
+   "雷达累计追踪 665 个项目、2271 次有效提及（快照 2026-12-14 18:19）"
   ]
  }
 }
