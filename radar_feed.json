@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-14T20:10:38+08:00",
+ "generated_at_iso": "2026-12-14T20:28:11+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -39745,7 +39745,7 @@
    "official_handle": "",
    "ticker": "$CWC",
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-12-11T20:12:44+08:00",
@@ -41986,7 +41986,7 @@
   "overnight_changes": [
    "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain、羊墩墩、Greendale、spawn、Precedent、Nullkin、tugou.games、BITKUO",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 669 个项目、2275 次有效提及（快照 2026-12-14 20:10）"
+   "雷达累计追踪 669 个项目、2275 次有效提及（快照 2026-12-14 20:28）"
   ]
  }
 }
