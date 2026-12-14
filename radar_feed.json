@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-14T15:17:31+08:00",
+ "generated_at_iso": "2026-12-14T17:10:51+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -299,7 +299,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -411,7 +411,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "erjie22",
@@ -1045,7 +1045,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -1769,7 +1769,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "Big_Tea_Rice",
@@ -1897,12 +1897,12 @@
    "official_handle": "",
    "ticker": "$STRN",
    "ca": "0x72934cd27c70f69c55371ee5c744b27a758882e2",
-   "score": 0,
-   "mentions": 11,
-   "authors": 7,
+   "score": 3,
+   "mentions": 12,
+   "authors": 8,
    "first_seen_iso": "2026-11-07T09:16:01+08:00",
-   "last_seen_iso": "2026-12-09T21:20:54+08:00",
-   "summary": "Saturn Credit 第 11 次提及：STRN 已于 2026-12-09 19:00 上线币安 Alpha（≥240 Alpha 积分可申领 200 STRN），空投领取已开放，入口 claim.saturn.credit，谨防仿冒；按第一、二季积分分配，Pendle 第一季 YT 优先级最高，首日按上线后 3/9/18 小时发放、余自第 3 个月起按 40%/20%/20%/20% 释放（带锁仓）；第 10/11 次博主称领取页卡、繁忙进不去，需预留时间多刷新。ETH CA 0x72934cd27c70f69c55371ee5c744b27a758882e2；博主称初始流通 15.5%、团队锁仓 12 个月，YZi Labs 孵化、Ondo 战投，已上 OKX/Bithumb/Kraken 现货。累计 11 次提及。",
+   "last_seen_iso": "2026-12-14T16:22:39+08:00",
+   "summary": "Saturn Credit 第 11 次提及：STRN 已于 2026-12-09 19:00 上线币安 Alpha（≥240 Alpha 积分可申领 200 STRN），空投领取已开放，入口 claim.saturn.credit，谨防仿冒；按第一、二季积分分配，Pendle 第一季 YT 优先级最高，首日按上线后 3/9/18 小时发放、余自第 3 个月起按 40%/20%/20%/20% 释放（带锁仓）；第 10/11 次博主称领取页卡、繁忙进不去，需预留时间多刷新。ETH CA 0x72934cd27c70f69c55371ee5c744b27a758882e2；博主称初始流通 15.5%、团队锁仓 12 个月，YZi Labs 孵化、Ondo 战投，已上 OKX/Bithumb/Kraken 现货。累计 11 次提及。Saturn Credit 第 12 次提及：Pendle 上 X Layer 的 USDat 激励市场 TVL 约 2560 万美元，2027-06-24 到期，12-11 至次年 04-11 共分发 33 万美元 USDC 给 PT 与 YT 持有人、每周发放，PT 固定 APY 8.22% 另加最高 3% 活动加成；美欧用户不符合资格，存入前须核对资格与官方入口。",
    "handles": [
     {
      "name": "yujuhao",
@@ -1926,7 +1926,11 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
+    },
+    {
+     "name": "Cheeezzyyyy",
+     "id": "@0xCheeezzyyyy"
     }
    ],
    "tags": [
@@ -2032,6 +2036,15 @@
      "text_zh": "土星 STRN 空投查询\n\n链接：https://claim.saturn.credit/\n\n太卡了，进不去，一直显示繁忙\n\n没格局，空投也是锁仓的",
      "text_en": "Saturn Credit 第 11 次提及（每日空投 @yujuhao）：空投查询入口 claim.saturn.credit，称领取页繁忙进不去且空投带锁仓，预留时间、核对官方入口。",
      "url": "https://x.com/yujuhao/status/2130653910721511586"
+    },
+    {
+     "id": "tg-978002462",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@0xCheeezzyyyy",
+     "time": "2026-12-14T16:22:39+08:00",
+     "text_zh": "Saturn Credit 第 12 次提及：Pendle 上 X Layer 的 USDat 激励市场 TVL 约 2560 万美元，2027-06-24 到期，12-11 至次年 04-11 共分发 33 万美元 USDC 给 PT 与 YT 持有人、每周发放，PT 固定 APY 8.22% 另加最高 3% 活动加成；美欧用户不符合资格，存入前须核对资格与官方入口。",
+     "text_en": "Over $45M in TVL across two incentivized @pendle_fi markets.\n\nTwo different protocols, @CapApp and @saturn_credit, chose Pendle to distribute their yield.\n\nIn both cases, the liquidity followed.\n\nAn opportunity for your stablecoins, but they pay you in very different ways, so read before you deposit:\n\nCap: stcUSD, March 18, 2027 maturity\n\n- 15M $CAP (up to 25M) exclusively for YT bought on Pendle\n- Paid at maturity\n- PT fixed APY: 12.01%\n- TVL: $20.5M\n\nSaturn: USDat on X Layer, June 24, 2027 maturity\n\n- $330K in USDC distributions from Dec 11 to Apr 11\n- Shared between PT and YT holders, PT bonus capped at 3% APY\n- PT fixed APY: 8.22% + 3.00% campaign bonus\n- TVL: $25.6M\n\nCap pays a token, only to YT buyers, at the end.\n\nYour return depends on what $CAP is worth in March and how much YT is competing for the incentive pool.\n\nI broke down how YT outstanding affects potential returns in my previous calculation post.\n\nSaturn distributes USDC weekly to both PT and YT holders from a fixed budget.\n\nMore predictable, although the split can shift (only in favour of YT), and US/EU users aren't eligible.\n\nPendle again proving its strong positioning as a distribution engine.",
+     "url": "https://x.com/0xCheeezzyyyy/status/2132390789342957847"
     }
    ]
   },
@@ -2559,7 +2572,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -2715,7 +2728,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "jonze100",
@@ -3280,7 +3293,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "yupaopao0",
@@ -3382,7 +3395,7 @@
    "official_handle": "@RGBVOX",
    "ticker": null,
    "ca": null,
-   "score": 10,
+   "score": 7,
    "mentions": 13,
    "authors": 9,
    "first_seen_iso": "2026-12-07T07:03:32+08:00",
@@ -3589,7 +3602,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "_mlnbro",
@@ -4041,7 +4054,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -5200,7 +5213,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "CLORIS88888",
@@ -6202,7 +6215,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "yaoyaogm",
@@ -6744,10 +6757,6 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
-    },
-    {
-     "name": "Kithe",
      "id": "@kuk47377341"
     }
    ],
@@ -6953,7 +6962,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -7041,7 +7050,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "jonze100",
@@ -7416,7 +7425,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "Big_Tea_Rice",
@@ -8016,7 +8025,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -8272,7 +8281,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "jonze100",
@@ -8801,7 +8810,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "sanyi.eth",
@@ -9815,7 +9824,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "yujuhao",
@@ -10029,7 +10038,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "xinchne_eth",
@@ -10376,7 +10385,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "erjie22",
@@ -10904,7 +10913,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -11526,7 +11535,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -12271,7 +12280,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -12808,16 +12817,20 @@
    "official_handle": "",
    "ticker": "$CAP",
    "ca": null,
-   "score": 0,
-   "mentions": 2,
+   "score": 3,
+   "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-11-27T16:03:22+08:00",
-   "last_seen_iso": "2026-12-10T14:26:18+08:00",
-   "summary": "CAP 第 2 次提及：Keno 测算 Pendle 上 YT-stcUSD 的回报，YT 约 0.032 美元时 1000 美元可对应约 31250 美元 stcUSD 的收益，按 5.46% 年化算到 2027 年 3 月 18 日到期、扣 Pendle 5% 费用后基础收益约 435 美元、约占成本 44%；其余取决于 CAP 激励池份额，池子为 1500 万枚、YT 存量超过 6500 万美元后升至 2500 万枚，2500 万档下盈亏平衡约在 YT 存量 1.14 亿美元，仅在 Pendle 买入的 YT 符合资格、奖励到期支付。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-14T16:22:39+08:00",
+   "summary": "CAP 第 2 次提及：Keno 测算 Pendle 上 YT-stcUSD 的回报，YT 约 0.032 美元时 1000 美元可对应约 31250 美元 stcUSD 的收益，按 5.46% 年化算到 2027 年 3 月 18 日到期、扣 Pendle 5% 费用后基础收益约 435 美元、约占成本 44%；其余取决于 CAP 激励池份额，池子为 1500 万枚、YT 存量超过 6500 万美元后升至 2500 万枚，2500 万档下盈亏平衡约在 YT 存量 1.14 亿美元，仅在 Pendle 买入的 YT 符合资格、奖励到期支付。累计 2 次提及、1 人提及。CAP 第 3 次提及：Pendle 上 Cap 的 stcUSD 激励市场 TVL 约 2050 万美元，2027-03-18 到期，仅在 Pendle 买入的 YT 可独享 1500 万枚、最高 2500 万枚 CAP 激励且到期支付，PT 固定 APY 12.01%；YT 回报取决于到期时 CAP 价值与 YT 竞争规模，存入前须自行测算。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
      "id": ""
+    },
+    {
+     "name": "Cheeezzyyyy",
+     "id": "@0xCheeezzyyyy"
     }
    ],
    "tags": [
@@ -12841,6 +12854,15 @@
      "text_zh": "CAP 第 2 次提及：Keno 测算 Pendle 上 YT-stcUSD 的回报，YT 约 0.032 美元时 1000 美元可对应约 31250 美元 stcUSD 的收益，按 5.46% 年化算到 2027 年 3 月 18 日到期、扣 Pendle 5% 费用后基础收益约 435 美元、约占成本 44%；其余取决于 CAP 激励池份额，池子为 1500 万枚、YT 存量超过 6500 万美元后升至 2500 万枚，2500 万档下盈亏平衡约在 YT 存量 1.14 亿美元，仅在 Pendle 买入的 YT 符合资格、奖励到期支付。",
      "text_en": "CAP 第 2 次提及（Cheeezzyyyy @0xCheeezzyyyy 转推 Keno @kenodnb）：Keno 测算 Pendle 上 YT-stcUSD 的回报，YT 约 0.032 美元时 1000 美元可对应约 31250 美元 stcUSD 的收益，按 5.46% 年化算到 2027 年 3 月 18 日到期、扣 Pendle 5% 费用后基础收益约 435 美元、约占成本 44%；其余取决于 CAP 激励池份额，池子为 1500 万枚、YT 存量超过 6500 万美元后升至 2500 万枚，2500 万档下盈亏平衡约在 YT 存量 1.14 亿美元，仅在 Pendle 买入的 YT 符合资格、奖励到期支付。",
      "url": "https://x.com/0xCheeezzyyyy/status/2130911953870836113"
+    },
+    {
+     "id": "tg-978002462",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@0xCheeezzyyyy",
+     "time": "2026-12-14T16:22:39+08:00",
+     "text_zh": "CAP 第 3 次提及：Pendle 上 Cap 的 stcUSD 激励市场 TVL 约 2050 万美元，2027-03-18 到期，仅在 Pendle 买入的 YT 可独享 1500 万枚、最高 2500 万枚 CAP 激励且到期支付，PT 固定 APY 12.01%；YT 回报取决于到期时 CAP 价值与 YT 竞争规模，存入前须自行测算。",
+     "text_en": "Over $45M in TVL across two incentivized @pendle_fi markets.\n\nTwo different protocols, @CapApp and @saturn_credit, chose Pendle to distribute their yield.\n\nIn both cases, the liquidity followed.\n\nAn opportunity for your stablecoins, but they pay you in very different ways, so read before you deposit:\n\nCap: stcUSD, March 18, 2027 maturity\n\n- 15M $CAP (up to 25M) exclusively for YT bought on Pendle\n- Paid at maturity\n- PT fixed APY: 12.01%\n- TVL: $20.5M\n\nSaturn: USDat on X Layer, June 24, 2027 maturity\n\n- $330K in USDC distributions from Dec 11 to Apr 11\n- Shared between PT and YT holders, PT bonus capped at 3% APY\n- PT fixed APY: 8.22% + 3.00% campaign bonus\n- TVL: $25.6M\n\nCap pays a token, only to YT buyers, at the end.\n\nYour return depends on what $CAP is worth in March and how much YT is competing for the incentive pool.\n\nI broke down how YT outstanding affects potential returns in my previous calculation post.\n\nSaturn distributes USDC weekly to both PT and YT holders from a fixed budget.\n\nMore predictable, although the split can shift (only in favour of YT), and US/EU users aren't eligible.\n\nPendle again proving its strong positioning as a distribution engine.",
+     "url": "https://x.com/0xCheeezzyyyy/status/2132390789342957847"
     }
    ]
   },
@@ -13012,7 +13034,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "Big_Tea_Rice",
@@ -13318,7 +13340,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "Eli5defi",
@@ -13491,7 +13513,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -14280,7 +14302,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -14292,7 +14314,7 @@
     {
      "id": "fiona-bsc-kithe-first",
      "who_name": "kuk47377341",
-     "who_id": "",
+     "who_id": "@kuk47377341",
      "time": "2026-11-25T13:42:07+08:00",
      "text_zh": "FIONA（BSC 版）：BNB 链 Cheesepad 在售的 Fiona the Hippo (FIONA)，销售进行中。销售页 cheesepad.ai/sale/bsc/0xFe6aDae958E341A1CDa89cac9285F014be64B0Ef，CA：0xFe6aDae958E341A1CDa89cac9285F014be64B0Ef（转推销售链接，提醒自辨风险）",
      "text_en": "FIONA（BSC 版）：BNB 链 Cheesepad 在售的 Fiona the Hippo (FIONA)，销售进行中。销售页 cheesepad.ai/sale/bsc/0xFe6aDae958E341A1CDa89cac9285F014be64B0Ef，CA：0xFe6aDae958E341A1CDa89cac9285F014be64B0Ef（转推销售链接，提醒自辨风险）",
@@ -14590,7 +14612,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "congge918",
@@ -15185,7 +15207,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -15414,7 +15436,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -15486,7 +15508,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -16288,7 +16310,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "erjie22",
@@ -17143,7 +17165,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "yupaopao0",
@@ -17811,7 +17833,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "AKAKAY04",
@@ -17860,7 +17882,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "ETH116688",
@@ -18436,7 +18458,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "ETH116688",
@@ -19002,7 +19024,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -19039,7 +19061,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -19394,7 +19416,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "aFangYuan",
@@ -19495,7 +19517,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "erjie22",
@@ -19667,7 +19689,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "yujuhao",
@@ -19986,7 +20008,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "_mlnbro",
@@ -20086,7 +20108,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -20213,7 +20235,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "xinchne_eth",
@@ -20567,7 +20589,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -21463,7 +21485,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "_mlnbro",
@@ -21961,7 +21983,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -22346,7 +22368,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -22511,7 +22533,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -22625,7 +22647,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -23145,7 +23167,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "lightdyk",
@@ -23195,7 +23217,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -24774,7 +24796,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -24816,7 +24838,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -24981,7 +25003,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -25390,7 +25412,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "RK_Bitcoin",
@@ -25622,7 +25644,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -25671,7 +25693,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "zenyield",
@@ -26504,7 +26526,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "_mlnbro",
@@ -26625,7 +26647,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "0xdonchuks",
@@ -26854,7 +26876,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "jonze100",
@@ -27182,7 +27204,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -27494,7 +27516,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -28454,7 +28476,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -29304,7 +29326,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "Reboottttttt",
@@ -30260,7 +30282,7 @@
    "handles": [
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "lightdyk",
@@ -31034,7 +31056,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "0x0xyae",
@@ -31541,7 +31563,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -32023,7 +32045,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -32635,7 +32657,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -32807,7 +32829,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "gn_zebraleyuan",
@@ -33740,7 +33762,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -35312,7 +35334,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "Mojito_cx",
@@ -35941,7 +35963,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "Feng_btc",
@@ -37136,7 +37158,7 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 27,
    "authors": 3,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
@@ -38162,7 +38184,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "zhiluo12138",
@@ -38588,7 +38610,7 @@
     },
     {
      "name": "kuk47377341",
-     "id": ""
+     "id": "@kuk47377341"
     },
     {
      "name": "erjie22",
@@ -38630,7 +38652,7 @@
     {
      "id": "fungo-kithe-launchpad-update",
      "who_name": "kuk47377341",
-     "who_id": "",
+     "who_id": "@kuk47377341",
      "time": "2026-11-07T15:49:58+08:00",
      "text_zh": "好像昨天@FungoLabs参拍的都退款了\n\n而且还nft还直接送了\n\n目前30-40刀左右吧 我就一个白名单免费来的\n\n格局一下吧 好像项目方下一步要搞发射台\n\n拍卖没成功 不知道嘴撸活动和TGE是否还会进行了",
      "text_en": "好像昨天@FungoLabs参拍的都退款了\n\n而且还nft还直接送了\n\n目前30-40刀左右吧 我就一个白名单免费来的\n\n格局一下吧 好像项目方下一步要搞发射台\n\n拍卖没成功 不知道嘴撸活动和TGE是否还会进行了",
@@ -38683,7 +38705,7 @@
    "official_handle": "@predictdotfun",
    "ticker": "$predict",
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 42,
    "authors": 5,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
@@ -39555,7 +39577,7 @@
    "official_handle": "@teneo_protocol",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-11T15:32:09+08:00",
@@ -39592,7 +39614,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-11T16:25:09+08:00",
@@ -41665,7 +41687,7 @@
   {
    "slug": "project-662",
    "name": "羊墩墩",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=羊墩墩",
    "official_handle": "",
@@ -41699,6 +41721,44 @@
      "url": "https://x.com/kuk47377341/status/2132374243602223502"
     }
    ]
+  },
+  {
+   "slug": "greendale",
+   "name": "Greendale",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Greendalegame",
+   "official_handle": "@Greendalegame",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-14T17:10:02+08:00",
+   "last_seen_iso": "2026-12-14T17:10:02+08:00",
+   "summary": "Solana 像素农场游戏 Greendale 未开服，社交任务赚道具 Grain：进 TG 群/Discord 各 10 个、不拉人共 50 个、拉人每人 1 个上限 250 个，2026-12-20 16:42 截止，开服加到登录钱包对应账号。官方号 @Greendalegame，入口 greendale.games/join。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "kuk47377341",
+     "id": "@kuk47377341"
+    }
+   ],
+   "tags": [
+    "early",
+    "airdrop",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002472",
+     "who_name": "kuk47377341",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-14T17:10:02+08:00",
+     "text_zh": "Solana 上的像素农场游戏，现在没开服\n\n现在可以做点社交任务 \n\n进 TG 群和 Discord 各给 10 个 Grain\n\n这几个任务 截止到 12 月 20 号下午 4:42 结束\n\n不拉人做完一共 50 个 Grain\n\n拉人的话 每成功拉一个就是 1 个 Grain 最多攒 250 个 Grain\n\nGrain 是游戏里的道具，开服那天会加到你登录用的这个钱包对应的游戏账号里\n\n项目方：@Greendalegame\n\n链接：http://greendale.games/join\n\nhttps://x.com/Greendalegame/status/2132033042109939885",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2132402715963847079"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -41724,9 +41784,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain、羊墩墩",
+   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain、羊墩墩、Greendale",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 663 个项目、2266 次有效提及（快照 2026-12-14 15:17）"
+   "雷达累计追踪 664 个项目、2269 次有效提及（快照 2026-12-14 17:10）"
   ]
  }
 }
