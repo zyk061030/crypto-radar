@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-14T20:28:11+08:00",
+ "generated_at_iso": "2026-12-14T22:23:11+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1622,7 +1622,7 @@
    "official_handle": "@jumperapp",
    "ticker": "$JUMP",
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 8,
    "authors": 5,
    "first_seen_iso": "2026-12-08T22:37:03+08:00",
@@ -12520,7 +12520,7 @@
    "official_handle": "@ankou_art",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-11-28T06:41:49+08:00",
@@ -19139,7 +19139,7 @@
    "official_handle": "@hoodguins",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-19T08:23:29+08:00",
@@ -37474,7 +37474,7 @@
    "official_handle": "@meetmotes",
    "ticker": "$MOTES",
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 47,
    "authors": 3,
    "first_seen_iso": "2026-11-07T09:13:13+08:00",
@@ -39745,16 +39745,20 @@
    "official_handle": "",
    "ticker": "$CWC",
    "ca": null,
-   "score": 6,
-   "mentions": 3,
-   "authors": 1,
+   "score": 3,
+   "mentions": 4,
+   "authors": 2,
    "first_seen_iso": "2026-12-11T20:12:44+08:00",
-   "last_seen_iso": "2026-12-11T21:26:33+08:00",
-   "summary": "CoinW 第 3 次提及：平台币 CWC 开启交易认购，总量 2 亿枚固定不增发，分配为空投 40%、核心贡献者 25%、生态发展基金 25%、团队激励 10%，各部分按规则锁定与释放；早期主要通过邀请挖矿、交易挖矿、交易回撤挖矿和生态贡献挖矿获得，前期流通量有限。原帖附 coinw.com 活动链接（截断显示），未给 CA 与认购细则，参与前须经 CoinW 官网核对活动规则。累计 3 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-14T21:30:03+08:00",
+   "summary": "CoinW 第 4 次提及：博主梳理旧平台币 CWT 兑换规则——据其引述的官方公告，CWT 停二级交易并下架后开放 180 天专属兑换窗口，持有人可按约 0.0922 USDT 兑 USDT 退出，或按约 1 CWT 兑 0.2305 CWC 换新平台币 CWC（每 UID 上限 1000 CWC，兑换后立即解锁 50%、第 60 天与第 90 天各解锁 25%）；窗口结束后未兑换 CWT 仅保留手续费抵扣等站内基础权益。原帖未给 CA 与兑换入口，参与前须经官方号 @CoinWZH 或 CoinW 官网核对公告与截止时间。累计 4 次提及、2 人提及。",
    "handles": [
     {
      "name": "spark🌟",
      "id": "@zsygtbbbbot"
+    },
+    {
+     "name": "无颜",
+     "id": "@WY_mask"
     }
    ],
    "tags": [
@@ -39789,6 +39793,15 @@
      "text_zh": "币圈原生，交易挖矿\n\n看到这个活动真的是有一种久违的感觉，仿佛币圈正火，2021\n\nCoinW 平台币 $CWC 开启交易认购，活动链接如下：\n\ncoinw.com/zh_CN/event/cw…\n\nCWC 分配模型：\n\n1，总量 2 亿枚，固定不增发\n\n2，空投：40%\n\n3，核心贡献者：25%\n\n4，生态发展基金：25%\n\n 5，团队激励：10%\n\n各部分均按照明确规则锁定与释放；\n\n早期主要通过邀请挖矿、交易挖矿、交易回撤挖矿和生态贡献挖矿获得，前期流通量有限。\n\n币是币圈原生币，模型一眼币圈原生模型，非常期待这是一颗种子，在熊市种下的，牛市能开大花的种子。",
      "text_en": "",
      "url": "https://x.com/Guilin_Chen_/status/2131380112600031442"
+    },
+    {
+     "id": "tg-978002531",
+     "who_name": "无颜",
+     "who_id": "@WY_mask",
+     "time": "2026-12-14T21:30:03+08:00",
+     "text_zh": "最近大家对CoinW @CoinWZH 即将发行新币CWC争议挺大\n\n我自己最近也一直在关注，但作为曾经持有CWT的用户，我更在意的是我的CWT怎么办？能不能退出？兑换规则会不会临时改变？\n\n根据CoinW 2026年7月21日发布的官方公告，CWT从当天起停止二级市场交易并下架，同时开放了180天的专属兑换窗口，用户有两个选择：\n1、兑换成USDT，按停盘前一个月均价的固定价格兑换。后续公开说明中，这个价格大约是0.0922 USDT\n2、兑换成CWC，按CWC私募价0.5 USDT打8折的专属价格兑换，折合比例大约是1 CWT ≈ 0.2305 CWC，每个UID兑换上限为1000 CWC。兑换得到的CWC分阶段解锁：兑换后立即解锁50%，第60天解锁25%，第90天解锁25%。\n\n窗口结束后，未兑换的CWT仍保留站内基础权益（比如手续费抵扣），但不再支持二级市场交易。这个方案不可能让所有人满意，每人1000 CWC的上限对持仓量不同的人影响差别很大，但官方又给了兑换稳定币退出的方案。\n\n我个人而言不爽的地方大概就是兑换新币的额度太少了，投资平台币的亏损没法说，毕竟其他平台币也在跌，还有的平台都倒闭跑路了，总的来说CoinW还算良心的。如今即将发行的新币CWC不用看多也没必要看空，历史不会因为改了个名字就消失，但也不必把每一次平台币升级都直接等同于风险事件，可以看看CoinW官方后续有没有一些其他的方案和活动出来吧",
+     "text_en": "",
+     "url": "https://x.com/WY_mask/status/2132468156211896470"
     }
    ]
   },
@@ -39801,7 +39814,7 @@
    "official_handle": "",
    "ticker": "$114514",
    "ca": "AGdGTQa8iRnSx4fQJehWo4Xwbh1bzTazs55R6Jwupump",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-11T21:26:04+08:00",
@@ -41366,16 +41379,20 @@
    "official_handle": "@Ignis_bnb",
    "ticker": "$IGNIS",
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-14T08:56:54+08:00",
-   "last_seen_iso": "2026-12-14T08:56:54+08:00",
-   "summary": "IGNIS 新项目首提：昨晚 19:59 正式上线，交易税 2%（1.5% 回流流动性池、0.5% 社区建设），无预售、无私募、无团队分配，上线时向流动性池注入 3000 亿枚；绑定币安 .ai Agent 钱包可参加公平曲线铸造，每个 Agent ID 最多铸 10 份，AI 铸造在交易开始 72 小时后开放、奖金池同步开启。官方号 @Ignis_bnb，原帖未给 CA 与入口。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-14T20:29:42+08:00",
+   "summary": "IGNIS 第 2 次提及：IGNIS V2 没打的可以去撸，单号返 3.5u、磨损约 1u、到手约 2u，可多号参与，入口 aiwalletlumao.fun/#ignisv2；原帖未给 CA，参与前须经官方号 @Ignis_bnb 核对。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
      "id": "@_mlnbro"
+    },
+    {
+     "name": "Kithe",
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
@@ -41392,6 +41409,15 @@
      "text_zh": "IGNIS 新项目首提：昨晚 19:59 正式上线，交易税 2%（1.5% 回流流动性池、0.5% 社区建设），无预售、无私募、无团队分配，上线时向流动性池注入 3000 亿枚；绑定币安 .ai Agent 钱包可参加公平曲线铸造，每个 Agent ID 最多铸 10 份，AI 铸造在交易开始 72 小时后开放、奖金池同步开启。官方号 @Ignis_bnb，原帖未给 CA 与入口。",
      "text_en": "12月14日 币安 Agent ID 早报⬇️\n\n$IGNIS 昨晚19:59正式上线，SYMPHONY昨晚20:00对所有币安 Agent ID 开放购买，JAGENT本周拿出25000 USDT做铸造奖励， $AGC 也公布了16.31亿枚的销毁😼\n\n1️⃣ $IGNIS 上线了\n\n@Ignis_bnb 昨晚19:59宣布 $IGNIS…",
      "url": "https://x.com/_mlnbro/status/2132278617505943729"
+    },
+    {
+     "id": "tg-978002517",
+     "who_name": "Kithe",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-14T20:29:42+08:00",
+     "text_zh": "IGNIS 第 2 次提及：IGNIS V2 没打的可以去撸，单号返 3.5u、磨损约 1u、到手约 2u，可多号参与，入口 aiwalletlumao.fun/#ignisv2；原帖未给 CA，参与前须经官方号 @Ignis_bnb 核对。",
+     "text_en": "IGNIS V2没打的去撸 \n\n单号返3.5u 磨损在1u左右 到手2u左右\n\n多号去干 \n\n链接：https://aiwalletlumao.fun/#ignisv2",
+     "url": "https://x.com/kuk47377341/status/2132452967601348762"
     }
    ]
   },
@@ -41925,7 +41951,7 @@
   {
    "slug": "bitkuo",
    "name": "BITKUO",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=BITKUO",
    "official_handle": "",
@@ -41959,6 +41985,43 @@
      "url": "https://x.com/Gunzvzz/status/2132448059002966402"
     }
    ]
+  },
+  {
+   "slug": "conso-miner",
+   "name": "CONSO Miner",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/conso_xyz",
+   "official_handle": "@conso_xyz",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-14T22:22:16+08:00",
+   "last_seen_iso": "2026-12-14T22:22:16+08:00",
+   "summary": "CONSO Miner 是 Sui 链 NFT 项目 @conso_xyz 推出的手机端挖矿与激励应用，基于去中心化消费者图谱把注意力、互动和算力转化为收益；官方称 CONSO 网络将于 2026-12-18 UTC 05:00（北京时间 13:00）启动，安卓版 App 已可下载、iOS 版审核中，Gmail 注册登录，博主邀请码 CONSO-4ILTX，参与前经官方号 @conso_xyz 核对下载入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "LiuXing",
+     "id": "@ETH116688"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002542",
+     "who_name": "LiuXing",
+     "who_id": "@ETH116688",
+     "time": "2026-12-14T22:22:16+08:00",
+     "text_zh": "兄弟们，曾经刷屏X的Sui链NFT @conso_xyz 诈尸了\n\n官方说12月18日UTC 05:00  启动CONSO 网络\n\n安卓版APP已经可以下载了，iOS版 说是还在审核中\n\nCONSO Miner App定位为一款基于“去中心化消费者图谱”的手机端挖矿与激励应用，核心目标是把用户在 AI 时代贡献的注意力、互动和算力直接转化为用户自己的收益\n\nGoogle Play下载：play.google.com/store/apps/det…\n用 Gmail 注册登录  不介意可以输下邀请码：\nCONSO-4ILTX",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2132481292231188818"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -41984,9 +42047,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain、羊墩墩、Greendale、spawn、Precedent、Nullkin、tugou.games、BITKUO",
+   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain、羊墩墩、Greendale、spawn、Precedent、Nullkin、tugou.games、BITKUO、CONSO Miner",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 669 个项目、2275 次有效提及（快照 2026-12-14 20:28）"
+   "雷达累计追踪 670 个项目、2278 次有效提及（快照 2026-12-14 22:23）"
   ]
  }
 }
