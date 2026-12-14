@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-14T11:51:16+08:00",
+ "generated_at_iso": "2026-12-14T12:27:10+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -505,16 +505,20 @@
    "official_handle": "",
    "ticker": "$TWO",
    "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-   "score": 0,
-   "mentions": 1,
+   "score": 3,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-10T11:31:52+08:00",
-   "last_seen_iso": "2026-12-10T11:31:52+08:00",
-   "summary": "TWO 新项目首提（高风险）：Crypto北斗 @btc2ai 称某社交平台作者自发 Solana 代币 $TWO 并自领，此前删过两条其他开发者的 CA；平台原帖浏览量近 1 亿、仍有人聊天，但陌生人询问年龄等争议较多，博主称拿不准、让读者自己研判。Solana CA 7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump，原帖未给官方号，参与前须自行核对官方渠道与合约。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-14T12:26:17+08:00",
+   "summary": "TWO 新项目首提（高风险）：Crypto北斗 @btc2ai 称某社交平台作者自发 Solana 代币 $TWO 并自领，此前删过两条其他开发者的 CA；平台原帖浏览量近 1 亿、仍有人聊天，但陌生人询问年龄等争议较多，博主称拿不准、让读者自己研判。Solana CA 7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump，原帖未给官方号，参与前须自行核对官方渠道与合约。累计 1 次提及、1 人提及。高风险：TWO 第 2 次提及，TwoStrangers 打开网页即可随机配对陌生人、免注册只聊文字，开发者 advay 在产品发布五天后公布 TWO；此前作者自发自领与陌生人询问年龄等争议仍在，参与前须自行核对官方渠道与合约。",
    "handles": [
     {
      "name": "btc2ai",
      "id": ""
+    },
+    {
+     "name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "id": "@btc2ai"
     }
    ],
    "tags": [
@@ -530,6 +534,15 @@
      "text_zh": "$TWO | 一个说不上来的社交平台作者，自己发币，自己领取\n之前删掉两条其他DEV的CA，再发自己的币\n\nSOLANA CA\n7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump \n\n有不少争议：\n1）争议之一，这个社交平台，好像很多陌生人问你年龄，大年龄就退出，有点爱P斯坦在对面的感觉 😁\n\n2) 作者自己发\n\n好的：\n1）社交很奇怪，但还是不少人去聊天，原贴浏览量快1亿了\n2）作者本身口碑还行。\n\n比较有争议，大家自己研判吧。我拿不准。",
      "text_en": "TWO 第 1 次提及（Crypto北斗 @btc2ai）：$TWO 为某社交平台作者自发自领的 Solana 代币，CA 7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump；作者此前删过两条其他开发者的 CA，平台原帖浏览量近 1 亿但陌生人询问年龄等争议较多，博主称拿不准、大家自己研判。",
      "url": "https://x.com/btc2ai/status/2130868066334695867"
+    },
+    {
+     "id": "tg-978002409",
+     "who_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "who_id": "@btc2ai",
+     "time": "2026-12-14T12:26:17+08:00",
+     "text_zh": "#北斗Radar | 新进重点Alpha项目盘点 - 031期\n今日Meme情绪值：38\n\n《新进重点 Alpha 项目》：整理成图鉴，是想减少大家挖掘优质二段项目的时间和精力。部分项目可能已进入衰退期，请结合当前数据再做研判。本期几个中文Meme，还是要注意再研判风险。\n\n✦  $Snowloop\n雪球沿着“∞”形轨道一圈圈滚大。滚动网页就能推它前进，沿途还能看到圈数、重量和里程。\nCA: 6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump\n\n✦  $Dogeball\n一颗长着柴犬脸的雪球从海拔 8,848 米的山顶滚下来，沿途卷走滑雪客。拖动网页滑杆，就能看它越滚越大。\nCA: 42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump\n\n✦  solana:F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump\n项目把 AI 智能体画成身穿军装的动漫少女，用星条旗元素设计造型，给她取了代号 SI-01。\nCA: BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump\n\n✦  $我羊你啊\n羊年红包把“我养你啊”写成“我羊你啊”，又给羊配上英文“four you”，把一句承诺变成送红包的谐音梗。\nCA: 0xdc3da7e643bd61b662875858dbb5c0f7a01f7777\n\n✦  $吉羊羊\n围绕 2027 羊年，项目把生肖羊和吉祥祝福放进名字里，借“吉羊羊”讨一个喜气洋洋的好彩头。\nCA: 0xfc6da610e3f1a12422ab5f46e92a2f5f41127777\n\n✦  $BROK\nAgenC 计划把语言模型 Brok 的权重、代码和训练数据拆成 65 份写入比特币，每份被区块收录后，追踪页就会亮一格。\nCA: 2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH\n\n✦  $CALYPSO\nAnthropic 创始人达里奥说，遇到重大决定时会跟爱马 Calypso 商量。网友给马开了戏仿账号，封它为首席哲学顾问。\nCA: HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump\n\n✦  $TWO\nTwoStrangers 打开网页就能随机配对陌生人，免注册、只聊文字。开发者 advay 在产品发布五天后公布了 TWO。\nCA: 7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump\n\n图鉴作者：北斗 @btc2ai · DYOR",
+     "text_en": "",
+     "url": "https://x.com/btc2ai/status/2132331311570575568"
     }
    ]
   },
@@ -809,7 +822,7 @@
    "official_handle": "@RaxFinance",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-09T22:40:44+08:00",
@@ -41130,16 +41143,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-13T20:28:07+08:00",
-   "last_seen_iso": "2026-12-13T20:28:07+08:00",
-   "summary": "ChatEVM 在以太坊主网上运行小模型，用户输入一句话、模型回复一句，两句对话可铸成 NFT；总量 1 万个、公开铸 9490 个，发帖时已铸 1757 个，入口 chatevm.abxfs.app，单次铸造约耗 1100 万至 1400 万 gas（约 0.0065 至 0.0082 ETH，小费另算）。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-14T12:21:51+08:00",
+   "summary": "ChatEVM 第 2 次提及：约 20 万参数的纯链上小语言模型拆成 46 个合约直接在以太坊 EVM 运行，每次交互的提问与链上回复永久存进 NFT；按 token 逐个推理，输入和回答越长 gas 越高，单笔约 600 万至 1460 万 gas，接近以太坊单笔上限，入口 chatevm.abxfs.app，参与前先核对官方渠道并留意高 gas 成本。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "Kithe",
      "id": "@kuk47377341"
+    },
+    {
+     "name": "流星",
+     "id": "@0xliuxing"
     }
    ],
    "tags": [
@@ -41156,6 +41173,15 @@
      "text_zh": "补个前几天 @RyleyOh 发的 ChatEVM\n\n在以太坊主网上跑了个小模型，你说一句，它回一句，这两句话就能铸成一个 NFT\n\n点 mint，写一句话，连 ETH 钱包确认\n\n总量 1 万个 公开铸 9490 个\n\n刚看了下，链上目前铸了 1757 个\n\n不过模型是在你铸的这笔交易里跑的，得消耗 1100 万到 1400 万 gas。\n\n刚算了下，铸一个光 gas 就要 0.0065 到 0.0082 ETH，差不多 9.5 到 12 刀，小费另算！\n\n链接：chatevm.abxfs.app",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2132090184627835198"
+    },
+    {
+     "id": "tg-978002406",
+     "who_name": "流星",
+     "who_id": "@0xliuxing",
+     "time": "2026-12-14T12:21:51+08:00",
+     "text_zh": "ChatEVM 星期五就看到了 当时没看上 没想到后面劲这么大\n\n昨天看 Gas 都拉天上了 就顺手扫了一点高 Gas 的 NFT 感觉市场对高 Gas 这套逻辑并不买单 大家都在扫 so it goes 🤣🤣🤣\n\n项目是纯链上小语言模型 约 20 万参数拆成 46 个合约直接跑在以太坊 EVM 里 每次交互都会把提问和链上算出来的回复永久存进 NFT \n\n因为是按 token 逐个在链上推理的 输入和回答越长 Gas 越高 单笔大概 600 万到 1460 万 Gas 几乎贴着以太坊 1677 万的单笔上限在跑 \n\n@RyleyOh\n\nchatevm.abxfs.app\nopensea.io/collection/cha…",
+     "text_en": "",
+     "url": "https://x.com/0xliuxing/status/2132330193419386964"
     }
    ]
   },
@@ -41385,7 +41411,7 @@
   {
    "slug": "hooke",
    "name": "hooke",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=hooke",
    "official_handle": "",
@@ -41419,6 +41445,120 @@
      "url": "https://x.com/nineteen_888/status/2132322117941387736"
     }
    ]
+  },
+  {
+   "slug": "snowloop",
+   "name": "Snowloop",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Snowloop",
+   "official_handle": "",
+   "ticker": "$Snowloop",
+   "ca": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-14T12:26:17+08:00",
+   "last_seen_iso": "2026-12-14T12:26:17+08:00",
+   "summary": "Snowloop 新项目首提：雪球沿无限形轨道滚动的互动网页，滚动页面推动雪球前进，沿途显示圈数、重量和里程；原帖给出 Solana CA，未给官方号，参与前先核对官方渠道。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "id": "@btc2ai"
+    }
+   ],
+   "tags": [
+    "CA",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002409",
+     "who_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "who_id": "@btc2ai",
+     "time": "2026-12-14T12:26:17+08:00",
+     "text_zh": "#北斗Radar | 新进重点Alpha项目盘点 - 031期\n今日Meme情绪值：38\n\n《新进重点 Alpha 项目》：整理成图鉴，是想减少大家挖掘优质二段项目的时间和精力。部分项目可能已进入衰退期，请结合当前数据再做研判。本期几个中文Meme，还是要注意再研判风险。\n\n✦  $Snowloop\n雪球沿着“∞”形轨道一圈圈滚大。滚动网页就能推它前进，沿途还能看到圈数、重量和里程。\nCA: 6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump\n\n✦  $Dogeball\n一颗长着柴犬脸的雪球从海拔 8,848 米的山顶滚下来，沿途卷走滑雪客。拖动网页滑杆，就能看它越滚越大。\nCA: 42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump\n\n✦  solana:F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump\n项目把 AI 智能体画成身穿军装的动漫少女，用星条旗元素设计造型，给她取了代号 SI-01。\nCA: BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump\n\n✦  $我羊你啊\n羊年红包把“我养你啊”写成“我羊你啊”，又给羊配上英文“four you”，把一句承诺变成送红包的谐音梗。\nCA: 0xdc3da7e643bd61b662875858dbb5c0f7a01f7777\n\n✦  $吉羊羊\n围绕 2027 羊年，项目把生肖羊和吉祥祝福放进名字里，借“吉羊羊”讨一个喜气洋洋的好彩头。\nCA: 0xfc6da610e3f1a12422ab5f46e92a2f5f41127777\n\n✦  $BROK\nAgenC 计划把语言模型 Brok 的权重、代码和训练数据拆成 65 份写入比特币，每份被区块收录后，追踪页就会亮一格。\nCA: 2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH\n\n✦  $CALYPSO\nAnthropic 创始人达里奥说，遇到重大决定时会跟爱马 Calypso 商量。网友给马开了戏仿账号，封它为首席哲学顾问。\nCA: HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump\n\n✦  $TWO\nTwoStrangers 打开网页就能随机配对陌生人，免注册、只聊文字。开发者 advay 在产品发布五天后公布了 TWO。\nCA: 7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump\n\n图鉴作者：北斗 @btc2ai · DYOR",
+     "text_en": "",
+     "url": "https://x.com/btc2ai/status/2132331311570575568"
+    }
+   ]
+  },
+  {
+   "slug": "dogeball",
+   "name": "Dogeball",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Dogeball",
+   "official_handle": "",
+   "ticker": "$Dogeball",
+   "ca": "42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-14T12:26:17+08:00",
+   "last_seen_iso": "2026-12-14T12:26:17+08:00",
+   "summary": "Dogeball 新项目首提：柴犬脸雪球从海拔 8848 米山顶滚下的互动网页，拖动滑杆看雪球越滚越大并卷走滑雪客；原帖给出 Solana CA，未给官方号，参与前先核对官方渠道。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "id": "@btc2ai"
+    }
+   ],
+   "tags": [
+    "CA",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002409",
+     "who_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "who_id": "@btc2ai",
+     "time": "2026-12-14T12:26:17+08:00",
+     "text_zh": "#北斗Radar | 新进重点Alpha项目盘点 - 031期\n今日Meme情绪值：38\n\n《新进重点 Alpha 项目》：整理成图鉴，是想减少大家挖掘优质二段项目的时间和精力。部分项目可能已进入衰退期，请结合当前数据再做研判。本期几个中文Meme，还是要注意再研判风险。\n\n✦  $Snowloop\n雪球沿着“∞”形轨道一圈圈滚大。滚动网页就能推它前进，沿途还能看到圈数、重量和里程。\nCA: 6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump\n\n✦  $Dogeball\n一颗长着柴犬脸的雪球从海拔 8,848 米的山顶滚下来，沿途卷走滑雪客。拖动网页滑杆，就能看它越滚越大。\nCA: 42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump\n\n✦  solana:F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump\n项目把 AI 智能体画成身穿军装的动漫少女，用星条旗元素设计造型，给她取了代号 SI-01。\nCA: BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump\n\n✦  $我羊你啊\n羊年红包把“我养你啊”写成“我羊你啊”，又给羊配上英文“four you”，把一句承诺变成送红包的谐音梗。\nCA: 0xdc3da7e643bd61b662875858dbb5c0f7a01f7777\n\n✦  $吉羊羊\n围绕 2027 羊年，项目把生肖羊和吉祥祝福放进名字里，借“吉羊羊”讨一个喜气洋洋的好彩头。\nCA: 0xfc6da610e3f1a12422ab5f46e92a2f5f41127777\n\n✦  $BROK\nAgenC 计划把语言模型 Brok 的权重、代码和训练数据拆成 65 份写入比特币，每份被区块收录后，追踪页就会亮一格。\nCA: 2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH\n\n✦  $CALYPSO\nAnthropic 创始人达里奥说，遇到重大决定时会跟爱马 Calypso 商量。网友给马开了戏仿账号，封它为首席哲学顾问。\nCA: HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump\n\n✦  $TWO\nTwoStrangers 打开网页就能随机配对陌生人，免注册、只聊文字。开发者 advay 在产品发布五天后公布了 TWO。\nCA: 7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump\n\n图鉴作者：北斗 @btc2ai · DYOR",
+     "text_en": "",
+     "url": "https://x.com/btc2ai/status/2132331311570575568"
+    }
+   ]
+  },
+  {
+   "slug": "brok",
+   "name": "BROK",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=BROK",
+   "official_handle": "",
+   "ticker": "$BROK",
+   "ca": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-14T12:26:17+08:00",
+   "last_seen_iso": "2026-12-14T12:26:17+08:00",
+   "summary": "BROK 新项目首提：AgenC 计划把语言模型 Brok 的权重、代码和训练数据拆成 65 份写入比特币，每份被区块收录后追踪页亮起一格；原帖给出 CA，未给官方号，参与前先核对官方渠道。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "id": "@btc2ai"
+    }
+   ],
+   "tags": [
+    "CA",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002409",
+     "who_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "who_id": "@btc2ai",
+     "time": "2026-12-14T12:26:17+08:00",
+     "text_zh": "#北斗Radar | 新进重点Alpha项目盘点 - 031期\n今日Meme情绪值：38\n\n《新进重点 Alpha 项目》：整理成图鉴，是想减少大家挖掘优质二段项目的时间和精力。部分项目可能已进入衰退期，请结合当前数据再做研判。本期几个中文Meme，还是要注意再研判风险。\n\n✦  $Snowloop\n雪球沿着“∞”形轨道一圈圈滚大。滚动网页就能推它前进，沿途还能看到圈数、重量和里程。\nCA: 6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump\n\n✦  $Dogeball\n一颗长着柴犬脸的雪球从海拔 8,848 米的山顶滚下来，沿途卷走滑雪客。拖动网页滑杆，就能看它越滚越大。\nCA: 42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump\n\n✦  solana:F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump\n项目把 AI 智能体画成身穿军装的动漫少女，用星条旗元素设计造型，给她取了代号 SI-01。\nCA: BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump\n\n✦  $我羊你啊\n羊年红包把“我养你啊”写成“我羊你啊”，又给羊配上英文“four you”，把一句承诺变成送红包的谐音梗。\nCA: 0xdc3da7e643bd61b662875858dbb5c0f7a01f7777\n\n✦  $吉羊羊\n围绕 2027 羊年，项目把生肖羊和吉祥祝福放进名字里，借“吉羊羊”讨一个喜气洋洋的好彩头。\nCA: 0xfc6da610e3f1a12422ab5f46e92a2f5f41127777\n\n✦  $BROK\nAgenC 计划把语言模型 Brok 的权重、代码和训练数据拆成 65 份写入比特币，每份被区块收录后，追踪页就会亮一格。\nCA: 2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH\n\n✦  $CALYPSO\nAnthropic 创始人达里奥说，遇到重大决定时会跟爱马 Calypso 商量。网友给马开了戏仿账号，封它为首席哲学顾问。\nCA: HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump\n\n✦  $TWO\nTwoStrangers 打开网页就能随机配对陌生人，免注册、只聊文字。开发者 advay 在产品发布五天后公布了 TWO。\nCA: 7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump\n\n图鉴作者：北斗 @btc2ai · DYOR",
+     "text_en": "",
+     "url": "https://x.com/btc2ai/status/2132331311570575568"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -41444,9 +41584,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke",
+   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 657 个项目、2256 次有效提及（快照 2026-12-14 11:51）"
+   "雷达累计追踪 660 个项目、2261 次有效提及（快照 2026-12-14 12:27）"
   ]
  }
 }
