@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-14T22:23:11+08:00",
+ "generated_at_iso": "2026-12-15T06:23:30+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -204,7 +204,7 @@
    "handles": [
     {
      "name": "crypto_linn",
-     "id": ""
+     "id": "@crypto_linn"
     },
     {
      "name": "0xCheeezzyyyy",
@@ -1622,7 +1622,7 @@
    "official_handle": "@jumperapp",
    "ticker": "$JUMP",
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 8,
    "authors": 5,
    "first_seen_iso": "2026-12-08T22:37:03+08:00",
@@ -2661,7 +2661,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-12-07T20:20:55+08:00",
@@ -3408,7 +3408,7 @@
    "official_handle": "@RGBVOX",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 13,
    "authors": 9,
    "first_seen_iso": "2026-12-07T07:03:32+08:00",
@@ -4937,7 +4937,7 @@
    "official_handle": "@yorakustudios",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-12-06T05:11:30+08:00",
@@ -6753,12 +6753,12 @@
    "official_handle": "@TownSquarexyz",
    "ticker": "$TOWN",
    "ca": null,
-   "score": 0,
-   "mentions": 5,
+   "score": 3,
+   "mentions": 6,
    "authors": 4,
    "first_seen_iso": "2026-12-04T17:03:06+08:00",
-   "last_seen_iso": "2026-12-11T18:53:23+08:00",
-   "summary": "TownSquare 第 4 次提及：Legion 的 TOWN 打新已开，目前 42 人申请、进度 28%，打新价 0.009 美元（博主称比 7 月 Sonar 最便宜档低 40%），北京时间 12 月 12 日 03:00 截止。累计 4 次提及、3 人提及。TownSquare 在 Legion 的打新申请将于北京时间 12 月 12 日 03:00 截止，目前 157 份申请、认购 76.08 万 U、超募 152%，打新价 0.009 美元而盘前 ASP 价 0.0179 美元。",
+   "last_seen_iso": "2026-12-14T22:53:55+08:00",
+   "summary": "TownSquare 第 4 次提及：Legion 的 TOWN 打新已开，目前 42 人申请、进度 28%，打新价 0.009 美元（博主称比 7 月 Sonar 最便宜档低 40%），北京时间 12 月 12 日 03:00 截止。累计 4 次提及、3 人提及。TownSquare 第 6 次提及：Legion 打新额度分配已出，参与销售者可查邮箱确认额度，博主称看到几位参与者均为全额分配。",
    "handles": [
     {
      "name": "yujuhao",
@@ -6771,6 +6771,10 @@
     {
      "name": "kuk47377341",
      "id": "@kuk47377341"
+    },
+    {
+     "name": "每日空投/New Airdrop",
+     "id": "@yujuhao"
     }
    ],
    "tags": [
@@ -6823,6 +6827,15 @@
      "text_zh": "军团打新倒计时啦\n\nTownSquare 这轮北京时间 12 月 12 日凌晨 3 点截止申请\n\n我看目前才157 份申请，以及认购 76.08 万 U了 超募152%\n\n盘前asp的价格 是0.0179 打新价是0.009 这快翻倍了都\n\n但是为啥没人打呢🤔",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2131341565201453460"
+    },
+    {
+     "id": "tg-978002547",
+     "who_name": "每日空投/New Airdrop",
+     "who_id": "@yujuhao",
+     "time": "2026-12-14T22:53:55+08:00",
+     "text_zh": "军团打新，额度分配出来\n\n参与了 TownSquare 的销售\n\n可以检查一下你的邮箱\n\n看到几个兄弟，都是全额分配了\n\n我没打，不知道会不会大腿拍肿......",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2132489256161722706"
     }
    ]
   },
@@ -21682,7 +21695,7 @@
    "handles": [
     {
      "name": "crypto_linn",
-     "id": ""
+     "id": "@crypto_linn"
     },
     {
      "name": "rektdiomedes",
@@ -30376,12 +30389,12 @@
    "official_handle": "@boros_fi",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 14,
+   "score": 7,
+   "mentions": 15,
    "authors": 3,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
-   "last_seen_iso": "2026-12-13T14:52:08+08:00",
-   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 14 次提及：Crypto Linn 转推称两周前做多 Boros 价差 YU 的保证金收益约 +27%；12 月 25 日 HL-Gate 价差市场定价为 ETH 固定 2.25%/隐含 4.07%、BTC 固定 2.17%/隐含 4.10%，每 8 小时可收取接近所付两倍的金额，13 天保证金收益约 +26.8%（ETH）/+26.5%（BTC）。",
+   "last_seen_iso": "2026-12-15T05:37:09+08:00",
+   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 15 次提及：Crypto Linn 转推称 @boros_fi 上线一年多累计成交量已超 253 亿美元，未平仓量于 11 月 26 日创历史新高 4.378 亿美元；ETH 抵押 OI 以 ETH 计亦创新高，增长来自新仓位而非价格上涨。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -30393,15 +30406,11 @@
     },
     {
      "name": "crypto_linn",
-     "id": ""
+     "id": "@crypto_linn"
     },
     {
      "name": "Cheeezzyyyy",
      "id": "@0xCheeezzyyyy"
-    },
-    {
-     "name": "🉐 Crypto Linn",
-     "id": "@crypto_linn"
     }
    ],
    "tags": [
@@ -30534,6 +30543,15 @@
      "text_zh": "BOROS 第 14 次提及：Crypto Linn 转推称两周前做多 Boros 价差 YU 的保证金收益约 +27%；12 月 25 日 HL-Gate 价差市场定价为 ETH 固定 2.25%/隐含 4.07%、BTC 固定 2.17%/隐含 4.10%，每 8 小时可收取接近所付两倍的金额，13 天保证金收益约 +26.8%（ETH）/+26.5%（BTC）。",
      "text_en": "If you longed the spread YU on Boros two weeks ago, you'd be up about 27% on your margin\n\nThe Dec 25 spread markets (HL-Gate) were priced at \n- 2.25% fixed, 4.07% implied on ETH\n- 2.17% fixed, 4.10% implied on BTC\nYou collect close to double what you paid at every 8 hour settlement.\nThat's +26.8% ROI on ETH and +26.5% on BTC in 13 days :)",
      "url": "https://x.com/crypto_linn/status/2132005624351441015"
+    },
+    {
+     "id": "tg-978002587",
+     "who_name": "crypto_linn",
+     "who_id": "@crypto_linn",
+     "time": "2026-12-15T05:37:09+08:00",
+     "text_zh": "BOROS 第 15 次提及：Crypto Linn 转推称 @boros_fi 上线一年多累计成交量已超 253 亿美元，未平仓量于 11 月 26 日创历史新高 4.378 亿美元；ETH 抵押 OI 以 ETH 计亦创新高，增长来自新仓位而非价格上涨。",
+     "text_en": "@boros_fi is a little over a year old and has now done more than $25.3B in cumulative trading volume.\n\nOpen interest reached a new all-time high of $437.8M on Nov 26. ETH collateral OI set a record in ETH terms as well, so the growth came from new positions and not from prices…",
+     "url": "https://x.com/crypto_linn/status/2132590735610544376"
     }
    ]
   },
@@ -31857,12 +31875,12 @@
    "official_handle": "@Bullshot911",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 16,
+   "score": 4,
+   "mentions": 18,
    "authors": 2,
    "first_seen_iso": "2026-11-09T13:16:30+08:00",
-   "last_seen_iso": "2026-12-07T17:30:19+08:00",
-   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-15T01:46:37+08:00",
+   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Joeyyy 再提 Bullshot：在矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -31871,6 +31889,10 @@
     {
      "name": "zx23884486",
      "id": ""
+    },
+    {
+     "name": "Joeyyy",
+     "id": "@0xLittlejoey"
     }
    ],
    "tags": [
@@ -32021,6 +32043,24 @@
      "text_zh": "Joeyyy 再提 Bullshot：在 Bull Gems 矿场深挖，点名 @Bullshot911 并给出入口 gem.bullshot.io。",
      "text_en": "Mining deep in the quarries with @Bullshot911! Don't sleep on Bull Gems on Base ⚒️💎 https://gem.bullshot.io/r/0xa5509bf9 #Bullshot https://x.com/Bullshot911",
      "url": "https://x.com/0xLittlejoey/status/2129871112238706832"
+    },
+    {
+     "id": "tg-978002573",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-15T01:46:17+08:00",
+     "text_zh": "Joeyyy 再提 Bullshot：又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，称其为 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io。",
+     "text_en": "Another solid week stacking GEMS and upgrading miners on @Bullshot911! ⚒️🔥\n\nBull GEM on Base is easily the smoothest idle miner right now. Check it out: https://gem.bullshot.io/r/0xa5509bf9\n\n#Bullshot #BullGems #BaseChain",
+     "url": "https://x.com/0xLittlejoey/status/2132532638187704452"
+    },
+    {
+     "id": "tg-978002574",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-15T01:46:37+08:00",
+     "text_zh": "Joeyyy 再提 Bullshot：在矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。",
+     "text_en": "Mining deep in the quarries with @Bullshot911! Don't sleep on Bull Gems on Base ⚒️💎 https://gem.bullshot.io/r/0xa5509bf9 #Bullshot https://x.com/Bullshot911",
+     "url": "https://x.com/0xLittlejoey/status/2132532720672911526"
     }
    ]
   },
@@ -35718,7 +35758,7 @@
    "handles": [
     {
      "name": "crypto_linn",
-     "id": ""
+     "id": "@crypto_linn"
     },
     {
      "name": "Eli5defi",
@@ -35731,10 +35771,6 @@
     {
      "name": "btc2ai",
      "id": ""
-    },
-    {
-     "name": "Crypto Linn",
-     "id": "@crypto_linn"
     }
    ],
    "tags": [
@@ -35943,7 +35979,7 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 12,
+   "score": 6,
    "mentions": 40,
    "authors": 7,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
@@ -37474,7 +37510,7 @@
    "official_handle": "@meetmotes",
    "ticker": "$MOTES",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 47,
    "authors": 3,
    "first_seen_iso": "2026-11-07T09:13:13+08:00",
@@ -39852,7 +39888,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 19,
+   "score": 3,
    "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-11T22:40:04+08:00",
@@ -39926,7 +39962,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-11T23:58:04+08:00",
@@ -41989,7 +42025,7 @@
   {
    "slug": "conso-miner",
    "name": "CONSO Miner",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/conso_xyz",
    "official_handle": "@conso_xyz",
@@ -42022,10 +42058,48 @@
      "url": "https://x.com/ETH116688/status/2132481292231188818"
     }
    ]
+  },
+  {
+   "slug": "deer",
+   "name": "Deer",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=Deer",
+   "official_handle": "",
+   "ticker": "$Deer",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T06:22:25+08:00",
+   "last_seen_iso": "2026-12-15T06:22:25+08:00",
+   "summary": "风险警示：Deer 新项目首提，商店上线倒计时中，每枚 NFT 可作凭证领取随机物品、商店仅 1800 件，NFT 持有者按稀有度优先，$Deer CA 即将公布；原帖未给官方号/CA 并要求留 ETH 地址参与赠送，勿向陌生私信交地址、认准官方渠道后再参与。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002590",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-15T06:22:25+08:00",
+     "text_zh": "风险警示：Deer 新项目首提，商店上线倒计时中，每枚 NFT 可作凭证领取随机物品、商店仅 1800 件，NFT 持有者按稀有度优先，$Deer CA 即将公布；原帖未给官方号/CA 并要求留 ETH 地址参与赠送，勿向陌生私信交地址、认准官方渠道后再参与。",
+     "text_en": "Countdown to Store launch\n\nHint: Each NFT acts as a ticket to claiming a random item, there are only 1800 items in the store\n\n$Deer is coming, anticipate CA soon\n\n⚠️NFT holders (rarities) will be placed as priority \n\nWe would be giving away a few Rare and Legendary NFT from our vault.\n\nLike, retweet and drop your ETH address to enter.\n\nBreak a horn 🦌",
+     "url": "https://x.com/0xdonchuks/status/2132602123338514675"
+    }
+   ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/14",
+  "date": "2026/12/15",
   "top3_focus": [
    {
     "slug": "big-n-blocky",
@@ -42034,22 +42108,22 @@
     "focus_question": "Big N Blocky 第12次提及：二姐转推称配套游戏 Block Time 奖励已上线，累计堆叠 725K+ 层、每一轮都已核对，可在官网 bignblocky.xyz/rewards 领取后继续堆叠；今日2026-12-14 20:30（北京时间）OpenSea launchpad 铸造上线、白名单19:30关闭，BNB Chain 2,621个角色、GTD免费/白名单0.0034 BNB/FCFS与公开0.0045 BNB，官方号 @bignblocky，原帖未给 ticker 或 CA，领取前经官方号核对入口。"
    },
    {
-    "slug": "chainworks",
-    "name": "Chainworks",
-    "archetype": "whitelist · mint",
-    "focus_question": "Chainworks 第 5 次提及：AKAKAY.eth 提醒用过 OpenSea 手机 App 的用户查看是否有 Chainworks 白名单，称可白嫖 100 多 U，并给出合集入口 opensea.io/collection/chainworks-opensea-x-bnb；资格与铸造以 OpenSea 官方移动端及合集页为准。"
-   },
-   {
     "slug": "buntooagent",
     "name": "BUNTOOAGENT",
     "archetype": "whitelist · early",
     "focus_question": "BUNTOOAGENT 第5次提及：jonze100 已加入其 BNB Chain 白名单，入口 buntoo.xyz/whitelist（博主邀请链接）。"
+   },
+   {
+    "slug": "boros",
+    "name": "BOROS",
+    "archetype": "early · mechanism",
+    "focus_question": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：tallyproof、Etchy、Byte Exchange、IGNIS、AntNestWars、NOEL、hooke、Snowloop、Dogeball、BROK、PQuantum、Whiskrchain、羊墩墩、Greendale、spawn、Precedent、Nullkin、tugou.games、BITKUO、CONSO Miner",
+   "今日新上站项目：Deer",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 670 个项目、2278 次有效提及（快照 2026-12-14 22:23）"
+   "雷达累计追踪 671 个项目、2283 次有效提及（快照 2026-12-15 06:23）"
   ]
  }
 }
