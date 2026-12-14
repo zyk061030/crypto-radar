@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T06:23:30+08:00",
+ "generated_at_iso": "2026-12-15T06:50:06+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -147,7 +147,7 @@
    "official_handle": "@Cancore",
    "ticker": "$CNRX",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-10T19:46:11+08:00",
@@ -42062,7 +42062,7 @@
   {
    "slug": "deer",
    "name": "Deer",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=Deer",
    "official_handle": "",
@@ -42096,6 +42096,52 @@
      "url": "https://x.com/0xdonchuks/status/2132602123338514675"
     }
    ]
+  },
+  {
+   "slug": "gloopy",
+   "name": "Gloopy",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/GloopyINK",
+   "official_handle": "@GloopyINK",
+   "ticker": null,
+   "ca": null,
+   "score": 4,
+   "mentions": 2,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T06:48:37+08:00",
+   "last_seen_iso": "2026-12-15T06:48:59+08:00",
+   "summary": "Gloopy 第2次提及：Chuk$ 称已把名字登记上 @GloopyINK 的 ink list（白名单），重申 INK 链共 999 张。累计 2 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002596",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-15T06:48:37+08:00",
+     "text_zh": "Gloopy 新项目首提：INK 链（@inkonchain）999 张 NFT，前 99 名申请者得保白名单名额，官方号 @GloopyINK（见下一条），无 ticker/CA，申请入口为帖中 t.co 链接。",
+     "text_en": "Gloopy is coming to @inkonchain!\n\nFirst 99 to apply get a guaranteed WL spot. Don’t be slow, get in the flow.\n\nhttps://t.co/MSVb4IxYw4\n\nOnly 999 Gloopies will exist, so don’t sit tight. Get your ink in before we run out of blots tonight.",
+     "url": "https://x.com/0xdonchuks/status/2132608716344054170"
+    },
+    {
+     "id": "tg-978002597",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-15T06:48:59+08:00",
+     "text_zh": "Gloopy 第2次提及：Chuk$ 称已把名字登记上 @GloopyINK 的 ink list（白名单），重申 INK 链共 999 张。",
+     "text_en": "Just got my name on the @GloopyINK ink list.\n\n999 ink-filled idiots on INK. Hold Gloopy. Stay Gloopy.",
+     "url": "https://x.com/0xdonchuks/status/2132608815686181220"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -42121,9 +42167,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Deer",
+   "今日新上站项目：Deer、Gloopy",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 671 个项目、2283 次有效提及（快照 2026-12-15 06:23）"
+   "雷达累计追踪 672 个项目、2285 次有效提及（快照 2026-12-15 06:50）"
   ]
  }
 }
