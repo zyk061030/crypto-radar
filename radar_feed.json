@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T06:50:06+08:00",
+ "generated_at_iso": "2026-12-15T07:24:35+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1473,7 +1473,7 @@
    "official_handle": "@MaskOff_BTC",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 6,
    "first_seen_iso": "2026-12-09T00:35:10+08:00",
@@ -3408,7 +3408,7 @@
    "official_handle": "@RGBVOX",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 13,
    "authors": 9,
    "first_seen_iso": "2026-12-07T07:03:32+08:00",
@@ -5165,7 +5165,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 24,
    "authors": 19,
    "first_seen_iso": "2026-12-05T18:03:28+08:00",
@@ -16319,7 +16319,7 @@
    "official_handle": "@RGB_Stone",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 39,
    "authors": 4,
    "first_seen_iso": "2026-11-23T06:04:57+08:00",
@@ -23327,7 +23327,7 @@
    "official_handle": "@masked_wallet",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 5,
    "authors": 2,
    "first_seen_iso": "2026-11-15T07:56:11+08:00",
@@ -37207,7 +37207,7 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 27,
    "authors": 3,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
@@ -42067,13 +42067,13 @@
    "url": "https://x.com/search?q=Deer",
    "official_handle": "",
    "ticker": "$Deer",
-   "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "ca": "0x2050c28c2739e62CA97A8B523404b2CfF31984B0",
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-15T06:22:25+08:00",
-   "last_seen_iso": "2026-12-15T06:22:25+08:00",
-   "summary": "风险警示：Deer 新项目首提，商店上线倒计时中，每枚 NFT 可作凭证领取随机物品、商店仅 1800 件，NFT 持有者按稀有度优先，$Deer CA 即将公布；原帖未给官方号/CA 并要求留 ETH 地址参与赠送，勿向陌生私信交地址、认准官方渠道后再参与。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-15T06:53:52+08:00",
+   "summary": "风险警示：Deer 第2次提及，官方代币 $DEER 已在 Robinhood 链上线，CA 0x2050c28c2739e62CA97A8B523404b2CfF31984B0，流动性与交易定于 2026-12-15 06:00 EST（北京时间 19:00）开启；帖中要求留钱包地址争取首批份额，原帖未给官方号，勿向陌生私信交地址/助记词，交易前经官方渠道核对 CA。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "Chuk$",
@@ -42083,7 +42083,10 @@
    "tags": [
     "mechanism",
     "early",
-    "high-risk"
+    "high-risk",
+    "CA",
+    "TGE",
+    "airdrop"
    ],
    "tweets": [
     {
@@ -42094,13 +42097,22 @@
      "text_zh": "风险警示：Deer 新项目首提，商店上线倒计时中，每枚 NFT 可作凭证领取随机物品、商店仅 1800 件，NFT 持有者按稀有度优先，$Deer CA 即将公布；原帖未给官方号/CA 并要求留 ETH 地址参与赠送，勿向陌生私信交地址、认准官方渠道后再参与。",
      "text_en": "Countdown to Store launch\n\nHint: Each NFT acts as a ticket to claiming a random item, there are only 1800 items in the store\n\n$Deer is coming, anticipate CA soon\n\n⚠️NFT holders (rarities) will be placed as priority \n\nWe would be giving away a few Rare and Legendary NFT from our vault.\n\nLike, retweet and drop your ETH address to enter.\n\nBreak a horn 🦌",
      "url": "https://x.com/0xdonchuks/status/2132602123338514675"
+    },
+    {
+     "id": "tg-978002599",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-15T06:53:52+08:00",
+     "text_zh": "风险警示：Deer 第2次提及，官方代币 $DEER 已在 Robinhood 链上线，CA 0x2050c28c2739e62CA97A8B523404b2CfF31984B0，流动性与交易定于 2026-12-15 06:00 EST（北京时间 19:00）开启；帖中要求留钱包地址争取首批份额，原帖未给官方号，勿向陌生私信交地址/助记词，交易前经官方渠道核对 CA。",
+     "text_en": "Our official token \" $DEER \"  is officially live onchain!\n\nLiquidity and trading go live December 15, 6:00 AM EST.\n\nChain: Robinhood\nCA: 0x2050c28c2739e62CA97A8B523404b2CfF31984B0\n\nWant to be among the first to receive a share of $DEER?\n\nDrop your wallet address below! \nBreak a…",
+     "url": "https://x.com/0xdonchuks/status/2132610040011833557"
     }
    ]
   },
   {
    "slug": "gloopy",
    "name": "Gloopy",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/GloopyINK",
    "official_handle": "@GloopyINK",
@@ -42142,6 +42154,43 @@
      "url": "https://x.com/0xdonchuks/status/2132608815686181220"
     }
    ]
+  },
+  {
+   "slug": "neuralady",
+   "name": "Neuralady",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Neuralady",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T07:22:51+08:00",
+   "last_seen_iso": "2026-12-15T07:22:51+08:00",
+   "summary": "Neuralady mint 尚未打完，博主早晨铸了两张、gas 不到 4 美元，现价约有接近 4 倍利润，但当前 mint 一张的 gas 已升至约 10 美元；原帖未给官方号、ticker、CA 或入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "迪尔Dir.",
+     "id": "@gn_zebraleyuan"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002604",
+     "who_name": "迪尔Dir.",
+     "who_id": "@gn_zebraleyuan",
+     "time": "2026-12-15T07:22:51+08:00",
+     "text_zh": "Neuralady这个项目早晨起来只mint了两张，gas不到4u，价格刚才一看差不多有接近4倍的利润。\n\n现在虽然还没打完但是gas有点高，mint一张代币要10u左右的gas",
+     "text_en": "",
+     "url": "https://x.com/gn_zebraleyuan/status/2132617333168562238"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -42167,9 +42216,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Deer、Gloopy",
+   "今日新上站项目：Deer、Gloopy、Neuralady",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 672 个项目、2285 次有效提及（快照 2026-12-15 06:50）"
+   "雷达累计追踪 673 个项目、2287 次有效提及（快照 2026-12-15 07:24）"
   ]
  }
 }
