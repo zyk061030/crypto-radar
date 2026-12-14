@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-14T05:58:32+08:00",
+ "generated_at_iso": "2026-12-14T08:12:54+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -97,7 +97,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-10T21:06:39+08:00",
@@ -973,16 +973,20 @@
    "official_handle": "@Logos_network",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
-   "authors": 1,
+   "score": 3,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-09T15:37:57+08:00",
-   "last_seen_iso": "2026-12-09T15:37:57+08:00",
-   "summary": "Logos 新项目：隐私金融 PriFi 基础设施，主张选择性披露（不向全网展示持仓、必要时向监管证明合规）；博主称已在 Basecamp 跑模块，工具回到本地、可在本地运行 Zcash 与以太坊节点，交易离开电脑前不被外界感知；研究报告入口 logos.co/prifi，官方号 @Logos_network，代币 ticker 与合约地址未公布。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-14T08:09:36+08:00",
+   "summary": "Logos 新项目：隐私金融 PriFi 基础设施，主张选择性披露（不向全网展示持仓、必要时向监管证明合规）；博主称已在 Basecamp 跑模块，工具回到本地、可在本地运行 Zcash 与以太坊节点，交易离开电脑前不被外界感知；研究报告入口 logos.co/prifi，官方号 @Logos_network，代币 ticker 与合约地址未公布。累计 1 次提及、1 人提及。Logos 第2次提及：博主入选 KaitoAI 单独报价项目并计划撰写介绍；Castle Labs 隐私协议报告将交易拆为找对手方至执行的七步逐项评分，11 个受评协议中包含 Logos，官方号 @Logos_network，ticker 与合约地址仍未公布。",
    "handles": [
     {
      "name": "Web3Eden01",
      "id": ""
+    },
+    {
+     "name": "乔帮主退休月球收租و 🧛‍♀️",
+     "id": "@Joensmoon"
     }
    ],
    "tags": [
@@ -998,6 +1002,15 @@
      "text_zh": "大家总有个偏见，觉得搞隐私就是为了干坏事。其实刚好相反，没有隐私，主流资金根本不敢大规模进来。你看 a16z 和 Coinbase 都在呼吁，隐私是把全球金融引向链上的那块拼图。\n\n我读了 Logos @Logos_network 这份第三方研究报告，里面有个数据挺吸引我注意的：Canton 网络每天处理 3500 亿美元的资产，参与的全是顶级机构。为什么？\n\n因为他们需要“选择性披露”。我不需要向全天下展示我所有的持仓，但我得在必要时向监管证明我是合规的。PriFi 做的就是这套基础设施。\n\n我自己在 Basecamp 里跑了几个模块，最直观的感受是，它在解决“透明度带来的负溢价”。在公链上，你的每一笔大单都在被狙击手盯着。从发现价格到最后结算，中间的每一个环节——特别是排序——只要是公开的，你就注定要被夹。\n\nBasecamp 的思路是让工具回到本地。我安装好之后，第一件事就是检查它对节点的支持。\n\n它能让你在本地运行 Zcash 和以太坊节点，这意味着你发起的交易在离开你的电脑之前，没人知道你想干什么。这不再是那种打补丁式的隐私，而是从底层架构上就默认你是个有隐私权的人。如果你在乎交易的确定性和安全性，PriFi 才是那个缺失的 thesis。\n\nlogos研究报告的细节都在这了：logos.co/prifi #PriFi",
      "text_en": "Logos 第 1 次提及（Eden @Web3Eden01）：读 Logos PriFi 研究报告——Canton 网络日处理 3500 亿美元资产靠选择性披露，Basecamp 让工具回到本地、可本地运行 Zcash 与以太坊节点，报告入口 logos.co/prifi。@Logos_network",
      "url": "https://x.com/Web3Eden01/status/2130567603685093783"
+    },
+    {
+     "id": "tg-978002352",
+     "who_name": "乔帮主退休月球收租و 🧛‍♀️",
+     "who_id": "@Joensmoon",
+     "time": "2026-12-14T08:09:36+08:00",
+     "text_zh": "选上了@KaitoAI 的单独报价项目@Logos_network 抽空把它写一下\n\n前两天刷到Castle Labs出的一份隐私协议报告，提到一笔交易从找对手方开始拆，尽调、谈判、签约、排序、结算、执行，七步，每一步的隐私状况都打了分。\n\n这个角度之前没太留意。\n\n报告评了11个协议 ，其中 @Logos_network…",
+     "text_en": "",
+     "url": "https://x.com/Joensmoon/status/2132266709860208689"
     }
    ]
   },
@@ -1246,7 +1259,7 @@
    "official_handle": "@QrystalRGB",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-09T08:22:30+08:00",
@@ -1434,7 +1447,7 @@
    "official_handle": "@MaskOff_BTC",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 6,
    "mentions": 7,
    "authors": 6,
    "first_seen_iso": "2026-12-09T00:35:10+08:00",
@@ -1583,7 +1596,7 @@
    "official_handle": "@jumperapp",
    "ticker": "$JUMP",
    "ca": null,
-   "score": 18,
+   "score": 15,
    "mentions": 8,
    "authors": 5,
    "first_seen_iso": "2026-12-08T22:37:03+08:00",
@@ -4562,7 +4575,7 @@
    "official_handle": "@TheEyesBTC",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 9,
    "authors": 4,
    "first_seen_iso": "2026-12-06T11:53:05+08:00",
@@ -13642,7 +13655,7 @@
    "official_handle": "@secretwiz_rgb",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 12,
    "authors": 2,
    "first_seen_iso": "2026-11-26T05:54:09+08:00",
@@ -16219,7 +16232,7 @@
    "official_handle": "@RGB_Stone",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 39,
    "authors": 4,
    "first_seen_iso": "2026-11-23T06:04:57+08:00",
@@ -37848,7 +37861,7 @@
    "official_handle": "@kalosfun",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 12,
    "authors": 2,
    "first_seen_iso": "2026-11-07T06:02:50+08:00",
@@ -41089,7 +41102,7 @@
   {
    "slug": "etchy",
    "name": "Etchy",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/EtchydotFun",
    "official_handle": "@EtchydotFun",
@@ -41123,6 +41136,42 @@
      "url": "https://x.com/8x8x8_x/status/2132233167927193950"
     }
    ]
+  },
+  {
+   "slug": "byte-exchange",
+   "name": "Byte Exchange",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/ByteExchange",
+   "official_handle": "@ByteExchange",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-14T08:11:02+08:00",
+   "last_seen_iso": "2026-12-14T08:11:02+08:00",
+   "summary": "Byte Exchange 新项目首提：漏洞赏金仍在进行且无提交或押金费用，奖励 150 至 10000 USDT，经邮箱 security@bexc.io 报告、入口 bexc.io/help/bug-bounty；1500 USDT 及以上发放需 KYC，博主提醒先自行研究不要贸然提交，官方号 @ByteExchange，未给 ticker 与合约地址。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "lightdyk",
+     "id": "@indak88"
+    }
+   ],
+   "tags": [
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002353",
+     "who_name": "lightdyk",
+     "who_id": "@indak88",
+     "time": "2026-12-14T08:11:02+08:00",
+     "text_zh": "Byte Exchange 新项目首提：漏洞赏金仍在进行且无提交或押金费用，奖励 150 至 10000 USDT，经邮箱 security@bexc.io 报告、入口 bexc.io/help/bug-bounty；1500 USDT 及以上发放需 KYC，博主提醒先自行研究不要贸然提交，官方号 @ByteExchange，未给 ticker 与合约地址。",
+     "text_en": "Fresh nih, ada ladang bounty gratis yg masih aktif. Gak ada fee submit/deposit.\n\nByte Exchange (@ByteExchange) — reward 150 s/d 10.000 USDT, lapor via email security@bexc.io\nhttps://bexc.io/help/bug-bounty\n\nKYC buat payout ≥1.500 USDT\n\nRiset dulu yaa, jangan asal kirim",
+     "url": "https://x.com/indak88/status/2132267073883586813"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -41148,9 +41197,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：tallyproof、Etchy",
+   "今日新上站项目：tallyproof、Etchy、Byte Exchange",
    "当前热度最高：Big N Blocky（指数 24，11 次提及）",
-   "雷达累计追踪 652 个项目、2241 次有效提及（快照 2026-12-14 05:58）"
+   "雷达累计追踪 653 个项目、2243 次有效提及（快照 2026-12-14 08:12）"
   ]
  }
 }
