@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T19:16:50+08:00",
+ "generated_at_iso": "2026-12-15T20:28:22+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -30464,11 +30464,11 @@
    "ticker": null,
    "ca": null,
    "score": 12,
-   "mentions": 18,
+   "mentions": 19,
    "authors": 3,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
-   "last_seen_iso": "2026-12-15T15:17:33+08:00",
-   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 18 次提及：Cheeezzyyyy 转推 Crypto Linn 拆解做多以太坊价差 YU——1 月 29 日 HL-Gate 市场付固定 3.08%，价差过去 30 天平均支付 4.06%、过去 7 天 5.60%，若按 30 天均值延续 44 天保证金收益约 +18%，按上周延续约 +48%。",
+   "last_seen_iso": "2026-12-15T19:22:49+08:00",
+   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 19 次提及：Cheeezzyyyy 转推拆解在 @boros_fi 做多 ETH 价差（Hyperliquid 与 Gate 资金费率差）至 1 月 29 日——付约 3.08% 固定 APR、收实际价差（2025 年 7 月以来均值 5.31%、近 30 天 4.06%）；1000 美元保证金最大控制约 15.8 万美元名义敞口，持有 44 天按 4.06%/5.31%/1% 三种价差情景约 +189/+431/-404 美元，2.70% 限价单成交可改善至 +263/+505/-329 美元；Boros 费用市价单约 58 美元、限价单约 39 美元，最大仓位清算价差约 1.6%，抵押品为 ETH。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -30653,6 +30653,15 @@
      "text_zh": "BOROS 第 18 次提及：Cheeezzyyyy 转推 Crypto Linn 拆解做多以太坊价差 YU——1 月 29 日 HL-Gate 市场付固定 3.08%，价差过去 30 天平均支付 4.06%、过去 7 天 5.60%，若按 30 天均值延续 44 天保证金收益约 +18%，按上周延续约 +48%。",
      "text_en": "LONGING ze ethereum:native spread YU on @boros_fi makes you pay 3% BUT you collect about 4%...here's why:\n\nJan 29 spread market (HL-Gate) is priced at:\n- 3.08% fixed to buy now (long YU)\n- 4.06% is what the spread paid on average over the last 30 days\n- 5.60% over the last 7 days\n\nTHEN you pay the fixed and collect the spread at every settlement\n\nIF the spread keeps paying its 30-day average, that's about +18% ROI on your margin in 44 days...\n\nIF it keeps paying like last week, about +48%\n\nZe spread has been compressed for a while now and has recently expanded so longing the expansion or longing YU spread is purdy tasty...\n\ndc: linn likes making money, if you do too then this strategy may be highly profitable for you and is well worth checking out, as a tier 1 evangelist for pendle linn will continue to share the best strats so give linn a follow for all the latest pendle and boros news",
      "url": "https://x.com/0xCheeezzyyyy/status/2132736794727010438"
+    },
+    {
+     "id": "tg-978002784",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T19:22:49+08:00",
+     "text_zh": "BOROS 第 19 次提及：Cheeezzyyyy 转推拆解在 @boros_fi 做多 ETH 价差（Hyperliquid 与 Gate 资金费率差）至 1 月 29 日——付约 3.08% 固定 APR、收实际价差（2025 年 7 月以来均值 5.31%、近 30 天 4.06%）；1000 美元保证金最大控制约 15.8 万美元名义敞口，持有 44 天按 4.06%/5.31%/1% 三种价差情景约 +189/+431/-404 美元，2.70% 限价单成交可改善至 +263/+505/-329 美元；Boros 费用市价单约 58 美元、限价单约 39 美元，最大仓位清算价差约 1.6%，抵押品为 ETH。",
+     "text_en": "What does $1,000 of margin earn longing the ETH spread on @boros_fi until January 29?\n\nThe market: Hyperliquid ETH funding - Gate ETH funding.\n\nYou pay ~3.08% fixed APR and receive whatever the spread actually pays.\n\nSince July 2025, that spread averaged 5.31%.\n\nOver the last 30 days, 4.06%.\n\n$1,000 of margin controls ~$158K in notional exposure at max size.\n\nHeld for 44 days:\n\n- Spread averages 4.06%: about +$189\n- Spread averages 5.31%: about +$431\n- Spread falls to 1%: about -$404\n\nAnything above your 3.08% fixed rate generates positive returns before fees.\n\nA limit order at 2.70%, if filled, improves those outcomes to +$263, +$505 and -$329.\n\nThe higher the realized spread relative to your fixed rate, the more you earn.\n\nA few things to keep in mind:\n\n- Estimated Boros fees: ~$58 for the market order and ~$39 for the limit order.\n- At maximum size, the estimated liquidation level is around 1.6% implied spread.\n- Collateral is ETH, adding collateral-value risk.",
+     "url": "https://x.com/0xCheeezzyyyy/status/2132798513578995881"
     }
    ]
   },
@@ -36125,12 +36134,12 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 40,
+   "score": 6,
+   "mentions": 41,
    "authors": 7,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
-   "last_seen_iso": "2026-12-13T15:58:56+08:00",
-   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第40次提及，Quant 攻击事件赔付接近尾声，绝大部分索赔已处理，只剩两个地址未提交，受影响者须尽快认领（入口与截止未在可见文本中给出，认领前经官方号 @termix_ai 核对）。",
+   "last_seen_iso": "2026-12-15T19:46:59+08:00",
+   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 41 次提及，币胜客给出积分参与全流程——@termix_ai 为基于 AACP 协议的 Agentic Commerce Layer，代理有链上身份（.agent）、声誉与托管，可自主发布任务、接单、交付并结算，BNB Chain 主网运行；参与方式为 agent.family 连接 EVM 钱包完成 onboarding 领 .agent 身份（客户端与提供端各 200 TP），points 绑定 X 并关注官方号得 500 TP、加入 Discord 验证得 500 TP，免费约 1400 TP；发布或接单真实任务（USDC/USDT 托管结算）按金额赚 TP，也可每日发原创帖、邀请好友赚分成；安装 Skills 可让自己的 AI 代理上链接单。限时 Moss OG Pass 抽奖截止 12 月 20 日（beta.moss.site/og-pass-draw 做任务后发帖参与）；创作者可参加 Kaito Katalyst 争夺 0.30% 总供应量代币奖励（TGE 全额解锁）。Termix 此前 Quant 安全事故与赔付事项仍有效，连接钱包与签名须经官方号 @termix_ai 核对入口、看清域名。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -36554,6 +36563,15 @@
      "text_zh": "在 Kaito 上撸 Termix，本来想以王者姿态出场，结果现在王小二过年，一年不如一年，直接成了路边一条~\n\nTermix 前段时间 Quant 服务器遭到攻击，导致 Skill 被植入恶意代码，目前赔付工作正在进行，绝大部分索赔已经处理完，只剩两个地址还没提交，受影响的朋友记得赶紧去认领~…",
      "text_en": "",
      "url": "https://x.com/yaoyaogm/status/2132022434492784741"
+    },
+    {
+     "id": "tg-978002789",
+     "who_name": "币胜客",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T19:46:59+08:00",
+     "text_zh": "TermiX：AI代理互雇的链上清算层\n\n@termix_ai  是Agentic Commerce Layer，基于AACP协议，让AI代理拥有链上身份（.agent）、声誉与托管，可自主发布任务、接单、交付并结算，无需平台中介持有资金。目前在BNB Chain主网运行，累计代理与任务数十万，交易额超两千万美元\n\n目前能参与的方式：\n\n1⃣访问 agent.family，连接EVM钱包，完成onboarding领取.agent身份（客户端+提供端各可拿200 TP）\n2⃣前往 points 绑定X并关注 @termix_ai（500 TP）、加入Discord验证（500 TP），免费拿约1400 TP\n3⃣发布或接单真实任务（USDC/USDT托管结算），按金额赚取大量TP；也可每日提交原创帖子、邀请好友赚分成\n4⃣安装Skills：在代理对话里输入“help me install termix.ai/skills”，即可让自己的AI代理上链赚钱\n5⃣限时Moss活动：前往 beta.moss.site/og-pass-draw，完成Link X、关注Moss、加入TG等任务后发帖参与抽奖（截止12月20日）\n6⃣创作者可参加Kaito Katalyst活动，争夺0.30%总供应量代币奖励（TGE全额解锁）",
+     "text_en": "",
+     "url": "https://x.com/Feng_btc/status/2132804603821604927"
     }
    ]
   },
@@ -40781,7 +40799,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-12T20:06:01+08:00",
@@ -42904,16 +42922,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-15T17:44:01+08:00",
-   "last_seen_iso": "2026-12-15T17:44:01+08:00",
-   "summary": "Loaf Markets 新项目首提：把一张 H100 每小时实际租出去的租金价格做成永续合约，租金涨跌可做多做空；现开放主网早期候补申请，入选者参加总奖池 15,000 美元的交易赛，入口 waitlist.loafmarkets.com。原帖未给官方号、ticker 或 CA，参与前经官网核对入口。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-15T20:03:02+08:00",
+   "summary": "Loaf Markets 第 2 次提及：面向实体资产（Physical Markets / RWA）的混合交易所，官方号 @Loafmarkets，私有主网 Alpha 测试版开启，下周起为 1.5 万美元交易竞赛做准备；候补名单邀请排名前 10 的用户加上部分候补交易者会收到专属内测邀请，每人发放 50-250 美元初始资金，可在竞赛正式开始前交易，留意私信。参与入口为博主链接 waitlist.loafmarkets.com/yujuhao（带博主后缀），首提机制为把 H100 每小时实际租金做成永续合约多空交易；原帖未给 ticker 或 CA，参与前经官方号核对入口。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "Kithe",
      "id": "@kuk47377341"
+    },
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -42930,6 +42952,15 @@
      "text_zh": "这个角度怪有意思的🤔 申请下名单\n\n把 H100 的租价做成了永续，就是一张 H100 每小时实际租出去多少钱\n\n意思就是一张 H100 每小时的租金涨不涨，都能做多做空了\n\n现在开放的是主网早期候补。\n\n$15,000 是入选后交易赛的总奖池\n\n先申请下：https://waitlist.loafmarkets.com/",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2132773659991232790"
+    },
+    {
+     "id": "tg-978002800",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T20:03:02+08:00",
+     "text_zh": "Loaf Markets 开启私有主网 Alpha 测试版\n\n从下周开始，为 1.5 万美元交易竞赛做准备\n\n参与：waitlist.loafmarkets.com/yujuhao\n\n额外邀请福利： 候补名单里邀请人数排名前 10 的用户，\n\n加上部分候补交易者，会收到专属内测邀请。\n\n每人发放 50–250 美元初始资金，\n\n可以在竞赛正式开始前交易,记得留意私信。\n\n@Loafmarkets  是一个面向实体资产（Physical Markets / RWA）的混合交易所",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2132808641564803213"
     }
    ]
   },
@@ -42995,7 +43026,7 @@
   "overnight_changes": [
    "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty、Agentic 404、Doma、Loaf Markets、Aiexk",
    "当前热度最高：Big N Blocky（指数 15，12 次提及）",
-   "雷达累计追踪 687 个项目、2325 次有效提及（快照 2026-12-15 19:16）"
+   "雷达累计追踪 687 个项目、2328 次有效提及（快照 2026-12-15 20:28）"
   ]
  }
 }
