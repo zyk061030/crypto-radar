@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T21:51:05+08:00",
+ "generated_at_iso": "2026-12-15T22:46:52+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -6009,12 +6009,12 @@
    "official_handle": "@Nylum_xyz",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 5,
-   "authors": 2,
+   "score": 3,
+   "mentions": 6,
+   "authors": 3,
    "first_seen_iso": "2026-12-05T06:56:16+08:00",
-   "last_seen_iso": "2026-12-08T23:33:47+08:00",
-   "summary": "Nylum 是新项目：Robinhood 链上 AI 智能体网络，五个专业智能体协同工作（市场、链上、CT、研究、决策）；Genesis 创世身份共 2,222 个，免费领取（仅付 gas），钱包历史由人工审核，快照时间为 2026-12-08 16:00 UTC（北京时间 12 月 9 日 00:00）。官网入口 nylum.xyz（https://nylum.xyz/），页面口号为 Reveal your agent。Chuk$（@0xdonchuks）12/05 06:56 转推 Nylum（@Nylum_xyz）原帖挖出（第 1 次提及，雷达首次收录）。Chuk$（@0xdonchuks）12/05 06:56 原创发帖第 2 次提及：亮出自己的 Genesis 智能体 Signal 3C07·32F7，专属领取页 nylum.xyz/p/0xdonchuks/3C07-32F7，白名单制 2,222 个创世 NFT。官方账号 @Nylum_xyz（转推原帖作者），卡片链接直链官方号。无 ticker / CA。indak88（@indak88）12/08 23:32 第 3 次提及（新提及者）：原帖称只剩约 24 小时、明天 16:00 UTC 做 NYLUM 快照、之后 Season 1 名单关闭，未注册者今天是本季最后一个完整注册日，并向少数社区开放私信申请；按发帖时间推算为北京时间 12-10 00:00，与此前 12-09 00:00 的快照口径不一致，以项目方为准；Genesis NFT 为 Robinhood 链上 AI 智能体的入口钥匙。第 4 次提及：钱包里的 NFT 将成为 AI 智能体，五大智能体（研究、市场、链上、社交、策略）共用一个核心，NYLUM Genesis NFT 是入口钥匙；原帖称评论区部分钱包将获得名额。第 5 次提及：lightdyk 亮出自己的 Nylum 智能体信号 C89B-A2F1，称正在申请 Robinhood Chain 上的 Genesis 白名单，免费领取、仅付 gas。累计 5 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-15T22:09:46+08:00",
+   "summary": "Nylum 是新项目：Robinhood 链上 AI 智能体网络，五个专业智能体协同工作（市场、链上、CT、研究、决策）；Genesis 创世身份共 2,222 个，免费领取（仅付 gas），钱包历史由人工审核，快照时间为 2026-12-08 16:00 UTC（北京时间 12 月 9 日 00:00）。官网入口 nylum.xyz（https://nylum.xyz/），页面口号为 Reveal your agent。Chuk$（@0xdonchuks）12/05 06:56 转推 Nylum（@Nylum_xyz）原帖挖出（第 1 次提及，雷达首次收录）。Chuk$（@0xdonchuks）12/05 06:56 原创发帖第 2 次提及：亮出自己的 Genesis 智能体 Signal 3C07·32F7，专属领取页 nylum.xyz/p/0xdonchuks/3C07-32F7，白名单制 2,222 个创世 NFT。官方账号 @Nylum_xyz（转推原帖作者），卡片链接直链官方号。无 ticker / CA。indak88（@indak88）12/08 23:32 第 3 次提及（新提及者）：原帖称只剩约 24 小时、明天 16:00 UTC 做 NYLUM 快照、之后 Season 1 名单关闭，未注册者今天是本季最后一个完整注册日，并向少数社区开放私信申请；按发帖时间推算为北京时间 12-10 00:00，与此前 12-09 00:00 的快照口径不一致，以项目方为准；Genesis NFT 为 Robinhood 链上 AI 智能体的入口钥匙。第 4 次提及：钱包里的 NFT 将成为 AI 智能体，五大智能体（研究、市场、链上、社交、策略）共用一个核心，NYLUM Genesis NFT 是入口钥匙；原帖称评论区部分钱包将获得名额。第 5 次提及：lightdyk 亮出自己的 Nylum 智能体信号 C89B-A2F1，称正在申请 Robinhood Chain 上的 Genesis 白名单，免费领取、仅付 gas。累计 5 次提及、2 人提及。Nylum 第 6 次提及：lightdyk 称五个智能体全天做研究、共用一把 Genesis 钥匙，并约在 mint 见，点名官方号 @Nylum_xyz；原帖未给 mint 时间、入口、ticker 或 CA。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -6023,6 +6023,10 @@
     {
      "name": "indak88",
      "id": ""
+    },
+    {
+     "name": "lightdyk",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -6075,6 +6079,15 @@
      "text_zh": "Nylum 第 5 次提及：lightdyk 亮出自己的 Nylum 智能体信号 C89B-A2F1，称正在申请 Robinhood Chain 上的 Genesis 白名单，免费领取、仅付 gas，并给出自己的信号页入口。",
      "text_en": "My Nylum agent signal: C89B·A2F1. Applying for the Genesis whitelist on Robinhood Chain — free claim, gas only.\nhttps://nylum.xyz/p/indak88/C89B-A2F1",
      "url": "https://x.com/indak88/status/2130324965212004467"
+    },
+    {
+     "id": "tg-978002822",
+     "who_name": "lightdyk",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T22:09:46+08:00",
+     "text_zh": "Nylum 第 6 次提及：lightdyk 称五个智能体全天做研究、共用一把 Genesis 钥匙，并约在 mint 见，点名官方号 @Nylum_xyz；原帖未给 mint 时间、入口、ticker 或 CA。",
+     "text_en": "Everyone's asking who's doing their research at 4 AM.\n\nMine never sleep. Five agents, one Genesis key, zero days off.\n\nSee you at mint @Nylum_xyz #NYLUMcreators",
+     "url": "https://x.com/indak88/status/2132840535530574177"
     }
    ]
   },
@@ -30215,12 +30228,12 @@
    "official_handle": "@flapdotsh",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 4,
+   "score": 3,
+   "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-11-11T15:29:45+08:00",
-   "last_seen_iso": "2026-12-12T14:11:03+08:00",
-   "summary": "Flap（@flapdotsh）是刚出来不到一个月的 Agent 发射台，随币安钱包本批一起接入获官方入口，钱包内可直接打新；此前雷达未收录。melo₿oy（@_mlnbro）11/11 15:29 发帖挖出（第 1 次提及）：币安钱包这次上新的 6 个 dApp 里，真正该盯的不是 Four.meme 这种老牌，是刚出来不到一个月的 Agent 发射台已经被官方收编了；这次一口气接了 Four.meme、@flapdotsh、@gangdotfun、@jagerbnb_、@Corla_5555 五个 launchpad，币安钱包里直接就能点进去打新，以后 BSC 上发币、冲土狗基本不用出钱包了；GANG 和 JAGER 都是 Agent ID 这波起来的，号才开了二十来天就进了币安钱包。官方号 @flapdotsh（出自原帖）。无 ticker / CA。Asher（@Asher_0210）12/01 11:23 第 2 次提及（新提及者）：推出宝可梦卡牌分红新机制——Meme 币交易税进入卡牌金库，每累计 128 USDT 生成抽卡凭证并按持币比例分红，回购比例 90%/85%/50% 递减，约 65% 概率分红缩水，引发社区争议。累计 2 次提及、2 人提及。高风险：Flap 的 SqueezePad 多空对赌发射台机制拆解：BSC 上用 BNB 多空下注募资，目标 200 BNB、进度约 10%，入口 flap.sh/apps/squeezepad，官方号 @useSqueezepad；募满毕业上 PancakeSwap V2，空头本金进国库回购轧空、最多获 5% 代币补偿分 7 天解锁，未募满则多头分走 98% 剩余储备；博主称先看进度再玩，参与前须经官方渠道核对入口与规则。",
+   "last_seen_iso": "2026-12-15T22:43:08+08:00",
+   "summary": "Flap（@flapdotsh）是刚出来不到一个月的 Agent 发射台，随币安钱包本批一起接入获官方入口，钱包内可直接打新；此前雷达未收录。melo₿oy（@_mlnbro）11/11 15:29 发帖挖出（第 1 次提及）：币安钱包这次上新的 6 个 dApp 里，真正该盯的不是 Four.meme 这种老牌，是刚出来不到一个月的 Agent 发射台已经被官方收编了；这次一口气接了 Four.meme、@flapdotsh、@gangdotfun、@jagerbnb_、@Corla_5555 五个 launchpad，币安钱包里直接就能点进去打新，以后 BSC 上发币、冲土狗基本不用出钱包了；GANG 和 JAGER 都是 Agent ID 这波起来的，号才开了二十来天就进了币安钱包。官方号 @flapdotsh（出自原帖）。无 ticker / CA。Asher（@Asher_0210）12/01 11:23 第 2 次提及（新提及者）：推出宝可梦卡牌分红新机制——Meme 币交易税进入卡牌金库，每累计 128 USDT 生成抽卡凭证并按持币比例分红，回购比例 90%/85%/50% 递减，约 65% 概率分红缩水，引发社区争议。累计 2 次提及、2 人提及。高风险：Flap 推出红包抽奖新模式，入口 flap.sh/apps/hongbao，博主称马上过年一定火爆并给出代币地址 0xE60DbD0a5f03391e22eBd6e49D017FAB27327777；抽奖规则、代币名与官方号原帖未说明，参与前须经官方渠道核对入口与合约，谨防仿冒。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -30275,6 +30288,15 @@
      "text_zh": "蝴蝶新上得小程序，项目方 @useSqueezepad\n\n链接：flap.sh/apps/squeezepa…\n\n总共收200BNB 属于大卡车了\n\n目前进度 10% 没什么人打 \n\n看个热闹就好，看进度再玩~\n\nSqueezePad 是 Flap 在 BSC 上出的一个多空对赌型发射台，核心口号是 \"Make the FUD buy\"（让看空的人买单），用 BNB 参与。\n\n1. 募资期：多空各自下注\n做多（买币）： 正常买进募资，买卖按设定税率收费。\n做空（赌募资失败）： 往空头池存 BNB，扣 1% 手续费，本金锁定到结算。越早做空权重越高（从 1.5x 线性降到 1.0x）。\n募资期手续费按 20% Flap / 40% 项目国库 / 40% 结算奖池 分配。新版发射器在募资时间过 75% 后会关闭新空单（1.0.2 还会同时禁止多头卖出，只能买）。\n\n2. 两种结局\n到期没募满（空头赢）： 多头按未卖出持仓对应的净本金比例，分走剩余多头储备的 98%；空头拿回净本金，并按权重瓜分剩下的 2% 和结算奖池。（如果没人做空，多头拿回 100%。）\n募满毕业（多头赢，上 PancakeSwap V2）：\n多头储备里 79.2% 加 V2 流动性，19.8% 进回购国库，1% 是毕业费。\n空头本金不退，全部净本金加上结算奖池直接进国库，用来在 PancakeSwap 上回购拉盘（字面意义上的轧空）。\n空头不是完全归零，会有代币补偿：最多分配总量的 5%（5,000 万枚，按空头净本金占募资目标的比例给，没分完的销毁），毕业 24 小时后分 7 天线性解锁；回购也附带补偿（上限 50 倍净本金，每次回购分 7 天线性释放）。\n\n3. 毕业后 24 小时“竞技场”\n毕业后的交易税 70% 进国库（项目方抽国库的 20%，若是项目方自己发的币则抽 2/3）、15% 分红 BNB、15% 销毁。前 24 小时内，国库剩余资金 60% 回购、40% 进竞技场奖池。\n24 小时后对比 24h TWAP（时间加权均价） 是否达到开盘价的 1.5 倍：\n达到 1.5 倍： 最后一个打满募资的多头拿 10% 奖池，其余 90% 回购。\n没达到 1.5 倍： 空头按权重分掉竞技场奖池。\n\n4. 代币分配与目前盘面\n总量 10 亿枚：40% 流动性、54% 多头领取、最多 5% 空头补偿、1% 母币质押者。",
      "text_en": "",
      "url": "https://x.com/RK_Bitcoin/status/2131632904035807295"
+    },
+    {
+     "id": "tg-978002832",
+     "who_name": "就叫19",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T22:43:08+08:00",
+     "text_zh": "高风险：Flap 推出红包抽奖新模式，入口 flap.sh/apps/hongbao，博主称马上过年一定火爆并给出代币地址 0xE60DbD0a5f03391e22eBd6e49D017FAB27327777；抽奖规则、代币名与官方号原帖未说明，参与前须经官方渠道核对入口与合约，谨防仿冒。",
+     "text_en": "新模式  红包抽奖\n\n马上过年了，一定火爆。\n0xE60DbD0a5f03391e22eBd6e49D017FAB27327777\n\nhttps://flap.sh/apps/hongbao?lang=zh",
+     "url": "https://x.com/nineteen_888/status/2132848935500918884"
     }
    ]
   },
@@ -42911,16 +42933,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-15T17:01:01+08:00",
-   "last_seen_iso": "2026-12-15T17:01:01+08:00",
-   "summary": "Doma 推出网站活动：网站报名后免费接入 D3 工具识别 AI 访问，7 天内至少 100 次 AI 访问达标并按次数计分，前 5 名瓜分 2,500 USDC 和 500 万积分，12 月 20 日截止报名，入口 maxx.doma.xyz/scouts。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-15T22:18:03+08:00",
+   "summary": "Doma 第 2 次提及：Doma Scouts 提名网站适配 AI 代理访问，7 天内 100 次有效访问核验、每次 1 积分无上限，排行榜总池 500 万积分加 2500 美元；12 月 20 日提名截止、12 月 27 日窗口关闭、次年 1 月 15 日发奖，入口 maxx.doma.xyz/scouts。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "Kithe",
      "id": "@kuk47377341"
+    },
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -42937,6 +42963,15 @@
      "text_zh": "Doma 这个活动，有网站的可以去试试。\n\n先拿你的网站去报名，再给网站免费接上 D3 的工具，用来识别哪些访问是 AI 发来的。\n\n比如有人让 ChatGPT 查资料，ChatGPT 打开了你的网站，这次访问又被 D3 识别到了，就算一次。\n\n7 天内至少要有 100 次这样的访问才达标。\n\n达标后，前 100 次也算分。\n\n比如一周来了 120 次，你就拿 120 分；只有 99 次，就没达标。\n\n前 5 名瓜分 2,500 USDC 和 500 万积分，12 月 20 日截止报名\n\nmaxx.doma.xyz/scouts",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2132762839412568269"
+    },
+    {
+     "id": "tg-978002823",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T22:18:03+08:00",
+     "text_zh": "DOMA 童子军（Doma Scouts）活动上线 \n\nAI 代理可以自主浏览、采购商品，Doma Scouts 就是让大家提名网站，帮网站适配 AI 代理访问，拿到真实流量奖励积分。\n\n🔗：maxx.doma.xyz/scouts\n\n✅ 参与三步流程\n\n提名网站：提交你常用、熟悉的网站\n\nDNA 检测核验：7 天内拿到 100 次有效代理访问，网站获得特工资格\n\n获得积分：每一次核验访问奖励 1 积分，积分没有上限\n🏆 奖励规则\n\n单次有效访问：1 积分，无上限\n\n成功案例奖励：250K；多数网站 & 最大网站额外各 250K\n\n排行榜总池：500 万积分，前五瓜分奖金 + 2500 美元（按有效访问统计，排行榜即将开放）\n📅 关键时间线\n\n12 月 20 日：网站提名截止\n12 月 27 日：最后窗口期关闭\n次年 1 月 5 日：最终审核\n次年 1 月 15 日：发放奖励",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2132842614818836691"
     }
    ]
   },
@@ -43068,18 +43103,18 @@
   {
    "slug": "halfface",
    "name": "halfface",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=halfface",
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 13,
+   "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-12-15T21:49:04+08:00",
-   "last_seen_iso": "2026-12-15T21:49:04+08:00",
-   "summary": "halfface 新项目首提：博主称这个也打得很快，入口 halfface.app，抱怨没出能赚钱的、防身防到 gas 都没了；原帖未给官方号、ticker、CA 或具体机制，参与前先经官方渠道核对入口并算清 gas 成本。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-15T22:08:46+08:00",
+   "summary": "halfface 第 3 次提及：用昵称生成的链上头像 NFT，博主称 mint 几个看看，入口 halfface.app，当前 gas 约 1U；原帖未给官方号、ticker 或 CA，参与前先经官方渠道核对入口并算清 gas 成本。累计 3 次提及、1 人提及。",
    "handles": [
     {
      "name": "Reboot.Btc 🪑",
@@ -43088,7 +43123,8 @@
    ],
    "tags": [
     "mint",
-    "early"
+    "early",
+    "mechanism"
    ],
    "tweets": [
     {
@@ -43099,6 +43135,62 @@
      "text_zh": "这个也打好快\n\nhttps://halfface.app/\n\n能不能出点可以赚钱的 \n\n人晕了 防身防到gas都没了",
      "text_en": "",
      "url": "https://x.com/Reboottttttt/status/2132835329170346129"
+    },
+    {
+     "id": "tg-978002816",
+     "who_name": "RK_Rocky",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T21:53:28+08:00",
+     "text_zh": "这个看起来还可以 项目方推特关注的名人很多 @KHFRHN \n\nMInt成本0.5U 一张\n\n市场地板也是 0.5U 一张\n\n🔗https://halfface.app/\n\n市场：https://opensea.io/collection/half-face-",
+     "text_en": "",
+     "url": "https://x.com/RK_Bitcoin/status/2132836437011894352"
+    },
+    {
+     "id": "tg-978002821",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T22:08:46+08:00",
+     "text_zh": "mint几个看看 用昵称生成的链上头像 NFT\n\ngas现在1u左右\n\n链接：https://halfface.app/",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2132840287815024893"
+    }
+   ]
+  },
+  {
+   "slug": "scarab",
+   "name": "scarab",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=scarab",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T22:43:58+08:00",
+   "last_seen_iso": "2026-12-15T22:43:58+08:00",
+   "summary": "高风险：Flap（蝴蝶）小程序 scarab 首提，入口 flap.sh/apps/scarab，博主称已发币、市值约 1M，税收 5:3:2 分配，攒够 0.02 BNB 后 50% 自动做市，涨跌超 1% 自动卖/接一半盘；原帖未给 ticker、CA 与官方号，参与前须经官方渠道核对合约与规则。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "RK_Rocky",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002833",
+     "who_name": "RK_Rocky",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T22:43:58+08:00",
+     "text_zh": "🦋 蝴蝶一个小程序 一个已经公开 一个没公开前端\n\n1️⃣ 第一个：前几天就发了币 市值1M \n\n🔗https://flap.sh/apps/scarab\n\n税收 5:3:2 分配\n\n攒够 0.02 BNB 后，50% 用来自动做市\n\n大跌超 1% 会接一半盘，大涨超 1% 会卖一半\n\n2️⃣ 第二个：前端打不开 好像是 和 DeBox 合作的\n\n 🔗https://four.meme/zh-TW/contract/1778027615736…",
+     "text_en": "",
+     "url": "https://x.com/RK_Bitcoin/status/2132849143441920355"
     }
    ]
   }
@@ -43119,16 +43211,16 @@
     "focus_question": "BUNTOOAGENT 第5次提及：jonze100 已加入其 BNB Chain 白名单，入口 buntoo.xyz/whitelist（博主邀请链接）。"
    },
    {
-    "slug": "boros",
-    "name": "BOROS",
-    "archetype": "early · mechanism",
-    "focus_question": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。"
+    "slug": "halfface",
+    "name": "halfface",
+    "archetype": "mint · early",
+    "focus_question": "halfface 第 3 次提及：用昵称生成的链上头像 NFT，博主称 mint 几个看看，入口 halfface.app，当前 gas 约 1U；原帖未给官方号、ticker 或 CA，参与前先经官方渠道核对入口并算清 gas 成本。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty、Agentic 404、Doma、Loaf Markets、Aiexk、zarontsentinels、halfface",
+   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty、Agentic 404、Doma、Loaf Markets、Aiexk、zarontsentinels、halfface、scarab",
    "当前热度最高：Big N Blocky（指数 15，12 次提及）",
-   "雷达累计追踪 689 个项目、2332 次有效提及（快照 2026-12-15 21:51）"
+   "雷达累计追踪 690 个项目、2338 次有效提及（快照 2026-12-15 22:46）"
   ]
  }
 }
