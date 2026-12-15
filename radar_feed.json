@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T13:16:06+08:00",
+ "generated_at_iso": "2026-12-15T14:11:03+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1635,7 +1635,7 @@
    "official_handle": "@jumperapp",
    "ticker": "$JUMP",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 8,
    "authors": 5,
    "first_seen_iso": "2026-12-08T22:37:03+08:00",
@@ -30163,7 +30163,7 @@
    "official_handle": "@flapdotsh",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 0,
    "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-11-11T15:29:45+08:00",
@@ -42646,7 +42646,7 @@
   {
    "slug": "anodosfinance",
    "name": "AnodosFinance",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=AnodosFinance",
    "official_handle": "",
@@ -42679,6 +42679,43 @@
      "url": "https://x.com/yujuhao/status/2132705963962700077"
     }
    ]
+  },
+  {
+   "slug": "looty",
+   "name": "Looty",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Looty",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T14:10:28+08:00",
+   "last_seen_iso": "2026-12-15T14:10:28+08:00",
+   "summary": "Looty 平台尚未开放，现可先领取用户名占位，入口为博主邀请链接 looty.fi/ref/gunzvzz；原帖未给官方号、ticker 或 CA，平台具体机制未说明。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "frank",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "early",
+    "whitelist"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002700",
+     "who_name": "frank",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T14:10:28+08:00",
+     "text_zh": "Looty 平台尚未开放，现可先领取用户名占位，入口为博主邀请链接 looty.fi/ref/gunzvzz；原帖未给官方号、ticker 或 CA，平台具体机制未说明。",
+     "text_en": "Claimed my Looty username. Claim yours before the platform opens: https://looty.fi/ref/gunzvzz",
+     "url": "https://x.com/Gunzvzz/status/2132719918399574328"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -42704,9 +42741,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance",
+   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 682 个项目、2310 次有效提及（快照 2026-12-15 13:16）"
+   "雷达累计追踪 683 个项目、2311 次有效提及（快照 2026-12-15 14:11）"
   ]
  }
 }
