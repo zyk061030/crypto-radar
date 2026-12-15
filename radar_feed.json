@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T11:36:33+08:00",
+ "generated_at_iso": "2026-12-15T12:24:37+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -38259,12 +38259,12 @@
    "official_handle": "@CashmereLabs",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 40,
+   "score": 3,
+   "mentions": 41,
    "authors": 3,
    "first_seen_iso": "2026-11-07T05:04:38+08:00",
-   "last_seen_iso": "2026-12-04T19:29:56+08:00",
-   "summary": "Cashmere Labs 是 Binance Labs（现 YZi Labs）孵化的稳定币跨链基础设施项目，获 2026 年 Circle Grant，主做稳定币跨链桥，本周刚上线 Bridge V2；Mountain 是它在 Robinhood Chain 上的 NFT 发行平台，Barn 是灵魂绑定 NFT，持有 Barn 与绑定的 Goat Street NFT 可通过持续发行赚 $CSM。$CSM 总量上限 6.66 亿，65% 经 Barns 发行，目前尚未上线（市面已有假币流传，只认官方渠道公布的地址）。Barn Sale 共 1,000 个 Founding Barns，付费参与：GTD 0.125 ETH、白名单先到先得 0.25 ETH、公售荷兰拍 1.5 ETH 降至 0.25 ETH；申请步骤为连接钱包、连接 X、加入 DC、完成任务，入口 mountain.cashmere.exchange。BMWmeta 整理的白单申请全流程：绑定钱包（优先活跃地址，持有 Goat Street NFT 可加权）→ 提交申请（选适合自己的申请类型）→ 完成社交任务（绑定 Twitter 与 Discord）→ 创作者通道（发布原创推文并提交）→ 查看状态（可继续完成任务累计积分）。Eden（@Web3Eden01）11:57 再次转推了同一条 Barn Sale 公告，Mulight 沐光（@Mulight）12:28 又转推了同一条公告。Mojito 13:29 又发了 Mountain 机制拆解：Mountain 同时是 $CSM 的 TGE 发行载体，持有 Barn 参与 $CSM 挖矿，每个 Barn 最多 10 个 Stalls（隔间，初始只开放 1 个，后续消耗 $CSM 解锁），绑定 Goat Street 山羊 NFT 可获 3 倍挖矿权重加成；每日基础排放约 466,200 $CSM，提现手续费 2%–60%（其中 50% 重新分配给参与者），官方文档 docs.cashmere.exchange/mountain/overview。Kithe 14:07 也来申请这批 Mountain 创始 Barn：只有 1,000 个资格，持有 Barn 搭配 Goat 积累 Forage，后续按规则参与 $CSM 代币分配，不是单纯买个图片；并提到 Cashmere 之前做跨链、入选过 BNB Chain MVB 第六季，入口 mountain.cashmere.exchange/#application。zhiluo（@zhiluo12138）17:16 又转推了同一条 Barn Sale 公告，成为第 12 位提及者。0xCarl_（@0xCarl_）17:44 与 Louis.Fok（@FokLouis144）17:45 先后转推同一条 Barn Sale 公告；二姐（@erjie22）18:02 用自己的链接申请了 Barn；YeFan 叶凡（@yaoyaogm）18:43 发了 NFT 白名单/mint 的分档价格（GTD 0.125 ETH、WL FCFS 0.25 ETH、公开荷兰拍 1.5 ETH 降至 0.25 ETH），18:44 又转推了官方 Barn Sale 公告；每日空投（@yujuhao）18:52 在白名单汇总帖里带上了 Cashmere 的申请链接。sanyi.eth 11/8 15:41 又转推了同一条 Barn Sale 公告（第 22 次提及）。币天天（@xiaofeilong99）11/9 08:43 在 Alpha 日报里第 23 次提及：Founding Barn 申请，Mountain 已有 1 万+ 申请；筛选信号包括 Goat Street NFT、Robinhood Chain 持仓约 0.125 ETH、日常内容和真实生态活跃；先去补齐 Mountain 任务卡，入口 mountain.cashmere.exchange；申请不等于必得，TGE 时间不是官宣。vivimoneya（@vivimoneya）11/9 19:00 转推同一条 Barn Sale 公告（第 24 次提及）；19:42 又发加密日记教程：一步步申请 Cashmere Mountain 早期白名单／候补名单——打开入口 mountain.cashmere.exchange/r/WJ527J、关联钱包并绑定 X 和 Discord、发帖 @CashmereLabs 攒白名单（第 25 次提及）。XXLB（@xxlb_）11/10 22:09 在「11.10 土狗节目单」第 26 次提及：11/20 22:00 截止申请，11/26 22:00 铸造，Robinhood 链挖 CSM 的 NFT，最多 1,000 个；申请免费；保证档 0.125 ETH，白单 0.25 ETH，公开荷兰拍从 1.5 降到 0.25 ETH；大陆、香港、新加坡不能参加，买了不退，初期不能转。0xBclub（@0xBclub）11/11 00:26 又转推了同一条 Barn Sale 公告（第 27 次提及）：Barn Sale 申请已开放，1,000 个 Founding Barns，入口 mountain.cashmere.exchange，与 11 月 20 日 22:00 申请截止、11 月 26 日 22:00 铸造是同一件事。BMWmeta（@Eth_qing）11/11 10:26 转推 Barn Sale GTD/WL 抽奖（第 28 次提及）：抽 2 个 GTD + 6 个 WL，参与方式为关注 + 点赞 + 评论，24 小时内结束；Barn Sale 共 1,000 个 Founding Barns，GTD 0.125 ETH、WL 0.25 ETH、公开荷兰拍 1.5 ETH 降至 0.25 ETH，申请 2026-11-20 22:00 截止。RK_Rocky（@RK_Bitcoin）11/13 15:33 转推 Barn Sale 申请开放公告（第 29 次提及）：1,000 个 Founding Barns，入口 mountain.cashmere.exchange，申请 2026-11-20 22:00 截止、铸造 11-26 22:00。RK_Rocky 11/13 15:41 完整介绍机制（第 30 次提及）：稳定币跨链基础设施，Cashmere Bridge 已支持多链、累计处理量超 20 亿美元，$CSM 通过 Mountain 机制发行，买 Barn 或绑定 Goat NFT 可持续挖矿；Binance Labs 孵化、获 Circle 资助。RK_Rocky 11/13 15:44 已申请 Cashmere Mountain Barn Raising 的 Barn（第 31 次提及）：@cashmerelabs 会审核每份申请并挑选名单。每日空投（@yujuhao）11/13 17:15 第 32 次提及：详细介绍 CashmereLabs 稳定币自主货币基础设施，用 Circle CCTP 原生 burn-and-mint 实现零滑点跨多链转移（EVM + Solana、Sui、Aptos 等），核心产品 Cashmere Bridge 已上线，正在做自主收益代理、隐私转移、法币出入金；Binance Labs 孵化、Circle 资助；白单申请入口 mountain.cashmere.exchange。每日空投 11/13 17:16 转推 Barn Sale 申请开放公告（第 33 次提及）：限量 1,000 个 Founding Barns，申请入口 mountain.cashmere.exchange。二姐（@erjie22）11/26 07:41 第 34 次提及：白单查询已开放——GTD、WL、FCFS 分 3 批、每批间隔 48 小时释放，共 1,000 人、2 万多人申请，GTD 需付费，入口 mountain.cashmere.exchange/#checker。Kong 第 35 次提及：曝 Barn Sale 铸造就在今晚（11-26）22:00，白名单价 GTD 0.125 ETH / FCFS 0.25 ETH。zhiluo（@zhiluo12138）11/30 00:14 第 36 次提及：Founding Barn Sale 第一波分配已上线，checker 为 mountain.cashmere.exchange/#checker，GTD 与 WL FCFS 名单分 3 批开放、每批间隔 48 小时。zhiluo 11/30 00:15 第 37 次提及：Mountain Barn Checker 已上线，可到 mountain.cashmere.exchange/checker 查钱包并完成任务。每日空投（@yujuhao）11/30 18:47 转推第 38 次提及：创始人谷仓促销第三批分配现已开放查询，GTD/WL 白名单分配结果已最终确定，铸造 12 月 4 日 10:00 UTC（北京时间 18:00），查询入口 mountain.cashmere.exchange/#checker。每日空投（@yujuhao）12/04 18:18 第 39 次提及：Mountain Barn Sale GTD 已开打，总量 1000、目前已打 180 多个，GTD 价格 0.125 ETH、WL-FCFS 价格 0.25 ETH，入口 mountain.cashmere.exchange/#sale。Kithe（@kuk47377341）12/04 19:29 第 40 次提及：提醒 Cashmere 有白的记得参与，自己 FCFS 就不参与了，入口 mountain.cashmere.exchange/#sale。累计 40 次提及、22 人提及。",
+   "last_seen_iso": "2026-12-15T12:15:01+08:00",
+   "summary": "Cashmere Labs 是 Binance Labs（现 YZi Labs）孵化的稳定币跨链基础设施项目，获 2026 年 Circle Grant，主做稳定币跨链桥，本周刚上线 Bridge V2；Mountain 是它在 Robinhood Chain 上的 NFT 发行平台，Barn 是灵魂绑定 NFT，持有 Barn 与绑定的 Goat Street NFT 可通过持续发行赚 $CSM。$CSM 总量上限 6.66 亿，65% 经 Barns 发行，目前尚未上线（市面已有假币流传，只认官方渠道公布的地址）。Barn Sale 共 1,000 个 Founding Barns，付费参与：GTD 0.125 ETH、白名单先到先得 0.25 ETH、公售荷兰拍 1.5 ETH 降至 0.25 ETH；申请步骤为连接钱包、连接 X、加入 DC、完成任务，入口 mountain.cashmere.exchange。BMWmeta 整理的白单申请全流程：绑定钱包（优先活跃地址，持有 Goat Street NFT 可加权）→ 提交申请（选适合自己的申请类型）→ 完成社交任务（绑定 Twitter 与 Discord）→ 创作者通道（发布原创推文并提交）→ 查看状态（可继续完成任务累计积分）。Eden（@Web3Eden01）11:57 再次转推了同一条 Barn Sale 公告，Mulight 沐光（@Mulight）12:28 又转推了同一条公告。Mojito 13:29 又发了 Mountain 机制拆解：Mountain 同时是 $CSM 的 TGE 发行载体，持有 Barn 参与 $CSM 挖矿，每个 Barn 最多 10 个 Stalls（隔间，初始只开放 1 个，后续消耗 $CSM 解锁），绑定 Goat Street 山羊 NFT 可获 3 倍挖矿权重加成；每日基础排放约 466,200 $CSM，提现手续费 2%–60%（其中 50% 重新分配给参与者），官方文档 docs.cashmere.exchange/mountain/overview。Kithe 14:07 也来申请这批 Mountain 创始 Barn：只有 1,000 个资格，持有 Barn 搭配 Goat 积累 Forage，后续按规则参与 $CSM 代币分配，不是单纯买个图片；并提到 Cashmere 之前做跨链、入选过 BNB Chain MVB 第六季，入口 mountain.cashmere.exchange/#application。zhiluo（@zhiluo12138）17:16 又转推了同一条 Barn Sale 公告，成为第 12 位提及者。0xCarl_（@0xCarl_）17:44 与 Louis.Fok（@FokLouis144）17:45 先后转推同一条 Barn Sale 公告；二姐（@erjie22）18:02 用自己的链接申请了 Barn；YeFan 叶凡（@yaoyaogm）18:43 发了 NFT 白名单/mint 的分档价格（GTD 0.125 ETH、WL FCFS 0.25 ETH、公开荷兰拍 1.5 ETH 降至 0.25 ETH），18:44 又转推了官方 Barn Sale 公告；每日空投（@yujuhao）18:52 在白名单汇总帖里带上了 Cashmere 的申请链接。sanyi.eth 11/8 15:41 又转推了同一条 Barn Sale 公告（第 22 次提及）。币天天（@xiaofeilong99）11/9 08:43 在 Alpha 日报里第 23 次提及：Founding Barn 申请，Mountain 已有 1 万+ 申请；筛选信号包括 Goat Street NFT、Robinhood Chain 持仓约 0.125 ETH、日常内容和真实生态活跃；先去补齐 Mountain 任务卡，入口 mountain.cashmere.exchange；申请不等于必得，TGE 时间不是官宣。vivimoneya（@vivimoneya）11/9 19:00 转推同一条 Barn Sale 公告（第 24 次提及）；19:42 又发加密日记教程：一步步申请 Cashmere Mountain 早期白名单／候补名单——打开入口 mountain.cashmere.exchange/r/WJ527J、关联钱包并绑定 X 和 Discord、发帖 @CashmereLabs 攒白名单（第 25 次提及）。XXLB（@xxlb_）11/10 22:09 在「11.10 土狗节目单」第 26 次提及：11/20 22:00 截止申请，11/26 22:00 铸造，Robinhood 链挖 CSM 的 NFT，最多 1,000 个；申请免费；保证档 0.125 ETH，白单 0.25 ETH，公开荷兰拍从 1.5 降到 0.25 ETH；大陆、香港、新加坡不能参加，买了不退，初期不能转。0xBclub（@0xBclub）11/11 00:26 又转推了同一条 Barn Sale 公告（第 27 次提及）：Barn Sale 申请已开放，1,000 个 Founding Barns，入口 mountain.cashmere.exchange，与 11 月 20 日 22:00 申请截止、11 月 26 日 22:00 铸造是同一件事。BMWmeta（@Eth_qing）11/11 10:26 转推 Barn Sale GTD/WL 抽奖（第 28 次提及）：抽 2 个 GTD + 6 个 WL，参与方式为关注 + 点赞 + 评论，24 小时内结束；Barn Sale 共 1,000 个 Founding Barns，GTD 0.125 ETH、WL 0.25 ETH、公开荷兰拍 1.5 ETH 降至 0.25 ETH，申请 2026-11-20 22:00 截止。RK_Rocky（@RK_Bitcoin）11/13 15:33 转推 Barn Sale 申请开放公告（第 29 次提及）：1,000 个 Founding Barns，入口 mountain.cashmere.exchange，申请 2026-11-20 22:00 截止、铸造 11-26 22:00。RK_Rocky 11/13 15:41 完整介绍机制（第 30 次提及）：稳定币跨链基础设施，Cashmere Bridge 已支持多链、累计处理量超 20 亿美元，$CSM 通过 Mountain 机制发行，买 Barn 或绑定 Goat NFT 可持续挖矿；Binance Labs 孵化、获 Circle 资助。RK_Rocky 11/13 15:44 已申请 Cashmere Mountain Barn Raising 的 Barn（第 31 次提及）：@cashmerelabs 会审核每份申请并挑选名单。每日空投（@yujuhao）11/13 17:15 第 32 次提及：详细介绍 CashmereLabs 稳定币自主货币基础设施，用 Circle CCTP 原生 burn-and-mint 实现零滑点跨多链转移（EVM + Solana、Sui、Aptos 等），核心产品 Cashmere Bridge 已上线，正在做自主收益代理、隐私转移、法币出入金；Binance Labs 孵化、Circle 资助；白单申请入口 mountain.cashmere.exchange。每日空投 11/13 17:16 转推 Barn Sale 申请开放公告（第 33 次提及）：限量 1,000 个 Founding Barns，申请入口 mountain.cashmere.exchange。二姐（@erjie22）11/26 07:41 第 34 次提及：白单查询已开放——GTD、WL、FCFS 分 3 批、每批间隔 48 小时释放，共 1,000 人、2 万多人申请，GTD 需付费，入口 mountain.cashmere.exchange/#checker。Kong 第 35 次提及：曝 Barn Sale 铸造就在今晚（11-26）22:00，白名单价 GTD 0.125 ETH / FCFS 0.25 ETH。zhiluo（@zhiluo12138）11/30 00:14 第 36 次提及：Founding Barn Sale 第一波分配已上线，checker 为 mountain.cashmere.exchange/#checker，GTD 与 WL FCFS 名单分 3 批开放、每批间隔 48 小时。zhiluo 11/30 00:15 第 37 次提及：Mountain Barn Checker 已上线，可到 mountain.cashmere.exchange/checker 查钱包并完成任务。每日空投（@yujuhao）11/30 18:47 转推第 38 次提及：创始人谷仓促销第三批分配现已开放查询，GTD/WL 白名单分配结果已最终确定，铸造 12 月 4 日 10:00 UTC（北京时间 18:00），查询入口 mountain.cashmere.exchange/#checker。每日空投（@yujuhao）12/04 18:18 第 39 次提及：Mountain Barn Sale GTD 已开打，总量 1000、目前已打 180 多个，GTD 价格 0.125 ETH、WL-FCFS 价格 0.25 ETH，入口 mountain.cashmere.exchange/#sale。Kithe（@kuk47377341）12/04 19:29 第 40 次提及：提醒 Cashmere 有白的记得参与，自己 FCFS 就不参与了，入口 mountain.cashmere.exchange/#sale。累计 40 次提及、22 人提及。Cashmere Labs 空投本周开放查询，供应量 5% 预留给空投；博主此前未铸造其 NFT。",
    "handles": [
     {
      "name": "hai39474390",
@@ -38705,6 +38705,15 @@
      "text_zh": "cashmere有白的记得参与\n\n我FCFS就不接盘了 哦不对说错了 就不参与了😜\n\nhttps://mountain.cashmere.exchange/#sale",
      "text_en": "cashmere有白的记得参与\n\n我FCFS就不接盘了 哦不对说错了 就不参与了😜\n\nhttps://mountain.cashmere.exchange/#sale",
      "url": "https://x.com/kuk47377341/status/2128814029431062682"
+    },
+    {
+     "id": "tg-978002668",
+     "who_name": "yujuhao",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T12:15:01+08:00",
+     "text_zh": "Cashmere Labs 空投本周开放查询\n\n之前 NFT 感觉太贵，我就没打\n\n5% 的供应量预留给空投\n\n不知道，会不会大腿拍肿啊",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2132690864409591811"
     }
    ]
   },
@@ -40106,7 +40115,7 @@
    "official_handle": "@XLayerOfficial",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-12T12:15:29+08:00",
@@ -42527,7 +42536,7 @@
   {
    "slug": "kin-identity",
    "name": "Kin Identity",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Kin%20Identity",
    "official_handle": "",
@@ -42561,6 +42570,43 @@
      "url": "https://x.com/kuk47377341/status/2132680546694173082"
     }
    ]
+  },
+  {
+   "slug": "mee",
+   "name": "MEE",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/MeeCoin_io",
+   "official_handle": "@MeeCoin_io",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T12:22:05+08:00",
+   "last_seen_iso": "2026-12-15T12:22:05+08:00",
+   "summary": "MEE（官方号 @MeeCoin_io）首波空投开放注册，仅 24 小时：关注官方号、点赞引用评论原帖，并在表单填写 BSC 钱包地址；原帖未给 ticker、CA 或空投数量，填写前经官方号核对表单链接。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "frank",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002670",
+     "who_name": "frank",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T12:22:05+08:00",
+     "text_zh": "MEE（官方号 @MeeCoin_io）首波空投开放注册，仅 24 小时：关注官方号、点赞引用评论原帖，并在表单填写 BSC 钱包地址；原帖未给 ticker、CA 或空投数量，填写前经官方号核对表单链接。",
+     "text_en": "IT'S OPEN! \nMEE's first airdrop wave is LIVE. \nRegistration is open for 24 hours only. To join:\n\n1、Follow @MeeCoin_io \n2、Like, quote and comment on this post\n3、Drop your BSC wallet address in the form: \n https://docs.google.com/forms/d/e/1FAIpQLSdQQCmTsjQVMEayEuyfEIWWcMgPwK000mNhvfrbsFfop0O00A/viewform\n\nMake sure your info is real and accurate. We…",
+     "url": "https://x.com/Gunzvzz/status/2132692632518476247"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -42586,9 +42632,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity",
+   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 680 个项目、2304 次有效提及（快照 2026-12-15 11:36）"
+   "雷达累计追踪 681 个项目、2306 次有效提及（快照 2026-12-15 12:24）"
   ]
  }
 }
