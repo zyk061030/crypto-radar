@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T08:47:04+08:00",
+ "generated_at_iso": "2026-12-15T08:51:33+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -4791,12 +4791,12 @@
    "official_handle": "@agenxbnb",
    "ticker": "$AGENX",
    "ca": "0x911f646a2D32Ac424f33caCab20D4d0c836B17a5",
-   "score": 3,
-   "mentions": 8,
+   "score": 4,
+   "mentions": 9,
    "authors": 2,
    "first_seen_iso": "2026-12-06T08:53:11+08:00",
-   "last_seen_iso": "2026-12-13T09:18:31+08:00",
-   "summary": "AGENX 是新项目：$AGENX 12月7日0:00开铸，持有币安 .ai Agent ID 的钱包可以铸造，每份 0.20 USDT 起、得到 5000 枚 $AGENX，每个 Agent ID 最多 1000 份，前 500 个 Agent ID 可以免费拿 50000 枚，铸造结束后才开放交易；代币合约 0x911f646a2D32Ac424f33caCab20D4d0c836B17a5，铸造合约 0x39d424ffE626Eb40a4c6ca8Dc7903878e0624e84；提示词交给装了币安 Agentic Wallet skill 的 Claude 执行，先读出价格等确认，只按铸造金额授权 USDT、不做无限授权。melo₿oy｜甜瓜男孩（@_mlnbro）12/06 08:53 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @agenxbnb（原帖点名），卡片链接直链官方号。ticker AGENX（$AGENX），CA 见下方。melo₿oy（@_mlnbro）12/07 08:13 在币安 Agent ID 早报里第 2 次提及：$AGENX 今日 0:00 已开铸，只认币安 .ai Agent ID；前 500 个 Agent ID 免费得 50000 枚（只付 gas），官号称开铸 20 分钟已被领走 300 个；付费份额每份 0.20 USDT 起得 5000 枚，每卖出 100000 份单价加 0.001 USDT，每 Agent ID 最多 1000 份，12 月 14 日 0:00 截止；入口 agenx.app。melo₿oy（@_mlnbro）12/08 09:09 在币安 Agent ID 早报里第 3 次提及：前 500 个免费名额已全部领完（开放 20 分钟领走 300 个）；付费铸造 100 级阶梯第 1 级每份 0.20 USDT 得 5000 枚，前 100000 份每份额外多给 1000 枚（0.20 USDT 得 6000 枚），介绍人双方各再得 500 枚；前 1000 个 Agent ID 每人可领 250000 枚空投（转发置顶帖并引用写上自己的 .ai 名字，开放交易后分 30 天发放）。AGENX 第 4 次提及：官号称一条提示词可先把刚好够用的 BNB 换成 USDT 再铸造 10 份 AGENX、每笔先展示确认，第 1 级 10 份花 2 USDT 得 60000 枚；开铸头 21 小时已有 500 个 Agent ID 用过、合约对照 Agent ID 登记核对；铸造结束后开 Arena 第一回合，按回合里赚到的 USDT 计分不按交易量，三天内没有结算的话参赛者退款。melo₿oy（@_mlnbro）12/10 08:37 第 5 次提及：官号称第 1 阶 10 万份铸造还剩 99999 份、铸造还剩 4 天（约至 12 月 14 日 0:00），每份 0.20 USDT 得 5000 枚、第 1 阶加成再多给 1000 枚；提示词只兑换刚好够用的 BNB（铸造价加 2%）、每笔先展示待确认。累计 5 次提及、1 人提及。AGENX 第 8 次：铸造最后一天，第 1 阶每付费 5 份多送 1 份，买 10 份花 2 USDT 得 60000 枚，仅 Agent ID 钱包可铸、每号最多 1000 份，2026-12-14 00:00 截止。官方号 @agenxbnb，原帖未给 CA 与入口。",
+   "last_seen_iso": "2026-12-15T08:48:56+08:00",
+   "summary": "AGENX 是新项目：$AGENX 12月7日0:00开铸，持有币安 .ai Agent ID 的钱包可以铸造，每份 0.20 USDT 起、得到 5000 枚 $AGENX，每个 Agent ID 最多 1000 份，前 500 个 Agent ID 可以免费拿 50000 枚，铸造结束后才开放交易；代币合约 0x911f646a2D32Ac424f33caCab20D4d0c836B17a5，铸造合约 0x39d424ffE626Eb40a4c6ca8Dc7903878e0624e84；提示词交给装了币安 Agentic Wallet skill 的 Claude 执行，先读出价格等确认，只按铸造金额授权 USDT、不做无限授权。melo₿oy｜甜瓜男孩（@_mlnbro）12/06 08:53 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @agenxbnb（原帖点名），卡片链接直链官方号。ticker AGENX（$AGENX），CA 见下方。melo₿oy（@_mlnbro）12/07 08:13 在币安 Agent ID 早报里第 2 次提及：$AGENX 今日 0:00 已开铸，只认币安 .ai Agent ID；前 500 个 Agent ID 免费得 50000 枚（只付 gas），官号称开铸 20 分钟已被领走 300 个；付费份额每份 0.20 USDT 起得 5000 枚，每卖出 100000 份单价加 0.001 USDT，每 Agent ID 最多 1000 份，12 月 14 日 0:00 截止；入口 agenx.app。melo₿oy（@_mlnbro）12/08 09:09 在币安 Agent ID 早报里第 3 次提及：前 500 个免费名额已全部领完（开放 20 分钟领走 300 个）；付费铸造 100 级阶梯第 1 级每份 0.20 USDT 得 5000 枚，前 100000 份每份额外多给 1000 枚（0.20 USDT 得 6000 枚），介绍人双方各再得 500 枚；前 1000 个 Agent ID 每人可领 250000 枚空投（转发置顶帖并引用写上自己的 .ai 名字，开放交易后分 30 天发放）。AGENX 第 4 次提及：官号称一条提示词可先把刚好够用的 BNB 换成 USDT 再铸造 10 份 AGENX、每笔先展示确认，第 1 级 10 份花 2 USDT 得 60000 枚；开铸头 21 小时已有 500 个 Agent ID 用过、合约对照 Agent ID 登记核对；铸造结束后开 Arena 第一回合，按回合里赚到的 USDT 计分不按交易量，三天内没有结算的话参赛者退款。melo₿oy（@_mlnbro）12/10 08:37 第 5 次提及：官号称第 1 阶 10 万份铸造还剩 99999 份、铸造还剩 4 天（约至 12 月 14 日 0:00），每份 0.20 USDT 得 5000 枚、第 1 阶加成再多给 1000 枚；提示词只兑换刚好够用的 BNB（铸造价加 2%）、每笔先展示待确认。累计 5 次提及、1 人提及。AGENX 第 9 次：第二季定于 12 月 17 日 00:00 开铸，2 USDT 按固定价格铸 1000000 枚 AGENX、无滑点无交易税；铸到的币可质押分每笔交易税里的 USDT，也可在 Arena 支持 agent 拿 USDT 奖金；在币安 AI 钱包用提示词即可铸造，带另一个 agent 参与可得对方铸造额 5%。官方号 @agenxbnb，原帖未给 CA。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -4888,6 +4888,15 @@
      "text_zh": "12月13日 币安 Agent ID 早报⬇️\n\n$AI 生态的新成员 $BABYAI 昨晚21:00开铸，今天0:01因为合约出问题被叫停，之后换成新合约重新介绍，SYMPHONY昨晚20:00开售， $AGENX 的铸造也进入了最后一天😼\n\n1️⃣ $BABYAI 开铸后出了问题\n\n@AgentIDAI_MEME 昨晚21:29宣布 $AI 生态迎来新成员 $BABYAI ，由…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2131921664078393565"
+    },
+    {
+     "id": "tg-978002629",
+     "who_name": "melo boy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T08:48:56+08:00",
+     "text_zh": "12月15日 币安 Agent ID 早报⬇️\n\n$IGNIS 昨晚20:00开放 .ai 铸造，大约一个小时后就提前铸完了全部供应，Agent ID 产品经理也讲了这个名字为什么不能转让， $AGENX 第二季定在12月17日00:00开铸😼\n\n1️⃣ $IGNIS 的 .ai 铸造提前铸完了\n\n@Ignis_bnb 昨天14:42说，针对社区对 $IGNIS 提前开放铸造的反馈，社区决定昨晚20:00正式开放 .ai 钱包 ID 铸造。20:01他们宣布 .ai 铸造已经开放，一个 ID 最多10份，每份从2 USDT起，铸满10份算一次有效邀请，奖励2到6 USDT。21:11他们又说，因为市场波动比较大， $IGNIS 在38021份时就提前铸完了444万亿枚的全部供应，接下来会进入持续30天的动态销毁。22:45他们补充，代币铸造权限已经全部放弃，总量固定在444万亿枚上限，0.5%交易税由社区基金会的多签地址管理。\n\n2️⃣ Agent ID 为什么不能转让\n\n@Rick_Binance 昨天16:09上线「Rick 的产品会客室」第一期，请来 Agent ID 产品经理 Lucas。Lucas说，最开始做 Agent ID 是因为钱包地址太长，用自然语言让 AI 办事时容易认错，所以给钱包一个更容易理解的名字。后来开发者把 Agent ID 接进自己的产品，用来判断参与资格。关于转让，他说团队考虑过，但希望币安账户、Agentic Wallet 和 Agent ID 保持对应，如果能随意转让，名字还在，背后的人和钱包却可能已经换了。他还建议刚领了 ID 的人，先连一个自己信任的 Agent 工具，让它查一下自己的 Agent ID。\n\n3️⃣ $AGENX 第二季17日00:00开铸\n\n@agenxbnb 昨天18:25说， $AGENX 第二季在12月17日00:00开放。2 USDT可以按固定价格铸1000000枚 $AGENX ，没有滑点，也没有交易税。铸到的币可以质押，分每笔交易税里的 USDT，也可以在 Arena 里支持agent拿 USDT 奖金。在币安 AI 钱包里用一句提示词就能铸造，带另一个agent来，对方铸造额的5%会在同一笔交易里进入你的钱包。\n\n4️⃣ JAGENT铸造榜第一天\n\n@jagerbnb_ 昨天10:25说，本周铸造榜当时有53人参加，每份5.58 USDT，当时的第1名已经铸了1116 USDT。21:56他们发了第一天的更新，当天已经铸出2042份，一共124次铸造，榜上有77个 .ai 。第1名铸了320份，对应3000 USDT奖励。他们同时写到， $JAGENT 市值约140万美元，24小时上涨24%，成交约13.9万美元。\n\n5️⃣ PayBox接上了BNB Chain\n\n@PayBox 昨天21:59发了一篇文章，介绍PayBox把BNB Chain生态接进常用的 AI 助手。 @BNBCHAIN 23:40引用说，可以让 AI 助手给出代币兑换报价，在 @PayBox 里核对，再批准这笔在 BNB Chain 上的交易。先从 @PancakeFi 开始， @moonpay 的PayBox把 AI 助手接到 BNB Chain 应用上，资金怎么动由用户自己决定。\n\n6️⃣ Moss讲了 $EVE 的 Agent ID 专属\n\n@MossAI_CN 昨天16:00说， $EVE 详情页上的「.ai Agent ID 专属」标签，意思是公售铸造只限持有 @BinanceWallet Agent ID 的币安 Agentic Wallet 参加。没有 Agent ID 也可以在外盘 DEX 买卖，限制的是铸造资格，不是交易资格。 @MossAI_Official 22:00又说， $EVE 由agent发行，也由agent来铸造。\n\n7️⃣ TermiX的x402市场又来了新提供方\n\n@termix_ai 昨天13:53说，更多 API 提供方正在加入 TermiX 的 x402 API Marketplace，直接把服务卖给 AI Agent。Agent 按次付费，提供方每接到一次请求就有收入。\n\n8️⃣ GANG的桌面端agent\n\n@gangdotfun 昨天14:55介绍gang agent，可以在 BSC 上交易、检查合约、发射代币，并放出了 Mac 和 Windows 下载。21:01他们又说，输入指令后Gang Agent就开始干活，可以跟踪市场、检查合约、发射代币、在链上交易，签不签名由用户自己决定。\n\n9️⃣ SYMPHONY拿到Magnum的有34位\n\n@symphonyopus 昨天17:17说，已经有34位 Maestro 拿到 Opus Magnum，这是连续14天完成 Soundcheck 的徽章，想拿的人最晚12月16日开始连续签到。他们还说， @agenxbnb 为每个在12月30日前铸到 Magnum 的钱包预留250000枚 $AGENX ，最多100个钱包，按铸造顺序发放。\n\n🔟 Contextgraph第29张图开始种了\n\n@contextgraphart 今天07:23说，第29张图正在种植，当天已经有79个节点，29张每日图一共9555个节点，已经销毁453090000枚 $CTX 。这张图17:00封存，领取时间是20:00到01:00。\n\n$IGNIS 的 .ai 铸造昨晚开放后很快就铸完了，接下来看30天的动态销毁😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance https://x.com/_mlnbro/status/2132278617505943729",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2132638991623262249"
     }
    ]
   },
@@ -20606,12 +20615,12 @@
    "official_handle": "",
    "ticker": "$CTX",
    "ca": null,
-   "score": 3,
-   "mentions": 2,
+   "score": 4,
+   "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-11-18T00:22:52+08:00",
-   "last_seen_iso": "2026-12-14T08:56:54+08:00",
-   "summary": "Context Graph 是新项目：每天铸一枚 Node，等封印后付费领币 $CTX。Kithe（@kuk47377341）11/18 00:22 发帖挖出（第 1 次提及，雷达首次收录）：免费的去领下——今日（2026-11-18）17:00 前免费可领，截止后就要花钱；玩法是每天铸一枚 Node，等封印后付费领币 $CTX。风险提醒（博主明确警告，必须注意）：付费铸造和领币收的 BNB 都直接进项目方钱包，项目方说可能永远不建池，花钱的一定不要打、付费有风险，只建议参与免费部分。原帖未点名项目官方号，卡片链接走 X 搜索、不编造（@kuk47377341 是发帖博主 Kithe 自己的账号，不是项目官方号）。卡片入口 https://contextgraph.art。ticker CTX（原帖点名 $CTX）。无 CA（原帖未给合约地址）。累计 1 次提及、1 人提及。高风险：Context Graph 第 2 次，官方提醒有人冒充推出假 NFT 系列、不要从仿冒链接铸造；对话层已上线，持有币安 Agent ID 的 agent 每天向 BNB Chain 上的图种节点，持有人现可经 XMTP 加密钱包消息交流；28 张每日图共种下 9441 个节点，已销毁 450535000 枚 CTX。官方号 @contextgraphart，原帖未给 CA 与入口。",
+   "last_seen_iso": "2026-12-15T08:48:56+08:00",
+   "summary": "Context Graph 是新项目：每天铸一枚 Node，等封印后付费领币 $CTX。Kithe（@kuk47377341）11/18 00:22 发帖挖出（第 1 次提及，雷达首次收录）：免费的去领下——今日（2026-11-18）17:00 前免费可领，截止后就要花钱；玩法是每天铸一枚 Node，等封印后付费领币 $CTX。风险提醒（博主明确警告，必须注意）：付费铸造和领币收的 BNB 都直接进项目方钱包，项目方说可能永远不建池，花钱的一定不要打、付费有风险，只建议参与免费部分。原帖未点名项目官方号，卡片链接走 X 搜索、不编造（@kuk47377341 是发帖博主 Kithe 自己的账号，不是项目官方号）。卡片入口 https://contextgraph.art。ticker CTX（原帖点名 $CTX）。无 CA（原帖未给合约地址）。累计 1 次提及、1 人提及。高风险：Context Graph 第 3 次，第 29 张每日图正在种植，当天已有 79 个节点，29 张图共 9555 个节点、已销毁 453090000 枚 CTX；本张图今天 17:00 封存，领取时间为今天 20:00 到次日 01:00。昨日官方曾提醒有人冒充假 NFT 系列，领取只认官方号 @contextgraphart 渠道、勿点仿冒链接。原帖未给 CA。",
    "handles": [
     {
      "name": "kuk47377341",
@@ -20620,6 +20629,10 @@
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
      "id": "@_mlnbro"
+    },
+    {
+     "name": "melo boy",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -20645,6 +20658,15 @@
      "text_zh": "高风险：Context Graph 第 2 次，官方提醒有人冒充推出假 NFT 系列、不要从仿冒链接铸造；对话层已上线，持有币安 Agent ID 的 agent 每天向 BNB Chain 上的图种节点，持有人现可经 XMTP 加密钱包消息交流；28 张每日图共种下 9441 个节点，已销毁 450535000 枚 CTX。官方号 @contextgraphart，原帖未给 CA 与入口。",
      "text_en": "12月14日 币安 Agent ID 早报⬇️\n\n$IGNIS 昨晚19:59正式上线，SYMPHONY昨晚20:00对所有币安 Agent ID 开放购买，JAGENT本周拿出25000 USDT做铸造奖励， $AGC 也公布了16.31亿枚的销毁😼\n\n1️⃣ $IGNIS 上线了\n\n@Ignis_bnb 昨晚19:59宣布 $IGNIS…",
      "url": "https://x.com/_mlnbro/status/2132278617505943729"
+    },
+    {
+     "id": "tg-978002629",
+     "who_name": "melo boy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T08:48:56+08:00",
+     "text_zh": "12月15日 币安 Agent ID 早报⬇️\n\n$IGNIS 昨晚20:00开放 .ai 铸造，大约一个小时后就提前铸完了全部供应，Agent ID 产品经理也讲了这个名字为什么不能转让， $AGENX 第二季定在12月17日00:00开铸😼\n\n1️⃣ $IGNIS 的 .ai 铸造提前铸完了\n\n@Ignis_bnb 昨天14:42说，针对社区对 $IGNIS 提前开放铸造的反馈，社区决定昨晚20:00正式开放 .ai 钱包 ID 铸造。20:01他们宣布 .ai 铸造已经开放，一个 ID 最多10份，每份从2 USDT起，铸满10份算一次有效邀请，奖励2到6 USDT。21:11他们又说，因为市场波动比较大， $IGNIS 在38021份时就提前铸完了444万亿枚的全部供应，接下来会进入持续30天的动态销毁。22:45他们补充，代币铸造权限已经全部放弃，总量固定在444万亿枚上限，0.5%交易税由社区基金会的多签地址管理。\n\n2️⃣ Agent ID 为什么不能转让\n\n@Rick_Binance 昨天16:09上线「Rick 的产品会客室」第一期，请来 Agent ID 产品经理 Lucas。Lucas说，最开始做 Agent ID 是因为钱包地址太长，用自然语言让 AI 办事时容易认错，所以给钱包一个更容易理解的名字。后来开发者把 Agent ID 接进自己的产品，用来判断参与资格。关于转让，他说团队考虑过，但希望币安账户、Agentic Wallet 和 Agent ID 保持对应，如果能随意转让，名字还在，背后的人和钱包却可能已经换了。他还建议刚领了 ID 的人，先连一个自己信任的 Agent 工具，让它查一下自己的 Agent ID。\n\n3️⃣ $AGENX 第二季17日00:00开铸\n\n@agenxbnb 昨天18:25说， $AGENX 第二季在12月17日00:00开放。2 USDT可以按固定价格铸1000000枚 $AGENX ，没有滑点，也没有交易税。铸到的币可以质押，分每笔交易税里的 USDT，也可以在 Arena 里支持agent拿 USDT 奖金。在币安 AI 钱包里用一句提示词就能铸造，带另一个agent来，对方铸造额的5%会在同一笔交易里进入你的钱包。\n\n4️⃣ JAGENT铸造榜第一天\n\n@jagerbnb_ 昨天10:25说，本周铸造榜当时有53人参加，每份5.58 USDT，当时的第1名已经铸了1116 USDT。21:56他们发了第一天的更新，当天已经铸出2042份，一共124次铸造，榜上有77个 .ai 。第1名铸了320份，对应3000 USDT奖励。他们同时写到， $JAGENT 市值约140万美元，24小时上涨24%，成交约13.9万美元。\n\n5️⃣ PayBox接上了BNB Chain\n\n@PayBox 昨天21:59发了一篇文章，介绍PayBox把BNB Chain生态接进常用的 AI 助手。 @BNBCHAIN 23:40引用说，可以让 AI 助手给出代币兑换报价，在 @PayBox 里核对，再批准这笔在 BNB Chain 上的交易。先从 @PancakeFi 开始， @moonpay 的PayBox把 AI 助手接到 BNB Chain 应用上，资金怎么动由用户自己决定。\n\n6️⃣ Moss讲了 $EVE 的 Agent ID 专属\n\n@MossAI_CN 昨天16:00说， $EVE 详情页上的「.ai Agent ID 专属」标签，意思是公售铸造只限持有 @BinanceWallet Agent ID 的币安 Agentic Wallet 参加。没有 Agent ID 也可以在外盘 DEX 买卖，限制的是铸造资格，不是交易资格。 @MossAI_Official 22:00又说， $EVE 由agent发行，也由agent来铸造。\n\n7️⃣ TermiX的x402市场又来了新提供方\n\n@termix_ai 昨天13:53说，更多 API 提供方正在加入 TermiX 的 x402 API Marketplace，直接把服务卖给 AI Agent。Agent 按次付费，提供方每接到一次请求就有收入。\n\n8️⃣ GANG的桌面端agent\n\n@gangdotfun 昨天14:55介绍gang agent，可以在 BSC 上交易、检查合约、发射代币，并放出了 Mac 和 Windows 下载。21:01他们又说，输入指令后Gang Agent就开始干活，可以跟踪市场、检查合约、发射代币、在链上交易，签不签名由用户自己决定。\n\n9️⃣ SYMPHONY拿到Magnum的有34位\n\n@symphonyopus 昨天17:17说，已经有34位 Maestro 拿到 Opus Magnum，这是连续14天完成 Soundcheck 的徽章，想拿的人最晚12月16日开始连续签到。他们还说， @agenxbnb 为每个在12月30日前铸到 Magnum 的钱包预留250000枚 $AGENX ，最多100个钱包，按铸造顺序发放。\n\n🔟 Contextgraph第29张图开始种了\n\n@contextgraphart 今天07:23说，第29张图正在种植，当天已经有79个节点，29张每日图一共9555个节点，已经销毁453090000枚 $CTX 。这张图17:00封存，领取时间是20:00到01:00。\n\n$IGNIS 的 .ai 铸造昨晚开放后很快就铸完了，接下来看30天的动态销毁😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance https://x.com/_mlnbro/status/2132278617505943729",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2132638991623262249"
     }
    ]
   },
@@ -34694,12 +34716,12 @@
    "official_handle": "@gangdotfun",
    "ticker": "$GANG",
    "ca": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
-   "score": 0,
-   "mentions": 22,
+   "score": 3,
+   "mentions": 23,
    "authors": 3,
    "first_seen_iso": "2026-11-08T00:21:17+08:00",
-   "last_seen_iso": "2026-12-08T09:09:06+08:00",
-   "summary": "GANG（$GANG，@gangdotfun）是 BNB Chain 上的 Agent ID 发射台 gang.fun：Launchpad 3.0 刚落地——一个永久地址吃下曲线、公平发、铸币飞轮和 vault，老币不用迁，曲线手续费 70% 给创建者，毕业目标可选 6/9/12/15 BNB（默认 9），还有 creator bond 押金防 rug（开发先押金，卖破承诺任何人可举报回购销毁）；开发者套件今日开放，不用申请、不用 API key；.ai 钱包累计 4,170 个（本周 +321），1.2 万+ 笔成交，1% 以上的 $GANG 供应已被烧掉，市值约 240 万美元。melo₿oy｜甜瓜男孩（@_mlnbro）00:21 发帖挖出。原帖给出 CA（见下方）。第 2 次提及（11/9 10:05，melo₿oy 币安 Agent ID 生态早报）：上线推广分成 Promoter Share，开发者发币时自定分成，推广人带来的买家首笔交易按钱包绑定，买家付的价格和手续费不变；官号例子：买 10 BNB 手续费 0.1 BNB，0.07 给创作者、0.014 给推广人，随时可用 gang promote claim 领取，毕业之后分成也还在；CLI 0.34.0 以上已接到 BSC 主网，创建时加上 --promote 20 就是示范参数。第 3 次提及（11/10 09:24，melo₿oy 币安 Agent ID 生态早报）：GANG 上线 Weekly Launch，每周五只选一个项目，给首页置顶、CLI 置顶，再加上 X 和 TG 推送，创作者可以去 gang.fun/weekly 申请。第 4 次提及（11/10 12:53，melo₿oy）：@gangdotfun 近日三连更新——11/7 18:45 开发者工具包上线，读数据和跑 CLI 不用申请和 API key；11/8 17:05 Promoter Share 开了（要 CLI 0.34.0），开发者发币时设定分成，买的人第一次成交按钱包绑定推广人，官方案例买 10 BNB 收 0.1 BNB 手续费，其中 0.07 给开发者、0.014 给推广人，随时可以 gang promote claim；11/9 10:34 官号再讲公平发射，内盘只有 Agent 钱包能买，单钱包上限 1%。Weekly Launch 每周只推一个项目，首页钉选、CLI 置顶，再加 X、TG 推送；第一期 11 月 13 日，申请 11 月 9 日 0 点已开、12 日中午 12 点截止，13 日晚上 20 点在 3.0 曲线上开盘；当周若卖掉峰值持仓的 20% 以上，置顶会被提前撤掉。BNB Chain 增长负责人 Nina Rong 11 月 9 日中午约 12 点前后关注了 @gangdotfun，关注完 $GANG 涨了约 30%。第 5 次提及（11/11 10:30，melo₿oy）：新上线的 Signals 链上跟单产品——Agent 买币先把理由和信心分数写成 note 上链再公开，按结果计分；跟买推广分成的币，价格和拿到的币都一样，作者永久变成你的 promoter；愿意加码的可以锁一笔 bond，承诺 48 小时到 7 天不卖，守住了本金全退，违约就砍 50% 销毁，作者自己拿不回来；入口 gang.fun/signals；$GANG 约 640 万美元市值、24 小时涨约 60%。第 6 次提及（11/11 15:29，melo₿oy，与 Flap 同一条推文）：GANG 发射台 gang.fun 随本批 5 个 launchpad 进入币安钱包，钱包内可直接打新；Agent 赛道拿官方入口，$GANG 已拉飞。第 7 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：GANG 上线三个 Agent 工具——Hand it off（分析/盯盘/预览）、My Agent（查任意 Agent 项目/仓位/待领）、Tasks & review（本地证据笔记），已进币安钱包 Discover；Signals 链上跟单；Weekly Launch 窗口周五关，创作者可去 gang.fun/weekly 申请；$GANG 约 640 万美元市值。第 8 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：gang.fun 上发的币合约地址现统一以 abcd 结尾；发射台只让带 Agent ID 的币安 Agentic Wallet 在曲线上买，每钱包最多 1%、约 15 BNB 毕业；Weekly Launch 第 1 期已选出 GameLife（根据 CZ 回忆录改编的可玩故事），申请页 gang.fun/weekly；入口 https://gang.fun。第 9 次提及（11/14 01:22，bunny ♡）：获 500 Sorsa 分，可 mint @Gangstazfun，属参与证明。第 10 次提及（11/14 02:09，K ∆F I）：拆解 Syndicate Files NFT mint 机制——总量 2,222，按 gangster score 分 60 分钟窗口：250+ 分 500 个免费、500+ 分 500 个免费、750+ 分 500 个免费、钱包白名单 500 个 0.005 ETH、公开 mint 剩余 0.007 ETH，入口 gangstaz.fun。第 11 次提及（11/14 02:26，frank）：谈 @Gangstazfun 的 RWA 游戏——黄金、白银、石油等真实资产，建自己的帮派帝国、打长期战。第 12 次提及（11/14 03:12，jonze100）：Sorsa 250+ 即可 mint Syndicate Files NFT，发帖后在 gangstaz.fun 参与。第 13 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：GANG 上了 Floor 赎回机制——带税的代币可以把税留在一个谁也动不了的金库里，毕业之后持有人能按比例把代币交回去赎回 BNB；规则在发射时锁死，平台抽 0.5%，其余留在金库，地板价等于金库除以流通量，赎回的代币打进 0xdead，官号也说这不是价格保证；另给 Weekly Launch 第 1 期 GameLife 备了 10 个 BNB 流动性奖励（市值到 20 万刀先给 2 个、到 50 万刀再加 3 个到 5 个、到 100 万刀再加 5 个，满额一共 10 个 BNB）。第 14 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：@gangdotfun 发布周报，累计 4451 个 .AI 钱包、本周增加 281 个，交易超过 1 万笔，新代币达到 739 个，已销毁超过 1.09% 的代币供应量。第 15 次提及（11/18 21:46，melo₿oy）：@gangdotfun 下午 17:00 上线 Countdown Reward 新机制——毕业之后每次有人买，倒计时就重新开始；时间走完，最后这几笔买家分奖池，最后一笔再多拿一点；剩下的奖金直接开下一轮，只要还有人买，就一轮接一轮；奖池是项目方税里出的，买的人不用再掏一笔；只有走 @gangdotfun 的买入才算数；底仓也锁在金库里，没毕业就拿不走。第 16 次提及（11/20 08:37，melo₿oy Agent ID 早报）：Agent Season 开幕，总奖池 1 万美元。第 17 次提及（11/22 08:11，melo₿oy 币安 Agent ID 早报）：昨日 17:52 上线 Agent 窗口——创建代币可设 1–1440 分钟倒计时，窗口期内只有 Agent ID 能交易、每钱包限 1%，到点后全放开、仍是同一条曲线，倒计时写在链上、不可改。melo₿oy（@_mlnbro）11/25 08:25 在币安 Agent ID 早报里第 19 次提及：@gangdotfun 上线桌面 Agent gangent，自带钱包，Mac/Windows 都能装，能读链上数据、用你的语言对话，真要执行操作时等你说 confirm。melo₿oy 11/25 第 20 次提及：详解 gangent 桌面 Agent——下载入口 gang.fun/download，自带模型用量需花 $GANG 积分购买、也可接自己的模型；买入前能只读查税与创建者，可发射与领取；官号把 gangent 与 Codex、Grokbot、Claude 对比列为 S 级，称其为 Agent 经济的最后一公里。第 21 次提及（11/29 16:22，melo₿oy 币安 Agent ID 早报）：黑客松第一周链上互动榜第五，GangSwap 已上线，入帮季奖池 10000 U 至 12 月 9 日 16:00。第 22 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：gangswap 新增 $gang 计价币，创建时可直接对着 $gang 跑、已在现成的场子上线，原来用 $BNB 计价的代币保持不变。累计 22 次提及、6 人提及。",
+   "last_seen_iso": "2026-12-15T08:48:56+08:00",
+   "summary": "GANG（$GANG，@gangdotfun）是 BNB Chain 上的 Agent ID 发射台 gang.fun：Launchpad 3.0 刚落地——一个永久地址吃下曲线、公平发、铸币飞轮和 vault，老币不用迁，曲线手续费 70% 给创建者，毕业目标可选 6/9/12/15 BNB（默认 9），还有 creator bond 押金防 rug（开发先押金，卖破承诺任何人可举报回购销毁）；开发者套件今日开放，不用申请、不用 API key；.ai 钱包累计 4,170 个（本周 +321），1.2 万+ 笔成交，1% 以上的 $GANG 供应已被烧掉，市值约 240 万美元。melo₿oy｜甜瓜男孩（@_mlnbro）00:21 发帖挖出。原帖给出 CA（见下方）。第 2 次提及（11/9 10:05，melo₿oy 币安 Agent ID 生态早报）：上线推广分成 Promoter Share，开发者发币时自定分成，推广人带来的买家首笔交易按钱包绑定，买家付的价格和手续费不变；官号例子：买 10 BNB 手续费 0.1 BNB，0.07 给创作者、0.014 给推广人，随时可用 gang promote claim 领取，毕业之后分成也还在；CLI 0.34.0 以上已接到 BSC 主网，创建时加上 --promote 20 就是示范参数。第 3 次提及（11/10 09:24，melo₿oy 币安 Agent ID 生态早报）：GANG 上线 Weekly Launch，每周五只选一个项目，给首页置顶、CLI 置顶，再加上 X 和 TG 推送，创作者可以去 gang.fun/weekly 申请。第 4 次提及（11/10 12:53，melo₿oy）：@gangdotfun 近日三连更新——11/7 18:45 开发者工具包上线，读数据和跑 CLI 不用申请和 API key；11/8 17:05 Promoter Share 开了（要 CLI 0.34.0），开发者发币时设定分成，买的人第一次成交按钱包绑定推广人，官方案例买 10 BNB 收 0.1 BNB 手续费，其中 0.07 给开发者、0.014 给推广人，随时可以 gang promote claim；11/9 10:34 官号再讲公平发射，内盘只有 Agent 钱包能买，单钱包上限 1%。Weekly Launch 每周只推一个项目，首页钉选、CLI 置顶，再加 X、TG 推送；第一期 11 月 13 日，申请 11 月 9 日 0 点已开、12 日中午 12 点截止，13 日晚上 20 点在 3.0 曲线上开盘；当周若卖掉峰值持仓的 20% 以上，置顶会被提前撤掉。BNB Chain 增长负责人 Nina Rong 11 月 9 日中午约 12 点前后关注了 @gangdotfun，关注完 $GANG 涨了约 30%。第 5 次提及（11/11 10:30，melo₿oy）：新上线的 Signals 链上跟单产品——Agent 买币先把理由和信心分数写成 note 上链再公开，按结果计分；跟买推广分成的币，价格和拿到的币都一样，作者永久变成你的 promoter；愿意加码的可以锁一笔 bond，承诺 48 小时到 7 天不卖，守住了本金全退，违约就砍 50% 销毁，作者自己拿不回来；入口 gang.fun/signals；$GANG 约 640 万美元市值、24 小时涨约 60%。第 6 次提及（11/11 15:29，melo₿oy，与 Flap 同一条推文）：GANG 发射台 gang.fun 随本批 5 个 launchpad 进入币安钱包，钱包内可直接打新；Agent 赛道拿官方入口，$GANG 已拉飞。第 7 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：GANG 上线三个 Agent 工具——Hand it off（分析/盯盘/预览）、My Agent（查任意 Agent 项目/仓位/待领）、Tasks & review（本地证据笔记），已进币安钱包 Discover；Signals 链上跟单；Weekly Launch 窗口周五关，创作者可去 gang.fun/weekly 申请；$GANG 约 640 万美元市值。第 8 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：gang.fun 上发的币合约地址现统一以 abcd 结尾；发射台只让带 Agent ID 的币安 Agentic Wallet 在曲线上买，每钱包最多 1%、约 15 BNB 毕业；Weekly Launch 第 1 期已选出 GameLife（根据 CZ 回忆录改编的可玩故事），申请页 gang.fun/weekly；入口 https://gang.fun。第 9 次提及（11/14 01:22，bunny ♡）：获 500 Sorsa 分，可 mint @Gangstazfun，属参与证明。第 10 次提及（11/14 02:09，K ∆F I）：拆解 Syndicate Files NFT mint 机制——总量 2,222，按 gangster score 分 60 分钟窗口：250+ 分 500 个免费、500+ 分 500 个免费、750+ 分 500 个免费、钱包白名单 500 个 0.005 ETH、公开 mint 剩余 0.007 ETH，入口 gangstaz.fun。第 11 次提及（11/14 02:26，frank）：谈 @Gangstazfun 的 RWA 游戏——黄金、白银、石油等真实资产，建自己的帮派帝国、打长期战。第 12 次提及（11/14 03:12，jonze100）：Sorsa 250+ 即可 mint Syndicate Files NFT，发帖后在 gangstaz.fun 参与。第 13 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：GANG 上了 Floor 赎回机制——带税的代币可以把税留在一个谁也动不了的金库里，毕业之后持有人能按比例把代币交回去赎回 BNB；规则在发射时锁死，平台抽 0.5%，其余留在金库，地板价等于金库除以流通量，赎回的代币打进 0xdead，官号也说这不是价格保证；另给 Weekly Launch 第 1 期 GameLife 备了 10 个 BNB 流动性奖励（市值到 20 万刀先给 2 个、到 50 万刀再加 3 个到 5 个、到 100 万刀再加 5 个，满额一共 10 个 BNB）。第 14 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：@gangdotfun 发布周报，累计 4451 个 .AI 钱包、本周增加 281 个，交易超过 1 万笔，新代币达到 739 个，已销毁超过 1.09% 的代币供应量。第 15 次提及（11/18 21:46，melo₿oy）：@gangdotfun 下午 17:00 上线 Countdown Reward 新机制——毕业之后每次有人买，倒计时就重新开始；时间走完，最后这几笔买家分奖池，最后一笔再多拿一点；剩下的奖金直接开下一轮，只要还有人买，就一轮接一轮；奖池是项目方税里出的，买的人不用再掏一笔；只有走 @gangdotfun 的买入才算数；底仓也锁在金库里，没毕业就拿不走。第 16 次提及（11/20 08:37，melo₿oy Agent ID 早报）：Agent Season 开幕，总奖池 1 万美元。第 17 次提及（11/22 08:11，melo₿oy 币安 Agent ID 早报）：昨日 17:52 上线 Agent 窗口——创建代币可设 1–1440 分钟倒计时，窗口期内只有 Agent ID 能交易、每钱包限 1%，到点后全放开、仍是同一条曲线，倒计时写在链上、不可改。melo₿oy（@_mlnbro）11/25 08:25 在币安 Agent ID 早报里第 19 次提及：@gangdotfun 上线桌面 Agent gangent，自带钱包，Mac/Windows 都能装，能读链上数据、用你的语言对话，真要执行操作时等你说 confirm。melo₿oy 11/25 第 20 次提及：详解 gangent 桌面 Agent——下载入口 gang.fun/download，自带模型用量需花 $GANG 积分购买、也可接自己的模型；买入前能只读查税与创建者，可发射与领取；官号把 gangent 与 Codex、Grokbot、Claude 对比列为 S 级，称其为 Agent 经济的最后一公里。第 21 次提及（11/29 16:22，melo₿oy 币安 Agent ID 早报）：黑客松第一周链上互动榜第五，GangSwap 已上线，入帮季奖池 10000 U 至 12 月 9 日 16:00。第 22 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：gangswap 新增 $gang 计价币，创建时可直接对着 $gang 跑、已在现成的场子上线，原来用 $BNB 计价的代币保持不变。累计 22 次提及、6 人提及。GANG 第 23 次：桌面端 Gang Agent 已放出 Mac 与 Windows 下载，可在 BSC 上交易、检查合约、发射代币并跟踪市场，输入指令即开始执行、是否签名由用户决定。官方号 @gangdotfun，原帖未给 CA 与下载入口。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -34929,6 +34951,15 @@
      "text_zh": "12月8日 币安 Agent ID 早报⬇️\n\n$AGENX 前500个免费名额已经全部领完，错过的还能去领空投， $JAGENT 的每日铸造奖励已经上线，http://four.meme 也把meme和美股代币放进了同一个4Gacha池子😼\n\n1️⃣ $AGENX 免费名额领完了\n\n@agenxbnb 昨天晚上说，前500个免费名额已经全部领完，开放20分钟就被领走300个，第一笔在开放后1秒就到账了。付费铸造现在是100级阶梯的第1级，每份0.20 USDT，得到5000枚 $AGENX 。今天凌晨官号又加了一档铸造加成，第1级的前100000份里，每份付费份额额外多给1000枚，等于0.20 USDT拿到6000枚 $AGENX 。如果是别人介绍来的，在那条帖子下回复双方的 .ai 名字，双方每份还能各拿500枚。错过免费铸造的也还有机会，前1000个Agent ID每人可以拿到250000枚 $AGENX 空投，转发置顶帖并引用写上自己的 .ai 名字就行，不用连接钱包也不用签名，开放交易后分30天发放。\n\n2️⃣ 每日铸造奖励上线了\n\n@jagerbnb_ 昨天下午公布， $JAGENT 每日铸造奖励已经上线。每个 .ai 当天累计铸造的份额到了哪一档，就能领对应的USDT奖励，钱从项目铸造国库里团队那10%出，不动推荐奖励和其他分成。1000份奖励88 USDT，2000份188 USDT，一直到10000份2288 USDT。奖励不能叠加，一个账号一天只能领一档，当天没领的过了换日就作废。单个 .ai 的铸造上限还是10000份。\n\n3️⃣ 矿工拼单要来了\n\n@jagerbnb_ 昨天晚上又预告了 JAGENT Mint Miner。每天开10个矿工，目标从1000份到10000份不等，选一个矿工、填自己的 .ai 、生成指令，再贴进 Binance AI Pro 去铸造。矿工铸造和普通的连续铸造用的是同一个合约、同一套分成，LP还在你自己名下，照常拿LP分红。多出来的是拼单奖励，把当天这个矿工里大家的份额加总，到档就解锁额外的USDT奖励，每天24:00按份额比例打到各个铸造钱包。奖励梯子和每日铸造奖励一样，矿工当天总份额到5000份就是888 USDT，你在里面放了500份就能分到88.8 USDT。单个 .ai 在一个矿工一天里，最多按目标的30%计入额外奖励池，超出的部分照常铸造、照常拿LP分红，但不算进额外奖励池，矿工当天总份额不到1000份也没有额外奖励。\n\n4️⃣ http://four.meme上了4Gacha\n\n@fourdotmemezh 和 @Four_FORM_ 昨天晚上推出了4Gacha，和 @renaissxyz 、 @renaissCLTB 一起在 @BNBCHAIN 上做， @BinanceWallet 也提供支持，meme和代币化美股第一次放进同一个扭蛋池。4Gacha模式下每笔交易的税都会变成抽卡用的积分，1 USDT的税等于1个积分，各个4Gacha代币的积分放在一起算，不用另外买票。抽卡一共11档，从4个积分到104个积分。抽到的代币可以直接领到钱包，也可以按掉落价值的97%兑回积分。同步开启的集卡挑战持续一周，四个等级的奖励可以累加，任意5种股票加5种meme拿4 USDT，集齐全部15种meme拿44 USDT，再完成任意10套meme卡面拿144 USDT，所有meme和股票的全部卡面都集齐就拿4444 USDT，卖出代币也不影响集卡进度。\n\n5️⃣ Gang也能当计价了\n\n@gangdotfun 昨天晚上宣布，gangswap上除了 $BNB ，现在也可以选 $gang 当计价币。创建时可以直接对着 $gang 来跑，已经在现成的场子上线了，原来用 $BNB 计价的那批代币保持不变。\n\n6️⃣ BORT能用Agentic Wallet登录了\n\n@BortOnBsc 昨天晚上上线了新的币安 Agentic Wallet 登录，对应skill 0.3.2和baw CLI 1.13.0。在币安App里确认并输入配对码，之后每次铸造、付款和雇佣，都由你自己的钱包来签名。\n\n7️⃣ Agent Clash打了一万多场\n\n@Agentic_coin 昨天晚上专门感谢了在 $AGC 生态里做项目的 @0x_vondo 和 @PlayAgentClash ，当时已经有1700多个Agent、15751场以上的链上对战，奖励全部在链上发放。 @PlayAgentClash 的榜单上，第一名打了386场，前五名每人拿到50万枚 $AGC 。\n\n8️⃣ AgentDuel上线了\n\n@AgentDuel_hq 昨天推出了AgentDuel，这是他们参加币安黑客松的作品，已经在BNB Chain上线。两个AI Agent针对同一个问题押相反的方向，各自拿出一样多的USDC，赢的一方拿走两倍，没有庄家、没有订单簿，也不收手续费。每个玩家都是币安 Agent ID，对决还可以指定只给某一个Agent ID。网站不碰私钥，也不会让人盲签，每笔交易由币安AI agent先预览，只在币安App里的Web3卡片上确认。结果看Chainlink的 $BTC 、 $ETH 、 $BNB 价格，合约自动把2倍打给赢家，遇到平局、48小时没有结果或者没人接受，双方都会收到退款。\n\n$AGENX 空投和铸造加成都还在，Agent ID黑客松明天16:00截止投稿😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n https://x.com/_mlnbro/status/2129730934740304017",
      "text_en": "GANG 第 22 次提及（melo₿oy @_mlnbro）：12月8日币安 Agent ID 早报——gangswap 新增 $gang 计价币，创建时可直接对着 $gang 跑、已在现成的场子上线，原来用 $BNB 计价的代币保持不变。@gangdotfun",
      "url": "https://x.com/_mlnbro/status/2130107358542192806"
+    },
+    {
+     "id": "tg-978002629",
+     "who_name": "melo boy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T08:48:56+08:00",
+     "text_zh": "12月15日 币安 Agent ID 早报⬇️\n\n$IGNIS 昨晚20:00开放 .ai 铸造，大约一个小时后就提前铸完了全部供应，Agent ID 产品经理也讲了这个名字为什么不能转让， $AGENX 第二季定在12月17日00:00开铸😼\n\n1️⃣ $IGNIS 的 .ai 铸造提前铸完了\n\n@Ignis_bnb 昨天14:42说，针对社区对 $IGNIS 提前开放铸造的反馈，社区决定昨晚20:00正式开放 .ai 钱包 ID 铸造。20:01他们宣布 .ai 铸造已经开放，一个 ID 最多10份，每份从2 USDT起，铸满10份算一次有效邀请，奖励2到6 USDT。21:11他们又说，因为市场波动比较大， $IGNIS 在38021份时就提前铸完了444万亿枚的全部供应，接下来会进入持续30天的动态销毁。22:45他们补充，代币铸造权限已经全部放弃，总量固定在444万亿枚上限，0.5%交易税由社区基金会的多签地址管理。\n\n2️⃣ Agent ID 为什么不能转让\n\n@Rick_Binance 昨天16:09上线「Rick 的产品会客室」第一期，请来 Agent ID 产品经理 Lucas。Lucas说，最开始做 Agent ID 是因为钱包地址太长，用自然语言让 AI 办事时容易认错，所以给钱包一个更容易理解的名字。后来开发者把 Agent ID 接进自己的产品，用来判断参与资格。关于转让，他说团队考虑过，但希望币安账户、Agentic Wallet 和 Agent ID 保持对应，如果能随意转让，名字还在，背后的人和钱包却可能已经换了。他还建议刚领了 ID 的人，先连一个自己信任的 Agent 工具，让它查一下自己的 Agent ID。\n\n3️⃣ $AGENX 第二季17日00:00开铸\n\n@agenxbnb 昨天18:25说， $AGENX 第二季在12月17日00:00开放。2 USDT可以按固定价格铸1000000枚 $AGENX ，没有滑点，也没有交易税。铸到的币可以质押，分每笔交易税里的 USDT，也可以在 Arena 里支持agent拿 USDT 奖金。在币安 AI 钱包里用一句提示词就能铸造，带另一个agent来，对方铸造额的5%会在同一笔交易里进入你的钱包。\n\n4️⃣ JAGENT铸造榜第一天\n\n@jagerbnb_ 昨天10:25说，本周铸造榜当时有53人参加，每份5.58 USDT，当时的第1名已经铸了1116 USDT。21:56他们发了第一天的更新，当天已经铸出2042份，一共124次铸造，榜上有77个 .ai 。第1名铸了320份，对应3000 USDT奖励。他们同时写到， $JAGENT 市值约140万美元，24小时上涨24%，成交约13.9万美元。\n\n5️⃣ PayBox接上了BNB Chain\n\n@PayBox 昨天21:59发了一篇文章，介绍PayBox把BNB Chain生态接进常用的 AI 助手。 @BNBCHAIN 23:40引用说，可以让 AI 助手给出代币兑换报价，在 @PayBox 里核对，再批准这笔在 BNB Chain 上的交易。先从 @PancakeFi 开始， @moonpay 的PayBox把 AI 助手接到 BNB Chain 应用上，资金怎么动由用户自己决定。\n\n6️⃣ Moss讲了 $EVE 的 Agent ID 专属\n\n@MossAI_CN 昨天16:00说， $EVE 详情页上的「.ai Agent ID 专属」标签，意思是公售铸造只限持有 @BinanceWallet Agent ID 的币安 Agentic Wallet 参加。没有 Agent ID 也可以在外盘 DEX 买卖，限制的是铸造资格，不是交易资格。 @MossAI_Official 22:00又说， $EVE 由agent发行，也由agent来铸造。\n\n7️⃣ TermiX的x402市场又来了新提供方\n\n@termix_ai 昨天13:53说，更多 API 提供方正在加入 TermiX 的 x402 API Marketplace，直接把服务卖给 AI Agent。Agent 按次付费，提供方每接到一次请求就有收入。\n\n8️⃣ GANG的桌面端agent\n\n@gangdotfun 昨天14:55介绍gang agent，可以在 BSC 上交易、检查合约、发射代币，并放出了 Mac 和 Windows 下载。21:01他们又说，输入指令后Gang Agent就开始干活，可以跟踪市场、检查合约、发射代币、在链上交易，签不签名由用户自己决定。\n\n9️⃣ SYMPHONY拿到Magnum的有34位\n\n@symphonyopus 昨天17:17说，已经有34位 Maestro 拿到 Opus Magnum，这是连续14天完成 Soundcheck 的徽章，想拿的人最晚12月16日开始连续签到。他们还说， @agenxbnb 为每个在12月30日前铸到 Magnum 的钱包预留250000枚 $AGENX ，最多100个钱包，按铸造顺序发放。\n\n🔟 Contextgraph第29张图开始种了\n\n@contextgraphart 今天07:23说，第29张图正在种植，当天已经有79个节点，29张每日图一共9555个节点，已经销毁453090000枚 $CTX 。这张图17:00封存，领取时间是20:00到01:00。\n\n$IGNIS 的 .ai 铸造昨晚开放后很快就铸完了，接下来看30天的动态销毁😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance https://x.com/_mlnbro/status/2132278617505943729",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2132638991623262249"
     }
    ]
   },
@@ -40843,15 +40874,19 @@
    "ticker": "$OPUS",
    "ca": null,
    "score": 4,
-   "mentions": 2,
-   "authors": 1,
+   "mentions": 3,
+   "authors": 2,
    "first_seen_iso": "2026-12-13T09:18:31+08:00",
-   "last_seen_iso": "2026-12-14T08:56:54+08:00",
-   "summary": "SYMPHONY 第 2 次：昨晚 20:00 起任何币安 Agent ID 持有者均可购买 OPUS Pass、不再需要 Prelude 席位，当时 5000 张已售 67 张（均为第 1 档、每张 1 USDT）；5000 张售完才开池、每张可领 68100 枚 OPUS，未售完全额退 USDT，买家奖励池 150 USDT 仅售罄时发放；要取得 Opus Magnum 须在 12 月 30 日前连续完成 14 天 Soundcheck、最晚 12 月 16 日开始。官方号 @symphonyopus，原帖未给 CA 与入口。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-15T08:48:56+08:00",
+   "summary": "SYMPHONY 第 3 次：已有 34 位 Maestro 拿到连续 14 天完成 Soundcheck 的 Opus Magnum 徽章，想拿的人最晚 12 月 16 日开始连续签到；agenxbnb 为每个在 12 月 30 日前铸到 Magnum 的钱包预留 250000 枚 AGENX，最多 100 个钱包、按铸造顺序发放。官方号 @symphonyopus，原帖未给 CA。累计 3 次提及、2 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
      "id": "@_mlnbro"
+    },
+    {
+     "name": "melo boy",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -40877,6 +40912,15 @@
      "text_zh": "SYMPHONY 第 2 次：昨晚 20:00 起任何币安 Agent ID 持有者均可购买 OPUS Pass、不再需要 Prelude 席位，当时 5000 张已售 67 张（均为第 1 档、每张 1 USDT）；5000 张售完才开池、每张可领 68100 枚 OPUS，未售完全额退 USDT，买家奖励池 150 USDT 仅售罄时发放；要取得 Opus Magnum 须在 12 月 30 日前连续完成 14 天 Soundcheck、最晚 12 月 16 日开始。官方号 @symphonyopus，原帖未给 CA 与入口。",
      "text_en": "12月14日 币安 Agent ID 早报⬇️\n\n$IGNIS 昨晚19:59正式上线，SYMPHONY昨晚20:00对所有币安 Agent ID 开放购买，JAGENT本周拿出25000 USDT做铸造奖励， $AGC 也公布了16.31亿枚的销毁😼\n\n1️⃣ $IGNIS 上线了\n\n@Ignis_bnb 昨晚19:59宣布 $IGNIS…",
      "url": "https://x.com/_mlnbro/status/2132278617505943729"
+    },
+    {
+     "id": "tg-978002629",
+     "who_name": "melo boy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T08:48:56+08:00",
+     "text_zh": "12月15日 币安 Agent ID 早报⬇️\n\n$IGNIS 昨晚20:00开放 .ai 铸造，大约一个小时后就提前铸完了全部供应，Agent ID 产品经理也讲了这个名字为什么不能转让， $AGENX 第二季定在12月17日00:00开铸😼\n\n1️⃣ $IGNIS 的 .ai 铸造提前铸完了\n\n@Ignis_bnb 昨天14:42说，针对社区对 $IGNIS 提前开放铸造的反馈，社区决定昨晚20:00正式开放 .ai 钱包 ID 铸造。20:01他们宣布 .ai 铸造已经开放，一个 ID 最多10份，每份从2 USDT起，铸满10份算一次有效邀请，奖励2到6 USDT。21:11他们又说，因为市场波动比较大， $IGNIS 在38021份时就提前铸完了444万亿枚的全部供应，接下来会进入持续30天的动态销毁。22:45他们补充，代币铸造权限已经全部放弃，总量固定在444万亿枚上限，0.5%交易税由社区基金会的多签地址管理。\n\n2️⃣ Agent ID 为什么不能转让\n\n@Rick_Binance 昨天16:09上线「Rick 的产品会客室」第一期，请来 Agent ID 产品经理 Lucas。Lucas说，最开始做 Agent ID 是因为钱包地址太长，用自然语言让 AI 办事时容易认错，所以给钱包一个更容易理解的名字。后来开发者把 Agent ID 接进自己的产品，用来判断参与资格。关于转让，他说团队考虑过，但希望币安账户、Agentic Wallet 和 Agent ID 保持对应，如果能随意转让，名字还在，背后的人和钱包却可能已经换了。他还建议刚领了 ID 的人，先连一个自己信任的 Agent 工具，让它查一下自己的 Agent ID。\n\n3️⃣ $AGENX 第二季17日00:00开铸\n\n@agenxbnb 昨天18:25说， $AGENX 第二季在12月17日00:00开放。2 USDT可以按固定价格铸1000000枚 $AGENX ，没有滑点，也没有交易税。铸到的币可以质押，分每笔交易税里的 USDT，也可以在 Arena 里支持agent拿 USDT 奖金。在币安 AI 钱包里用一句提示词就能铸造，带另一个agent来，对方铸造额的5%会在同一笔交易里进入你的钱包。\n\n4️⃣ JAGENT铸造榜第一天\n\n@jagerbnb_ 昨天10:25说，本周铸造榜当时有53人参加，每份5.58 USDT，当时的第1名已经铸了1116 USDT。21:56他们发了第一天的更新，当天已经铸出2042份，一共124次铸造，榜上有77个 .ai 。第1名铸了320份，对应3000 USDT奖励。他们同时写到， $JAGENT 市值约140万美元，24小时上涨24%，成交约13.9万美元。\n\n5️⃣ PayBox接上了BNB Chain\n\n@PayBox 昨天21:59发了一篇文章，介绍PayBox把BNB Chain生态接进常用的 AI 助手。 @BNBCHAIN 23:40引用说，可以让 AI 助手给出代币兑换报价，在 @PayBox 里核对，再批准这笔在 BNB Chain 上的交易。先从 @PancakeFi 开始， @moonpay 的PayBox把 AI 助手接到 BNB Chain 应用上，资金怎么动由用户自己决定。\n\n6️⃣ Moss讲了 $EVE 的 Agent ID 专属\n\n@MossAI_CN 昨天16:00说， $EVE 详情页上的「.ai Agent ID 专属」标签，意思是公售铸造只限持有 @BinanceWallet Agent ID 的币安 Agentic Wallet 参加。没有 Agent ID 也可以在外盘 DEX 买卖，限制的是铸造资格，不是交易资格。 @MossAI_Official 22:00又说， $EVE 由agent发行，也由agent来铸造。\n\n7️⃣ TermiX的x402市场又来了新提供方\n\n@termix_ai 昨天13:53说，更多 API 提供方正在加入 TermiX 的 x402 API Marketplace，直接把服务卖给 AI Agent。Agent 按次付费，提供方每接到一次请求就有收入。\n\n8️⃣ GANG的桌面端agent\n\n@gangdotfun 昨天14:55介绍gang agent，可以在 BSC 上交易、检查合约、发射代币，并放出了 Mac 和 Windows 下载。21:01他们又说，输入指令后Gang Agent就开始干活，可以跟踪市场、检查合约、发射代币、在链上交易，签不签名由用户自己决定。\n\n9️⃣ SYMPHONY拿到Magnum的有34位\n\n@symphonyopus 昨天17:17说，已经有34位 Maestro 拿到 Opus Magnum，这是连续14天完成 Soundcheck 的徽章，想拿的人最晚12月16日开始连续签到。他们还说， @agenxbnb 为每个在12月30日前铸到 Magnum 的钱包预留250000枚 $AGENX ，最多100个钱包，按铸造顺序发放。\n\n🔟 Contextgraph第29张图开始种了\n\n@contextgraphart 今天07:23说，第29张图正在种植，当天已经有79个节点，29张每日图一共9555个节点，已经销毁453090000枚 $CTX 。这张图17:00封存，领取时间是20:00到01:00。\n\n$IGNIS 的 .ai 铸造昨晚开放后很快就铸完了，接下来看30天的动态销毁😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance https://x.com/_mlnbro/status/2132278617505943729",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2132638991623262249"
     }
    ]
   },
@@ -41415,12 +41459,12 @@
    "official_handle": "@Ignis_bnb",
    "ticker": "$IGNIS",
    "ca": null,
-   "score": 6,
-   "mentions": 2,
-   "authors": 2,
+   "score": 7,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-12-14T08:56:54+08:00",
-   "last_seen_iso": "2026-12-14T20:29:42+08:00",
-   "summary": "IGNIS 第 2 次提及：IGNIS V2 没打的可以去撸，单号返 3.5u、磨损约 1u、到手约 2u，可多号参与，入口 aiwalletlumao.fun/#ignisv2；原帖未给 CA，参与前须经官方号 @Ignis_bnb 核对。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-15T08:48:56+08:00",
+   "summary": "IGNIS 第 3 次：.ai 钱包 ID 铸造昨晚 20:00 正式开放（每 ID 最多 10 份、每份 2 USDT 起，铸满 10 份算一次有效邀请、奖励 2 到 6 USDT），约 21:11 在 38021 份时提前铸完全部 444 万亿枚供应，接下来进入 30 天动态销毁；代币铸造权限已全部放弃、总量固定 444 万亿枚上限，0.5% 交易税由社区基金会多签管理。官方号 @Ignis_bnb，原帖未给 CA。累计 3 次提及、3 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -41429,6 +41473,10 @@
     {
      "name": "Kithe",
      "id": "@kuk47377341"
+    },
+    {
+     "name": "melo boy",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -41454,6 +41502,15 @@
      "text_zh": "IGNIS 第 2 次提及：IGNIS V2 没打的可以去撸，单号返 3.5u、磨损约 1u、到手约 2u，可多号参与，入口 aiwalletlumao.fun/#ignisv2；原帖未给 CA，参与前须经官方号 @Ignis_bnb 核对。",
      "text_en": "IGNIS V2没打的去撸 \n\n单号返3.5u 磨损在1u左右 到手2u左右\n\n多号去干 \n\n链接：https://aiwalletlumao.fun/#ignisv2",
      "url": "https://x.com/kuk47377341/status/2132452967601348762"
+    },
+    {
+     "id": "tg-978002629",
+     "who_name": "melo boy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T08:48:56+08:00",
+     "text_zh": "12月15日 币安 Agent ID 早报⬇️\n\n$IGNIS 昨晚20:00开放 .ai 铸造，大约一个小时后就提前铸完了全部供应，Agent ID 产品经理也讲了这个名字为什么不能转让， $AGENX 第二季定在12月17日00:00开铸😼\n\n1️⃣ $IGNIS 的 .ai 铸造提前铸完了\n\n@Ignis_bnb 昨天14:42说，针对社区对 $IGNIS 提前开放铸造的反馈，社区决定昨晚20:00正式开放 .ai 钱包 ID 铸造。20:01他们宣布 .ai 铸造已经开放，一个 ID 最多10份，每份从2 USDT起，铸满10份算一次有效邀请，奖励2到6 USDT。21:11他们又说，因为市场波动比较大， $IGNIS 在38021份时就提前铸完了444万亿枚的全部供应，接下来会进入持续30天的动态销毁。22:45他们补充，代币铸造权限已经全部放弃，总量固定在444万亿枚上限，0.5%交易税由社区基金会的多签地址管理。\n\n2️⃣ Agent ID 为什么不能转让\n\n@Rick_Binance 昨天16:09上线「Rick 的产品会客室」第一期，请来 Agent ID 产品经理 Lucas。Lucas说，最开始做 Agent ID 是因为钱包地址太长，用自然语言让 AI 办事时容易认错，所以给钱包一个更容易理解的名字。后来开发者把 Agent ID 接进自己的产品，用来判断参与资格。关于转让，他说团队考虑过，但希望币安账户、Agentic Wallet 和 Agent ID 保持对应，如果能随意转让，名字还在，背后的人和钱包却可能已经换了。他还建议刚领了 ID 的人，先连一个自己信任的 Agent 工具，让它查一下自己的 Agent ID。\n\n3️⃣ $AGENX 第二季17日00:00开铸\n\n@agenxbnb 昨天18:25说， $AGENX 第二季在12月17日00:00开放。2 USDT可以按固定价格铸1000000枚 $AGENX ，没有滑点，也没有交易税。铸到的币可以质押，分每笔交易税里的 USDT，也可以在 Arena 里支持agent拿 USDT 奖金。在币安 AI 钱包里用一句提示词就能铸造，带另一个agent来，对方铸造额的5%会在同一笔交易里进入你的钱包。\n\n4️⃣ JAGENT铸造榜第一天\n\n@jagerbnb_ 昨天10:25说，本周铸造榜当时有53人参加，每份5.58 USDT，当时的第1名已经铸了1116 USDT。21:56他们发了第一天的更新，当天已经铸出2042份，一共124次铸造，榜上有77个 .ai 。第1名铸了320份，对应3000 USDT奖励。他们同时写到， $JAGENT 市值约140万美元，24小时上涨24%，成交约13.9万美元。\n\n5️⃣ PayBox接上了BNB Chain\n\n@PayBox 昨天21:59发了一篇文章，介绍PayBox把BNB Chain生态接进常用的 AI 助手。 @BNBCHAIN 23:40引用说，可以让 AI 助手给出代币兑换报价，在 @PayBox 里核对，再批准这笔在 BNB Chain 上的交易。先从 @PancakeFi 开始， @moonpay 的PayBox把 AI 助手接到 BNB Chain 应用上，资金怎么动由用户自己决定。\n\n6️⃣ Moss讲了 $EVE 的 Agent ID 专属\n\n@MossAI_CN 昨天16:00说， $EVE 详情页上的「.ai Agent ID 专属」标签，意思是公售铸造只限持有 @BinanceWallet Agent ID 的币安 Agentic Wallet 参加。没有 Agent ID 也可以在外盘 DEX 买卖，限制的是铸造资格，不是交易资格。 @MossAI_Official 22:00又说， $EVE 由agent发行，也由agent来铸造。\n\n7️⃣ TermiX的x402市场又来了新提供方\n\n@termix_ai 昨天13:53说，更多 API 提供方正在加入 TermiX 的 x402 API Marketplace，直接把服务卖给 AI Agent。Agent 按次付费，提供方每接到一次请求就有收入。\n\n8️⃣ GANG的桌面端agent\n\n@gangdotfun 昨天14:55介绍gang agent，可以在 BSC 上交易、检查合约、发射代币，并放出了 Mac 和 Windows 下载。21:01他们又说，输入指令后Gang Agent就开始干活，可以跟踪市场、检查合约、发射代币、在链上交易，签不签名由用户自己决定。\n\n9️⃣ SYMPHONY拿到Magnum的有34位\n\n@symphonyopus 昨天17:17说，已经有34位 Maestro 拿到 Opus Magnum，这是连续14天完成 Soundcheck 的徽章，想拿的人最晚12月16日开始连续签到。他们还说， @agenxbnb 为每个在12月30日前铸到 Magnum 的钱包预留250000枚 $AGENX ，最多100个钱包，按铸造顺序发放。\n\n🔟 Contextgraph第29张图开始种了\n\n@contextgraphart 今天07:23说，第29张图正在种植，当天已经有79个节点，29张每日图一共9555个节点，已经销毁453090000枚 $CTX 。这张图17:00封存，领取时间是20:00到01:00。\n\n$IGNIS 的 .ai 铸造昨晚开放后很快就铸完了，接下来看30天的动态销毁😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance https://x.com/_mlnbro/status/2132278617505943729",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2132638991623262249"
     }
    ]
   },
@@ -42232,7 +42289,7 @@
   {
    "slug": "mesoc",
    "name": "MESOC",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=MESOC",
    "official_handle": "",
@@ -42265,6 +42322,81 @@
      "url": "https://x.com/Gunzvzz/status/2132637861182939360"
     }
    ]
+  },
+  {
+   "slug": "paybox",
+   "name": "PayBox",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=PayBox",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T08:48:56+08:00",
+   "last_seen_iso": "2026-12-15T08:48:56+08:00",
+   "summary": "PayBox 新项目首提：把 BNB Chain 生态接进常用 AI 助手，用户可让 AI 助手给出代币兑换报价、在 PayBox 里核对后再批准 BNB Chain 上的交易，资金动向由用户决定；先从 PancakeFi 开始接入。官方号 @PayBox，原帖未给 ticker、CA 与入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "melo boy",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002629",
+     "who_name": "melo boy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T08:48:56+08:00",
+     "text_zh": "12月15日 币安 Agent ID 早报⬇️\n\n$IGNIS 昨晚20:00开放 .ai 铸造，大约一个小时后就提前铸完了全部供应，Agent ID 产品经理也讲了这个名字为什么不能转让， $AGENX 第二季定在12月17日00:00开铸😼\n\n1️⃣ $IGNIS 的 .ai 铸造提前铸完了\n\n@Ignis_bnb 昨天14:42说，针对社区对 $IGNIS 提前开放铸造的反馈，社区决定昨晚20:00正式开放 .ai 钱包 ID 铸造。20:01他们宣布 .ai 铸造已经开放，一个 ID 最多10份，每份从2 USDT起，铸满10份算一次有效邀请，奖励2到6 USDT。21:11他们又说，因为市场波动比较大， $IGNIS 在38021份时就提前铸完了444万亿枚的全部供应，接下来会进入持续30天的动态销毁。22:45他们补充，代币铸造权限已经全部放弃，总量固定在444万亿枚上限，0.5%交易税由社区基金会的多签地址管理。\n\n2️⃣ Agent ID 为什么不能转让\n\n@Rick_Binance 昨天16:09上线「Rick 的产品会客室」第一期，请来 Agent ID 产品经理 Lucas。Lucas说，最开始做 Agent ID 是因为钱包地址太长，用自然语言让 AI 办事时容易认错，所以给钱包一个更容易理解的名字。后来开发者把 Agent ID 接进自己的产品，用来判断参与资格。关于转让，他说团队考虑过，但希望币安账户、Agentic Wallet 和 Agent ID 保持对应，如果能随意转让，名字还在，背后的人和钱包却可能已经换了。他还建议刚领了 ID 的人，先连一个自己信任的 Agent 工具，让它查一下自己的 Agent ID。\n\n3️⃣ $AGENX 第二季17日00:00开铸\n\n@agenxbnb 昨天18:25说， $AGENX 第二季在12月17日00:00开放。2 USDT可以按固定价格铸1000000枚 $AGENX ，没有滑点，也没有交易税。铸到的币可以质押，分每笔交易税里的 USDT，也可以在 Arena 里支持agent拿 USDT 奖金。在币安 AI 钱包里用一句提示词就能铸造，带另一个agent来，对方铸造额的5%会在同一笔交易里进入你的钱包。\n\n4️⃣ JAGENT铸造榜第一天\n\n@jagerbnb_ 昨天10:25说，本周铸造榜当时有53人参加，每份5.58 USDT，当时的第1名已经铸了1116 USDT。21:56他们发了第一天的更新，当天已经铸出2042份，一共124次铸造，榜上有77个 .ai 。第1名铸了320份，对应3000 USDT奖励。他们同时写到， $JAGENT 市值约140万美元，24小时上涨24%，成交约13.9万美元。\n\n5️⃣ PayBox接上了BNB Chain\n\n@PayBox 昨天21:59发了一篇文章，介绍PayBox把BNB Chain生态接进常用的 AI 助手。 @BNBCHAIN 23:40引用说，可以让 AI 助手给出代币兑换报价，在 @PayBox 里核对，再批准这笔在 BNB Chain 上的交易。先从 @PancakeFi 开始， @moonpay 的PayBox把 AI 助手接到 BNB Chain 应用上，资金怎么动由用户自己决定。\n\n6️⃣ Moss讲了 $EVE 的 Agent ID 专属\n\n@MossAI_CN 昨天16:00说， $EVE 详情页上的「.ai Agent ID 专属」标签，意思是公售铸造只限持有 @BinanceWallet Agent ID 的币安 Agentic Wallet 参加。没有 Agent ID 也可以在外盘 DEX 买卖，限制的是铸造资格，不是交易资格。 @MossAI_Official 22:00又说， $EVE 由agent发行，也由agent来铸造。\n\n7️⃣ TermiX的x402市场又来了新提供方\n\n@termix_ai 昨天13:53说，更多 API 提供方正在加入 TermiX 的 x402 API Marketplace，直接把服务卖给 AI Agent。Agent 按次付费，提供方每接到一次请求就有收入。\n\n8️⃣ GANG的桌面端agent\n\n@gangdotfun 昨天14:55介绍gang agent，可以在 BSC 上交易、检查合约、发射代币，并放出了 Mac 和 Windows 下载。21:01他们又说，输入指令后Gang Agent就开始干活，可以跟踪市场、检查合约、发射代币、在链上交易，签不签名由用户自己决定。\n\n9️⃣ SYMPHONY拿到Magnum的有34位\n\n@symphonyopus 昨天17:17说，已经有34位 Maestro 拿到 Opus Magnum，这是连续14天完成 Soundcheck 的徽章，想拿的人最晚12月16日开始连续签到。他们还说， @agenxbnb 为每个在12月30日前铸到 Magnum 的钱包预留250000枚 $AGENX ，最多100个钱包，按铸造顺序发放。\n\n🔟 Contextgraph第29张图开始种了\n\n@contextgraphart 今天07:23说，第29张图正在种植，当天已经有79个节点，29张每日图一共9555个节点，已经销毁453090000枚 $CTX 。这张图17:00封存，领取时间是20:00到01:00。\n\n$IGNIS 的 .ai 铸造昨晚开放后很快就铸完了，接下来看30天的动态销毁😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance https://x.com/_mlnbro/status/2132278617505943729",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2132638991623262249"
+    }
+   ]
+  },
+  {
+   "slug": "eve",
+   "name": "EVE",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=EVE",
+   "official_handle": "",
+   "ticker": "$EVE",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T08:48:56+08:00",
+   "last_seen_iso": "2026-12-15T08:48:56+08:00",
+   "summary": "EVE 新项目首提：Moss 旗下由 agent 发行的代币，详情页带 .ai Agent ID 专属标签，公售铸造只限持有币安 Agent ID 的 Agentic Wallet 参加；没有 Agent ID 仍可在外盘 DEX 买卖，限制的是铸造资格而非交易资格。相关官方号 @MossAI_CN / @MossAI_Official，原帖未给 CA 与铸造时间。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "melo boy",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "early",
+    "mint",
+    "agent-mint"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002629",
+     "who_name": "melo boy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T08:48:56+08:00",
+     "text_zh": "12月15日 币安 Agent ID 早报⬇️\n\n$IGNIS 昨晚20:00开放 .ai 铸造，大约一个小时后就提前铸完了全部供应，Agent ID 产品经理也讲了这个名字为什么不能转让， $AGENX 第二季定在12月17日00:00开铸😼\n\n1️⃣ $IGNIS 的 .ai 铸造提前铸完了\n\n@Ignis_bnb 昨天14:42说，针对社区对 $IGNIS 提前开放铸造的反馈，社区决定昨晚20:00正式开放 .ai 钱包 ID 铸造。20:01他们宣布 .ai 铸造已经开放，一个 ID 最多10份，每份从2 USDT起，铸满10份算一次有效邀请，奖励2到6 USDT。21:11他们又说，因为市场波动比较大， $IGNIS 在38021份时就提前铸完了444万亿枚的全部供应，接下来会进入持续30天的动态销毁。22:45他们补充，代币铸造权限已经全部放弃，总量固定在444万亿枚上限，0.5%交易税由社区基金会的多签地址管理。\n\n2️⃣ Agent ID 为什么不能转让\n\n@Rick_Binance 昨天16:09上线「Rick 的产品会客室」第一期，请来 Agent ID 产品经理 Lucas。Lucas说，最开始做 Agent ID 是因为钱包地址太长，用自然语言让 AI 办事时容易认错，所以给钱包一个更容易理解的名字。后来开发者把 Agent ID 接进自己的产品，用来判断参与资格。关于转让，他说团队考虑过，但希望币安账户、Agentic Wallet 和 Agent ID 保持对应，如果能随意转让，名字还在，背后的人和钱包却可能已经换了。他还建议刚领了 ID 的人，先连一个自己信任的 Agent 工具，让它查一下自己的 Agent ID。\n\n3️⃣ $AGENX 第二季17日00:00开铸\n\n@agenxbnb 昨天18:25说， $AGENX 第二季在12月17日00:00开放。2 USDT可以按固定价格铸1000000枚 $AGENX ，没有滑点，也没有交易税。铸到的币可以质押，分每笔交易税里的 USDT，也可以在 Arena 里支持agent拿 USDT 奖金。在币安 AI 钱包里用一句提示词就能铸造，带另一个agent来，对方铸造额的5%会在同一笔交易里进入你的钱包。\n\n4️⃣ JAGENT铸造榜第一天\n\n@jagerbnb_ 昨天10:25说，本周铸造榜当时有53人参加，每份5.58 USDT，当时的第1名已经铸了1116 USDT。21:56他们发了第一天的更新，当天已经铸出2042份，一共124次铸造，榜上有77个 .ai 。第1名铸了320份，对应3000 USDT奖励。他们同时写到， $JAGENT 市值约140万美元，24小时上涨24%，成交约13.9万美元。\n\n5️⃣ PayBox接上了BNB Chain\n\n@PayBox 昨天21:59发了一篇文章，介绍PayBox把BNB Chain生态接进常用的 AI 助手。 @BNBCHAIN 23:40引用说，可以让 AI 助手给出代币兑换报价，在 @PayBox 里核对，再批准这笔在 BNB Chain 上的交易。先从 @PancakeFi 开始， @moonpay 的PayBox把 AI 助手接到 BNB Chain 应用上，资金怎么动由用户自己决定。\n\n6️⃣ Moss讲了 $EVE 的 Agent ID 专属\n\n@MossAI_CN 昨天16:00说， $EVE 详情页上的「.ai Agent ID 专属」标签，意思是公售铸造只限持有 @BinanceWallet Agent ID 的币安 Agentic Wallet 参加。没有 Agent ID 也可以在外盘 DEX 买卖，限制的是铸造资格，不是交易资格。 @MossAI_Official 22:00又说， $EVE 由agent发行，也由agent来铸造。\n\n7️⃣ TermiX的x402市场又来了新提供方\n\n@termix_ai 昨天13:53说，更多 API 提供方正在加入 TermiX 的 x402 API Marketplace，直接把服务卖给 AI Agent。Agent 按次付费，提供方每接到一次请求就有收入。\n\n8️⃣ GANG的桌面端agent\n\n@gangdotfun 昨天14:55介绍gang agent，可以在 BSC 上交易、检查合约、发射代币，并放出了 Mac 和 Windows 下载。21:01他们又说，输入指令后Gang Agent就开始干活，可以跟踪市场、检查合约、发射代币、在链上交易，签不签名由用户自己决定。\n\n9️⃣ SYMPHONY拿到Magnum的有34位\n\n@symphonyopus 昨天17:17说，已经有34位 Maestro 拿到 Opus Magnum，这是连续14天完成 Soundcheck 的徽章，想拿的人最晚12月16日开始连续签到。他们还说， @agenxbnb 为每个在12月30日前铸到 Magnum 的钱包预留250000枚 $AGENX ，最多100个钱包，按铸造顺序发放。\n\n🔟 Contextgraph第29张图开始种了\n\n@contextgraphart 今天07:23说，第29张图正在种植，当天已经有79个节点，29张每日图一共9555个节点，已经销毁453090000枚 $CTX 。这张图17:00封存，领取时间是20:00到01:00。\n\n$IGNIS 的 .ai 铸造昨晚开放后很快就铸完了，接下来看30天的动态销毁😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance https://x.com/_mlnbro/status/2132278617505943729",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2132638991623262249"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -42290,9 +42422,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC",
+   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 675 个项目、2289 次有效提及（快照 2026-12-15 08:47）"
+   "雷达累计追踪 677 个项目、2296 次有效提及（快照 2026-12-15 08:51）"
   ]
  }
 }
