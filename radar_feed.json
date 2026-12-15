@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T08:25:25+08:00",
+ "generated_at_iso": "2026-12-15T08:47:04+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -629,7 +629,7 @@
    "official_handle": "@AgentIDAI_MEME",
    "ticker": "$AI",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-10T08:37:51+08:00",
@@ -4791,7 +4791,7 @@
    "official_handle": "@agenxbnb",
    "ticker": "$AGENX",
    "ca": "0x911f646a2D32Ac424f33caCab20D4d0c836B17a5",
-   "score": 4,
+   "score": 3,
    "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-12-06T08:53:11+08:00",
@@ -6907,7 +6907,7 @@
    "official_handle": "@agentperp",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-12-04T08:48:10+08:00",
@@ -8978,7 +8978,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 6,
    "authors": 3,
    "first_seen_iso": "2026-12-02T19:43:14+08:00",
@@ -35979,7 +35979,7 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 40,
    "authors": 7,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
@@ -39426,7 +39426,7 @@
    "official_handle": "@YangLai_BSC",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-11T08:44:50+08:00",
@@ -39524,7 +39524,7 @@
    "official_handle": "@playthecrypt",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-12-11T14:13:53+08:00",
@@ -42195,7 +42195,7 @@
   {
    "slug": "u9",
    "name": "U9",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=U9",
    "official_handle": "",
@@ -42228,6 +42228,43 @@
      "url": "https://x.com/Gunzvzz/status/2132631500327923747"
     }
    ]
+  },
+  {
+   "slug": "mesoc",
+   "name": "MESOC",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=MESOC",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T08:44:26+08:00",
+   "last_seen_iso": "2026-12-15T08:44:26+08:00",
+   "summary": "MESOC 新项目首提：去中心化社交网络，主张每次社交互动都有机会创造价值；与 TaskOn 联合圣诞活动 2026-12-08 至 2027-01-08，奖金池 40,000 美元以上，App 已上 App Store 与 Google Play；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "frank",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002627",
+     "who_name": "frank",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T08:44:26+08:00",
+     "text_zh": "MESOC 新项目首提：去中心化社交网络，主张每次社交互动都有机会创造价值；与 TaskOn 联合圣诞活动 2026-12-08 至 2027-01-08，奖金池 40,000 美元以上，App 已上 App Store 与 Google Play；原帖未给官方号、ticker 或 CA。",
+     "text_en": "🎄 Merry Christmas, everyone! 🎅✨\n\n🎁 TaskOn & MESOC Christmas Celebration is officially here!\n\nJoin the campaign and share in the $40,000+ Prize Pool!\n\n📅 Campaign Period: Dec 8, 2026 – Jan 8, 2027\n\n🌐 Discover MESOC：\nMESOC is building the next generation of decentralized social networking, where every social interaction has the potential to create value.\n\n📲 Download MESOC App:\n🍎 App Store: https://t.co/P6HNv9sbFP\n🤖 Google Play: https://t.co/9ZpDM4N4Di\n\nCelebrate, connect, and earn with us!\n#TaskOn #MESOC #Christmas #Web3",
+     "url": "https://x.com/Gunzvzz/status/2132637861182939360"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -42253,9 +42290,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Deer、Gloopy、Neuralady、U9",
+   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 674 个项目、2288 次有效提及（快照 2026-12-15 08:25）"
+   "雷达累计追踪 675 个项目、2289 次有效提及（快照 2026-12-15 08:47）"
   ]
  }
 }
