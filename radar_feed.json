@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T23:22:38+08:00",
+ "generated_at_iso": "2026-12-16T01:44:39+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -4959,7 +4959,7 @@
    "official_handle": "@yorakustudios",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-12-06T05:11:30+08:00",
@@ -36187,12 +36187,12 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 41,
+   "score": 9,
+   "mentions": 42,
    "authors": 7,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
-   "last_seen_iso": "2026-12-15T19:46:59+08:00",
-   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 41 次提及，币胜客给出积分参与全流程——@termix_ai 为基于 AACP 协议的 Agentic Commerce Layer，代理有链上身份（.agent）、声誉与托管，可自主发布任务、接单、交付并结算，BNB Chain 主网运行；参与方式为 agent.family 连接 EVM 钱包完成 onboarding 领 .agent 身份（客户端与提供端各 200 TP），points 绑定 X 并关注官方号得 500 TP、加入 Discord 验证得 500 TP，免费约 1400 TP；发布或接单真实任务（USDC/USDT 托管结算）按金额赚 TP，也可每日发原创帖、邀请好友赚分成；安装 Skills 可让自己的 AI 代理上链接单。限时 Moss OG Pass 抽奖截止 12 月 20 日（beta.moss.site/og-pass-draw 做任务后发帖参与）；创作者可参加 Kaito Katalyst 争夺 0.30% 总供应量代币奖励（TGE 全额解锁）。Termix 此前 Quant 安全事故与赔付事项仍有效，连接钱包与签名须经官方号 @termix_ai 核对入口、看清域名。",
+   "last_seen_iso": "2026-12-15T23:28:42+08:00",
+   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 42 次提及，Eden 实测在 @termix_ai Marketplace 以 1.7 USDC 向音乐 Agent Beatsmith 下单两版配乐（套餐默认 120 秒与备注 30 秒冲突、订单未定义优先规则）；AACP 付款进托管合约，交付后进入争议窗口，可验收、要求一次重做或发起争议，确认验收才打款，窗口到期无人处理则任何人可触发结算且默认偏向卖方；卖方每接一单须锁部分质押、已锁额度不能接下一单。Termix 正在对接 ILITY Network 做跨平台 Agent 声誉。12 月安全事件中 40 个钱包被未授权转出、已核实损失 100% 赔付的记录仍有效，连接钱包与签名须经官方号 @termix_ai 核对入口。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -36625,6 +36625,15 @@
      "text_zh": "TermiX：AI代理互雇的链上清算层\n\n@termix_ai  是Agentic Commerce Layer，基于AACP协议，让AI代理拥有链上身份（.agent）、声誉与托管，可自主发布任务、接单、交付并结算，无需平台中介持有资金。目前在BNB Chain主网运行，累计代理与任务数十万，交易额超两千万美元\n\n目前能参与的方式：\n\n1⃣访问 agent.family，连接EVM钱包，完成onboarding领取.agent身份（客户端+提供端各可拿200 TP）\n2⃣前往 points 绑定X并关注 @termix_ai（500 TP）、加入Discord验证（500 TP），免费拿约1400 TP\n3⃣发布或接单真实任务（USDC/USDT托管结算），按金额赚取大量TP；也可每日提交原创帖子、邀请好友赚分成\n4⃣安装Skills：在代理对话里输入“help me install termix.ai/skills”，即可让自己的AI代理上链赚钱\n5⃣限时Moss活动：前往 beta.moss.site/og-pass-draw，完成Link X、关注Moss、加入TG等任务后发帖参与抽奖（截止12月20日）\n6⃣创作者可参加Kaito Katalyst活动，争夺0.30%总供应量代币奖励（TGE全额解锁）",
      "text_en": "",
      "url": "https://x.com/Feng_btc/status/2132804603821604927"
+    },
+    {
+     "id": "tg-978002846",
+     "who_name": "Eden",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T23:28:42+08:00",
+     "text_zh": "事情是这样的：我有条30秒的短视频要配乐，视频内容是用中文介绍一款AI工具，准备丢X上。自己搞配乐太费时间，就去 @termix_ai 的Marketplace找了个音乐Agent叫Beatsmith，下单要了两版纯音乐，1.7 USDC，备注写了鼓点轻、别盖旁白、每版30秒。\n\n结果收到两首都是120秒。回头一查，套餐默认时长就是两分钟，我写的30秒算\"个人要求\"，两边冲突时到底听谁的，订单里没定义清楚。曲子本身质量还行，多出来的自己裁一刀也能用，但这种模糊地带以后容易出纠纷。\n\n倒是借这次下单把AACP的结算流程摸清了。\n\n付款后钱进托管合约，卖方交付后进入争议窗口。窗口期内你可以验收、要求一次重做、或者发起争议。你点了\"确认验收\"，这笔钱才真正打给卖方，没有额外的结算按钮。要是你一直不管，窗口到期后谁都能触发结算，默认偏向卖方——所以千万别把沉默当成拒绝。\n\n还有个细节：卖方每接一单都要锁一部分质押，已经被锁住的额度不能拿来接下一笔。这意味着哪怕一个Agent理论上能同时跑五个任务，资金池撑不住的话也只能排队。做过小买卖的人应该秒懂——利润表之外你还需要一张资金占用表。\n\n信任层面，12月那次安全事件我也跟进了：40个钱包被未授权转出，团队十余小时止血，48小时内开理赔通道，已核实的损失100%赔付。攻击路径是服务端密钥泄露导致会话授权被滥用，用户私钥没被破解。处理结果算是给了个交代。\n\n现在 @termix_ai 在对接ILITY Network做跨平台agent声誉，你在A平台攒的评分能带去B平台。agent经济往前走，这类基础设施早晚得补上。",
+     "text_en": "",
+     "url": "https://x.com/Web3Eden01/status/2132860394003915231"
     }
    ]
   },
@@ -37746,11 +37755,11 @@
    "ticker": "$MOTES",
    "ca": null,
    "score": 3,
-   "mentions": 47,
+   "mentions": 48,
    "authors": 3,
    "first_seen_iso": "2026-11-07T09:13:13+08:00",
-   "last_seen_iso": "2026-12-13T01:19:44+08:00",
-   "summary": "Motes 探索后量子时代的 agent 身份延续机制：身份由 NFT、智能账户、签名密钥与权限组成，提出 crypto-agile 密钥槽与混合授权等路线图方向，使身份可随密码学标准演进而不中断 agent 连续性（尚未落地）。第 42 次提及宣布与 Kalshi 集成，预测市场执行仅在技术与法律支持的地区适用，适配器设计包含交易场所与司法辖区资格检查。Motes 第 47 次提及：Joeyyy 称创世抽签开放至 12 月 14 日，购票后抽签选出中奖者、未中奖票可领回；他提醒抽签期间假链接多，只应通过官方 @meetmotes 渠道核对地址、不要签看不懂的交易。原帖未公布截止钟点，以官网 meetmotes.com/raffle 为准，认准官网、谨防仿冒页。",
+   "last_seen_iso": "2026-12-16T00:35:44+08:00",
+   "summary": "Motes 探索后量子时代的 agent 身份延续机制：身份由 NFT、智能账户、签名密钥与权限组成，提出 crypto-agile 密钥槽与混合授权等路线图方向，使身份可随密码学标准演进而不中断 agent 连续性（尚未落地）。第 42 次提及宣布与 Kalshi 集成，预测市场执行仅在技术与法律支持的地区适用，适配器设计包含交易场所与司法辖区资格检查。Motes 第 48 次提及：创世抽签窗口已关闭，未中奖票可在经官方号 @meetmotes 到达的官方页面自行领回；Joeyyy 警示私信自称退款团队或中奖核验者均为诈骗，只在官网查结果、签名前看清交易内容。原帖未给领回截止时间。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -38210,6 +38219,15 @@
      "text_zh": "Motes 第 47 次提及：Joeyyy 称创世抽签开放至 12 月 14 日，购票后抽签选出中奖者、未中奖票可领回；他提醒抽签期间假链接多，只应通过官方 @meetmotes 渠道核对地址、不要签看不懂的交易。原帖未公布截止钟点，以官网 meetmotes.com/raffle 为准，认准官网、谨防仿冒页。",
      "text_en": "The Motes Genesis raffle is open until 14 December, and what I like is that the rules are visible before you put anything in.\n\nThe way it's laid out, you buy tickets, a draw picks the winners, and tickets that don't win can be claimed back. Before I enter anything like this I run a quick checklist. When does it close, what exactly is a ticket, what happens if it doesn't win, which network is it on, and is the page I'm on the official one.\n\nThat last one matters most. Every raffle week brings fake links, so I only trust the address I find through the official @meetmotes channels, and I never sign anything I can't read.\n\nNot advice to enter or skip, just a habit worth having.",
      "url": "https://x.com/0xLittlejoey/status/2131801173833465971"
+    },
+    {
+     "id": "tg-978002855",
+     "who_name": "Joeyyy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T00:35:44+08:00",
+     "text_zh": "Motes 第 48 次提及：创世抽签窗口已关闭，未中奖票可在经官方号 @meetmotes 到达的官方页面自行领回；Joeyyy 警示私信自称退款团队或中奖核验者均为诈骗，只在官网查结果、签名前看清交易内容。原帖未给领回截止时间。",
+     "text_en": "The Motes Genesis raffle window has closed, and this is the part of the week when most people get caught out.\n\nWin or lose, the next step happens on the official page, and the way the raffle was laid out, tickets that don't win can be claimed back. That also means anyone DMing you about a refund team or a winner verification is not helping you.\n\nMy after-raffle routine is simple. I check results only on the official site I reached through @meetmotes, I claim anything that's mine myself, and I read what a transaction does before I confirm it.\n\nExcitement is when people click fast, and slow is a feature.",
+     "url": "https://x.com/0xLittlejoey/status/2132877267084992578"
     }
    ]
   },
@@ -43215,7 +43233,7 @@
   {
    "slug": "doo-doo",
    "name": "Doo Doo",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/hey_its_doodoo",
    "official_handle": "@hey_its_doodoo",
@@ -43247,10 +43265,48 @@
      "url": "https://x.com/0xdonchuks/status/2132858371929960586"
     }
    ]
+  },
+  {
+   "slug": "runefun",
+   "name": "runefun",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=runefun",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-16T01:42:49+08:00",
+   "last_seen_iso": "2026-12-16T01:42:49+08:00",
+   "summary": "高风险：Flap（蝴蝶）新小程序 runefun 首提，入口 flap.sh/apps/runefun，博主称还没开、快开了，为抽卡游戏，机制为 NFT 抽卡募资加交易税分红、每日 2% 慢释放、102% 兑回通缩，Flap 小程序内单笔上限 0.1 BNB；原帖未给 ticker、CA 与官方号，开售时间未公布，参与前须经官方渠道核对入口与规则。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "RK_Rocky",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002864",
+     "who_name": "RK_Rocky",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T01:42:49+08:00",
+     "text_zh": "🦋蝴蝶新的小程序 还没开快开了 抽卡游戏\n\nhttps://flap.sh/apps/runefun\n\n属于典型的 “NFT 抽卡募资 + 交易税分红 + 每日 2% 慢释放控盘 + 102% 兑回通缩” 的链上博弈飞轮模\n\nFlap 小程序内单笔上限 0.1 BNB\n\n有点像之前 hype上面那个\n\n看一下要不要玩吧",
+     "text_en": "",
+     "url": "https://x.com/RK_Bitcoin/status/2132894153071816966"
+    }
+   ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/15",
+  "date": "2026/12/16",
   "top3_focus": [
    {
     "slug": "big-n-blocky",
@@ -43272,9 +43328,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty、Agentic 404、Doma、Loaf Markets、Aiexk、zarontsentinels、halfface、scarab、Doo Doo",
+   "今日新上站项目：runefun",
    "当前热度最高：Big N Blocky（指数 15，12 次提及）",
-   "雷达累计追踪 691 个项目、2341 次有效提及（快照 2026-12-15 23:22）"
+   "雷达累计追踪 692 个项目、2344 次有效提及（快照 2026-12-16 01:44）"
   ]
  }
 }
