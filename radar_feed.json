@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T12:24:37+08:00",
+ "generated_at_iso": "2026-12-15T13:16:06+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -2083,7 +2083,7 @@
    "official_handle": "@ama_protocol",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-08T12:15:57+08:00",
@@ -39968,7 +39968,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-11T22:40:04+08:00",
@@ -40115,7 +40115,7 @@
    "official_handle": "@XLayerOfficial",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-12T12:15:29+08:00",
@@ -40161,7 +40161,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-12T12:43:02+08:00",
@@ -42024,16 +42024,20 @@
    "official_handle": "@nullkin_NFT",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 7,
+   "mentions": 3,
+   "authors": 2,
    "first_seen_iso": "2026-12-14T18:31:02+08:00",
-   "last_seen_iso": "2026-12-14T18:31:02+08:00",
-   "summary": "Nullkin 新项目首提：BSC 像素 NFT，总量 1 万，官方号 @nullkin_NFT；白名单申请开放，做社交任务、发 X 提交后等审核，不一定能拿到白名单，入口 nullkin.xyz；原帖未给 ticker、合约地址与铸造时间/价格。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-15T12:55:34+08:00",
+   "summary": "Nullkin 第3次提及：Chuk$ 已注册白名单，Signal 编号 2571，官方号 @nullkin_NFT，入口 nullkin.xyz；原帖未给 ticker、合约地址与铸造时间/价格。累计 3 次提及、2 人提及。",
    "handles": [
     {
      "name": "Kithe",
      "id": "@kuk47377341"
+    },
+    {
+     "name": "Chuk$",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -42049,6 +42053,24 @@
      "text_zh": "申请下这个 @nullkin_NFT\n\nBsc上的像素 NFT 总量 1 万\n\n几个社交假任务 发x提交即可\n\n还得等审核 不一定能拿到白单 先申请 拿到再说\n\n链接：https://nullkin.xyz  dyor⚠️",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2132423107025760580"
+    },
+    {
+     "id": "tg-978002677",
+     "who_name": "Chuk$",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T12:55:00+08:00",
+     "text_zh": "Nullkin 第2次提及：白名单申请已开放，10000 个 NULLKIN archivists 将登陆 BNB Chain，入口 nullkin.xyz，评论区可留 0x 地址；原帖未给 ticker、合约地址与铸造时间/价格。",
+     "text_en": "WL applications are LIVE 🟡\n\n10,000 NULLKIN archivists are coming to BNB Chain, and not everyone gets in.\n\nApply → https://nullkin.xyz\n\nDrop your \"0x\" bellow 👇",
+     "url": "https://x.com/0xdonchuks/status/2132700918629974265"
+    },
+    {
+     "id": "tg-978002680",
+     "who_name": "Chuk$",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T12:55:34+08:00",
+     "text_zh": "Nullkin 第3次提及：Chuk$ 已注册白名单，Signal 编号 2571，官方号 @nullkin_NFT，入口 nullkin.xyz；原帖未给 ticker、合约地址与铸造时间/价格。",
+     "text_en": "I just registered for the @nullkin_NFT whitelist 📡\n\nSignal Nº 2571 — keep the signal alive.\n\nhttps://nullkin.xyz",
+     "url": "https://x.com/0xdonchuks/status/2132701069729821106"
     }
    ]
   },
@@ -42283,16 +42305,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-15T07:22:51+08:00",
-   "last_seen_iso": "2026-12-15T07:22:51+08:00",
-   "summary": "Neuralady mint 尚未打完，博主早晨铸了两张、gas 不到 4 美元，现价约有接近 4 倍利润，但当前 mint 一张的 gas 已升至约 10 美元；原帖未给官方号、ticker、CA 或入口。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-15T13:00:07+08:00",
+   "summary": "Neuralady 第2次提及：公开 mint 已开放，入口 neuralady.xyz 与 OpenSea collection/neuralady；上线庆祝活动称由 Grok 在 12 小时内选 20 人分 500 美元，需转发并留 EVM 地址。原帖未给官方号、ticker、CA 与铸造价。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "迪尔Dir.",
      "id": "@gn_zebraleyuan"
+    },
+    {
+     "name": "Chuk$",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -42308,6 +42334,15 @@
      "text_zh": "Neuralady这个项目早晨起来只mint了两张，gas不到4u，价格刚才一看差不多有接近4倍的利润。\n\n现在虽然还没打完但是gas有点高，mint一张代币要10u左右的gas",
      "text_en": "",
      "url": "https://x.com/gn_zebraleyuan/status/2132617333168562238"
+    },
+    {
+     "id": "tg-978002681",
+     "who_name": "Chuk$",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T13:00:07+08:00",
+     "text_zh": "Neuralady 第2次提及：公开 mint 已开放，入口 neuralady.xyz 与 OpenSea collection/neuralady；上线庆祝活动称由 Grok 在 12 小时内选 20 人分 500 美元，需转发并留 EVM 地址。原帖未给官方号、ticker、CA 与铸造价。",
+     "text_en": "Mint is Open For Public:\nhttps://neuralady.xyz\n\nhttps://opensea.io/collection/neuralady\n\nTo Celebrate our Launch @grok Choose 20 winners to split 500$ in 12 hours\n\n- Retweet \n- Drop Your EVM",
+     "url": "https://x.com/0xdonchuks/status/2132702211108962737"
     }
    ]
   },
@@ -42574,7 +42609,7 @@
   {
    "slug": "mee",
    "name": "MEE",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/MeeCoin_io",
    "official_handle": "@MeeCoin_io",
@@ -42607,6 +42642,43 @@
      "url": "https://x.com/Gunzvzz/status/2132692632518476247"
     }
    ]
+  },
+  {
+   "slug": "anodosfinance",
+   "name": "AnodosFinance",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=AnodosFinance",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T13:15:03+08:00",
+   "last_seen_iso": "2026-12-15T13:15:03+08:00",
+   "summary": "AnodosFinance 首提：主打隐私与资产所有权的银行类服务，已登陆 Solana dApp 商店；Seeker 赛季合作活动，注册、存入至少100美元并完成一笔交易可领 PAXG 奖励（前100名10美元、后续900名5美元），Seeker 用户3个月内享推荐收益10%分成。原帖未给官方号、ticker、CA，活动有名额上限、需自行评估存入风险。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002684",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T13:15:03+08:00",
+     "text_zh": "Seeker 赛季新合作，联动 AnodosFinance\n\n主打隐私与资产所有权的银行类服务\n\n现已登陆 Solana dApp 商店\n\n活动规则：完成注册、存入≥100 美元并完成一笔交易，即可领取奖励\n\n- 前 100 名：价值 10 美元 PAXG\n- 后续 900 名：价值 5 美元 PAXG\n\n额外福利：全部 Seeker 用户，3 个月内享受推荐收益 10% 分成。\n\n活动有名额上限，奖励发放、链上交互存在风险，DYOR",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2132705963962700077"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -42632,9 +42704,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE",
+   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance",
    "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 681 个项目、2306 次有效提及（快照 2026-12-15 12:24）"
+   "雷达累计追踪 682 个项目、2310 次有效提及（快照 2026-12-15 13:16）"
   ]
  }
 }
