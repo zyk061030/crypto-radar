@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T21:15:59+08:00",
+ "generated_at_iso": "2026-12-15T21:51:05+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -13790,12 +13790,12 @@
    "official_handle": "@secretwiz_rgb",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 12,
+   "score": 3,
+   "mentions": 13,
    "authors": 2,
    "first_seen_iso": "2026-11-26T05:54:09+08:00",
-   "last_seen_iso": "2026-12-11T07:00:07+08:00",
-   "summary": "【高风险】SecretWiz 是新项目：RGB 像素巫师 UDA NFT，白名单免费铸预告 11/28，官网 secretwiz.xyz 已开放白名单登记。观心☯️（@8x8x8_x）11/26 05:54 在 BTC 生态日报 No.057 里发帖挖出（第 1 次提及，雷达首次收录）。⚠️ 混淆警示：日报明确警告切勿与 Shielded Wizards（@ShieldedWizBTC）混淆，称其为山寨新盘；参与前务必核对官方账号 @secretwiz_rgb 与官网 secretwiz.xyz。官方账号 @secretwiz_rgb（日报点名），卡片链接直链官方号。无 ticker / CA。第 2、3 次提及已随攒批计入。二姐（@erjie22）12/02 20:01 第 4 次提及：打 SecretWiz 需用 MASKED 钱包把公开余额转入 RGB 余额，公售 3u＋封装费 1.5u，入口 maskedwallet.com/rgb/launchpad/secretwiz。LiuXing（@ETH116688）12/02 20:39 第 5 次提及（新提及者）：开铸前 20 多分钟提醒——充值到 MASKED 钱包，别忘了同步区块、转入 RGB 余额，mint 直达链接 maskedwallet.com/rgb/launchpad/secretwiz。Cloris牛输记（@CLORIS88888）12/03 03:06 第 6 次提及已随攒批计入。观心☯️（@8x8x8_x）12/03 07:33 在 BTC 生态日报 No.064 里第 7 次提及：SecretWiz 已在 MASKED 开铸，4888 张、每钱包最多 2 张。LiuXing（@ETH116688）12/03 07:50 第 8 次提及：mint 只剩几百个，$WIZ 按稀有度分配——巫师越稀有、分配越多。LiuXing（@ETH116688）12/03 23:07 第 9 次提及：$WIZ 空投额度查询已开放，secretwiz.xyz 可查分配，MASKED NFT 市场已开。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 10 次提及：已售罄（12/3 14:39，4,888 张铸完），Grimoire 已上线，可查特质、稀有度与 $WIZ 份额；总量 2100 万枚、90% 按稀有度分给持有人。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 11 次提及：$WIZ 快照定在 2026-12-15 13:00 UTC（北京 21:00），按快照时持有的 SecretWiz NFT 算份额、可查预计份额，领取未开。累计 11 次提及、4 人提及。SecretWiz 第 12 次提及：官号称把版税攒下的 sats 自行再配一份、翻倍投入 WIZ 流动性，目标 WIZ/USDT 池；自称当日 31 笔成交、累计 400 笔。快照仍为 2026-12-15 21:00（北京）。",
+   "last_seen_iso": "2026-12-15T21:23:14+08:00",
+   "summary": "【高风险】SecretWiz 是新项目：RGB 像素巫师 UDA NFT，白名单免费铸预告 11/28，官网 secretwiz.xyz 已开放白名单登记。观心☯️（@8x8x8_x）11/26 05:54 在 BTC 生态日报 No.057 里发帖挖出（第 1 次提及，雷达首次收录）。⚠️ 混淆警示：日报明确警告切勿与 Shielded Wizards（@ShieldedWizBTC）混淆，称其为山寨新盘；参与前务必核对官方账号 @secretwiz_rgb 与官网 secretwiz.xyz。官方账号 @secretwiz_rgb（日报点名），卡片链接直链官方号。无 ticker / CA。第 2、3 次提及已随攒批计入。二姐（@erjie22）12/02 20:01 第 4 次提及：打 SecretWiz 需用 MASKED 钱包把公开余额转入 RGB 余额，公售 3u＋封装费 1.5u，入口 maskedwallet.com/rgb/launchpad/secretwiz。LiuXing（@ETH116688）12/02 20:39 第 5 次提及（新提及者）：开铸前 20 多分钟提醒——充值到 MASKED 钱包，别忘了同步区块、转入 RGB 余额，mint 直达链接 maskedwallet.com/rgb/launchpad/secretwiz。Cloris牛输记（@CLORIS88888）12/03 03:06 第 6 次提及已随攒批计入。观心☯️（@8x8x8_x）12/03 07:33 在 BTC 生态日报 No.064 里第 7 次提及：SecretWiz 已在 MASKED 开铸，4888 张、每钱包最多 2 张。LiuXing（@ETH116688）12/03 07:50 第 8 次提及：mint 只剩几百个，$WIZ 按稀有度分配——巫师越稀有、分配越多。LiuXing（@ETH116688）12/03 23:07 第 9 次提及：$WIZ 空投额度查询已开放，secretwiz.xyz 可查分配，MASKED NFT 市场已开。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 10 次提及：已售罄（12/3 14:39，4,888 张铸完），Grimoire 已上线，可查特质、稀有度与 $WIZ 份额；总量 2100 万枚、90% 按稀有度分给持有人。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 11 次提及：$WIZ 快照定在 2026-12-15 13:00 UTC（北京 21:00），按快照时持有的 SecretWiz NFT 算份额、可查预计份额，领取未开。累计 11 次提及、4 人提及。SecretWiz 第13次提及：巫师 NFT（官方号 @secretwiz_rgb）代币可登记锁定，总量2100万枚、90%分给 NFT 持有者；北京时间2026-12-17 21:00截止登记，连接 MASKED 钱包查看稀有度与代币额度、签名登记锁定，无需手续费。签名登记前认准官方入口、核对签名内容。",
    "handles": [
     {
      "name": "guanxin",
@@ -13816,6 +13816,10 @@
     {
      "name": "观心☯️",
      "id": "@8x8x8_x"
+    },
+    {
+     "name": "LiuXing",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -13930,6 +13934,15 @@
      "text_zh": "BTC 生态日报 No.072｜12.11\n\n今天最大的事：UniSat 开了 RGB 公测，先在 Signet 测试网上试收发和发行 RGB 测试资产，测试到 12 月 17 日。RGBStone 公布第三家合作方 MASK/OFF，盲盒已经能开。\n\n1⃣ UniSat：RGB 公测开了，先在 Signet 上试 @unisat_wallet ⭐⭐⭐\n\n北京 12/10 18:26，@unisat_wallet 发帖：UniSat 钱包现在支持 RGB，可以在 Bitcoin Signet 上收发 RGB 测试资产，也能用 UniSat Inscribe 发行自己的测试资产。测试时间 12 月 10 日到 17 日。\n\n怎么试：把 UniSat 钱包更新到 v1.9.0，右上角切到 Bitcoin Signet，在 Assets → RGB 里点 Enable RGB，再去 Signet 水龙头领点测试币。收的时候不是给地址，是在钱包里生成一张 RGB invoice 发给对方。教程：docs.unisat.io/misc/articles/…\n\n官方的说法是，USDT 会以桥接 RGB 资产的形式上比特币，主网上线后在 UniSat 里收发的步骤跟这次测试的一样。这次测试里的币（包括付手续费用的 BTC）都是测试网资产，没有价值，测试里也没有 USDT。主网 USDT 还是没给新日期。\n\n同一天 19:18，MASKED 开发者 @ratsonchain 发帖，说已经在 Signet 上把 RGB USDT 从 MASKED 转到了 UniSat。（钱包先能试了，主网上的 U 还得等）\n\n官帖：x.com/unisat_wallet/…\n\n2⃣ RGBStone：第三家合作方 MASK/OFF，盲盒已开 @RGB_Stone ⭐⭐⭐\n\n后续。昨天雷达写的是 48 小时内拍快照。快照已在 2026-12-10 03:51:28 UTC（北京 11:51）拍完。北京 12/10 22:13，@RGB_Stone 公布第三家合作方 @MaskOff_BTC：拿到 900 个免费铸造名额（官称占对方总量 10% 以上），另有几千个 40% OFF、20% OFF 白名单名额，都通过盲盒免费送。入口：rgbstone.com/campaigns/mask…\n\n按积分分三档盒子：Flare 盒 100% 中，Forge 盒总中奖率 62.2%，Iron 盒 20%、没有免费铸造。早期白名单支持者就算不持有 RGBStone，也能领 1 个 Iron 盒，先到先得。开盒要签一次 BTC 钱包（0 Gas）。开盒和转赠截止看活动页倒计时，到点没开的盒子销毁，官帖没写具体几点。\n\nSatSea 接口：地板约 36,600 sats（昨约 40,000），封存约 6,050 枚、3,712 人（昨约 6,002／3,676）。\n\n3⃣ The Eyes：铸造临时暂停，要再压图、去掉平台费 @TheEyesBTC ⭐⭐\n\n后续。昨天写的是公开铸已开。北京 12/10 06:29，@TheEyesBTC 发帖说铸造费用太高，先临时暂停铸造，接着压缩作品，并争取把平台费整个去掉。已经铸了的不受影响。第一只 Ape 已经出了，剩下 9 只还按原计划留在这次铸造里。什么时候重开，只说了 More soon。\n\n（12/9 还在开铸，12/10 早上先停了）\n\n4⃣ Satlings：买单墙开了，领取官称 12 月 16 日 @SatlingsRGB ⭐⭐\n\n后续。北京 12/11 04:01，@SatlingsRGB 发帖说买单墙开了：存入 BTC、挂买单，在 12 月 16 日领取开放前看着墙堆起来，第一批卖家会碰上已经在等的买单。入口：trade.satlings.xyz\n\n北京 12/10 22:37 又开了 10 万 $SATLINGS 抽奖，10 人平分、每人 1 万，回复里贴自己的 Satling 就能参加，快照后抽，奖金领取开了再发。12/10 13:40 官号讲了一条规则：快照时，挖矿的钱包得真拿着那个 Satling，挖到的才算；已经看到同一个金色被好几个钱包报上来了。\n\n快照仍是区块 980,000。至交稿时比特币高度 979,602，还差约 398 块（昨约 529）。\n\n凌晨官号连发两条打假：一个叫「SatlingsXyz OFFICIAL SUPPORT」的 Telegram 群，6,515 人，实时复制官方消息装官方，还在推「wallet fix」链接，官号说那是盗币链接。领取只在 trade.satlings.xyz。\n\nSatSea 接口：地板约 9,000 sats（昨约 10,500），封存约 1,919 枚、829 人（昨约 1,863／804）。\n\n📡 雷达\n· Stacks：官号说 4.1 已在比特币区块 979,500 激活，新合约只能用 Clarity 7，持有人不用操作。11 月写过它的升级投票，这次是激活落地\n· UniSat 创始人 @lorenzonical：brc-20 单步转账投票结果，支持开启的是维持现状的三倍，会按结果调开发优先级，没说已经打开\n· SecretWiz：官号说版税攒下的 sats 自己再配一份，翻倍拿去做 $WIZ 流动性，目标 WIZ/USDT 池；自称今天 31 笔成交、累计 400 笔\n· Qrystal（@QrystalRGB）：白名单接口显示铸造已开（北京 12/10 19:00 起），总量 21,000，公售 6,430 sats。站点自己写着实验性、未审计，Qrystal 在钱包和浏览器里看不到，vault 文件丢了资产就冻死。官号帖写过 113 minted，接口没给已铸数\n· $RGB 水龙头：现约已领 203.28M／210M（约 96.8%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nUniSat 这边能在测试网把 RGB 流程走一遍，主网 USDT 还没给日子。The Eyes 嫌费用高先停了。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2131162053004148831"
+    },
+    {
+     "id": "tg-978002808",
+     "who_name": "LiuXing",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T21:23:14+08:00",
+     "text_zh": "巫师NFT @secretwiz_rgb 代币可以登记 锁定了\n\n总量2100 万枚 $WIZ，90% 分给NFT持有者\n\n北京时间 12月17日 · 21:00  截止 登记锁定\n\n连接 MASKED 钱包\n查看稀有度和代币额度\n签名登记锁定 不需要任何手续费",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2132828826099179807"
     }
    ]
   },
@@ -43017,7 +43030,7 @@
   {
    "slug": "zarontsentinels",
    "name": "zarontsentinels",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=zarontsentinels",
    "official_handle": "",
@@ -43051,6 +43064,43 @@
      "url": "https://x.com/awenwenfeng/status/2132826600878273014"
     }
    ]
+  },
+  {
+   "slug": "halfface",
+   "name": "halfface",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=halfface",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T21:49:04+08:00",
+   "last_seen_iso": "2026-12-15T21:49:04+08:00",
+   "summary": "halfface 新项目首提：博主称这个也打得很快，入口 halfface.app，抱怨没出能赚钱的、防身防到 gas 都没了；原帖未给官方号、ticker、CA 或具体机制，参与前先经官方渠道核对入口并算清 gas 成本。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Reboot.Btc 🪑",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002815",
+     "who_name": "Reboot.Btc 🪑",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T21:49:04+08:00",
+     "text_zh": "这个也打好快\n\nhttps://halfface.app/\n\n能不能出点可以赚钱的 \n\n人晕了 防身防到gas都没了",
+     "text_en": "",
+     "url": "https://x.com/Reboottttttt/status/2132835329170346129"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -43076,9 +43126,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty、Agentic 404、Doma、Loaf Markets、Aiexk、zarontsentinels",
+   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty、Agentic 404、Doma、Loaf Markets、Aiexk、zarontsentinels、halfface",
    "当前热度最高：Big N Blocky（指数 15，12 次提及）",
-   "雷达累计追踪 688 个项目、2330 次有效提及（快照 2026-12-15 21:15）"
+   "雷达累计追踪 689 个项目、2332 次有效提及（快照 2026-12-15 21:51）"
   ]
  }
 }
