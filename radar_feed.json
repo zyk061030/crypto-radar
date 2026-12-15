@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T17:02:49+08:00",
+ "generated_at_iso": "2026-12-15T17:45:11+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -34503,11 +34503,11 @@
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 7,
+   "mentions": 8,
    "authors": 3,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
-   "last_seen_iso": "2026-12-14T08:56:54+08:00",
-   "summary": "BortOnBsc（@BortOnBsc）列出自家 Agent 栈：BAP-578 管 Agent 所有权、ERC-8004 管身份、x402 管支付、ERC-8183 管任务，加 Living Brain 做持久记忆。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @BortOnBsc）。原帖没给 ticker / CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：$BORT 做成 Claude Code 插件，可浏览/查看/铸造 Agent，官号称技能不索取私钥，安装走 /plugin marketplace add BORT-AGENTS/bort-skills。第 3 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：应用更新，可直接用 BinanceWallet 登录；做 3D Agent 可先预览再创建。第 4 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：上线币安 Agentic Wallet 登录（对应 skill 0.3.2 与 baw CLI 1.13.0），在币安 App 里确认并输入配对码后，每次铸造、付款和雇佣都由自己的钱包签名。累计 4 次提及、1 人提及。BortOnBsc 第 7 次：发布 51 秒教程介绍与 @livingbrain 合作的可携带链上 agent 记忆，可向 agent 提供事实、目标或规则，agent 也记录其链上行为；仅持有人可打开记忆，可随时导出、删除或关闭，新 agent 默认开启。官方号 @BortOnBsc，ticker 按历史填 null，原帖未给 CA。",
+   "last_seen_iso": "2026-12-15T17:40:58+08:00",
+   "summary": "BortOnBsc（@BortOnBsc）列出自家 Agent 栈：BAP-578 管 Agent 所有权、ERC-8004 管身份、x402 管支付、ERC-8183 管任务，加 Living Brain 做持久记忆。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @BortOnBsc）。原帖没给 ticker / CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：$BORT 做成 Claude Code 插件，可浏览/查看/铸造 Agent，官号称技能不索取私钥，安装走 /plugin marketplace add BORT-AGENTS/bort-skills。第 3 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：应用更新，可直接用 BinanceWallet 登录；做 3D Agent 可先预览再创建。第 4 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：上线币安 Agentic Wallet 登录（对应 skill 0.3.2 与 baw CLI 1.13.0），在币安 App 里确认并输入配对码后，每次铸造、付款和雇佣都由自己的钱包签名。累计 4 次提及、1 人提及。BortOnBsc 第 8 次：BNB Chain 新 L1 Devnet-3 已上线，账户可自行选择开启后量子签名且无需更换原地址，另有经 TEE 网关打包提交相关交易等更新；BORT 一直公开跟进后量子签名这条线。官方号 @BortOnBsc，ticker 按历史填 null，原帖未给 CA。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -34589,6 +34589,15 @@
      "text_zh": "BortOnBsc 第 7 次：发布 51 秒教程介绍与 @livingbrain 合作的可携带链上 agent 记忆，可向 agent 提供事实、目标或规则，agent 也记录其链上行为；仅持有人可打开记忆，可随时导出、删除或关闭，新 agent 默认开启。官方号 @BortOnBsc，ticker 按历史填 null，原帖未给 CA。",
      "text_en": "12月14日 币安 Agent ID 早报⬇️\n\n$IGNIS 昨晚19:59正式上线，SYMPHONY昨晚20:00对所有币安 Agent ID 开放购买，JAGENT本周拿出25000 USDT做铸造奖励， $AGC 也公布了16.31亿枚的销毁😼\n\n1️⃣ $IGNIS 上线了\n\n@Ignis_bnb 昨晚19:59宣布 $IGNIS…",
      "url": "https://x.com/_mlnbro/status/2132278617505943729"
+    },
+    {
+     "id": "tg-978002761",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T17:40:58+08:00",
+     "text_zh": "Devnet-3 已经在 BNB Chain 新 L1 上线了，这次最值得看的是后量子签名，而一直公开说要跟上这条线的，就有 $BORT 。\n\n@BNBChainDevs 说，现在账户可以自己选择开启后量子签名，原来的地址不用换。其他更新还有通过 TEE 网关把相关交易打包提交，支持的 ERC-20…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2132772846640460257"
     }
    ]
   },
@@ -40284,7 +40293,7 @@
    "official_handle": "@bignblocky",
    "ticker": null,
    "ca": null,
-   "score": 21,
+   "score": 15,
    "mentions": 12,
    "authors": 4,
    "first_seen_iso": "2026-12-12T15:57:06+08:00",
@@ -42816,7 +42825,7 @@
   {
    "slug": "doma",
    "name": "Doma",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Doma",
    "official_handle": "",
@@ -42850,6 +42859,44 @@
      "url": "https://x.com/kuk47377341/status/2132762839412568269"
     }
    ]
+  },
+  {
+   "slug": "loaf-markets",
+   "name": "Loaf Markets",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Loaf%20Markets",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T17:44:01+08:00",
+   "last_seen_iso": "2026-12-15T17:44:01+08:00",
+   "summary": "Loaf Markets 新项目首提：把一张 H100 每小时实际租出去的租金价格做成永续合约，租金涨跌可做多做空；现开放主网早期候补申请，入选者参加总奖池 15,000 美元的交易赛，入口 waitlist.loafmarkets.com。原帖未给官方号、ticker 或 CA，参与前经官网核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@kuk47377341"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002765",
+     "who_name": "Kithe",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-15T17:44:01+08:00",
+     "text_zh": "这个角度怪有意思的🤔 申请下名单\n\n把 H100 的租价做成了永续，就是一张 H100 每小时实际租出去多少钱\n\n意思就是一张 H100 每小时的租金涨不涨，都能做多做空了\n\n现在开放的是主网早期候补。\n\n$15,000 是入选后交易赛的总奖池\n\n先申请下：https://waitlist.loafmarkets.com/",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2132773659991232790"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -42875,9 +42922,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty、Agentic 404、Doma",
-   "当前热度最高：Big N Blocky（指数 21，12 次提及）",
-   "雷达累计追踪 685 个项目、2319 次有效提及（快照 2026-12-15 17:02）"
+   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty、Agentic 404、Doma、Loaf Markets",
+   "当前热度最高：Big N Blocky（指数 15，12 次提及）",
+   "雷达累计追踪 686 个项目、2321 次有效提及（快照 2026-12-15 17:45）"
   ]
  }
 }
