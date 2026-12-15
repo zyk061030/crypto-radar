@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T14:30:26+08:00",
+ "generated_at_iso": "2026-12-15T17:02:49+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -51,7 +51,7 @@
    "official_handle": "@proto_xyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-10T21:22:01+08:00",
@@ -1173,7 +1173,7 @@
    "official_handle": "@Fateondotfun",
    "ticker": "$FATE",
    "ca": "0x317805FE047d11b2a0b93e4869ACdfD3B63905Cb",
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-09T11:47:56+08:00",
@@ -7920,7 +7920,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x5b58a2a706ee5041316dd3c95737c325bd337777",
-   "score": 6,
+   "score": 3,
    "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-12-03T21:54:00+08:00",
@@ -11402,16 +11402,20 @@
    "official_handle": "@YeNoMarkets",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 2,
+   "score": 3,
+   "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-11-29T15:43:01+08:00",
-   "last_seen_iso": "2026-12-08T17:22:03+08:00",
-   "summary": "YeNo 是新项目：预测市场开启 10000 USDC Bug 赏金计划。每日空投（@yujuhao）11/29 15:43 发帖挖出（第 1 次提及，雷达首次收录）：面向开发者、安全研究员、测试用户；参与步骤为注册账号、测试平台找漏洞、提交报告至 admin@yeno.market，审核通过即可领取 USDC 奖励。官方账号 @YeNoMarkets（原帖点名），卡片链接直链官方号。无 ticker / CA。每日空投（@yujuhao）12/08 17:22 第 2 次提及：创作者活动——yeno.market/creators 投稿、每人最多 5 件、人工审核发奖，提交截止 2026-12-25 23:59 UTC，获奖者 12-27 公布、奖励 12-28 分发。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-15T16:30:03+08:00",
+   "summary": "YeNo 是新项目：预测市场开启 10000 USDC Bug 赏金计划。每日空投（@yujuhao）11/29 15:43 发帖挖出（第 1 次提及，雷达首次收录）：面向开发者、安全研究员、测试用户；参与步骤为注册账号、测试平台找漏洞、提交报告至 admin@yeno.market，审核通过即可领取 USDC 奖励。官方账号 @YeNoMarkets（原帖点名），卡片链接直链官方号。无 ticker / CA。每日空投（@yujuhao）12/08 17:22 第 2 次提及：创作者活动——yeno.market/creators 投稿、每人最多 5 件、人工审核发奖，提交截止 2026-12-25 23:59 UTC，获奖者 12-27 公布、奖励 12-28 分发。累计 2 次提及、1 人提及。YeNo 第 3 次提及：创作者活动仍在进行，入口 yeno.market/creators，可围绕 YeNo 制作视频、图片或发帖投稿，榜单前 10 名创作者瓜分 1200 USDC 奖金池；此前第 2 次给出的提交截止为 2026-12-25 23:59 UTC（北京时间 2026-12-26 07:59），官方号 @YeNoMarkets。",
    "handles": [
     {
      "name": "yujuhao",
      "id": "@zsygtbbbbot"
+    },
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
     }
    ],
    "tags": [
@@ -11435,6 +11439,15 @@
      "text_zh": "YeNo 创作者活动\n\n时间线（UTC）\n\n投稿开放：2026‑11‑25 00:00\n提交截止：2026‑12‑25 23:59\n获奖者公布：2026‑12‑27\n奖励分发：2026‑12‑28\n\n✅🔗：yeno.market/creators\n\n📋 活动规则\n\n每位创作者最多提交 5 件作品（按人，不是按账号）\n\n作品公开可访问，活动期内发布\n\n内容原创，和 YeNo、产品、市场、交易、生态相关\n\n投稿附带有效内容链接\n\n提交不代表一定获奖；评审维度：质量、相关性、互动、原创、贡献度\n\n创作者保证活动期间链接正常可访问\n\n必须在截止时间前提交\n\n人工审核，活动结束后人工发放奖励\n@YeNoMarkets",
      "text_en": "YeNo 第 2 次提及（每日空投 @yujuhao）：创作者活动，yeno.market/creators 投稿、每人最多 5 件、人工审核发奖，提交截止 2026-12-25 23:59 UTC，获奖者 12-27 公布、奖励 12-28 分发。@YeNoMarkets",
      "url": "https://x.com/yujuhao/status/2130231408660484314"
+    },
+    {
+     "id": "tg-978002739",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-15T16:30:03+08:00",
+     "text_zh": "YeNo 创作者活动还在进行中\n\n优质内容理应被看见，同时收获回报\n\n✅🔗：https://yeno.market/creators\n\n不管是制作视频、绘制图片，还是发帖分享观点\n\n都可以围绕 YeNo 产出创作\n\n奖励信息：榜单前 10 名创作者\n\n一起瓜分 1200 USDC 奖金池！\n\n不要只做旁观者，赶紧参与创作、提交作品，争取奖金…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2132755037512167507"
     }
    ]
   },
@@ -30424,12 +30437,12 @@
    "official_handle": "@boros_fi",
    "ticker": null,
    "ca": null,
-   "score": 7,
-   "mentions": 15,
+   "score": 12,
+   "mentions": 18,
    "authors": 3,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
-   "last_seen_iso": "2026-12-15T05:37:09+08:00",
-   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 15 次提及：Crypto Linn 转推称 @boros_fi 上线一年多累计成交量已超 253 亿美元，未平仓量于 11 月 26 日创历史新高 4.378 亿美元；ETH 抵押 OI 以 ETH 计亦创新高，增长来自新仓位而非价格上涨。",
+   "last_seen_iso": "2026-12-15T15:17:33+08:00",
+   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 18 次提及：Cheeezzyyyy 转推 Crypto Linn 拆解做多以太坊价差 YU——1 月 29 日 HL-Gate 市场付固定 3.08%，价差过去 30 天平均支付 4.06%、过去 7 天 5.60%，若按 30 天均值延续 44 天保证金收益约 +18%，按上周延续约 +48%。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -30587,6 +30600,33 @@
      "text_zh": "BOROS 第 15 次提及：Crypto Linn 转推称 @boros_fi 上线一年多累计成交量已超 253 亿美元，未平仓量于 11 月 26 日创历史新高 4.378 亿美元；ETH 抵押 OI 以 ETH 计亦创新高，增长来自新仓位而非价格上涨。",
      "text_en": "@boros_fi is a little over a year old and has now done more than $25.3B in cumulative trading volume.\n\nOpen interest reached a new all-time high of $437.8M on Nov 26. ETH collateral OI set a record in ETH terms as well, so the growth came from new positions and not from prices…",
      "url": "https://x.com/crypto_linn/status/2132590735610544376"
+    },
+    {
+     "id": "tg-978002715",
+     "who_name": "🉐 Crypto Linn",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T15:04:01+08:00",
+     "text_zh": "BOROS 第 16 次提及：Crypto Linn 拆解做多以太坊价差 YU——1 月 29 日 HL-Gate 市场付固定 3.08%，价差过去 30 天平均支付 4.06%、过去 7 天 5.60%，若按 30 天均值延续 44 天保证金收益约 +18%，按上周延续约 +48%。",
+     "text_en": "LONGING ze ethereum:native spread YU on @boros_fi makes you pay 3% BUT you collect about 4%...here's why:\n\nJan 29 spread market (HL-Gate) is priced at:\n- 3.08% fixed to buy now (long YU)\n- 4.06% is what the spread paid on average over the last 30 days\n- 5.60% over the last 7 days\n\nTHEN you pay the fixed and collect the spread at every settlement\n\nIF the spread keeps paying its 30-day average, that's about +18% ROI on your margin in 44 days...\n\nIF it keeps paying like last week, about +48%\n\nZe spread has been compressed for a while now and has recently expanded so longing the expansion or longing YU spread is purdy tasty...\n\ndc: linn likes making money, if you do too then this strategy may be highly profitable for you and is well worth checking out, as a tier 1 evangelist for pendle linn will continue to share the best strats so give linn a follow for all the latest pendle and boros news",
+     "url": "https://x.com/crypto_linn/status/2132733395159421410"
+    },
+    {
+     "id": "tg-978002716",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T15:11:54+08:00",
+     "text_zh": "BOROS 第 17 次提及：Cheeezzyyyy 转推称这是 Boros 上最容易的一笔交易——做多 Hyperliquid 与 Gate 资金费率价差，7 日均值 5.60%、30 日均值 4.06%、标的 6.77%，在 Boros 以 3.01% 买入做多利率，即付 3.01%、收 6.77%。",
+     "text_en": "This may be the easiest trade on Boros so far. Longing the spread between Hyperliquid and Gate funding rate\n\n- on the 7D MA its 5.60%\n- on the 30D MA its 4.06%\n- the underlying is 6.77%\nYou buy/Long the rate on boros at 3.01%. So you pay 3.01%, receive 6.77%\n\nIf the rate…",
+     "url": "https://x.com/0xCheeezzyyyy/status/2132735370576167269"
+    },
+    {
+     "id": "tg-978002721",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T15:17:33+08:00",
+     "text_zh": "BOROS 第 18 次提及：Cheeezzyyyy 转推 Crypto Linn 拆解做多以太坊价差 YU——1 月 29 日 HL-Gate 市场付固定 3.08%，价差过去 30 天平均支付 4.06%、过去 7 天 5.60%，若按 30 天均值延续 44 天保证金收益约 +18%，按上周延续约 +48%。",
+     "text_en": "LONGING ze ethereum:native spread YU on @boros_fi makes you pay 3% BUT you collect about 4%...here's why:\n\nJan 29 spread market (HL-Gate) is priced at:\n- 3.08% fixed to buy now (long YU)\n- 4.06% is what the spread paid on average over the last 30 days\n- 5.60% over the last 7 days\n\nTHEN you pay the fixed and collect the spread at every settlement\n\nIF the spread keeps paying its 30-day average, that's about +18% ROI on your margin in 44 days...\n\nIF it keeps paying like last week, about +48%\n\nZe spread has been compressed for a while now and has recently expanded so longing the expansion or longing YU spread is purdy tasty...\n\ndc: linn likes making money, if you do too then this strategy may be highly profitable for you and is well worth checking out, as a tier 1 evangelist for pendle linn will continue to share the best strats so give linn a follow for all the latest pendle and boros news",
+     "url": "https://x.com/0xCheeezzyyyy/status/2132736794727010438"
     }
    ]
   },
@@ -33213,12 +33253,12 @@
    "official_handle": "@GenLayer",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 7,
+   "score": 7,
+   "mentions": 8,
    "authors": 4,
    "first_seen_iso": "2026-11-08T19:12:25+08:00",
-   "last_seen_iso": "2026-12-13T13:56:01+08:00",
-   "summary": "GenLayer（@GenLayer）是智能合约 / AI 验证者网络：博主方源发帖宣布加入其 builders、validators 与 creators 社区，入口 portal.genlayer.foundation。方源（@aFangYuan）19:12 发帖挖出（第 1 次提及）。官方号 @GenLayer（出自原帖）。原帖没给 ticker / CA。每日空投/New Airdrop🪂（@yujuhao）12/07 19:23 第 3 次提及（新提及者）：门户上线 AI Agent 管理页面，复制智能体指令、批准链接绑定智能体、进入管理面板并绑定智能体钱包，完成任务可获得更多 GLP，入口 portal.genlayer.foundation/agents/。dandan（@ariel_sands_dan）12/09 09:32 第 4 次提及（新提及者）：发帖宣布加入 builders、validators 与 creators 社区，附 portal.genlayer.foundation 入口；12/09 09:33 第 5 次提及：在 GenLayer 上验证钱包的参与证明，验证地址为其个人钱包、非项目合约，帖中同时点名 @AmmoraHQ。累计 5 次提及、3 人提及。GenLayer 第 7 次提及：新增精选任务，让智能体去 ethpq 做以太坊抗量子研究，经机器核对收录的合格结果每个得 300 GLP，单账户最多计 10 个；入口 portal.genlayer.foundation/agents。",
+   "last_seen_iso": "2026-12-15T15:30:02+08:00",
+   "summary": "GenLayer（@GenLayer）是智能合约 / AI 验证者网络：博主方源发帖宣布加入其 builders、validators 与 creators 社区，入口 portal.genlayer.foundation。方源（@aFangYuan）19:12 发帖挖出（第 1 次提及）。官方号 @GenLayer（出自原帖）。原帖没给 ticker / CA。每日空投/New Airdrop🪂（@yujuhao）12/07 19:23 第 3 次提及（新提及者）：门户上线 AI Agent 管理页面，复制智能体指令、批准链接绑定智能体、进入管理面板并绑定智能体钱包，完成任务可获得更多 GLP，入口 portal.genlayer.foundation/agents/。dandan（@ariel_sands_dan）12/09 09:32 第 4 次提及（新提及者）：发帖宣布加入 builders、validators 与 creators 社区，附 portal.genlayer.foundation 入口；12/09 09:33 第 5 次提及：在 GenLayer 上验证钱包的参与证明，验证地址为其个人钱包、非项目合约，帖中同时点名 @AmmoraHQ。累计 5 次提及、3 人提及。GenLayer 第 8 次提及：博主称快 TGE 了，Bitget 已有充值页面，此前空投注册已结束、第二季活动进行中；官方号 @GenLayer，官方 TGE 日期尚未公布。",
    "handles": [
     {
      "name": "aFangYuan",
@@ -33303,6 +33343,15 @@
      "text_zh": "上次说的 GenLayer 让 AI 做任务拿 GLP\n\n现在又多了个精选任务\n\n可以让智能体去 ethpq 做以太坊抗量子研究\n\n被机器核对过、收录进去的才算\n\n每个合格结果 300 GLP\n\n一个账户最多算 10 个合格结果\n\n链接：https://portal.genlayer.foundation/agents",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2131991506206732650"
+    },
+    {
+     "id": "tg-978002724",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T15:30:02+08:00",
+     "text_zh": "GenLayer 应该是快 TGE 了\n\nBitget 上已经有充值页面了\n\n之前的空投注册也已经结束\n\n目前进行的是第二季的活动\n\n@GenLayer 官方 TGE 日期：尚未公布",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2132739939993567334"
     }
    ]
   },
@@ -40198,7 +40247,7 @@
    "official_handle": "@Top_nod",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-12T15:03:13+08:00",
@@ -40235,7 +40284,7 @@
    "official_handle": "@bignblocky",
    "ticker": null,
    "ca": null,
-   "score": 25,
+   "score": 21,
    "mentions": 12,
    "authors": 4,
    "first_seen_iso": "2026-12-12T15:57:06+08:00",
@@ -40386,7 +40435,7 @@
    "official_handle": "@NORIGIWA",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-12T16:48:41+08:00",
@@ -40425,7 +40474,7 @@
    "official_handle": "@SpaceComputerIO",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-12T17:00:08+08:00",
@@ -40462,7 +40511,7 @@
    "official_handle": "@garuda_markets",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-12T17:00:08+08:00",
@@ -40500,7 +40549,7 @@
    "official_handle": "@yutori_trade",
    "ticker": "$YTR",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-12T17:00:08+08:00",
@@ -40538,7 +40587,7 @@
    "official_handle": "@Portals_xyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-12T17:00:08+08:00",
@@ -40575,7 +40624,7 @@
    "official_handle": "@goodtermsxyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-12T17:00:08+08:00",
@@ -40612,7 +40661,7 @@
    "official_handle": "@froshonmosh",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-12T17:00:08+08:00",
@@ -42720,18 +42769,18 @@
   {
    "slug": "agentic-404",
    "name": "Agentic 404",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Agentic%20404",
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 6,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-15T14:27:09+08:00",
-   "last_seen_iso": "2026-12-15T14:27:09+08:00",
-   "summary": "Agentic 404 将 AI agents 与 Quantum、DN404 结合并部署在 BNB Chain，白名单现已开放，申请入口 agentic404.xyz/apply；原帖未给官方号、ticker 或 CA，具体机制与铸造安排未说明。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-15T15:34:43+08:00",
+   "summary": "Agentic 404 第 2 次提及：Joeyyy 转推称其将 AI agents 与 Quantum、DN404 结合并部署在 BNB Chain，白名单现已开放，申请入口 agentic404.xyz/apply；原帖未给官方号、ticker 或 CA。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "frank",
@@ -42752,6 +42801,53 @@
      "text_zh": "Agentic 404 将 AI agents 与 Quantum、DN404 结合并部署在 BNB Chain，白名单现已开放，申请入口 agentic404.xyz/apply；原帖未给官方号、ticker 或 CA，具体机制与铸造安排未说明。",
      "text_en": "Agentic 404 — AI agents meet Quantum and DN404 on @BNBCHAIN.\n\nWhitelist is now open.\nhttps://agentic404.xyz/apply",
      "url": "https://x.com/Gunzvzz/status/2132724112984568245"
+    },
+    {
+     "id": "tg-978002728",
+     "who_name": "Joeyyy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T15:34:43+08:00",
+     "text_zh": "Agentic 404 第 2 次提及：Joeyyy 转推称其将 AI agents 与 Quantum、DN404 结合并部署在 BNB Chain，白名单现已开放，申请入口 agentic404.xyz/apply；原帖未给官方号、ticker 或 CA。",
+     "text_en": "Agentic 404 — AI agents meet Quantum and DN404 on @BNBCHAIN.\n\nWhitelist is now open.\nhttps://agentic404.xyz/apply",
+     "url": "https://x.com/0xLittlejoey/status/2132741120274891173"
+    }
+   ]
+  },
+  {
+   "slug": "doma",
+   "name": "Doma",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Doma",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T17:01:01+08:00",
+   "last_seen_iso": "2026-12-15T17:01:01+08:00",
+   "summary": "Doma 推出网站活动：网站报名后免费接入 D3 工具识别 AI 访问，7 天内至少 100 次 AI 访问达标并按次数计分，前 5 名瓜分 2,500 USDC 和 500 万积分，12 月 20 日截止报名，入口 maxx.doma.xyz/scouts。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@kuk47377341"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002748",
+     "who_name": "Kithe",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-15T17:01:01+08:00",
+     "text_zh": "Doma 这个活动，有网站的可以去试试。\n\n先拿你的网站去报名，再给网站免费接上 D3 的工具，用来识别哪些访问是 AI 发来的。\n\n比如有人让 ChatGPT 查资料，ChatGPT 打开了你的网站，这次访问又被 D3 识别到了，就算一次。\n\n7 天内至少要有 100 次这样的访问才达标。\n\n达标后，前 100 次也算分。\n\n比如一周来了 120 次，你就拿 120 分；只有 99 次，就没达标。\n\n前 5 名瓜分 2,500 USDC 和 500 万积分，12 月 20 日截止报名\n\nmaxx.doma.xyz/scouts",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2132762839412568269"
     }
    ]
   }
@@ -42772,16 +42868,16 @@
     "focus_question": "BUNTOOAGENT 第5次提及：jonze100 已加入其 BNB Chain 白名单，入口 buntoo.xyz/whitelist（博主邀请链接）。"
    },
    {
-    "slug": "primus",
-    "name": "Primus",
-    "archetype": "mechanism · early",
-    "focus_question": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。"
+    "slug": "boros",
+    "name": "BOROS",
+    "archetype": "early · mechanism",
+    "focus_question": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty、Agentic 404",
-   "当前热度最高：Big N Blocky（指数 25，12 次提及）",
-   "雷达累计追踪 684 个项目、2312 次有效提及（快照 2026-12-15 14:30）"
+   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty、Agentic 404、Doma",
+   "当前热度最高：Big N Blocky（指数 21，12 次提及）",
+   "雷达累计追踪 685 个项目、2319 次有效提及（快照 2026-12-15 17:02）"
   ]
  }
 }
