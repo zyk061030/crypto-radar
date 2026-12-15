@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T20:28:22+08:00",
+ "generated_at_iso": "2026-12-15T21:15:59+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -39817,21 +39817,26 @@
    "official_handle": "@teneo_protocol",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
-   "authors": 1,
+   "score": 3,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-11T15:32:09+08:00",
-   "last_seen_iso": "2026-12-11T15:32:09+08:00",
-   "summary": "Teneo Protocol（官方号 @teneo_protocol）临近 TGE：此前用插件挂机的用户现改用 Beacon 并以同一账号登录，后续空投资格还要求 Beacon 至少挂满 72 小时，去年挂机已有积分者可继续挂机保资格；原帖未公布 TGE 具体日期、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-15T21:15:03+08:00",
+   "summary": "Teneo Protocol 第2次提及：$TENEO 在 Kraken Launch 开启代币销售，北京时间2026-12-15 22:00开售、持续72小时，最低认购10 USDC，入口 kraken.com/launch/teneo，官方号 @teneo_protocol；存在地域限制，IDO 波动与破发风险高，参与前读官方条款。历史 ticker 为 null，本条沿用 null 不拆卡。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "Kithe",
      "id": "@kuk47377341"
+    },
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
     "airdrop",
-    "TGE"
+    "TGE",
+    "early"
    ],
    "tweets": [
     {
@@ -39842,6 +39847,15 @@
      "text_zh": "好家伙 去年挂机的@teneo_protocol还在啊\n\n现在快要TGE了\n\n之前用插件挂机，现在换成 Beacon，用同一个账号登录就行\n\n对了后面空投资格还要Beacon 至少挂满 72 小时\n\n去年挂机有分的去挂一下\n\n最简单的方法就是丢给你的bot或者dots",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2131290924986847515"
+    },
+    {
+     "id": "tg-978002807",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T21:15:03+08:00",
+     "text_zh": "🚨 $TENEO 即将在 Kraken Launch 开启代币销售 \n\n@teneo_protocol 公募倒计时开启\n\n📌 关键信息\n\n开售时间：12 月 15 日 14:00 UTC\n\n参与周期：持续 72 小时\n\n最低认购：10 USDC\n\n详情页面：kraken.com/launch/teneo\n\n存在地域限制，参与前请阅读官方条款\n\n⚠️ 风险提示：IDO / 代币销售波动风险极高，上线破发等风险，信息仅为资讯整理，不构成投资建议。",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2132826760060530708"
     }
    ]
   },
@@ -40835,7 +40849,7 @@
    "official_handle": "@2FactorFinance",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-12T20:45:04+08:00",
@@ -42967,7 +42981,7 @@
   {
    "slug": "aiexk",
    "name": "Aiexk",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=Aiexk",
    "official_handle": "",
@@ -42999,6 +43013,44 @@
      "url": "https://x.com/knknzi0001/status/2132796526489674125"
     }
    ]
+  },
+  {
+   "slug": "zarontsentinels",
+   "name": "zarontsentinels",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=zarontsentinels",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T21:14:23+08:00",
+   "last_seen_iso": "2026-12-15T21:14:23+08:00",
+   "summary": "高风险：zarontsentinels.fun 零撸项目，需显卡算力参与、以太坊上只付少量 gas（博主称地板价约1.5美元、gas 约0.2美元）；原帖要求使用私钥钱包并转入 ETH 做 gas，私钥与转账务必谨慎，未给官方号、ticker 或 CA，参与前先经官方渠道核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "阿文Awen 🕊️",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002806",
+     "who_name": "阿文Awen 🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T21:14:23+08:00",
+     "text_zh": "https://zarontsentinels.fun\n\n币圈老弱病残都在玩这个\n\n刚发群里没想到群友已经在打了\n\n0撸，但是要显卡算力，以太坊只需要付一点gas\n\n需要私钥钱包，ai钱包不得行，让ai给你创个私钥钱包再转点eth做gas就行了\n\n地板价1.5u gas只需要0.2u",
+     "text_en": "",
+     "url": "https://x.com/awenwenfeng/status/2132826600878273014"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -43024,9 +43076,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty、Agentic 404、Doma、Loaf Markets、Aiexk",
+   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty、Agentic 404、Doma、Loaf Markets、Aiexk、zarontsentinels",
    "当前热度最高：Big N Blocky（指数 15，12 次提及）",
-   "雷达累计追踪 687 个项目、2328 次有效提及（快照 2026-12-15 20:28）"
+   "雷达累计追踪 688 个项目、2330 次有效提及（快照 2026-12-15 21:15）"
   ]
  }
 }
