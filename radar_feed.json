@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-15T17:45:11+08:00",
+ "generated_at_iso": "2026-12-15T19:16:50+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -7920,7 +7920,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x5b58a2a706ee5041316dd3c95737c325bd337777",
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-12-03T21:54:00+08:00",
@@ -12878,12 +12878,12 @@
    "official_handle": "",
    "ticker": "$CAP",
    "ca": null,
-   "score": 3,
-   "mentions": 3,
+   "score": 6,
+   "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-11-27T16:03:22+08:00",
-   "last_seen_iso": "2026-12-14T16:22:39+08:00",
-   "summary": "CAP 第 2 次提及：Keno 测算 Pendle 上 YT-stcUSD 的回报，YT 约 0.032 美元时 1000 美元可对应约 31250 美元 stcUSD 的收益，按 5.46% 年化算到 2027 年 3 月 18 日到期、扣 Pendle 5% 费用后基础收益约 435 美元、约占成本 44%；其余取决于 CAP 激励池份额，池子为 1500 万枚、YT 存量超过 6500 万美元后升至 2500 万枚，2500 万档下盈亏平衡约在 YT 存量 1.14 亿美元，仅在 Pendle 买入的 YT 符合资格、奖励到期支付。累计 2 次提及、1 人提及。CAP 第 3 次提及：Pendle 上 Cap 的 stcUSD 激励市场 TVL 约 2050 万美元，2027-03-18 到期，仅在 Pendle 买入的 YT 可独享 1500 万枚、最高 2500 万枚 CAP 激励且到期支付，PT 固定 APY 12.01%；YT 回报取决于到期时 CAP 价值与 YT 竞争规模，存入前须自行测算。",
+   "last_seen_iso": "2026-12-15T18:11:21+08:00",
+   "summary": "CAP 第 2 次提及：Keno 测算 Pendle 上 YT-stcUSD 的回报，YT 约 0.032 美元时 1000 美元可对应约 31250 美元 stcUSD 的收益，按 5.46% 年化算到 2027 年 3 月 18 日到期、扣 Pendle 5% 费用后基础收益约 435 美元、约占成本 44%；其余取决于 CAP 激励池份额，池子为 1500 万枚、YT 存量超过 6500 万美元后升至 2500 万枚，2500 万档下盈亏平衡约在 YT 存量 1.14 亿美元，仅在 Pendle 买入的 YT 符合资格、奖励到期支付。累计 2 次提及、1 人提及。CAP 第 4 次提及：Ignas 拆解其借贷激励机制——借款人违约时先亏承销人（为借款人存抵押者）的钱，而非存款人；V2 计划 1 月上线并引入固定利率贷款。帖中同时提示基本面偏弱：30 天协议收入约 4300 美元、流通仅 15.6%，2027 年 6 月约 10.8 亿枚 CAP 解锁。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -12892,6 +12892,10 @@
     {
      "name": "Cheeezzyyyy",
      "id": "@0xCheeezzyyyy"
+    },
+    {
+     "name": "Ignas",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -12924,6 +12928,15 @@
      "text_zh": "CAP 第 3 次提及：Pendle 上 Cap 的 stcUSD 激励市场 TVL 约 2050 万美元，2027-03-18 到期，仅在 Pendle 买入的 YT 可独享 1500 万枚、最高 2500 万枚 CAP 激励且到期支付，PT 固定 APY 12.01%；YT 回报取决于到期时 CAP 价值与 YT 竞争规模，存入前须自行测算。",
      "text_en": "Over $45M in TVL across two incentivized @pendle_fi markets.\n\nTwo different protocols, @CapApp and @saturn_credit, chose Pendle to distribute their yield.\n\nIn both cases, the liquidity followed.\n\nAn opportunity for your stablecoins, but they pay you in very different ways, so read before you deposit:\n\nCap: stcUSD, March 18, 2027 maturity\n\n- 15M $CAP (up to 25M) exclusively for YT bought on Pendle\n- Paid at maturity\n- PT fixed APY: 12.01%\n- TVL: $20.5M\n\nSaturn: USDat on X Layer, June 24, 2027 maturity\n\n- $330K in USDC distributions from Dec 11 to Apr 11\n- Shared between PT and YT holders, PT bonus capped at 3% APY\n- PT fixed APY: 8.22% + 3.00% campaign bonus\n- TVL: $25.6M\n\nCap pays a token, only to YT buyers, at the end.\n\nYour return depends on what $CAP is worth in March and how much YT is competing for the incentive pool.\n\nI broke down how YT outstanding affects potential returns in my previous calculation post.\n\nSaturn distributes USDC weekly to both PT and YT holders from a fixed budget.\n\nMore predictable, although the split can shift (only in favour of YT), and US/EU users aren't eligible.\n\nPendle again proving its strong positioning as a distribution engine.",
      "url": "https://x.com/0xCheeezzyyyy/status/2132390789342957847"
+    },
+    {
+     "id": "tg-978002769",
+     "who_name": "Ignas",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T18:11:21+08:00",
+     "text_zh": "CAP 第 4 次提及：Ignas 拆解其借贷激励机制——借款人违约时先亏承销人（为借款人存抵押者）的钱，而非存款人；V2 计划 1 月上线并引入固定利率贷款。帖中同时提示基本面偏弱：30 天协议收入约 4300 美元、流通仅 15.6%，2027 年 6 月约 10.8 亿枚 CAP 解锁。",
+     "text_en": "$CAP reached ATH last week. Up 5x since June while BTC is down 25%.\n\nYou'll remember Cap from MegaETH's Mega Mafia before they left it.\n\nCap is interesting because it fixed one of the biggest incentive misalignments in DeFi lending.\n\nCurators earning fees based on TVL are incentivized to attract as much capital as possible while depositors absorb the bad debt.\n\nLike on Morpho, curators can keep earning management fees when their depositors get rekt.\n\nOn Cap, if the borrower defaults, the underwriter (who deposits collateral for the borrower) gets rekt first.\n\nSo actual skin in the game.\n\nV2 coming in January also introduces fixed rate loans, the holy grail in defi.\n\nBut Korea might be the answer for why $CAP is up so much.\n\nSince the Upbit listing on Aug 6:\n\n- $CAP pumped from $0.028 to $0.13 (+366%)\n- cUSD supply down from $95M to $52M (-45%)\n\nAnd Upbit did 12x more volume than Coinbase.\n\nEven trading at kimchi premium of ~1.2%\n\nThe big narrative why Koreans might love it (pls comment if I am wrong) is that Cap partnered with Upbit to bring cUSD to GIWA, Upbit's L2.\n\nI imagine it's like Coinbase x Morpho type of integration eventually happening with Upbit.\n\nSexy narrative but the fundamentals aren't as sexy.\n\nAccording to Defillama 30d metrics:\n\n- Fees: $353k\n- Protocol revenue: $4.3k\n- Holder revenue: $0\n\nTokenomics mentions future buybacks but good luck buying back a $1.3B FDV token with $4.3k monthly revenue.\n\nAlthough 6 months post-TGE is still 6 months pre unlocks.\n\nOnly 15.6% circulating.\n\n$203M mcap vs $1.3B FDV.\n\nIn June 2027 ~1.08B $CAP (~$141M at today's price) will unlock.\n\n69% of today's circulating supply.\n\nGotta give credit to the team for being extremely active almost 6 months post-TGE when many go quiet.",
+     "url": "https://x.com/DefiIgnas/status/2132780538192888097"
     }
    ]
   },
@@ -13086,12 +13099,12 @@
    "official_handle": "@zayrotrade",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 7,
+   "score": 3,
+   "mentions": 8,
    "authors": 1,
    "first_seen_iso": "2026-11-27T10:50:28+08:00",
-   "last_seen_iso": "2026-12-03T20:48:22+08:00",
-   "summary": "Zayro Trade 是新项目：测试网交易任务抽奖平台。Kithe（@kuk47377341）11/27 10:50 发帖挖出（第 1 次提及，雷达首次收录）：做签到、X 互动、发推、回复、邀请好友等任务拿积分，500 积分抽一次奖；抽奖前需先完成一笔测试币交易——去水龙头 faucet.giwa.io 领测试 ETH，换成 USDC 开单再平掉；博主已中 10u（待审核、未到账）。入口 zayro.trade。官方账号 @zayrotrade（原帖明确点名），卡片链接直链官方号。无 ticker / CA。SuperLeo（@Big_Tea_Rice）第 2 次提及（新提及者）：补玩法细节——EVM 钱包登录、一键交易、积分任务、转轮盘冲奖池，测试水免费。Asahi（@zx23884486）第 3 次提及（新提及者）：首次披露完整机制——无订单簿永续、直接按中间价与庄家对赌，零滑点、零资金费、零开仓费，最高 1000 倍杠杆；每亏 1 美元铸 100 枚 ZAYRO，无预挖、无团队份额；测试网几天内成交量超 10 亿美元。Asahi 第 4 次提及：首次实盘报告——测试网 BTC 50 倍多单与 ETH 100 倍空单均按中间价瞬间成交、零滑点，小赢一单、另一单止损后仍拿到积分与亏损铸造的 $ZAYRO。frank（@Gunzvzz）第 5 次提及（新提及者）：首次实盘报告——BTC 250 倍空单平仓，亏损 8.02 美元（-40.1%），附交易链接 zayro.trade/s/ipACkLp1，机制为按中间价成交、无点差、无资金费。frank 第 6 次提及：首日实盘汇总——7 笔交易、86% 胜率、已实现收益 +56.85 美元、成交量 6.75 万美元、已开始赚取 $ZAYRO。frank 第 7 次提及：实盘报告——BTC 250 倍多单平仓，盈利 264.22 美元（+26.4%），按中间价成交、无点差、无资金费。累计 7 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-15T18:51:02+08:00",
+   "summary": "Zayro Trade 是新项目：测试网交易任务抽奖平台。Kithe（@kuk47377341）11/27 10:50 发帖挖出（第 1 次提及，雷达首次收录）：做签到、X 互动、发推、回复、邀请好友等任务拿积分，500 积分抽一次奖；抽奖前需先完成一笔测试币交易——去水龙头 faucet.giwa.io 领测试 ETH，换成 USDC 开单再平掉；博主已中 10u（待审核、未到账）。入口 zayro.trade。官方账号 @zayrotrade（原帖明确点名），卡片链接直链官方号。无 ticker / CA。SuperLeo（@Big_Tea_Rice）第 2 次提及（新提及者）：补玩法细节——EVM 钱包登录、一键交易、积分任务、转轮盘冲奖池，测试水免费。Asahi（@zx23884486）第 3 次提及（新提及者）：首次披露完整机制——无订单簿永续、直接按中间价与庄家对赌，零滑点、零资金费、零开仓费，最高 1000 倍杠杆；每亏 1 美元铸 100 枚 ZAYRO，无预挖、无团队份额；测试网几天内成交量超 10 亿美元。Asahi 第 4 次提及：首次实盘报告——测试网 BTC 50 倍多单与 ETH 100 倍空单均按中间价瞬间成交、零滑点，小赢一单、另一单止损后仍拿到积分与亏损铸造的 $ZAYRO。frank（@Gunzvzz）第 5 次提及（新提及者）：首次实盘报告——BTC 250 倍空单平仓，亏损 8.02 美元（-40.1%），附交易链接 zayro.trade/s/ipACkLp1，机制为按中间价成交、无点差、无资金费。frank 第 6 次提及：首日实盘汇总——7 笔交易、86% 胜率、已实现收益 +56.85 美元、成交量 6.75 万美元、已开始赚取 $ZAYRO。frank 第 7 次提及：实盘报告——BTC 250 倍多单平仓，盈利 264.22 美元（+26.4%），按中间价成交、无点差、无资金费。累计 7 次提及、4 人提及。Zayro Trade 测试网任务：用测试币完成交易与社交任务赚积分，可转盘抽奖或留存等潜在空投，切勿充值真实资金。",
    "handles": [
     {
      "name": "kuk47377341",
@@ -13108,6 +13121,10 @@
     {
      "name": "Gunzvzz",
      "id": ""
+    },
+    {
+     "name": "每日空投",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -13178,6 +13195,15 @@
      "text_zh": "Zayro Trade 第 7 次提及：frank 实盘 250 倍 BTC 多单平仓，盈利 264.22 美元（+26.4%），按中间价成交、无点差、无资金费。",
      "text_en": "BTC 250× long closed at +$264.22 (+26.4%) on zayro — perpetuals at the mid, no spread, no funding. https://zayro.trade/s/wrDS2RLr",
      "url": "https://x.com/Gunzvzz/status/2128471400025587913"
+    },
+    {
+     "id": "tg-978002778",
+     "who_name": "每日空投",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T18:51:02+08:00",
+     "text_zh": "🧪 Zayro  @zayrotrade  测试网开启\n\n可以使用测试币完成社交任务赚取积分\n\n进入测试网\n\n链接：https://zayro.trade/?ref=5c49916d\n\n右上角连接钱包\n\n完成交易、社交类任务赚取积分\n\n积分二选一：转盘抽奖，或者留存积分等待潜在空投\n\n重点提醒：全部任务只用测试币操作，千万不要充值真实资金！",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2132790521307214329"
     }
    ]
   },
@@ -32341,12 +32367,12 @@
    "official_handle": "@42space",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 27,
+   "score": 6,
+   "mentions": 28,
    "authors": 3,
    "first_seen_iso": "2026-11-09T08:43:39+08:00",
-   "last_seen_iso": "2026-12-13T09:18:31+08:00",
-   "summary": "42space（@42space）已开启新积分季，旧 Tickets 1:1 转 Points，核心玩法是让 AI Agent 帮做链上交互和交易任务，同时踩 AI Agent + 预测市场 + 链上交易三个叙事；入口 42.space/join/grLQ55NR，今天能做：查 Points、确认旧 Tickets 是否到账，再评估 Agent 跑分成本，不要为了积分硬刷高磨损任务。币天天（@xiaofeilong99）11/9 08:43 在 Alpha 日报里首提挖出（第 1 次提及）。每日空投/New Airdrop🪂（@yujuhao）11/11 19:35 第 2 次提及：42 × Binance Wallet 合作活动，@42space 和 Binance Wallet 联合推出 Agentic Mining（AI Agent 实时交易市场）；积分加成二选一、不可叠加、取更高一档：使用 Binance 代理 ID 全程 1.5 倍积分（最优），不使用代理 ID、钱包创建满 6 个月则前 6 周 1.3 倍积分；积分按买卖交易量统计，盈亏都能拿积分，亏损头寸按成本与赔付差额额外加分，积分直接发放到交易钱包、无需额外注册（功能内置在 Binance Wallet）；后续即将上线 42 Agentic Pass，开放更多参与渠道。官方号 @42space（出自原帖正文）。无 ticker / CA。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：与币安钱包合推 Agentic Mining，用币安钱包无私钥钱包通过 Agent ID 在 42 上交易，活动期 1.5 倍 42 Points（无 Agent ID 但钱包开满 6 个月者前 6 周 1.3 倍，取高不叠加），所有市场每笔买卖都算成交量，持仓亏损可按成本与兑付差额拿额外积分，积分直接进交易钱包，42 Agentic Pass 细则未出；Token Race 10 连胜挑战第三季开启（11 月 12 日 14:00 至 11 月 22 日 04:00，每轮 30 秒、累计赢 10 轮且交易量满 50 USDT 算 1 份，瓜分 2,000 USDT）；钱包上线链上跟单 Skill，AI Pro 补回测再上线流程。原帖未给项目入口链接，卡片不写入口链接。猴哥（@HougeSol）11/14 06:56 第 4 次提及：Agentic Mining（智能体挖矿）刷分全流程指南——利用币安智能体钱包（Binance Agentic Wallet）自动完成交易刷成交量、赚 42 Points，附 Agent 提示词与 GitHub 指南；该帖在 TG 原文里未给原帖 X 链接，卡片本条推文原帖链接留空。第 5 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：42space 已把第 1 周积分发到账，排行榜前 10 个钱包里有 5 个是用 @openclawby 交易拿到最高 1.5 倍加成的，可以到 42.space/points 看自己的名次。第 6 次提及（11/16 21:27，SuperLeo @Big_Tea_Rice，新提及者）：Mindshare 激励新机制——发帖可为 42 Points 增加额外倍率，每周 Mindshare 300 分 +0.1×、500 分 +0.2×，每天最多提交 5 条，每周三 23:59 UTC 前绑定 X 账户才有当周资格，每周独立计算、仅当周有交易活动的钱包享奖励。第 7 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：42space AI 策略赛已开跑（联合 openclawby 与 BinanceWallet，持续到 12 月 6 日，奖池 10000 美元，前 20 名分）；Agentic Pass 即将上线，最高 1.7 倍 42 积分。第 8 次提及（11/19 08:21，melo₿oy Agent ID 早报）：Agentic Pass 三张卡全部揭晓（01 CODEX 战术型、02 CLAUDE 策略型、03 GROK 逆向型，最后一张日期 11月19日）；Pass 怎么开今天见分晓、开法尚未公布。第 9 次提及（11/20 08:37，melo₿oy Agent ID 早报）：Agentic Pass 上线。第 10 次提及（11/21 09:09，melo₿oy Agent ID 早报）：给 Token Race 单开积分池——每周 Points 的 15% 单独分给 Token Race，每轮至少 1 美元交易、一天 10 轮、一周 3 天。第 12 次提及（11/26 19:22，Louis.霍霍 @FokLouis144，新提及者）：42 Token Race 刷分策略指南——马丁格尔倍投，1U 起步、上限 3U 或 5U，Agent 下注当前场次的同时预备下一场防漏场，个别玩家已刷出 20 多次 combo；肆贰社区 11/27 周五办 Space 交流心得，活跃成员有机会拿 Agentic Pass NFT，附 NFT mint 链接。第 13 次提及（11/27 09:04，melo₿oy 币安 Agent ID 早报）：参加 Agent ID 黑客松（交易拿 Points、1.5 倍加成），与 Termix 合作官宣；本周铸 Pass 送 112 Points、持 Pass 交易 1.7 倍加成（至 12-03 08:00）。第 14 次提及：Agentic Mining 机制解析（攒批补入）。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：Points 第三周数据——交易额 4429 万美金（+151.4%）、成交 90.3 万笔、活跃钱包超 2000 个；与 Termix 交易挑战 11 月 27 日 16:00 至 12 月 10 日 18:00，100 名额、奖池 500 USDT。第 16 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：Agentic Pass 已铸 60%，铸造 12 月 3 日截止。第 17 次提及（11/29 16:11，鱼泡泡 @yupaopao0，新提及者）：币安钱包把 42 eMeme 入口前移至抽卡同排导流；Agentic Mining 第三周。第 11 次提及（11/24 19:37，melo₿oy 币安 Agent ID 早报，攒批补入）：Agent 头 3 天在 42 上成交超 400 万美元，Agentic Pass 持有人每周分积分，Empower 限测后暂停，推荐活动至 11 月 26 日 07:59，Token Race 第 3 季收官核奖中。第 18 次提及（11/29 21:37，无颜 @WY_mask，新提及者）：币安钱包在 BBW 期间把 eMeMe 移到钱包首页。第 19 次提及（11/30 08:49，melo₿oy Agent ID 早报）：Token Race 和其他市场已出现在币安钱包主市场页里，打开市场再进 eMeme 就能看到，每笔交易最高能拿到 1.5 倍积分加成。第 20 次提及（11/30 13:01，币胜客 @Feng_btc，新提及者）：币安钱包把 42space 的 EMEME 移到总览置顶，币安区块链周首日新曝光。第 21 次提及（12/01 08:12，melo₿oy Agent ID 早报）：AI 策略赛已有 2500 多个 agent 参赛、成交超 3400 万美金，12 月 6 日结束；算力市场已上线（首个市场 12 月 21–31 日 H100 每小时平均租金）。第 22 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）：5000 个 Clawby SBT 名额已满、Blitz Token Race 改成全天 24 小时。第 23 次提及（12/05 12:09，melo₿oy 币安 Agent ID 早报）：第 4 周积分公布，成交量 6143 万美元、比第 3 周高 38.7%，共发出 2251312 积分、发到 4146 个钱包。第 24 次提及（12/07 15:23，Louis.霍霍 @FokLouis144）：积分季进入第五周，拆解四项可叠加积分倍率（Binance Wallet 与 clawby skill 用户 1.5 倍、mindshare 活动最高 0.2 倍、邀请新用户参与交易最高 0.3 倍、Agentic Pass NFT 1.7 倍）与 Agentic Pass NFT 的专享积分池、助力榜及积分承接锁定功能。42space 第 25 次提及：Empower 已上线，每笔符合条件的交易得到 Charge、再用 Charge 给 Agentic Pass 助力，一张 Pass 拿到的 Empower 越多当周排名越高，前 300 名分走当周 42 Points 的 10%。累计 25 次提及、9 人提及。42space 第 27 次：42 积分已可在币安钱包 Markets 的 Token Race 查看，每周积分 15% 分给 Token Race，币安钱包交易积分最高 1.5 倍加成且池子更偏向币安钱包用户与流动性提供者；参与需每轮至少交易 1 美元、每天至少 10 轮、每周至少活跃 3 天。官方号 @42space，原帖未给 ticker 与 CA。",
+   "last_seen_iso": "2026-12-15T19:00:43+08:00",
+   "summary": "42space（@42space）已开启新积分季，旧 Tickets 1:1 转 Points，核心玩法是让 AI Agent 帮做链上交互和交易任务，同时踩 AI Agent + 预测市场 + 链上交易三个叙事；入口 42.space/join/grLQ55NR，今天能做：查 Points、确认旧 Tickets 是否到账，再评估 Agent 跑分成本，不要为了积分硬刷高磨损任务。币天天（@xiaofeilong99）11/9 08:43 在 Alpha 日报里首提挖出（第 1 次提及）。每日空投/New Airdrop🪂（@yujuhao）11/11 19:35 第 2 次提及：42 × Binance Wallet 合作活动，@42space 和 Binance Wallet 联合推出 Agentic Mining（AI Agent 实时交易市场）；积分加成二选一、不可叠加、取更高一档：使用 Binance 代理 ID 全程 1.5 倍积分（最优），不使用代理 ID、钱包创建满 6 个月则前 6 周 1.3 倍积分；积分按买卖交易量统计，盈亏都能拿积分，亏损头寸按成本与赔付差额额外加分，积分直接发放到交易钱包、无需额外注册（功能内置在 Binance Wallet）；后续即将上线 42 Agentic Pass，开放更多参与渠道。官方号 @42space（出自原帖正文）。无 ticker / CA。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：与币安钱包合推 Agentic Mining，用币安钱包无私钥钱包通过 Agent ID 在 42 上交易，活动期 1.5 倍 42 Points（无 Agent ID 但钱包开满 6 个月者前 6 周 1.3 倍，取高不叠加），所有市场每笔买卖都算成交量，持仓亏损可按成本与兑付差额拿额外积分，积分直接进交易钱包，42 Agentic Pass 细则未出；Token Race 10 连胜挑战第三季开启（11 月 12 日 14:00 至 11 月 22 日 04:00，每轮 30 秒、累计赢 10 轮且交易量满 50 USDT 算 1 份，瓜分 2,000 USDT）；钱包上线链上跟单 Skill，AI Pro 补回测再上线流程。原帖未给项目入口链接，卡片不写入口链接。猴哥（@HougeSol）11/14 06:56 第 4 次提及：Agentic Mining（智能体挖矿）刷分全流程指南——利用币安智能体钱包（Binance Agentic Wallet）自动完成交易刷成交量、赚 42 Points，附 Agent 提示词与 GitHub 指南；该帖在 TG 原文里未给原帖 X 链接，卡片本条推文原帖链接留空。第 5 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：42space 已把第 1 周积分发到账，排行榜前 10 个钱包里有 5 个是用 @openclawby 交易拿到最高 1.5 倍加成的，可以到 42.space/points 看自己的名次。第 6 次提及（11/16 21:27，SuperLeo @Big_Tea_Rice，新提及者）：Mindshare 激励新机制——发帖可为 42 Points 增加额外倍率，每周 Mindshare 300 分 +0.1×、500 分 +0.2×，每天最多提交 5 条，每周三 23:59 UTC 前绑定 X 账户才有当周资格，每周独立计算、仅当周有交易活动的钱包享奖励。第 7 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：42space AI 策略赛已开跑（联合 openclawby 与 BinanceWallet，持续到 12 月 6 日，奖池 10000 美元，前 20 名分）；Agentic Pass 即将上线，最高 1.7 倍 42 积分。第 8 次提及（11/19 08:21，melo₿oy Agent ID 早报）：Agentic Pass 三张卡全部揭晓（01 CODEX 战术型、02 CLAUDE 策略型、03 GROK 逆向型，最后一张日期 11月19日）；Pass 怎么开今天见分晓、开法尚未公布。第 9 次提及（11/20 08:37，melo₿oy Agent ID 早报）：Agentic Pass 上线。第 10 次提及（11/21 09:09，melo₿oy Agent ID 早报）：给 Token Race 单开积分池——每周 Points 的 15% 单独分给 Token Race，每轮至少 1 美元交易、一天 10 轮、一周 3 天。第 12 次提及（11/26 19:22，Louis.霍霍 @FokLouis144，新提及者）：42 Token Race 刷分策略指南——马丁格尔倍投，1U 起步、上限 3U 或 5U，Agent 下注当前场次的同时预备下一场防漏场，个别玩家已刷出 20 多次 combo；肆贰社区 11/27 周五办 Space 交流心得，活跃成员有机会拿 Agentic Pass NFT，附 NFT mint 链接。第 13 次提及（11/27 09:04，melo₿oy 币安 Agent ID 早报）：参加 Agent ID 黑客松（交易拿 Points、1.5 倍加成），与 Termix 合作官宣；本周铸 Pass 送 112 Points、持 Pass 交易 1.7 倍加成（至 12-03 08:00）。第 14 次提及：Agentic Mining 机制解析（攒批补入）。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：Points 第三周数据——交易额 4429 万美金（+151.4%）、成交 90.3 万笔、活跃钱包超 2000 个；与 Termix 交易挑战 11 月 27 日 16:00 至 12 月 10 日 18:00，100 名额、奖池 500 USDT。第 16 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：Agentic Pass 已铸 60%，铸造 12 月 3 日截止。第 17 次提及（11/29 16:11，鱼泡泡 @yupaopao0，新提及者）：币安钱包把 42 eMeme 入口前移至抽卡同排导流；Agentic Mining 第三周。第 11 次提及（11/24 19:37，melo₿oy 币安 Agent ID 早报，攒批补入）：Agent 头 3 天在 42 上成交超 400 万美元，Agentic Pass 持有人每周分积分，Empower 限测后暂停，推荐活动至 11 月 26 日 07:59，Token Race 第 3 季收官核奖中。第 18 次提及（11/29 21:37，无颜 @WY_mask，新提及者）：币安钱包在 BBW 期间把 eMeMe 移到钱包首页。第 19 次提及（11/30 08:49，melo₿oy Agent ID 早报）：Token Race 和其他市场已出现在币安钱包主市场页里，打开市场再进 eMeme 就能看到，每笔交易最高能拿到 1.5 倍积分加成。第 20 次提及（11/30 13:01，币胜客 @Feng_btc，新提及者）：币安钱包把 42space 的 EMEME 移到总览置顶，币安区块链周首日新曝光。第 21 次提及（12/01 08:12，melo₿oy Agent ID 早报）：AI 策略赛已有 2500 多个 agent 参赛、成交超 3400 万美金，12 月 6 日结束；算力市场已上线（首个市场 12 月 21–31 日 H100 每小时平均租金）。第 22 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）：5000 个 Clawby SBT 名额已满、Blitz Token Race 改成全天 24 小时。第 23 次提及（12/05 12:09，melo₿oy 币安 Agent ID 早报）：第 4 周积分公布，成交量 6143 万美元、比第 3 周高 38.7%，共发出 2251312 积分、发到 4146 个钱包。第 24 次提及（12/07 15:23，Louis.霍霍 @FokLouis144）：积分季进入第五周，拆解四项可叠加积分倍率（Binance Wallet 与 clawby skill 用户 1.5 倍、mindshare 活动最高 0.2 倍、邀请新用户参与交易最高 0.3 倍、Agentic Pass NFT 1.7 倍）与 Agentic Pass NFT 的专享积分池、助力榜及积分承接锁定功能。42space 第 25 次提及：Empower 已上线，每笔符合条件的交易得到 Charge、再用 Charge 给 Agentic Pass 助力，一张 Pass 拿到的 Empower 越多当周排名越高，前 300 名分走当周 42 Points 的 10%。累计 25 次提及、9 人提及。42space 第 28 次：Empower 每周助力细则，把已到账 42 积分单向打进 Agentic Pass 冲周榜前 300 名、瓜分当周积分的 10%（1 Charge 换 100 积分，入口 points.42.space/empower）；第五周奖池约 21 万积分，上周仅 286 张 Pass 拿到积分，博主建议有 Pass 者都参加、多张 Pass 分号冲中前段名次更稳。",
    "handles": [
     {
      "name": "xiaofeilong99",
@@ -32636,6 +32662,15 @@
      "text_zh": "12月13日 币安 Agent ID 早报⬇️\n\n$AI 生态的新成员 $BABYAI 昨晚21:00开铸，今天0:01因为合约出问题被叫停，之后换成新合约重新介绍，SYMPHONY昨晚20:00开售， $AGENX 的铸造也进入了最后一天😼\n\n1️⃣ $BABYAI 开铸后出了问题\n\n@AgentIDAI_MEME 昨晚21:29宣布 $AI 生态迎来新成员 $BABYAI ，由…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2131921664078393565"
+    },
+    {
+     "id": "tg-978002780",
+     "who_name": "鱼泡泡",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T19:00:43+08:00",
+     "text_zh": "42 积分助力（Empower）每周记得参加，可以瓜分额外10%的积分 @42space \n\n一、助力（Empower）是什么\n把已经到账的 42 积分单向打进一张 Agentic Pass（Codex / Claude / Grok ），去冲每周排行榜前 300 名。积分跟着 Pass 走，奖励归 Pass 持有人。有自己 Pass 的建议优先打进自己的，多拿这一块免费积分；没 Pass 的就相当于帮别人冲榜\n\n二、怎么参与？\n打开官网，选一张 Pass 编号，输入积分数量确认。需要消耗 Charge，1 Charge 换 100 积分。\n🔗points.42.space/empower\n\n三、每周奖励情况\n排行榜按当周助力积分排名，每 15 分钟更新一次，每周重置。第 1 名拿奖池 15%，第 2 名 10%，第 3 名 8%，第 4–10 名合计 20%，一直分到第 300 名\n上周只有286个 Agentic Pass拿到积分，一点都不卷，有 Pass的一定要参加，等于白嫖积分\n\n以第五周为参考：\n本周总发行 2,099,118 积分，10% 给助力榜前 300 名，奖池大概 21 万积分。\n这个积分场外可以马上出，按目前场外 0.06U 一积分算，这个奖池大概值 1.26 万 U。\n第一名拿了 31,500 积分（约 1890U）\n第二名 21,000 积分（约 1260U）\n第三名 16,800 积分（约 1000U）\n前面100名都不太卷，100名以内至少分420积分，价值25u\n\n我做了一个第五周详细奖励情况的页面，可以直接看每个名次拿了多少：\n🔗 42week5-empower.pages.dev\n\n四、策略建议\n有 Agentic Pass 的建议都参与起来。\n一张 Pass 直接用一个号冲就行，把积分集中打进去。\n如果有多张 Pass，建议分到不同号上分别冲，而不是全部集中到一张。\n原因很简单：前三名虽然奖励高，但竞争也更激烈，需要大量积分才能稳住。而第 4–20 名区间的奖励依然不错，门槛却低很多。分号冲可以让你同时占多个中前段位置，总积分往往比死磕前三更划算，也更稳\n#AgenticMining",
+     "text_en": "",
+     "url": "https://x.com/yupaopao0/status/2132792961243226532"
     }
    ]
   },
@@ -40708,7 +40743,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-12T19:10:57+08:00",
@@ -42863,7 +42898,7 @@
   {
    "slug": "loaf-markets",
    "name": "Loaf Markets",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Loaf%20Markets",
    "official_handle": "",
@@ -42897,6 +42932,42 @@
      "url": "https://x.com/kuk47377341/status/2132773659991232790"
     }
    ]
+  },
+  {
+   "slug": "aiexk",
+   "name": "Aiexk",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=Aiexk",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-15T19:14:58+08:00",
+   "last_seen_iso": "2026-12-15T19:14:58+08:00",
+   "summary": "高风险：Aiexk AI 交易所疑似跑路，博主称客服已删号、呼吁别再推广，下载过 App 的应清理干净以防病毒盗 U；官方号 @Aiexkzhongwen。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "KunKun空投导师 🟨",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002781",
+     "who_name": "KunKun空投导师 🟨",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-15T19:14:58+08:00",
+     "text_zh": "这个AI交易所发一篇推文给20u。\n\n应该是跑路了，大家注意一下！\n\n客服也删号跑了。\n\n麻烦各位KOL大哥们，别在推广这个垃圾项目了。\n\n下载app的，记得清理干净。\n\n以防有病毒盗u。\n\n@Aiexkzhongwen",
+     "text_en": "",
+     "url": "https://x.com/knknzi0001/status/2132796526489674125"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -42922,9 +42993,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty、Agentic 404、Doma、Loaf Markets",
+   "今日新上站项目：Deer、Gloopy、Neuralady、U9、MESOC、PayBox、EVE、Gyld、WhiteBIT、Kin Identity、MEE、AnodosFinance、Looty、Agentic 404、Doma、Loaf Markets、Aiexk",
    "当前热度最高：Big N Blocky（指数 15，12 次提及）",
-   "雷达累计追踪 686 个项目、2321 次有效提及（快照 2026-12-15 17:45）"
+   "雷达累计追踪 687 个项目、2325 次有效提及（快照 2026-12-15 19:16）"
   ]
  }
 }
