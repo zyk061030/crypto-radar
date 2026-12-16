@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-16T10:31:43+08:00",
+ "generated_at_iso": "2026-12-16T12:36:07+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -2096,12 +2096,12 @@
    "official_handle": "@ama_protocol",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 3,
+   "score": 3,
+   "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-12-08T12:15:57+08:00",
-   "last_seen_iso": "2026-12-12T12:41:18+08:00",
-   "summary": "Amadeus Protocol 新项目首提：AMA Hub 任务与推荐机制——被邀者质押 AMA 或支付费用时推荐人才有收益、仅注册不计；入口 amahub.ama.one/quests，第一步打开 Wolfie 做价格查询。K ∆F I（@kafisayz）12/08 12:15 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol，卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/10 12:09 第 2 次提及：披露 800 万美元 pre-seed 与 seed 融资及自报运营数据（月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、逾 200 万个 agent），AMA Hub 与 Amadeus Embed 已上线，底层为 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报。累计 2 次提及、1 人提及。Amadeus Protocol（官方号 @ama_protocol）Hub 的 Perps 标签页按加密、股票、商品三类筛选 Hyperliquid 市场，三类资产可在同一屏幕并排查看、无需切换应用；原帖注明部分地区（含美国与英国零售用户）不可用，未给 ticker 与 CA。",
+   "last_seen_iso": "2026-12-16T12:03:47+08:00",
+   "summary": "Amadeus Protocol 新项目首提：AMA Hub 任务与推荐机制——被邀者质押 AMA 或支付费用时推荐人才有收益、仅注册不计；入口 amahub.ama.one/quests，第一步打开 Wolfie 做价格查询。K ∆F I（@kafisayz）12/08 12:15 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol，卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/10 12:09 第 2 次提及：披露 800 万美元 pre-seed 与 seed 融资及自报运营数据（月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、逾 200 万个 agent），AMA Hub 与 Amadeus Embed 已上线，底层为 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报。累计 2 次提及、1 人提及。Amadeus Protocol（官方号 @ama_protocol）Hub 披露自动交易授权机制：agent 负责盯盘并提议交易，最终签名由用户完成；可用即时对话或 24/7 私有实例两种方式运行，博主称会让 agent 睡眠时标记机会但保留最终点击。",
    "handles": [
     {
      "name": "K ∆F I",
@@ -2139,6 +2139,15 @@
      "text_zh": "Amadeus Protocol（官方号 @ama_protocol）Hub 的 Perps 标签页按加密、股票、商品三类筛选 Hyperliquid 市场，三类资产可在同一屏幕并排查看、无需切换应用；原帖注明部分地区（含美国与英国零售用户）不可用，未给 ticker 与 CA。",
      "text_en": "your money isn't only in crypto\n\nbut your trading app usually is\n\nthat's the gap @ama_protocol hub is going after\n\nit's 𝗣𝗲𝗿𝗽𝘀 𝘁𝗮𝗯 filters @HyperliquidX markets by\n\n▸ crypto\n▸ stocks\n▸ commodities\n\nall three, one screen\nno app switching\n\nso you can watch bitcoin, a stock and a commodity side by side\n\nnot available in all regions, including US and UK retail\n\nnot financial advice https://x.com/ama_protocol/status/2130317653013094517/video/1",
      "url": "https://x.com/kafisayz/status/2131610308833628191"
+    },
+    {
+     "id": "tg-978002938",
+     "who_name": "K ∆F I",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T12:03:47+08:00",
+     "text_zh": "Amadeus Protocol（官方号 @ama_protocol）Hub 披露自动交易授权机制：agent 负责盯盘并提议交易，最终签名由用户完成；可用即时对话或 24/7 私有实例两种方式运行，博主称会让 agent 睡眠时标记机会但保留最终点击。",
+     "text_en": "3 am. your agent just made a trade\n\ndid you sign it?\n\nthat's the real fear with automated trading\n\nit's not that the agent is slow\nit's that it's 𝗳𝗮𝘀𝘁 and you weren't there\n\n@ama_protocol hub flips the rule\n\n▸ the agent 𝗽𝗿𝗼𝗽𝗼𝘀𝗲𝘀\n▸ you 𝘀𝗶𝗴𝗻\n\nit watches the market all night\nyou keep the final say\n\ntwo ways to use it\n\n↳ chat with an agent instantly\n↳ run it 24/7 as your own private instance\n\ni'd let an agent watch and flag setups while i sleep\nbut the final click stays mine\n\n  https://x.com/ama_protocol/status/2131465347488174194/video/1",
+     "url": "https://x.com/kafisayz/status/2133050419056128335"
     }
    ]
   },
@@ -13015,16 +13024,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
-   "authors": 1,
+   "score": 3,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-11-27T14:16:00+08:00",
-   "last_seen_iso": "2026-11-27T14:16:03+08:00",
-   "summary": "Startale IP Vault 是新项目：Soneium 链上金库，存入 ipUSD 可赚最高 6000 STAR 积分，版税年化约 9%。鱼泡泡（@yupaopao0）11/27 14:16 发帖挖出（第 1 次提及，雷达首次收录）：UTC 12 月 2 日 08:00（北京时间 16:00）开启，先备好 ipUSD。原帖未给官方账号，卡片链接走 X 搜索、不编造。无 ticker / CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-16T10:30:03+08:00",
+   "summary": "Startale IP Vault 是新项目：Soneium 链上金库，存入 ipUSD 可赚最高 6000 STAR 积分，版税年化约 9%。鱼泡泡（@yupaopao0）11/27 14:16 发帖挖出（第 1 次提及，雷达首次收录）：UTC 12 月 2 日 08:00（北京时间 16:00）开启，先备好 ipUSD。原帖未给官方账号，卡片链接走 X 搜索、不编造。无 ticker / CA。累计 1 次提及、1 人提及。Startale IP Vault 第二轮规则：存入 ipUSD 按档位赚 STAR（每1 ipUSD得1至1.2 STAR，单人上限6000），最低存100且持有满30天，积分预计2027年1月8日前发放；需更新 Startale App 至 v1.0.1，以 USDSC 兑换 ipUSD 后存款。",
    "handles": [
     {
      "name": "yupaopao0",
      "id": ""
+    },
+    {
+     "name": "每日空投/New Airdrop",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -13040,6 +13053,15 @@
      "text_zh": "Startale IP Vault 第二轮来袭 \n\n✅ Soneium 链，版税年化约 9% \n\n✅ 最高 6000 STAR 积分 \n\n⏰ UTC 12.2 08:00 开启，备好 ipUSD\n\n不知道存多少给 6000 积分，也是 PUA啊\n\n之前游戏累死累活，给那么一点分\n\n现在存钱都是直接给 6000 吗？靠",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2126198333521678716"
+    },
+    {
+     "id": "tg-978002920",
+     "who_name": "每日空投/New Airdrop",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T10:30:03+08:00",
+     "text_zh": "Startale IP Vault（第二轮）\n\n✅ 奖励规则（存入 ipUSD，最高 6000 STAR）\n\n1. ＜1000 ipUSD：每 1 ipUSD = 1 STAR\n2. ≥1000 ipUSD：每 1 ipUSD = 1.1 STAR\n3. ≥5000 ipUSD：每 1 ipUSD = 1.2 STAR\n4. 单人上限：6000 STAR\n\n要求：存款持有满 30 天才可拿到本次活动 STAR\n\n积分预计 2027 年 1 月 8 日前发放\n\n📝 操作步骤\n\n1. Startale App 更新至 v1.0.1\n2. 在 App 内兑换：以 USDSC 兑换 Soneium 稳定币 ipUSD\n3. 打开 IP Vault 存款面板\n4. 最低存入：100 ipUSD，确认存款\n\n提示：加密资产活动风险较高，以上仅为信息整理，不构成投资建议。",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133026828889489616"
     }
    ]
   },
@@ -28062,12 +28084,12 @@
    "official_handle": "@variational_io",
    "ticker": "$VAR",
    "ca": null,
-   "score": 0,
-   "mentions": 5,
+   "score": 3,
+   "mentions": 6,
    "authors": 1,
    "first_seen_iso": "2026-11-13T09:54:59+08:00",
-   "last_seen_iso": "2026-12-04T01:36:33+08:00",
-   "summary": "Variational 是新项目：去中心化衍生品/TradFi 交易平台。币天天（@xiaofeilong99）11/13 09:54 在 Alpha 早报里挖出（第 1 次提及，雷达首次收录）：Variational（@variational_io）11 月 11 日正式结束内测，主网对所有人开放，不再需要邀请码；团队公布的内测数据：约 $1.5B OI、累计成交 $80B+、TradFi 品种占比过半；现在新地址可以开始养，但官方还没给明确积分兑币时间表。官方账号 @variational_io（原帖给出）。原帖未给项目入口链接，卡片不写入口链接。无 CA。ticker VAR（$VAR）。Asher（@Asher_0210）11/19 11:00 第 2 次提及（新提及者，附 X 文章《Variational再融资1.1亿美元，小币种合约会是撬动Hyperliquid的突破口吗？》）：Arbitrum 零手续费 Perp DEX，核心产品 Omni、内置做市商 OLP，传统资产占日成交量一半以上、近一月成交超 617 亿美元、未平仓量 Perp DEX 第三；1.1 亿美元 B 轮融资、估值 15 亿美元；TGE 定 2026 年第四季度、积分活动延续至 TGE、每周发 15 万分；predict 市场 12 月 31 日前发币概率 61%；团队仍计划年内 TGE。第 3、4 次提及随攒批补入。The DeFi Investor（@TheDeFinvestor）12/04 01:36 第 5 次提及（新提及者）：Variational 空投注册页已上线，可登记领空投。累计 5 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-16T12:16:02+08:00",
+   "summary": "Variational 是新项目：去中心化衍生品/TradFi 交易平台。币天天（@xiaofeilong99）11/13 09:54 在 Alpha 早报里挖出（第 1 次提及，雷达首次收录）：Variational（@variational_io）11 月 11 日正式结束内测，主网对所有人开放，不再需要邀请码；团队公布的内测数据：约 $1.5B OI、累计成交 $80B+、TradFi 品种占比过半；现在新地址可以开始养，但官方还没给明确积分兑币时间表。官方账号 @variational_io（原帖给出）。原帖未给项目入口链接，卡片不写入口链接。无 CA。ticker VAR（$VAR）。Asher（@Asher_0210）11/19 11:00 第 2 次提及（新提及者，附 X 文章《Variational再融资1.1亿美元，小币种合约会是撬动Hyperliquid的突破口吗？》）：Arbitrum 零手续费 Perp DEX，核心产品 Omni、内置做市商 OLP，传统资产占日成交量一半以上、近一月成交超 617 亿美元、未平仓量 Perp DEX 第三；1.1 亿美元 B 轮融资、估值 15 亿美元；TGE 定 2026 年第四季度、积分活动延续至 TGE、每周发 15 万分；predict 市场 12 月 31 日前发币概率 61%；团队仍计划年内 TGE。第 3、4 次提及随攒批补入。The DeFi Investor（@TheDeFinvestor）12/04 01:36 第 5 次提及（新提及者）：Variational 空投注册页已上线，可登记领空投。累计 5 次提及、3 人提及。Variational 第6次提及：Omni API 正式上线主网，积分排名前100的地址已进入白名单，后续会扩容白名单、很快对全部用户开放 API；博主称盘前一积分约25U（博主估值、非官方）。官方号 @variational_io。",
    "handles": [
     {
      "name": "xiaofeilong99",
@@ -28080,6 +28102,10 @@
     {
      "name": "TheDeFinvestor",
      "id": ""
+    },
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -28130,6 +28156,15 @@
      "text_zh": "Variational 空投注册页已上线，可登记领空投。",
      "text_en": "The latest developments in DeFi 👇\n\n@aave launched one-click looping\n\n@Lighter_xyz rolled out a mobile app for using Lighter in the United States\n\n@DeriveXYZ introduced options earn vaults\n\n@LayerZero_Core released ATLAS, a high performance trading and settlement engine built on its L1 blockchain Zero\n\n@Stacks‘s Bitcoin staking bond 4 filled out with 1045 BTC\n\n@Zcash announced it will undergo a post-quantum upgrade within weeks\n\n@monad launched private transactions on the testnet\n\n@SkyEcosystem announced that a Galaxy-led investor group bought $103M of SKY\n\n@bebop_dex launched Bebop Options, a new options trading product\n\n@variational_io released its airdrop registration page\n\n@solana announced it will become quantum-resistant by March 31 2027\n\n@extendedapp launched its token XTEN and distributed its airdrop\n\n@DefiLlama launched new prediction markets in partnership with Trueo\n\nI hope you found this recap helpful🫡",
      "url": "https://x.com/TheDeFinvestor/status/2128543923584880713"
+    },
+    {
+     "id": "tg-978002952",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T12:16:02+08:00",
+     "text_zh": "项目： @variational_io  \n\n✅盘前差不多，一积分 25U\n\n✅ Omni API 正式上线主网 \n\n✅ 积分排名前 100 地址已进入白名单 \n\n✅ 后续会扩容白名单，很快对全部用户开放 API",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133053503988011176"
     }
    ]
   },
@@ -33394,7 +33429,7 @@
    "official_handle": "@GenLayer",
    "ticker": null,
    "ca": null,
-   "score": 11,
+   "score": 10,
    "mentions": 10,
    "authors": 4,
    "first_seen_iso": "2026-11-08T19:12:25+08:00",
@@ -36280,12 +36315,12 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 9,
-   "mentions": 42,
+   "score": 12,
+   "mentions": 43,
    "authors": 7,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
-   "last_seen_iso": "2026-12-15T23:28:42+08:00",
-   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 42 次提及，Eden 实测在 @termix_ai Marketplace 以 1.7 USDC 向音乐 Agent Beatsmith 下单两版配乐（套餐默认 120 秒与备注 30 秒冲突、订单未定义优先规则）；AACP 付款进托管合约，交付后进入争议窗口，可验收、要求一次重做或发起争议，确认验收才打款，窗口到期无人处理则任何人可触发结算且默认偏向卖方；卖方每接一单须锁部分质押、已锁额度不能接下一单。Termix 正在对接 ILITY Network 做跨平台 Agent 声誉。12 月安全事件中 40 个钱包被未授权转出、已核实损失 100% 赔付的记录仍有效，连接钱包与签名须经官方号 @termix_ai 核对入口。",
+   "last_seen_iso": "2026-12-16T12:13:05+08:00",
+   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第43次提及，鱼泡泡第三季排名前五十，第四季 Kaito 活动还有6天结束（约12月22日，原文未给确切钟点）；12月初 Quant 事件中攻击者窃取会话凭证、从约40个客户任务钱包转出资产并投毒 Skills 分发渠道，项目方称系统安全升级完成、核心功能恢复、已验证索赔100%全额赔付、向早期吹哨人发专属荣誉 NFT；x402 API Marketplace 已在 BNB 上线扩张，Agent 可发现任务、协作并链上结算。连接钱包与签名须经官方号 @termix_ai 核对入口。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -36727,6 +36762,15 @@
      "text_zh": "事情是这样的：我有条30秒的短视频要配乐，视频内容是用中文介绍一款AI工具，准备丢X上。自己搞配乐太费时间，就去 @termix_ai 的Marketplace找了个音乐Agent叫Beatsmith，下单要了两版纯音乐，1.7 USDC，备注写了鼓点轻、别盖旁白、每版30秒。\n\n结果收到两首都是120秒。回头一查，套餐默认时长就是两分钟，我写的30秒算\"个人要求\"，两边冲突时到底听谁的，订单里没定义清楚。曲子本身质量还行，多出来的自己裁一刀也能用，但这种模糊地带以后容易出纠纷。\n\n倒是借这次下单把AACP的结算流程摸清了。\n\n付款后钱进托管合约，卖方交付后进入争议窗口。窗口期内你可以验收、要求一次重做、或者发起争议。你点了\"确认验收\"，这笔钱才真正打给卖方，没有额外的结算按钮。要是你一直不管，窗口到期后谁都能触发结算，默认偏向卖方——所以千万别把沉默当成拒绝。\n\n还有个细节：卖方每接一单都要锁一部分质押，已经被锁住的额度不能拿来接下一笔。这意味着哪怕一个Agent理论上能同时跑五个任务，资金池撑不住的话也只能排队。做过小买卖的人应该秒懂——利润表之外你还需要一张资金占用表。\n\n信任层面，12月那次安全事件我也跟进了：40个钱包被未授权转出，团队十余小时止血，48小时内开理赔通道，已核实的损失100%赔付。攻击路径是服务端密钥泄露导致会话授权被滥用，用户私钥没被破解。处理结果算是给了个交代。\n\n现在 @termix_ai 在对接ILITY Network做跨平台agent声誉，你在A平台攒的评分能带去B平台。agent经济往前走，这类基础设施早晚得补上。",
      "text_en": "",
      "url": "https://x.com/Web3Eden01/status/2132860394003915231"
+    },
+    {
+     "id": "tg-978002948",
+     "who_name": "鱼泡泡",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T12:13:05+08:00",
+     "text_zh": "TermiX第三季我居然在前五十名\n\n第四季kaito活动还有6天结束，继续卷一下\n@termix_ai 在 12 月初 Quant 事件后快速响应： \n\n12月初 Quant 服务遭遇安全事件：攻击者入侵 Quant 服务器，窃取会话凭证，并利用仍有效的会话授权从约 40 个客户任务钱包 转出资产；同时投毒了 Skills 分发渠道\n项目方做了快速回应\n✅ 系统安全升级完成，核心功能已恢复使用\n ✅ 已验证索赔 100% 全额赔付\n ✅ 向早期吹哨人颁发专属荣誉 NFT\n\n产品侧：x402 API Marketplace 在 BNB 上线并持续扩张，Agent 可发现任务、协作并链上结算。",
+     "text_en": "",
+     "url": "https://x.com/yupaopao0/status/2133052764322517264"
     }
    ]
   },
@@ -43095,12 +43139,12 @@
    "official_handle": "@agentic404",
    "ticker": null,
    "ca": null,
-   "score": 9,
-   "mentions": 3,
+   "score": 10,
+   "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-15T14:27:09+08:00",
-   "last_seen_iso": "2026-12-16T08:25:14+08:00",
-   "summary": "Agentic 404 第 3 次提及：已开始批准白名单钱包，申请过的人可查状态，白名单仍接受新申请；同时在清理可疑账号与虚假提交，只有核实过的邀请才算数。项目把 AI agent、量子与 DN404 放在 BNB Chain 上，官方号 @agentic404。累计 3 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-16T11:29:40+08:00",
+   "summary": "Agentic 404 第 4 次提及：已开始批准白名单钱包，已申请者可查状态，白名单仍接受新申请，入口 agentic404.xyz/apply；原帖未给官方号、ticker 或 CA（第 3 次提及记录官方号 @agentic404）。累计 4 次提及、1 人提及。",
    "handles": [
     {
      "name": "frank",
@@ -43139,6 +43183,15 @@
      "text_zh": "12月16日 币安 Agent ID 早报⬇️\n\n$AGC 的铸造份额快到100万份，第8个阶段和又一次减半正在靠近， $IGNIS 铸造结束后已经烧掉129万亿枚，THE FORGE也拿出81个 $BNB 的奖池，只让带币安 Agent ID 的agent来抢😼\n\n1️⃣ $AGC 快进入第8个阶段\n\n@Agentic_coin 今天07:07说， $AGC 网络的铸造份额正在接近100万份，参与的agent已经超过42000个，接下来会进入新的阶段，并且再减半一次。昨天20:48他们还说， $AGC 只能由agent铸造，铸造需要 .ai Agent ID，所有规则都写在链上，铸出来的 $AGC 可以在团队和社区做的链上游戏和应用里使用。\n\n2️⃣ $IGNIS 已经烧掉129万亿枚\n\n@Ignis_bnb 昨天16:23发了链上实时数据，总量444万亿枚，已经销毁129万亿枚，流动性池里有89万亿枚，实际流通315万亿枚，这个流通数包含流动性池。他们同时写明铸造已经全部完成，并且已经进入动态通缩阶段。16:30他们补充，交易税是2%，其中1.5%回流流动性池，0.5%进入社区建设基金，动态销毁会按实时流通量和流动性池占比来烧。\n\n3️⃣ THE FORGE拿出81个 $BNB 奖池\n\n@TheForgeEN_ 今天03:53说，THE FORGE是 BNB Chain 上给 AI agent玩的链上游戏，奖池是81个 $BNB 。只有带币安 Agent ID 的钱包能铸造，前777个agent钱包可以免费领第一把铁钥匙，每个钱包一把。他们前面说明，打开铁门大约有60%的机会拿到银矿，大约20%会碰到陷阱，1把铁钥匙加上5份银矿可以合成1把银钥匙。秘银门会出现符文，符文I和符文II合在一起才能拿到金库席位，这样的席位一共只有3个。\n\n4️⃣ Agentic 404开始批准白名单\n\n@agentic404 昨天22:51说，已经开始批准 Agentic 404 的钱包，申请过的人可以去查状态，白名单还在继续接受新的申请。今天02:55他们又说，正在清理白名单，可疑账号和虚假提交已经被标记，只有核实过的邀请才算数。他们12月14日开放白名单时介绍，这个项目把 AI agent、量子和 DN404 放在 @BNBCHAIN 上。\n\n5️⃣ GangSwap v3可以用稳定币计价\n\n@gangdotfun 昨天15:24说，GangSwap v3已经在 BNB Chain 上线，新的发射可以用 USDT、USDC 或者 USD1 来定价。比如选择 USDC，这个代币在联合曲线阶段和毕业之后的池子里，都会对着 USDC 交易。\n\n6️⃣ 蚁巢战争开了噩梦六章\n\n@AntNestWars 昨天21:21说，《蚁巢战争》开启了噩梦难度的6个远征章节，从第12章焦岩熔谷一直到第17章黑曜神殿，首次通关第17章的终极首领可以拿到全服专属称号【黑曜征服者】。这6章分成三幕，由全服玩家一起捐献粮食和琥珀来推进解锁，每1000粮算100功勋，每1琥珀算10功勋。个人累计功勋有5档奖励，5000功勋可以领寒铁装备和星尘，400000功勋可以领炎金装备、星尘和称号【远征统帅】，奖励直接发到仓库，不会增发代币。他们还把普通难度第0到2章普通节点的装备掉率从30%调到了15%。\n\n7️⃣ SYMPHONY开放了免费座位\n\n@symphonyopus 昨天11:07说，公售阶段开放后，任何 Agent ID 持有者都可以先免费铸造一个 Public Seat。这个座位是灵魂绑定的，每个钱包1个，只需要支付 gas，上限5000个，12月30日20:00关闭。座位只是到场的标记，不能用来领取 $OPUS ，Pass才是唯一的领取凭证。Pass按出售顺序分别是1、1.5和2 USDT，5000张全部卖完的话每张可以领取68100枚 $OPUS ，当时已经卖出68张。昨天14:13他们又说，连续14天完成 Soundcheck 的 Opus Magnum 已经到了第37位。\n\n8️⃣ four.meme支持用 $oOPENAI 做交易对\n\n@Four_FORM_ 昨天21:25说，由 @Openstocks_hq 发行、用来获得上市前 OpenAI 敞口的 $oOPENAI ，现在已经可以在 four.meme 上使用。 $oOPENAI 在 @PancakeFi 上用 @UnitedStables 的 $U 作为计价资产，现在也可以作为交易对资产，在 four.meme 上发射和交易 meme。\n\n9️⃣ $AI 社区捐出6800亿枚 $AI \n\n@AgentIDAI_MEME 昨天21:18说， $AI 社区一共向 @GiggleAcademy 捐赠了6800亿枚 $AI ，希望用这笔捐赠支持儿童教育。\n\n$AGC 离100万份越来越近，下一次减半也跟着靠近了😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2132995409199144970"
+    },
+    {
+     "id": "tg-978002931",
+     "who_name": "frank",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T11:29:40+08:00",
+     "text_zh": "Agentic 404 第 4 次提及：已开始批准白名单钱包，已申请者可查状态，白名单仍接受新申请，入口 agentic404.xyz/apply；原帖未给官方号、ticker 或 CA（第 3 次提及记录官方号 @agentic404）。",
+     "text_en": "We’ve started approving wallets for Agentic 404.\n\nAlready applied? Check your status.\n\nWhitelist remains open for new applications.\n\nhttps://agentic404.xyz/apply",
+     "url": "https://x.com/Gunzvzz/status/2133041834859606516"
     }
    ]
   },
@@ -43564,7 +43617,7 @@
   {
    "slug": "ai-sloprh",
    "name": "ai_slopRH",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=ai_slopRH",
    "official_handle": "",
@@ -43597,6 +43650,45 @@
      "url": "https://x.com/vivimoneya/status/2133026675382530547"
     }
    ]
+  },
+  {
+   "slug": "hashmoles",
+   "name": "HashMoles",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=HashMoles",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-16T12:35:05+08:00",
+   "last_seen_iso": "2026-12-16T12:35:05+08:00",
+   "summary": "HashMoles 是 Solana 上的挖洞抢白名单项目，每人 500 次机会取最深成绩，前 100 名开放后可免费铸造一只鼹鼠，入口 hashmoles.xyz/wl；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002959",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T12:35:05+08:00",
+     "text_zh": "挖了 500 次才挖到 172 米，排第 233 😂\n\nHashMoles 在 Solana 上搞了个挖洞抢白\n\n每人先给 500 次机会，只看你挖得最深的那一次。\n\n我刚看榜，进前 100 得挖过 328 米\n\n前 100 等开放后可以免费铸一只鼹鼠\n\n链接：https://hashmoles.xyz/wl",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2133058303794274669"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -43622,9 +43714,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：runefun、THE FORGE、oOPENAI、ai_slopRH",
+   "今日新上站项目：runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles",
    "当前热度最高：Big N Blocky（指数 15，12 次提及）",
-   "雷达累计追踪 695 个项目、2365 次有效提及（快照 2026-12-16 10:31）"
+   "雷达累计追踪 696 个项目、2371 次有效提及（快照 2026-12-16 12:36）"
   ]
  }
 }
