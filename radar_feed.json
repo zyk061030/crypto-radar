@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-16T21:21:19+08:00",
+ "generated_at_iso": "2026-12-16T21:42:30+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -44136,7 +44136,7 @@
   {
    "slug": "pepeai",
    "name": "pepeai",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=pepeai",
    "official_handle": "",
@@ -44170,6 +44170,43 @@
      "url": "https://x.com/kuk47377341/status/2133189935796764932"
     }
    ]
+  },
+  {
+   "slug": "supervega",
+   "name": "SuperVega",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/SuperVegaXYZ",
+   "official_handle": "@SuperVegaXYZ",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-16T21:41:11+08:00",
+   "last_seen_iso": "2026-12-16T21:41:11+08:00",
+   "summary": "SuperVega 新项目首提：链上期权应用，官方号 @SuperVegaXYZ；不用先学希腊字母，只选标的、目标价和期限，下单前先显示赔付，下行风险以权利金为限、无清算和追加保证金；博主称已领取其免费 10 美元 STRK Call 体验并自掏腰包继续交易，未用过期权者可先免费领取一份，入口为博主链接 supervega.app/s/I939lqSm；原帖未给项目 ticker 或 CA，文中 $ANT 为 Anthropic 股票代币示例、非本项目 ticker。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Tindorr 🌯",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003098",
+     "who_name": "Tindorr 🌯",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T21:41:11+08:00",
+     "text_zh": "SuperVega 新项目首提：链上期权应用，官方号 @SuperVegaXYZ；不用先学希腊字母，只选标的、目标价和期限，下单前先显示赔付，下行风险以权利金为限、无清算和追加保证金；博主称已领取其免费 10 美元 STRK Call 体验并自掏腰包继续交易，未用过期权者可先免费领取一份，入口为博主链接 supervega.app/s/I939lqSm；原帖未给项目 ticker 或 CA，文中 $ANT 为 Anthropic 股票代币示例、非本项目 ticker。",
+     "text_en": "Onchain options are expanding into stocks, with cleaner ways to trade them.\n\nMost options apps make you learn the Greeks first. @SuperVegaXYZ asks three things: coin, target, deadline. Then it shows you the payout before you click.\n\nTried @SuperVegaXYZ with their free $10 STRK Call. Liked it enough to try put my own money in.\n\nOne stock I'm closely watching is $ANT (Anthropic):\n• Dec 15: 303M shares unlock (potential sell pressure)\n• Dec 21: Nasdaq-100 and FTSE inclusion (buying pressure)\n• Jan 5: Another 303M shares unlock\n\nWhile I expect some passive buying pressure in the coming days, I believe ANT could be approaching a local top given the persistent supply overhang, tightening financial conditions and broader Nasdaq weakness.\n\nHere's an example of how I could trade a short-term $ANT pullback on SuperVega:\n\n• Spot: $133.9\n• Target: $120 (-10.4%)\n• Duration: 2 days 7 hours\n• Premium: $24.96\n• Potential payout: $55.37 (+121.8% net return)\n\nThe downside is limited to the premium paid, with no liquidation or margin calls. You can even make a profit without fully hitting your target.\n\nWe're slowly getting to a point where we can express increasingly sophisticated trading theses without leaving onchain.\n\nNever traded an option? Claim the free one first. It takes a minute.\nsupervega.app/s/I939lqSm",
+     "url": "https://x.com/0xTindorr/status/2133195724091531752"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -44195,9 +44232,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Kaito、QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self、Blink、shrincs.review、DATCORE、Astatine、blox brokers、brew、pepeai",
+   "今日新上站项目：Kaito、QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self、Blink、shrincs.review、DATCORE、Astatine、blox brokers、brew、pepeai、SuperVega",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 706 个项目、2392 次有效提及（快照 2026-12-16 21:21）"
+   "雷达累计追踪 707 个项目、2393 次有效提及（快照 2026-12-16 21:42）"
   ]
  }
 }
