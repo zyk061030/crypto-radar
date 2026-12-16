@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-16T16:45:17+08:00",
+ "generated_at_iso": "2026-12-16T18:25:39+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -6640,7 +6640,7 @@
    "official_handle": "@Reind33r1",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 10,
    "authors": 6,
    "first_seen_iso": "2026-12-04T18:49:52+08:00",
@@ -39728,6 +39728,52 @@
    ]
   },
   {
+   "slug": "kaito",
+   "name": "Kaito",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Kaito",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 2,
+   "authors": 1,
+   "first_seen_iso": "2026-12-16T17:12:01+08:00",
+   "last_seen_iso": "2026-12-16T17:12:01+08:00",
+   "summary": "Kaito 第2次提及：Kaito Studio 将推自助版，入口 studio.kaito.ai 可先申请加入；项目方可直接看创作者受众和报价、挑人发合作邀约，AI 帮忙写需求、拟报价，品牌点头后由 Kaito 负责打款。原帖未给官方号、ticker 或 CA。累计 2 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-977991964",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@zsygtbbbbot",
+     "time": "",
+     "text_zh": "Kaito @KaitoAI 新增 3 项奖励信号\n\n1. 官方 X 认证主页时间线展示量（曝光）\n\n2. 认证 X 关注者（粉丝质量，不是纯粉丝数量）\n\n3. Aura：Kaito 自研的注意力 / 影响力综合评分，结合社交发言 + 链上交易行为，用来筛掉刷量水军，衡量真实影响力与持仓信念\n\n账号验证三步流程（必须做，否则拿不到这部分权重）\n\nChrome 浏览器安装扩展：Kaito Pulse\n\n在 Pulse 插件内完成配置\n\n访问： kaito.ai/my-socials\n\n绑定并验证你的 X 账号",
+     "text_en": "",
+     "url": ""
+    },
+    {
+     "id": "tg-978003022",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T17:12:01+08:00",
+     "text_zh": "Kaito Studio 要做个自助版 先申请加入一下\n\n也就是项目方可以直接看创作者的受众和报价，挑人发合作邀约。\n\n完事AI 帮忙写需求、拟报价，品牌点头之后，Kaito 负责打款。\n\n链接：https://studio.kaito.ai/",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2133127994927399242"
+    }
+   ]
+  },
+  {
    "slug": "qms-network",
    "name": "QMS Network",
    "is_new": false,
@@ -39901,7 +39947,7 @@
    ]
   },
   {
-   "slug": "project-610",
+   "slug": "project-611",
    "name": "羊来",
    "is_new": false,
    "high_risk": false,
@@ -41707,7 +41753,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-13T17:54:05+08:00",
@@ -42345,7 +42391,7 @@
    ]
   },
   {
-   "slug": "project-663",
+   "slug": "project-664",
    "name": "羊墩墩",
    "is_new": false,
    "high_risk": false,
@@ -43844,18 +43890,18 @@
   {
    "slug": "shrincs-review",
    "name": "shrincs.review",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=shrincs.review",
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-16T16:43:44+08:00",
-   "last_seen_iso": "2026-12-16T16:43:44+08:00",
-   "summary": "shrincs.review 代码审计团队已上线：以开源、分布式与人机协作审计可能成为下一次比特币软分叉的代码，懂 AI 和编程且有 GitHub 账号即可参与，每周瓜分 0.1 BTC 奖励；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-16T16:45:03+08:00",
+   "summary": "shrincs.review 第2次提及：以数百个并发 Agent 审计 30,000+ 个 PR，面向比特币抗量子未来；首提称懂 AI 和编程且有 GitHub 账号即可参与、每周瓜分 0.1 BTC 奖励，原帖未给官方号、ticker 或 CA。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "Crypto北斗 · ᵃˡᵖʰᵃ",
@@ -43876,6 +43922,52 @@
      "text_zh": "BTC & AI - 量子\n\n一群人：\n用开源的方式、用分布式的智慧、用人和AI的协作，审计那些可能成为下一次软分叉的代码。\n\nhttps://shrincs.review 的代码审计团队已上线\n\n懂AI和编程，只需要github 帐号，就可以参与，大家每周瓜分0.1btc 的奖励",
      "text_en": "",
      "url": "https://x.com/btc2ai/status/2133120879060246537"
+    },
+    {
+     "id": "tg-978003017",
+     "who_name": "Crypto北斗 · alpha",
+     "who_id": "@btc2ai",
+     "time": "2026-12-16T16:45:03+08:00",
+     "text_zh": "shrincs.review 第2次提及：以数百个并发 Agent 审计 30,000+ 个 PR，面向比特币抗量子未来；首提称懂 AI 和编程且有 GitHub 账号即可参与、每周瓜分 0.1 BTC 奖励，原帖未给官方号、ticker 或 CA。",
+     "text_en": "We are all Swarmtoshi.\n\nhttps://shrincs.review auditing the potential quantum ready future of Bitcoin with 100s of concurrent agents across 30,000+ PRs",
+     "url": "https://x.com/btc2ai/status/2133121204236226839"
+    }
+   ]
+  },
+  {
+   "slug": "datcore",
+   "name": "DATCORE",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=DATCORE",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-16T18:23:49+08:00",
+   "last_seen_iso": "2026-12-16T18:23:49+08:00",
+   "summary": "DATCORE（Base）空投开启：为 AI Agent 处理业务任务、用户保留审批控制的工具项目，代币 DAT，前 200 名合格申请者每钱包可领 500,000 DAT，总量最高 1 亿枚（原文截断，未给官方号、CA 与申请入口，参与前须经官方渠道核对）。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "frank",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003044",
+     "who_name": "frank",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T18:23:49+08:00",
+     "text_zh": "DATCORE（Base）空投开启：为 AI Agent 处理业务任务、用户保留审批控制的工具项目，代币 DAT，前 200 名合格申请者每钱包可领 500,000 DAT，总量最高 1 亿枚（原文截断，未给官方号、CA 与申请入口，参与前须经官方渠道核对）。",
+     "text_en": "🚀 DATCORE AIRDROP | BASE\n\nDAT is the token behind DATCORE, a project developing tools for AI agents to handle business tasks while people stay in control of approvals.\n\n🎁 500,000 DAT per eligible wallet for the first 200 eligible applicants. Up to 100 million DAT in total (10%…",
+     "url": "https://x.com/Gunzvzz/status/2133146062110314636"
     }
    ]
   }
@@ -43903,9 +43995,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self、Blink、shrincs.review",
+   "今日新上站项目：Kaito、QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self、Blink、shrincs.review、DATCORE",
    "当前热度最高：Big N Blocky（指数 15，12 次提及）",
-   "雷达累计追踪 700 个项目、2379 次有效提及（快照 2026-12-16 16:45）"
+   "雷达累计追踪 702 个项目、2383 次有效提及（快照 2026-12-16 18:25）"
   ]
  }
 }
