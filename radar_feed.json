@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-16T08:27:33+08:00",
+ "generated_at_iso": "2026-12-16T10:31:43+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -738,7 +738,7 @@
    "official_handle": "@Ordcraft_World",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-10T00:22:55+08:00",
@@ -4839,7 +4839,7 @@
    "official_handle": "@agenxbnb",
    "ticker": "$AGENX",
    "ca": "0x911f646a2D32Ac424f33caCab20D4d0c836B17a5",
-   "score": 4,
+   "score": 3,
    "mentions": 9,
    "authors": 2,
    "first_seen_iso": "2026-12-06T08:53:11+08:00",
@@ -32073,12 +32073,12 @@
    "official_handle": "@Bullshot911",
    "ticker": null,
    "ca": null,
-   "score": 4,
-   "mentions": 18,
+   "score": 7,
+   "mentions": 19,
    "authors": 2,
    "first_seen_iso": "2026-11-09T13:16:30+08:00",
-   "last_seen_iso": "2026-12-15T01:46:37+08:00",
-   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Joeyyy 再提 Bullshot：在矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。",
+   "last_seen_iso": "2026-12-16T09:13:03+08:00",
+   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 代币经济学公布：总供应10亿枚，生态奖励25%、储备18%、团队顾问15%、营销15%、流动性15%、投资者7%、空投5%；空投TGE解锁70%、余下3个月线性释放，只有挖到的宝石算空投额度，入口 gem.bullshot.io。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -32259,6 +32259,15 @@
      "text_zh": "Joeyyy 再提 Bullshot：在矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。",
      "text_en": "Mining deep in the quarries with @Bullshot911! Don't sleep on Bull Gems on Base ⚒️💎 https://gem.bullshot.io/r/0xa5509bf9 #Bullshot https://x.com/Bullshot911",
      "url": "https://x.com/0xLittlejoey/status/2132532720672911526"
+    },
+    {
+     "id": "tg-978002900",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T09:13:03+08:00",
+     "text_zh": ". @Bullshot911 代币经济学公布了\n\n总供应量：1,000,000,000 枚\n\n生态奖励：25%\n储备金：18%\n团队与顾问：15%\n营销：15%\n流动性：15%\n投资者：7%\n空投：5%\n\n空投释放规则：TGE 解锁 70%，剩余部分在接下来 3 个月线性释放\n\n只有挖到的宝石（Gems）才算空投额度。每日挖矿、升级等级\n\n✅挖：gem.bullshot.io/r/0xdcd03703\n\n提示：加密项目风险很高，以上仅为信息翻译，不构成投资建议，DYOR",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133007450659868830"
     }
    ]
   },
@@ -32271,7 +32280,7 @@
    "official_handle": "@Bagent_binance",
    "ticker": "$BAGENT",
    "ca": "0xf96c66a8730df490037b7cd1cc2ca1a17a544444",
-   "score": 3,
+   "score": 0,
    "mentions": 16,
    "authors": 3,
    "first_seen_iso": "2026-11-09T10:05:34+08:00",
@@ -32464,7 +32473,7 @@
    "official_handle": "@42space",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 28,
    "authors": 3,
    "first_seen_iso": "2026-11-09T08:43:39+08:00",
@@ -33380,17 +33389,17 @@
    "slug": "genlayer",
    "name": "GenLayer",
    "is_new": false,
-   "high_risk": false,
+   "high_risk": true,
    "url": "https://x.com/GenLayer",
    "official_handle": "@GenLayer",
    "ticker": null,
    "ca": null,
-   "score": 8,
-   "mentions": 9,
+   "score": 11,
+   "mentions": 10,
    "authors": 4,
    "first_seen_iso": "2026-11-08T19:12:25+08:00",
-   "last_seen_iso": "2026-12-15T23:01:01+08:00",
-   "summary": "GenLayer（@GenLayer）是智能合约 / AI 验证者网络：博主方源发帖宣布加入其 builders、validators 与 creators 社区，入口 portal.genlayer.foundation。方源（@aFangYuan）19:12 发帖挖出（第 1 次提及）。官方号 @GenLayer（出自原帖）。原帖没给 ticker / CA。每日空投/New Airdrop🪂（@yujuhao）12/07 19:23 第 3 次提及（新提及者）：门户上线 AI Agent 管理页面，复制智能体指令、批准链接绑定智能体、进入管理面板并绑定智能体钱包，完成任务可获得更多 GLP，入口 portal.genlayer.foundation/agents/。dandan（@ariel_sands_dan）12/09 09:32 第 4 次提及（新提及者）：发帖宣布加入 builders、validators 与 creators 社区，附 portal.genlayer.foundation 入口；12/09 09:33 第 5 次提及：在 GenLayer 上验证钱包的参与证明，验证地址为其个人钱包、非项目合约，帖中同时点名 @AmmoraHQ。累计 5 次提及、3 人提及。GenLayer 第 9 次提及：空投已可领取，入口 airdrop.genlayer.com/flow；首日解锁 20%，剩下 80% 在 4 个月里连续线性解锁，不质押直接领份额更少（博主本次不质押可拿 115.83 GEN）；此前查为不符合资格者本次也可能有份，可再查一次。官方号 @GenLayer。",
+   "last_seen_iso": "2026-12-16T09:52:03+08:00",
+   "summary": "GenLayer（@GenLayer）是智能合约 / AI 验证者网络：博主方源发帖宣布加入其 builders、validators 与 creators 社区，入口 portal.genlayer.foundation。方源（@aFangYuan）19:12 发帖挖出（第 1 次提及）。官方号 @GenLayer（出自原帖）。原帖没给 ticker / CA。每日空投/New Airdrop🪂（@yujuhao）12/07 19:23 第 3 次提及（新提及者）：门户上线 AI Agent 管理页面，复制智能体指令、批准链接绑定智能体、进入管理面板并绑定智能体钱包，完成任务可获得更多 GLP，入口 portal.genlayer.foundation/agents/。dandan（@ariel_sands_dan）12/09 09:32 第 4 次提及（新提及者）：发帖宣布加入 builders、validators 与 creators 社区，附 portal.genlayer.foundation 入口；12/09 09:33 第 5 次提及：在 GenLayer 上验证钱包的参与证明，验证地址为其个人钱包、非项目合约，帖中同时点名 @AmmoraHQ。累计 5 次提及、3 人提及。高风险：GenLayer 第 10 次提及：Kong 称据说持有 Rally NFT 应有空投资格，但自己未获得；并称份额不值钱且需锁 4 个月。官方号 @GenLayer（原帖点名），资格口径未经官方确认，持 Rally NFT 者领取前经官方号核对。",
    "handles": [
     {
      "name": "aFangYuan",
@@ -33493,6 +33502,15 @@
      "text_zh": "之前做过genlayer可以去领空投了🤣\n\n记得上次查是不符合资格\n\n这次竟然还有 只是这有点恶心啊 \n\n首日解锁 20%，剩下 80% 在 4 个月里连续线性解锁\n\n而且现在领不质押的话只可以拿115.83 GEN\n\n价值2u 麻了麻了\n\n领取链接：https://airdrop.genlayer.com/flow",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2132853436148543791"
+    },
+    {
+     "id": "tg-978002913",
+     "who_name": "Kong",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T09:52:03+08:00",
+     "text_zh": "不是说有Rally 的NFT都有资格获得空投么？为什么我没有？ \n\n 不过，好像不值钱，还要锁 4 个月🤣\n\n好吧，你可以滚了 @GenLayer",
+     "text_en": "",
+     "url": "https://x.com/kongxairdrop/status/2133017269496316133"
     }
    ]
   },
@@ -39781,7 +39799,7 @@
    "official_handle": "@YangLai_BSC",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-11T08:44:50+08:00",
@@ -41146,7 +41164,7 @@
    "official_handle": "",
    "ticker": "$SLX",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-13T09:15:01+08:00",
@@ -41182,7 +41200,7 @@
    "official_handle": "@Babyai_bnb",
    "ticker": "$BABYAI",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-13T09:18:31+08:00",
@@ -41289,7 +41307,7 @@
    "official_handle": "@WAIT_BNB",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-13T09:18:31+08:00",
@@ -41327,7 +41345,7 @@
    "official_handle": "@Snowglobe_nft",
    "ticker": "$GLOBE",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-13T09:18:31+08:00",
@@ -42501,12 +42519,12 @@
    "official_handle": "@conso_xyz",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 2,
+   "score": 7,
+   "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-14T22:22:16+08:00",
-   "last_seen_iso": "2026-12-15T10:30:04+08:00",
-   "summary": "CONSO Miner 第2次提及：Sui 生态项目 @conso_xyz 现可下载 APP 挖矿 ZAP，此前发 X 赚的 CONSO 机器人每个可提供 +25% 挖矿速度；目前只有安卓版本、苹果版尚未推出，下载链接经项目方账号 @conso_xyz 获取。原帖未给 ticker 或 CA。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-16T09:17:49+08:00",
+   "summary": "CONSO Miner 第3次提及：Sui 链与海象官方站台的 @conso_xyz 安卓版 App 已上线，下载后输入邀请码 CONSO-8D28P、连接 X 账户并导入已有 Conso 机器人，等待倒计时后加入活动，完成手机任务可直接领取 2 个徽章；博主提醒谷歌商店有假APP、须用官方链接下载。累计 3 次提及、2 人提及。",
    "handles": [
     {
      "name": "LiuXing",
@@ -42539,6 +42557,15 @@
      "text_zh": "之前发 X 赚 CONSO 机器人\n\n这个 sui 生态项目 @conso_xyz \n\n可以下载 APP 进行挖矿 ZAP 了\n\n一个机器人 +25% 挖矿速度\n\n目前只有安卓版本，苹果还没有出来\n\n下载链接，可以去项目方账号获取",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2132664442823340092"
+    },
+    {
+     "id": "tg-978002901",
+     "who_name": "LiuXing",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T09:17:49+08:00",
+     "text_zh": "兄弟们，SUI 链和海象官方站台的 @conso_xyz 有新动作\n\nCONSO Miner App 安卓版已经上线，之前拿到Conso Bot 的兄弟，别再让它吃灰了 😂\n\n现在可以通过手机 App 完成任务，直接领取 2 个徽章\n（谷歌商店有很多假APP，请使用官方链接下载）\n\n参与方式很简单：\n\n👇 下载 App：\nplay.google.com/store/apps/det…\n1. 打开 App，输入邀请码：CONSO-8D28P\n2. 连接自己的 X 账户\n3. 导入已有的 Conso 机器人\n4. 等待倒计时结束，加入活动\n\n有机器人还没操作的兄弟，可以去把早期权益给拿了",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2133008658078568948"
     }
    ]
   },
@@ -43424,7 +43451,7 @@
   {
    "slug": "runefun",
    "name": "runefun",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=runefun",
    "official_handle": "",
@@ -43462,7 +43489,7 @@
   {
    "slug": "the-forge",
    "name": "THE FORGE",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/TheForgeEN_",
    "official_handle": "@TheForgeEN_",
@@ -43500,7 +43527,7 @@
   {
    "slug": "oopenai",
    "name": "oOPENAI",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=oOPENAI",
    "official_handle": "",
@@ -43533,6 +43560,43 @@
      "url": "https://x.com/_mlnbro/status/2132995409199144970"
     }
    ]
+  },
+  {
+   "slug": "ai-sloprh",
+   "name": "ai_slopRH",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=ai_slopRH",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-16T10:29:25+08:00",
+   "last_seen_iso": "2026-12-16T10:29:25+08:00",
+   "summary": "ai_slopRH 公布 SLOP LIST 名单，FCFS 1 个名额，可在 pigslop.xyz/sloplist 查钱包是否入选；原帖未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "vivimoney AI交易分析师 Bluebird",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002919",
+     "who_name": "vivimoney AI交易分析师 Bluebird",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T10:29:25+08:00",
+     "text_zh": "ai_slopRH 公布 SLOP LIST 名单，FCFS 1 个名额，可在 pigslop.xyz/sloplist 查钱包是否入选；原帖未给 ticker/CA。",
+     "text_en": "My alphabet soup spelled SLOP LISTED. 🍜\nFCFS · 1 spot\n\nCheck your wallet with @ai_slopRH 🐽\nhttps://pigslop.xyz/sloplist",
+     "url": "https://x.com/vivimoneya/status/2133026675382530547"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -43558,9 +43622,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：runefun、THE FORGE、oOPENAI",
+   "今日新上站项目：runefun、THE FORGE、oOPENAI、ai_slopRH",
    "当前热度最高：Big N Blocky（指数 15，12 次提及）",
-   "雷达累计追踪 694 个项目、2361 次有效提及（快照 2026-12-16 08:27）"
+   "雷达累计追踪 695 个项目、2365 次有效提及（快照 2026-12-16 10:31）"
   ]
  }
 }
