@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-16T14:31:23+08:00",
+ "generated_at_iso": "2026-12-16T15:45:42+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -39721,7 +39721,7 @@
   {
    "slug": "qms-network",
    "name": "QMS Network",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/QMSNetwork",
    "official_handle": "@QMSNetwork",
@@ -41483,7 +41483,7 @@
    "official_handle": "@BUNTOOAGENT",
    "ticker": null,
    "ca": null,
-   "score": 12,
+   "score": 9,
    "mentions": 5,
    "authors": 5,
    "first_seen_iso": "2026-12-13T13:00:26+08:00",
@@ -43759,7 +43759,7 @@
   {
    "slug": "self",
    "name": "Self",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/selfxyz",
    "official_handle": "@selfxyz",
@@ -43793,6 +43793,44 @@
      "url": "https://x.com/yujuhao/status/2133087227496341626"
     }
    ]
+  },
+  {
+   "slug": "blink",
+   "name": "Blink",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/blinktrade",
+   "official_handle": "@blinktrade",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-16T15:44:11+08:00",
+   "last_seen_iso": "2026-12-16T15:44:11+08:00",
+   "summary": "Blink 新项目首提：官方号 @blinktrade，博主称其为传统金融级交易执行基础设施，测试网本周四（12月17日）开放，现在可经 blink.trade 提交候补名单；原帖未给 ticker 或 CA，空投未提及。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "testnet",
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003001",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T15:44:11+08:00",
+     "text_zh": "测试网周四开放\n\n现在可以提交候补名单\n\n✅🔗：https://www.blink.trade/\n\n@blinktrade  是一个传统金融级交易执行基础设施，测试网即将上线\n\n提示：仅信息整理，不构成投资建议 DYOR",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133105848851333135"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -43818,9 +43856,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self",
+   "今日新上站项目：QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self、Blink",
    "当前热度最高：Big N Blocky（指数 15，12 次提及）",
-   "雷达累计追踪 698 个项目、2376 次有效提及（快照 2026-12-16 14:31）"
+   "雷达累计追踪 699 个项目、2377 次有效提及（快照 2026-12-16 15:45）"
   ]
  }
 }
