@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-16T15:45:42+08:00",
+ "generated_at_iso": "2026-12-16T16:45:17+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -32108,12 +32108,12 @@
    "official_handle": "@Bullshot911",
    "ticker": null,
    "ca": null,
-   "score": 7,
-   "mentions": 19,
+   "score": 10,
+   "mentions": 20,
    "authors": 2,
    "first_seen_iso": "2026-11-09T13:16:30+08:00",
-   "last_seen_iso": "2026-12-16T09:13:03+08:00",
-   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 代币经济学公布：总供应10亿枚，生态奖励25%、储备18%、团队顾问15%、营销15%、流动性15%、投资者7%、空投5%；空投TGE解锁70%、余下3个月线性释放，只有挖到的宝石算空投额度，入口 gem.bullshot.io。",
+   "last_seen_iso": "2026-12-16T16:07:05+08:00",
+   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 第20次提及：融资770万，代币总供应10亿枚，生态奖励25%、储备18%、团队顾问15%、营销15%、流动性15%、投资者7%、空投5%；释放规则为TGE解锁70%、余下3个月线性释放，挖Gems参与，入口 gem.bullshot.io。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -32303,6 +32303,15 @@
      "text_zh": ". @Bullshot911 代币经济学公布了\n\n总供应量：1,000,000,000 枚\n\n生态奖励：25%\n储备金：18%\n团队与顾问：15%\n营销：15%\n流动性：15%\n投资者：7%\n空投：5%\n\n空投释放规则：TGE 解锁 70%，剩余部分在接下来 3 个月线性释放\n\n只有挖到的宝石（Gems）才算空投额度。每日挖矿、升级等级\n\n✅挖：gem.bullshot.io/r/0xdcd03703\n\n提示：加密项目风险很高，以上仅为信息翻译，不构成投资建议，DYOR",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2133007450659868830"
+    },
+    {
+     "id": "tg-978003007",
+     "who_name": "LiuXing",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T16:07:05+08:00",
+     "text_zh": "融资770万的@Bullshot911 代币经济学来啦！\n\n总供应量：1,0亿 \n生态奖励：25% \n储备金：18% \n团队与顾问：15% \n营销：15% \n流动性：15% \n投资者：7% \n空投:5%\n释放规则：TGE 解锁 70%，剩余分 3 个月线性释放\n\nWO觉得挖的 Gems就是代币，挖起来，兄弟们\nhttps://gem.bullshot.io/r/0x3b9325ba",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2133111650589057197"
     }
    ]
   },
@@ -36324,7 +36333,7 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 12,
+   "score": 9,
    "mentions": 43,
    "authors": 7,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
@@ -41610,7 +41619,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-13T15:52:45+08:00",
@@ -41647,7 +41656,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-13T16:43:29+08:00",
@@ -43797,7 +43806,7 @@
   {
    "slug": "blink",
    "name": "Blink",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/blinktrade",
    "official_handle": "@blinktrade",
@@ -43831,6 +43840,44 @@
      "url": "https://x.com/yujuhao/status/2133105848851333135"
     }
    ]
+  },
+  {
+   "slug": "shrincs-review",
+   "name": "shrincs.review",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=shrincs.review",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-16T16:43:44+08:00",
+   "last_seen_iso": "2026-12-16T16:43:44+08:00",
+   "summary": "shrincs.review 代码审计团队已上线：以开源、分布式与人机协作审计可能成为下一次比特币软分叉的代码，懂 AI 和编程且有 GitHub 账号即可参与，每周瓜分 0.1 BTC 奖励；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "id": "@btc2ai"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early",
+    "airdrop"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003016",
+     "who_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "who_id": "@btc2ai",
+     "time": "2026-12-16T16:43:44+08:00",
+     "text_zh": "BTC & AI - 量子\n\n一群人：\n用开源的方式、用分布式的智慧、用人和AI的协作，审计那些可能成为下一次软分叉的代码。\n\nhttps://shrincs.review 的代码审计团队已上线\n\n懂AI和编程，只需要github 帐号，就可以参与，大家每周瓜分0.1btc 的奖励",
+     "text_en": "",
+     "url": "https://x.com/btc2ai/status/2133120879060246537"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -43856,9 +43903,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self、Blink",
+   "今日新上站项目：QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self、Blink、shrincs.review",
    "当前热度最高：Big N Blocky（指数 15，12 次提及）",
-   "雷达累计追踪 699 个项目、2377 次有效提及（快照 2026-12-16 15:45）"
+   "雷达累计追踪 700 个项目、2379 次有效提及（快照 2026-12-16 16:45）"
   ]
  }
 }
