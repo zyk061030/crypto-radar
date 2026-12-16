@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-16T20:27:14+08:00",
+ "generated_at_iso": "2026-12-16T20:28:16+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -41840,7 +41840,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-13T20:28:07+08:00",
@@ -44084,7 +44084,7 @@
   "overnight_changes": [
    "今日新上站项目：Kaito、QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self、Blink、shrincs.review、DATCORE、Astatine、blox brokers",
    "当前热度最高：Big N Blocky（指数 14，12 次提及）",
-   "雷达累计追踪 704 个项目、2386 次有效提及（快照 2026-12-16 20:27）"
+   "雷达累计追踪 704 个项目、2386 次有效提及（快照 2026-12-16 20:28）"
   ]
  }
 }
