@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-16T12:36:07+08:00",
+ "generated_at_iso": "2026-12-16T14:31:23+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -33429,7 +33429,7 @@
    "official_handle": "@GenLayer",
    "ticker": null,
    "ca": null,
-   "score": 10,
+   "score": 9,
    "mentions": 10,
    "authors": 4,
    "first_seen_iso": "2026-11-08T19:12:25+08:00",
@@ -36085,12 +36085,12 @@
    "official_handle": "@mezzanine_fi",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 8,
+   "score": 3,
+   "mentions": 9,
    "authors": 2,
    "first_seen_iso": "2026-11-07T06:58:54+08:00",
-   "last_seen_iso": "2026-12-11T05:47:46+08:00",
-   "summary": "Mezzanine 公开上线不到 24 小时，首个金库 TVL 已达 481 万美元，Senior 利率约 18.3%、Junior 约 38.4%（浮动），计划每月新增 2–3 个金库。上线次日更新：高级档 msHASTRA 约为 AUTO 基础收益的 1.7 倍，初级档 mjHASTRA 约 4 倍，底层策略链上 100% 可验证（accountable.mezz.finance）。第 3 次提及（11/10 09:36，Eli5DeFi 转推）：首个金库 TVL 突破 500 万美元，PRIME 与 AUTO 机会已部署超 1,400 万美元；高级档 Senior Hastra 年化 15%、初级档 Junior Hastra 年化 37%；更多金库即将上线。rektdiomedes 11/10 13:41 第 4 次提及：深度拆解——创始人 @phtevenstrong 是 DeFi 老手；分层金库机制（自选风险档）叠加 RWA 收益，首个金库 Hastra Optimizer，TVL 约 500 万美元、单金库，积分按投入资本计，计划每月新增 2–3 个金库；博主自掏 1 万美元以上参与（已声明与项目方有合作推广并带注册返佣链接）。第 5 次提及（12/01 03:57，rektdiomedes）：第二个官方市场 The Onre Optimizer 将于 12 月 7 日上线。第 6 次提及（12/02 00:39，Crypto北斗 @btc2ai 转推，新提及者）：首次讲清代币经济机制——Builder 手续费用于 $M9 回购，把平台活动与代币需求挂钩；持有人可投票决定未来 Floors 纳入的公司，并解锁 Doorman 提醒与完整 Floor 权限。第 7 次提及（12/10 05:57，Crypto Linn @crypto_linn）：第二个金库 OnRe Optimizer 已上线，基于 OnRe 的 ONyc，可选 Senior/Junior 分档，首月激励至少 2.25 万美元、开放上限 500 万美元，可用以太坊上的 USDG 存款。累计 7 次提及、4 人提及。Mezzanine 第 8 次提及：Crypto Linn 拆解 12 月 9 日上线的 OnRe Optimizer 金库面板，分层杠杆做多再保险资产 ONyc，金库 TVL 约 115 万美元、基础 APY 36.82%，Senior 约 94.9 万美元/24.61%，Junior 约 20 万美元/113.14%（覆盖率 17%）；高 APY 来自 ONyc 杠杆与首月激励而非底层收益（推广方称 ONyc 历史收益约 10-12%，博主未核实），金库上线仅数日、无历史记录，叠加智能合约、杠杆与保险损失风险；DefiLlama 口径 Mezzanine 整体 TVL 约 671 万美元（7 日 -3.32%）。",
+   "last_seen_iso": "2026-12-16T12:41:34+08:00",
+   "summary": "Mezzanine 公开上线不到 24 小时，首个金库 TVL 已达 481 万美元，Senior 利率约 18.3%、Junior 约 38.4%（浮动），计划每月新增 2–3 个金库。上线次日更新：高级档 msHASTRA 约为 AUTO 基础收益的 1.7 倍，初级档 mjHASTRA 约 4 倍，底层策略链上 100% 可验证（accountable.mezz.finance）。第 3 次提及（11/10 09:36，Eli5DeFi 转推）：首个金库 TVL 突破 500 万美元，PRIME 与 AUTO 机会已部署超 1,400 万美元；高级档 Senior Hastra 年化 15%、初级档 Junior Hastra 年化 37%；更多金库即将上线。rektdiomedes 11/10 13:41 第 4 次提及：深度拆解——创始人 @phtevenstrong 是 DeFi 老手；分层金库机制（自选风险档）叠加 RWA 收益，首个金库 Hastra Optimizer，TVL 约 500 万美元、单金库，积分按投入资本计，计划每月新增 2–3 个金库；博主自掏 1 万美元以上参与（已声明与项目方有合作推广并带注册返佣链接）。第 5 次提及（12/01 03:57，rektdiomedes）：第二个官方市场 The Onre Optimizer 将于 12 月 7 日上线。第 6 次提及（12/02 00:39，Crypto北斗 @btc2ai 转推，新提及者）：首次讲清代币经济机制——Builder 手续费用于 $M9 回购，把平台活动与代币需求挂钩；持有人可投票决定未来 Floors 纳入的公司，并解锁 Doorman 提醒与完整 Floor 权限。第 7 次提及（12/10 05:57，Crypto Linn @crypto_linn）：第二个金库 OnRe Optimizer 已上线，基于 OnRe 的 ONyc，可选 Senior/Junior 分档，首月激励至少 2.25 万美元、开放上限 500 万美元，可用以太坊上的 USDG 存款。累计 7 次提及、4 人提及。Mezzanine 第 9 次提及：协议 TVL 达到 1000 万美元，用户参与其分档金库（tranches）；官方号 @mezzanine_fi，原帖未给 ticker 或 CA。",
    "handles": [
     {
      "name": "crypto_linn",
@@ -36185,6 +36185,15 @@
      "text_zh": "Mezzanine 第 8 次提及：Crypto Linn 拆解 12 月 9 日上线的 OnRe Optimizer 金库面板，分层杠杆做多再保险资产 ONyc，金库 TVL 约 115 万美元、基础 APY 36.82%，Senior 约 94.9 万美元/24.61%，Junior 约 20 万美元/113.14%（覆盖率 17%）；高 APY 来自 ONyc 杠杆与首月激励而非底层收益（推广方称 ONyc 历史收益约 10-12%，博主未核实），金库上线仅数日、无历史记录，叠加智能合约、杠杆与保险损失风险；DefiLlama 口径 Mezzanine 整体 TVL 约 671 万美元（7 日 -3.32%）。",
      "text_en": "It's the dashboard for Mezzanine's new OnRe Optimizer vault (live 9 Dec), a tranched, levered play on reinsurance-backed $ONyc with very high early APYs.\n\nWhat it is:\n- Second Mezzanine vault, $5M cap, at least $22.5K in first-month incentives\n- Deposit USDG on Ethereum and pick Senior or Junior\n- Senior earns the base reward and takes losses only after Junior is wiped out\n- Junior earns a risk premium and absorbs losses first\n\nScreenshot (vault page, not DefiLlama data):\n- Market TVL $1.15M, base APY 36.82%\n- Senior: $948,887.94 at 24.61% APY\n- Junior: $199,966.86 at 113.14% APY, coverage 17%\n- Junior's chart spikes to roughly 370%, which looks like an early-launch effect on a small deposit base\n\nWhy the APYs are so high:\n- The vault leverages ONyc, so the APYs are levered, not the underlying yield\n- Promoters cite about 10-12% historical ONyc yield, which I did not verify\n- Points programs and incentives boost Junior further\n\nDefiLlama on Mezzanine overall (10 Dec):\n- TVL $6.71M, down 3.32% over 7 days\n- Deposits: $5.10M on Ethereum, $1.55M on Solana\n- Borrowed: $13.29M on Ethereum, $6.13M on Solana, which fits a leveraged-loop design\n- The $1.15M vault figure isn't comparable to the protocol-wide number\n- OnRe shows no base TVL on DefiLlama right now, so I can't cross-check ONyc's size\n\nRisks: the vault is days old with no track record. It stacks smart-contract, leverage and insurance-loss risk. The advertised APYs depend on incentives and the deposit mix, so they will move.\n\nNot financial advice. DYOR.\nhttps://t.co/w8BwWLhOQQ",
      "url": "https://x.com/crypto_linn/status/2131143854137160074"
+    },
+    {
+     "id": "tg-978002961",
+     "who_name": "rektdiomedes",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T12:41:34+08:00",
+     "text_zh": "Mezzanine 第 9 次提及：协议 TVL 达到 1000 万美元，用户参与其分档金库（tranches）；官方号 @mezzanine_fi，原帖未给 ticker 或 CA。",
+     "text_en": "Despite the rather adversarial market conditions, today we hit $10,000,000 TVL!\n\nI can't thank you fine folk enough for trusting in the protocol and participating in our tranches.\n\nI'm humbled by the support we'vereceived.\n\nOnwards and upwards!\n\n@mezzanine_fi",
+     "url": "https://x.com/rektdiomedes/status/2133059926922575959"
     }
    ]
   },
@@ -39710,6 +39719,54 @@
    ]
   },
   {
+   "slug": "qms-network",
+   "name": "QMS Network",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/QMSNetwork",
+   "official_handle": "@QMSNetwork",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 2,
+   "authors": 1,
+   "first_seen_iso": "2026-12-16T13:29:10+08:00",
+   "last_seen_iso": "2026-12-16T13:29:10+08:00",
+   "summary": "QMS Network 获 DWF Labs 250 万美元种子轮前融资：后量子区块链基础设施，实用工作量证明无签名出块，测试网 1 超 5000 万笔交易、测试网 2 已上线混合后量子最终性，资金用于加速主网与审计。累计 2 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "testnet",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-977992495",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@zsygtbbbbot",
+     "time": "",
+     "text_zh": "QMS Network 11 月测验任务\n\n活动： @QMSNetwork 十一月社区小测验\n\n参与渠道：Discord → #quanta-challenge 频道\n\n✅Discord：https://discord.gg/qmsnetwork\n\n五道选择题，顺序似乎是随机的\n\n提交答案，保持社区活跃，有空投相关奖励机会",
+     "text_en": "",
+     "url": ""
+    },
+    {
+     "id": "tg-978002970",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T13:29:10+08:00",
+     "text_zh": "这样的行情还能融资\n\n项目： @QMSNetwork  融资消息\n\nDWF Labs 投资 250 万美元，属于种子轮前融资\n\n早在 2026 年 5 月就开始支持，当时项目还只是构想\n\n共同愿景：下一代区块链基础设施，从一开始就面向后量子时代打造\n\n项目进展：\n基于实用工作量证明，实现无签名区块生成\n\n测试网 1：完成超 5000 万笔交易\n测试网 2：已上线混合后量子最终性\n\n资金用途： 加速主网上线、资助独立最终性审计、扩充技术团队、拓展开发者生态\n\n长期目标： 不只是后量子安全，打造全球去中心化算力经济，融合经典计算与量子计算，在保障安全的前提下落地现实场景。\n\n⚠️ 风险提示：仅信息整理，不构成投资建议 DYOR",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133071875030818914"
+    }
+   ]
+  },
+  {
    "slug": "gobz-punks",
    "name": "Gobz Punks",
    "is_new": false,
@@ -39835,7 +39892,7 @@
    ]
   },
   {
-   "slug": "project-609",
+   "slug": "project-610",
    "name": "羊来",
    "is_new": false,
    "high_risk": false,
@@ -41426,7 +41483,7 @@
    "official_handle": "@BUNTOOAGENT",
    "ticker": null,
    "ca": null,
-   "score": 15,
+   "score": 12,
    "mentions": 5,
    "authors": 5,
    "first_seen_iso": "2026-12-13T13:00:26+08:00",
@@ -41515,7 +41572,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-13T14:15:02+08:00",
@@ -41803,12 +41860,12 @@
    "official_handle": "@EtchydotFun",
    "ticker": null,
    "ca": null,
-   "score": 4,
-   "mentions": 2,
+   "score": 7,
+   "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-14T05:56:20+08:00",
-   "last_seen_iso": "2026-12-16T06:29:58+08:00",
-   "summary": "Etchy 第2次提及：Runes 四字母名字 Z 开头已蚀刻18个（新增 ZONE、ZOOM、ZUSD 等），解锁推进至 ZN 开头；XMAS 预计12月25日19:47解锁，SATS 约1月19日。官方号 @EtchydotFun，解锁时间为博主所报预计、非官方确认。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-16T14:14:04+08:00",
+   "summary": "Etchy 第3次提及：Bitget Wallet 行情页已加 Etchy memes 专用榜单（行情-加密货币-Etchy memes），集中列 Etchy 生态 meme 币；Etchy 官方号 @EtchydotFun，为 Solana 上的 BTC 原生发射平台，所发币可同时成为 BTC 上真正的 Runes，交易用 Solana 速度并可用 BTC 结算。博主建议按 24 小时交易额、市值与流动性筛选榜单币种；原帖未给 ticker/CA。累计 3 次提及、2 人提及。",
    "handles": [
     {
      "name": "观心☯️",
@@ -41842,6 +41899,15 @@
      "text_zh": "BTC 生态日报 No.077｜12.16\n\n今天焦点：Satlings 08:00 开领并同步开交易；Ledger 发布漏洞完整技术报告；UniHexa 恢复 DOG、MAGIC 交易。\n\n1️⃣ Satlings：08:00 开领开交易 @SatlingsRGB ⭐⭐⭐\n· 今日 08:00 开启领取（领期 30 天）与交易。普通款 7,303 $SATLINGS，金色款 73,030，矿石 1:1 兑换。放 SatSea 的直接连钱包领，无需提取/充值；买币需先充 BTC。\n· 下阶段 Deep Vein：3 只同物种可合成 1 只 Prime（销毁原 3 只，挖矿更快更深，$SATLINGS 做燃料），开放时间待定。\n· 数据：SatSea 地板 ~9,500 sats（上期 8,000），封存 2,114 枚。OKX/Xverse 可连，漏算记录可私信官方核对。\n· 领取：trade.satlings.xyz ｜ SatSea：satsea.xyz/?ref=TBUPG\n\n2️⃣ Ledger：完整技术报告发布，赔偿待定 @Ledger ⭐⭐⭐\n· 根因明确：Ledger OS 随机数函数最低 6 位恒定，同地址多次 Schnorr 签名可反推私钥，波及 BTC Taproot 及 Kaspa、Qtum 等 7 个应用（助记词安全，仅收未发不受影响）。\n· 12/11 已修复，后续版本将公开随机数测试结果，正联合追查被盗资金，但暂无公开赔偿方案。\n· 迁移建议：受影响 bc1p 更新后转至新 bc1q；含铭文/Runes 的用 Xverse 转至新助记词。Nano S 需先升 OS 2.1.0 再升 BTC App 至 2.2.10。\n\n3️⃣ UniHexa：恢复 DOG、MAGIC 交易，升级风控 @Uni_Hexa ⭐⭐⭐\n· DOG•GO•TO•THE•MOON/BTC 与 MAGIC•INTERNET•MONEY/BTC 已恢复交易。\n· 升级自动监控系统，精准拦截可疑地址，不影响正常用户（异常资金调查结果尚未公布）。\n· 后续规划：推进半自动上币（免繁琐材料及初始流动性），后续接入 RGB 交易（首个支持 RGB USDT）。\n\n4️⃣ The Eyes：周四重开铸造，取消平台费 @TheEyesBTC ⭐⭐\n· 周四（12/17）在 @inscribenow_io 重开铸造，取消平台费、降低铭刻成本，奖池追加 1 只 Ape（剩 4 只 BAYC、6 只 MAYC）。\n· 顺序：老铸造者 → 白名单 → 公开；铸中尾号 #20999 送 MAYC #6610。具体时间与费用见官方 Discord。\n\n5️⃣ RGBVOX：发币 $VOX，总量 2,100 万 @RGBVOX ⭐⭐\n· 推出 RGB 代币 $VOX，与 NFT 同封于同一 BTC 输出；已铸造者有份，1/1 额外加配（细则待定）。\n· 后续支持单笔交易同拿 NFT(RGB21) + VOX(RGB20)，目前已在 Signet 演示，主网即将上线。MASKED 已铸 1,290/6,666。\n\n📡 雷达\n· Runes 四字母（@EtchydotFun）：Z 开头已蚀刻 18 个（新增 ZONE、ZOOM、ZUSD 等），解锁至 ZN 开头；XMAS 预计 12/25 19:47 解锁，SATS 约 1/19。\n· UniSat（@unisat_wallet）：发 v1.9.0，支持搜钱包/看余额/隐藏账户，Explore 免白名单开 dApp；brc-20 投票奖励的 USDT 凭证已发，待 RGB 主网上线后兑换。\n· SecretWiz（@secretwiz_rgb）：$WIZ 快照进行中（12/17 21:00 截止），需连 MASKED 钱包签名锁份额（已登记 1,922/4,888），领币时需仍持有 NFT。入口：secretwiz.xyz/wiz/\n· DarkHorse（@RGBHorse）：钱包主网上线（支持 RGB 0.11.2）；预告 Launchpad（支持股票 RWA、meme、RGB 币），12 月内推出。\n· OrdiLink（@OrdiLinkTrade）：上线 Alkanes，支持按名称/ticker/id 搜索，沿用 SOL 支付托管结算。\n· RGBStone：SatSea 地板 ~37,300 sats（上期 32,800），封存 6,042 枚；MASK/OFF 盲盒仍开放；12/17 开 RGB 社区电话会。\n· UNSEEN（@UnseenOrdo）：地板 ~33,284 sats（上期 37,890）；12/17 18:00 参与 RGB & SatSea 电话会，第四期退款同日进行。\n· $RGB 水龙头：已领 97.9%（205.5M/210M），12/25 12:00 截止。入口：rgb.dhorse.fun/?ref=DHORSE-HW…\n\nSatlings 8 点开领，放 SatSea 的不用提。Ledger 根因明了，赔偿待定。注意核对 DarkHorse 官号防钓鱼，护好助记词~\n非投资建议，DYOR",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2132966413480677384"
+    },
+    {
+     "id": "tg-978002979",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T14:14:04+08:00",
+     "text_zh": "想找最近活跃的 Meme 币，我建议先去 Bitget Wallet 的 Etchy memes 榜单逛一圈，这里把 Etchy 生态的 Meme 币单独放在一起，不用在一堆杂乱的榜单里来回翻，找起来省事很多。\n\n🔹 入口在哪\n\n打开 Bitget Wallet → 行情 → 加密货币 → Etchy memes 就能看到。\n\n这个榜单就是 Bitget Wallet 官方（@BitgetWallet）专门给 Runes 和 Meme 币交易加的。Bitget Wallet 本身就是自托管钱包，榜单直接放在钱包的行情页里，平时习惯在手机上看链上的人打开就能逛，特别顺手。\n\n🔹 Etchy 生态有什么不一样\n\nEtchy 官方（@EtchydotFun）做的这个生态本身就挺有意思，它是一个跑在 Solana 上的 $BTC 原生发射平台，发出来的币可以同时成为 $BTC 上真正的 Runes，交易却用的是 Solana 的速度，还可以用 $BTC 结算。\n\n等于把 $BTC 上的资产和 Solana 上的流动性接到了一起，所以这个榜单上的币，跟普通的 Meme 币比起来多了一层 $BTC 生态的味道，值得单独拿出来看。\n\n我逛这个榜单的方法也不复杂，主要是三步。\n\n🔹 先按交易额排\n\n我第一眼从来不看涨幅，涨幅榜最上面那几只，很多时候等你点进去的时候已经涨完了。我会先看24小时交易额排在前面的币，交易额高说明这一天里有人在反复买卖，注意力还在这只币身上，比单看涨幅更能反映它现在活不活跃。\n\n🔹 再对一下涨跌幅\n\n排完交易额，我会去找交易额靠前、涨幅却不大甚至是负数的币。交易一直有，价格却推不上去，说明卖的人不比买的人少，这种情况我会多看两眼，但不会直接下结论。\n\n🔹 最后看市值和流动性\n\n同样的交易额，放在市值很小的币上，可能只是几笔大单来回刷出来的，放在市值大一些的币上才更有参考价值，所以我会把市值和流动性池一起看，流动性太薄的币，涨跌幅再好看也容易失真。\n\n🔹 挑出来以后还会查什么\n\n这些成交是真实换手还是来回倒腾。\n持币地址是不是越来越分散。\n这个项目在 Etchy 上有没有持续的新动态。\n同赛道有没有新的热点把注意力分走。\n\n这个榜单最好的地方，是把一个还挺新的生态集中到了一个入口里，想了解 Etchy 生态最近哪些币在活跃，打开就能看到，再配合上面的方法，就能很快筛出值得继续研究的币。\n\n最近想找点新东西看的朋友，可以自己逛一逛，看看榜单上有没有让你多看两眼的币😼",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2133083172737008003"
     }
    ]
   },
@@ -42270,7 +42336,7 @@
    ]
   },
   {
-   "slug": "project-662",
+   "slug": "project-663",
    "name": "羊墩墩",
    "is_new": false,
    "high_risk": false,
@@ -43654,7 +43720,7 @@
   {
    "slug": "hashmoles",
    "name": "HashMoles",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=HashMoles",
    "official_handle": "",
@@ -43689,6 +43755,44 @@
      "url": "https://x.com/kuk47377341/status/2133058303794274669"
     }
    ]
+  },
+  {
+   "slug": "self",
+   "name": "Self",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/selfxyz",
+   "official_handle": "@selfxyz",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-16T14:30:02+08:00",
+   "last_seen_iso": "2026-12-16T14:30:02+08:00",
+   "summary": "Self 新项目首提：官方号 @selfxyz，是以隐私保护为核心的数字身份基础设施，支持身份、凭证验证且不泄露敏感数据；博主称融资 900 万美元（投资方含 Verda Ventures、Greenfield Capital 等），候补名单入口 self.xyz/cpa，下滑到候补区域提交邮箱等待后续通知，空投尚未确认、属早期观察；原帖未给 ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978002981",
+     "who_name": "每日空投/New Airdrop",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T14:30:02+08:00",
+     "text_zh": "融资：900 万美元\n\n加入候补名单：self.xyz/cpa\n\n- 投资方：Verda Ventures、Greenfield Capital 等\n\n- 参与流程：下滑到候补名单区域 → 提交邮箱 → 等待后续通知\n\n- 说明：空投尚未确认，属于早期观察机会\n\n提示：仅信息整理，不构成投资、DYOR\n\n@selfxyz 是一个以隐私保护为核心的数字身份基础设施，支持身份、凭证验证，不泄露敏感数据",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133087227496341626"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -43701,22 +43805,22 @@
     "focus_question": "Big N Blocky 第12次提及：二姐转推称配套游戏 Block Time 奖励已上线，累计堆叠 725K+ 层、每一轮都已核对，可在官网 bignblocky.xyz/rewards 领取后继续堆叠；今日2026-12-14 20:30（北京时间）OpenSea launchpad 铸造上线、白名单19:30关闭，BNB Chain 2,621个角色、GTD免费/白名单0.0034 BNB/FCFS与公开0.0045 BNB，官方号 @bignblocky，原帖未给 ticker 或 CA，领取前经官方号核对入口。"
    },
    {
-    "slug": "buntooagent",
-    "name": "BUNTOOAGENT",
-    "archetype": "whitelist · early",
-    "focus_question": "BUNTOOAGENT 第5次提及：jonze100 已加入其 BNB Chain 白名单，入口 buntoo.xyz/whitelist（博主邀请链接）。"
-   },
-   {
     "slug": "halfface",
     "name": "halfface",
     "archetype": "mint · early",
     "focus_question": "halfface 第 3 次提及：用昵称生成的链上头像 NFT，博主称 mint 几个看看，入口 halfface.app，当前 gas 约 1U；原帖未给官方号、ticker 或 CA，参与前先经官方渠道核对入口并算清 gas 成本。"
+   },
+   {
+    "slug": "primus",
+    "name": "Primus",
+    "archetype": "mechanism · early",
+    "focus_question": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles",
+   "今日新上站项目：QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self",
    "当前热度最高：Big N Blocky（指数 15，12 次提及）",
-   "雷达累计追踪 696 个项目、2371 次有效提及（快照 2026-12-16 12:36）"
+   "雷达累计追踪 698 个项目、2376 次有效提及（快照 2026-12-16 14:31）"
   ]
  }
 }
