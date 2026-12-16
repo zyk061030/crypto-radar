@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-16T18:25:39+08:00",
+ "generated_at_iso": "2026-12-16T19:13:42+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -30999,16 +30999,20 @@
    "official_handle": "@iris_credit",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 5,
+   "score": 3,
+   "mentions": 6,
    "authors": 1,
    "first_seen_iso": "2026-11-10T13:26:12+08:00",
-   "last_seen_iso": "2026-11-28T22:52:57+08:00",
-   "summary": "IRIS：数小时内上线，分阶段开放。首期 Core Phase 只上一小批抵押品与两种稳定币，并设有限额，后续随进展逐步放宽。Cheeezzyyyy（@0xCheeezzyyyy）11/10 13:26 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 21:58 转推第 2 次提及：IRIS 主网上线，固定利率借贷协议，任意天数均可报价，流动性来自 DeFi 最深池子。Cheeezzyyyy（@0xCheeezzyyyy）11/16 16:03 第 3 次提及：详解 IRIS 运作机制——在 Aave/Morpho/Spark 之上做固定利率借贷，solver 约 2 分钟报价并抵押担保，贷款开在 Aave V3/Morpho Blue/SparkLend 的隔离 pod 里，浮动利率高于约定利率时 solver 补差价、低于时 solver 赚差价；首日容量上限 3000 万美元（Aave 500 万、Spark 100 万、Morpho 100 万），抵押品 WBTC/cbBTC/wstETH，借 USDC/USDT 最长 90 天。官方账号 @iris_credit（本次原帖给出），卡片链接直链官方号。无卡片入口链接（原帖未给入口）。Cheeezzyyyy（@0xCheeezzyyyy）11/18 10:09 转推第 4 次提及：IRIS 新功能 Quote Preview 上线，不连接钱包即可请求固定利率报价（本条原帖唯一链接为 t.co 短链，不用作卡片入口）。第 5 次提及随攒批补入。累计 5 次提及、2 人提及。无 ticker / CA。",
+   "last_seen_iso": "2026-12-16T18:34:01+08:00",
+   "summary": "IRIS：数小时内上线，分阶段开放。首期 Core Phase 只上一小批抵押品与两种稳定币，并设有限额，后续随进展逐步放宽。Cheeezzyyyy（@0xCheeezzyyyy）11/10 13:26 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 21:58 转推第 2 次提及：IRIS 主网上线，固定利率借贷协议，任意天数均可报价，流动性来自 DeFi 最深池子。Cheeezzyyyy（@0xCheeezzyyyy）11/16 16:03 第 3 次提及：详解 IRIS 运作机制——在 Aave/Morpho/Spark 之上做固定利率借贷，solver 约 2 分钟报价并抵押担保，贷款开在 Aave V3/Morpho Blue/SparkLend 的隔离 pod 里，浮动利率高于约定利率时 solver 补差价、低于时 solver 赚差价；首日容量上限 3000 万美元（Aave 500 万、Spark 100 万、Morpho 100 万），抵押品 WBTC/cbBTC/wstETH，借 USDC/USDT 最长 90 天。官方账号 @iris_credit（本次原帖给出），卡片链接直链官方号。无卡片入口链接（原帖未给入口）。Cheeezzyyyy（@0xCheeezzyyyy）11/18 10:09 转推第 4 次提及：IRIS 新功能 Quote Preview 上线，不连接钱包即可请求固定利率报价（本条原帖唯一链接为 t.co 短链，不用作卡片入口）。第 5 次提及随攒批补入。累计 5 次提及、2 人提及。无 ticker / CA。IRIS 第 6 次提及：经 Merkle Adapter 在 Symbiotic 上线，Symbiotic 金库资金为其在 Aave、Morpho 与 Spark 的固定利率借贷提供担保。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
      "id": ""
+    },
+    {
+     "name": "Cheeezzyyyy",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -31060,6 +31064,15 @@
      "text_zh": "IRIS 固定利率借贷协议第 5 次提及：以 wstETH 借 USDC，7/30/90 天固定利率分别为 4.10%/4.38%/4.57%，对比 Aave 浮动利率 4.36%，短端固定利率低于浮动、交叉点约 28 天。",
      "text_en": "Borrowing USDC against wstETH for a week now costs less fixed than floating.\n\n> 7 days: 4.10%\n> 30 days: 4.38%\n> 90 days: 4.57%\n\n@iris_credit quotes all three against 10 wstETH, and Aave's floating USDC borrow sits at 4.36%. \n\nSo the fixed rate is a discount at the short end and a premium by the time the term reaches a month.\n\nThe crossover lands near 28 days. Under it, certainty is sold below the floating rate and the borrower is paid to take it. \n\nOver it, certainty has a price, and that price climbs about two points per year of extra term.\n\nThe quotes were indicative, not binding, and each one expires after two minutes.",
      "url": "https://x.com/0xCheeezzyyyy/status/2126690805620658490"
+    },
+    {
+     "id": "tg-978003055",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T18:34:01+08:00",
+     "text_zh": "IRIS 第 6 次提及：经 Merkle Adapter 在 Symbiotic 上线，Symbiotic 金库资金为其在 Aave、Morpho 与 Spark 的固定利率借贷提供担保。",
+     "text_en": "⚡ @iris_credit is live on Symbiotic through the Merkle Adapter\n\nIris brings fixed-rate lending to @Aave, @Morpho and @sparkfinance, and Symbiotic vault capital provides the bond behind it ↓",
+     "url": "https://x.com/0xCheeezzyyyy/status/2133148610720375029"
     }
    ]
   },
@@ -39730,7 +39743,7 @@
   {
    "slug": "kaito",
    "name": "Kaito",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Kaito",
    "official_handle": "",
@@ -41538,7 +41551,7 @@
    "official_handle": "@BUNTOOAGENT",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 5,
    "authors": 5,
    "first_seen_iso": "2026-12-13T13:00:26+08:00",
@@ -43937,7 +43950,7 @@
   {
    "slug": "datcore",
    "name": "DATCORE",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=DATCORE",
    "official_handle": "",
@@ -43970,6 +43983,43 @@
      "url": "https://x.com/Gunzvzz/status/2133146062110314636"
     }
    ]
+  },
+  {
+   "slug": "astatine",
+   "name": "Astatine",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Astatine",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-16T19:12:43+08:00",
+   "last_seen_iso": "2026-12-16T19:12:43+08:00",
+   "summary": "Astatine 是 Injective 上的挖矿玩法，类似 HashMoles 比谁挖得深，可通过网页或终端参与，入口 astatine.work/mine；博主称 19 点开始后暂未有反应，原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003064",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T19:12:43+08:00",
+     "text_zh": "Injective上的挖矿\n\n说19点到现在还没反应\n\n玩法有点像 HashMoles 比谁挖得深\n\n可以网页也可以终端\n\n链接：https://astatine.work/mine",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2133158369674637503"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -43995,9 +44045,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Kaito、QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self、Blink、shrincs.review、DATCORE",
+   "今日新上站项目：Kaito、QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self、Blink、shrincs.review、DATCORE、Astatine",
    "当前热度最高：Big N Blocky（指数 15，12 次提及）",
-   "雷达累计追踪 702 个项目、2383 次有效提及（快照 2026-12-16 18:25）"
+   "雷达累计追踪 703 个项目、2385 次有效提及（快照 2026-12-16 19:13）"
   ]
  }
 }
