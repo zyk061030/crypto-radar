@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-16T19:13:42+08:00",
+ "generated_at_iso": "2026-12-16T20:27:14+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -6640,7 +6640,7 @@
    "official_handle": "@Reind33r1",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 10,
    "authors": 6,
    "first_seen_iso": "2026-12-04T18:49:52+08:00",
@@ -40711,7 +40711,7 @@
    "official_handle": "@bignblocky",
    "ticker": null,
    "ca": null,
-   "score": 15,
+   "score": 14,
    "mentions": 12,
    "authors": 4,
    "first_seen_iso": "2026-12-12T15:57:06+08:00",
@@ -41715,7 +41715,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-13T16:43:29+08:00",
@@ -41803,7 +41803,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-13T19:25:01+08:00",
@@ -43987,7 +43987,7 @@
   {
    "slug": "astatine",
    "name": "Astatine",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Astatine",
    "official_handle": "",
@@ -44020,6 +44020,43 @@
      "url": "https://x.com/kuk47377341/status/2133158369674637503"
     }
    ]
+  },
+  {
+   "slug": "blox-brokers",
+   "name": "blox brokers",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=blox%20brokers",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-16T20:25:14+08:00",
+   "last_seen_iso": "2026-12-16T20:25:14+08:00",
+   "summary": "blox brokers 新项目首提：jonze 称昨晚 mint 了该项目、价值从 0 美元涨到 25 美元；原帖未给官方号、ticker、CA、入口或具体机制，参与前须经官方渠道核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "jonze.",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003079",
+     "who_name": "jonze.",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T20:25:14+08:00",
+     "text_zh": "blox brokers 新项目首提：jonze 称昨晚 mint 了该项目、价值从 0 美元涨到 25 美元；原帖未给官方号、ticker、CA、入口或具体机制，参与前须经官方渠道核对。",
+     "text_en": "$0 to $25 on blox brokers.\n\nminted this last night. this is why you should never sleep.",
+     "url": "https://x.com/jonze100/status/2133176620944920658"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -44045,9 +44082,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Kaito、QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self、Blink、shrincs.review、DATCORE、Astatine",
-   "当前热度最高：Big N Blocky（指数 15，12 次提及）",
-   "雷达累计追踪 703 个项目、2385 次有效提及（快照 2026-12-16 19:13）"
+   "今日新上站项目：Kaito、QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self、Blink、shrincs.review、DATCORE、Astatine、blox brokers",
+   "当前热度最高：Big N Blocky（指数 14，12 次提及）",
+   "雷达累计追踪 704 个项目、2386 次有效提及（快照 2026-12-16 20:27）"
   ]
  }
 }
