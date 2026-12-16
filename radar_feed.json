@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-16T21:05:14+08:00",
+ "generated_at_iso": "2026-12-16T21:21:19+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1648,12 +1648,12 @@
    "official_handle": "@jumperapp",
    "ticker": "$JUMP",
    "ca": null,
-   "score": 0,
-   "mentions": 8,
+   "score": 3,
+   "mentions": 9,
    "authors": 5,
    "first_seen_iso": "2026-12-08T22:37:03+08:00",
-   "last_seen_iso": "2026-12-12T13:56:26+08:00",
-   "summary": "Jumper 这次真要 TGE 了，本周将推出空投检查器（yujuhao 称），与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。高风险：Jumper 第 8 次提及，空投结果已出，5000 万枚分给 7748 人，按此前公售 FDV 人均接近 500 美元、按首期回本人均接近 1000 美元，评论区有资格者多拿到约 4000–20000 枚（约 600–3000 美元）；博主常用跨链的 12 级与 8 级两号均无资格，未刻意刷基本没机会。份额选择 2026-12-18 21:00 截止，认准官方号 @jumperapp 与 checker.jumper.xyz，勿点仿冒检查页。",
+   "last_seen_iso": "2026-12-16T21:05:41+08:00",
+   "summary": "Jumper 这次真要 TGE 了，本周将推出空投检查器（yujuhao 称），与 12-08 首提的本周开放领取资格查询互相印证；具体入口与代币 CA 仍以 @jumperapp 官方为准，谨防仿冒领取页。高风险：Jumper 第 9 次提及，二姐质疑空投分配称约 300 万用户中只有 7,748 个钱包被算作真实用户，并称发币前 K 线已明显走弱；份额选择 2026-12-18 21:00 截止，认准官方号 @jumperapp、勿点仿冒检查页。",
    "handles": [
     {
      "name": "ETH116688",
@@ -1748,6 +1748,15 @@
      "text_zh": "撸毛还是有很大机会的，只是以后要越来越往精品号上靠了\n\nJumper 的空投结果出来了，这次如果没有刻意刷，基本没什么机会。\n\n我平时跨链基本都用 Jumper，一个 12 级号、一个 8 级号，当然两个号都没资格🤣\n\n但这次 Jumper5,000万分给了7748个人，按照此前公售的 FDV 计算，人均接近 500U，按照首期回本人均接近 1000U\n\n翻了一下评论区，不少有资格的用户都拿到了2万枚左右，少一些的也有 4000 枚，那就是 600～3,000U\n\n上一次没有刻意刷却拿到空投的是 Citrea，投入了2000U 做 LP，拿到了1000U的空投。后续看了一下链上数据，2000ULP排到 400多名，放在以前都不敢想……\n\n挑选一些大融资没发币的项目，进行一些赌博式交互，屏蔽市场噪音......\n\n是时候去寻找下一批项目了。",
      "text_en": "",
      "url": "https://x.com/lovecity0088/status/2131629226054807821"
+    },
+    {
+     "id": "tg-978003090",
+     "who_name": "二姐",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T21:05:41+08:00",
+     "text_zh": "你不想给就不给，什么叫给真实的用户？\n\n意思你们约 300 万用户，只有 7,748 个钱包是真实用户。\n\n剩下的都是假的呗？@jumperapp 你家这K线图可真好漂亮呀！发币前就崩成这样了？",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2133186797744390242"
     }
    ]
   },
@@ -37637,12 +37646,12 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 28,
+   "score": 6,
+   "mentions": 29,
    "authors": 3,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
-   "last_seen_iso": "2026-12-16T06:29:58+08:00",
-   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第28次提及：DarkHorse 钱包主网已上线，支持 RGB 0.11.2；预告 Launchpad，支持股票 RWA、meme 与 RGB 币，12月内推出。官方号 @RGBHorse，下载与参与入口经官方号核对，谨防仿冒。",
+   "last_seen_iso": "2026-12-16T21:05:48+08:00",
+   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第 29 次提及：其 DarkHorse Launchpad 首个 Memecoin 全球申请已开放，入口 dhorse.fun/apply，计划 2027-01-15 前上线；初期采用项目申请加社区投票，投票权归 DarkHorse Knights 与马蹄铁持有者，胜者得 3,000 美元并获 DarkHorse 主网首发机会；申请前经官方渠道核对入口。",
    "handles": [
     {
      "name": "aFangYuan",
@@ -37937,6 +37946,15 @@
      "text_zh": "BTC 生态日报 No.077｜12.16\n\n今天焦点：Satlings 08:00 开领并同步开交易；Ledger 发布漏洞完整技术报告；UniHexa 恢复 DOG、MAGIC 交易。\n\n1️⃣ Satlings：08:00 开领开交易 @SatlingsRGB ⭐⭐⭐\n· 今日 08:00 开启领取（领期 30 天）与交易。普通款 7,303 $SATLINGS，金色款 73,030，矿石 1:1 兑换。放 SatSea 的直接连钱包领，无需提取/充值；买币需先充 BTC。\n· 下阶段 Deep Vein：3 只同物种可合成 1 只 Prime（销毁原 3 只，挖矿更快更深，$SATLINGS 做燃料），开放时间待定。\n· 数据：SatSea 地板 ~9,500 sats（上期 8,000），封存 2,114 枚。OKX/Xverse 可连，漏算记录可私信官方核对。\n· 领取：trade.satlings.xyz ｜ SatSea：satsea.xyz/?ref=TBUPG\n\n2️⃣ Ledger：完整技术报告发布，赔偿待定 @Ledger ⭐⭐⭐\n· 根因明确：Ledger OS 随机数函数最低 6 位恒定，同地址多次 Schnorr 签名可反推私钥，波及 BTC Taproot 及 Kaspa、Qtum 等 7 个应用（助记词安全，仅收未发不受影响）。\n· 12/11 已修复，后续版本将公开随机数测试结果，正联合追查被盗资金，但暂无公开赔偿方案。\n· 迁移建议：受影响 bc1p 更新后转至新 bc1q；含铭文/Runes 的用 Xverse 转至新助记词。Nano S 需先升 OS 2.1.0 再升 BTC App 至 2.2.10。\n\n3️⃣ UniHexa：恢复 DOG、MAGIC 交易，升级风控 @Uni_Hexa ⭐⭐⭐\n· DOG•GO•TO•THE•MOON/BTC 与 MAGIC•INTERNET•MONEY/BTC 已恢复交易。\n· 升级自动监控系统，精准拦截可疑地址，不影响正常用户（异常资金调查结果尚未公布）。\n· 后续规划：推进半自动上币（免繁琐材料及初始流动性），后续接入 RGB 交易（首个支持 RGB USDT）。\n\n4️⃣ The Eyes：周四重开铸造，取消平台费 @TheEyesBTC ⭐⭐\n· 周四（12/17）在 @inscribenow_io 重开铸造，取消平台费、降低铭刻成本，奖池追加 1 只 Ape（剩 4 只 BAYC、6 只 MAYC）。\n· 顺序：老铸造者 → 白名单 → 公开；铸中尾号 #20999 送 MAYC #6610。具体时间与费用见官方 Discord。\n\n5️⃣ RGBVOX：发币 $VOX，总量 2,100 万 @RGBVOX ⭐⭐\n· 推出 RGB 代币 $VOX，与 NFT 同封于同一 BTC 输出；已铸造者有份，1/1 额外加配（细则待定）。\n· 后续支持单笔交易同拿 NFT(RGB21) + VOX(RGB20)，目前已在 Signet 演示，主网即将上线。MASKED 已铸 1,290/6,666。\n\n📡 雷达\n· Runes 四字母（@EtchydotFun）：Z 开头已蚀刻 18 个（新增 ZONE、ZOOM、ZUSD 等），解锁至 ZN 开头；XMAS 预计 12/25 19:47 解锁，SATS 约 1/19。\n· UniSat（@unisat_wallet）：发 v1.9.0，支持搜钱包/看余额/隐藏账户，Explore 免白名单开 dApp；brc-20 投票奖励的 USDT 凭证已发，待 RGB 主网上线后兑换。\n· SecretWiz（@secretwiz_rgb）：$WIZ 快照进行中（12/17 21:00 截止），需连 MASKED 钱包签名锁份额（已登记 1,922/4,888），领币时需仍持有 NFT。入口：secretwiz.xyz/wiz/\n· DarkHorse（@RGBHorse）：钱包主网上线（支持 RGB 0.11.2）；预告 Launchpad（支持股票 RWA、meme、RGB 币），12 月内推出。\n· OrdiLink（@OrdiLinkTrade）：上线 Alkanes，支持按名称/ticker/id 搜索，沿用 SOL 支付托管结算。\n· RGBStone：SatSea 地板 ~37,300 sats（上期 32,800），封存 6,042 枚；MASK/OFF 盲盒仍开放；12/17 开 RGB 社区电话会。\n· UNSEEN（@UnseenOrdo）：地板 ~33,284 sats（上期 37,890）；12/17 18:00 参与 RGB & SatSea 电话会，第四期退款同日进行。\n· $RGB 水龙头：已领 97.9%（205.5M/210M），12/25 12:00 截止。入口：rgb.dhorse.fun/?ref=DHORSE-HW…\n\nSatlings 8 点开领，放 SatSea 的不用提。Ledger 根因明了，赔偿待定。注意核对 DarkHorse 官号防钓鱼，护好助记词~\n非投资建议，DYOR",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2132966413480677384"
+    },
+    {
+     "id": "tg-978003091",
+     "who_name": "守拙",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T21:05:48+08:00",
+     "text_zh": "RGBHorse 第 29 次提及：其 DarkHorse Launchpad 首个 Memecoin 全球申请已开放，入口 dhorse.fun/apply，计划 2027-01-15 前上线；初期采用项目申请加社区投票，投票权归 DarkHorse Knights 与马蹄铁持有者，胜者得 3,000 美元并获 DarkHorse 主网首发机会；申请前经官方渠道核对入口。",
+     "text_en": "DarkHorse’s First Memecoin | Global Applications Now Open! 🐎\n\nIn line with UTEXO’s roadmap for Bitcoin-native USDT, the DarkHorse Launchpad will officially go live before January 15.\n\nAfter researching multiple launchpads, we found that launching too many projects simultaneously during the early stages can fragment liquidity.\n\nTo address this, DarkHorse will adopt a Project Application + Community Vote model during its initial launch phase to concentrate liquidity and build stronger community consensus.\n\n1️⃣ Project Applications (Now Open)\n\nWe’re inviting Memecoin projects worldwide with strong communities and shared conviction to compete for the first launch slot on DarkHorse.\n\nApply here: dhorse.fun/apply\n\n2️⃣ Community Voting (After Applications Close)\n\n100% of the voting power belongs to DarkHorse Knights and Horseshoe holders. No project will be handpicked by the platform.\n\n3️⃣ Winner’s Reward\n\n🏆 $3,000 + The exclusive opportunity to launch the first Memecoin on DarkHorse Mainnet!\n\n💡 A tip for Devs: The fairer your tokenomics and the more benefits you bring to the DarkHorse community, the better your chances of winning their votes.\n\nWho will lead the next Meme wave in Bitcoin’s RGB ecosystem on DarkHorse?\n\nTag your favorite Meme community below and challenge them to enter the ring! 🔥",
+     "url": "https://x.com/zenyield/status/2133186825502236925"
     }
    ]
   },
@@ -44079,7 +44097,7 @@
   {
    "slug": "brew",
    "name": "brew",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/brewdotfamily",
    "official_handle": "@brewdotfamily",
@@ -44114,6 +44132,44 @@
      "url": "https://x.com/nineteen_888/status/2133185531924402196"
     }
    ]
+  },
+  {
+   "slug": "pepeai",
+   "name": "pepeai",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=pepeai",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-16T21:18:09+08:00",
+   "last_seen_iso": "2026-12-16T21:18:09+08:00",
+   "summary": "pepeai 新项目首提：Kithe 给出专属入口 aiwalletlumao.fun/#pepeai，称目前单号返 1.25u、磨损约 0.4u、单号到手约 0.8-0.9u，多号可参与；项目名仅见入口链接片段，原帖未给官方号、ticker 或 CA，参与前须自行核对项目身份与入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "agent-mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003093",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-16T21:18:09+08:00",
+     "text_zh": "目前单号返1.25u 磨损在0.4u左右\n\n单号到手0.8-0.9u 号多的去侬一下\n\n链接：https://aiwalletlumao.fun/#pepeai",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2133189935796764932"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -44139,9 +44195,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Kaito、QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self、Blink、shrincs.review、DATCORE、Astatine、blox brokers、brew",
+   "今日新上站项目：Kaito、QMS Network、runefun、THE FORGE、oOPENAI、ai_slopRH、HashMoles、Self、Blink、shrincs.review、DATCORE、Astatine、blox brokers、brew、pepeai",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 705 个项目、2389 次有效提及（快照 2026-12-16 21:05）"
+   "雷达累计追踪 706 个项目、2392 次有效提及（快照 2026-12-16 21:21）"
   ]
  }
 }
