@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-17T08:25:48+08:00",
+ "generated_at_iso": "2026-12-17T08:35:22+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -44266,7 +44266,7 @@
   {
    "slug": "gravia",
    "name": "Gravia",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Gravia",
    "official_handle": "",
@@ -44298,6 +44298,43 @@
      "url": "https://x.com/0xCheeezzyyyy/status/2133214278811590824"
     }
    ]
+  },
+  {
+   "slug": "surgence",
+   "name": "Surgence",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/surgence_io",
+   "official_handle": "@surgence_io",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-17T08:33:25+08:00",
+   "last_seen_iso": "2026-12-17T08:33:25+08:00",
+   "summary": "Surgence 冬季空投第二扇门开启，奖金池 500 美元，合作方 CausisResearch 开发人类与 AI 智能体协同即时通讯应用 Anna，入口 winterdrop.surgence.io 做关注、点赞等任务参与；官方号 @surgence_io，无 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003177",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T08:33:25+08:00",
+     "text_zh": "Surgence @surgence_io 冬季空投\n\n第二扇空投门，奖金池：$500\n\n合作方：CausisResearch（AI 研究实验室）\n\n项目介绍：CausisResearch 正在开发 Anna，一款支持人类与 AI 智能体协同协作的即时通讯应用\n\n活动入口：https://winterdrop.surgence.io\n\n✅ 任务清单：\n\n1. 关注页面内 3 个 Causis 账号\n\n2. 点赞 /…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133359850621133132"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -44323,8 +44360,9 @@
    }
   ],
   "overnight_changes": [
+   "今日新上站项目：Surgence",
    "当前热度最高：Primus（指数 13，39 次提及）",
-   "雷达累计追踪 708 个项目、2399 次有效提及（快照 2026-12-17 08:25）"
+   "雷达累计追踪 709 个项目、2400 次有效提及（快照 2026-12-17 08:35）"
   ]
  }
 }
