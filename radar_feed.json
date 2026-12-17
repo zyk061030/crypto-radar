@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-17T10:32:31+08:00",
+ "generated_at_iso": "2026-12-17T12:37:16+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -518,7 +518,7 @@
    "official_handle": "",
    "ticker": "$TWO",
    "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-10T11:31:52+08:00",
@@ -2105,12 +2105,12 @@
    "official_handle": "@ama_protocol",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 4,
+   "score": 6,
+   "mentions": 5,
    "authors": 2,
    "first_seen_iso": "2026-12-08T12:15:57+08:00",
-   "last_seen_iso": "2026-12-16T12:03:47+08:00",
-   "summary": "Amadeus Protocol 新项目首提：AMA Hub 任务与推荐机制——被邀者质押 AMA 或支付费用时推荐人才有收益、仅注册不计；入口 amahub.ama.one/quests，第一步打开 Wolfie 做价格查询。K ∆F I（@kafisayz）12/08 12:15 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol，卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/10 12:09 第 2 次提及：披露 800 万美元 pre-seed 与 seed 融资及自报运营数据（月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、逾 200 万个 agent），AMA Hub 与 Amadeus Embed 已上线，底层为 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报。累计 2 次提及、1 人提及。Amadeus Protocol（官方号 @ama_protocol）Hub 披露自动交易授权机制：agent 负责盯盘并提议交易，最终签名由用户完成；可用即时对话或 24/7 私有实例两种方式运行，博主称会让 agent 睡眠时标记机会但保留最终点击。",
+   "last_seen_iso": "2026-12-17T12:00:03+08:00",
+   "summary": "Amadeus Protocol 新项目首提：AMA Hub 任务与推荐机制——被邀者质押 AMA 或支付费用时推荐人才有收益、仅注册不计；入口 amahub.ama.one/quests，第一步打开 Wolfie 做价格查询。K ∆F I（@kafisayz）12/08 12:15 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol，卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/10 12:09 第 2 次提及：披露 800 万美元 pre-seed 与 seed 融资及自报运营数据（月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、逾 200 万个 agent），AMA Hub 与 Amadeus Embed 已上线，底层为 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报。累计 2 次提及、1 人提及。Amadeus Protocol（官方号 @ama_protocol）将发 NFT：总量 3000、免费 Mint、铸造时间待定；白名单创作者活动已在 The Republic 开启，需发 X 参与争取资格。",
    "handles": [
     {
      "name": "K ∆F I",
@@ -2157,6 +2157,15 @@
      "text_zh": "Amadeus Protocol（官方号 @ama_protocol）Hub 披露自动交易授权机制：agent 负责盯盘并提议交易，最终签名由用户完成；可用即时对话或 24/7 私有实例两种方式运行，博主称会让 agent 睡眠时标记机会但保留最终点击。",
      "text_en": "3 am. your agent just made a trade\n\ndid you sign it?\n\nthat's the real fear with automated trading\n\nit's not that the agent is slow\nit's that it's 𝗳𝗮𝘀𝘁 and you weren't there\n\n@ama_protocol hub flips the rule\n\n▸ the agent 𝗽𝗿𝗼𝗽𝗼𝘀𝗲𝘀\n▸ you 𝘀𝗶𝗴𝗻\n\nit watches the market all night\nyou keep the final say\n\ntwo ways to use it\n\n↳ chat with an agent instantly\n↳ run it 24/7 as your own private instance\n\ni'd let an agent watch and flag setups while i sleep\nbut the final click stays mine\n\n  https://x.com/ama_protocol/status/2131465347488174194/video/1",
      "url": "https://x.com/kafisayz/status/2133050419056128335"
+    },
+    {
+     "id": "tg-978003225",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T12:00:03+08:00",
+     "text_zh": "ama @ama_protocol 要发 NFT 了\n\n总量：3000\n\n铸造：免费 Mint\n\n铸造时间：待定\n\n白名单渠道：\n\n创作者活动已在 The Republic 开启\n\n需要发 X 参与争取白名单资格",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133411869587132630"
     }
    ]
   },
@@ -15355,7 +15364,7 @@
    "official_handle": "@Apein_org",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-11-24T15:59:53+08:00",
@@ -18647,12 +18656,12 @@
    "official_handle": "@MMIX_io",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 22,
+   "score": 3,
+   "mentions": 23,
    "authors": 2,
    "first_seen_iso": "2026-11-20T00:10:59+08:00",
-   "last_seen_iso": "2026-12-07T12:15:56+08:00",
-   "summary": "MMIX 是新项目：专注 RWA 与真实商业用例的 L1 区块链，Districts 地块申请已开。jonze（@jonze100）11/20 00:10 发帖挖出（第 1 次提及，雷达首次收录）：3000 个地块、以太坊上免费 mint plot NFT，首次 reveal 看地块大小，主网计划 2027 年上线、届时 NFT 空投到 MMIX 钱包、二次 reveal 看地块上建了什么。jonze 11/20 00:29 第 2 次提及（转推官方帖）：Points Program 已开，做任务赚积分、可获 MMIX 空投与 NFT 资格，入口 https://hub.mmix.io/points。K ∆F I 11/20 01:20 第 3 次提及（新提及者，转推同一官方公告）：RWA 上链、每个项目上线前经审核，加入第一波赚奖励（Points Program 积分任务/空投资格）。lightdyk（@lightdyk）11/20 08:45 第 4 次提及（新提及者，转推官方 Districts 公告）：3,000 个等距地块、以太坊上免费 mint，在以太坊看地块大小、在 MMIX 看地块上建了什么，申请入口 whitelist.mmix.io。lightdyk 11/20 08:47 第 5 次提及（参与证明）：已申请免费 mint 白名单、领到 District #2875。lightdyk 11/20 08:50 第 6 次提及（转推另一篇官方帖，与第 2、3 次同一公告，不同博主转推各计一次）：RWA 上链、每个项目上线前经审核，加入第一波赚奖励。官方账号 @MMIX_io（原帖点名），卡片链接直链官方号（@jonze100 是发帖博主 jonze 自己的账号，不是项目官方号）。卡片入口 https://whitelist.mmix.io（原帖给的申请入口）。无 ticker / CA。Kithe（@kuk47377341）11/20 21:58 第 7 次提及（新提及者，参与证明）：申请 MMIX 白名单资格——项目方主打企业与 RWA 类型，已有 5k+ 申请、还剩 6 天，需发 X 并回答两道题（Web3 经历、为何对 RWA 感兴趣），通过后拿 3000 个 Districts NFT 的免费铸造资格，入口 whitelist.mmix.io。LiuXing（@ETH116688）11/20 23:08 第 8 次提及（新提及者，转推同一官方帖）：RWA 上链、每个项目上线前经审核，加入第一波赚奖励。Joeyyy（@0xLittlejoey）11/21 00:40 第 9 次提及（新提及者，转推官方 Districts 公告）：3,000 个等距地块、以太坊上免费 mint，申请白名单。Joeyyy 11/21 00:45 第 10 次提及（参与证明）：领到 District #6558、已申请免费 mint 白名单。Joeyyy 11/21 00:59 第 11 次提及（转推官方 RWA 审核公告）：每个项目上线前经审核，加入第一波赚奖励。每日空投/New Airdrop🪂（@yujuhao）11/21 02:15 第 12 次提及（新提及者，转推同一官方 RWA 审核公告）：每个项目上线前经审核，加入第一波赚奖励；Districts 白名单申请入口 whitelist.mmix.io。Asahi（@zx23884486）11/22 02:40 第 13 次提及（新提及者，参与证明）：领到 District #9239、已申请免费 mint 白名单。Asahi 11/22 02:41 第 14 次提及（转推官方 RWA 审核公告）：每个项目上线前经审核，加入第一波赚奖励。Asahi 11/22 02:59 第 15 次提及（原帖介绍）：MMIX 是许可制 L1——每个项目与验证者先经审核、面向 RWA、合规内置于协议，主网计划 2027 年，Districts 免费 mint 正在以太坊上进行。第 16、17、18 次提及随攒批补入。K ∆F I 11/25 23:40 第 19 次提及：已拿到 @MMIX_io 白名单名额，附个人白名单卡片链接 whitelist.mmix.io/card/84xzvtdpru，白名单仍开放。第 20 次提及随攒批补入。K ∆F I（@kafisayz）11/30 17:41 第 21 次提及：介绍 MMIX 许可制 L1 在网络层处理 RWA 信任决策（谁能发行、谁能持有、谁能连接）。K ∆F I（@kafisayz）12/07 12:15 第 22 次提及：MMIX Coin 代币机制——每个经审核上线的项目都把同一枚 MMIX Coin 接入自身应用，用于费用、网络参与、治理与应用内使用，新增业务汇入同一经济体而非各发孤立代币。累计 22 次提及、8 人提及。",
+   "last_seen_iso": "2026-12-17T11:40:39+08:00",
+   "summary": "MMIX 是新项目：专注 RWA 与真实商业用例的 L1 区块链，Districts 地块申请已开。jonze（@jonze100）11/20 00:10 发帖挖出（第 1 次提及，雷达首次收录）：3000 个地块、以太坊上免费 mint plot NFT，首次 reveal 看地块大小，主网计划 2027 年上线、届时 NFT 空投到 MMIX 钱包、二次 reveal 看地块上建了什么。jonze 11/20 00:29 第 2 次提及（转推官方帖）：Points Program 已开，做任务赚积分、可获 MMIX 空投与 NFT 资格，入口 https://hub.mmix.io/points。K ∆F I 11/20 01:20 第 3 次提及（新提及者，转推同一官方公告）：RWA 上链、每个项目上线前经审核，加入第一波赚奖励（Points Program 积分任务/空投资格）。lightdyk（@lightdyk）11/20 08:45 第 4 次提及（新提及者，转推官方 Districts 公告）：3,000 个等距地块、以太坊上免费 mint，在以太坊看地块大小、在 MMIX 看地块上建了什么，申请入口 whitelist.mmix.io。lightdyk 11/20 08:47 第 5 次提及（参与证明）：已申请免费 mint 白名单、领到 District #2875。lightdyk 11/20 08:50 第 6 次提及（转推另一篇官方帖，与第 2、3 次同一公告，不同博主转推各计一次）：RWA 上链、每个项目上线前经审核，加入第一波赚奖励。官方账号 @MMIX_io（原帖点名），卡片链接直链官方号（@jonze100 是发帖博主 jonze 自己的账号，不是项目官方号）。卡片入口 https://whitelist.mmix.io（原帖给的申请入口）。无 ticker / CA。Kithe（@kuk47377341）11/20 21:58 第 7 次提及（新提及者，参与证明）：申请 MMIX 白名单资格——项目方主打企业与 RWA 类型，已有 5k+ 申请、还剩 6 天，需发 X 并回答两道题（Web3 经历、为何对 RWA 感兴趣），通过后拿 3000 个 Districts NFT 的免费铸造资格，入口 whitelist.mmix.io。LiuXing（@ETH116688）11/20 23:08 第 8 次提及（新提及者，转推同一官方帖）：RWA 上链、每个项目上线前经审核，加入第一波赚奖励。Joeyyy（@0xLittlejoey）11/21 00:40 第 9 次提及（新提及者，转推官方 Districts 公告）：3,000 个等距地块、以太坊上免费 mint，申请白名单。Joeyyy 11/21 00:45 第 10 次提及（参与证明）：领到 District #6558、已申请免费 mint 白名单。Joeyyy 11/21 00:59 第 11 次提及（转推官方 RWA 审核公告）：每个项目上线前经审核，加入第一波赚奖励。每日空投/New Airdrop🪂（@yujuhao）11/21 02:15 第 12 次提及（新提及者，转推同一官方 RWA 审核公告）：每个项目上线前经审核，加入第一波赚奖励；Districts 白名单申请入口 whitelist.mmix.io。Asahi（@zx23884486）11/22 02:40 第 13 次提及（新提及者，参与证明）：领到 District #9239、已申请免费 mint 白名单。Asahi 11/22 02:41 第 14 次提及（转推官方 RWA 审核公告）：每个项目上线前经审核，加入第一波赚奖励。Asahi 11/22 02:59 第 15 次提及（原帖介绍）：MMIX 是许可制 L1——每个项目与验证者先经审核、面向 RWA、合规内置于协议，主网计划 2027 年，Districts 免费 mint 正在以太坊上进行。第 16、17、18 次提及随攒批补入。K ∆F I 11/25 23:40 第 19 次提及：已拿到 @MMIX_io 白名单名额，附个人白名单卡片链接 whitelist.mmix.io/card/84xzvtdpru，白名单仍开放。第 20 次提及随攒批补入。K ∆F I（@kafisayz）11/30 17:41 第 21 次提及：介绍 MMIX 许可制 L1 在网络层处理 RWA 信任决策（谁能发行、谁能持有、谁能连接）。K ∆F I（@kafisayz）12/07 12:15 第 22 次提及：MMIX Coin 代币机制——每个经审核上线的项目都把同一枚 MMIX Coin 接入自身应用，用于费用、网络参与、治理与应用内使用，新增业务汇入同一经济体而非各发孤立代币。累计 22 次提及、8 人提及。MMIX 第 23 次提及：K ∆F I 说明主网六大板块（RWA 基础设施、欧盟新银行、全球电商、DeFi、酒店与体育、RWA 代币化）战略合作方已锁定，合作方已公布但尚未上线，交付为关键检验。",
    "handles": [
     {
      "name": "jonze100",
@@ -18877,6 +18886,15 @@
      "text_zh": "MMIX 第 22 次提及：K ∆F I 说明 MMIX Coin 机制，每个经审核的项目都把同一枚币接入应用，覆盖费用、网络参与、治理与应用内使用，新业务汇入同一经济体。",
      "text_en": "a lot of projects launch with their own token\n\nand nobody else uses it\n\n@MMIX_io is doing it differently\n\nevery approved project plugs MMIX Coin into its app\n\n» fees\n» network participation\n» governance\n» in app use\n\nso each new business that joins adds to the same economy\n\nnot another token sitting alone\n\nthat's the part i keep coming back to\n\nmost of the time growth splits things up\n\nhere it pulls it all into one economy\n\none network\none economy\n\ncurious how this plays out",
      "url": "https://x.com/kafisayz/status/2129791977453699348"
+    },
+    {
+     "id": "tg-978003219",
+     "who_name": "K ∆F I",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T11:40:39+08:00",
+     "text_zh": "MMIX 第 23 次提及：K ∆F I 说明主网六大板块（RWA 基础设施、欧盟新银行、全球电商、DeFi、酒店与体育、RWA 代币化）战略合作方已锁定，合作方已公布但尚未上线，交付为关键检验。",
+     "text_en": "most chains launch first\nand figure out the use case later\n\n@MMIX_io is going the other way\n\nsix sectors lined up for mainnet\n\n▪ rwa infrastructure\n▪ eu neobanking\n▪ global ecommerce\n▪ defi\n▪ hospitality & sport\n▪ rwa tokenization: real estate, commodities, equities\n\nstrategic partners are secured in each\nall on one network from launch\n\nthat's the part i'm watching\n\nan economy that starts with real businesses\nnot just a chain waiting for them to show up\n\npartners are announced, not live yet\nso delivery is the real test\n\ncurious how mainnet plays out",
+     "url": "https://x.com/kafisayz/status/2133406967247024251"
     }
    ]
   },
@@ -26326,12 +26344,12 @@
    "official_handle": "@Ducatstable",
    "ticker": "$DUCAT",
    "ca": null,
-   "score": 3,
-   "mentions": 3,
+   "score": 4,
+   "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-11-14T08:29:29+08:00",
-   "last_seen_iso": "2026-12-17T07:08:37+08:00",
-   "summary": "Ducat 是新项目：BTC 稳定币协议。观心☯️（@8x8x8_x）11/14 08:29 在 BTC 生态日报 No.045 里发帖挖出（第 1 次提及，雷达首次收录）：DUCAT 空投活动开了，测网 Quanta 已结束，正准备上主网，奖励改记成 DUCAT；先看短教程再答 5 道题，再绑社交、做任务提高倍率；以前攒过 Quanta 的可以导入（快照是东八 11/12 18:27），当作起始份额和倍率加成；页上是预估份额，约每小时刷新，人多了会变，不是已到账代币；奖励和价值都不保证，部分地区可能用不了；主网上线后，存 BTC 会是赚 DUCAT 的主要方式，主网还没正式上线；入口要在电脑打开，手机页打不开。官方账号 @Ducatstable（原帖给出）。入口 https://app.ducatprotocol.com（原帖给出的干净域名）。ticker DUCAT，无 CA。观心☯️ 11/20 06:16 在 BTC 生态日报 No.051 第 2 次提及：DUCAT 空投活动还在做任务攒份额，一周内已有 6,000 人参加；主网还没上，可做短教程和 5 题测验、绑社交、做任务提高倍数。入口 https://app.ducatprotocol.com/emissions/dashboard。累计 2 次提及、1 人提及。Ducat 第 3 次提及：主网已上线，把收益、信贷与稳定币带到比特币一层，任何人可使用无许可信贷；存入 BTC、借出 UNIT，并通过 Ducat Rewards Program 赚取 DUCAT。官方号此前记录为 @Ducatstable，本帖未给入口、ticker 或 CA，参与前经官方渠道核对。",
+   "last_seen_iso": "2026-12-17T10:58:09+08:00",
+   "summary": "Ducat 是新项目：BTC 稳定币协议。观心☯️（@8x8x8_x）11/14 08:29 在 BTC 生态日报 No.045 里发帖挖出（第 1 次提及，雷达首次收录）：DUCAT 空投活动开了，测网 Quanta 已结束，正准备上主网，奖励改记成 DUCAT；先看短教程再答 5 道题，再绑社交、做任务提高倍率；以前攒过 Quanta 的可以导入（快照是东八 11/12 18:27），当作起始份额和倍率加成；页上是预估份额，约每小时刷新，人多了会变，不是已到账代币；奖励和价值都不保证，部分地区可能用不了；主网上线后，存 BTC 会是赚 DUCAT 的主要方式，主网还没正式上线；入口要在电脑打开，手机页打不开。官方账号 @Ducatstable（原帖给出）。入口 https://app.ducatprotocol.com（原帖给出的干净域名）。ticker DUCAT，无 CA。观心☯️ 11/20 06:16 在 BTC 生态日报 No.051 第 2 次提及：DUCAT 空投活动还在做任务攒份额，一周内已有 6,000 人参加；主网还没上，可做短教程和 5 题测验、绑社交、做任务提高倍数。入口 https://app.ducatprotocol.com/emissions/dashboard。累计 2 次提及、1 人提及。Ducat 第 4 次提及：主网公开 BTC 金库存款已开放，原生 BTC 存放在比特币 L1 金库中，借款时记录 UNIT 债务；全额还款和关闭金库是两个独立步骤，关闭由借款人和守护者群组共同签署，抵押品价值下跌时有清算风险。符合条件的 BTC 金库存款可按公布的条款和倍数获得 DUCAT 奖励，DUCAT TGE 计划在 2027 年第一季度；官方号 @Ducatstable，金库说明见 docs.ducatprotocol.com，参与前经官方渠道核对入口与条款。",
    "handles": [
     {
      "name": "8x8x8_x",
@@ -26373,6 +26391,15 @@
      "text_zh": "Ducat 第 3 次提及：主网已上线，把收益、信贷与稳定币带到比特币一层，任何人可使用无许可信贷；存入 BTC、借出 UNIT，并通过 Ducat Rewards Program 赚取 DUCAT。官方号此前记录为 @Ducatstable，本帖未给入口、ticker 或 CA，参与前经官方渠道核对。",
      "text_en": "Ducat mainnet is here.\n\nWe’re bringing yield, credit and stablecoins to Bitcoin Layer 1.\n\nAnyone can now access permissionless credit.\n\nDeposit BTC. Borrow UNIT. Earn DUCAT through the Ducat Rewards Program.\n\nDeFi is coming home.",
      "url": "https://x.com/8x8x8_x/status/2133338528222482728"
+    },
+    {
+     "id": "tg-978003209",
+     "who_name": "观心☯️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T10:58:09+08:00",
+     "text_zh": "Ducat 主网：公开 BTC 金库存款已开放\n\nDucat 主网已上线，公开 BTC 金库存款已开放。原生 BTC 存放在比特币 L1 金库中，借款时记录 UNIT 债务。\n\n全额还款和关闭金库是两个独立步骤。关闭由借款人和守护者群组共同签署。抵押品价值下跌时有清算风险。\n\n符合条件的 BTC 金库存款，可按公布的条款和倍数获得 DUCAT 奖励。DUCAT TGE 计划在 2027 年第一季度。\n\n金库说明：\nhttps://docs.ducatprotocol.com/how-ducat-works/vaults?utm_source=x&utm_medium=creator&utm_campaign=ducat_mainnet_follow_on&utm_content=8x8x8_x\n\n官方公告：\nhttps://x.com/Ducatstable/status/2133216640359673959",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2133396290369442185"
     }
    ]
   },
@@ -41987,7 +42014,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-13T20:28:07+08:00",
@@ -42349,7 +42376,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x1585cffb0cea0da0a25448c455795b9913587777",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-14T11:49:45+08:00",
@@ -42387,7 +42414,7 @@
    "official_handle": "",
    "ticker": "$Snowloop",
    "ca": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-14T12:26:17+08:00",
@@ -42425,7 +42452,7 @@
    "official_handle": "",
    "ticker": "$Dogeball",
    "ca": "42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-14T12:26:17+08:00",
@@ -42463,7 +42490,7 @@
    "official_handle": "",
    "ticker": "$BROK",
    "ca": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-14T12:26:17+08:00",
@@ -44500,7 +44527,7 @@
   {
    "slug": "levr",
    "name": "Levr",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/Levr_Bet",
    "official_handle": "@Levr_Bet",
@@ -44533,6 +44560,44 @@
      "url": "https://x.com/yujuhao/status/2133389218319843767"
     }
    ]
+  },
+  {
+   "slug": "primordia",
+   "name": "Primordia",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/PrimordiaInk",
+   "official_handle": "@PrimordiaInk",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-17T12:36:01+08:00",
+   "last_seen_iso": "2026-12-17T12:36:01+08:00",
+   "summary": "Primordia（官方号 @PrimordiaInk）是 Ink 链上的图币模式项目，总量 2500 个，既可当代币卖也可当 NFT 卖，开始日期待定，官网 primordia.ink，可先关注等开铸时间公布。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003231",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T12:36:01+08:00",
+     "text_zh": "先关注下@PrimordiaInk ink链上的\n\n玩法应该是图币模式 可以当币卖，也可以当 NFT 卖\n\n总量2500个  现在还是Start date TBA\n\n链接：https://primordia.ink/",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2133420924846440665"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -44558,9 +44623,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr",
+   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 712 个项目、2412 次有效提及（快照 2026-12-17 10:32）"
+   "雷达累计追踪 713 个项目、2416 次有效提及（快照 2026-12-17 12:37）"
   ]
  }
 }
