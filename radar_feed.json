@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-17T17:35:36+08:00",
+ "generated_at_iso": "2026-12-17T19:19:59+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1000,11 +1000,11 @@
    "ticker": null,
    "ca": null,
    "score": 3,
-   "mentions": 3,
-   "authors": 3,
+   "mentions": 4,
+   "authors": 4,
    "first_seen_iso": "2026-12-09T15:37:57+08:00",
-   "last_seen_iso": "2026-12-14T18:13:07+08:00",
-   "summary": "Logos 新项目：隐私金融 PriFi 基础设施，主张选择性披露（不向全网展示持仓、必要时向监管证明合规）；博主称已在 Basecamp 跑模块，工具回到本地、可在本地运行 Zcash 与以太坊节点，交易离开电脑前不被外界感知；研究报告入口 logos.co/prifi，官方号 @Logos_network，代币 ticker 与合约地址未公布。累计 1 次提及、1 人提及。Logos 第3次提及：全链路隐私基础设施，把链、私密消息与存储叠加并在本地运行，P2P 加密房间传消息、内容哈希验证文件与界面、隐藏块提议者；Castle 报告给其设计分 16/21 为 11 个隐私项目最高、成熟度 3/15，仍在测试网阶段，官方号 @Logos_network，ticker 与合约地址未公布。",
+   "last_seen_iso": "2026-12-17T17:36:27+08:00",
+   "summary": "Logos 新项目：隐私金融 PriFi 基础设施，主张选择性披露（不向全网展示持仓、必要时向监管证明合规）；博主称已在 Basecamp 跑模块，工具回到本地、可在本地运行 Zcash 与以太坊节点，交易离开电脑前不被外界感知；研究报告入口 logos.co/prifi，官方号 @Logos_network，代币 ticker 与合约地址未公布。累计 1 次提及、1 人提及。Logos 第 4 次提及：叶凡体验 Logos Basecamp，面向文件安全发送场景，防止文件传输中途被拦截或重要信息被他人获取；官方号 @Logos_network，原帖未给 ticker 或 CA。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -1017,6 +1017,10 @@
     {
      "name": "币胜客",
      "id": "@Feng_btc"
+    },
+    {
+     "name": "YeFan 叶凡",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -1050,6 +1054,15 @@
      "text_zh": "谁才是隐私赛道上真正的王？ @Logos_network \n\n说白了，现在做交易，很多人都会在结算那一步藏起来，但是前面找人、聊条件、核对身份、签东西，基本都是在浏览器、Telegram、托管页面上完成。这些地方随便留点痕迹，很多信息早就漏了\n\n所以 @Logos_network  就是想把这件事从头到尾管住，不只是最后那笔转账。他们把链、私密消息、存储这些东西叠在一起，还让你自己电脑上跑，而不是全丢给别人的服务器。消息会走P2P加密房间，文件和界面用内容哈希验证，改一个字节哈希就对不上，块提议者也尽量藏起来\n\n我看到Castle那份审核报告给它设计分打得最高，大概也是因为这个——它不是只优化结算，而是把发现、谈判、排序这些环节都考虑进去通通隐私起来\n\n这份报告它建立了一个打分框架，从“设计完整度”和“当前成熟度”两个维度对比了包括 Logos、Zcash、Monero、Aztec、Railgun、DarkFi 等在内的 11 个项目。Logos 在设计分上拿到最高（16/21），尤其在排序隐私和协调隐私上是满分，但成熟度分较低（3/15），估计因为它还在测试网阶段\n\n所以真正的私人金融（PriFi）应该做到的是需要覆盖整条交易供应链，而不是只藏最后一笔钱！我比较看好logos\n这个隐私赛道的项目",
      "text_en": "",
      "url": "https://x.com/Feng_btc/status/2132418592700616968"
+    },
+    {
+     "id": "tg-978003312",
+     "who_name": "YeFan 叶凡",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T17:36:27+08:00",
+     "text_zh": "今天体验了一下 @Logos_network 的新东西 Logos Basecamp \n\n说下我们现实的场景：\n\n假如说你有个文件需要发送给你朋友，但是你有担心中途被拦截或者被他人获取你的重要安全信息或者商业机密，就很难办~\n\nLogos Basecamp…",
+     "text_en": "",
+     "url": "https://x.com/yaoyaogm/status/2133496502135992654"
     }
    ]
   },
@@ -32219,12 +32232,12 @@
    "official_handle": "@Bullshot911",
    "ticker": null,
    "ca": null,
-   "score": 10,
-   "mentions": 20,
+   "score": 11,
+   "mentions": 21,
    "authors": 2,
    "first_seen_iso": "2026-11-09T13:16:30+08:00",
-   "last_seen_iso": "2026-12-16T16:07:05+08:00",
-   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 第20次提及：融资770万，代币总供应10亿枚，生态奖励25%、储备18%、团队顾问15%、营销15%、流动性15%、投资者7%、空投5%；释放规则为TGE解锁70%、余下3个月线性释放，挖Gems参与，入口 gem.bullshot.io。",
+   "last_seen_iso": "2026-12-17T18:00:06+08:00",
+   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 第21次提及：每日空投申请 Bullshot 创作者，官方号 @Bullshot911，申请表单需填姓名、邮箱、Telegram 账号与 BULLGem 钱包地址/注册邮箱，并通过申请账户私信 BullGEMVerify。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -32423,6 +32436,15 @@
      "text_zh": "融资770万的@Bullshot911 代币经济学来啦！\n\n总供应量：1,0亿 \n生态奖励：25% \n储备金：18% \n团队与顾问：15% \n营销：15% \n流动性：15% \n投资者：7% \n空投:5%\n释放规则：TGE 解锁 70%，剩余分 3 个月线性释放\n\nWO觉得挖的 Gems就是代币，挖起来，兄弟们\nhttps://gem.bullshot.io/r/0x3b9325ba",
      "text_en": "",
      "url": "https://x.com/ETH116688/status/2133111650589057197"
+    },
+    {
+     "id": "tg-978003317",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T18:00:06+08:00",
+     "text_zh": "申请一下 @Bullshot911 创作者\n\n申请🔗：https://docs.google.com/forms/d/e/1FAIpQLSc0W0jzndgvC8NtsIlyeH9PHr-LqRompBuzVZtzzphEaKlNWw/alreadyresponded?hl=en&hl=en\n\n1. 姓名 / 别名 \n\n2. 电子邮件 \n\n3. Telegram 账号 \n\n4. BULLGem 钱包地址 / 注册邮箱\n\n5. 通过申请账户发送私信：BullGEMVerify",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133502479425851463"
     }
    ]
   },
@@ -32944,12 +32966,12 @@
    "official_handle": "@rarelistio",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 8,
+   "score": 3,
+   "mentions": 9,
    "authors": 2,
    "first_seen_iso": "2026-11-09T06:09:16+08:00",
-   "last_seen_iso": "2026-12-07T17:50:11+08:00",
-   "summary": "Rarelist（@rarelistio）是项目发现与空投活动平台：P A N D A（@0xpandasol）11/9 06:09 发帖首提——参与首个活动领到空投和额外奖励轮，还发现了不少光靠刷推特刷不到的项目；Season 1 有 5 万美元奖励，评分机制升级中、新的赚钱方式在路上。frank（@Gunzvzz）11/10 07:05 转推第 2 次提及：Rarelist Quest，与社区合作发放免费 mint 名额，前 500 名早鸟获双倍中签机会，另有宝箱奖励池。vivimoney AI交易分析师 Bluebird🕊️（@vivimoneya）11/10 18:44 第 3 次提及：I'm now part of the @rarelistio community!——Rarelist 是创作者社交贡献平台，加入社区可通过社交贡献赚取奖励，附个人卡片链接 rarelist.io/card/dde39128-5839-4233-8579-00b49e7a6e73。二姐（@erjie22）11/11 19:09 第 4 次提及：I'm now part of the @rarelistio community! Rarelist is a new platform for creators, built around social contribution. 附个人卡片链接 https://rarelist.io/card/6b3b8b1b-1e13-4164-97f8-db753222eb56。indak88（@indak88）11/30 09:29 第 5 次提及（新提及者）：HypoDrop 社区 30 个免费 mint 名额。K ∆F I（@kafisayz）11/30 20:58 第 6 次提及（新提及者）：参与中，490 个已追踪动作、排行榜第 170 名，讨论发帖/互动/内容质量哪项权重更高。K ∆F I（@kafisayz）12/04 12:14 第 7 次提及：alpha zone 新活动上线日期已确认，上一轮曾发放超 1.5 万美元空投奖励。K ∆F I（@kafisayz）12/07 17:50 第 8 次提及：5 天内排名由 170 名升至 105 名，RARS 增至 5,181，每动作产出约 34，RARS 后续兑换为 $RARE。累计 8 次提及、6 人提及。官方账号 @rarelistio。原帖没给 ticker / CA。",
+   "last_seen_iso": "2026-12-17T19:15:02+08:00",
+   "summary": "Rarelist（@rarelistio）是项目发现与空投活动平台：P A N D A（@0xpandasol）11/9 06:09 发帖首提——参与首个活动领到空投和额外奖励轮，还发现了不少光靠刷推特刷不到的项目；Season 1 有 5 万美元奖励，评分机制升级中、新的赚钱方式在路上。frank（@Gunzvzz）11/10 07:05 转推第 2 次提及：Rarelist Quest，与社区合作发放免费 mint 名额，前 500 名早鸟获双倍中签机会，另有宝箱奖励池。vivimoney AI交易分析师 Bluebird🕊️（@vivimoneya）11/10 18:44 第 3 次提及：I'm now part of the @rarelistio community!——Rarelist 是创作者社交贡献平台，加入社区可通过社交贡献赚取奖励，附个人卡片链接 rarelist.io/card/dde39128-5839-4233-8579-00b49e7a6e73。二姐（@erjie22）11/11 19:09 第 4 次提及：I'm now part of the @rarelistio community! Rarelist is a new platform for creators, built around social contribution. 附个人卡片链接 https://rarelist.io/card/6b3b8b1b-1e13-4164-97f8-db753222eb56。indak88（@indak88）11/30 09:29 第 5 次提及（新提及者）：HypoDrop 社区 30 个免费 mint 名额。K ∆F I（@kafisayz）11/30 20:58 第 6 次提及（新提及者）：参与中，490 个已追踪动作、排行榜第 170 名，讨论发帖/互动/内容质量哪项权重更高。K ∆F I（@kafisayz）12/04 12:14 第 7 次提及：alpha zone 新活动上线日期已确认，上一轮曾发放超 1.5 万美元空投奖励。K ∆F I（@kafisayz）12/07 17:50 第 8 次提及：5 天内排名由 170 名升至 105 名，RARS 增至 5,181，每动作产出约 34，RARS 后续兑换为 $RARE。累计 8 次提及、6 人提及。官方账号 @rarelistio。原帖没给 ticker / CA。Rarelist 第 9 次提及：每日空投称 Rarelist（@rarelistio）上线新活动 TimeGPT，代币生成事件（TGE）定于 12 月 22 日（钟点未公布）；Rarelist 第一季可通过发布关于 Rarelist 的内容、完成社交任务赚取 RARS，平台定位为连接入选项目与创作者的精选项目启动平台；入口 rarelist.io/r/yujuhao 为博主邀请链接，原帖未给 ticker 或 CA，并提示空投不保证拿到代币、需 DYOR。",
    "handles": [
     {
      "name": "0xpandasol",
@@ -33052,6 +33074,15 @@
      "text_zh": "Rarelist 第 8 次提及：K ∆F I 汇报 5 天内排名由第 170 名升至第 105 名，RARS 由 4,341 增至 5,181（+840）、已追踪动作 515 个、参赛创作者 12,309 人，并给出计分数据——近 5 天每动作约 34 RARS、此前约 9 RARS，结论是内容质量比发帖数量更重要；RARS 后续将兑换为 $RARE（@rarelistio）。",
      "text_en": "65 spots in 5 days on @rarelistio\n\n#170 to #105\n\nand i didn't just post more\n\nmy current stats\n\n↳ rank #105\n↳ 5,181 RARS\n↳ 515 tracked actions\n↳ 12,309 creators in the race\n\nRARS grew from 4,341 to 5,181 in that time\n\nthats +840 RARS and 25 new tracked actions\n\nso about 34 RARS per action these 5 days vs roughly 9 per action before\n\nthe description says post about rarelist and earn RARS which later convert into $RARE\n\nso the lesson for me is simple\n\nquality content matters most\n\ntop 100 is 5 spots away",
      "url": "https://x.com/kafisayz/status/2129876104211308829"
+    },
+    {
+     "id": "tg-978003338",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T19:15:02+08:00",
+     "text_zh": "Rarelist 上线了新活动：TimeGPT！\n\n代币生成事件（TGE）：12 月 22 日\n\n✅加入：https://rarelist.io/r/yujuhao\n\nRarelist 第一季\n\n发布关于 Rarelist 的内容，赚取 RARS\n\n完成社交任务，赚取更多的 RARS\n\n@rarelistio  是精选项目启动平台，将入选项目与创作者连接\n\n提示：空投活动不代表一定可以拿到代币，加密项目存在不确定性，DYOR",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133521337163588071"
     }
    ]
   },
@@ -35410,12 +35441,12 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 9,
-   "mentions": 39,
+   "score": 12,
+   "mentions": 40,
    "authors": 8,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
-   "last_seen_iso": "2026-12-16T23:23:10+08:00",
-   "summary": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。Cheeezzyyyy（@0xCheeezzyyyy）22:07 转推深度拆解。币胜客（@Feng_btc）22:43 第 2 次提及，补上参与角度：与 Kaito 的创作者活动 Epoch 2 进行中到 11 月 21 日，总奖励 0.3% $PRIM，分英文/中文/韩文榜、前 450 名创作者可分；也可以做 Primus Points 每周 zkTLS 验证任务拿 XP 博后期空投；并透露 Primus 已融资 950 万美元，代币是 $PRIM。每日空投/New Airdrop🪂（@yujuhao）11/12 10:40 第 3 次提及：还在纠结怎么参与 @primus_labs？直接上 AlphaNet 做任务拿积分，教程来了——Primus 用 zkTLS 验证真实身份和活动记录、不暴露原始隐私数据，积分是 Reputation Score；官方还没确认空投，但早期参与通常更有优势；操作：连接 EVM 钱包（建议用独立钱包）、安装 Primus 浏览器扩展（Chrome）、准备少量 Base ETH，做 Identity Profile / Platform Activities / Agentic Era 三类 zkTLS 验证任务拿 Reputation Score 积分。YeFan 叶凡（@yaoyaogm）11/12 18:02 第 4 次提及：@primus_labs 在 BSC 上线 Confidential Vault，用 zkFHE 做加密层——把 $U 或 USDT 1:1 换成加密版 $EU，既能私下转账，也能直接存进机密金库继续吃 Unitas 的收益；个人仓位大小全程加密，资金按批次（约每 8 小时）汇总后投入底层策略；首月上线时有联合激励，Score 机制也在跑。LiuXing（@ETH116688）11/13 17:27 第 5 次提及：讨论 @primus_labs 隐私保护 + 可验证性的链下金融信息基础设施——银行有客户隐私、交易记录、商业关系，不可能全部暴露在公开链上，但资金是否真实、数据是否可信、交易是否合规又需要有办法证明；让机构数据不必全部公开也能证明真实可信，如果未来 RWA 和机构级金融要大规模上链，这类基础设施可能比单纯提高 TPS 更值得关注；并给出 Primus XP 入口（Kaito）。Cheeezzyyyy（@0xCheeezzyyyy）11/13 19:01 第 6 次提及（转推 SpiceXR 拆解 Primus）：zkTLS + zkFHE 机构级隐私基础设施，做隐私信贷、保密支付、储备验证，早期应用有 ZKredit 与 AllScale 保密薪资。鱼泡泡（@yupaopao0）11/16 12:36 第 7 次提及（新提及者）：转推介绍新产品 Primus Confidential Finance——隐私转账与链上收益，入口 dapp.primuslabs.xyz，Primus 联合 Unitas、United Stables 三方合作发布。鱼泡泡 11/16 12:55 第 8 次提及：官方积分活动（s.kaito.ai/sSTvgQe）——28 个任务各 10 分共 280 分，安装官方浏览器扩展并验证账号所有权（X/TikTok/GitHub/Spotify 等），每次验证约 0.000035 Base ETH + gas。星辰（@xinchne_eth）11/16 14:25 第 9 次提及（新提及者）：转推同一官方公告——Primus Confidential Finance，隐私转账与链上收益，入口 dapp.primuslabs.xyz。币胜客（@Feng_btc）11/16 22:06 第 10 次提及：转推同一官方公告——Primus Confidential Finance（隐私转账+链上收益），联合 Unitas、United Stables，基于 FHE 技术、上线 BNB Chain。卡片入口保持 dapp.primuslabs.xyz。YeFan 叶凡（@yaoyaogm）11/17 17:15 第 11 次提及：Primus Pay 把 Web3 加密货币转账直接延伸到 Web2 社交平台——目前已支持 X、TikTok、Google 账号以及小红书（Rednote），给别人转账不再需要提前索要钱包地址，输入对方对应平台的用户名或邮箱、选平台即可发送加密货币；收款方通过对应社交账号完成验证就能领取资金、再提取到自己的钱包；还支持批量发送，适合社区奖励、创作者打赏、活动奖金发放等场景。KunKun空投导师（@knknzi0001）11/17 18:49 第 12 次提及（新提及者）：完整拆解 Primus 积分任务四步流程：装插件连钱包、选认证生成 zkTLS 证明、凭证上链、去 AlphaNet 攒积分；插件 v0.3.0 新增 Achievements 积分系统，积分已全部迁移至 AlphaNet。SuperLeo（@Big_Tea_Rice）11/18 17:00 第 13 次提及（新提及者）：介绍 11 月 13 日发布的 AutoHoG 技术进展——自动设计多输入多输出自定义门合并子电路、减少重复 Bootstrapping，8 张 RTX 5090 上 64 位机密转账延迟约 90ms、吞吐超 210 TPS、整数运算逐字节一致；另有 zkTLS 验证链下数据、FHE 加密状态计算、Confidential Finance 布局。0xCarl_（@0xCarl_）11/19 18:51 第 14 次提及（新提及者）：原创深度拆解 AutoHoG 具体机制——自动设计多输入多输出大门、合并子电路折叠成一次自举，8 张 RTX 5090 上 64 位机密传输约 90ms、吞吐超 210 次/秒，全程整数运算、逐节点字节级一致，适合共识与可验证场景。SuperLeo（@Big_Tea_Rice）11/20 16:08 第 15 次提及：谈 Primus zkTLS 按需披露与 Primus x Cournot 合作——把可验证的网页证据引入预测市场、作为争议裁决依据；并提醒 Kaito 二期明天（11 月 21 日）结束。0xCarl_（@0xCarl_）11/20 19:55 第 16 次提及：积分活动新增 Proof of Creation 任务——海螺、剪映、即梦三平台的创作记录可用 zkTLS 验证，三个任务合计 30 XP；流程为连 EVM 钱包、装官方浏览器插件、去 Agentic Era 里找对应任务、登录用过的平台、点 Verify Now 跑 zkTLS、付 Base 链 gas。KunKun空投导师 🟨（@knknzi0001）11/20 23:07 第 17 次提及：长文拆解 Primus 的储备证明（PoR）——主流 PoR 只是静态快照、只证明链上不证明链下、靠自愿展示；Primus 用 zkTLS 实时拉取交易所与托管账户数据生成可验证证明，PoR 产品已验证 4,730 万美元储备、集成小于 5 天，官方简报口径累计 7,200 万美元 TVL、10+ 家付费企业客户；另给出 XP 任务入口 understand.primuslabs.xyz。Louis Fok（@FokLouis144）11/21 23:57 第 18 次提及（新提及者，Kaito 作业进展盘点）：Primus 第二阶段 11 月 21 日结束、第三阶段大概率直接开启，没写满 4 篇的记得提交。迪尔Dir.（@gn_zebraleyuan）11/23 11:02 第 19 次提及（新提及者）：首次给出 Kaito Epoch 3 的具体起止——11 月 22 日开始、12 月 21 日结束，第四期目前是 TBA 待定；无论增加多少期活动总奖励不变；白皮书标记的 11 月 30 日是目前公开信息里唯一能看到具体日期的 TGE 信号，但不等于代币当天一定上线交易所或进行公开销售；博主选 Primus 来写正是因为 TGE 无锁仓、100% 解锁。乔帮主退休月球收租（@Joensmoon）11/23 18:06 第 20 次提及（新提及者）：Kaito Epoch 3 细节——5046 名创作者入局、奖池 0.30% $PRIM（0.24% 给创作者、0.06% 给 Kaito 质押者）、三语言区各取前 150 名共 450 席、每周期上限 10 篇只算最好的 4 篇，周期 11/22–12/21。迪尔Dir.（@gn_zebraleyuan）第 22 次提及：首次给出 Primus Discord 积分活动参与全流程指南——#rules-verification 频道读规则、BindX & Get Started、答两题、绑定 X 账号，内容积分每周更新。Eden（@Web3Eden01）11/25 22:58 第 23 次提及（新提及者）：AllScale 隐私工资单——FHETransform 技术、TVL 7200 万美元以上、AlphaNet 已上线 Base 链、zkFHE 论文入选 USENIX Security 2026，XP 任务入口 s.kaito.ai/aczttc0。币天天（@xiaofeilong99）11/28 20:11 第 24 次提及（新提及者）：翻了 Primus 的 GitHub——已有针对 Binance 与 OKX OnchainOS 的可验证 Skills，用 zkTLS 对交易所 API 返回数据生成可验证证明、不必公开完整账户数据，支持 Codex、Claude Code、Cursor 等 AI 开发工具；其提到的 Kaito Epoch 3 已开始为重复信息（起止 11 月 22 日–12 月 21 日已记录），不另计。Louis Fok（@FokLouis144）11/29 01:01 第 25 次提及：KAITO 新版 Pulse 用 Primus 的 zkTLS 隐私验证技术验证用户在主流平台的持仓与交易行为，创作者活动伙伴需去 KAITO 面板重新验证 X。Eden（@Web3Eden01）12/01 20:30 第 26 次提及：首次实测 zkTLS 验证币安提现资金来源的场外交易场景，AutoHoG 新测试数据（8 张 RTX 5090、64 位保密转账 90 毫秒、TPS 超 210），Confidential Vault TVL 突破 4400 万美元。Mulight 沐光（@Mulight）12/02 17:22 第 27 次提及（新提及者）：Kaito 上 Primus 最新榜单排名出炉，后续还有第三、四、五季。spark🌟（@spark888）12/02 17:54 第 28 次提及（新提及者）：以川皇钱包地址全透明、被发现其子偷卖币引发 FUD 砸盘为例，讲 Primus 的 zkTLS + FHE 隐私技术能把这类信息藏起来。LiuXing（@ETH116688）12/05 22:32 第 29 次提及：以组件化接入现有生态为主线详解 zkTLS+FHE 机制，附 Kaito 积分任务参与链接。Eden（@Web3Eden01）12/06 15:58 第 30 次提及：详解 Primus 新角度——后量子格密码算法 Aigis-Enc/Aigis-Sig（适配 x86 与 ARM）、把闲置资产放入加密金库后仓位波动对外不可见；跑节点可在 Base、HashKey Chain 经白名单准入接入，靠 TEE 硬件级保护在隐私网络中获得收益。YeFan 叶凡（@yaoyaogm）12/07 14:21 第 31 次提及：详解后量子密码技术积累——郁昱教授团队格密码研究、自研算法 Aigis-Enc/Aigis-Sig 与 SPHINCS-Alpha、PQMagic 后量子密码工具箱（官方测试称部分算法性能接近 liboqs 两倍），并布局 GPU 与 FPGA 硬件加速。SuperLeo（@Big_Tea_Rice）12/07 19:13 第 32 次提及：作者称 Primus 第二期拿到第 42 名、第三期参与者依然很多且预计还会有第四期，并介绍其后量子密码进展（Aigis-enc/Aigis-sig、PQMagic 已支持 ML-KEM、ML-DSA、SLH-DSA，并涉及 GPU/FPGA 加速）。每日空投（@yujuhao）12/08 14:16 第 33 次提及：以研究、工程、硬件三层拆解 Primus 后量子密码机制（Aigis-enc/Aigis-sig、PQMagic、FPGA 加速），附 Kaito 入口。Eden（@Web3Eden01）12/10 15:58 第 34 次提及：把 @primus_labs 参与的 PQMagic 代码库拉到本地编译测试，ML-KEM 与 ML-DSA 六组参数全部跑通，单比特篡改原文或签名均被验签拒绝；文中还称 Primus 团队用最多 10240 个 AMD EPYC 核心运算 3.5 天、累积约 6.81x10^16 次椭圆曲线群运算破解 secp112k1，并明确这不等于击穿比特币的 secp256k1。累计 34 次提及、17 人提及。未给 CA。Primus 第 39 次提及：Eden 称 NB Chain 隐私白皮书提及 Primus 做 Web2 私有数据验证，以链上借贷额度申请为例，zkTLS 可只针对是否达标生成证明，原始页面和无关资料留在用户手里；前提是数据来源被应用认可、核验字段写清楚，平台风控与合规审核仍不可跳过。官方号 @primus_labs（历史记录），入口 s.kaito.ai/aczttc0。",
+   "last_seen_iso": "2026-12-17T19:14:23+08:00",
+   "summary": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。Cheeezzyyyy（@0xCheeezzyyyy）22:07 转推深度拆解。币胜客（@Feng_btc）22:43 第 2 次提及，补上参与角度：与 Kaito 的创作者活动 Epoch 2 进行中到 11 月 21 日，总奖励 0.3% $PRIM，分英文/中文/韩文榜、前 450 名创作者可分；也可以做 Primus Points 每周 zkTLS 验证任务拿 XP 博后期空投；并透露 Primus 已融资 950 万美元，代币是 $PRIM。每日空投/New Airdrop🪂（@yujuhao）11/12 10:40 第 3 次提及：还在纠结怎么参与 @primus_labs？直接上 AlphaNet 做任务拿积分，教程来了——Primus 用 zkTLS 验证真实身份和活动记录、不暴露原始隐私数据，积分是 Reputation Score；官方还没确认空投，但早期参与通常更有优势；操作：连接 EVM 钱包（建议用独立钱包）、安装 Primus 浏览器扩展（Chrome）、准备少量 Base ETH，做 Identity Profile / Platform Activities / Agentic Era 三类 zkTLS 验证任务拿 Reputation Score 积分。YeFan 叶凡（@yaoyaogm）11/12 18:02 第 4 次提及：@primus_labs 在 BSC 上线 Confidential Vault，用 zkFHE 做加密层——把 $U 或 USDT 1:1 换成加密版 $EU，既能私下转账，也能直接存进机密金库继续吃 Unitas 的收益；个人仓位大小全程加密，资金按批次（约每 8 小时）汇总后投入底层策略；首月上线时有联合激励，Score 机制也在跑。LiuXing（@ETH116688）11/13 17:27 第 5 次提及：讨论 @primus_labs 隐私保护 + 可验证性的链下金融信息基础设施——银行有客户隐私、交易记录、商业关系，不可能全部暴露在公开链上，但资金是否真实、数据是否可信、交易是否合规又需要有办法证明；让机构数据不必全部公开也能证明真实可信，如果未来 RWA 和机构级金融要大规模上链，这类基础设施可能比单纯提高 TPS 更值得关注；并给出 Primus XP 入口（Kaito）。Cheeezzyyyy（@0xCheeezzyyyy）11/13 19:01 第 6 次提及（转推 SpiceXR 拆解 Primus）：zkTLS + zkFHE 机构级隐私基础设施，做隐私信贷、保密支付、储备验证，早期应用有 ZKredit 与 AllScale 保密薪资。鱼泡泡（@yupaopao0）11/16 12:36 第 7 次提及（新提及者）：转推介绍新产品 Primus Confidential Finance——隐私转账与链上收益，入口 dapp.primuslabs.xyz，Primus 联合 Unitas、United Stables 三方合作发布。鱼泡泡 11/16 12:55 第 8 次提及：官方积分活动（s.kaito.ai/sSTvgQe）——28 个任务各 10 分共 280 分，安装官方浏览器扩展并验证账号所有权（X/TikTok/GitHub/Spotify 等），每次验证约 0.000035 Base ETH + gas。星辰（@xinchne_eth）11/16 14:25 第 9 次提及（新提及者）：转推同一官方公告——Primus Confidential Finance，隐私转账与链上收益，入口 dapp.primuslabs.xyz。币胜客（@Feng_btc）11/16 22:06 第 10 次提及：转推同一官方公告——Primus Confidential Finance（隐私转账+链上收益），联合 Unitas、United Stables，基于 FHE 技术、上线 BNB Chain。卡片入口保持 dapp.primuslabs.xyz。YeFan 叶凡（@yaoyaogm）11/17 17:15 第 11 次提及：Primus Pay 把 Web3 加密货币转账直接延伸到 Web2 社交平台——目前已支持 X、TikTok、Google 账号以及小红书（Rednote），给别人转账不再需要提前索要钱包地址，输入对方对应平台的用户名或邮箱、选平台即可发送加密货币；收款方通过对应社交账号完成验证就能领取资金、再提取到自己的钱包；还支持批量发送，适合社区奖励、创作者打赏、活动奖金发放等场景。KunKun空投导师（@knknzi0001）11/17 18:49 第 12 次提及（新提及者）：完整拆解 Primus 积分任务四步流程：装插件连钱包、选认证生成 zkTLS 证明、凭证上链、去 AlphaNet 攒积分；插件 v0.3.0 新增 Achievements 积分系统，积分已全部迁移至 AlphaNet。SuperLeo（@Big_Tea_Rice）11/18 17:00 第 13 次提及（新提及者）：介绍 11 月 13 日发布的 AutoHoG 技术进展——自动设计多输入多输出自定义门合并子电路、减少重复 Bootstrapping，8 张 RTX 5090 上 64 位机密转账延迟约 90ms、吞吐超 210 TPS、整数运算逐字节一致；另有 zkTLS 验证链下数据、FHE 加密状态计算、Confidential Finance 布局。0xCarl_（@0xCarl_）11/19 18:51 第 14 次提及（新提及者）：原创深度拆解 AutoHoG 具体机制——自动设计多输入多输出大门、合并子电路折叠成一次自举，8 张 RTX 5090 上 64 位机密传输约 90ms、吞吐超 210 次/秒，全程整数运算、逐节点字节级一致，适合共识与可验证场景。SuperLeo（@Big_Tea_Rice）11/20 16:08 第 15 次提及：谈 Primus zkTLS 按需披露与 Primus x Cournot 合作——把可验证的网页证据引入预测市场、作为争议裁决依据；并提醒 Kaito 二期明天（11 月 21 日）结束。0xCarl_（@0xCarl_）11/20 19:55 第 16 次提及：积分活动新增 Proof of Creation 任务——海螺、剪映、即梦三平台的创作记录可用 zkTLS 验证，三个任务合计 30 XP；流程为连 EVM 钱包、装官方浏览器插件、去 Agentic Era 里找对应任务、登录用过的平台、点 Verify Now 跑 zkTLS、付 Base 链 gas。KunKun空投导师 🟨（@knknzi0001）11/20 23:07 第 17 次提及：长文拆解 Primus 的储备证明（PoR）——主流 PoR 只是静态快照、只证明链上不证明链下、靠自愿展示；Primus 用 zkTLS 实时拉取交易所与托管账户数据生成可验证证明，PoR 产品已验证 4,730 万美元储备、集成小于 5 天，官方简报口径累计 7,200 万美元 TVL、10+ 家付费企业客户；另给出 XP 任务入口 understand.primuslabs.xyz。Louis Fok（@FokLouis144）11/21 23:57 第 18 次提及（新提及者，Kaito 作业进展盘点）：Primus 第二阶段 11 月 21 日结束、第三阶段大概率直接开启，没写满 4 篇的记得提交。迪尔Dir.（@gn_zebraleyuan）11/23 11:02 第 19 次提及（新提及者）：首次给出 Kaito Epoch 3 的具体起止——11 月 22 日开始、12 月 21 日结束，第四期目前是 TBA 待定；无论增加多少期活动总奖励不变；白皮书标记的 11 月 30 日是目前公开信息里唯一能看到具体日期的 TGE 信号，但不等于代币当天一定上线交易所或进行公开销售；博主选 Primus 来写正是因为 TGE 无锁仓、100% 解锁。乔帮主退休月球收租（@Joensmoon）11/23 18:06 第 20 次提及（新提及者）：Kaito Epoch 3 细节——5046 名创作者入局、奖池 0.30% $PRIM（0.24% 给创作者、0.06% 给 Kaito 质押者）、三语言区各取前 150 名共 450 席、每周期上限 10 篇只算最好的 4 篇，周期 11/22–12/21。迪尔Dir.（@gn_zebraleyuan）第 22 次提及：首次给出 Primus Discord 积分活动参与全流程指南——#rules-verification 频道读规则、BindX & Get Started、答两题、绑定 X 账号，内容积分每周更新。Eden（@Web3Eden01）11/25 22:58 第 23 次提及（新提及者）：AllScale 隐私工资单——FHETransform 技术、TVL 7200 万美元以上、AlphaNet 已上线 Base 链、zkFHE 论文入选 USENIX Security 2026，XP 任务入口 s.kaito.ai/aczttc0。币天天（@xiaofeilong99）11/28 20:11 第 24 次提及（新提及者）：翻了 Primus 的 GitHub——已有针对 Binance 与 OKX OnchainOS 的可验证 Skills，用 zkTLS 对交易所 API 返回数据生成可验证证明、不必公开完整账户数据，支持 Codex、Claude Code、Cursor 等 AI 开发工具；其提到的 Kaito Epoch 3 已开始为重复信息（起止 11 月 22 日–12 月 21 日已记录），不另计。Louis Fok（@FokLouis144）11/29 01:01 第 25 次提及：KAITO 新版 Pulse 用 Primus 的 zkTLS 隐私验证技术验证用户在主流平台的持仓与交易行为，创作者活动伙伴需去 KAITO 面板重新验证 X。Eden（@Web3Eden01）12/01 20:30 第 26 次提及：首次实测 zkTLS 验证币安提现资金来源的场外交易场景，AutoHoG 新测试数据（8 张 RTX 5090、64 位保密转账 90 毫秒、TPS 超 210），Confidential Vault TVL 突破 4400 万美元。Mulight 沐光（@Mulight）12/02 17:22 第 27 次提及（新提及者）：Kaito 上 Primus 最新榜单排名出炉，后续还有第三、四、五季。spark🌟（@spark888）12/02 17:54 第 28 次提及（新提及者）：以川皇钱包地址全透明、被发现其子偷卖币引发 FUD 砸盘为例，讲 Primus 的 zkTLS + FHE 隐私技术能把这类信息藏起来。LiuXing（@ETH116688）12/05 22:32 第 29 次提及：以组件化接入现有生态为主线详解 zkTLS+FHE 机制，附 Kaito 积分任务参与链接。Eden（@Web3Eden01）12/06 15:58 第 30 次提及：详解 Primus 新角度——后量子格密码算法 Aigis-Enc/Aigis-Sig（适配 x86 与 ARM）、把闲置资产放入加密金库后仓位波动对外不可见；跑节点可在 Base、HashKey Chain 经白名单准入接入，靠 TEE 硬件级保护在隐私网络中获得收益。YeFan 叶凡（@yaoyaogm）12/07 14:21 第 31 次提及：详解后量子密码技术积累——郁昱教授团队格密码研究、自研算法 Aigis-Enc/Aigis-Sig 与 SPHINCS-Alpha、PQMagic 后量子密码工具箱（官方测试称部分算法性能接近 liboqs 两倍），并布局 GPU 与 FPGA 硬件加速。SuperLeo（@Big_Tea_Rice）12/07 19:13 第 32 次提及：作者称 Primus 第二期拿到第 42 名、第三期参与者依然很多且预计还会有第四期，并介绍其后量子密码进展（Aigis-enc/Aigis-sig、PQMagic 已支持 ML-KEM、ML-DSA、SLH-DSA，并涉及 GPU/FPGA 加速）。每日空投（@yujuhao）12/08 14:16 第 33 次提及：以研究、工程、硬件三层拆解 Primus 后量子密码机制（Aigis-enc/Aigis-sig、PQMagic、FPGA 加速），附 Kaito 入口。Eden（@Web3Eden01）12/10 15:58 第 34 次提及：把 @primus_labs 参与的 PQMagic 代码库拉到本地编译测试，ML-KEM 与 ML-DSA 六组参数全部跑通，单比特篡改原文或签名均被验签拒绝；文中还称 Primus 团队用最多 10240 个 AMD EPYC 核心运算 3.5 天、累积约 6.81x10^16 次椭圆曲线群运算破解 secp112k1，并明确这不等于击穿比特币的 secp256k1。累计 34 次提及、17 人提及。未给 CA。Primus 第 40 次提及：SuperLeo 称 Primus（@primus_labs）被收录进 BNB Chain Privacy Whitepaper 的 Private Web2 Data Verification 方向，zkTLS 只证明需验证的 HTTPS 数据而不公开完整账户凭证；另与 GenLayer 合作，把 zkTLS 证明接入 Court of Internet，供 AI Agent 处理争议时提供可验证的 Web2 数据，旗下 PQMagic 已支持 ML-KEM、ML-DSA、SLH-DSA 并覆盖 GPU 与 FPGA 加速。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -35846,6 +35877,15 @@
      "text_zh": "NB Chain 的隐私白皮书提到 Primus 做 Web2 私有数据验证，我更在意它能解决哪种日常麻烦。\n\n比如我申请链上借贷额度，平台要确认我某个 Web2 账户满足资格。照以往做法，我多半得截屏或交整份记录；一页流水里还有余额、消费和其他账户信息，跟审核无关的内容也跟着出去了。\n\n如果按 Primus 的 zkTLS 思路来用，我会先看平台认可的数据来源和核验字段，只针对“是否达标”生成证明。平台拿到可验证的结果，我的原始页面和无关资料留在自己手里。它关注 HTTPS 会话数据的真实性，再证明特定属性；对我来说，价值就是少交材料、少露出细节。\n\n当然，证明有前提：来源要被应用认可，规则也得写清楚。平台仍要完成风控与合规审核，我也会核对自己授权了哪些字段；隐私工具不能替我们跳过这些步骤。\n\nAI、量子计算把加密话题推到台前，密码学升级值得持续做。可普通用户日常碰到的烦恼，往往是“为了证明一件事，顺手泄露一堆事”。我关注 Primus，主要因为它尝试把这类验证放进 Web3 流程。白皮书提及是一个信号，后续能否稳定落地，还得看应用范围和审计。\n\ns.kaito.ai/aczttc0",
      "text_en": "",
      "url": "https://x.com/Web3Eden01/status/2133221398592245931"
+    },
+    {
+     "id": "tg-978003337",
+     "who_name": "SuperLeo",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T19:14:23+08:00",
+     "text_zh": "Primus 又有新进展了\n这次还和 BNB Chain 的隐私生态建设联系上了\n\nPrimus @primus_labs 最近的动态\n\n最新消息Primus 已经被收录进 BNB Chain 的 Privacy Whitepaper\n归类在 Private Web2 Data Verification 方向\n\n简单说Primus 要解决的是一个很实际的问题：\n我们在 Web2 平台上有很多真实数据\n比如账户信息、资产记录、交易记录\n但想把这些数据拿到链上使用\n往往又涉及隐私和真实性的问题\n\nPrimus 的 zkTLS 可以验证 HTTPS 来源的数据\n只证明需要验证的部分\n不必把完整账户信息、凭证全部公开\n\n这对链上身份验证、资产证明\n以及 AI Agent 获取真实外部数据都有实际用途\n\n另外Primus 最近还有两条值得关注的进展：\n\n1：和 GenLayer 合作\n将 zkTLS 证明接入 Court of Internet\n让 AI Agent 在处理争议时能够提供来自 Web2 平台的可验证数据\n\n2：持续推进后量子密码学\n旗下 PQMagic 已支持 ML-KEM、ML-DSA、SLH-DSA\n同时覆盖 GPU 和 FPGA 硬件加速\n\nPrimus 现在的技术路线已经不只是简单的数据隐私验证了\n\n从 Web2 数据验证到链上隐私金融\n再到 AI Agent 的可信数据来源\n以及后量子安全布局覆盖的方向越来越多\n\n尤其是 BNB Chain 这次将 Primus 纳入隐私白皮书\n也让它的技术有了更明确的生态应用场景\n\n接下来就是这些技术能不能继续落地到实际产品和合作中\n\n#Primus @primus_labs",
+     "text_en": "",
+     "url": "https://x.com/Big_Tea_Rice/status/2133521175599075373"
     }
    ]
   },
@@ -38787,17 +38827,17 @@
    "slug": "cashmere",
    "name": "Cashmere",
    "is_new": false,
-   "high_risk": false,
+   "high_risk": true,
    "url": "https://x.com/CashmereLabs",
    "official_handle": "@CashmereLabs",
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 42,
+   "mentions": 43,
    "authors": 3,
    "first_seen_iso": "2026-11-07T05:04:38+08:00",
-   "last_seen_iso": "2026-12-16T21:01:05+08:00",
-   "summary": "Cashmere Labs 是 Binance Labs（现 YZi Labs）孵化的稳定币跨链基础设施项目，获 2026 年 Circle Grant，主做稳定币跨链桥，本周刚上线 Bridge V2；Mountain 是它在 Robinhood Chain 上的 NFT 发行平台，Barn 是灵魂绑定 NFT，持有 Barn 与绑定的 Goat Street NFT 可通过持续发行赚 $CSM。$CSM 总量上限 6.66 亿，65% 经 Barns 发行，目前尚未上线（市面已有假币流传，只认官方渠道公布的地址）。Barn Sale 共 1,000 个 Founding Barns，付费参与：GTD 0.125 ETH、白名单先到先得 0.25 ETH、公售荷兰拍 1.5 ETH 降至 0.25 ETH；申请步骤为连接钱包、连接 X、加入 DC、完成任务，入口 mountain.cashmere.exchange。BMWmeta 整理的白单申请全流程：绑定钱包（优先活跃地址，持有 Goat Street NFT 可加权）→ 提交申请（选适合自己的申请类型）→ 完成社交任务（绑定 Twitter 与 Discord）→ 创作者通道（发布原创推文并提交）→ 查看状态（可继续完成任务累计积分）。Eden（@Web3Eden01）11:57 再次转推了同一条 Barn Sale 公告，Mulight 沐光（@Mulight）12:28 又转推了同一条公告。Mojito 13:29 又发了 Mountain 机制拆解：Mountain 同时是 $CSM 的 TGE 发行载体，持有 Barn 参与 $CSM 挖矿，每个 Barn 最多 10 个 Stalls（隔间，初始只开放 1 个，后续消耗 $CSM 解锁），绑定 Goat Street 山羊 NFT 可获 3 倍挖矿权重加成；每日基础排放约 466,200 $CSM，提现手续费 2%–60%（其中 50% 重新分配给参与者），官方文档 docs.cashmere.exchange/mountain/overview。Kithe 14:07 也来申请这批 Mountain 创始 Barn：只有 1,000 个资格，持有 Barn 搭配 Goat 积累 Forage，后续按规则参与 $CSM 代币分配，不是单纯买个图片；并提到 Cashmere 之前做跨链、入选过 BNB Chain MVB 第六季，入口 mountain.cashmere.exchange/#application。zhiluo（@zhiluo12138）17:16 又转推了同一条 Barn Sale 公告，成为第 12 位提及者。0xCarl_（@0xCarl_）17:44 与 Louis.Fok（@FokLouis144）17:45 先后转推同一条 Barn Sale 公告；二姐（@erjie22）18:02 用自己的链接申请了 Barn；YeFan 叶凡（@yaoyaogm）18:43 发了 NFT 白名单/mint 的分档价格（GTD 0.125 ETH、WL FCFS 0.25 ETH、公开荷兰拍 1.5 ETH 降至 0.25 ETH），18:44 又转推了官方 Barn Sale 公告；每日空投（@yujuhao）18:52 在白名单汇总帖里带上了 Cashmere 的申请链接。sanyi.eth 11/8 15:41 又转推了同一条 Barn Sale 公告（第 22 次提及）。币天天（@xiaofeilong99）11/9 08:43 在 Alpha 日报里第 23 次提及：Founding Barn 申请，Mountain 已有 1 万+ 申请；筛选信号包括 Goat Street NFT、Robinhood Chain 持仓约 0.125 ETH、日常内容和真实生态活跃；先去补齐 Mountain 任务卡，入口 mountain.cashmere.exchange；申请不等于必得，TGE 时间不是官宣。vivimoneya（@vivimoneya）11/9 19:00 转推同一条 Barn Sale 公告（第 24 次提及）；19:42 又发加密日记教程：一步步申请 Cashmere Mountain 早期白名单／候补名单——打开入口 mountain.cashmere.exchange/r/WJ527J、关联钱包并绑定 X 和 Discord、发帖 @CashmereLabs 攒白名单（第 25 次提及）。XXLB（@xxlb_）11/10 22:09 在「11.10 土狗节目单」第 26 次提及：11/20 22:00 截止申请，11/26 22:00 铸造，Robinhood 链挖 CSM 的 NFT，最多 1,000 个；申请免费；保证档 0.125 ETH，白单 0.25 ETH，公开荷兰拍从 1.5 降到 0.25 ETH；大陆、香港、新加坡不能参加，买了不退，初期不能转。0xBclub（@0xBclub）11/11 00:26 又转推了同一条 Barn Sale 公告（第 27 次提及）：Barn Sale 申请已开放，1,000 个 Founding Barns，入口 mountain.cashmere.exchange，与 11 月 20 日 22:00 申请截止、11 月 26 日 22:00 铸造是同一件事。BMWmeta（@Eth_qing）11/11 10:26 转推 Barn Sale GTD/WL 抽奖（第 28 次提及）：抽 2 个 GTD + 6 个 WL，参与方式为关注 + 点赞 + 评论，24 小时内结束；Barn Sale 共 1,000 个 Founding Barns，GTD 0.125 ETH、WL 0.25 ETH、公开荷兰拍 1.5 ETH 降至 0.25 ETH，申请 2026-11-20 22:00 截止。RK_Rocky（@RK_Bitcoin）11/13 15:33 转推 Barn Sale 申请开放公告（第 29 次提及）：1,000 个 Founding Barns，入口 mountain.cashmere.exchange，申请 2026-11-20 22:00 截止、铸造 11-26 22:00。RK_Rocky 11/13 15:41 完整介绍机制（第 30 次提及）：稳定币跨链基础设施，Cashmere Bridge 已支持多链、累计处理量超 20 亿美元，$CSM 通过 Mountain 机制发行，买 Barn 或绑定 Goat NFT 可持续挖矿；Binance Labs 孵化、获 Circle 资助。RK_Rocky 11/13 15:44 已申请 Cashmere Mountain Barn Raising 的 Barn（第 31 次提及）：@cashmerelabs 会审核每份申请并挑选名单。每日空投（@yujuhao）11/13 17:15 第 32 次提及：详细介绍 CashmereLabs 稳定币自主货币基础设施，用 Circle CCTP 原生 burn-and-mint 实现零滑点跨多链转移（EVM + Solana、Sui、Aptos 等），核心产品 Cashmere Bridge 已上线，正在做自主收益代理、隐私转移、法币出入金；Binance Labs 孵化、Circle 资助；白单申请入口 mountain.cashmere.exchange。每日空投 11/13 17:16 转推 Barn Sale 申请开放公告（第 33 次提及）：限量 1,000 个 Founding Barns，申请入口 mountain.cashmere.exchange。二姐（@erjie22）11/26 07:41 第 34 次提及：白单查询已开放——GTD、WL、FCFS 分 3 批、每批间隔 48 小时释放，共 1,000 人、2 万多人申请，GTD 需付费，入口 mountain.cashmere.exchange/#checker。Kong 第 35 次提及：曝 Barn Sale 铸造就在今晚（11-26）22:00，白名单价 GTD 0.125 ETH / FCFS 0.25 ETH。zhiluo（@zhiluo12138）11/30 00:14 第 36 次提及：Founding Barn Sale 第一波分配已上线，checker 为 mountain.cashmere.exchange/#checker，GTD 与 WL FCFS 名单分 3 批开放、每批间隔 48 小时。zhiluo 11/30 00:15 第 37 次提及：Mountain Barn Checker 已上线，可到 mountain.cashmere.exchange/checker 查钱包并完成任务。每日空投（@yujuhao）11/30 18:47 转推第 38 次提及：创始人谷仓促销第三批分配现已开放查询，GTD/WL 白名单分配结果已最终确定，铸造 12 月 4 日 10:00 UTC（北京时间 18:00），查询入口 mountain.cashmere.exchange/#checker。每日空投（@yujuhao）12/04 18:18 第 39 次提及：Mountain Barn Sale GTD 已开打，总量 1000、目前已打 180 多个，GTD 价格 0.125 ETH、WL-FCFS 价格 0.25 ETH，入口 mountain.cashmere.exchange/#sale。Kithe（@kuk47377341）12/04 19:29 第 40 次提及：提醒 Cashmere 有白的记得参与，自己 FCFS 就不参与了，入口 mountain.cashmere.exchange/#sale。累计 40 次提及、22 人提及。Cashmere 积分可在 app.cashmere.exchange/dashboard 查看，山羊空投检查器预计 2026-12-17 出来；博主推测打了 NFT 的才有积分（博主推测、非官方确认）。",
+   "last_seen_iso": "2026-12-17T18:39:12+08:00",
+   "summary": "Cashmere Labs 是 Binance Labs（现 YZi Labs）孵化的稳定币跨链基础设施项目，获 2026 年 Circle Grant，主做稳定币跨链桥，本周刚上线 Bridge V2；Mountain 是它在 Robinhood Chain 上的 NFT 发行平台，Barn 是灵魂绑定 NFT，持有 Barn 与绑定的 Goat Street NFT 可通过持续发行赚 $CSM。$CSM 总量上限 6.66 亿，65% 经 Barns 发行，目前尚未上线（市面已有假币流传，只认官方渠道公布的地址）。Barn Sale 共 1,000 个 Founding Barns，付费参与：GTD 0.125 ETH、白名单先到先得 0.25 ETH、公售荷兰拍 1.5 ETH 降至 0.25 ETH；申请步骤为连接钱包、连接 X、加入 DC、完成任务，入口 mountain.cashmere.exchange。BMWmeta 整理的白单申请全流程：绑定钱包（优先活跃地址，持有 Goat Street NFT 可加权）→ 提交申请（选适合自己的申请类型）→ 完成社交任务（绑定 Twitter 与 Discord）→ 创作者通道（发布原创推文并提交）→ 查看状态（可继续完成任务累计积分）。Eden（@Web3Eden01）11:57 再次转推了同一条 Barn Sale 公告，Mulight 沐光（@Mulight）12:28 又转推了同一条公告。Mojito 13:29 又发了 Mountain 机制拆解：Mountain 同时是 $CSM 的 TGE 发行载体，持有 Barn 参与 $CSM 挖矿，每个 Barn 最多 10 个 Stalls（隔间，初始只开放 1 个，后续消耗 $CSM 解锁），绑定 Goat Street 山羊 NFT 可获 3 倍挖矿权重加成；每日基础排放约 466,200 $CSM，提现手续费 2%–60%（其中 50% 重新分配给参与者），官方文档 docs.cashmere.exchange/mountain/overview。Kithe 14:07 也来申请这批 Mountain 创始 Barn：只有 1,000 个资格，持有 Barn 搭配 Goat 积累 Forage，后续按规则参与 $CSM 代币分配，不是单纯买个图片；并提到 Cashmere 之前做跨链、入选过 BNB Chain MVB 第六季，入口 mountain.cashmere.exchange/#application。zhiluo（@zhiluo12138）17:16 又转推了同一条 Barn Sale 公告，成为第 12 位提及者。0xCarl_（@0xCarl_）17:44 与 Louis.Fok（@FokLouis144）17:45 先后转推同一条 Barn Sale 公告；二姐（@erjie22）18:02 用自己的链接申请了 Barn；YeFan 叶凡（@yaoyaogm）18:43 发了 NFT 白名单/mint 的分档价格（GTD 0.125 ETH、WL FCFS 0.25 ETH、公开荷兰拍 1.5 ETH 降至 0.25 ETH），18:44 又转推了官方 Barn Sale 公告；每日空投（@yujuhao）18:52 在白名单汇总帖里带上了 Cashmere 的申请链接。sanyi.eth 11/8 15:41 又转推了同一条 Barn Sale 公告（第 22 次提及）。币天天（@xiaofeilong99）11/9 08:43 在 Alpha 日报里第 23 次提及：Founding Barn 申请，Mountain 已有 1 万+ 申请；筛选信号包括 Goat Street NFT、Robinhood Chain 持仓约 0.125 ETH、日常内容和真实生态活跃；先去补齐 Mountain 任务卡，入口 mountain.cashmere.exchange；申请不等于必得，TGE 时间不是官宣。vivimoneya（@vivimoneya）11/9 19:00 转推同一条 Barn Sale 公告（第 24 次提及）；19:42 又发加密日记教程：一步步申请 Cashmere Mountain 早期白名单／候补名单——打开入口 mountain.cashmere.exchange/r/WJ527J、关联钱包并绑定 X 和 Discord、发帖 @CashmereLabs 攒白名单（第 25 次提及）。XXLB（@xxlb_）11/10 22:09 在「11.10 土狗节目单」第 26 次提及：11/20 22:00 截止申请，11/26 22:00 铸造，Robinhood 链挖 CSM 的 NFT，最多 1,000 个；申请免费；保证档 0.125 ETH，白单 0.25 ETH，公开荷兰拍从 1.5 降到 0.25 ETH；大陆、香港、新加坡不能参加，买了不退，初期不能转。0xBclub（@0xBclub）11/11 00:26 又转推了同一条 Barn Sale 公告（第 27 次提及）：Barn Sale 申请已开放，1,000 个 Founding Barns，入口 mountain.cashmere.exchange，与 11 月 20 日 22:00 申请截止、11 月 26 日 22:00 铸造是同一件事。BMWmeta（@Eth_qing）11/11 10:26 转推 Barn Sale GTD/WL 抽奖（第 28 次提及）：抽 2 个 GTD + 6 个 WL，参与方式为关注 + 点赞 + 评论，24 小时内结束；Barn Sale 共 1,000 个 Founding Barns，GTD 0.125 ETH、WL 0.25 ETH、公开荷兰拍 1.5 ETH 降至 0.25 ETH，申请 2026-11-20 22:00 截止。RK_Rocky（@RK_Bitcoin）11/13 15:33 转推 Barn Sale 申请开放公告（第 29 次提及）：1,000 个 Founding Barns，入口 mountain.cashmere.exchange，申请 2026-11-20 22:00 截止、铸造 11-26 22:00。RK_Rocky 11/13 15:41 完整介绍机制（第 30 次提及）：稳定币跨链基础设施，Cashmere Bridge 已支持多链、累计处理量超 20 亿美元，$CSM 通过 Mountain 机制发行，买 Barn 或绑定 Goat NFT 可持续挖矿；Binance Labs 孵化、获 Circle 资助。RK_Rocky 11/13 15:44 已申请 Cashmere Mountain Barn Raising 的 Barn（第 31 次提及）：@cashmerelabs 会审核每份申请并挑选名单。每日空投（@yujuhao）11/13 17:15 第 32 次提及：详细介绍 CashmereLabs 稳定币自主货币基础设施，用 Circle CCTP 原生 burn-and-mint 实现零滑点跨多链转移（EVM + Solana、Sui、Aptos 等），核心产品 Cashmere Bridge 已上线，正在做自主收益代理、隐私转移、法币出入金；Binance Labs 孵化、Circle 资助；白单申请入口 mountain.cashmere.exchange。每日空投 11/13 17:16 转推 Barn Sale 申请开放公告（第 33 次提及）：限量 1,000 个 Founding Barns，申请入口 mountain.cashmere.exchange。二姐（@erjie22）11/26 07:41 第 34 次提及：白单查询已开放——GTD、WL、FCFS 分 3 批、每批间隔 48 小时释放，共 1,000 人、2 万多人申请，GTD 需付费，入口 mountain.cashmere.exchange/#checker。Kong 第 35 次提及：曝 Barn Sale 铸造就在今晚（11-26）22:00，白名单价 GTD 0.125 ETH / FCFS 0.25 ETH。zhiluo（@zhiluo12138）11/30 00:14 第 36 次提及：Founding Barn Sale 第一波分配已上线，checker 为 mountain.cashmere.exchange/#checker，GTD 与 WL FCFS 名单分 3 批开放、每批间隔 48 小时。zhiluo 11/30 00:15 第 37 次提及：Mountain Barn Checker 已上线，可到 mountain.cashmere.exchange/checker 查钱包并完成任务。每日空投（@yujuhao）11/30 18:47 转推第 38 次提及：创始人谷仓促销第三批分配现已开放查询，GTD/WL 白名单分配结果已最终确定，铸造 12 月 4 日 10:00 UTC（北京时间 18:00），查询入口 mountain.cashmere.exchange/#checker。每日空投（@yujuhao）12/04 18:18 第 39 次提及：Mountain Barn Sale GTD 已开打，总量 1000、目前已打 180 多个，GTD 价格 0.125 ETH、WL-FCFS 价格 0.25 ETH，入口 mountain.cashmere.exchange/#sale。Kithe（@kuk47377341）12/04 19:29 第 40 次提及：提醒 Cashmere 有白的记得参与，自己 FCFS 就不参与了，入口 mountain.cashmere.exchange/#sale。累计 40 次提及、22 人提及。高风险：Cashmere 空投查询已开放（mountain.cashmere.exchange/#airdrop），博主质疑领空投为何还要付 10U；付款前先经官方号 @CashmereLabs 核对，勿向仿冒页面付款或签名。",
    "handles": [
     {
      "name": "hai39474390",
@@ -39256,6 +39296,15 @@
      "text_zh": "查看你的积分\n\n山羊空投检查器明天出来\n\n这里查看你的积分：https://app.cashmere.exchange/dashboard\n\n应该是打了NFT的才有积分吧",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2133185642427478152"
+    },
+    {
+     "id": "tg-978003325",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T18:39:12+08:00",
+     "text_zh": "可以查询空投了\n\n@CashmereLabs 开放查询了\n\n🔗：https://mountain.cashmere.exchange/#airdrop\n\n但是为什么领空投还要付费 10U ?",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133512320714465530"
     }
    ]
   },
@@ -42689,7 +42738,7 @@
    "official_handle": "@spawn",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-14T18:18:03+08:00",
@@ -42726,7 +42775,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-14T18:22:31+08:00",
@@ -42763,7 +42812,7 @@
    "official_handle": "@nullkin_NFT",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-14T18:31:02+08:00",
@@ -42822,7 +42871,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-14T19:15:04+08:00",
@@ -44589,12 +44638,12 @@
    "official_handle": "@PrimordiaInk",
    "ticker": null,
    "ca": null,
-   "score": 9,
-   "mentions": 3,
+   "score": 12,
+   "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-17T12:36:01+08:00",
-   "last_seen_iso": "2026-12-17T16:42:47+08:00",
-   "summary": "Primordia 第 3 次提及：迪尔Dir.看好作者 @smolemaru 上一项目历史地板价最高 0.438ETH，项目在 INK 链、带技术卖点非普通图片类；拿白名单方式尚未公开，可等一等，官方号 @PrimordiaInk。累计 3 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-17T18:37:34+08:00",
+   "summary": "Primordia 第 4 次提及：Ink 链活体 NFT，总量 2500 个、1 枚代币对应 1 个 NFT，铸造日期待定，博主提示优先争取白名单；官方号 @PrimordiaInk，创作者 @smolemaru。累计 4 次提及、1 人提及。",
    "handles": [
     {
      "name": "Kithe",
@@ -44604,7 +44653,8 @@
    "tags": [
     "mint",
     "mechanism",
-    "early"
+    "early",
+    "whitelist"
    ],
    "tweets": [
     {
@@ -44633,6 +44683,15 @@
      "text_zh": "虽然我没有发推 但是我想说我每天都在努力找项目\n\n刚刚看到一个质量不错的 @PrimordiaInk \n\n我看重的点是作者 @smolemaru 上一个项目的表现，历史地板价最高是0.438ETH。\n\n但是单凭这一点还不够，这次的项目在INK链，因为INK最近的热度也还是不错的，即使目前链上还很枯燥。\n\n再看项目本身的介绍，可以看出来不是普通的图片类，有技术的卖点。\n\n目前拿白的方式都没公开，所以可以等一等看看。\n\n感觉会有点卷，今天可以断断续续看到有人提及这个项目。",
      "text_en": "",
      "url": "https://x.com/gn_zebraleyuan/status/2133483019566538915"
+    },
+    {
+     "id": "tg-978003324",
+     "who_name": "jonze.",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T18:37:34+08:00",
+     "text_zh": "Primordia 第 4 次提及：Ink 链活体 NFT，总量 2500 个、1 枚代币对应 1 个 NFT，铸造日期待定，博主提示优先争取白名单；官方号 @PrimordiaInk，创作者 @smolemaru。",
+     "text_en": "early alpha!\n\n@PrimordiaInk, the first living NFTs by @smolemaru \n\n- 2500 supply\n- 1 token = 1 nft (similar to Thinkers)\n- mint date tba\n\nwhy you should prioritize wl:\n\nit's launching on ink chain, which recently announced its token. this could bring more activity and volume to the chain.\n\nthe founder is also an OG web3 developer who created zaibatsu wagies, ATH of 0.285 eth,  current floor is around $66.\n\ndon’t fade this.",
+     "url": "https://x.com/jonze100/status/2133511908745445772"
     }
    ]
   },
@@ -44753,7 +44812,7 @@
   {
    "slug": "zeroday",
    "name": "ZERODAY",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=ZERODAY",
    "official_handle": "",
@@ -44788,6 +44847,44 @@
      "url": "https://x.com/nineteen_888/status/2133495144427233549"
     }
    ]
+  },
+  {
+   "slug": "timegpt",
+   "name": "TimeGPT",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/timegpt_io",
+   "official_handle": "@timegpt_io",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-17T19:16:53+08:00",
+   "last_seen_iso": "2026-12-17T19:16:53+08:00",
+   "summary": "TimeGPT 新项目首提：每日空投转推称 Alpha Zone 新活动 TimeGPT 已上线并给出加入链接，TimeGPT 是用历史数据预测加密市场动态、量化不确定性的 AI 预测系统，TGE 定于 12 月 22 日（钟点未公布）；本条未给官方号、ticker 或 CA，此前薄回复曾点名 @timegpt_io（未经本条核实）。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "TGE",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003339",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T19:16:53+08:00",
+     "text_zh": "TimeGPT 新项目首提：每日空投转推称 Alpha Zone 新活动 TimeGPT 已上线并给出加入链接，TimeGPT 是用历史数据预测加密市场动态、量化不确定性的 AI 预测系统，TGE 定于 12 月 22 日（钟点未公布）；本条未给官方号、ticker 或 CA，此前薄回复曾点名 @timegpt_io（未经本条核实）。",
+     "text_en": "A new campaign is live in Alpha Zone: TimeGPT!\n\nJoin: https://t.co/00n2hjnM6S\n\nTimeGPT is an AI forecasting system for crypto markets that uses historical data to predict market dynamics and quantify uncertainty.\n\nTGE: December 22",
+     "url": "https://x.com/yujuhao/status/2133521732141224336"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -44800,22 +44897,22 @@
     "focus_question": "halfface 第 3 次提及：用昵称生成的链上头像 NFT，博主称 mint 几个看看，入口 halfface.app，当前 gas 约 1U；原帖未给官方号、ticker 或 CA，参与前先经官方渠道核对入口并算清 gas 成本。"
    },
    {
+    "slug": "primus",
+    "name": "Primus",
+    "archetype": "mechanism · early",
+    "focus_question": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。"
+   },
+   {
     "slug": "boros",
     "name": "BOROS",
     "archetype": "early · mechanism",
     "focus_question": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。"
-   },
-   {
-    "slug": "bullshot",
-    "name": "Bullshot",
-    "archetype": "early · mechanism",
-    "focus_question": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia、Faroo、INK、Soneium、ZERODAY",
+   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia、Faroo、INK、Soneium、ZERODAY、TimeGPT",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 717 个项目、2424 次有效提及（快照 2026-12-17 17:35）"
+   "雷达累计追踪 718 个项目、2431 次有效提及（快照 2026-12-17 19:19）"
   ]
  }
 }
