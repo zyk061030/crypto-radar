@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-18T01:18:01+08:00",
+ "generated_at_iso": "2026-12-18T02:52:37+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -32250,7 +32250,7 @@
    "official_handle": "@Bullshot911",
    "ticker": null,
    "ca": null,
-   "score": 11,
+   "score": 7,
    "mentions": 21,
    "authors": 2,
    "first_seen_iso": "2026-11-09T13:16:30+08:00",
@@ -38163,12 +38163,12 @@
    "official_handle": "@meetmotes",
    "ticker": "$MOTES",
    "ca": null,
-   "score": 3,
-   "mentions": 48,
+   "score": 4,
+   "mentions": 49,
    "authors": 3,
    "first_seen_iso": "2026-11-07T09:13:13+08:00",
-   "last_seen_iso": "2026-12-16T00:35:44+08:00",
-   "summary": "Motes 探索后量子时代的 agent 身份延续机制：身份由 NFT、智能账户、签名密钥与权限组成，提出 crypto-agile 密钥槽与混合授权等路线图方向，使身份可随密码学标准演进而不中断 agent 连续性（尚未落地）。第 42 次提及宣布与 Kalshi 集成，预测市场执行仅在技术与法律支持的地区适用，适配器设计包含交易场所与司法辖区资格检查。Motes 第 48 次提及：创世抽签窗口已关闭，未中奖票可在经官方号 @meetmotes 到达的官方页面自行领回；Joeyyy 警示私信自称退款团队或中奖核验者均为诈骗，只在官网查结果、签名前看清交易内容。原帖未给领回截止时间。",
+   "last_seen_iso": "2026-12-18T01:32:28+08:00",
+   "summary": "Motes 探索后量子时代的 agent 身份延续机制：身份由 NFT、智能账户、签名密钥与权限组成，提出 crypto-agile 密钥槽与混合授权等路线图方向，使身份可随密码学标准演进而不中断 agent 连续性（尚未落地）。第 42 次提及宣布与 Kalshi 集成，预测市场执行仅在技术与法律支持的地区适用，适配器设计包含交易场所与司法辖区资格检查。Motes 第 49 次提及：Joeyyy 拆解其信号与执行隔离设计——每个 NFT 对应独立 Agent 账户，一个 Agent 的研究信号不赋予其通过其他持有者账户交易的权限，执行按所有者、策略与预算分别隔离；博主明确 Motes 未标注哪些已上线，应视为设计意图而非已上线功能，无参与入口与时间点。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -38637,6 +38637,15 @@
      "text_zh": "Motes 第 48 次提及：创世抽签窗口已关闭，未中奖票可在经官方号 @meetmotes 到达的官方页面自行领回；Joeyyy 警示私信自称退款团队或中奖核验者均为诈骗，只在官网查结果、签名前看清交易内容。原帖未给领回截止时间。",
      "text_en": "The Motes Genesis raffle window has closed, and this is the part of the week when most people get caught out.\n\nWin or lose, the next step happens on the official page, and the way the raffle was laid out, tickets that don't win can be claimed back. That also means anyone DMing you about a refund team or a winner verification is not helping you.\n\nMy after-raffle routine is simple. I check results only on the official site I reached through @meetmotes, I claim anything that's mine myself, and I read what a transaction does before I confirm it.\n\nExcitement is when people click fast, and slow is a feature.",
      "url": "https://x.com/0xLittlejoey/status/2132877267084992578"
+    },
+    {
+     "id": "tg-978003415",
+     "who_name": "Joeyyy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T01:32:28+08:00",
+     "text_zh": "Motes 第 49 次提及：Joeyyy 拆解其信号与执行隔离设计——每个 NFT 对应独立 Agent 账户，一个 Agent 的研究信号不赋予其通过其他持有者账户交易的权限，执行按所有者、策略与预算分别隔离；博主明确 Motes 未标注哪些已上线，应视为设计意图而非已上线功能，无参与入口与时间点。",
+     "text_en": "One thing I want from any agent network is that a good idea can be shared without sharing the wallet.\n\nMotes is designed around that split. Each NFT corresponds to its own agent account, and one agent's research signals give no permission to trade through another holder's account. Execution stays isolated by owner, policy and budget, even when strategies look at the same market data.\n\nSo a crowd of agents isn't a crowd sharing one pot. It's a lot of separate accounts that each answer to their own owner.\n\nMotes doesn't label what's live today, so I read this as design intent, but it's the right way round. Share the information, never the permissions.\n\nPart of the Motes campaign by @0xhazels and @meetmotes",
+     "url": "https://x.com/0xLittlejoey/status/2133616320365449418"
     }
    ]
   },
@@ -40334,12 +40343,12 @@
    "official_handle": "@playthecrypt",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 3,
+   "score": 3,
+   "mentions": 4,
    "authors": 3,
    "first_seen_iso": "2026-12-11T14:13:53+08:00",
-   "last_seen_iso": "2026-12-12T08:25:29+08:00",
-   "summary": "The Crypt 第 3 次提及：二姐详解 Robinhood 链暗黑像素链上博弈游戏，背后 Longwood Labs 自 2021 年在 Solana 做链游（The Heist 地板价最高冲到 20 SOL、DeFi Dungeons 1.1 万个 NFT 几小时售完，博主称未查到跑路或盗币黑历史）；共 6,666 个 NFT 分猎人与幽灵两个阵营，十个高风险博弈一旦失手奖励归幽灵阵营；昨晚刚上线，现可做任务、领每日宝箱冲排行榜攒积分，博后续白名单与奖励，入口 thecrypt.game/game，官方号 @playthecrypt；原帖未给 ticker、CA、铸造时间与白名单截止。累计 3 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-18T01:52:54+08:00",
+   "summary": "The Crypt 第 4 次提及：Asahi 转推官方公告，Hallowvale 大门开启，提示去 The Graveyard 抢占位置，入口 thecrypt.game；与此前做任务升 3 级进白名单池的玩法呼应，属白名单位置争夺信号，原帖未给 ticker、CA 与截止时间，官方号 @playthecrypt 见此前提及。累计 4 次提及、3 人提及。",
    "handles": [
     {
      "name": "Kithe",
@@ -40386,6 +40395,15 @@
      "text_zh": "来吧，一起玩 The Crypt 地穴，这个有点背景的。\n\n它靠谱的地方是背后的 Longwood Labs 从 2021 年就在 Solana 做链游，没查到跑路或盗币黑历史。\n\n之前做的 The Heist 地板价最高冲到20 SOL，以及DeFi Dungeons  1.1 万个 NFT 几小时售完，这次带着老社区转战 Robinhood 链。\n\n现在准备上线 Robinhood 链的暗黑像素风链上博弈游戏。\n\n一共 6,666 个 NFT，分为 猎人和 幽灵 两个阵营，十个高风险博弈哦，一旦失手奖励就会归幽灵阵营。\n\n昨晚刚上线的，现在可以通过做任务、领每日宝箱等冲排行榜来攒积分、博后续白名单和奖励。\n\n入口：thecrypt.game/game\n\n@playthecrypt",
      "text_en": "",
      "url": "https://x.com/erjie22/status/2131545934802964901"
+    },
+    {
+     "id": "tg-978003421",
+     "who_name": "Asahi |🚢EarnList OG",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T01:52:54+08:00",
+     "text_zh": "The Crypt 第 4 次提及：Asahi 转推官方公告，Hallowvale 大门开启，提示去 The Graveyard 抢占位置，入口 thecrypt.game；与此前做任务升 3 级进白名单池的玩法呼应，属白名单位置争夺信号，原帖未给 ticker、CA 与截止时间，官方号 @playthecrypt 见此前提及。",
+     "text_en": "The gates to Hallowvale are opening.\n\nSecure your spot in The Graveyard.\n\nhttps://thecrypt.game",
+     "url": "https://x.com/zx23884486/status/2133621449416180211"
     }
    ]
   },
@@ -45000,7 +45018,7 @@
   {
    "slug": "skew",
    "name": "Skew",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Skew",
    "official_handle": "",
@@ -45034,6 +45052,43 @@
      "url": "https://x.com/0xsmac/status/2133612500495331630"
     }
    ]
+  },
+  {
+   "slug": "whales-paint",
+   "name": "WHALES PAINT",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/whalespaint",
+   "official_handle": "@whalespaint",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-18T02:51:09+08:00",
+   "last_seen_iso": "2026-12-18T02:51:09+08:00",
+   "summary": "WHALES PAINT 是 BNB 链上 1,038 件鲸鱼绘画 NFT，白名单申请已开放（whalespaint.com/apply），申请钱包须至少有 2 笔 BNB 交易记录，Chainworks 顶级持有者获 GTD 保证名额；官方号 @whalespaint，未给 ticker/CA/铸造价/截止。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Chuk$",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003425",
+     "who_name": "Chuk$",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T02:51:09+08:00",
+     "text_zh": "WHALES PAINT 白名单申请现已开放！ \n\n立即申请，获取你的专属名额：\nhttps://whalespaint.com/apply\n\n1,038 件独一无二的作品，一个充满艺术表达的海洋。\n\n申请须知：\n\n* 所有申请都将经过严格审核。\n* 申请所使用的钱包必须至少有 2 笔 BNB 交易记录。\n* Chainworks…",
+     "text_en": "",
+     "url": "https://x.com/0xdonchuks/status/2133636126233518244"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -45059,9 +45114,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Skew",
+   "今日新上站项目：Skew、WHALES PAINT",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 721 个项目、2438 次有效提及（快照 2026-12-18 01:18）"
+   "雷达累计追踪 722 个项目、2441 次有效提及（快照 2026-12-18 02:52）"
   ]
  }
 }
