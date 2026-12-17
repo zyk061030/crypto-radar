@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-17T09:22:55+08:00",
+ "generated_at_iso": "2026-12-17T10:32:31+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -30640,11 +30640,11 @@
    "ticker": null,
    "ca": null,
    "score": 12,
-   "mentions": 19,
+   "mentions": 20,
    "authors": 3,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
-   "last_seen_iso": "2026-12-15T19:22:49+08:00",
-   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 19 次提及：Cheeezzyyyy 转推拆解在 @boros_fi 做多 ETH 价差（Hyperliquid 与 Gate 资金费率差）至 1 月 29 日——付约 3.08% 固定 APR、收实际价差（2025 年 7 月以来均值 5.31%、近 30 天 4.06%）；1000 美元保证金最大控制约 15.8 万美元名义敞口，持有 44 天按 4.06%/5.31%/1% 三种价差情景约 +189/+431/-404 美元，2.70% 限价单成交可改善至 +263/+505/-329 美元；Boros 费用市价单约 58 美元、限价单约 39 美元，最大仓位清算价差约 1.6%，抵押品为 ETH。",
+   "last_seen_iso": "2026-12-17T09:43:37+08:00",
+   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 20 次提及：Cheeezzyyyy 转推宣布 Boros 上线 Hyperliquid/Bybit BTC 价差市场，价差市场已成为 Boros 上最受欢迎、交易最活跃的市场之一，新市场可交易 Hyperliquid 与 Bybit 的 BTC 资金费率差。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -30838,6 +30838,15 @@
      "text_zh": "BOROS 第 19 次提及：Cheeezzyyyy 转推拆解在 @boros_fi 做多 ETH 价差（Hyperliquid 与 Gate 资金费率差）至 1 月 29 日——付约 3.08% 固定 APR、收实际价差（2025 年 7 月以来均值 5.31%、近 30 天 4.06%）；1000 美元保证金最大控制约 15.8 万美元名义敞口，持有 44 天按 4.06%/5.31%/1% 三种价差情景约 +189/+431/-404 美元，2.70% 限价单成交可改善至 +263/+505/-329 美元；Boros 费用市价单约 58 美元、限价单约 39 美元，最大仓位清算价差约 1.6%，抵押品为 ETH。",
      "text_en": "What does $1,000 of margin earn longing the ETH spread on @boros_fi until January 29?\n\nThe market: Hyperliquid ETH funding - Gate ETH funding.\n\nYou pay ~3.08% fixed APR and receive whatever the spread actually pays.\n\nSince July 2025, that spread averaged 5.31%.\n\nOver the last 30 days, 4.06%.\n\n$1,000 of margin controls ~$158K in notional exposure at max size.\n\nHeld for 44 days:\n\n- Spread averages 4.06%: about +$189\n- Spread averages 5.31%: about +$431\n- Spread falls to 1%: about -$404\n\nAnything above your 3.08% fixed rate generates positive returns before fees.\n\nA limit order at 2.70%, if filled, improves those outcomes to +$263, +$505 and -$329.\n\nThe higher the realized spread relative to your fixed rate, the more you earn.\n\nA few things to keep in mind:\n\n- Estimated Boros fees: ~$58 for the market order and ~$39 for the limit order.\n- At maximum size, the estimated liquidation level is around 1.6% implied spread.\n- Collateral is ETH, adding collateral-value risk.",
      "url": "https://x.com/0xCheeezzyyyy/status/2132798513578995881"
+    },
+    {
+     "id": "tg-978003195",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T09:43:37+08:00",
+     "text_zh": "BOROS 第 20 次提及：Cheeezzyyyy 转推宣布 Boros 上线 Hyperliquid/Bybit BTC 价差市场，价差市场已成为 Boros 上最受欢迎、交易最活跃的市场之一，新市场可交易 Hyperliquid 与 Bybit 的 BTC 资金费率差。",
+     "text_en": "Spread markets have quickly become some of the most popular and actively traded markets on Boros.\n\nToday, we're bringing you more opportunities to trade funding rate differentials.\n\nIntroducing the Hyperliquid/Bybit $BTC Spread Market.",
+     "url": "https://x.com/0xCheeezzyyyy/status/2133377528899535202"
     }
    ]
   },
@@ -37099,12 +37108,12 @@
    "official_handle": "@UnseenOrdo",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 22,
+   "score": 6,
+   "mentions": 23,
    "authors": 3,
    "first_seen_iso": "2026-11-07T14:03:55+08:00",
-   "last_seen_iso": "2026-12-16T06:29:58+08:00",
-   "summary": "UnseenOrdo（@UnseenOrdo）是比特币 RGB 上的首个电影级 UDA 收藏系列，现已开放白名单，入口 unseen.am/whitelist。jonze（@jonze100）11/11 05:24 第 2 次提及：在转推 RGBHorse 空投帖时带到可 mint Unseen NFT。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 雷达栏第 3 次提及（新提及者）：免费铸投稿仍在收、评审已开始，提交入口 unseen.am/whitelist。jonze（@jonze100）第 5 次提及：转推 UNSEEN 官方 WAYFARER 帖（比特币 RGB 首个真正隐私 NFT 收藏、首个 UDA 系列），评论晒图参与抽 1 个免费 mint + 3 个 Lv.3 白名单名额。卡片入口保持 unseen.am/whitelist。观心☯️ 11/25 09:46 第 6 次提及：在 RGB 生态重点埋伏清单里列 @UnseenOrdo 为隐私 UDA（NFT）赛道标的——核心催化是 11 月 28 日 USDT 正式上线 RGB，资金与流量将迎来第一波爆发。每日空投（@yujuhao）11/27 19:22 第 8 次提及（新提及者）：白名单申请仍在开放——填 bc1p 开头 BTC 自托管地址、加官方 TG 群、关注 @UnseenOrdo、点赞转发创世公告帖、发分享帖贴链接，入口 unseen.am/whitelist。观心☯️ 11/30 在 BTC 生态日报 No.061 里第 9 次提及。观心☯️（@8x8x8_x）12/01 07:50 第 10 次提及：已在 SatSea 开铸，原价 0.000479 BTC，Free Mint 免费限 1 张，白名单 Lv.1–Lv.7 按 10%–50% 打折；二级锁至售罄或开铸满 72 小时（约 12 月 4 日 00:00）。第 11 次提及随攒批补入。观心☯️（@8x8x8_x）12/03 07:33 在 BTC 生态日报 No.064 里第 12 次提及：UNSEEN 空投第一期 40% 已开领，四期均须在 12/19 10:00 前领完。二姐（@erjie22）12/03 12:30 第 13 次提及（新提及者）。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 14 次提及：UNSEEN Diamond Hands 已上线，把 UNSEEN 封进去攒 Sparks，官称零矿工费、零手续费，NFT 不离开账户；随时可取，做完整期可分 Paper Hands 赏金池。观心☯️（@8x8x8_x）12/05 08:00 第 15 次提及：UNSEEN 封存一天涨到约 4,571 枚、2,567 人，地板约 77,500 sats，持有人约 3,450，封存入口 satsea.xyz。观心☯️（@8x8x8_x）12/05 10:39 第 16 次提及：提醒领取 UNSEEN 铸造费第二期返还，入口 SatSea rewards 页（satsea.xyz/collection/76?tab=rewards）。LiuXing（@ETH116688）12/05 21:29 第 17 次提及：UNSEEN NFT 新赋能——持有者可质押，一共给了 150 个 @SatlingsRGB 白名单，查白入口 unseen-sparks.vercel.app。观心☯️（@8x8x8_x）12/06 08:00 第 18 次提及：UNSEEN 第二期空投已开领（30%）、规则不变，封存约 4,646 枚、2,597 人，SatSea 改两条防刷规则。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 19 次提及：UNSEEN 第三期空投（20%）2026-12-09 10:00 开领。观心☯️（@8x8x8_x）12/10 06:09 在 BTC 生态日报里第 20 次提及：Sparks 快照最早 12/10，封存攒 Sparks 的持有者留意快照时点；官号另称有个合作方上门但未点名。累计 20 次提及、5 人提及。无 ticker / CA。UnseenOrdo 第22次提及：12月17日18:00参与 RGB 与 SatSea 电话会，第四期退款同日进行；地板约33284 sats。官方号 @UnseenOrdo，退款核对方式以官方公布为准。",
+   "last_seen_iso": "2026-12-17T09:57:18+08:00",
+   "summary": "UnseenOrdo（@UnseenOrdo）是比特币 RGB 上的首个电影级 UDA 收藏系列，现已开放白名单，入口 unseen.am/whitelist。jonze（@jonze100）11/11 05:24 第 2 次提及：在转推 RGBHorse 空投帖时带到可 mint Unseen NFT。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 雷达栏第 3 次提及（新提及者）：免费铸投稿仍在收、评审已开始，提交入口 unseen.am/whitelist。jonze（@jonze100）第 5 次提及：转推 UNSEEN 官方 WAYFARER 帖（比特币 RGB 首个真正隐私 NFT 收藏、首个 UDA 系列），评论晒图参与抽 1 个免费 mint + 3 个 Lv.3 白名单名额。卡片入口保持 unseen.am/whitelist。观心☯️ 11/25 09:46 第 6 次提及：在 RGB 生态重点埋伏清单里列 @UnseenOrdo 为隐私 UDA（NFT）赛道标的——核心催化是 11 月 28 日 USDT 正式上线 RGB，资金与流量将迎来第一波爆发。每日空投（@yujuhao）11/27 19:22 第 8 次提及（新提及者）：白名单申请仍在开放——填 bc1p 开头 BTC 自托管地址、加官方 TG 群、关注 @UnseenOrdo、点赞转发创世公告帖、发分享帖贴链接，入口 unseen.am/whitelist。观心☯️ 11/30 在 BTC 生态日报 No.061 里第 9 次提及。观心☯️（@8x8x8_x）12/01 07:50 第 10 次提及：已在 SatSea 开铸，原价 0.000479 BTC，Free Mint 免费限 1 张，白名单 Lv.1–Lv.7 按 10%–50% 打折；二级锁至售罄或开铸满 72 小时（约 12 月 4 日 00:00）。第 11 次提及随攒批补入。观心☯️（@8x8x8_x）12/03 07:33 在 BTC 生态日报 No.064 里第 12 次提及：UNSEEN 空投第一期 40% 已开领，四期均须在 12/19 10:00 前领完。二姐（@erjie22）12/03 12:30 第 13 次提及（新提及者）。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 14 次提及：UNSEEN Diamond Hands 已上线，把 UNSEEN 封进去攒 Sparks，官称零矿工费、零手续费，NFT 不离开账户；随时可取，做完整期可分 Paper Hands 赏金池。观心☯️（@8x8x8_x）12/05 08:00 第 15 次提及：UNSEEN 封存一天涨到约 4,571 枚、2,567 人，地板约 77,500 sats，持有人约 3,450，封存入口 satsea.xyz。观心☯️（@8x8x8_x）12/05 10:39 第 16 次提及：提醒领取 UNSEEN 铸造费第二期返还，入口 SatSea rewards 页（satsea.xyz/collection/76?tab=rewards）。LiuXing（@ETH116688）12/05 21:29 第 17 次提及：UNSEEN NFT 新赋能——持有者可质押，一共给了 150 个 @SatlingsRGB 白名单，查白入口 unseen-sparks.vercel.app。观心☯️（@8x8x8_x）12/06 08:00 第 18 次提及：UNSEEN 第二期空投已开领（30%）、规则不变，封存约 4,646 枚、2,597 人，SatSea 改两条防刷规则。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 19 次提及：UNSEEN 第三期空投（20%）2026-12-09 10:00 开领。观心☯️（@8x8x8_x）12/10 06:09 在 BTC 生态日报里第 20 次提及：Sparks 快照最早 12/10，封存攒 Sparks 的持有者留意快照时点；官号另称有个合作方上门但未点名。累计 20 次提及、5 人提及。无 ticker / CA。UnseenOrdo 第23次提及：UNSEEN 第四期 10% BTC 返还今天已可领取，入口 satsea.xyz/collection/76?tab=rewards，12 月 19 日 10:00 截止；官方号 @UnseenOrdo，领取前经官方渠道核对入口。",
    "handles": [
     {
      "name": "zx23884486",
@@ -37329,6 +37338,15 @@
      "text_zh": "BTC 生态日报 No.077｜12.16\n\n今天焦点：Satlings 08:00 开领并同步开交易；Ledger 发布漏洞完整技术报告；UniHexa 恢复 DOG、MAGIC 交易。\n\n1️⃣ Satlings：08:00 开领开交易 @SatlingsRGB ⭐⭐⭐\n· 今日 08:00 开启领取（领期 30 天）与交易。普通款 7,303 $SATLINGS，金色款 73,030，矿石 1:1 兑换。放 SatSea 的直接连钱包领，无需提取/充值；买币需先充 BTC。\n· 下阶段 Deep Vein：3 只同物种可合成 1 只 Prime（销毁原 3 只，挖矿更快更深，$SATLINGS 做燃料），开放时间待定。\n· 数据：SatSea 地板 ~9,500 sats（上期 8,000），封存 2,114 枚。OKX/Xverse 可连，漏算记录可私信官方核对。\n· 领取：trade.satlings.xyz ｜ SatSea：satsea.xyz/?ref=TBUPG\n\n2️⃣ Ledger：完整技术报告发布，赔偿待定 @Ledger ⭐⭐⭐\n· 根因明确：Ledger OS 随机数函数最低 6 位恒定，同地址多次 Schnorr 签名可反推私钥，波及 BTC Taproot 及 Kaspa、Qtum 等 7 个应用（助记词安全，仅收未发不受影响）。\n· 12/11 已修复，后续版本将公开随机数测试结果，正联合追查被盗资金，但暂无公开赔偿方案。\n· 迁移建议：受影响 bc1p 更新后转至新 bc1q；含铭文/Runes 的用 Xverse 转至新助记词。Nano S 需先升 OS 2.1.0 再升 BTC App 至 2.2.10。\n\n3️⃣ UniHexa：恢复 DOG、MAGIC 交易，升级风控 @Uni_Hexa ⭐⭐⭐\n· DOG•GO•TO•THE•MOON/BTC 与 MAGIC•INTERNET•MONEY/BTC 已恢复交易。\n· 升级自动监控系统，精准拦截可疑地址，不影响正常用户（异常资金调查结果尚未公布）。\n· 后续规划：推进半自动上币（免繁琐材料及初始流动性），后续接入 RGB 交易（首个支持 RGB USDT）。\n\n4️⃣ The Eyes：周四重开铸造，取消平台费 @TheEyesBTC ⭐⭐\n· 周四（12/17）在 @inscribenow_io 重开铸造，取消平台费、降低铭刻成本，奖池追加 1 只 Ape（剩 4 只 BAYC、6 只 MAYC）。\n· 顺序：老铸造者 → 白名单 → 公开；铸中尾号 #20999 送 MAYC #6610。具体时间与费用见官方 Discord。\n\n5️⃣ RGBVOX：发币 $VOX，总量 2,100 万 @RGBVOX ⭐⭐\n· 推出 RGB 代币 $VOX，与 NFT 同封于同一 BTC 输出；已铸造者有份，1/1 额外加配（细则待定）。\n· 后续支持单笔交易同拿 NFT(RGB21) + VOX(RGB20)，目前已在 Signet 演示，主网即将上线。MASKED 已铸 1,290/6,666。\n\n📡 雷达\n· Runes 四字母（@EtchydotFun）：Z 开头已蚀刻 18 个（新增 ZONE、ZOOM、ZUSD 等），解锁至 ZN 开头；XMAS 预计 12/25 19:47 解锁，SATS 约 1/19。\n· UniSat（@unisat_wallet）：发 v1.9.0，支持搜钱包/看余额/隐藏账户，Explore 免白名单开 dApp；brc-20 投票奖励的 USDT 凭证已发，待 RGB 主网上线后兑换。\n· SecretWiz（@secretwiz_rgb）：$WIZ 快照进行中（12/17 21:00 截止），需连 MASKED 钱包签名锁份额（已登记 1,922/4,888），领币时需仍持有 NFT。入口：secretwiz.xyz/wiz/\n· DarkHorse（@RGBHorse）：钱包主网上线（支持 RGB 0.11.2）；预告 Launchpad（支持股票 RWA、meme、RGB 币），12 月内推出。\n· OrdiLink（@OrdiLinkTrade）：上线 Alkanes，支持按名称/ticker/id 搜索，沿用 SOL 支付托管结算。\n· RGBStone：SatSea 地板 ~37,300 sats（上期 32,800），封存 6,042 枚；MASK/OFF 盲盒仍开放；12/17 开 RGB 社区电话会。\n· UNSEEN（@UnseenOrdo）：地板 ~33,284 sats（上期 37,890）；12/17 18:00 参与 RGB & SatSea 电话会，第四期退款同日进行。\n· $RGB 水龙头：已领 97.9%（205.5M/210M），12/25 12:00 截止。入口：rgb.dhorse.fun/?ref=DHORSE-HW…\n\nSatlings 8 点开领，放 SatSea 的不用提。Ledger 根因明了，赔偿待定。注意核对 DarkHorse 官号防钓鱼，护好助记词~\n非投资建议，DYOR",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2132966413480677384"
+    },
+    {
+     "id": "tg-978003199",
+     "who_name": "二姐",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T09:57:18+08:00",
+     "text_zh": "UNSEEN 第四期的 10% 返还BTC， 今天可以领取了，12 月 19 日 10:00 截止。\n\nhttps://satsea.xyz/collection/76?tab=rewards",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2133380977913462938"
     }
    ]
   },
@@ -40840,7 +40858,7 @@
    "official_handle": "@bignblocky",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 12,
    "authors": 4,
    "first_seen_iso": "2026-12-12T15:57:06+08:00",
@@ -44406,7 +44424,7 @@
   {
    "slug": "zerobots",
    "name": "ZeroBots",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=ZeroBots",
    "official_handle": "",
@@ -44444,7 +44462,7 @@
   {
    "slug": "ximflow",
    "name": "XimFlow",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=XimFlow",
    "official_handle": "",
@@ -44478,6 +44496,43 @@
      "url": "https://x.com/_mlnbro/status/2133371846959759866"
     }
    ]
+  },
+  {
+   "slug": "levr",
+   "name": "Levr",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Levr_Bet",
+   "official_handle": "@Levr_Bet",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-17T10:30:04+08:00",
+   "last_seen_iso": "2026-12-17T10:30:04+08:00",
+   "summary": "Levr（官方号 @Levr_Bet）每日宝箱领积分活动已开：邮箱注册后每天开宝箱领积分，重点消息预定 12 月 29 日公布；官方未明确承诺空投，属于零成本交互蹲后续，入口 daily.levr.bet（原帖为博主邀请链接）。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003206",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T10:30:04+08:00",
+     "text_zh": "每日领取积分的一个活动\n\n项目：@Levr_Bet \n\n重点消息预定 12 月 29 日公布\n\n当前活动：每日宝箱领积分\n\n- 参与流程：\n  1. 打开链接：https://daily.levr.bet/?ref=LEVR-A76L9X\n  2. 邮箱注册\n  3. 开启每日宝箱\n  4. 领取积分，每日重复\n\n说明：目前官方没有明确承诺一定有空投奖励，属于零成本交互蹲后续消息。…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133389218319843767"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -44503,9 +44558,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Surgence、ZeroBots、XimFlow",
+   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 711 个项目、2409 次有效提及（快照 2026-12-17 09:22）"
+   "雷达累计追踪 712 个项目、2412 次有效提及（快照 2026-12-17 10:32）"
   ]
  }
 }
