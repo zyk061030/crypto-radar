@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-17T13:16:36+08:00",
+ "generated_at_iso": "2026-12-17T16:55:07+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1945,7 +1945,7 @@
    "official_handle": "",
    "ticker": "$STRN",
    "ca": "0x72934cd27c70f69c55371ee5c744b27a758882e2",
-   "score": 3,
+   "score": 0,
    "mentions": 12,
    "authors": 8,
    "first_seen_iso": "2026-11-07T09:16:01+08:00",
@@ -12980,7 +12980,7 @@
    "official_handle": "",
    "ticker": "$CAP",
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-11-27T16:03:22+08:00",
@@ -39969,12 +39969,12 @@
    "official_handle": "@QMSNetwork",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 2,
+   "score": 4,
+   "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-12-16T13:29:10+08:00",
-   "last_seen_iso": "2026-12-16T13:29:10+08:00",
-   "summary": "QMS Network 获 DWF Labs 250 万美元种子轮前融资：后量子区块链基础设施，实用工作量证明无签名出块，测试网 1 超 5000 万笔交易、测试网 2 已上线混合后量子最终性，资金用于加速主网与审计。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-17T14:30:01+08:00",
+   "summary": "QMS Network 区块奖励测验：进入 Discord 的 #quanta-challenge 频道找到测验并提交答题，同时积极参与社区互动。累计 3 次提及、1 人提及。",
    "handles": [
     {
      "name": "zsygtbbbbot",
@@ -40005,6 +40005,15 @@
      "text_zh": "这样的行情还能融资\n\n项目： @QMSNetwork  融资消息\n\nDWF Labs 投资 250 万美元，属于种子轮前融资\n\n早在 2026 年 5 月就开始支持，当时项目还只是构想\n\n共同愿景：下一代区块链基础设施，从一开始就面向后量子时代打造\n\n项目进展：\n基于实用工作量证明，实现无签名区块生成\n\n测试网 1：完成超 5000 万笔交易\n测试网 2：已上线混合后量子最终性\n\n资金用途： 加速主网上线、资助独立最终性审计、扩充技术团队、拓展开发者生态\n\n长期目标： 不只是后量子安全，打造全球去中心化算力经济，融合经典计算与量子计算，在保障安全的前提下落地现实场景。\n\n⚠️ 风险提示：仅信息整理，不构成投资建议 DYOR",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2133071875030818914"
+    },
+    {
+     "id": "tg-978003262",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T14:30:01+08:00",
+     "text_zh": "完成一下 @QMSNetwork 测验\n\n这次是区块奖励测验\n\n进入Discord：https://discord.gg/qmsnetwork\n\n1. 打开 Discord 上的 #quanta-challenge 频道\n\n2. 找到区块奖励测验\n\n3. 点击 “提交内容” 开始答题\n\n完成测验，并积极参与社区互动",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133449613868949717"
     }
    ]
   },
@@ -42528,7 +42537,7 @@
    "official_handle": "@pquantumxyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-14T13:36:26+08:00",
@@ -42566,7 +42575,7 @@
    "official_handle": "@Whiskrchain",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-14T13:59:01+08:00",
@@ -42604,7 +42613,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-14T15:16:53+08:00",
@@ -43956,16 +43965,16 @@
    "name": "ai_slopRH",
    "is_new": false,
    "high_risk": false,
-   "url": "https://x.com/search?q=ai_slopRH",
-   "official_handle": "",
+   "url": "https://x.com/AI_SlopRH",
+   "official_handle": "@AI_SlopRH",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 6,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-16T10:29:25+08:00",
-   "last_seen_iso": "2026-12-16T10:29:25+08:00",
-   "summary": "ai_slopRH 公布 SLOP LIST 名单，FCFS 1 个名额，可在 pigslop.xyz/sloplist 查钱包是否入选；原帖未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-17T13:21:14+08:00",
+   "summary": "ai_slopRH（官方号 @AI_SlopRH）第 2 次提及：今晚在 OpenSea 开启免费 Mint，北京时间 12月17日 23:00 Team 白名单（限 20 个），12月18日 00:00 SlopList GTD、03:00 GET SLOPPY、04:00 SLOPLIST FCFS（各限 1 个），04:30 至 12月19日 02:30 公售（限 1 个）；原帖未给 ticker、CA 或 OpenSea 链接，参与前经官方号核对入口。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "vivimoney AI交易分析师 Bluebird",
@@ -43974,7 +43983,8 @@
    ],
    "tags": [
     "whitelist",
-    "early"
+    "early",
+    "mint"
    ],
    "tweets": [
     {
@@ -43985,6 +43995,15 @@
      "text_zh": "ai_slopRH 公布 SLOP LIST 名单，FCFS 1 个名额，可在 pigslop.xyz/sloplist 查钱包是否入选；原帖未给 ticker/CA。",
      "text_en": "My alphabet soup spelled SLOP LISTED. 🍜\nFCFS · 1 spot\n\nCheck your wallet with @ai_slopRH 🐽\nhttps://pigslop.xyz/sloplist",
      "url": "https://x.com/vivimoneya/status/2133026675382530547"
+    },
+    {
+     "id": "tg-978003246",
+     "who_name": "LiuXing",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T13:21:14+08:00",
+     "text_zh": "兄弟们  都说猪站在风口也能飞起来\n\nAI SLOP @AI_SlopRH 今晚在Opensea 开启Mint\n\n能不能起飞    北京时间：\n• Team（白名单）：12月17日 23:00｜免费｜限 20 个\n• SlopList GTD（白名单）：12月18日 00:00｜免费｜限 1 个\n• GET SLOPPY（白名单）：12月18日 03:00｜免费｜限 1 个\n• SLOPLIST FCFS（白名单）：12月18日 04:00｜免费｜限 1 个\n• Public Slop（公售）：12月18日 04:30 - 12月19日 02:30｜免费｜限 1 个",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2133432295931675132"
     }
    ]
   },
@@ -44570,12 +44589,12 @@
    "official_handle": "@PrimordiaInk",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 9,
+   "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-12-17T12:36:01+08:00",
-   "last_seen_iso": "2026-12-17T12:36:01+08:00",
-   "summary": "Primordia（官方号 @PrimordiaInk）是 Ink 链上的图币模式项目，总量 2500 个，既可当代币卖也可当 NFT 卖，开始日期待定，官网 primordia.ink，可先关注等开铸时间公布。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-17T16:42:47+08:00",
+   "summary": "Primordia 第 3 次提及：迪尔Dir.看好作者 @smolemaru 上一项目历史地板价最高 0.438ETH，项目在 INK 链、带技术卖点非普通图片类；拿白名单方式尚未公开，可等一等，官方号 @PrimordiaInk。累计 3 次提及、1 人提及。",
    "handles": [
     {
      "name": "Kithe",
@@ -44596,13 +44615,31 @@
      "text_zh": "先关注下@PrimordiaInk ink链上的\n\n玩法应该是图币模式 可以当币卖，也可以当 NFT 卖\n\n总量2500个  现在还是Start date TBA\n\n链接：https://primordia.ink/",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2133420924846440665"
+    },
+    {
+     "id": "tg-978003285",
+     "who_name": "AKAKAY.eth",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T15:51:43+08:00",
+     "text_zh": "首个真正“活着”的NFT：完全链上运行的生命/文明模拟。\n\n每个NFT是一个独立世界，从一颗种子舱出来2个人开始，自己发展成营地→村庄→城市→王国→帝国。\n\n会自己生火、种田、打仗、贸易、写历史。\n\n总共 2500个世界，6个稀有度（Nimar / Vetelar / Riia / Venis / Selquael / Yrar）。\n\nToken + NFT…",
+     "text_en": "",
+     "url": "https://x.com/AKAKAY04/status/2133470173609029968"
+    },
+    {
+     "id": "tg-978003294",
+     "who_name": "迪尔Dir.",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T16:42:47+08:00",
+     "text_zh": "虽然我没有发推 但是我想说我每天都在努力找项目\n\n刚刚看到一个质量不错的 @PrimordiaInk \n\n我看重的点是作者 @smolemaru 上一个项目的表现，历史地板价最高是0.438ETH。\n\n但是单凭这一点还不够，这次的项目在INK链，因为INK最近的热度也还是不错的，即使目前链上还很枯燥。\n\n再看项目本身的介绍，可以看出来不是普通的图片类，有技术的卖点。\n\n目前拿白的方式都没公开，所以可以等一等看看。\n\n感觉会有点卷，今天可以断断续续看到有人提及这个项目。",
+     "text_en": "",
+     "url": "https://x.com/gn_zebraleyuan/status/2133483019566538915"
     }
    ]
   },
   {
    "slug": "faroo",
    "name": "Faroo",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/Farooxyz",
    "official_handle": "@Farooxyz",
@@ -44636,6 +44673,44 @@
      "url": "https://x.com/yujuhao/status/2133430739769122903"
     }
    ]
+  },
+  {
+   "slug": "ink",
+   "name": "INK",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/inkonchain",
+   "official_handle": "@inkonchain",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-17T16:45:02+08:00",
+   "last_seen_iso": "2026-12-17T16:45:02+08:00",
+   "summary": "INK 新项目：Kraken 推出的 DeFi 优先 Layer 2 网络 @inkonchain，基金会 @inkfndhq 发文称 TGE 将在 2027 年第一季度完成，代币总量 10 亿枚，分配为生态 50%、网络 37%、团队 10%、公售 3%；原帖未给 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "TGE",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003296",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T16:45:02+08:00",
+     "text_zh": "INK 基金会发文\n\nINK TGE 将在 2027 第一季度完成\n\n代币总量：10 亿\n\nINK 代币分配（Initial allocation）\n\nEcosystem｜生态：50%\n\nNetwork｜网络：37%\n\nTeam｜团队：10%\n\nPublic Sale｜公售：3%\n\n@inkonchain 是Kraken 推出的 DeFi 优先 Layer 2 网络\n\n@inkfndhq",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133483588939022676"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -44661,9 +44736,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia、Faroo",
+   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia、Faroo、INK",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 714 个项目、2417 次有效提及（快照 2026-12-17 13:16）"
+   "雷达累计追踪 715 个项目、2422 次有效提及（快照 2026-12-17 16:55）"
   ]
  }
 }
