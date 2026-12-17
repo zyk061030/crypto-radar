@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-17T19:19:59+08:00",
+ "generated_at_iso": "2026-12-17T19:51:30+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -44851,7 +44851,7 @@
   {
    "slug": "timegpt",
    "name": "TimeGPT",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/timegpt_io",
    "official_handle": "@timegpt_io",
@@ -44885,6 +44885,44 @@
      "url": "https://x.com/yujuhao/status/2133521732141224336"
     }
    ]
+  },
+  {
+   "slug": "noodlefi",
+   "name": "NoodleFi",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Noodle_Fi",
+   "official_handle": "@Noodle_Fi",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-17T19:49:42+08:00",
+   "last_seen_iso": "2026-12-17T19:49:42+08:00",
+   "summary": "NoodleFi（官方号 @Noodle_Fi）是 Robinhood Chain 上的像素小孩头像 NFT，共 777 个，Free mint 白名单现可申请：去官网 noodlefi.xyz 填 X 账号和 0x 钱包地址提交即可，分享卡片那步可跳过；博主提醒先填、能不能拿到白单再说，未给 ticker/CA/截止时间。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003345",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T19:49:42+08:00",
+     "text_zh": "申请下这个 @Noodle_Fi\n\nRobinhood Chain 上的像素小孩头像 NFT 一共 777 个\n\nFree mint 现在还能申请白单\n\n去官网填上刚才用的 X 账号和 0x 钱包地址提交就行\n\n提交完分享卡片那步可以跳过\n\n先填  能不能拿到白单再说\n\n链接：https://noodlefi.xyz",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2133530065556435211"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -44910,9 +44948,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia、Faroo、INK、Soneium、ZERODAY、TimeGPT",
+   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia、Faroo、INK、Soneium、ZERODAY、TimeGPT、NoodleFi",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 718 个项目、2431 次有效提及（快照 2026-12-17 19:19）"
+   "雷达累计追踪 719 个项目、2432 次有效提及（快照 2026-12-17 19:51）"
   ]
  }
 }
