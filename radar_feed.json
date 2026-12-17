@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-17T17:06:00+08:00",
+ "generated_at_iso": "2026-12-17T17:35:36+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -42651,7 +42651,7 @@
    "official_handle": "@Greendalegame",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-14T17:10:02+08:00",
@@ -44715,7 +44715,7 @@
   {
    "slug": "soneium",
    "name": "Soneium",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/soneium",
    "official_handle": "@soneium",
@@ -44749,6 +44749,45 @@
      "url": "https://x.com/lovecity0088/status/2133487709742346647"
     }
    ]
+  },
+  {
+   "slug": "zeroday",
+   "name": "ZERODAY",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=ZERODAY",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-17T17:30:56+08:00",
+   "last_seen_iso": "2026-12-17T17:30:56+08:00",
+   "summary": "ZERODAY 新项目（高风险）：抗量子叙事 BSC 代币，就叫19称昨天还是野生、今天已获 Flap 背书审计，预期与话题讨论度高、近期不错的技术概念项目，博主选择持有；原帖只给 CA 0xaf6c607cc11588837f56a43a39ffc7bdec9b7777，未给官方号，交易前经 Flap 官方渠道核对合约。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "就叫19",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "CA",
+    "mechanism",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003310",
+     "who_name": "就叫19",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T17:30:56+08:00",
+     "text_zh": "抗量子叙势\n我还挺喜欢这个叙事呢，目前短暂被套了\n\n1）昨天是野生今天是 flap 背书审计了。\n2）但是预期、话题讨论度很高啊！\n3）近期不错的技术上的概念项目。\n\n所以我选择持有。\n0xaf6c607cc11588837f56a43a39ffc7bdec9b7777",
+     "text_en": "",
+     "url": "https://x.com/nineteen_888/status/2133495144427233549"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -44774,9 +44813,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia、Faroo、INK、Soneium",
+   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia、Faroo、INK、Soneium、ZERODAY",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 716 个项目、2423 次有效提及（快照 2026-12-17 17:06）"
+   "雷达累计追踪 717 个项目、2424 次有效提及（快照 2026-12-17 17:35）"
   ]
  }
 }
