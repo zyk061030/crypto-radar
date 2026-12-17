@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-17T12:37:16+08:00",
+ "generated_at_iso": "2026-12-17T13:16:36+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -35410,7 +35410,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 10,
+   "score": 9,
    "mentions": 39,
    "authors": 8,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -41725,7 +41725,7 @@
    "official_handle": "@BUNTOOAGENT",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 5,
    "first_seen_iso": "2026-12-13T13:00:26+08:00",
@@ -44564,7 +44564,7 @@
   {
    "slug": "primordia",
    "name": "Primordia",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/PrimordiaInk",
    "official_handle": "@PrimordiaInk",
@@ -44598,6 +44598,44 @@
      "url": "https://x.com/kuk47377341/status/2133420924846440665"
     }
    ]
+  },
+  {
+   "slug": "faroo",
+   "name": "Faroo",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Farooxyz",
+   "official_handle": "@Farooxyz",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-17T13:15:02+08:00",
+   "last_seen_iso": "2026-12-17T13:15:02+08:00",
+   "summary": "Faroo（官方号 @Farooxyz）是 Pharos 网络主网代币 PROS 的流动性质押协议，积分活动已开：分资产、使用、生态三个奖励池，铸造并持有 stPROS 有额外加成，使用产品、完成活动、社区互动与邀请好友也可攒分，入口 app.faroo.xyz/points（原帖为博主邀请链接）；原帖未给 ticker、CA 或截止时间。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003244",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T13:15:02+08:00",
+     "text_zh": "Faroo 推出了积分活动\n\n积累积分，提升等级，解锁专属生态权益\n\n积分为三个独立奖励池，分别认可不同类型的生态贡献：\n\n资产积分：铸造并持有 stPROS，可获得额外加成\n\n使用积分：使用 Faroo 产品、完成符合条件的活动\n\n生态积分：社区互动、内容创作、邀请好友\n\n✅🔗：app.faroo.xyz/points?ref=0x5…\n\n@Farooxyz 是 Pharos 网络主网代币 PROS 的流动性质押协议",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133430739769122903"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -44616,16 +44654,16 @@
     "focus_question": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。"
    },
    {
-    "slug": "primus",
-    "name": "Primus",
-    "archetype": "mechanism · early",
-    "focus_question": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。"
+    "slug": "bullshot",
+    "name": "Bullshot",
+    "archetype": "early · mechanism",
+    "focus_question": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia",
+   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia、Faroo",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 713 个项目、2416 次有效提及（快照 2026-12-17 12:37）"
+   "雷达累计追踪 714 个项目、2417 次有效提及（快照 2026-12-17 13:16）"
   ]
  }
 }
