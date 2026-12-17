@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-18T02:52:37+08:00",
+ "generated_at_iso": "2026-12-18T03:04:34+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -45056,7 +45056,7 @@
   {
    "slug": "whales-paint",
    "name": "WHALES PAINT",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/whalespaint",
    "official_handle": "@whalespaint",
@@ -45089,6 +45089,42 @@
      "url": "https://x.com/0xdonchuks/status/2133636126233518244"
     }
    ]
+  },
+  {
+   "slug": "agency",
+   "name": "Agency",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/ouragency",
+   "official_handle": "@ouragency",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-18T03:02:42+08:00",
+   "last_seen_iso": "2026-12-18T03:02:42+08:00",
+   "summary": "Agency 是新宣布的消费级 AI 产品（官方号 @ouragency），称建立在新的开放式 AI 范式之上，主打个性化而非通用孤立的体验；未给 ticker/CA/入口/可参与动作。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Minty",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003426",
+     "who_name": "Minty",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T03:02:42+08:00",
+     "text_zh": "Agency 是新宣布的消费级 AI 产品（官方号 @ouragency），称建立在新的开放式 AI 范式之上，主打个性化而非通用孤立的体验；未给 ticker/CA/入口/可参与动作。",
+     "text_en": "We’re doing consumer AI wrong.\n\nThe experiences people see are generic and isolated. AI is personal but not unique.\n\nToday we’re announcing Agency (@ouragency), our first product built on a new open paradigm for AI.\n\nGetting intelligence into the hands of users shouldn't be…",
+     "url": "https://x.com/DeFiMinty/status/2133639024871120907"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -45114,9 +45150,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Skew、WHALES PAINT",
+   "今日新上站项目：Skew、WHALES PAINT、Agency",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 722 个项目、2441 次有效提及（快照 2026-12-18 02:52）"
+   "雷达累计追踪 723 个项目、2442 次有效提及（快照 2026-12-18 03:04）"
   ]
  }
 }
