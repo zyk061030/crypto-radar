@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-17T19:51:30+08:00",
+ "generated_at_iso": "2026-12-17T20:22:54+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -42909,7 +42909,7 @@
    "official_handle": "",
    "ticker": "$BKO",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-14T20:10:12+08:00",
@@ -44889,7 +44889,7 @@
   {
    "slug": "noodlefi",
    "name": "NoodleFi",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/Noodle_Fi",
    "official_handle": "@Noodle_Fi",
@@ -44923,6 +44923,43 @@
      "url": "https://x.com/kuk47377341/status/2133530065556435211"
     }
    ]
+  },
+  {
+   "slug": "pixelateids",
+   "name": "Pixelateids",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Pixelateids",
+   "official_handle": "@Pixelateids",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-17T20:22:01+08:00",
+   "last_seen_iso": "2026-12-17T20:22:01+08:00",
+   "summary": "Pixelateids 改为免费铸造（原 0.0015 ETH，只付 gas），白名单轮已开打、每钱包最多 3 个；因防机器人公开轮暂缓，明早 4 点开 24 小时 FCFS 免费轮，白名单、候补及快照时持有 Pixelateids 者可打。官方号 @Pixelateids，原帖未给 ticker、CA 或铸造入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mint",
+    "whitelist"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003354",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T20:22:01+08:00",
+     "text_zh": "这个@Pixelateids 原本打一个要 0.0015 ETH，现在改成免费铸了，只付 gas\n\n现在白单已经在打了，每个钱包最多打 3 个\n\n因为改成免费了，怕机器人抢，公开轮先压着不开了\n\n明早 4 点先开一轮 24 小时的 FCFS，也是免费打，只付 gas\n\n白单、候补和快照时持有 Pixelateids 的都能打…",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2133538198080950778"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -44948,9 +44985,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia、Faroo、INK、Soneium、ZERODAY、TimeGPT、NoodleFi",
+   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia、Faroo、INK、Soneium、ZERODAY、TimeGPT、NoodleFi、Pixelateids",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 719 个项目、2432 次有效提及（快照 2026-12-17 19:51）"
+   "雷达累计追踪 720 个项目、2433 次有效提及（快照 2026-12-17 20:22）"
   ]
  }
 }
