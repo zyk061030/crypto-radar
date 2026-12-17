@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-17T16:55:07+08:00",
+ "generated_at_iso": "2026-12-17T17:06:00+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -44677,7 +44677,7 @@
   {
    "slug": "ink",
    "name": "INK",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/inkonchain",
    "official_handle": "@inkonchain",
@@ -44711,6 +44711,44 @@
      "url": "https://x.com/yujuhao/status/2133483588939022676"
     }
    ]
+  },
+  {
+   "slug": "soneium",
+   "name": "Soneium",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/soneium",
+   "official_handle": "@soneium",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-17T17:01:24+08:00",
+   "last_seen_iso": "2026-12-17T17:01:24+08:00",
+   "summary": "Soneium 新项目：索尼链 @soneium 的 ipUSD 预存款进行中，存入 5001U 可进预存款前 10 名、2500U 以上进前 20 名、400U 以上进前 100 名；路演透露 2027 年第二季度 TGE，提款有排队机制、立即到账收 5% 手续费；原帖未给 ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "人在币圈（Lovecity） (小爱)./",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "TGE",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003302",
+     "who_name": "人在币圈（Lovecity） (小爱)./",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-17T17:01:24+08:00",
+     "text_zh": "非广，准备去@soneium 存点钱了\n\n刚去看了看他们的ipusd预存款链上记录，只需要存入5001U，你就可以进入预存款的前10名，存入2500以上，就能进入前20名\n\n进入前100名，目前只需要400U以上\n\n再加上前一段时间索尼链路演上透漏出来的2027年Q2 TGE的消息，这个存款和排名比，其实还蛮有性价比\n\n唯一需要注意的是，这个提款会有个排队机制，如果选择立即到账的话，需要5%的手续费",
+     "text_en": "",
+     "url": "https://x.com/lovecity0088/status/2133487709742346647"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -44736,9 +44774,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia、Faroo、INK",
+   "今日新上站项目：Surgence、ZeroBots、XimFlow、Levr、Primordia、Faroo、INK、Soneium",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 715 个项目、2422 次有效提及（快照 2026-12-17 16:55）"
+   "雷达累计追踪 716 个项目、2423 次有效提及（快照 2026-12-17 17:06）"
   ]
  }
 }
