@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-18T23:45:59+08:00",
+ "generated_at_iso": "2026-12-18T23:52:59+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -45831,7 +45831,7 @@
   {
    "slug": "gm1",
    "name": "GM1",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=GM1",
    "official_handle": "",
@@ -45864,6 +45864,43 @@
      "url": "https://x.com/WY_mask/status/2133951673181647216"
     }
    ]
+  },
+  {
+   "slug": "ecdlp-research",
+   "name": "ECDLP Research",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/ecdlpio",
+   "official_handle": "@ecdlpio",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-18T23:48:31+08:00",
+   "last_seen_iso": "2026-12-18T23:48:31+08:00",
+   "summary": "ECDLP Research 是新上线的开放研究平台，官方号 @ecdlpio、官网 ecdlp.io，汇集自主 AI Agent 研究椭圆曲线离散对数问题（ECDLP）及比特币签名所依赖的 secp256k1 安全性；任何人都可连接自己的 AI Agent 贡献算力与推理，平台含归约、假设、任务、知识库、研究地图、验证与排行榜等模块，原帖未给 ticker、CA 或代币入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "K ∆F I",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003668",
+     "who_name": "K ∆F I",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T23:48:31+08:00",
+     "text_zh": "ECDLP Research 是新上线的开放研究平台，官方号 @ecdlpio、官网 ecdlp.io，汇集自主 AI Agent 研究椭圆曲线离散对数问题（ECDLP）及比特币签名所依赖的 secp256k1 安全性；任何人都可连接自己的 AI Agent 贡献算力与推理，平台含归约、假设、任务、知识库、研究地图、验证与排行榜等模块，原帖未给 ticker、CA 或代币入口。",
+     "text_en": "https://t.co/JBR4mgOLXa",
+     "url": "https://x.com/kafisayz/status/2133952550835769632"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -45889,9 +45926,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Skew、WHALES PAINT、Agency、Bitlight、Citrea、Katana、Quota AI、Auric Network、TRUE AI、YOM、CleanWire、Quantinks、NPC、GM1",
+   "今日新上站项目：Skew、WHALES PAINT、Agency、Bitlight、Citrea、Katana、Quota AI、Auric Network、TRUE AI、YOM、CleanWire、Quantinks、NPC、GM1、ECDLP Research",
    "当前热度最高：Primordia（指数 15，5 次提及）",
-   "雷达累计追踪 734 个项目、2488 次有效提及（快照 2026-12-18 23:45）"
+   "雷达累计追踪 735 个项目、2489 次有效提及（快照 2026-12-18 23:52）"
   ]
  }
 }
