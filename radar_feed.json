@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-18T19:00:00+08:00",
+ "generated_at_iso": "2026-12-18T20:03:49+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -30850,11 +30850,11 @@
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 21,
+   "mentions": 22,
    "authors": 3,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
-   "last_seen_iso": "2026-12-18T16:14:09+08:00",
-   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 21 次提及：Cheeezzyyyy 转推提醒在 @boros_fi Arbitrage Terminal 做长期对冲时要检查 Clear debt 功能，维持对冲期间债务容易被忽视，永续价格远离入场价时更明显。",
+   "last_seen_iso": "2026-12-18T19:35:38+08:00",
+   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 22 次提及：Cheeezzyyyy 转推宣布 Boros 将推出 2 月份新的 BTC/ETH 价差市场，可在 2027 年开始前锁定收益。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -31066,6 +31066,15 @@
      "text_zh": "BOROS 第 21 次提及：Cheeezzyyyy 转推提醒在 @boros_fi Arbitrage Terminal 做长期对冲时要检查 Clear debt 功能，维持对冲期间债务容易被忽视，永续价格远离入场价时更明显。",
      "text_en": "If you run long-term hedges on the @boros_fi Arbitrage Terminal, check the \"Clear debt\" function.\n\nDebt can easily go unnoticed while maintaining a hedge, especially when perp prices have moved far from entry.\n\nEven when your perp legs hedge price exposure, your wallets remain…",
      "url": "https://x.com/0xCheeezzyyyy/status/2133838202666668138"
+    },
+    {
+     "id": "tg-978003604",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T19:35:38+08:00",
+     "text_zh": "BOROS 第 22 次提及：Cheeezzyyyy 转推宣布 Boros 将推出 2 月份新的 BTC/ETH 价差市场，可在 2027 年开始前锁定收益。",
+     "text_en": "We’re launching new BTC/ETH spread markets for February, so you can start locking in yield on Boros before 2027 begins!",
+     "url": "https://x.com/0xCheeezzyyyy/status/2133888904499704273"
     }
    ]
   },
@@ -32851,7 +32860,7 @@
    "official_handle": "@42space",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 29,
    "authors": 3,
    "first_seen_iso": "2026-11-09T08:43:39+08:00",
@@ -36761,7 +36770,7 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 43,
    "authors": 7,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
@@ -38061,12 +38070,12 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 7,
-   "mentions": 30,
+   "score": 8,
+   "mentions": 31,
    "authors": 3,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
-   "last_seen_iso": "2026-12-18T06:00:17+08:00",
-   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第30次提及：DarkHorse发射台全球报名开启不到24小时已有超200个项目申请抢首个发行位；所有在DarkHorse发射的代币总供应量统一固定10亿枚，原生空投工具在做（可向自定义名单、BTC主流社区和Horseshoe持有人空投），官方DAO投票站即将上线。报名入口dhorse.fun/apply，官方号@RGBHorse；发射台与DAO投票站尚未正式开，报名不代表官方选中。无ticker/CA。",
+   "last_seen_iso": "2026-12-18T19:44:28+08:00",
+   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第31次提及：比特币 RGB 生态钱包已在主网运行，发射台暂定1月15日开放；12月16日开放首个模因项目申请，次日申请已超200个，首个项目由骑士与马蹄铁持有者投票选出，胜者获3k激励金与主网首个模因推荐发射席位，投票站即将推出，原生空投工具仍在开发、发射代币总量暂定10亿枚。博主纠正：马蹄铁是积分、不是平台币，也不是空投唯一评判标准，平台币空投占总量6%。官网活动尚未公布关闭时间，未注册/未做任务或持续挖矿者可经 dhorse.fun 与 genesis.dhorse.fun 核对参与，官方号 @RGBHorse、开发者 @julnweber；无 ticker/CA，帖中邀请链接为博主链接。",
    "handles": [
     {
      "name": "aFangYuan",
@@ -38379,6 +38388,15 @@
      "text_zh": "BTC 生态日报 No.079｜12.18\n\n今天最大的事：DarkHorse 发射台开放报名不到 24 小时，已经有 200 多个项目申请，同时定了代币统一 10 亿总量，原生空投工具还在做。UNSEEN 最后 10%、超 1 万美元的 BTC 空投已解锁，北京 12 月 19 日 10:00 截止领取。👇\n\n1⃣ DarkHorse：不到 24 小时超 200 项目报名，代币统一 10 亿总量 @RGBHorse ⭐⭐⭐\n\n后续。北京 12/17 22:06，@RGBHorse 说全球报名开启不到 24 小时，已经有超过 200 个项目提交申请，抢发射台第一个发行位。官号称里面有几家网站、X 账号和路线图都比较完整。\n\n同一条还写了三件事：平台正在做原生空投工具，以后项目发完币可以直接向自定义名单、BTC 主流社区和 Horseshoe 持有人空投；所有在 DarkHorse 发射的代币，总供应量统一固定为 10 亿枚（1,000,000,000）；官方 DAO 投票站快做好了，很快上线。报名入口：dhorse.fun/apply\n\n⚠️ 发射台和 DAO 投票站都还没正式开。报名的项目不少是自己在评论区喊的，不代表官方选中。\n\n2⃣ UNSEEN：最后 10%、超 1 万美元 BTC 空投解锁 @UnseenOrdo ⭐⭐⭐\n\n后续。北京 12/18 03:00，@UnseenOrdo 宣布最后一批超 10,000 美元的 BTC 空投奖励已经解锁，持有人去 SatSea 领，截止北京 12 月 19 日 10:00（UTC 12/19 02:00）。\n\n官号说这次把超 104,000 美元的铸造收入全额拿来做社区空投，平台费由团队自己贴。前面已经发了超 94,000 美元，这轮把剩下的 10% 放完。领取页：satsea.xyz/collection/76?…\n\nSatSea 接口：地板约 27,342 sats（上期约 31,000），挂单 210 枚，质押 4,871 枚、2,564 人。SatSea：satsea.xyz/?ref=TBUPG\n\n⚠️ 领取到北京 12 月 19 日 10:00 截止，过了这个点就关了。\n\n3⃣ SecretWiz：$WIZ 快照关闭，共分配 14,870,334 枚 @secretwiz_rgb ⭐⭐⭐\n\n后续。北京 12/18 00:36，@secretwiz_rgb 宣布 $WIZ 快照正式关闭，最终确认分配 14,870,334 枚 $WIZ。\n\n下一步是在 MASKED 领取。官号提醒：领完 $WIZ 之前，巫师 NFT 要留在原来的钱包里。\n\n⚠️ 具体什么时候开放领取还没写。评论区冒出来的领取链接先别点。\n\n4⃣ Bitlight：RGB 闪电节点 v0.0.10.2 发布，通道到期可以续租 @BitlightLabs ⭐⭐⭐\n\n北京 12/17 21:28，@BitlightLabs 放出 RGB Lightning Node v0.0.10.2，加上了 LSPS7（bLIP-57）通道续租。以前通道租期到了得关掉重开，现在可以直接续，不用再为此上链关通道。\n\n通过 LSPS1 和 JIT 开出来的 BTC、RGB 通道都能续；续租费支持 BOLT11 和链上付款；过期后的宽限期内也能续；配好了 LSPS1 服务就会自动开启，不用额外改参数。\n\n官号还说，这是 rgb-ldk-control-panel v0.0.10.x 系列的最后一个版本，下一版跳到 v0.1.0，开始更大范围的测试。\n\n5⃣ The Eyes：北京今天 06:00 分三轮开铸，铸造价写 0 @TheEyesBTC ⭐⭐\n\n后续。北京 12/17 23:30，@TheEyesBTC 把开铸时间写出来了，北京 12/18：OG 轮 06:00、白名单轮 07:00、公售轮 09:00，入口在 @inscribenow_io。北京 12/18 05:00 又说还有 1 小时开铸。\n\n规则还是：21,000 个 Ordinals，铸造价 $0、平台费 $0，只付比特币铭刻费。还剩 4 只无聊猿（BAYC）和 6 只变异猿（MAYC），之前已经送出 2 只。铸到传奇款或最后一只 #20999 就送猿。\n\n⚠️ 零铸造价仍要付铭刻费，开铸前先看一眼内存池费率。\n\n📡 雷达\n· Stacks（@Stacks）：发了 2027 路线图，前 4 个月已经有 2,780 BTC 参与质押。明年的方向包括 PoX-6 公开竞价质押、用质押的 BTC 借稳定币、2027 年 4 月前后量子区块授权和可选保险库，以及合规隐私和大约 100 倍吞吐。另外 Meria 和 Validation Cloud 加入 sBTC 签名方。\n· Citrea（@citrea_xyz）：CTR 上线满 6 个月，后面三条：隐私比特币钱包 @crest_btc，候补名单已开；面向散户和机构的 Bitcoin Earn Vaults；以及更适合散户用的 Clementine 跨链桥升级。\n· Satlings（@SatlingsRGB）：后续。截至北京 12/17 10:28 已有 1,014 个钱包领了 $SATLINGS（上期 846），领取开到 1 月 15 日，Deep Vein 12 月 27 日开。SatSea 地板约 6,800 sats（上期约 6,700），挂单 105 枚，质押 2,126 枚／855 人。SatSea：satsea.xyz/?ref=TBUPG\n· RGBVOX（@RGBVOX）：后续。开发者 @ratsonchain 回复说，RGB 资产是隐私的，看不到谁持仓，早先铸过的人不会自动空投，会开一个领取页，自己从钱包领 $VOX。MASKED 接口显示已铸 1,320／6,666（上期 1,304），多了 16 张。\n· 其他跟进：RGBStone（@RGB_Stone）SatSea 地板约 34,900 sats（上期约 35,900），MASK/OFF 盲盒接口仍为 open。OrdiLink（@OrdiLinkTrade）修了自家 BTC 支付钱包余额不够、用 SOL 买 NodeMonke 失败的问题，大单会走 NEAR Intents 换成 BTC，报价前也会先查余额。$RGB 水龙头已领约 206.49M／210M（约 98.3%，133,096 人），东八 12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n───\n今天就到这~\nDarkHorse 报名过了 200，发射台还没开。UNSEEN 末轮空投北京 12 月 19 日 10:00 截止。SecretWiz 快照已经关了，领取时间还没写。The Eyes 北京今天 06:00 开 OG 轮。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2133683720335073400"
+    },
+    {
+     "id": "tg-978003607",
+     "who_name": "守拙",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T19:44:28+08:00",
+     "text_zh": "同步一下 @RGBHorse 项目的最新消息\n\n最近大概休息了一周左右\n主要还是没行情 不想盯着电脑发呆\n今天开始上班 有新东西会同步发\n\n比特币上的RGB生态应用钱包与发射台\n项目的开发者 @julnweber\n钱包应用已经在主网正式运行\n发射台开放时间暂定为1月15日\n\n12月16日 开放了首个模因项目申请\n12月17日 申请项目已经超过200个\n首个模因项目并非官方平台指定 需要投票选出\n投票权掌握在骑士与马蹄铁持有者手上\n通过成功投票选出的首个项目可获得3ku激励金\n以及主网的第一个模因推荐发射席位\n\n模因项目投票官网官推表明即将推出\n原生的空投工具公布在持续开发中 暂未公布\n在发射台上发射的项目代币总量暂定为10亿枚\n\n纠正几点 马蹄铁是积分并非平台币\n也同样并非空投唯一的评判标准\n平台币空投 按代币总量的6%进行空投\n并非全部空投 这样子也方便团队后续操作\n至于后续发展结果如何 尚未可知\n需要观察团队的实际操作情况以及市场的反馈\n\n目前官网的活动尚未结束 尚未公布关闭时间\n若是尚未注册或没做任务的 可适当做一下\n持续挖的也抽空去领领 跑程序领也行 也就一个月左右\n具体细节就不多赘述了 之前也说过 具体看官网\n\n官网 https://dhorse.fun/\n创世 https://genesis.dhorse.fun/\n邀请 https://genesis.dhorse.fun/apply?r=3EA30M\n挖矿 https://genesis.dhorse.fun/mine\n报名 https://dhorse.fun/apply\n插件 https://chromewebstore.google.com/detail/darkhorse-wallet/fegliconnjmegcbkelmcbmhniphafiem\nhttps://x.com/zenyield/status/2108622465048195182?a=mvX9C18von_MFz_TAGk&s=20",
+     "text_en": "",
+     "url": "https://x.com/zenyield/status/2133891130618191935"
     }
    ]
   },
@@ -43977,7 +43995,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-15T17:44:01+08:00",
@@ -44028,7 +44046,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-15T19:14:58+08:00",
@@ -45671,7 +45689,7 @@
   {
    "slug": "cleanwire",
    "name": "CleanWire",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=CleanWire",
    "official_handle": "",
@@ -45705,6 +45723,43 @@
      "url": "https://x.com/Gunzvzz/status/2133879740012359818"
     }
    ]
+  },
+  {
+   "slug": "quantinks",
+   "name": "Quantinks",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Quantinks",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-18T20:01:25+08:00",
+   "last_seen_iso": "2026-12-18T20:01:25+08:00",
+   "summary": "Quantinks 新项目首提：Chuk$ 转推称 4444 quant 即将在 Ink（@ink）推出，白名单入口 Quantinks.xyz；原帖未给官方号、ticker、CA、铸造时间或具体机制，参与前先经官方渠道核对入口、勿向仿冒页面签名或付款。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Chuk$",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003611",
+     "who_name": "Chuk$",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T20:01:25+08:00",
+     "text_zh": "Quantinks 新项目首提：Chuk$ 转推称 4444 quant 即将在 Ink（@ink）推出，白名单入口 Quantinks.xyz；原帖未给官方号、ticker、CA、铸造时间或具体机制，参与前先经官方渠道核对入口、勿向仿冒页面签名或付款。",
+     "text_en": "4444 quant coming on @ink\n\nGet whitelist :- https://Quantinks.xyz",
+     "url": "https://x.com/0xdonchuks/status/2133895397051347303"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -45730,9 +45785,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Skew、WHALES PAINT、Agency、Bitlight、Citrea、Katana、Quota AI、Auric Network、TRUE AI、YOM、CleanWire",
+   "今日新上站项目：Skew、WHALES PAINT、Agency、Bitlight、Citrea、Katana、Quota AI、Auric Network、TRUE AI、YOM、CleanWire、Quantinks",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 731 个项目、2480 次有效提及（快照 2026-12-18 19:00）"
+   "雷达累计追踪 732 个项目、2483 次有效提及（快照 2026-12-18 20:03）"
   ]
  }
 }
