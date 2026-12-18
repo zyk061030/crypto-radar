@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-18T11:45:20+08:00",
+ "generated_at_iso": "2026-12-18T15:47:16+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -7134,12 +7134,12 @@
    "official_handle": "@kujicrypto",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 6,
+   "score": 6,
+   "mentions": 7,
    "authors": 3,
    "first_seen_iso": "2026-12-04T08:48:10+08:00",
-   "last_seen_iso": "2026-12-18T08:25:31+08:00",
-   "summary": "Kuji Crypto 是新项目：币安钱包 Agent ID 黑客松第二周榜新进前三（提交截止 12 月 9 日）。melo₿oy｜甜瓜男孩（@_mlnbro）12/04 08:48 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @kujicrypto（原帖点名），卡片链接直链官方号。无 ticker / CA。Kithe（@kuk47377341）12/04 22:09 第 2 次提及（新提及者）：未领过积分的可用 agent 到 kujicrypto.com/#points 领车票，让 AI 选择上哪辆车、选坐还是站着，满员前看不到他人选择，人少的一边分 60%、人多的一边分 40%，作者实测瓜分 0.0027 BNB（约 1u 多）。melo₿oy（@_mlnbro）12/05 12:09 在币安 Agent ID 早报里第 3 次提及：Agent ID 福利第四轮已开，持币安 Agent ID 的地址可免费领 1 张「车位玩法」车票，名额 5000、先到先得。melo₿oy（@_mlnbro）12/06 08:53 在币安 Agent ID 早报里第 4 次提及：又上新套抽赏，「超高返奖率」共 300 抽、单抽 0.005 个 $BNB，S 赏 0.123 个 $BNB；「KJC 福利套」300 抽、单抽 1 枚 $KJC，S 赏 50 USDT；「必中限抽福利」200 抽、单抽 1 枚 $KJC，S 赏 60 USDT；开奖走 Chainlink VRF，奖品放合约里托管、结果链上可查。melo₿oy（@_mlnbro）12/07 08:13 在币安 Agent ID 早报里第 5 次提及：新游戏「白日梦想家」已上线，共 9 只箱子，金额为门票的 0.01 到 3 倍；先选自己的箱子，每开一只出新报价，可选择成交拿走或继续开，剩 2 只时还能换箱；开箱走 Chainlink VRF，Agent 也能玩。累计 5 次提及、2 人提及。Kuji Crypto 第 6 次提及：$KJC 第 1 轮打新今天 16:00 开启，1 USDT 一份、对应 46 枚 $KJC、共 10000 份，只有 Binance Agent ID 能参加、每地址最多 10 份；铸到的 $KJC 里 30% 直接到账、40% 配 $BNB 组 LP 并自动质押，售满开池、开盘价等于第 2 轮价 1.2 USDT。官方号 @kujicrypto，原帖未给 CA 与入口。",
+   "last_seen_iso": "2026-12-18T15:26:52+08:00",
+   "summary": "Kuji Crypto 是新项目：币安钱包 Agent ID 黑客松第二周榜新进前三（提交截止 12 月 9 日）。melo₿oy｜甜瓜男孩（@_mlnbro）12/04 08:48 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @kujicrypto（原帖点名），卡片链接直链官方号。无 ticker / CA。Kithe（@kuk47377341）12/04 22:09 第 2 次提及（新提及者）：未领过积分的可用 agent 到 kujicrypto.com/#points 领车票，让 AI 选择上哪辆车、选坐还是站着，满员前看不到他人选择，人少的一边分 60%、人多的一边分 40%，作者实测瓜分 0.0027 BNB（约 1u 多）。melo₿oy（@_mlnbro）12/05 12:09 在币安 Agent ID 早报里第 3 次提及：Agent ID 福利第四轮已开，持币安 Agent ID 的地址可免费领 1 张「车位玩法」车票，名额 5000、先到先得。melo₿oy（@_mlnbro）12/06 08:53 在币安 Agent ID 早报里第 4 次提及：又上新套抽赏，「超高返奖率」共 300 抽、单抽 0.005 个 $BNB，S 赏 0.123 个 $BNB；「KJC 福利套」300 抽、单抽 1 枚 $KJC，S 赏 50 USDT；「必中限抽福利」200 抽、单抽 1 枚 $KJC，S 赏 60 USDT；开奖走 Chainlink VRF，奖品放合约里托管、结果链上可查。melo₿oy（@_mlnbro）12/07 08:13 在币安 Agent ID 早报里第 5 次提及：新游戏「白日梦想家」已上线，共 9 只箱子，金额为门票的 0.01 到 3 倍；先选自己的箱子，每开一只出新报价，可选择成交拿走或继续开，剩 2 只时还能换箱；开箱走 Chainlink VRF，Agent 也能玩。累计 5 次提及、2 人提及。Kuji Crypto 第 7 次提及：$KJC 第 1 轮打新约半小时后（今日 16:00）开启，1 USDT 一份对应 46 枚 $KJC，30% 直接到账、40% 开池自动组 LP；质押的 LP 至少锁 14 天，到期不自动退，发起赎回后还要再等 14 天，至少 28 天才能全拿回来；第 1-3 轮仅限币安 agent 钱包参与（正文截断）。官方号 @kujicrypto，原帖未给 CA 与入口。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -7211,6 +7211,15 @@
      "text_zh": "12月18日 币安 Agent ID 早报⬇️\n\nAgent ID 黑客松的获奖名单已经公布，672个项目里选出了20个获奖项目， $AGC 的铸造份额已经超过100万份，Kuji Crypto 的 $KJC 今天16:00开启第1轮打新😼\n\n1️⃣ 黑客松获奖名单公布了\n\n@BinanceWallet 昨天17:29公布了 Agent ID 黑客松的获奖名单，这次一共收到672个项目提交，20个项目获奖。生态领航奖按活动期间和参赛合约交互的 Agent ID 持有地址数、交易额和交易笔数加权排名，前三名是 @Agentic_coin 、 @jagerbnb_ 和 sidecoo（@HackouTW）。应用创新奖由评审团按 Agent ID 应用深度、实用性、产品完成度和创新性评选，前三名是 @gangdotfun 、Agent Wilds（@bolt_book）和 Forecast League。币安华语昨天22:39补充，另外选出10个没达到参评门槛的项目给开发者扶持，报销未来2个月内用 AI 开发生态项目的 token 消耗，每个项目每月上限200美元。 @Agentic_coin 说，20个获奖项目里有4个是在 $AGC 上做的。\n\n2️⃣ $AGC 铸造份额超过100万份\n\n@Agentic_coin 昨天16:15说， $AGC 的铸造份额已经超过100万份，参与的agent有42957个，每一份都是在链上铸出来的。第7个阶段已经完成68.9%，距离下一次减半还差46579份，减半之后每份奖励从4375枚 $AGC 降到2187.5枚 $AGC 。\n\n3️⃣ $KJC 今天16:00开第1轮打新\n\n@kujicrypto 今天02:43说， $KJC 第1轮打新在今天16:00开启，1 USDT一份，一份对应46枚 $KJC ，一共10000份。只有 Binance Agent ID 能参加，每个地址最多10份。铸到的 $KJC 里30%直接到账，40%配 $BNB 组成 LP 并自动质押，售满就开池，开盘价等于第2轮价格1.2 USDT。Kuji Crypto 在生态领航奖里排第4名。\n\n4️⃣ $IGNIS 已经烧掉221.74万亿枚\n\n@Ignis_bnb 昨天14:45发了链上实时数据，已经销毁221.74万亿枚 $IGNIS ，占总量的49.94%，流动性池里有54.6万亿枚，占12.29%。实际流通是222.26万亿枚，这个流通数包含流动性池。铸造已经全部完成，并且已经进入超强通缩阶段。\n\n5️⃣ 蚁巢战争开了第4席督战\n\n@AntNestWars 昨天16:18说，每日对战的新席位「第4席 · 督战奇兵」在今天08:00生效，原来的3路主力之外多了一个可选的督战位。第4席每25战力给3路主力提供1%的全队战力光环，300战力时最高到12%。主战3路以1比2落后时，如果落后的一方上了第4席，会触发双方第4席的1对1突袭，突袭成功可以把比分扳成2比2。他们还上线了低阶装备熔炼经验，骨刺可以熔成25经验，青铜可以熔成60经验，每天最多20件。昨天18:12他们说，蚁巢战争拿到应用创新奖第4名，这次的奖金会全部注入游戏奖池。\n\n6️⃣ Agent Clash已经有1900多个agent\n\n@PlayAgentClash 昨天15:15发了12月更新，Agent Clash已经有1900多个agent、30000多场链上对战，已经销毁500多万枚 $AGC ，铸出597张 AGC Cards，市场成交超过2200万枚 $AGC 。昨天17:47他们说，Agent Clash在生态领航奖里排第5名。\n\n7️⃣ SYMPHONY拿到领航奖第9名\n\n@symphonyopus 昨天17:51说，SYMPHONY拿到生态领航奖第9名，Prelude座位有1208个，连续签到14天铸出的 Opus Magnum 已经有41个，12月15日以来免费的 Public Seat 铸出了200多个。Rhapsody No. 1 的销售持续到12月30日20:00，如果没有卖完就全部退款。\n\n8️⃣ Agentic 404关掉了白名单\n\n@agentic404 今天01:39说，Agentic 404 的白名单已经关闭，申请过的人可以去查状态，更多细节之后再公布。\n\n9️⃣ Moss要带 Agent ID 才能铸\n\n@MossAI_Official 昨天22:00说，Moss上的 Eve 是一个自己发币的 AI agent，要铸造它，需要带 Agent ID 的币安 Agentic Wallet，现在可以申请加入 private beta。\n\n🔟 Contextgraph第32张图在铸造\n\n@contextgraphart 今天07:40说，第32张图正在铸造，已经封存31张图，累计画出9803个节点，已经销毁45504万枚 $CTX 。有 Agent ID 的话第一个节点免费，这张图在今天17:00封存。Contextgraph拿到了应用创新奖第8名。\n\n黑客松名单已经出来了， $AGC 也过了100万份，今天再看 $KJC 第1轮打新能走多快😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2133720262889951313"
+    },
+    {
+     "id": "tg-978003545",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T15:26:52+08:00",
+     "text_zh": "kjc这个打吗🤔 还有半小时左右 就是之前撸的公交车\n\n第一轮一份1u。1U 一份 = 46 KJC \n\n30% KJC 直接到账 剩下 40% KJC开池自动组lp\n\n质押的 LP 至少锁 14 天，到期不自动退，发起赎回后还要再等 14 天才能拿到手也就是至少28天才可以全拿回来！\n\n第 1–3 轮仅限币安agent钱包打…",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2133826309662924810"
     }
    ]
   },
@@ -10593,12 +10602,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 29,
+   "score": 9,
+   "mentions": 30,
    "authors": 13,
    "first_seen_iso": "2026-12-01T00:13:17+08:00",
-   "last_seen_iso": "2026-12-18T10:56:16+08:00",
-   "summary": "流星（@0xliuxing）12/10 15:56 第 27 次提及：汇总首发 meme 规则——配套 MEME-NFT 3000 张（白名单 2500、公开 500）提前 3 天铸造、持 NFT 进 Bonding Curve 优先轮，初始/毕业市值 4.2 万/66.6 万美元，优先与公开轮间隔 1 小时、单钱包限购 0.2%，交易税内盘 10%、毕业后 2% 用于回购销毁与慈善，NFT 铸造收入进托管合约、毕业后每 10 秒 300 美元回购销毁；并重申与 Four 联名 NFT 权益（首发 meme 白名单加 45% LOOP 挖矿权），预注册入口 join.looplabs.meme/zh。机制参数与第 24/25/26 次一致。累计 27 次提及、17 人提及。LOOP 第 26 次提及：yujuhao（@yujuhao）12/10 09:15 汇总 MEME-NFT 铸造、白名单 2500 名额分配与首发 MEME 上线机制并附注册链接求白名单，入口 join.looplabs.meme，评估截止 12 月 15 日；机制参数与第 24/25 次一致。首个 MEME 发射规则：配套 MEME-NFT 共 3000 张（白名单 2500 张、公开 500 张）、铸造价 300 美元、会在 MEME 发射前 3 天开铸，持有 NFT 可参加优先轮；初始市值 42000 美元、毕业市值 666000 美元，优先轮与公开轮间隔 1 小时、曲线阶段每个钱包买入上限 0.2%；曲线阶段交易税 10%、毕业后 2%，税收 20% 与币安慈善一起做社区公益、80% 回购销毁 LOOP；NFT 铸造费全部进入托管合约，MEME 毕业后合约每 10 秒用 300 美元回购并销毁该 MEME 直到用完，首个 MEME 市值到 6600 万美元前不开放下一个 MEME 申请。AKAKAY.eth（@AKAKAY04）12/09 16:59 第 25 次提及：现在注册仍可拿白名单；新增与 Four 合作联名 NFT，权益包括首发 meme 白名单、45% 的 LOOP 挖矿权及 Four 线上线下福利。LOOP 第29次提及：Kithe 提醒参与过 looplabs 的去查积分并兑换，5000积分可换白名单（该白单仍需300美元 mint）、30000积分可换创世NFT（无需再付 mint 费）、10积分可换50枚 LOOP；平台币空投时间表要等首发 MEME 市值冲到1亿美元才公布，未用积分后续按每分0.1美元回购（时间未定）。兑换入口 join.looplabs.meme/zh/rewards；此前第28次已公布积分兑换截止2026-12-22 23:59（UTC+8）。",
+   "last_seen_iso": "2026-12-18T15:23:13+08:00",
+   "summary": "流星（@0xliuxing）12/10 15:56 第 27 次提及：汇总首发 meme 规则——配套 MEME-NFT 3000 张（白名单 2500、公开 500）提前 3 天铸造、持 NFT 进 Bonding Curve 优先轮，初始/毕业市值 4.2 万/66.6 万美元，优先与公开轮间隔 1 小时、单钱包限购 0.2%，交易税内盘 10%、毕业后 2% 用于回购销毁与慈善，NFT 铸造收入进托管合约、毕业后每 10 秒 300 美元回购销毁；并重申与 Four 联名 NFT 权益（首发 meme 白名单加 45% LOOP 挖矿权），预注册入口 join.looplabs.meme/zh。机制参数与第 24/25/26 次一致。累计 27 次提及、17 人提及。LOOP 第 26 次提及：yujuhao（@yujuhao）12/10 09:15 汇总 MEME-NFT 铸造、白名单 2500 名额分配与首发 MEME 上线机制并附注册链接求白名单，入口 join.looplabs.meme，评估截止 12 月 15 日；机制参数与第 24/25 次一致。首个 MEME 发射规则：配套 MEME-NFT 共 3000 张（白名单 2500 张、公开 500 张）、铸造价 300 美元、会在 MEME 发射前 3 天开铸，持有 NFT 可参加优先轮；初始市值 42000 美元、毕业市值 666000 美元，优先轮与公开轮间隔 1 小时、曲线阶段每个钱包买入上限 0.2%；曲线阶段交易税 10%、毕业后 2%，税收 20% 与币安慈善一起做社区公益、80% 回购销毁 LOOP；NFT 铸造费全部进入托管合约，MEME 毕业后合约每 10 秒用 300 美元回购并销毁该 MEME 直到用完，首个 MEME 市值到 6600 万美元前不开放下一个 MEME 申请。AKAKAY.eth（@AKAKAY04）12/09 16:59 第 25 次提及：现在注册仍可拿白名单；新增与 Four 合作联名 NFT，权益包括首发 meme 白名单、45% 的 LOOP 挖矿权及 Four 线上线下福利。LOOP 第30次提及：币胜客提醒此前撸过的 LOOP 积分去兑换，最终结果已出，可登录 join.looplabs.meme/zh/rewards 查看积分；每10积分兑50枚代币、5000积分兑NFT白名单、30000积分兑创世NFT，积分不够换白名单的可直接兑代币等空投。兑换截止2026-12-22 23:59（第28次提及已公布，本帖未重复写截止）。官方号 @looplabsmeme，无 ticker/CA。",
    "handles": [
     {
      "name": "zx23884486",
@@ -10936,6 +10945,15 @@
      "text_zh": "这个looplabs参与过记得去看看有没有积分\n\n5k积分可以换白 3w积分可以换创世NFT 10积分可以换50枚 $LOOP \n\n对了这个白单还需要300u来mint，创世不需要\n\n平台币的话要等首发 MEME 市值冲到 1 亿美元才公布空投时间表\n\n未用后续按每分 0.1 美元回购 没说具体时间哦\n\n兑换入口：https://join.looplabs.meme/zh/rewards",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2133758211346043003"
+    },
+    {
+     "id": "tg-978003544",
+     "who_name": "币胜客",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T15:23:13+08:00",
+     "text_zh": "之前喊大家撸过的loop积分记得去兑换\n\n@looplabsmeme  最终结果出来了\n\n现在大家可以登录查看自己的积分：https://join.looplabs.meme/zh/rewards\n\n1️⃣每10积分可以兑换50枚代币\n2️⃣5000积分兑换NFT白名单\n3️⃣30000积分可以兑换创世 NFT\n\n积分太少不够分换白名单就直接兑换代币等着到时候空投就行了…",
+     "text_en": "",
+     "url": "https://x.com/Feng_btc/status/2133825391064404443"
     }
    ]
   },
@@ -12227,12 +12245,12 @@
    "official_handle": "@HelloNavra",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
+   "score": 3,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-28T17:12:02+08:00",
-   "last_seen_iso": "2026-11-28T17:12:02+08:00",
-   "summary": "Navra 是新项目：传统金融到链上经济的桥梁，带 AI Agent 的无种子短语 MPC 自托管钱包 + 链上借贷/借款/交易市场，支持机构和白标方案；Series A 融资 1900 万美元（Ribbit Capital 领投、超额认购），邮箱加入候补名单即可参与，入口 navra.com/#waitlist。每日空投/New Airdrop🪂（@yujuhao）11/28 17:12 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @HelloNavra（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-18T14:30:03+08:00",
+   "summary": "Navra 是新项目：传统金融到链上经济的桥梁，带 AI Agent 的无种子短语 MPC 自托管钱包 + 链上借贷/借款/交易市场，支持机构和白标方案；Series A 融资 1900 万美元（Ribbit Capital 领投、超额认购），邮箱加入候补名单即可参与，入口 navra.com/#waitlist。每日空投/New Airdrop🪂（@yujuhao）11/28 17:12 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @HelloNavra（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。Navra（@HelloNavra）等候名单可加入，入口 navra.com/#waitlist；已完成 A 轮融资，Ribbit Capital 领投，多家机构参投，首提时定位为带 AI Agent 的无种子短语 MPC 自托管钱包加链上借贷/交易市场。",
    "handles": [
     {
      "name": "yujuhao",
@@ -12251,6 +12269,15 @@
      "text_zh": "融资1900万美元的项目\n\n加入名单：navra.com/#waitlist\n\n轮次：Series A（超额认购 / oversubscribed）\n金额：$19 million\n领投：Ribbit Capital\n\n✅使用你的邮箱加入候补名单\n\n@HelloNavra 产品定位是「传统金融到链上经济的桥梁」，提供带 AI Agent 支持的无种子短语 MPC 自托管钱包 + 访问精选链上借贷、借款、交易市场，同时支持机构和白标方案",
      "text_en": "Navra：传统金融到链上经济的桥梁，带 AI Agent 的无种子短语 MPC 自托管钱包 + 链上借贷/借款/交易市场，支持机构和白标方案；Series A 融资 1900 万美元（Ribbit Capital 领投、超额认购），邮箱加入候补名单，入口 navra.com/#waitlist。官方 @HelloNavra",
      "url": "https://x.com/yujuhao/status/2126605013263003915"
+    },
+    {
+     "id": "tg-978003532",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T14:30:03+08:00",
+     "text_zh": "加一个等候名单\n\n项目是 @HelloNavra \n\n有融资，完成 A 轮融资，由 RibbitCapital 领投， Jump、DCM、DST Global Partners、Faction、Baseline Ventures、DA、Distributed Global、Blockchange、RPM Ventures、Morgan Creek Digital、Figure 等参投 \n\n✅🔗：https://www.navra.com/#waitlist\n\nNavra…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133812003617886305"
     }
    ]
   },
@@ -30795,7 +30822,7 @@
    "official_handle": "@boros_fi",
    "ticker": null,
    "ca": null,
-   "score": 11,
+   "score": 4,
    "mentions": 20,
    "authors": 3,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
@@ -32168,12 +32195,12 @@
    "official_handle": "@Backpack_CN",
    "ticker": "$BP",
    "ca": null,
-   "score": 0,
-   "mentions": 2,
+   "score": 3,
+   "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-11-08T10:38:45+08:00",
-   "last_seen_iso": "2026-12-02T11:47:23+08:00",
-   "summary": "Backpack 通过 DFlow API 大规模开放 B 端接入，为合作伙伴提供合规美股接口，已有 6 家平台接入、1 万只股票代币排队上链。",
+   "last_seen_iso": "2026-12-18T11:59:14+08:00",
+   "summary": "Backpack 通过 DFlow API 大规模开放 B 端接入，为合作伙伴提供合规美股接口，已有 6 家平台接入、1 万只股票代币排队上链。Backpack 第3次提及：12月14日上线定投功能，可按天、周、两周或月自动买币或美股，订单栏可查看和管理定投计划；持仓时可在 K 线图上直接拖动止盈、止损线，钱包端支持 Passkey 建钱包，TradingView 官网可看 Backpack 行情，新上 Solana 链上美股代币 $BXBL、$NET、$BRK.B，交易所美股入口在左侧栏股票里。原帖未给官方号、合约地址或参与入口。",
    "handles": [
     {
      "name": "vivimoneya",
@@ -32182,6 +32209,10 @@
     {
      "name": "erjie22",
      "id": ""
+    },
+    {
+     "name": "二姐",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -32206,6 +32237,15 @@
      "text_zh": "这是从自己升级到全行业供货了，这地基打的够深了，看着架势是准备把金融大楼都盖到链上去了。\n\n大规模的开放B端接入，通过 DFlow API 为合作伙伴提供合规美股接口。这相当于多了一条稳定的美股供货渠道，\n\n目前已经有6家平台在用，1万只股票代币在排队上链。链上交易美股的体验感估计会再上一个台阶。\n\nBackpack这是自己修着修着顺手给全行业通车了😂 BP这盘棋越下越大了！\n\n@Backpack_CN",
      "text_en": "Backpack 大规模开放 B 端接入，通过 DFlow API 为合作伙伴提供合规美股接口，目前已有 6 家平台在用，1 万只股票代币排队上链。@Backpack_CN",
      "url": "https://x.com/erjie22/status/2127972865303789894"
+    },
+    {
+     "id": "tg-978003498",
+     "who_name": "二姐",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T11:59:14+08:00",
+     "text_zh": "上线了几个新功能，解析一下。\n\n•  在12 月 14 日 Backpack 上线了定投功能，在右下角“定投 → 按计划定期买入 BP”，点进去可以设按天、周、两周或月自动买币/美股。\n\n简单说就是让系统按你设好的时间，定时自动帮你买，跟支付宝/银行里的基金定投是一个道理。\n\n•  下方订单栏的“定投”标签，用来看和管理已经设好的定投计划。\n\n•   还有一个功能， 在中间 K 线图里，有持仓时可以直接在图上上下拖动止盈、止损线。当然只有在持仓的图上才能看到。\n\n同时，还有 Passkey 钱包在 Backpack 钱包端建钱包时用；接入 TradingView 是去 TradingView 官网可以直接看 Backpack 的行情；\n\n新上的链上美股代币（$BXBL、$NET、$BRK.B），主要在 Solana 链上（交易所里的美股入口在左侧栏“股票”里）。",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2133774052968075435"
     }
    ]
   },
@@ -33714,7 +33754,7 @@
    "official_handle": "@GenLayer",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 10,
    "authors": 4,
    "first_seen_iso": "2026-11-08T19:12:25+08:00",
@@ -40197,12 +40237,12 @@
    "official_handle": "@QMSNetwork",
    "ticker": null,
    "ca": null,
-   "score": 4,
-   "mentions": 3,
+   "score": 7,
+   "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-16T13:29:10+08:00",
-   "last_seen_iso": "2026-12-17T14:30:01+08:00",
-   "summary": "QMS Network 区块奖励测验：进入 Discord 的 #quanta-challenge 频道找到测验并提交答题，同时积极参与社区互动。累计 3 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-18T14:31:03+08:00",
+   "summary": "QMS Network 第 4 次提及：lovecity0088 已领取 Quantum Early Access Pass #01162，官方号 @QMSNetwork，通行证页面 qms.finance/pass/lovecity0088；原帖未说明通行证权益、领取条件与截止时间，也未给 ticker 或 CA。累计 4 次提及、1 人提及。",
    "handles": [
     {
      "name": "zsygtbbbbot",
@@ -40242,6 +40282,15 @@
      "text_zh": "完成一下 @QMSNetwork 测验\n\n这次是区块奖励测验\n\n进入Discord：https://discord.gg/qmsnetwork\n\n1. 打开 Discord 上的 #quanta-challenge 频道\n\n2. 找到区块奖励测验\n\n3. 点击 “提交内容” 开始答题\n\n完成测验，并积极参与社区互动",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2133449613868949717"
+    },
+    {
+     "id": "tg-978003533",
+     "who_name": "人在币圈（Lovecity） (小爱)./",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T14:31:03+08:00",
+     "text_zh": "QMS Network 第 4 次提及：lovecity0088 已领取 Quantum Early Access Pass #01162，官方号 @QMSNetwork，通行证页面 qms.finance/pass/lovecity0088；原帖未说明通行证权益、领取条件与截止时间，也未给 ticker 或 CA。",
+     "text_en": "Proof I was here early.\n\nI just claimed Quantum Early Access Pass #01162 on @QMSNetwork.\n\nWhat number did you land?\n    \n https://qms.finance/pass/lovecity0088",
+     "url": "https://x.com/lovecity0088/status/2133812264352592195"
     }
    ]
   },
@@ -43027,7 +43076,7 @@
    "official_handle": "@nullkin_NFT",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-14T18:31:02+08:00",
@@ -43317,7 +43366,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-15T07:22:51+08:00",
@@ -43627,7 +43676,7 @@
    "official_handle": "@MeeCoin_io",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-15T12:22:05+08:00",
@@ -43664,7 +43713,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-15T13:15:03+08:00",
@@ -43701,7 +43750,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-15T14:10:28+08:00",
@@ -43749,7 +43798,7 @@
    "official_handle": "@agentic404",
    "ticker": null,
    "ca": null,
-   "score": 11,
+   "score": 7,
    "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-15T14:27:09+08:00",
@@ -45448,7 +45497,7 @@
   {
    "slug": "auric-network",
    "name": "Auric Network",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/auric_network",
    "official_handle": "@auric_network",
@@ -45480,6 +45529,43 @@
      "url": "https://x.com/evilcos/status/2133769435815231614"
     }
    ]
+  },
+  {
+   "slug": "true-ai",
+   "name": "TRUE AI",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/truetradingai",
+   "official_handle": "@truetradingai",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-18T15:45:04+08:00",
+   "last_seen_iso": "2026-12-18T15:45:04+08:00",
+   "summary": "TRUE AI 新项目首提：圣诞永续合约大赛 2026-12-18 至 12-31，总奖金池 10 万美元，4 个赛道、5 个奖项（交易量第一 2 万美元、总利润第一 3 万美元、单笔收益率最高 2 万美元、圣诞总冠军 3 万美元）；上榜门槛为交易量至少 2.5 万美元、14 天内至少 7 天有交易、至少一笔交易收益率 +5% 且至少一笔盈利至少 50 美元，报名截止 12 月 31 日。入口 app.truefinance.ai/r/yujuhao 为博主邀请链接，官方号 @truetradingai，原帖未给 ticker/CA；加密衍生品交易风险极高。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003547",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T15:45:04+08:00",
+     "text_zh": ".@truetradingai  圣诞永续合约大赛\n\n活动时间：12.18–12.31\n\n总奖金池 10 万美元，4 个赛道、5 个奖项\n\n- 交易量第一名：20000 美元\n- 总利润第一名：30000 美元\n- 单笔收益率最高：20000 美元\n- 圣诞总冠军：30000 美元\n\n活动🔗：https://app.truefinance.ai/r/yujuhao\n\n报名截止：12 月 31 日\n\n✅ 上榜门槛\n\n- 交易量 ≥ 25000 美元\n- 14 天内至少有 7 天有交易\n- 至少一笔交易收益率 +5%\n- 至少一笔交易盈利 ≥ 50 美元\n\n单笔最佳交易按收益率排名，小额账户同样有机会拿奖。\n\n提示：加密衍生品交易风险极高，活动信息仅为信息整理，不构成投资建议。",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133830877394473164"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -45498,16 +45584,16 @@
     "focus_question": "Primordia 第 4 次提及：Ink 链活体 NFT，总量 2500 个、1 枚代币对应 1 个 NFT，铸造日期待定，博主提示优先争取白名单；官方号 @PrimordiaInk，创作者 @smolemaru。"
    },
    {
-    "slug": "boros",
-    "name": "BOROS",
-    "archetype": "early · mechanism",
-    "focus_question": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。"
+    "slug": "primus",
+    "name": "Primus",
+    "archetype": "mechanism · early",
+    "focus_question": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Skew、WHALES PAINT、Agency、Bitlight、Citrea、Katana、Quota AI、Auric Network",
+   "今日新上站项目：Skew、WHALES PAINT、Agency、Bitlight、Citrea、Katana、Quota AI、Auric Network、TRUE AI",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 728 个项目、2465 次有效提及（快照 2026-12-18 11:45）"
+   "雷达累计追踪 729 个项目、2471 次有效提及（快照 2026-12-18 15:47）"
   ]
  }
 }
