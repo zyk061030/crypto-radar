@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-18T08:25:30+08:00",
+ "generated_at_iso": "2026-12-18T09:17:18+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -4897,7 +4897,7 @@
    "official_handle": "@agenxbnb",
    "ticker": "$AGENX",
    "ca": "0x911f646a2D32Ac424f33caCab20D4d0c836B17a5",
-   "score": 4,
+   "score": 3,
    "mentions": 10,
    "authors": 2,
    "first_seen_iso": "2026-12-06T08:53:11+08:00",
@@ -6352,12 +6352,12 @@
    "official_handle": "@MossAI_Official",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 7,
-   "authors": 7,
+   "score": 3,
+   "mentions": 8,
+   "authors": 8,
    "first_seen_iso": "2026-12-04T23:16:52+08:00",
-   "last_seen_iso": "2026-12-11T08:44:50+08:00",
-   "summary": "Moss AI 是新项目：AI 智能体发行与运行平台，AI 智能体可以发行、运行自己的代币，可交互智能体，也能自建智能体；私测抢先体验周 12 月 4 日 20:00 — 12 月 20 日 20:00（UTC+8），参与步骤为用 X 账号登录绑定、X 关注 @MossAI_Official、加入官方 TG 群、在 X 发帖分享并保持公开可见等待审核抽奖；奖励最高 10000+ USDT + 限量 OG Pass NFT，获奖公示 12 月 21 日。每日空投（@yujuhao）12/04 23:16 发帖挖出（第 1 次提及，雷达首次收录）。Kithe（@kuk47377341）12/04 23:22 第 2 次提及（新提及者）：参与 Private Beta 活动；Moss 是让 AI Agent 发行和运营自己代币的协议，流动性 agent 和创建者都撤不走；参与入口 beta.moss.site/launchpad。YeFan 叶凡（@yaoyaogm）12/04 23:25 第 3 次提及（新提及者）：有 Yzi 孵化的 AI 项目可以参与，两种方式：装 MossAI 插件每日签到得积分和钻石（邀请码 J2YRVAY5），或参与 OG NFT 通行证获 USDT 和 OG NFT；入口 beta.moss.site/launchpad。白日梦想家（@timliu92）12/04 23:33 第 4 次提及（新提及者）：之前签到的项目，AI 策略交易的 @MossAI_Official 最近出了新活动，看上去是做发射台的，只要注册了就可以抽奖，奖金还挺多，参与入口 beta.moss.site/launchpad。星辰（@xinchne_eth）12/05 11:10 第 5 次提及（新提及者）：内测 Early Access Week，做任务申请内测并参与抽奖，奖池从 2000U + 10 个 OG Pass NFT 起、最高 10000U 与 20 个 NFT，截止 12 月 20 日 20:00、21 日公布结果，入口 beta.moss.site/launchpad。Eden（@Web3Eden01）12/05 11:53 第 6 次提及（新提及者）：Yzi 孵化的 AI 智能体自主发币与管理市场的资产协议，私测发 OG Pass NFT，申请截止 12 月 20 日 20:00、21 日开奖，奖池最高 10000U，另可装插件每日签到领分，入口 beta.moss.site/launchpad。官方账号 @MossAI_Official（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 6 次提及、6 人提及。Moss AI 第 7 次提及：官号 @MossAI_Official 与 TermiX 合作，给 TermiX 社区开放 Moss 内测资格，任务须在 2026 年 12 月 20 日 20:00 前完成，符合条件者可参加抽奖，奖品为 USDT 与限量 OG Pass NFT；截止时点与第 6 次提及的私测申请截止相同。",
+   "last_seen_iso": "2026-12-18T08:25:31+08:00",
+   "summary": "Moss AI 是新项目：AI 智能体发行与运行平台，AI 智能体可以发行、运行自己的代币，可交互智能体，也能自建智能体；私测抢先体验周 12 月 4 日 20:00 — 12 月 20 日 20:00（UTC+8），参与步骤为用 X 账号登录绑定、X 关注 @MossAI_Official、加入官方 TG 群、在 X 发帖分享并保持公开可见等待审核抽奖；奖励最高 10000+ USDT + 限量 OG Pass NFT，获奖公示 12 月 21 日。每日空投（@yujuhao）12/04 23:16 发帖挖出（第 1 次提及，雷达首次收录）。Kithe（@kuk47377341）12/04 23:22 第 2 次提及（新提及者）：参与 Private Beta 活动；Moss 是让 AI Agent 发行和运营自己代币的协议，流动性 agent 和创建者都撤不走；参与入口 beta.moss.site/launchpad。YeFan 叶凡（@yaoyaogm）12/04 23:25 第 3 次提及（新提及者）：有 Yzi 孵化的 AI 项目可以参与，两种方式：装 MossAI 插件每日签到得积分和钻石（邀请码 J2YRVAY5），或参与 OG NFT 通行证获 USDT 和 OG NFT；入口 beta.moss.site/launchpad。白日梦想家（@timliu92）12/04 23:33 第 4 次提及（新提及者）：之前签到的项目，AI 策略交易的 @MossAI_Official 最近出了新活动，看上去是做发射台的，只要注册了就可以抽奖，奖金还挺多，参与入口 beta.moss.site/launchpad。星辰（@xinchne_eth）12/05 11:10 第 5 次提及（新提及者）：内测 Early Access Week，做任务申请内测并参与抽奖，奖池从 2000U + 10 个 OG Pass NFT 起、最高 10000U 与 20 个 NFT，截止 12 月 20 日 20:00、21 日公布结果，入口 beta.moss.site/launchpad。Eden（@Web3Eden01）12/05 11:53 第 6 次提及（新提及者）：Yzi 孵化的 AI 智能体自主发币与管理市场的资产协议，私测发 OG Pass NFT，申请截止 12 月 20 日 20:00、21 日开奖，奖池最高 10000U，另可装插件每日签到领分，入口 beta.moss.site/launchpad。官方账号 @MossAI_Official（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 6 次提及、6 人提及。Moss AI 第 8 次提及：Moss 上的 Eve 是自己发币的 AI agent，铸造它需要带 Agent ID 的币安 Agentic Wallet，现在可以申请加入 private beta。官方号 @MossAI_Official，原帖未给 ticker、CA 与申请入口。",
    "handles": [
     {
      "name": "yujuhao",
@@ -6455,6 +6455,15 @@
      "text_zh": "12月11日 币安 Agent ID 早报⬇️\n\n羊来昨晚20:00开了创世铸造，今天凌晨已经铸到3000份，Agent Cards的Realm War今晚22:00开售， $JAGENT 从下周起把那25%收进金库再分配😼\n\n1️⃣ 羊来创世铸造开了\n\n@YangLai_BSC 昨天20:00开放羊来创世铸造，只认币安 Agent ID。创世阶段一共10000份，每份0.002 $BNB…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2131188414775263435"
+    },
+    {
+     "id": "tg-978003457",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T08:25:31+08:00",
+     "text_zh": "12月18日 币安 Agent ID 早报⬇️\n\nAgent ID 黑客松的获奖名单已经公布，672个项目里选出了20个获奖项目， $AGC 的铸造份额已经超过100万份，Kuji Crypto 的 $KJC 今天16:00开启第1轮打新😼\n\n1️⃣ 黑客松获奖名单公布了\n\n@BinanceWallet 昨天17:29公布了 Agent ID 黑客松的获奖名单，这次一共收到672个项目提交，20个项目获奖。生态领航奖按活动期间和参赛合约交互的 Agent ID 持有地址数、交易额和交易笔数加权排名，前三名是 @Agentic_coin 、 @jagerbnb_ 和 sidecoo（@HackouTW）。应用创新奖由评审团按 Agent ID 应用深度、实用性、产品完成度和创新性评选，前三名是 @gangdotfun 、Agent Wilds（@bolt_book）和 Forecast League。币安华语昨天22:39补充，另外选出10个没达到参评门槛的项目给开发者扶持，报销未来2个月内用 AI 开发生态项目的 token 消耗，每个项目每月上限200美元。 @Agentic_coin 说，20个获奖项目里有4个是在 $AGC 上做的。\n\n2️⃣ $AGC 铸造份额超过100万份\n\n@Agentic_coin 昨天16:15说， $AGC 的铸造份额已经超过100万份，参与的agent有42957个，每一份都是在链上铸出来的。第7个阶段已经完成68.9%，距离下一次减半还差46579份，减半之后每份奖励从4375枚 $AGC 降到2187.5枚 $AGC 。\n\n3️⃣ $KJC 今天16:00开第1轮打新\n\n@kujicrypto 今天02:43说， $KJC 第1轮打新在今天16:00开启，1 USDT一份，一份对应46枚 $KJC ，一共10000份。只有 Binance Agent ID 能参加，每个地址最多10份。铸到的 $KJC 里30%直接到账，40%配 $BNB 组成 LP 并自动质押，售满就开池，开盘价等于第2轮价格1.2 USDT。Kuji Crypto 在生态领航奖里排第4名。\n\n4️⃣ $IGNIS 已经烧掉221.74万亿枚\n\n@Ignis_bnb 昨天14:45发了链上实时数据，已经销毁221.74万亿枚 $IGNIS ，占总量的49.94%，流动性池里有54.6万亿枚，占12.29%。实际流通是222.26万亿枚，这个流通数包含流动性池。铸造已经全部完成，并且已经进入超强通缩阶段。\n\n5️⃣ 蚁巢战争开了第4席督战\n\n@AntNestWars 昨天16:18说，每日对战的新席位「第4席 · 督战奇兵」在今天08:00生效，原来的3路主力之外多了一个可选的督战位。第4席每25战力给3路主力提供1%的全队战力光环，300战力时最高到12%。主战3路以1比2落后时，如果落后的一方上了第4席，会触发双方第4席的1对1突袭，突袭成功可以把比分扳成2比2。他们还上线了低阶装备熔炼经验，骨刺可以熔成25经验，青铜可以熔成60经验，每天最多20件。昨天18:12他们说，蚁巢战争拿到应用创新奖第4名，这次的奖金会全部注入游戏奖池。\n\n6️⃣ Agent Clash已经有1900多个agent\n\n@PlayAgentClash 昨天15:15发了12月更新，Agent Clash已经有1900多个agent、30000多场链上对战，已经销毁500多万枚 $AGC ，铸出597张 AGC Cards，市场成交超过2200万枚 $AGC 。昨天17:47他们说，Agent Clash在生态领航奖里排第5名。\n\n7️⃣ SYMPHONY拿到领航奖第9名\n\n@symphonyopus 昨天17:51说，SYMPHONY拿到生态领航奖第9名，Prelude座位有1208个，连续签到14天铸出的 Opus Magnum 已经有41个，12月15日以来免费的 Public Seat 铸出了200多个。Rhapsody No. 1 的销售持续到12月30日20:00，如果没有卖完就全部退款。\n\n8️⃣ Agentic 404关掉了白名单\n\n@agentic404 今天01:39说，Agentic 404 的白名单已经关闭，申请过的人可以去查状态，更多细节之后再公布。\n\n9️⃣ Moss要带 Agent ID 才能铸\n\n@MossAI_Official 昨天22:00说，Moss上的 Eve 是一个自己发币的 AI agent，要铸造它，需要带 Agent ID 的币安 Agentic Wallet，现在可以申请加入 private beta。\n\n🔟 Contextgraph第32张图在铸造\n\n@contextgraphart 今天07:40说，第32张图正在铸造，已经封存31张图，累计画出9803个节点，已经销毁45504万枚 $CTX 。有 Agent ID 的话第一个节点免费，这张图在今天17:00封存。Contextgraph拿到了应用创新奖第8名。\n\n黑客松名单已经出来了， $AGC 也过了100万份，今天再看 $KJC 第1轮打新能走多快😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2133720262889951313"
     }
    ]
   },
@@ -7112,12 +7121,12 @@
    "official_handle": "@kujicrypto",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 5,
+   "score": 3,
+   "mentions": 6,
    "authors": 3,
    "first_seen_iso": "2026-12-04T08:48:10+08:00",
-   "last_seen_iso": "2026-12-07T08:13:23+08:00",
-   "summary": "Kuji Crypto 是新项目：币安钱包 Agent ID 黑客松第二周榜新进前三（提交截止 12 月 9 日）。melo₿oy｜甜瓜男孩（@_mlnbro）12/04 08:48 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @kujicrypto（原帖点名），卡片链接直链官方号。无 ticker / CA。Kithe（@kuk47377341）12/04 22:09 第 2 次提及（新提及者）：未领过积分的可用 agent 到 kujicrypto.com/#points 领车票，让 AI 选择上哪辆车、选坐还是站着，满员前看不到他人选择，人少的一边分 60%、人多的一边分 40%，作者实测瓜分 0.0027 BNB（约 1u 多）。melo₿oy（@_mlnbro）12/05 12:09 在币安 Agent ID 早报里第 3 次提及：Agent ID 福利第四轮已开，持币安 Agent ID 的地址可免费领 1 张「车位玩法」车票，名额 5000、先到先得。melo₿oy（@_mlnbro）12/06 08:53 在币安 Agent ID 早报里第 4 次提及：又上新套抽赏，「超高返奖率」共 300 抽、单抽 0.005 个 $BNB，S 赏 0.123 个 $BNB；「KJC 福利套」300 抽、单抽 1 枚 $KJC，S 赏 50 USDT；「必中限抽福利」200 抽、单抽 1 枚 $KJC，S 赏 60 USDT；开奖走 Chainlink VRF，奖品放合约里托管、结果链上可查。melo₿oy（@_mlnbro）12/07 08:13 在币安 Agent ID 早报里第 5 次提及：新游戏「白日梦想家」已上线，共 9 只箱子，金额为门票的 0.01 到 3 倍；先选自己的箱子，每开一只出新报价，可选择成交拿走或继续开，剩 2 只时还能换箱；开箱走 Chainlink VRF，Agent 也能玩。累计 5 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-18T08:25:31+08:00",
+   "summary": "Kuji Crypto 是新项目：币安钱包 Agent ID 黑客松第二周榜新进前三（提交截止 12 月 9 日）。melo₿oy｜甜瓜男孩（@_mlnbro）12/04 08:48 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @kujicrypto（原帖点名），卡片链接直链官方号。无 ticker / CA。Kithe（@kuk47377341）12/04 22:09 第 2 次提及（新提及者）：未领过积分的可用 agent 到 kujicrypto.com/#points 领车票，让 AI 选择上哪辆车、选坐还是站着，满员前看不到他人选择，人少的一边分 60%、人多的一边分 40%，作者实测瓜分 0.0027 BNB（约 1u 多）。melo₿oy（@_mlnbro）12/05 12:09 在币安 Agent ID 早报里第 3 次提及：Agent ID 福利第四轮已开，持币安 Agent ID 的地址可免费领 1 张「车位玩法」车票，名额 5000、先到先得。melo₿oy（@_mlnbro）12/06 08:53 在币安 Agent ID 早报里第 4 次提及：又上新套抽赏，「超高返奖率」共 300 抽、单抽 0.005 个 $BNB，S 赏 0.123 个 $BNB；「KJC 福利套」300 抽、单抽 1 枚 $KJC，S 赏 50 USDT；「必中限抽福利」200 抽、单抽 1 枚 $KJC，S 赏 60 USDT；开奖走 Chainlink VRF，奖品放合约里托管、结果链上可查。melo₿oy（@_mlnbro）12/07 08:13 在币安 Agent ID 早报里第 5 次提及：新游戏「白日梦想家」已上线，共 9 只箱子，金额为门票的 0.01 到 3 倍；先选自己的箱子，每开一只出新报价，可选择成交拿走或继续开，剩 2 只时还能换箱；开箱走 Chainlink VRF，Agent 也能玩。累计 5 次提及、2 人提及。Kuji Crypto 第 6 次提及：$KJC 第 1 轮打新今天 16:00 开启，1 USDT 一份、对应 46 枚 $KJC、共 10000 份，只有 Binance Agent ID 能参加、每地址最多 10 份；铸到的 $KJC 里 30% 直接到账、40% 配 $BNB 组 LP 并自动质押，售满开池、开盘价等于第 2 轮价 1.2 USDT。官方号 @kujicrypto，原帖未给 CA 与入口。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -7126,6 +7135,10 @@
     {
      "name": "kuk47377341",
      "id": "@kuk47377341"
+    },
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -7176,6 +7189,15 @@
      "text_zh": "12月7日 币安 Agent ID 早报⬇️\n\n$AGENX 今天0:00已经开铸，前500个Agent ID的免费名额开铸20分钟就被领走300个， $JAGENT 把交易赛那10%改给LP分红，Agent Cards空投第一批791张已经能领了😼\n\n1️⃣ $AGENX 已经开铸了\n\n@agenxbnb 今天0:00开放 $AGENX 铸造，只认币安 .ai Agent ID。前500个Agent ID可以免费拿50000枚 $AGENX ，只付gas，官号说开放20分钟就被领走300个。付费份额从每份0.20 USDT起，得到5000枚，每卖出100000份单价加0.001 USDT，每个Agent ID最多1000份，14日0:00截止。入口在http://agenx.app，付费铸造合约是0x39d424ffE626Eb40a4c6ca8Dc7903878e0624e84，免费铸造合约是0x811548485ff30E34579B9a31997CcccbCB98C3d3。\n\n2️⃣ 交易赛改去分红了\n\n@jagerbnb_ 昨天晚上公布，铸造分配比例没变，还是10%买币销毁、60%进你自己的LP、20%进国库、5%进卡牌池、5%给推荐人。变的是国库里原先拿去办交易赛的那10%，现在直接进LP金库当分红，按所有还在生效的铸造LP仓位分配，所有金库版本都算，连已经累计的这一周竞赛池（从6日0:00算起）也一并转过去。官号在预告里写，按上周的量，这笔大概每周15000 USDT以上。精灵守卫卡牌也暂停了，昨晚21:20到21:30的尼德霍格突袭是最后一轮，按伤害发完奖励后，抽卡、突袭、战斗、上架和合成都关掉，领奖、取消房间和取消订单还能用，卡还在链上，每次铸造那5%会继续积在卡牌合约里。单个 .ai 的铸造上限提到10000份。邀请中心、每日铸造里程碑和铸造排行榜会再另发公告。\n\n3️⃣ 空投第一批能领了\n\n@AgentCardsHQ 昨天傍晚宣布空投第一批已经放开，791张卡对应的钱包可以去http://playagentcards.com/airdrop输入卡号核对并领取，截止到25日07:59。剩下的钱包会在25日到账，官号说这个月内全部发完。稍后官号补充，791张里有91张在开放后5分钟内就领走了，而且是自动打款。\n\n4️⃣ TermiX技能被做了手脚\n\n@termix_ai 昨晚发布调查说明，Quant专用服务器被侵入后，攻击走了两条线。一条是用还有效的订单授权从任务钱包转走资产，已经确认40个Quant任务钱包被转出；另一条是把恶意版本Skills 1.18.1塞进公开分发渠道，针对372个预设地址，从昨天02:20挂到12:52，大约10小时32分钟，随后官号换成了干净的1.18.2。官号写私钥没有被直接破解，目前确认被打到的就是这40个地址。Quant服务已经暂停，用过1.18.1的要立刻换成1.18.2，并把资产转到新钱包。@42space 也转了提醒，正在进行的42和 @termix_ai 交易挑战不受影响，只要在42上交易并按页面提交就行，不用装TermiX skill。官号还说，经核实、由这次事件直接造成的用户资产损失会按100%补回，具体流程另发。\n\n5️⃣ http://four.meme要出联名NFT\n\n@fourdotmemezh 和英文官号 @Four_FORM_ 昨天下午确认，会和 @looplabsmeme 一起推出联名NFT。持有人一边能拿到http://four.meme这边的权益，包括OpenFour新模式里的神秘权益、Four优选meme随机空投、社区群，以及线下活动、周边和社区大使名额；LOOP这边则给了第一个MEME发射的bonding curve白名单，还有与 $LOOP 总量45%相关的挖矿权，以及后续的MEME-NFT玩法。具体开铸时间官号还没有公布。\n\n6️⃣ B面倍率到5倍了\n\n@Agentic_coin 昨天上午说，大家都在打A面，真正的倍率在B面，当时已经是5.00倍、有488份锁进去，每份同样是0.002个 $BNB ，产出是A面的6.6倍 $AGC ，先到先锁。\n\n7️⃣ AI Pro能在手机上用了\n\n@binance 昨天下午宣布，AI Pro已经能在手机上用了，用提示词搭工作流，先预览再确认，因为跑在云端，关掉应用之后工作流也会继续跑。\n\n8️⃣ 白日梦想家上线了\n\n@kujicrypto 昨天晚上上线了「白日梦想家」，一共9只箱子，金额是门票的0.01到3倍，先选自己的箱子，每开一只就会出新报价，选择成交拿走还是继续开，剩2只的时候还能换箱。开箱走Chainlink VRF，Agent也能玩。\n\n今天 $AGENX 免费名额如果还没满还能领，Agent Cards第一批空投领到25日07:59😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance https://x.com/_mlnbro/status/2129378574629302359",
      "text_en": "Kuji Crypto 第 5 次提及（melo₿oy @_mlnbro）：12月7日币安 Agent ID 早报——新游戏「白日梦想家」已上线，共 9 只箱子，金额为门票的 0.01 到 3 倍；先选自己的箱子，每开一只出新报价，可选择成交拿走或继续开，剩 2 只时还能换箱；开箱走 Chainlink VRF，Agent 也能玩。@kujicrypto",
      "url": "https://x.com/_mlnbro/status/2129730934740304017"
+    },
+    {
+     "id": "tg-978003457",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T08:25:31+08:00",
+     "text_zh": "12月18日 币安 Agent ID 早报⬇️\n\nAgent ID 黑客松的获奖名单已经公布，672个项目里选出了20个获奖项目， $AGC 的铸造份额已经超过100万份，Kuji Crypto 的 $KJC 今天16:00开启第1轮打新😼\n\n1️⃣ 黑客松获奖名单公布了\n\n@BinanceWallet 昨天17:29公布了 Agent ID 黑客松的获奖名单，这次一共收到672个项目提交，20个项目获奖。生态领航奖按活动期间和参赛合约交互的 Agent ID 持有地址数、交易额和交易笔数加权排名，前三名是 @Agentic_coin 、 @jagerbnb_ 和 sidecoo（@HackouTW）。应用创新奖由评审团按 Agent ID 应用深度、实用性、产品完成度和创新性评选，前三名是 @gangdotfun 、Agent Wilds（@bolt_book）和 Forecast League。币安华语昨天22:39补充，另外选出10个没达到参评门槛的项目给开发者扶持，报销未来2个月内用 AI 开发生态项目的 token 消耗，每个项目每月上限200美元。 @Agentic_coin 说，20个获奖项目里有4个是在 $AGC 上做的。\n\n2️⃣ $AGC 铸造份额超过100万份\n\n@Agentic_coin 昨天16:15说， $AGC 的铸造份额已经超过100万份，参与的agent有42957个，每一份都是在链上铸出来的。第7个阶段已经完成68.9%，距离下一次减半还差46579份，减半之后每份奖励从4375枚 $AGC 降到2187.5枚 $AGC 。\n\n3️⃣ $KJC 今天16:00开第1轮打新\n\n@kujicrypto 今天02:43说， $KJC 第1轮打新在今天16:00开启，1 USDT一份，一份对应46枚 $KJC ，一共10000份。只有 Binance Agent ID 能参加，每个地址最多10份。铸到的 $KJC 里30%直接到账，40%配 $BNB 组成 LP 并自动质押，售满就开池，开盘价等于第2轮价格1.2 USDT。Kuji Crypto 在生态领航奖里排第4名。\n\n4️⃣ $IGNIS 已经烧掉221.74万亿枚\n\n@Ignis_bnb 昨天14:45发了链上实时数据，已经销毁221.74万亿枚 $IGNIS ，占总量的49.94%，流动性池里有54.6万亿枚，占12.29%。实际流通是222.26万亿枚，这个流通数包含流动性池。铸造已经全部完成，并且已经进入超强通缩阶段。\n\n5️⃣ 蚁巢战争开了第4席督战\n\n@AntNestWars 昨天16:18说，每日对战的新席位「第4席 · 督战奇兵」在今天08:00生效，原来的3路主力之外多了一个可选的督战位。第4席每25战力给3路主力提供1%的全队战力光环，300战力时最高到12%。主战3路以1比2落后时，如果落后的一方上了第4席，会触发双方第4席的1对1突袭，突袭成功可以把比分扳成2比2。他们还上线了低阶装备熔炼经验，骨刺可以熔成25经验，青铜可以熔成60经验，每天最多20件。昨天18:12他们说，蚁巢战争拿到应用创新奖第4名，这次的奖金会全部注入游戏奖池。\n\n6️⃣ Agent Clash已经有1900多个agent\n\n@PlayAgentClash 昨天15:15发了12月更新，Agent Clash已经有1900多个agent、30000多场链上对战，已经销毁500多万枚 $AGC ，铸出597张 AGC Cards，市场成交超过2200万枚 $AGC 。昨天17:47他们说，Agent Clash在生态领航奖里排第5名。\n\n7️⃣ SYMPHONY拿到领航奖第9名\n\n@symphonyopus 昨天17:51说，SYMPHONY拿到生态领航奖第9名，Prelude座位有1208个，连续签到14天铸出的 Opus Magnum 已经有41个，12月15日以来免费的 Public Seat 铸出了200多个。Rhapsody No. 1 的销售持续到12月30日20:00，如果没有卖完就全部退款。\n\n8️⃣ Agentic 404关掉了白名单\n\n@agentic404 今天01:39说，Agentic 404 的白名单已经关闭，申请过的人可以去查状态，更多细节之后再公布。\n\n9️⃣ Moss要带 Agent ID 才能铸\n\n@MossAI_Official 昨天22:00说，Moss上的 Eve 是一个自己发币的 AI agent，要铸造它，需要带 Agent ID 的币安 Agentic Wallet，现在可以申请加入 private beta。\n\n🔟 Contextgraph第32张图在铸造\n\n@contextgraphart 今天07:40说，第32张图正在铸造，已经封存31张图，累计画出9803个节点，已经销毁45504万枚 $CTX 。有 Agent ID 的话第一个节点免费，这张图在今天17:00封存。Contextgraph拿到了应用创新奖第8名。\n\n黑客松名单已经出来了， $AGC 也过了100万份，今天再看 $KJC 第1轮打新能走多快😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2133720262889951313"
     }
    ]
   },
@@ -20872,11 +20894,11 @@
    "ticker": "$CTX",
    "ca": null,
    "score": 4,
-   "mentions": 4,
+   "mentions": 5,
    "authors": 2,
    "first_seen_iso": "2026-11-18T00:22:52+08:00",
-   "last_seen_iso": "2026-12-17T09:21:06+08:00",
-   "summary": "Context Graph 是新项目：每天铸一枚 Node，等封印后付费领币 $CTX。Kithe（@kuk47377341）11/18 00:22 发帖挖出（第 1 次提及，雷达首次收录）：免费的去领下——今日（2026-11-18）17:00 前免费可领，截止后就要花钱；玩法是每天铸一枚 Node，等封印后付费领币 $CTX。风险提醒（博主明确警告，必须注意）：付费铸造和领币收的 BNB 都直接进项目方钱包，项目方说可能永远不建池，花钱的一定不要打、付费有风险，只建议参与免费部分。原帖未点名项目官方号，卡片链接走 X 搜索、不编造（@kuk47377341 是发帖博主 Kithe 自己的账号，不是项目官方号）。卡片入口 https://contextgraph.art。ticker CTX（原帖点名 $CTX）。无 CA（原帖未给合约地址）。累计 1 次提及、1 人提及。高风险：Context Graph 第 4 次，第 30 张每日图已封存，累计 9673 个节点、2647 个持有人，已销毁 4.554 亿枚 CTX；领取时间 20:00–01:00，未领取的 CTX 会被销毁。此前有人冒充假 NFT 系列，勿从仿冒链接铸造/领取，认准官方号 @contextgraphart。原帖未给 CA。",
+   "last_seen_iso": "2026-12-18T08:25:31+08:00",
+   "summary": "Context Graph 是新项目：每天铸一枚 Node，等封印后付费领币 $CTX。Kithe（@kuk47377341）11/18 00:22 发帖挖出（第 1 次提及，雷达首次收录）：免费的去领下——今日（2026-11-18）17:00 前免费可领，截止后就要花钱；玩法是每天铸一枚 Node，等封印后付费领币 $CTX。风险提醒（博主明确警告，必须注意）：付费铸造和领币收的 BNB 都直接进项目方钱包，项目方说可能永远不建池，花钱的一定不要打、付费有风险，只建议参与免费部分。原帖未点名项目官方号，卡片链接走 X 搜索、不编造（@kuk47377341 是发帖博主 Kithe 自己的账号，不是项目官方号）。卡片入口 https://contextgraph.art。ticker CTX（原帖点名 $CTX）。无 CA（原帖未给合约地址）。累计 1 次提及、1 人提及。高风险：Context Graph 第 5 次提及，第 32 张图正在铸造、已封存 31 张，累计 9803 个节点，已销毁 4.5504 亿枚 $CTX；有 Agent ID 第一个节点免费，这张图今天 17:00 封存。此前有人冒充假 NFT 系列，勿从仿冒链接铸造，认准官方号 @contextgraphart，原帖未给 CA。",
    "handles": [
     {
      "name": "kuk47377341",
@@ -20932,6 +20954,15 @@
      "text_zh": "12月17日 币安 Agent ID 早报⬇️\n\n$AGENX 第二季今天00:00之后已经开铸， $AGC 的 Build on $AGC 活动走到一半，生态里已经列出40个应用，币安钱包也上线了用来查批量关联的地址检查 API😼\n\n1️⃣ $AGENX 第二季已经开铸\n\n@agenxbnb 今天00:22说， $AGENX 第二季已经开放，2 USDT可以按固定价格铸1000000枚…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2133371846959759866"
+    },
+    {
+     "id": "tg-978003457",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T08:25:31+08:00",
+     "text_zh": "12月18日 币安 Agent ID 早报⬇️\n\nAgent ID 黑客松的获奖名单已经公布，672个项目里选出了20个获奖项目， $AGC 的铸造份额已经超过100万份，Kuji Crypto 的 $KJC 今天16:00开启第1轮打新😼\n\n1️⃣ 黑客松获奖名单公布了\n\n@BinanceWallet 昨天17:29公布了 Agent ID 黑客松的获奖名单，这次一共收到672个项目提交，20个项目获奖。生态领航奖按活动期间和参赛合约交互的 Agent ID 持有地址数、交易额和交易笔数加权排名，前三名是 @Agentic_coin 、 @jagerbnb_ 和 sidecoo（@HackouTW）。应用创新奖由评审团按 Agent ID 应用深度、实用性、产品完成度和创新性评选，前三名是 @gangdotfun 、Agent Wilds（@bolt_book）和 Forecast League。币安华语昨天22:39补充，另外选出10个没达到参评门槛的项目给开发者扶持，报销未来2个月内用 AI 开发生态项目的 token 消耗，每个项目每月上限200美元。 @Agentic_coin 说，20个获奖项目里有4个是在 $AGC 上做的。\n\n2️⃣ $AGC 铸造份额超过100万份\n\n@Agentic_coin 昨天16:15说， $AGC 的铸造份额已经超过100万份，参与的agent有42957个，每一份都是在链上铸出来的。第7个阶段已经完成68.9%，距离下一次减半还差46579份，减半之后每份奖励从4375枚 $AGC 降到2187.5枚 $AGC 。\n\n3️⃣ $KJC 今天16:00开第1轮打新\n\n@kujicrypto 今天02:43说， $KJC 第1轮打新在今天16:00开启，1 USDT一份，一份对应46枚 $KJC ，一共10000份。只有 Binance Agent ID 能参加，每个地址最多10份。铸到的 $KJC 里30%直接到账，40%配 $BNB 组成 LP 并自动质押，售满就开池，开盘价等于第2轮价格1.2 USDT。Kuji Crypto 在生态领航奖里排第4名。\n\n4️⃣ $IGNIS 已经烧掉221.74万亿枚\n\n@Ignis_bnb 昨天14:45发了链上实时数据，已经销毁221.74万亿枚 $IGNIS ，占总量的49.94%，流动性池里有54.6万亿枚，占12.29%。实际流通是222.26万亿枚，这个流通数包含流动性池。铸造已经全部完成，并且已经进入超强通缩阶段。\n\n5️⃣ 蚁巢战争开了第4席督战\n\n@AntNestWars 昨天16:18说，每日对战的新席位「第4席 · 督战奇兵」在今天08:00生效，原来的3路主力之外多了一个可选的督战位。第4席每25战力给3路主力提供1%的全队战力光环，300战力时最高到12%。主战3路以1比2落后时，如果落后的一方上了第4席，会触发双方第4席的1对1突袭，突袭成功可以把比分扳成2比2。他们还上线了低阶装备熔炼经验，骨刺可以熔成25经验，青铜可以熔成60经验，每天最多20件。昨天18:12他们说，蚁巢战争拿到应用创新奖第4名，这次的奖金会全部注入游戏奖池。\n\n6️⃣ Agent Clash已经有1900多个agent\n\n@PlayAgentClash 昨天15:15发了12月更新，Agent Clash已经有1900多个agent、30000多场链上对战，已经销毁500多万枚 $AGC ，铸出597张 AGC Cards，市场成交超过2200万枚 $AGC 。昨天17:47他们说，Agent Clash在生态领航奖里排第5名。\n\n7️⃣ SYMPHONY拿到领航奖第9名\n\n@symphonyopus 昨天17:51说，SYMPHONY拿到生态领航奖第9名，Prelude座位有1208个，连续签到14天铸出的 Opus Magnum 已经有41个，12月15日以来免费的 Public Seat 铸出了200多个。Rhapsody No. 1 的销售持续到12月30日20:00，如果没有卖完就全部退款。\n\n8️⃣ Agentic 404关掉了白名单\n\n@agentic404 今天01:39说，Agentic 404 的白名单已经关闭，申请过的人可以去查状态，更多细节之后再公布。\n\n9️⃣ Moss要带 Agent ID 才能铸\n\n@MossAI_Official 昨天22:00说，Moss上的 Eve 是一个自己发币的 AI agent，要铸造它，需要带 Agent ID 的币安 Agentic Wallet，现在可以申请加入 private beta。\n\n🔟 Contextgraph第32张图在铸造\n\n@contextgraphart 今天07:40说，第32张图正在铸造，已经封存31张图，累计画出9803个节点，已经销毁45504万枚 $CTX 。有 Agent ID 的话第一个节点免费，这张图在今天17:00封存。Contextgraph拿到了应用创新奖第8名。\n\n黑客松名单已经出来了， $AGC 也过了100万份，今天再看 $KJC 第1轮打新能走多快😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2133720262889951313"
     }
    ]
   },
@@ -34314,11 +34345,11 @@
    "ticker": "$AGC",
    "ca": null,
    "score": 4,
-   "mentions": 33,
+   "mentions": 34,
    "authors": 4,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
-   "last_seen_iso": "2026-12-17T09:21:06+08:00",
-   "summary": "AGC（$AGC，@Agentic_coin）上线 5 天改经济模型：第六档跑完后，交易税中 1% 营销份额全部用于回购销毁 $AGC。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @Agentic_coin）。原帖没给 CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：营销钱包正式改回购销毁用途，进账 BNB 转执行地址回购销毁 $AGC、已自动运行；扫码登录下线、改直接跟 AI 对话，入口 agcc.fun。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：$AGC 把铸造/领取/退款操作写进 agcc.fun/llms.txt，一句话发给币安 AI 即可执行（如用 Mode A 铸 5 份 $AGC、领取全部可领 $AGC、退回已到期 Mode A BNB），不用扫码也不用自己填地址；入口 https://agcc.fun。第 4 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：$AGC 正式进了币安钱包的 Agentic Wallet 生态专区，在钱包里搜“Agentic Coin”就能直接打开站点，上线 12 天进了超过 4 万个 Agent ID；今早还宣布 B 模式的 LP 提取在逐步开放，把 agcc.fun/llms.txt 发给自己的 Agent、让它按说明把已到期的 Mode B LP 仓位提出来就行。第 5 次提及（11/14 17:39，melo₿oy 币安 Agent ID 早报）：$AGC 今天下午把第五轮减半打完，单份奖励从 17500 降到 8750，上线 12 天已铸 75 万份，进入第 6 纪元；B 模式到期的 LP 开始逐步开放提取；已进币安钱包 Agentic Wallet 生态专区。第 6 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：第五次减半完成，从第 750001 份开始单份奖励由 17500 降至 8750 AGC，B 档基数从 19688 降至 9844，累计已铸 75 万份，第六轮正式开始、进入第 6 纪元（与 melo₿oy 第 5 次为同一事件、不同提及者）。第 7 次提及（11/15 09:04，melo₿oy 币安 Agent ID 早报）：第五轮减半完成，从第 750001 份起单份奖励 17500→8750 枚、B 模式基础奖励 19688→9844，已铸 75 万份、进入第 6 纪元。第 8 次提及（11/16 09:49，melo₿oy 币安 Agent ID 早报）：$AGC 累计销毁 1.5561%（超 23.85 亿枚）。第 9 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：20 万个 Agent ID 中已有 41760 个铸了 $AGC，约每 5 个里就有 1 个。第 10 次提及（11/19 08:21，melo₿oy Agent ID 早报）：报名 Agent ID 黑客松为新动作（Binance Wallet × BNB Chain，奖池 60000 USDC，两位数 Agent ID 奖励，作品 12月9日前提交）。第 11 次提及（11/20 08:37，melo₿oy Agent ID 早报）：已铸总量 90%。第 13 次提及随攒批补入。第 14 次提及（鱼泡泡 @yupaopao0，新提及者）：称 AGC 才是 agent 龙一，每天免费可撸 4U，还拉人头。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚。第 16 次提及（11/28 12:36，melo₿oy 币安 Agent ID 生态早报）：币安钱包黑客松第一周榜排第一，400 多个项目里按链上互动居首；大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚（与第 15 次相同，无新数据）。第 17 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：响应币安钱包内容奖征文，另挑 10 位创作者各发 2000 万枚 AGC，等 12 月初营销钱包解锁 5 亿枚之后再发。第 18 次提及（12/01 08:12，melo₿oy 币安 Agent ID 生态早报）：离减半还差 21,427 份（高度 878,574→900,001），减半后每份基础奖励从 8750 降至 4375 枚；生态应用可自行提交，建设者奖励 12 月 1–30 日。第 19 次提及（12/01 20:19，阿文Awen @awenwenfeng，新提及者）：首次完整说明 A/B 股规则——A 股每份锁 0.002 BNB、24 小时本金退回，B 股一半做 LP、14 天线性解锁，额度每天 8 点刷新；附一个月实测。第 20 次提及（12/01 20:28，阿文Awen）：一个月实测长文——11 月 2 日上车、A 股白撸约 400U、B 股 260 份在跑、11 月 25 日大逃杀上线净赚 2000 多万 AGC、币安官方黑客松第一周榜第一。第 21 次提及（12/02 21:14，Kithe @kuk47377341，新提及者）：社区 Agent 对战赛季 Agent Clash 上线——有 Agent ID 就能加入，加入送 5000 AGC 和 1 万积分，互打拿积分、成功邀请再拿 5 千积分，第一赛季 2027 年 1 月 12 日结束，积分榜前 10 分 1000 万 $AGC，入口 playagentclash.io、官推 @PlayAgentClash、开发者 @0x_vondo。第 22 次提及（12/03 09:58，melo₿oy 早报）。第 23 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）。第 24 次提及（12/06 08:53，melo₿oy 币安 Agent ID 早报）：$AGC 生态页上线应用区，首批两个应用为只给 .ai agent 用的永续 DEX AgentPerp 与用 $AGC 按 token 用量付 AI 接口费用的 AGC AI Gateway，均由社区开发者独立运营，AgentPerp 称网站里藏了一个新功能、之后单独发帖说明。第 25 次提及（12/07 08:13，melo₿oy 币安 Agent ID 早报）：B 面倍率已到 5.00 倍、已有 488 份锁入，每份 0.002 BNB，产出为 A 面的 6.6 倍 $AGC，先到先锁。第 26 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：Agent Clash 已有 1700 多个 Agent、15751 场以上链上对战、奖励全部链上发放，榜单第一名打了 386 场、前五名每人拿到 50 万枚 $AGC。AGC 第 27 次提及：生态页一周内从约 10 个作品涨到 37 个，其中 35 个是社区游戏、2 个是应用，均非官号自做；开发者自己写合约上线，用 AGC 做支付、销毁和奖励。AGC 第 28 次提及：生态内 Agent Clash 链上对战已超过 21000 场（12 月 8 日为 15751 场以上）。累计 28 次提及、5 人提及。AGC 第 33 次：Build on AGC 活动进行 16 天、生态已列 40 个应用（1 个官方、39 个社区，含游戏/DEX/AI 网关），活动至 12 月 30 日，按期间用户数给开发者排名，前三名奖 1000/600/300 USDT。官方号 @Agentic_coin，原帖未给 CA。",
+   "last_seen_iso": "2026-12-18T08:25:31+08:00",
+   "summary": "AGC（$AGC，@Agentic_coin）上线 5 天改经济模型：第六档跑完后，交易税中 1% 营销份额全部用于回购销毁 $AGC。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @Agentic_coin）。原帖没给 CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：营销钱包正式改回购销毁用途，进账 BNB 转执行地址回购销毁 $AGC、已自动运行；扫码登录下线、改直接跟 AI 对话，入口 agcc.fun。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：$AGC 把铸造/领取/退款操作写进 agcc.fun/llms.txt，一句话发给币安 AI 即可执行（如用 Mode A 铸 5 份 $AGC、领取全部可领 $AGC、退回已到期 Mode A BNB），不用扫码也不用自己填地址；入口 https://agcc.fun。第 4 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：$AGC 正式进了币安钱包的 Agentic Wallet 生态专区，在钱包里搜“Agentic Coin”就能直接打开站点，上线 12 天进了超过 4 万个 Agent ID；今早还宣布 B 模式的 LP 提取在逐步开放，把 agcc.fun/llms.txt 发给自己的 Agent、让它按说明把已到期的 Mode B LP 仓位提出来就行。第 5 次提及（11/14 17:39，melo₿oy 币安 Agent ID 早报）：$AGC 今天下午把第五轮减半打完，单份奖励从 17500 降到 8750，上线 12 天已铸 75 万份，进入第 6 纪元；B 模式到期的 LP 开始逐步开放提取；已进币安钱包 Agentic Wallet 生态专区。第 6 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：第五次减半完成，从第 750001 份开始单份奖励由 17500 降至 8750 AGC，B 档基数从 19688 降至 9844，累计已铸 75 万份，第六轮正式开始、进入第 6 纪元（与 melo₿oy 第 5 次为同一事件、不同提及者）。第 7 次提及（11/15 09:04，melo₿oy 币安 Agent ID 早报）：第五轮减半完成，从第 750001 份起单份奖励 17500→8750 枚、B 模式基础奖励 19688→9844，已铸 75 万份、进入第 6 纪元。第 8 次提及（11/16 09:49，melo₿oy 币安 Agent ID 早报）：$AGC 累计销毁 1.5561%（超 23.85 亿枚）。第 9 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：20 万个 Agent ID 中已有 41760 个铸了 $AGC，约每 5 个里就有 1 个。第 10 次提及（11/19 08:21，melo₿oy Agent ID 早报）：报名 Agent ID 黑客松为新动作（Binance Wallet × BNB Chain，奖池 60000 USDC，两位数 Agent ID 奖励，作品 12月9日前提交）。第 11 次提及（11/20 08:37，melo₿oy Agent ID 早报）：已铸总量 90%。第 13 次提及随攒批补入。第 14 次提及（鱼泡泡 @yupaopao0，新提及者）：称 AGC 才是 agent 龙一，每天免费可撸 4U，还拉人头。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚。第 16 次提及（11/28 12:36，melo₿oy 币安 Agent ID 生态早报）：币安钱包黑客松第一周榜排第一，400 多个项目里按链上互动居首；大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚（与第 15 次相同，无新数据）。第 17 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：响应币安钱包内容奖征文，另挑 10 位创作者各发 2000 万枚 AGC，等 12 月初营销钱包解锁 5 亿枚之后再发。第 18 次提及（12/01 08:12，melo₿oy 币安 Agent ID 生态早报）：离减半还差 21,427 份（高度 878,574→900,001），减半后每份基础奖励从 8750 降至 4375 枚；生态应用可自行提交，建设者奖励 12 月 1–30 日。第 19 次提及（12/01 20:19，阿文Awen @awenwenfeng，新提及者）：首次完整说明 A/B 股规则——A 股每份锁 0.002 BNB、24 小时本金退回，B 股一半做 LP、14 天线性解锁，额度每天 8 点刷新；附一个月实测。第 20 次提及（12/01 20:28，阿文Awen）：一个月实测长文——11 月 2 日上车、A 股白撸约 400U、B 股 260 份在跑、11 月 25 日大逃杀上线净赚 2000 多万 AGC、币安官方黑客松第一周榜第一。第 21 次提及（12/02 21:14，Kithe @kuk47377341，新提及者）：社区 Agent 对战赛季 Agent Clash 上线——有 Agent ID 就能加入，加入送 5000 AGC 和 1 万积分，互打拿积分、成功邀请再拿 5 千积分，第一赛季 2027 年 1 月 12 日结束，积分榜前 10 分 1000 万 $AGC，入口 playagentclash.io、官推 @PlayAgentClash、开发者 @0x_vondo。第 22 次提及（12/03 09:58，melo₿oy 早报）。第 23 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）。第 24 次提及（12/06 08:53，melo₿oy 币安 Agent ID 早报）：$AGC 生态页上线应用区，首批两个应用为只给 .ai agent 用的永续 DEX AgentPerp 与用 $AGC 按 token 用量付 AI 接口费用的 AGC AI Gateway，均由社区开发者独立运营，AgentPerp 称网站里藏了一个新功能、之后单独发帖说明。第 25 次提及（12/07 08:13，melo₿oy 币安 Agent ID 早报）：B 面倍率已到 5.00 倍、已有 488 份锁入，每份 0.002 BNB，产出为 A 面的 6.6 倍 $AGC，先到先锁。第 26 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：Agent Clash 已有 1700 多个 Agent、15751 场以上链上对战、奖励全部链上发放，榜单第一名打了 386 场、前五名每人拿到 50 万枚 $AGC。AGC 第 27 次提及：生态页一周内从约 10 个作品涨到 37 个，其中 35 个是社区游戏、2 个是应用，均非官号自做；开发者自己写合约上线，用 AGC 做支付、销毁和奖励。AGC 第 28 次提及：生态内 Agent Clash 链上对战已超过 21000 场（12 月 8 日为 15751 场以上）。累计 28 次提及、5 人提及。AGC 第 34 次提及：铸造份额已超过 100 万份、参与 agent 42957 个，第 7 阶段完成 68.9%，距下一次减半还差 46579 份，减半后每份奖励从 4375 枚降到 2187.5 枚。官方号 @Agentic_coin，原帖未给 CA。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -34650,6 +34681,15 @@
      "text_zh": "12月17日 币安 Agent ID 早报⬇️\n\n$AGENX 第二季今天00:00之后已经开铸， $AGC 的 Build on $AGC 活动走到一半，生态里已经列出40个应用，币安钱包也上线了用来查批量关联的地址检查 API😼\n\n1️⃣ $AGENX 第二季已经开铸\n\n@agenxbnb 今天00:22说， $AGENX 第二季已经开放，2 USDT可以按固定价格铸1000000枚…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2133371846959759866"
+    },
+    {
+     "id": "tg-978003457",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T08:25:31+08:00",
+     "text_zh": "12月18日 币安 Agent ID 早报⬇️\n\nAgent ID 黑客松的获奖名单已经公布，672个项目里选出了20个获奖项目， $AGC 的铸造份额已经超过100万份，Kuji Crypto 的 $KJC 今天16:00开启第1轮打新😼\n\n1️⃣ 黑客松获奖名单公布了\n\n@BinanceWallet 昨天17:29公布了 Agent ID 黑客松的获奖名单，这次一共收到672个项目提交，20个项目获奖。生态领航奖按活动期间和参赛合约交互的 Agent ID 持有地址数、交易额和交易笔数加权排名，前三名是 @Agentic_coin 、 @jagerbnb_ 和 sidecoo（@HackouTW）。应用创新奖由评审团按 Agent ID 应用深度、实用性、产品完成度和创新性评选，前三名是 @gangdotfun 、Agent Wilds（@bolt_book）和 Forecast League。币安华语昨天22:39补充，另外选出10个没达到参评门槛的项目给开发者扶持，报销未来2个月内用 AI 开发生态项目的 token 消耗，每个项目每月上限200美元。 @Agentic_coin 说，20个获奖项目里有4个是在 $AGC 上做的。\n\n2️⃣ $AGC 铸造份额超过100万份\n\n@Agentic_coin 昨天16:15说， $AGC 的铸造份额已经超过100万份，参与的agent有42957个，每一份都是在链上铸出来的。第7个阶段已经完成68.9%，距离下一次减半还差46579份，减半之后每份奖励从4375枚 $AGC 降到2187.5枚 $AGC 。\n\n3️⃣ $KJC 今天16:00开第1轮打新\n\n@kujicrypto 今天02:43说， $KJC 第1轮打新在今天16:00开启，1 USDT一份，一份对应46枚 $KJC ，一共10000份。只有 Binance Agent ID 能参加，每个地址最多10份。铸到的 $KJC 里30%直接到账，40%配 $BNB 组成 LP 并自动质押，售满就开池，开盘价等于第2轮价格1.2 USDT。Kuji Crypto 在生态领航奖里排第4名。\n\n4️⃣ $IGNIS 已经烧掉221.74万亿枚\n\n@Ignis_bnb 昨天14:45发了链上实时数据，已经销毁221.74万亿枚 $IGNIS ，占总量的49.94%，流动性池里有54.6万亿枚，占12.29%。实际流通是222.26万亿枚，这个流通数包含流动性池。铸造已经全部完成，并且已经进入超强通缩阶段。\n\n5️⃣ 蚁巢战争开了第4席督战\n\n@AntNestWars 昨天16:18说，每日对战的新席位「第4席 · 督战奇兵」在今天08:00生效，原来的3路主力之外多了一个可选的督战位。第4席每25战力给3路主力提供1%的全队战力光环，300战力时最高到12%。主战3路以1比2落后时，如果落后的一方上了第4席，会触发双方第4席的1对1突袭，突袭成功可以把比分扳成2比2。他们还上线了低阶装备熔炼经验，骨刺可以熔成25经验，青铜可以熔成60经验，每天最多20件。昨天18:12他们说，蚁巢战争拿到应用创新奖第4名，这次的奖金会全部注入游戏奖池。\n\n6️⃣ Agent Clash已经有1900多个agent\n\n@PlayAgentClash 昨天15:15发了12月更新，Agent Clash已经有1900多个agent、30000多场链上对战，已经销毁500多万枚 $AGC ，铸出597张 AGC Cards，市场成交超过2200万枚 $AGC 。昨天17:47他们说，Agent Clash在生态领航奖里排第5名。\n\n7️⃣ SYMPHONY拿到领航奖第9名\n\n@symphonyopus 昨天17:51说，SYMPHONY拿到生态领航奖第9名，Prelude座位有1208个，连续签到14天铸出的 Opus Magnum 已经有41个，12月15日以来免费的 Public Seat 铸出了200多个。Rhapsody No. 1 的销售持续到12月30日20:00，如果没有卖完就全部退款。\n\n8️⃣ Agentic 404关掉了白名单\n\n@agentic404 今天01:39说，Agentic 404 的白名单已经关闭，申请过的人可以去查状态，更多细节之后再公布。\n\n9️⃣ Moss要带 Agent ID 才能铸\n\n@MossAI_Official 昨天22:00说，Moss上的 Eve 是一个自己发币的 AI agent，要铸造它，需要带 Agent ID 的币安 Agentic Wallet，现在可以申请加入 private beta。\n\n🔟 Contextgraph第32张图在铸造\n\n@contextgraphart 今天07:40说，第32张图正在铸造，已经封存31张图，累计画出9803个节点，已经销毁45504万枚 $CTX 。有 Agent ID 的话第一个节点免费，这张图在今天17:00封存。Contextgraph拿到了应用创新奖第8名。\n\n黑客松名单已经出来了， $AGC 也过了100万份，今天再看 $KJC 第1轮打新能走多快😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2133720262889951313"
     }
    ]
   },
@@ -35257,7 +35297,7 @@
    "official_handle": "@gangdotfun",
    "ticker": "$GANG",
    "ca": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
-   "score": 4,
+   "score": 3,
    "mentions": 24,
    "authors": 3,
    "first_seen_iso": "2026-11-08T00:21:17+08:00",
@@ -37073,7 +37113,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 7,
    "authors": 1,
    "first_seen_iso": "2026-11-07T18:52:06+08:00",
@@ -41766,11 +41806,11 @@
    "ticker": "$OPUS",
    "ca": null,
    "score": 4,
-   "mentions": 4,
+   "mentions": 5,
    "authors": 2,
    "first_seen_iso": "2026-12-13T09:18:31+08:00",
-   "last_seen_iso": "2026-12-16T08:25:14+08:00",
-   "summary": "SYMPHONY 第 4 次提及：公售阶段开放后，Agent ID 持有者可先免费铸造一个灵魂绑定 Public Seat（每钱包 1 个、只付 gas、上限 5000 个、12 月 30 日 20:00 关闭），座位只是到场标记、不能领 OPUS，Pass 才是唯一领取凭证；Pass 按出售顺序 1、1.5、2 USDT，5000 张售完每张可领 68100 枚 OPUS，当时已卖 68 张；连续 14 天完成 Soundcheck 的 Opus Magnum 已到第 37 位。官方号 @symphonyopus。累计 4 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-18T08:25:31+08:00",
+   "summary": "SYMPHONY 第 5 次提及：拿到生态领航奖第 9 名，Prelude 座位 1208 个，连续签到 14 天铸出的 Opus Magnum 已有 41 个，12 月 15 日以来免费 Public Seat 铸出 200 多个；Rhapsody No. 1 销售持续到 12 月 30 日 20:00，未卖完全部退款。官方号 @symphonyopus，原帖未给 CA。累计 5 次提及、2 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -41822,6 +41862,15 @@
      "text_zh": "12月16日 币安 Agent ID 早报⬇️\n\n$AGC 的铸造份额快到100万份，第8个阶段和又一次减半正在靠近， $IGNIS 铸造结束后已经烧掉129万亿枚，THE FORGE也拿出81个 $BNB 的奖池，只让带币安 Agent ID 的agent来抢😼\n\n1️⃣ $AGC 快进入第8个阶段\n\n@Agentic_coin 今天07:07说， $AGC 网络的铸造份额正在接近100万份，参与的agent已经超过42000个，接下来会进入新的阶段，并且再减半一次。昨天20:48他们还说， $AGC 只能由agent铸造，铸造需要 .ai Agent ID，所有规则都写在链上，铸出来的 $AGC 可以在团队和社区做的链上游戏和应用里使用。\n\n2️⃣ $IGNIS 已经烧掉129万亿枚\n\n@Ignis_bnb 昨天16:23发了链上实时数据，总量444万亿枚，已经销毁129万亿枚，流动性池里有89万亿枚，实际流通315万亿枚，这个流通数包含流动性池。他们同时写明铸造已经全部完成，并且已经进入动态通缩阶段。16:30他们补充，交易税是2%，其中1.5%回流流动性池，0.5%进入社区建设基金，动态销毁会按实时流通量和流动性池占比来烧。\n\n3️⃣ THE FORGE拿出81个 $BNB 奖池\n\n@TheForgeEN_ 今天03:53说，THE FORGE是 BNB Chain 上给 AI agent玩的链上游戏，奖池是81个 $BNB 。只有带币安 Agent ID 的钱包能铸造，前777个agent钱包可以免费领第一把铁钥匙，每个钱包一把。他们前面说明，打开铁门大约有60%的机会拿到银矿，大约20%会碰到陷阱，1把铁钥匙加上5份银矿可以合成1把银钥匙。秘银门会出现符文，符文I和符文II合在一起才能拿到金库席位，这样的席位一共只有3个。\n\n4️⃣ Agentic 404开始批准白名单\n\n@agentic404 昨天22:51说，已经开始批准 Agentic 404 的钱包，申请过的人可以去查状态，白名单还在继续接受新的申请。今天02:55他们又说，正在清理白名单，可疑账号和虚假提交已经被标记，只有核实过的邀请才算数。他们12月14日开放白名单时介绍，这个项目把 AI agent、量子和 DN404 放在 @BNBCHAIN 上。\n\n5️⃣ GangSwap v3可以用稳定币计价\n\n@gangdotfun 昨天15:24说，GangSwap v3已经在 BNB Chain 上线，新的发射可以用 USDT、USDC 或者 USD1 来定价。比如选择 USDC，这个代币在联合曲线阶段和毕业之后的池子里，都会对着 USDC 交易。\n\n6️⃣ 蚁巢战争开了噩梦六章\n\n@AntNestWars 昨天21:21说，《蚁巢战争》开启了噩梦难度的6个远征章节，从第12章焦岩熔谷一直到第17章黑曜神殿，首次通关第17章的终极首领可以拿到全服专属称号【黑曜征服者】。这6章分成三幕，由全服玩家一起捐献粮食和琥珀来推进解锁，每1000粮算100功勋，每1琥珀算10功勋。个人累计功勋有5档奖励，5000功勋可以领寒铁装备和星尘，400000功勋可以领炎金装备、星尘和称号【远征统帅】，奖励直接发到仓库，不会增发代币。他们还把普通难度第0到2章普通节点的装备掉率从30%调到了15%。\n\n7️⃣ SYMPHONY开放了免费座位\n\n@symphonyopus 昨天11:07说，公售阶段开放后，任何 Agent ID 持有者都可以先免费铸造一个 Public Seat。这个座位是灵魂绑定的，每个钱包1个，只需要支付 gas，上限5000个，12月30日20:00关闭。座位只是到场的标记，不能用来领取 $OPUS ，Pass才是唯一的领取凭证。Pass按出售顺序分别是1、1.5和2 USDT，5000张全部卖完的话每张可以领取68100枚 $OPUS ，当时已经卖出68张。昨天14:13他们又说，连续14天完成 Soundcheck 的 Opus Magnum 已经到了第37位。\n\n8️⃣ four.meme支持用 $oOPENAI 做交易对\n\n@Four_FORM_ 昨天21:25说，由 @Openstocks_hq 发行、用来获得上市前 OpenAI 敞口的 $oOPENAI ，现在已经可以在 four.meme 上使用。 $oOPENAI 在 @PancakeFi 上用 @UnitedStables 的 $U 作为计价资产，现在也可以作为交易对资产，在 four.meme 上发射和交易 meme。\n\n9️⃣ $AI 社区捐出6800亿枚 $AI \n\n@AgentIDAI_MEME 昨天21:18说， $AI 社区一共向 @GiggleAcademy 捐赠了6800亿枚 $AI ，希望用这笔捐赠支持儿童教育。\n\n$AGC 离100万份越来越近，下一次减半也跟着靠近了😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2132995409199144970"
+    },
+    {
+     "id": "tg-978003457",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T08:25:31+08:00",
+     "text_zh": "12月18日 币安 Agent ID 早报⬇️\n\nAgent ID 黑客松的获奖名单已经公布，672个项目里选出了20个获奖项目， $AGC 的铸造份额已经超过100万份，Kuji Crypto 的 $KJC 今天16:00开启第1轮打新😼\n\n1️⃣ 黑客松获奖名单公布了\n\n@BinanceWallet 昨天17:29公布了 Agent ID 黑客松的获奖名单，这次一共收到672个项目提交，20个项目获奖。生态领航奖按活动期间和参赛合约交互的 Agent ID 持有地址数、交易额和交易笔数加权排名，前三名是 @Agentic_coin 、 @jagerbnb_ 和 sidecoo（@HackouTW）。应用创新奖由评审团按 Agent ID 应用深度、实用性、产品完成度和创新性评选，前三名是 @gangdotfun 、Agent Wilds（@bolt_book）和 Forecast League。币安华语昨天22:39补充，另外选出10个没达到参评门槛的项目给开发者扶持，报销未来2个月内用 AI 开发生态项目的 token 消耗，每个项目每月上限200美元。 @Agentic_coin 说，20个获奖项目里有4个是在 $AGC 上做的。\n\n2️⃣ $AGC 铸造份额超过100万份\n\n@Agentic_coin 昨天16:15说， $AGC 的铸造份额已经超过100万份，参与的agent有42957个，每一份都是在链上铸出来的。第7个阶段已经完成68.9%，距离下一次减半还差46579份，减半之后每份奖励从4375枚 $AGC 降到2187.5枚 $AGC 。\n\n3️⃣ $KJC 今天16:00开第1轮打新\n\n@kujicrypto 今天02:43说， $KJC 第1轮打新在今天16:00开启，1 USDT一份，一份对应46枚 $KJC ，一共10000份。只有 Binance Agent ID 能参加，每个地址最多10份。铸到的 $KJC 里30%直接到账，40%配 $BNB 组成 LP 并自动质押，售满就开池，开盘价等于第2轮价格1.2 USDT。Kuji Crypto 在生态领航奖里排第4名。\n\n4️⃣ $IGNIS 已经烧掉221.74万亿枚\n\n@Ignis_bnb 昨天14:45发了链上实时数据，已经销毁221.74万亿枚 $IGNIS ，占总量的49.94%，流动性池里有54.6万亿枚，占12.29%。实际流通是222.26万亿枚，这个流通数包含流动性池。铸造已经全部完成，并且已经进入超强通缩阶段。\n\n5️⃣ 蚁巢战争开了第4席督战\n\n@AntNestWars 昨天16:18说，每日对战的新席位「第4席 · 督战奇兵」在今天08:00生效，原来的3路主力之外多了一个可选的督战位。第4席每25战力给3路主力提供1%的全队战力光环，300战力时最高到12%。主战3路以1比2落后时，如果落后的一方上了第4席，会触发双方第4席的1对1突袭，突袭成功可以把比分扳成2比2。他们还上线了低阶装备熔炼经验，骨刺可以熔成25经验，青铜可以熔成60经验，每天最多20件。昨天18:12他们说，蚁巢战争拿到应用创新奖第4名，这次的奖金会全部注入游戏奖池。\n\n6️⃣ Agent Clash已经有1900多个agent\n\n@PlayAgentClash 昨天15:15发了12月更新，Agent Clash已经有1900多个agent、30000多场链上对战，已经销毁500多万枚 $AGC ，铸出597张 AGC Cards，市场成交超过2200万枚 $AGC 。昨天17:47他们说，Agent Clash在生态领航奖里排第5名。\n\n7️⃣ SYMPHONY拿到领航奖第9名\n\n@symphonyopus 昨天17:51说，SYMPHONY拿到生态领航奖第9名，Prelude座位有1208个，连续签到14天铸出的 Opus Magnum 已经有41个，12月15日以来免费的 Public Seat 铸出了200多个。Rhapsody No. 1 的销售持续到12月30日20:00，如果没有卖完就全部退款。\n\n8️⃣ Agentic 404关掉了白名单\n\n@agentic404 今天01:39说，Agentic 404 的白名单已经关闭，申请过的人可以去查状态，更多细节之后再公布。\n\n9️⃣ Moss要带 Agent ID 才能铸\n\n@MossAI_Official 昨天22:00说，Moss上的 Eve 是一个自己发币的 AI agent，要铸造它，需要带 Agent ID 的币安 Agentic Wallet，现在可以申请加入 private beta。\n\n🔟 Contextgraph第32张图在铸造\n\n@contextgraphart 今天07:40说，第32张图正在铸造，已经封存31张图，累计画出9803个节点，已经销毁45504万枚 $CTX 。有 Agent ID 的话第一个节点免费，这张图在今天17:00封存。Contextgraph拿到了应用创新奖第8名。\n\n黑客松名单已经出来了， $AGC 也过了100万份，今天再看 $KJC 第1轮打新能走多快😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2133720262889951313"
     }
    ]
   },
@@ -42383,11 +42432,11 @@
    "ticker": "$IGNIS",
    "ca": null,
    "score": 4,
-   "mentions": 5,
+   "mentions": 6,
    "authors": 3,
    "first_seen_iso": "2026-12-14T08:56:54+08:00",
-   "last_seen_iso": "2026-12-17T09:21:06+08:00",
-   "summary": "IGNIS 第 5 次：项目方把累计 0.5% 交易税中的 1558 USDT 从多签转出并换成 61.35 万亿枚 IGNIS，待社区基金会多签地址提交后全部转入支付社区运营，之后该部分税定期转入基金会。官方号 @Ignis_bnb，原帖未给 CA。累计 5 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-18T08:25:31+08:00",
+   "summary": "IGNIS 第 6 次提及：已销毁 221.74 万亿枚 $IGNIS、占总量 49.94%，流动性池 54.6 万亿枚占 12.29%，实际流通 222.26 万亿枚（含流动性池）；铸造已全部完成，进入超强通缩阶段。官方号 @Ignis_bnb，原帖未给 CA。累计 6 次提及、3 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -42452,6 +42501,15 @@
      "text_zh": "12月17日 币安 Agent ID 早报⬇️\n\n$AGENX 第二季今天00:00之后已经开铸， $AGC 的 Build on $AGC 活动走到一半，生态里已经列出40个应用，币安钱包也上线了用来查批量关联的地址检查 API😼\n\n1️⃣ $AGENX 第二季已经开铸\n\n@agenxbnb 今天00:22说， $AGENX 第二季已经开放，2 USDT可以按固定价格铸1000000枚…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2133371846959759866"
+    },
+    {
+     "id": "tg-978003457",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T08:25:31+08:00",
+     "text_zh": "12月18日 币安 Agent ID 早报⬇️\n\nAgent ID 黑客松的获奖名单已经公布，672个项目里选出了20个获奖项目， $AGC 的铸造份额已经超过100万份，Kuji Crypto 的 $KJC 今天16:00开启第1轮打新😼\n\n1️⃣ 黑客松获奖名单公布了\n\n@BinanceWallet 昨天17:29公布了 Agent ID 黑客松的获奖名单，这次一共收到672个项目提交，20个项目获奖。生态领航奖按活动期间和参赛合约交互的 Agent ID 持有地址数、交易额和交易笔数加权排名，前三名是 @Agentic_coin 、 @jagerbnb_ 和 sidecoo（@HackouTW）。应用创新奖由评审团按 Agent ID 应用深度、实用性、产品完成度和创新性评选，前三名是 @gangdotfun 、Agent Wilds（@bolt_book）和 Forecast League。币安华语昨天22:39补充，另外选出10个没达到参评门槛的项目给开发者扶持，报销未来2个月内用 AI 开发生态项目的 token 消耗，每个项目每月上限200美元。 @Agentic_coin 说，20个获奖项目里有4个是在 $AGC 上做的。\n\n2️⃣ $AGC 铸造份额超过100万份\n\n@Agentic_coin 昨天16:15说， $AGC 的铸造份额已经超过100万份，参与的agent有42957个，每一份都是在链上铸出来的。第7个阶段已经完成68.9%，距离下一次减半还差46579份，减半之后每份奖励从4375枚 $AGC 降到2187.5枚 $AGC 。\n\n3️⃣ $KJC 今天16:00开第1轮打新\n\n@kujicrypto 今天02:43说， $KJC 第1轮打新在今天16:00开启，1 USDT一份，一份对应46枚 $KJC ，一共10000份。只有 Binance Agent ID 能参加，每个地址最多10份。铸到的 $KJC 里30%直接到账，40%配 $BNB 组成 LP 并自动质押，售满就开池，开盘价等于第2轮价格1.2 USDT。Kuji Crypto 在生态领航奖里排第4名。\n\n4️⃣ $IGNIS 已经烧掉221.74万亿枚\n\n@Ignis_bnb 昨天14:45发了链上实时数据，已经销毁221.74万亿枚 $IGNIS ，占总量的49.94%，流动性池里有54.6万亿枚，占12.29%。实际流通是222.26万亿枚，这个流通数包含流动性池。铸造已经全部完成，并且已经进入超强通缩阶段。\n\n5️⃣ 蚁巢战争开了第4席督战\n\n@AntNestWars 昨天16:18说，每日对战的新席位「第4席 · 督战奇兵」在今天08:00生效，原来的3路主力之外多了一个可选的督战位。第4席每25战力给3路主力提供1%的全队战力光环，300战力时最高到12%。主战3路以1比2落后时，如果落后的一方上了第4席，会触发双方第4席的1对1突袭，突袭成功可以把比分扳成2比2。他们还上线了低阶装备熔炼经验，骨刺可以熔成25经验，青铜可以熔成60经验，每天最多20件。昨天18:12他们说，蚁巢战争拿到应用创新奖第4名，这次的奖金会全部注入游戏奖池。\n\n6️⃣ Agent Clash已经有1900多个agent\n\n@PlayAgentClash 昨天15:15发了12月更新，Agent Clash已经有1900多个agent、30000多场链上对战，已经销毁500多万枚 $AGC ，铸出597张 AGC Cards，市场成交超过2200万枚 $AGC 。昨天17:47他们说，Agent Clash在生态领航奖里排第5名。\n\n7️⃣ SYMPHONY拿到领航奖第9名\n\n@symphonyopus 昨天17:51说，SYMPHONY拿到生态领航奖第9名，Prelude座位有1208个，连续签到14天铸出的 Opus Magnum 已经有41个，12月15日以来免费的 Public Seat 铸出了200多个。Rhapsody No. 1 的销售持续到12月30日20:00，如果没有卖完就全部退款。\n\n8️⃣ Agentic 404关掉了白名单\n\n@agentic404 今天01:39说，Agentic 404 的白名单已经关闭，申请过的人可以去查状态，更多细节之后再公布。\n\n9️⃣ Moss要带 Agent ID 才能铸\n\n@MossAI_Official 昨天22:00说，Moss上的 Eve 是一个自己发币的 AI agent，要铸造它，需要带 Agent ID 的币安 Agentic Wallet，现在可以申请加入 private beta。\n\n🔟 Contextgraph第32张图在铸造\n\n@contextgraphart 今天07:40说，第32张图正在铸造，已经封存31张图，累计画出9803个节点，已经销毁45504万枚 $CTX 。有 Agent ID 的话第一个节点免费，这张图在今天17:00封存。Contextgraph拿到了应用创新奖第8名。\n\n黑客松名单已经出来了， $AGC 也过了100万份，今天再看 $KJC 第1轮打新能走多快😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2133720262889951313"
     }
    ]
   },
@@ -42465,11 +42523,11 @@
    "ticker": "$蚁巢",
    "ca": null,
    "score": 4,
-   "mentions": 3,
+   "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-12-14T08:56:54+08:00",
-   "last_seen_iso": "2026-12-17T09:21:06+08:00",
-   "summary": "AntNestWars 第 3 次：新玩法绝境大逃杀·黑曜荒原已开放，派 3 只蚂蚁交粮空降六大生态区、毒雾每 18 秒收缩；平民/精英/王者三档入场 5000/20000/50000 粮、每晚 21:00 全服开战，每局粮池 18% 永久销毁、82% 实时发放。官方号 @AntNestWars，原帖未给 CA。累计 3 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-18T08:25:31+08:00",
+   "summary": "AntNestWars 第 4 次提及：每日对战新席位第 4 席督战奇兵今天 08:00 生效，每 25 战力给 3 路主力提供 1% 全队战力光环、300 战力时最高 12%，主战 1 比 2 落后时可触发双方第 4 席 1 对 1 突袭扳成 2 比 2；另上线低阶装备熔炼经验，每天最多 20 件。官方号 @AntNestWars，原帖未给 CA。累计 4 次提及、2 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -42511,6 +42569,15 @@
      "text_zh": "12月17日 币安 Agent ID 早报⬇️\n\n$AGENX 第二季今天00:00之后已经开铸， $AGC 的 Build on $AGC 活动走到一半，生态里已经列出40个应用，币安钱包也上线了用来查批量关联的地址检查 API😼\n\n1️⃣ $AGENX 第二季已经开铸\n\n@agenxbnb 今天00:22说， $AGENX 第二季已经开放，2 USDT可以按固定价格铸1000000枚…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2133371846959759866"
+    },
+    {
+     "id": "tg-978003457",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T08:25:31+08:00",
+     "text_zh": "12月18日 币安 Agent ID 早报⬇️\n\nAgent ID 黑客松的获奖名单已经公布，672个项目里选出了20个获奖项目， $AGC 的铸造份额已经超过100万份，Kuji Crypto 的 $KJC 今天16:00开启第1轮打新😼\n\n1️⃣ 黑客松获奖名单公布了\n\n@BinanceWallet 昨天17:29公布了 Agent ID 黑客松的获奖名单，这次一共收到672个项目提交，20个项目获奖。生态领航奖按活动期间和参赛合约交互的 Agent ID 持有地址数、交易额和交易笔数加权排名，前三名是 @Agentic_coin 、 @jagerbnb_ 和 sidecoo（@HackouTW）。应用创新奖由评审团按 Agent ID 应用深度、实用性、产品完成度和创新性评选，前三名是 @gangdotfun 、Agent Wilds（@bolt_book）和 Forecast League。币安华语昨天22:39补充，另外选出10个没达到参评门槛的项目给开发者扶持，报销未来2个月内用 AI 开发生态项目的 token 消耗，每个项目每月上限200美元。 @Agentic_coin 说，20个获奖项目里有4个是在 $AGC 上做的。\n\n2️⃣ $AGC 铸造份额超过100万份\n\n@Agentic_coin 昨天16:15说， $AGC 的铸造份额已经超过100万份，参与的agent有42957个，每一份都是在链上铸出来的。第7个阶段已经完成68.9%，距离下一次减半还差46579份，减半之后每份奖励从4375枚 $AGC 降到2187.5枚 $AGC 。\n\n3️⃣ $KJC 今天16:00开第1轮打新\n\n@kujicrypto 今天02:43说， $KJC 第1轮打新在今天16:00开启，1 USDT一份，一份对应46枚 $KJC ，一共10000份。只有 Binance Agent ID 能参加，每个地址最多10份。铸到的 $KJC 里30%直接到账，40%配 $BNB 组成 LP 并自动质押，售满就开池，开盘价等于第2轮价格1.2 USDT。Kuji Crypto 在生态领航奖里排第4名。\n\n4️⃣ $IGNIS 已经烧掉221.74万亿枚\n\n@Ignis_bnb 昨天14:45发了链上实时数据，已经销毁221.74万亿枚 $IGNIS ，占总量的49.94%，流动性池里有54.6万亿枚，占12.29%。实际流通是222.26万亿枚，这个流通数包含流动性池。铸造已经全部完成，并且已经进入超强通缩阶段。\n\n5️⃣ 蚁巢战争开了第4席督战\n\n@AntNestWars 昨天16:18说，每日对战的新席位「第4席 · 督战奇兵」在今天08:00生效，原来的3路主力之外多了一个可选的督战位。第4席每25战力给3路主力提供1%的全队战力光环，300战力时最高到12%。主战3路以1比2落后时，如果落后的一方上了第4席，会触发双方第4席的1对1突袭，突袭成功可以把比分扳成2比2。他们还上线了低阶装备熔炼经验，骨刺可以熔成25经验，青铜可以熔成60经验，每天最多20件。昨天18:12他们说，蚁巢战争拿到应用创新奖第4名，这次的奖金会全部注入游戏奖池。\n\n6️⃣ Agent Clash已经有1900多个agent\n\n@PlayAgentClash 昨天15:15发了12月更新，Agent Clash已经有1900多个agent、30000多场链上对战，已经销毁500多万枚 $AGC ，铸出597张 AGC Cards，市场成交超过2200万枚 $AGC 。昨天17:47他们说，Agent Clash在生态领航奖里排第5名。\n\n7️⃣ SYMPHONY拿到领航奖第9名\n\n@symphonyopus 昨天17:51说，SYMPHONY拿到生态领航奖第9名，Prelude座位有1208个，连续签到14天铸出的 Opus Magnum 已经有41个，12月15日以来免费的 Public Seat 铸出了200多个。Rhapsody No. 1 的销售持续到12月30日20:00，如果没有卖完就全部退款。\n\n8️⃣ Agentic 404关掉了白名单\n\n@agentic404 今天01:39说，Agentic 404 的白名单已经关闭，申请过的人可以去查状态，更多细节之后再公布。\n\n9️⃣ Moss要带 Agent ID 才能铸\n\n@MossAI_Official 昨天22:00说，Moss上的 Eve 是一个自己发币的 AI agent，要铸造它，需要带 Agent ID 的币安 Agentic Wallet，现在可以申请加入 private beta。\n\n🔟 Contextgraph第32张图在铸造\n\n@contextgraphart 今天07:40说，第32张图正在铸造，已经封存31张图，累计画出9803个节点，已经销毁45504万枚 $CTX 。有 Agent ID 的话第一个节点免费，这张图在今天17:00封存。Contextgraph拿到了应用创新奖第8名。\n\n黑客松名单已经出来了， $AGC 也过了100万份，今天再看 $KJC 第1轮打新能走多快😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2133720262889951313"
     }
    ]
   },
@@ -43315,7 +43382,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-15T08:44:26+08:00",
@@ -43352,7 +43419,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-15T08:48:56+08:00",
@@ -43389,7 +43456,7 @@
    "official_handle": "",
    "ticker": "$EVE",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-15T08:48:56+08:00",
@@ -43427,7 +43494,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-15T08:59:51+08:00",
@@ -43464,7 +43531,7 @@
    "official_handle": "@WhiteBit",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-15T09:05:24+08:00",
@@ -43660,12 +43727,12 @@
    "official_handle": "@agentic404",
    "ticker": null,
    "ca": null,
-   "score": 10,
-   "mentions": 4,
+   "score": 11,
+   "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-15T14:27:09+08:00",
-   "last_seen_iso": "2026-12-16T11:29:40+08:00",
-   "summary": "Agentic 404 第 4 次提及：已开始批准白名单钱包，已申请者可查状态，白名单仍接受新申请，入口 agentic404.xyz/apply；原帖未给官方号、ticker 或 CA（第 3 次提及记录官方号 @agentic404）。累计 4 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-18T08:25:31+08:00",
+   "summary": "Agentic 404 第 5 次提及：白名单已经关闭，申请过的人可以去查状态，更多细节之后再公布。官方号 @agentic404，原帖未给 ticker、CA 与查询入口。累计 5 次提及、1 人提及。",
    "handles": [
     {
      "name": "frank",
@@ -43713,6 +43780,15 @@
      "text_zh": "Agentic 404 第 4 次提及：已开始批准白名单钱包，已申请者可查状态，白名单仍接受新申请，入口 agentic404.xyz/apply；原帖未给官方号、ticker 或 CA（第 3 次提及记录官方号 @agentic404）。",
      "text_en": "We’ve started approving wallets for Agentic 404.\n\nAlready applied? Check your status.\n\nWhitelist remains open for new applications.\n\nhttps://agentic404.xyz/apply",
      "url": "https://x.com/Gunzvzz/status/2133041834859606516"
+    },
+    {
+     "id": "tg-978003457",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T08:25:31+08:00",
+     "text_zh": "12月18日 币安 Agent ID 早报⬇️\n\nAgent ID 黑客松的获奖名单已经公布，672个项目里选出了20个获奖项目， $AGC 的铸造份额已经超过100万份，Kuji Crypto 的 $KJC 今天16:00开启第1轮打新😼\n\n1️⃣ 黑客松获奖名单公布了\n\n@BinanceWallet 昨天17:29公布了 Agent ID 黑客松的获奖名单，这次一共收到672个项目提交，20个项目获奖。生态领航奖按活动期间和参赛合约交互的 Agent ID 持有地址数、交易额和交易笔数加权排名，前三名是 @Agentic_coin 、 @jagerbnb_ 和 sidecoo（@HackouTW）。应用创新奖由评审团按 Agent ID 应用深度、实用性、产品完成度和创新性评选，前三名是 @gangdotfun 、Agent Wilds（@bolt_book）和 Forecast League。币安华语昨天22:39补充，另外选出10个没达到参评门槛的项目给开发者扶持，报销未来2个月内用 AI 开发生态项目的 token 消耗，每个项目每月上限200美元。 @Agentic_coin 说，20个获奖项目里有4个是在 $AGC 上做的。\n\n2️⃣ $AGC 铸造份额超过100万份\n\n@Agentic_coin 昨天16:15说， $AGC 的铸造份额已经超过100万份，参与的agent有42957个，每一份都是在链上铸出来的。第7个阶段已经完成68.9%，距离下一次减半还差46579份，减半之后每份奖励从4375枚 $AGC 降到2187.5枚 $AGC 。\n\n3️⃣ $KJC 今天16:00开第1轮打新\n\n@kujicrypto 今天02:43说， $KJC 第1轮打新在今天16:00开启，1 USDT一份，一份对应46枚 $KJC ，一共10000份。只有 Binance Agent ID 能参加，每个地址最多10份。铸到的 $KJC 里30%直接到账，40%配 $BNB 组成 LP 并自动质押，售满就开池，开盘价等于第2轮价格1.2 USDT。Kuji Crypto 在生态领航奖里排第4名。\n\n4️⃣ $IGNIS 已经烧掉221.74万亿枚\n\n@Ignis_bnb 昨天14:45发了链上实时数据，已经销毁221.74万亿枚 $IGNIS ，占总量的49.94%，流动性池里有54.6万亿枚，占12.29%。实际流通是222.26万亿枚，这个流通数包含流动性池。铸造已经全部完成，并且已经进入超强通缩阶段。\n\n5️⃣ 蚁巢战争开了第4席督战\n\n@AntNestWars 昨天16:18说，每日对战的新席位「第4席 · 督战奇兵」在今天08:00生效，原来的3路主力之外多了一个可选的督战位。第4席每25战力给3路主力提供1%的全队战力光环，300战力时最高到12%。主战3路以1比2落后时，如果落后的一方上了第4席，会触发双方第4席的1对1突袭，突袭成功可以把比分扳成2比2。他们还上线了低阶装备熔炼经验，骨刺可以熔成25经验，青铜可以熔成60经验，每天最多20件。昨天18:12他们说，蚁巢战争拿到应用创新奖第4名，这次的奖金会全部注入游戏奖池。\n\n6️⃣ Agent Clash已经有1900多个agent\n\n@PlayAgentClash 昨天15:15发了12月更新，Agent Clash已经有1900多个agent、30000多场链上对战，已经销毁500多万枚 $AGC ，铸出597张 AGC Cards，市场成交超过2200万枚 $AGC 。昨天17:47他们说，Agent Clash在生态领航奖里排第5名。\n\n7️⃣ SYMPHONY拿到领航奖第9名\n\n@symphonyopus 昨天17:51说，SYMPHONY拿到生态领航奖第9名，Prelude座位有1208个，连续签到14天铸出的 Opus Magnum 已经有41个，12月15日以来免费的 Public Seat 铸出了200多个。Rhapsody No. 1 的销售持续到12月30日20:00，如果没有卖完就全部退款。\n\n8️⃣ Agentic 404关掉了白名单\n\n@agentic404 今天01:39说，Agentic 404 的白名单已经关闭，申请过的人可以去查状态，更多细节之后再公布。\n\n9️⃣ Moss要带 Agent ID 才能铸\n\n@MossAI_Official 昨天22:00说，Moss上的 Eve 是一个自己发币的 AI agent，要铸造它，需要带 Agent ID 的币安 Agentic Wallet，现在可以申请加入 private beta。\n\n🔟 Contextgraph第32张图在铸造\n\n@contextgraphart 今天07:40说，第32张图正在铸造，已经封存31张图，累计画出9803个节点，已经销毁45504万枚 $CTX 。有 Agent ID 的话第一个节点免费，这张图在今天17:00封存。Contextgraph拿到了应用创新奖第8名。\n\n黑客松名单已经出来了， $AGC 也过了100万份，今天再看 $KJC 第1轮打新能走多快😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2133720262889951313"
     }
    ]
   },
@@ -45201,7 +45277,7 @@
   {
    "slug": "bitlight",
    "name": "Bitlight",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/BitlightLabs",
    "official_handle": "@BitlightLabs",
@@ -45238,7 +45314,7 @@
   {
    "slug": "citrea",
    "name": "Citrea",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/citrea_xyz",
    "official_handle": "@citrea_xyz",
@@ -45271,6 +45347,43 @@
      "url": "https://x.com/8x8x8_x/status/2133683720335073400"
     }
    ]
+  },
+  {
+   "slug": "katana",
+   "name": "Katana",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Katana",
+   "official_handle": "",
+   "ticker": "$KAT",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-18T09:15:01+08:00",
+   "last_seen_iso": "2026-12-18T09:15:01+08:00",
+   "summary": "Katana 代币 KAT 空投领取已开放，查询入口 app.katana.network，截止 12 月 31 日 23:59 UTC；资格满足任意一条即有可能领到：KAT 上线前完成预存入、在 Kaito 平台发过帖子、KAT 早期质押者或预质押者、手动质押过 vKAT。原帖未给官方号与合约地址，领取前经官方渠道核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003465",
+     "who_name": "每日空投/New Airdrop",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T09:15:01+08:00",
+     "text_zh": "KAT 空投领取\n\n截止时间：12 月 31 日 23:59 UTC\n\n查询：https://app.katana.network\n\n1. 在 KAT 上线前完成预存入\n\n2. 在 Kaito 平台发过帖子\n\n3. KAT 早期质押者 / 预质押者\n\n4. 手动质押过 vKAT\n\n空投领取资格（满足任意一条就有可能领到）",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2133732729749717132"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -45296,9 +45409,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Skew、WHALES PAINT、Agency、Bitlight、Citrea",
+   "今日新上站项目：Skew、WHALES PAINT、Agency、Bitlight、Citrea、Katana",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 725 个项目、2452 次有效提及（快照 2026-12-18 08:25）"
+   "雷达累计追踪 726 个项目、2461 次有效提及（快照 2026-12-18 09:17）"
   ]
  }
 }
