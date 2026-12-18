@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-18T09:17:18+08:00",
+ "generated_at_iso": "2026-12-18T10:43:38+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -3146,12 +3146,12 @@
    "official_handle": "@OrdVibeHQ",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 3,
-   "authors": 3,
+   "score": 3,
+   "mentions": 4,
+   "authors": 4,
    "first_seen_iso": "2026-12-07T11:41:36+08:00",
-   "last_seen_iso": "2026-12-09T09:13:02+08:00",
-   "summary": "Vibe Coders 新项目首提：比特币开源抗量子加锁工具（Dev @OrdVibeHQ / @ItsSmokeDev），第一波 150 张免费 mint 已打完、ord.net 地板 45000 sats（约 21U）；第二波 2850 张 12 月 16 日凌晨 1 点开打，持有第一波有白单；官网 ordvibehq.com。二姐（@erjie22）12/08 10:44 第 2 次提及（新提及者）：10 个 GTD 白单名额抽给粉丝（每钱包 2 个代币，关注 @OrdVibeHQ 与 @erjie22 并留言参与）；同一系列可在 BTC 与 Robinhood 两链二选一 mint、Robinhood 版可销毁换成 BTC 铭文（入口 ordvibehq.com/wl）；每枚盖父铭文 #126739508 印章防伪；Wave 01 持有人每枚送 1 个空投加 1 个 GTD 白单；团队在做格斗游戏 VIBE PRIME 3D。Vibe Coders 第 3 次提及：第二波共 2850 个免费铸造（比特币主链 ord.net 1850 个、Robinhood 链 OpenSea 1000 个，二选一），白名单 12 月 15 日 23:00 先打、公开铸造 12 月 16 日 00:00 开、每钱包最多 3 个；铸造价 0，比特币侧需付 ord.net 固定 2000 聪平台费加矿工费；多位博主在抽第二波 GTD 白名单。累计 3 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-18T09:40:38+08:00",
+   "summary": "Vibe Coders 新项目首提：比特币开源抗量子加锁工具（Dev @OrdVibeHQ / @ItsSmokeDev），第一波 150 张免费 mint 已打完、ord.net 地板 45000 sats（约 21U）；第二波 2850 张 12 月 16 日凌晨 1 点开打，持有第一波有白单；官网 ordvibehq.com。二姐（@erjie22）12/08 10:44 第 2 次提及（新提及者）：10 个 GTD 白单名额抽给粉丝（每钱包 2 个代币，关注 @OrdVibeHQ 与 @erjie22 并留言参与）；同一系列可在 BTC 与 Robinhood 两链二选一 mint、Robinhood 版可销毁换成 BTC 铭文（入口 ordvibehq.com/wl）；每枚盖父铭文 #126739508 印章防伪；Wave 01 持有人每枚送 1 个空投加 1 个 GTD 白单；团队在做格斗游戏 VIBE PRIME 3D。Vibe Coders 第 3 次提及：第二波共 2850 个免费铸造（比特币主链 ord.net 1850 个、Robinhood 链 OpenSea 1000 个，二选一），白名单 12 月 15 日 23:00 先打、公开铸造 12 月 16 日 00:00 开、每钱包最多 3 个；铸造价 0，比特币侧需付 ord.net 固定 2000 聪平台费加矿工费；多位博主在抽第二波 GTD 白名单。累计 3 次提及、3 人提及。Vibe Coders 第 4 次提及（帖内称 OrdVibe，官方号 @OrdVibeHQ）：今晚 12 月 18 日 23:00 开 GTD 白单、明日 12 月 19 日 00:00 北京时间开公开轮先到先得，GTD 与公开轮均免费；Robinhood 链只付 gas，BTC 侧 NFT 免费但需约 0.9 美元平台费加矿工费。原帖未给铸造入口、ticker 与合约地址，参与前经官方号核对入口。",
    "handles": [
     {
      "name": "xxlb_",
@@ -3164,6 +3164,10 @@
     {
      "name": "_mlnbro",
      "id": ""
+    },
+    {
+     "name": "二姐",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -3199,6 +3203,15 @@
      "text_zh": "兄弟们，The Eyes 开打之后，这几天比特币上又冒出来几个免费或者低成本的铸造，我整理了4个现在还能参与或者马上要开的，有已经在公开打的，也有还在放白名单的，想蹲免费铸造的可以按顺序看一遍。\n\n1️⃣ Quantum Koala 公开铸造已经开了\n\n@Quantum_koala01 是比特币上的5000只像素考拉，今天早上07:00公开铸造已经开了，不用白名单，每个钱包最多5只。\n官号说是免费铸造，不过官网上一查，打到自己 bc1p 钱包1只大约要6356聪，打进量子金库1只大约要8810聪，按现在的 $BTC 价格算大概3到4美元。\n官网接口显示目前才铸了5只，还有4991只没人打，几乎没人抢，打完之后会去 Ord Dropz 开二级。\n\n2️⃣ RGBVOX 12月11日晚上开铸\n\n@RGBVOX 是比特币 RGB 上的体素头像，总量6666个，里面有80个1/1，12月11日22:00开铸。\n官网的 Decode the Vox 玩法是先解开角色的3条线索，再连上 X 关注官号、给抽奖帖点赞转发，最后提交钱包报名。\n铸造当天会抽20个荣誉1/1空投出去，没抽中的也会拿到免费铸造的白名单。按 eth116688 的说法，白名单铸造只要1800聪封装费，公售是5美元加封装费。\n\n3️⃣ Qrystal 白名单还剩一大半\n\n@QrystalRGB 是比特币 RGB 上的21000颗抗量子水晶，白名单只有420个名额，每个地址能免费打5个。\n官网写的是没有截止日期，420个名额填满就停止登记，然后开大约24小时的白名单铸造窗口。\n今天早上08:20官网接口显示登记了46个，还剩374个。登记方式是引用官号置顶帖并在帖子里写上自己的 $BTC 地址，再把引用帖链接交到白名单页。\n白名单免费，但网络费和锁在金库里的聪还是要出，公开铸造每个大约6430聪。\n\n4️⃣ Vibe Coders 第二波12月15日开打\n\n@OrdVibeHQ 第一波只有150个，第二波一共2850个免费铸造，其中1850个在比特币主链的 ord.net 上打，1000个在 Robinhood 链的 OpenSea 上打，两边只能选一边。\n白名单在12月15日23:00先打，公开铸造在12月16日00:00开，每个钱包最多3个。铸造价是0，比特币这边要付 ord.net 固定的2000聪平台费加矿工费。\n最近好几位博主都在抽第二波的 GTD 白名单，想要名额的可以去碰碰运气。\n\nThe Eyes 今天早上06:00开了白名单铸造，官号说公开铸造在09:00开，不过算上铭刻费和平台费一个要11美元左右，官号也发帖承认有人看到的铭刻成本比预期高。\n另一边 QuantomGrid 公开铸造也开着，但公开价每个5000聪，只有 GTD 那档是免费的。\n\n这几天量子铭文这条线的免费铸造确实一个接一个，不过说是免费，网络费和平台费加起来还是要算一下，我自己会先盯着白名单还能登记的 Qrystal 和周五开铸的 RGBVOX😼\n\n#Bitcoin #Ordinals #RGB\n@Quantum_koala01 @RGBVOX @QrystalRGB @OrdVibeHQ",
      "text_en": "Vibe Coders 第 3 次提及（melo₿oy｜甜瓜男孩 @_mlnbro）：第二波共 2850 个免费铸造（比特币主链 ord.net 1850 个、Robinhood 链 OpenSea 1000 个，二选一），白名单 12 月 15 日 23:00 先打、公开铸造 12 月 16 日 00:00 开、每钱包最多 3 个；铸造价 0，比特币侧需付 ord.net 固定 2000 聪平台费加矿工费；多位博主在抽第二波 GTD 白名单。",
      "url": "https://x.com/_mlnbro/status/2130470737769386063"
+    },
+    {
+     "id": "tg-978003467",
+     "who_name": "二姐",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T09:40:38+08:00",
+     "text_zh": "这个 OrdVibe 这个开打，GTD、公开轮都是免费的。\n\n只是公开轮是先到先得，需要抢。Robinhood 链打支付gas，BTC上打：NFT免费，但是需要约 $0.9的平台费+ 矿工费约（这个得看链上堵不堵）\n\n今晚 23:00 开 GTD 白单，。明天 00:00（北京时间）开公开轮。\n\n@OrdVibeHQ",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2133739172259344464"
     }
    ]
   },
@@ -35562,7 +35575,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 12,
+   "score": 9,
    "mentions": 40,
    "authors": 8,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -37113,7 +37126,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 1,
    "first_seen_iso": "2026-11-07T18:52:06+08:00",
@@ -43140,7 +43153,7 @@
    "official_handle": "@conso_xyz",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-14T22:22:16+08:00",
@@ -45351,7 +45364,7 @@
   {
    "slug": "katana",
    "name": "Katana",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Katana",
    "official_handle": "",
@@ -45384,6 +45397,44 @@
      "url": "https://x.com/yujuhao/status/2133732729749717132"
     }
    ]
+  },
+  {
+   "slug": "quota-ai",
+   "name": "Quota AI",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/try_quotai",
+   "official_handle": "@try_quotai",
+   "ticker": "$QUOTA",
+   "ca": "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-18T10:41:55+08:00",
+   "last_seen_iso": "2026-12-18T10:41:55+08:00",
+   "summary": "Quota AI（官方号 @try_quotai）新项目首提：$QUOTA，定位为把闲置 AI 订阅变现的平台，博主给出 Solana 合约地址（pump 后缀）；TG 正文被截断、X 原帖在冷却期未能全文核实，机制与参与方式待核，交易前经官方号核对合约、勿向仿冒页面付款或签名。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003481",
+     "who_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T10:41:55+08:00",
+     "text_zh": "$QUOTA AI时代首个闲置订阅变现平台｜把闲置的 AI 订阅变成收益 | @try_quotai \n\nCA: BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump \n\n熊市行情我找一级项目也偏谨慎了，只有那向有识别度，有背书，以及能真实解决市场痛点的会是我选币原则 \n\n🗞️ 我说下 $QUOTA 的几个关注词条： \n\n1）DEV：@z0tho…",
+     "text_en": "",
+     "url": "https://x.com/btc2ai/status/2133754598930428386"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -45396,22 +45447,22 @@
     "focus_question": "halfface 第 3 次提及：用昵称生成的链上头像 NFT，博主称 mint 几个看看，入口 halfface.app，当前 gas 约 1U；原帖未给官方号、ticker 或 CA，参与前先经官方渠道核对入口并算清 gas 成本。"
    },
    {
-    "slug": "primus",
-    "name": "Primus",
-    "archetype": "mechanism · early",
-    "focus_question": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。"
-   },
-   {
     "slug": "primordia",
     "name": "Primordia",
     "archetype": "mint · mechanism",
     "focus_question": "Primordia 第 4 次提及：Ink 链活体 NFT，总量 2500 个、1 枚代币对应 1 个 NFT，铸造日期待定，博主提示优先争取白名单；官方号 @PrimordiaInk，创作者 @smolemaru。"
+   },
+   {
+    "slug": "boros",
+    "name": "BOROS",
+    "archetype": "early · mechanism",
+    "focus_question": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Skew、WHALES PAINT、Agency、Bitlight、Citrea、Katana",
+   "今日新上站项目：Skew、WHALES PAINT、Agency、Bitlight、Citrea、Katana、Quota AI",
    "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 726 个项目、2461 次有效提及（快照 2026-12-18 09:17）"
+   "雷达累计追踪 727 个项目、2463 次有效提及（快照 2026-12-18 10:43）"
   ]
  }
 }
