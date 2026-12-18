@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-19T00:00:26+08:00",
+ "generated_at_iso": "2026-12-19T00:16:20+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -45905,7 +45905,7 @@
   {
    "slug": "gobull",
    "name": "GoBull",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/GoBull_AI",
    "official_handle": "@GoBull_AI",
@@ -45938,6 +45938,43 @@
      "url": "https://x.com/Gunzvzz/status/2133955126469837129"
     }
    ]
+  },
+  {
+   "slug": "stoxes",
+   "name": "Stoxes",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Stoxes",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-19T00:15:09+08:00",
+   "last_seen_iso": "2026-12-19T00:15:09+08:00",
+   "summary": "Stoxes 已可在 BNB Chain 发射代币并把交易税费赠予任意 X 账号：stoxes.fun/create 建币、与代币化股票配对、选 Gift 金库填 X handle 并定税率，税费直入对方金库、在 stoxes.fun/claim 登录 X 领取；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Hovz.",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003673",
+     "who_name": "Hovz.",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T00:15:09+08:00",
+     "text_zh": "Stoxes 已可在 BNB Chain 发射代币并把交易税费赠予任意 X 账号：stoxes.fun/create 建币、与代币化股票配对、选 Gift 金库填 X handle 并定税率，税费直入对方金库、在 stoxes.fun/claim 登录 X 领取；原帖未给官方号、ticker 或 CA。",
+     "text_en": "You can now launch a token on Stoxes and gift trading fees directly to any account on X.\n\nHere is how it works on @BNBCHAIN:\n\n1. Go to https://stoxes.fun/create and set up your token\n2. Pair it with any tokenized stock\n3. Select the Gift vault and enter any X handle\n4. Choose any tax rate you want, or pick a Non Tax token for 0%\n5. Launch in one confirmation\n\nEvery trade routes the tax straight into a vault for that X account to claim at https://stoxes.fun/claim by signing in with X.\n\nWho are you gifting fees to first?",
+     "url": "https://x.com/Hovz0217/status/2133959243468583287"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -45963,8 +46000,9 @@
    }
   ],
   "overnight_changes": [
+   "今日新上站项目：Stoxes",
    "当前热度最高：Primordia（指数 15，5 次提及）",
-   "雷达累计追踪 736 个项目、2490 次有效提及（快照 2026-12-19 00:00）"
+   "雷达累计追踪 737 个项目、2491 次有效提及（快照 2026-12-19 00:16）"
   ]
  }
 }
