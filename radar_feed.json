@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-18T20:27:58+08:00",
+ "generated_at_iso": "2026-12-18T23:45:59+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -6133,7 +6133,7 @@
    "official_handle": "@Nylum_xyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 6,
    "authors": 3,
    "first_seen_iso": "2026-12-05T06:56:16+08:00",
@@ -14052,7 +14052,7 @@
    "official_handle": "@secretwiz_rgb",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 14,
    "authors": 2,
    "first_seen_iso": "2026-11-26T05:54:09+08:00",
@@ -30579,7 +30579,7 @@
    "official_handle": "@flapdotsh",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-11-11T15:29:45+08:00",
@@ -33808,7 +33808,7 @@
    "official_handle": "@GenLayer",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 10,
    "authors": 4,
    "first_seen_iso": "2026-11-08T19:12:25+08:00",
@@ -35678,7 +35678,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 12,
+   "score": 9,
    "mentions": 41,
    "authors": 8,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -36770,7 +36770,7 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 43,
    "authors": 7,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
@@ -40709,7 +40709,7 @@
    "official_handle": "@teneo_protocol",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-11T15:32:09+08:00",
@@ -43944,7 +43944,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-15T17:01:01+08:00",
@@ -44082,7 +44082,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-15T21:14:23+08:00",
@@ -44120,7 +44120,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 13,
+   "score": 0,
    "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-12-15T21:49:04+08:00",
@@ -44176,7 +44176,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-15T22:43:58+08:00",
@@ -44214,7 +44214,7 @@
    "official_handle": "@hey_its_doodoo",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-15T23:20:38+08:00",
@@ -44983,12 +44983,12 @@
    "official_handle": "@PrimordiaInk",
    "ticker": null,
    "ca": null,
-   "score": 12,
-   "mentions": 4,
+   "score": 15,
+   "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-17T12:36:01+08:00",
-   "last_seen_iso": "2026-12-17T18:37:34+08:00",
-   "summary": "Primordia 第 4 次提及：Ink 链活体 NFT，总量 2500 个、1 枚代币对应 1 个 NFT，铸造日期待定，博主提示优先争取白名单；官方号 @PrimordiaInk，创作者 @smolemaru。累计 4 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-18T20:45:31+08:00",
+   "summary": "Primordia 第 5 次提及：官方确认 Zaibatsu Wagies 持仓可获 Primordia 优先铸造权（非 Free Mint），每钱包限 1 个名额、多枚不叠加，公众前 15 分钟有高额防狙击费；铸造在 Ink 链需备 ETH，合约钱包不在范围内，官方号 @PrimordiaInk。累计 5 次提及、1 人提及。",
    "handles": [
     {
      "name": "Kithe",
@@ -45037,6 +45037,15 @@
      "text_zh": "Primordia 第 4 次提及：Ink 链活体 NFT，总量 2500 个、1 枚代币对应 1 个 NFT，铸造日期待定，博主提示优先争取白名单；官方号 @PrimordiaInk，创作者 @smolemaru。",
      "text_en": "early alpha!\n\n@PrimordiaInk, the first living NFTs by @smolemaru \n\n- 2500 supply\n- 1 token = 1 nft (similar to Thinkers)\n- mint date tba\n\nwhy you should prioritize wl:\n\nit's launching on ink chain, which recently announced its token. this could bring more activity and volume to the chain.\n\nthe founder is also an OG web3 developer who created zaibatsu wagies, ATH of 0.285 eth,  current floor is around $66.\n\ndon’t fade this.",
      "url": "https://x.com/jonze100/status/2133511908745445772"
+    },
+    {
+     "id": "tg-978003627",
+     "who_name": "LiuXing",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T20:45:31+08:00",
+     "text_zh": "昨天发推猜 @ZaibatsuWagies 会给 @PrimordiaInk 赋能，今天官方直接实锤了。这波预判，兄弟们都跟上了吧\n\n最早发那篇介绍的时候，Wagies 地板才 0.026 ETH，现在地板0.0688，差价吃到了，新项目的优先铸造权也到手了，妥妥的既吃又拿\n\n官方里的几个细节看一下，别白忙活：\n\n• 不是 Free Mint，是优先铸造权，公众前 15 分钟要交高额防狙击费 \n• 每钱包限 1 个名额，多个 Wagies 堆一起不叠加\n• 铸造在 Ink 链，提前备好 ETH；合约钱包不在范围内，加不了 Ink 的赶紧转去 MetaMask 或 Rabby\n\n至于现在是继续持有拿白打新，还是趁热直接变现，兄弟们自己定夺哈，格局还是落袋各有各的玩法",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2133906497403064412"
     }
    ]
   },
@@ -45547,12 +45556,12 @@
    "official_handle": "@try_quotai",
    "ticker": "$QUOTA",
    "ca": "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump",
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-18T10:41:55+08:00",
-   "last_seen_iso": "2026-12-18T10:41:55+08:00",
-   "summary": "Quota AI（官方号 @try_quotai）新项目首提：$QUOTA，定位为把闲置 AI 订阅变现的平台，博主给出 Solana 合约地址（pump 后缀）；TG 正文被截断、X 原帖在冷却期未能全文核实，机制与参与方式待核，交易前经官方号核对合约、勿向仿冒页面付款或签名。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-18T21:36:24+08:00",
+   "summary": "Quota AI 第2次提及（高风险）：Claude 已在 QUOTA 上线，连接 Claude 订阅后共用同一 QUOTA key，自己优先、闲置时服务付费请求赚 $QUOTA，API 已有 5 个 Claude 模型，Gemini 与 Grok 待接入；首提给出的 pump 后缀合约未经官方号 @try_quotai 核对，连接订阅或交易前先经官方渠道确认，勿向仿冒页面授权或签名。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "Crypto北斗 · ᵃˡᵖʰᵃ",
@@ -45562,7 +45571,8 @@
    "tags": [
     "CA",
     "early",
-    "high-risk"
+    "high-risk",
+    "mechanism"
    ],
    "tweets": [
     {
@@ -45573,6 +45583,15 @@
      "text_zh": "$QUOTA AI时代首个闲置订阅变现平台｜把闲置的 AI 订阅变成收益 | @try_quotai \n\nCA: BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump \n\n熊市行情我找一级项目也偏谨慎了，只有那向有识别度，有背书，以及能真实解决市场痛点的会是我选币原则 \n\n🗞️ 我说下 $QUOTA 的几个关注词条： \n\n1）DEV：@z0tho…",
      "text_en": "",
      "url": "https://x.com/btc2ai/status/2133754598930428386"
+    },
+    {
+     "id": "tg-978003642",
+     "who_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T21:36:24+08:00",
+     "text_zh": "Quota AI 第2次提及（高风险）：Claude 已在 QUOTA 上线，连接 Claude 订阅后共用同一 QUOTA key，自己优先、闲置时服务付费请求赚 $QUOTA，API 已有 5 个 Claude 模型，Gemini 与 Grok 待接入；首提给出的 pump 后缀合约未经官方号 @try_quotai 核对，连接订阅或交易前先经官方渠道确认，勿向仿冒页面授权或签名。",
+     "text_en": "Claude is live on QUOTA 🔥\n\nConnect your Claude plan and it runs on the same QUOTA key as your other plans. Your use goes first. Idle time serves paid requests and earns $QUOTA.\n\n5 Claude models on the API. Gemini and Grok are next.\n\nhttps://t.co/tZNECreRDs",
+     "url": "https://x.com/btc2ai/status/2133919303745642934"
     }
    ]
   },
@@ -45774,7 +45793,7 @@
   {
    "slug": "npc",
    "name": "NPC",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=NPC",
    "official_handle": "",
@@ -45808,34 +45827,71 @@
      "url": "https://x.com/nineteen_888/status/2133896880832864334"
     }
    ]
+  },
+  {
+   "slug": "gm1",
+   "name": "GM1",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=GM1",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-18T23:45:01+08:00",
+   "last_seen_iso": "2026-12-18T23:45:01+08:00",
+   "summary": "GM1 是 NeoSoul 旗下即将上线的 AI 驱动 RWA 财富管理平台，通过链上 Vault 结合真实世界资产、专业投资策略与 AI 智能执行做资产配置；原帖未给 GM1 官方号、ticker、CA 或入口，母品牌官方号为 @NeoSoulAI。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "无颜",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003665",
+     "who_name": "无颜",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-18T23:45:01+08:00",
+     "text_zh": "感谢 NeoSoul  @NeoSoulAI  寄来的圣诞节礼物🎁，像我们长期在电脑面前工作的确实需要护颈，有心了\n\n另外 NeoSoul 旗下 AI 驱动的 RWA 财富管理平台 GM1 即将上线，通过链上 Vault 将真实世界资产、专业投资策略与 AI 智能执行相结合，为用户提供更加透明、高效、可及的资产配置与长期财富管理机会。…",
+     "text_en": "",
+     "url": "https://x.com/WY_mask/status/2133951673181647216"
+    }
+   ]
   }
  ],
  "morning_brief": {
   "date": "2026/12/18",
   "top3_focus": [
    {
-    "slug": "halfface",
-    "name": "halfface",
-    "archetype": "mint · early",
-    "focus_question": "halfface 第 3 次提及：用昵称生成的链上头像 NFT，博主称 mint 几个看看，入口 halfface.app，当前 gas 约 1U；原帖未给官方号、ticker 或 CA，参与前先经官方渠道核对入口并算清 gas 成本。"
+    "slug": "primordia",
+    "name": "Primordia",
+    "archetype": "mint · mechanism",
+    "focus_question": "Primordia 第 5 次提及：官方确认 Zaibatsu Wagies 持仓可获 Primordia 优先铸造权（非 Free Mint），每钱包限 1 个名额、多枚不叠加，公众前 15 分钟有高额防狙击费；铸造在 Ink 链需备 ETH，合约钱包不在范围内，官方号 @PrimordiaInk。"
+   },
+   {
+    "slug": "bullshot",
+    "name": "Bullshot",
+    "archetype": "early · mechanism",
+    "focus_question": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。"
    },
    {
     "slug": "primus",
     "name": "Primus",
     "archetype": "mechanism · early",
     "focus_question": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。"
-   },
-   {
-    "slug": "primordia",
-    "name": "Primordia",
-    "archetype": "mint · mechanism",
-    "focus_question": "Primordia 第 4 次提及：Ink 链活体 NFT，总量 2500 个、1 枚代币对应 1 个 NFT，铸造日期待定，博主提示优先争取白名单；官方号 @PrimordiaInk，创作者 @smolemaru。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Skew、WHALES PAINT、Agency、Bitlight、Citrea、Katana、Quota AI、Auric Network、TRUE AI、YOM、CleanWire、Quantinks、NPC",
-   "当前热度最高：halfface（指数 13，3 次提及）",
-   "雷达累计追踪 733 个项目、2485 次有效提及（快照 2026-12-18 20:27）"
+   "今日新上站项目：Skew、WHALES PAINT、Agency、Bitlight、Citrea、Katana、Quota AI、Auric Network、TRUE AI、YOM、CleanWire、Quantinks、NPC、GM1",
+   "当前热度最高：Primordia（指数 15，5 次提及）",
+   "雷达累计追踪 734 个项目、2488 次有效提及（快照 2026-12-18 23:45）"
   ]
  }
 }
