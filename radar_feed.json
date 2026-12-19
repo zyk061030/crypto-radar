@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-19T08:37:38+08:00",
+ "generated_at_iso": "2026-12-19T10:34:13+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -13283,7 +13283,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-11-27T14:16:00+08:00",
@@ -32536,7 +32536,7 @@
    "official_handle": "@Bullshot911",
    "ticker": null,
    "ca": null,
-   "score": 10,
+   "score": 9,
    "mentions": 22,
    "authors": 2,
    "first_seen_iso": "2026-11-09T13:16:30+08:00",
@@ -33911,7 +33911,7 @@
    "official_handle": "@GenLayer",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 10,
    "authors": 4,
    "first_seen_iso": "2026-11-08T19:12:25+08:00",
@@ -43444,7 +43444,7 @@
    "official_handle": "@conso_xyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-14T22:22:16+08:00",
@@ -44543,7 +44543,7 @@
    "official_handle": "@AI_SlopRH",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-16T10:29:25+08:00",
@@ -45932,12 +45932,12 @@
    "official_handle": "@quantinks",
    "ticker": null,
    "ca": null,
-   "score": 4,
-   "mentions": 2,
+   "score": 8,
+   "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-18T20:01:25+08:00",
-   "last_seen_iso": "2026-12-18T20:01:52+08:00",
-   "summary": "Quantinks 第 2 次提及：Chuk$ 自述已加入 @quantinks 白名单，称 4,444 台量子计算机以文本绘制、全部存储在 Ink 上，白名单入口 quantinks.xyz/?wl；本条首次在原帖出现官方号 @quantinks，无 ticker/CA，参与前先经官方号核对入口、勿向仿冒页面签名或付款。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-19T09:27:39+08:00",
+   "summary": "Quantinks 第 4 次提及：frank 自述已加入 @quantinks 白名单，称 4,444 台量子计算机以文本绘制、全部存储在 Ink 上，白名单入口 quantinks.xyz/?wl；无 ticker/CA，参与前先经官方号核对入口、勿向仿冒页面签名或付款。累计 4 次提及、1 人提及。",
    "handles": [
     {
      "name": "Chuk$",
@@ -45967,6 +45967,24 @@
      "text_zh": "Quantinks 第 2 次提及：Chuk$ 自述已加入 @quantinks 白名单，称 4,444 台量子计算机以文本绘制、全部存储在 Ink 上，白名单入口 quantinks.xyz/?wl；本条首次在原帖出现官方号 @quantinks，无 ticker/CA，参与前先经官方号核对入口、勿向仿冒页面签名或付款。",
      "text_en": "I just joined the @quantinks whitelist.\n\n4,444 quantum computers, drawn in text and stored entirely on Ink.\n\nhttps://www.quantinks.xyz/?wl",
      "url": "https://x.com/0xdonchuks/status/2133895507709775943"
+    },
+    {
+     "id": "tg-978003729",
+     "who_name": "frank",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T09:26:54+08:00",
+     "text_zh": "Quantinks 第 3 次提及：frank 转推称 4444 quant 即将在 Ink（@ink）推出，白名单入口 Quantinks.xyz；官方号 @quantinks 已由第 2 次提及确认，无 ticker/CA，参与前先经官方号核对入口、勿向仿冒页面签名或付款。",
+     "text_en": "4444 quant coming on @ink\n\nGet whitelist :- https://Quantinks.xyz",
+     "url": "https://x.com/Gunzvzz/status/2134098102999290090"
+    },
+    {
+     "id": "tg-978003730",
+     "who_name": "frank",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T09:27:39+08:00",
+     "text_zh": "Quantinks 第 4 次提及：frank 自述已加入 @quantinks 白名单，称 4,444 台量子计算机以文本绘制、全部存储在 Ink 上，白名单入口 quantinks.xyz/?wl；无 ticker/CA，参与前先经官方号核对入口、勿向仿冒页面签名或付款。",
+     "text_en": "I just joined the @quantinks whitelist.\n\n4,444 quantum computers, drawn in text and stored entirely on Ink.\n\nhttps://www.quantinks.xyz/?wl",
+     "url": "https://x.com/Gunzvzz/status/2134098293600997813"
     }
    ]
   },
@@ -46197,7 +46215,7 @@
   {
    "slug": "meow-cards",
    "name": "Meow Cards",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/MeowCardsBSC",
    "official_handle": "@MeowCardsBSC",
@@ -46230,6 +46248,44 @@
      "url": "https://x.com/_mlnbro/status/2134085132894294179"
     }
    ]
+  },
+  {
+   "slug": "pisquared",
+   "name": "PiSquared",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/PiSquared",
+   "official_handle": "@PiSquared",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-19T10:30:03+08:00",
+   "last_seen_iso": "2026-12-19T10:30:03+08:00",
+   "summary": "PiSquared 新项目首提：官方号 @PiSquared，做面向 AI Agent 的支付与结算基础设施，候补名单入口 fast.xyz 已开；博主称其 2024 年 7 月 2 日完成 1250 万美元种子轮、由 Polychain Capital 领投。无 ticker/CA，加入候补前先经官方号核对入口、勿向仿冒页面签名或付款。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003742",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T10:30:03+08:00",
+     "text_zh": "融资 1200 万美元的项目\n\n加入候补名单：https://fast.xyz\n\n@PiSquared 做的是面向 AI Agent 的支付与结算基础设施\n\n融资情况\n主要轮次：2024年7月2日完成 1250万美元种子轮，由 Polychain Capital 领投\n\n后续融资：根据 CB Insights 和 Tracxn 数据，项目累计融资约…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2134113993757196697"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -46242,22 +46298,22 @@
     "focus_question": "Primordia 第 5 次提及：官方确认 Zaibatsu Wagies 持仓可获 Primordia 优先铸造权（非 Free Mint），每钱包限 1 个名额、多枚不叠加，公众前 15 分钟有高额防狙击费；铸造在 Ink 链需备 ETH，合约钱包不在范围内，官方号 @PrimordiaInk。"
    },
    {
-    "slug": "bullshot",
-    "name": "Bullshot",
-    "archetype": "early · mechanism",
-    "focus_question": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。"
-   },
-   {
     "slug": "primus",
     "name": "Primus",
     "archetype": "mechanism · early",
     "focus_question": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。"
+   },
+   {
+    "slug": "bullshot",
+    "name": "Bullshot",
+    "archetype": "early · mechanism",
+    "focus_question": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Stoxes、Wizdom NFT、Meow Cards",
+   "今日新上站项目：Stoxes、Wizdom NFT、Meow Cards、PiSquared",
    "当前热度最高：Primordia（指数 15，5 次提及）",
-   "雷达累计追踪 739 个项目、2512 次有效提及（快照 2026-12-19 08:37）"
+   "雷达累计追踪 740 个项目、2515 次有效提及（快照 2026-12-19 10:34）"
   ]
  }
 }
