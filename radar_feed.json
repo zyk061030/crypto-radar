@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-19T10:34:13+08:00",
+ "generated_at_iso": "2026-12-19T10:54:17+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -46252,7 +46252,7 @@
   {
    "slug": "pisquared",
    "name": "PiSquared",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/PiSquared",
    "official_handle": "@PiSquared",
@@ -46286,6 +46286,43 @@
      "url": "https://x.com/yujuhao/status/2134113993757196697"
     }
    ]
+  },
+  {
+   "slug": "onekey",
+   "name": "OneKey",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=OneKey",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-19T10:53:01+08:00",
+   "last_seen_iso": "2026-12-19T10:53:01+08:00",
+   "summary": "OneKey 圣诞空投 Lore Drop：约 3000 个白名单名额可查，有白直接领、先到先得，领完可再送 3 个朋友；一万多份奖品含旗舰硬件钱包（有白不保证领到），没白可玩页面小游戏并去官推互动。原帖未给官方号、ticker、CA 或入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "airdrop"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003753",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T10:53:01+08:00",
+     "text_zh": "OneKey 这个圣诞空投 Lore Drop 可以去查下白，免费撸的。\n\n大概有 3,000 个白名单名额，有白的可以直接领，先到先得。\n\n领完还能再送 3 个朋友。\n\n一共一万多份奖品，里面有 OneKey 的旗舰硬件钱包，不过有白也不一定能领到硬件钱包哈🤣\n\n没白的也能去页面上免费玩个小游戏，再去官推点赞转发评论，每…",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2134119780076646575"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -46311,9 +46348,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Stoxes、Wizdom NFT、Meow Cards、PiSquared",
+   "今日新上站项目：Stoxes、Wizdom NFT、Meow Cards、PiSquared、OneKey",
    "当前热度最高：Primordia（指数 15，5 次提及）",
-   "雷达累计追踪 740 个项目、2515 次有效提及（快照 2026-12-19 10:34）"
+   "雷达累计追踪 741 个项目、2516 次有效提及（快照 2026-12-19 10:54）"
   ]
  }
 }
