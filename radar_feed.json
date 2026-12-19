@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-19T10:54:17+08:00",
+ "generated_at_iso": "2026-12-19T17:01:42+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -169,12 +169,12 @@
    "official_handle": "@Cancore",
    "ticker": "$CNRX",
    "ca": null,
-   "score": 0,
-   "mentions": 2,
+   "score": 3,
+   "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-10T19:46:11+08:00",
-   "last_seen_iso": "2026-12-12T06:33:31+08:00",
-   "summary": "Cancore Genesis 已上线：连接 Canton 与公链的非托管原子结算层，融资 720 万美元，拿出总量 5% 的 5000 万 CNRX 给社区；4 月 7 日后主网交易全部追溯算积分，链上交互与社区贡献得积分，首批积分 12 月 18 日发放，积分决定 TGE 空投份额；入口 genesis.cancore.io，绑定钱包、X 与 Discord 做任务，官方号 @Cancore。每日空投（@yujuhao）12/10 19:46 发帖（第 1 次提及，雷达首次收录）。累计 1 次提及、1 人提及。Cancore 第2次提及：空投已上线，融资720万美元，Genesis 池有5000万 CNRX，积分自4月7日起计，博主附快速指南帖；入口 genesis.cancore.io 与首批积分12月18日发放见第1次，官方号 @Cancore。",
+   "last_seen_iso": "2026-12-19T12:15:02+08:00",
+   "summary": "Cancore Genesis 已上线：连接 Canton 与公链的非托管原子结算层，融资 720 万美元，拿出总量 5% 的 5000 万 CNRX 给社区；4 月 7 日后主网交易全部追溯算积分，链上交互与社区贡献得积分，首批积分 12 月 18 日发放，积分决定 TGE 空投份额；入口 genesis.cancore.io，绑定钱包、X 与 Discord 做任务，官方号 @Cancore。每日空投（@yujuhao）12/10 19:46 发帖（第 1 次提及，雷达首次收录）。累计 1 次提及、1 人提及。Cancore 第 3 次提及：每日空投（yujuhao）任务清单列 @Cancore，做任务拿积分，入口 genesis.cancore.io（帖中带博主邀请参数）；ticker 沿用历史 CNRX。",
    "handles": [
     {
      "name": "yujuhao",
@@ -205,6 +205,15 @@
      "text_zh": "Cancore 第2次提及：空投已上线，融资720万美元，Genesis 池有5000万 CNRX，积分自4月7日起计，博主附快速指南帖；入口 genesis.cancore.io 与首批积分12月18日发放见第1次，官方号 @Cancore。",
      "text_en": "@Cancore airdrop is live: $7.2M raised, 50M $CNRX in the Genesis pool, and points already count from April 7.\n\nQuick guide 🧵",
      "url": "https://x.com/0xdonchuks/status/2131517753030766754"
+    },
+    {
+     "id": "tg-978003775",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T12:15:02+08:00",
+     "text_zh": "这几个项目可以参与一下\n\n1.  @Didotxyz_ （做任务拿积分）\n🔗：di.xyz/check-in\n\n2. @Bullshot911 （每日挖矿）\n🔗：gem.bullshot.io/r/0xdcd03703\n\n3.  @4Dlabs_Official （签到）\n🔗：dapp.4dlabs.space/join/38B27NTM\n\n4. @DowProtocol (做任务拿积分）\n🔗：app.dowprotocol.com/points?invite_…\n\n5. @Farooxyz （做任务拿积分）\n🔗：app.faroo.xyz/points?ref=0x5…\n\n6. @Cancore （做任务拿积分）\n🔗：genesis.cancore.io/?ref=CG91F5EE31\n\n提示：仅为信息整理，不构成投资建议，DYOR",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2134140416098484486"
     }
    ]
   },
@@ -2141,11 +2150,11 @@
    "ticker": null,
    "ca": null,
    "score": 6,
-   "mentions": 5,
+   "mentions": 6,
    "authors": 2,
    "first_seen_iso": "2026-12-08T12:15:57+08:00",
-   "last_seen_iso": "2026-12-17T12:00:03+08:00",
-   "summary": "Amadeus Protocol 新项目首提：AMA Hub 任务与推荐机制——被邀者质押 AMA 或支付费用时推荐人才有收益、仅注册不计；入口 amahub.ama.one/quests，第一步打开 Wolfie 做价格查询。K ∆F I（@kafisayz）12/08 12:15 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol，卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/10 12:09 第 2 次提及：披露 800 万美元 pre-seed 与 seed 融资及自报运营数据（月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、逾 200 万个 agent），AMA Hub 与 Amadeus Embed 已上线，底层为 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报。累计 2 次提及、1 人提及。Amadeus Protocol（官方号 @ama_protocol）将发 NFT：总量 3000、免费 Mint、铸造时间待定；白名单创作者活动已在 The Republic 开启，需发 X 参与争取资格。",
+   "last_seen_iso": "2026-12-19T12:14:28+08:00",
+   "summary": "Amadeus Protocol 新项目首提：AMA Hub 任务与推荐机制——被邀者质押 AMA 或支付费用时推荐人才有收益、仅注册不计；入口 amahub.ama.one/quests，第一步打开 Wolfie 做价格查询。K ∆F I（@kafisayz）12/08 12:15 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol，卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/10 12:09 第 2 次提及：披露 800 万美元 pre-seed 与 seed 融资及自报运营数据（月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、逾 200 万个 agent），AMA Hub 与 Amadeus Embed 已上线，底层为 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报。累计 2 次提及、1 人提及。Amadeus Protocol（官方号 @ama_protocol）Hub 已开放使用：无需邀请码、访问码或等候名单，连接钱包后可通过 Wolfie 对话发起跨链 swap，交易须由用户在自有钱包签名批准，未签名资金不动；Wolfie 也可用于查看持仓与比较 BTC 多空。",
    "handles": [
     {
      "name": "K ∆F I",
@@ -2201,6 +2210,15 @@
      "text_zh": "ama @ama_protocol 要发 NFT 了\n\n总量：3000\n\n铸造：免费 Mint\n\n铸造时间：待定\n\n白名单渠道：\n\n创作者活动已在 The Republic 开启\n\n需要发 X 参与争取白名单资格",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2133411869587132630"
+    },
+    {
+     "id": "tg-978003774",
+     "who_name": "K ∆F I",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T12:14:28+08:00",
+     "text_zh": "Amadeus Protocol（官方号 @ama_protocol）Hub 已开放使用：无需邀请码、访问码或等候名单，连接钱包后可通过 Wolfie 对话发起跨链 swap，交易须由用户在自有钱包签名批准，未签名资金不动；Wolfie 也可用于查看持仓与比较 BTC 多空。",
+     "text_en": "i've bounced off a lot of trading platforms before placing a single trade\n\n- sign up\n- verify\n- wait for an invite\n- wait some more\n\nso i tried @ama_protocol hub expecting the same\n\nit wasn't\n\nthere's no invite, no access code and no waitlist\nanyone can open it\n\nhere's what i did\n\n↳ connected a wallet\n↳ asked wolfie for a swap\n↳ approved it in 𝗺𝘆 𝗼𝘄𝗻 𝘄𝗮𝗹𝗹𝗲𝘁\n\nthat last part matters to me\nnothing moves unless i sign it\n\nwolfie is hub's chat, so short prompts work best\nlike \"review my positions\" or \"compare long / short bitcoin\"\n\nswaps work across chains too\n\nsetup used to be the part that killed my interest\nhere it's the part that's 𝗺𝗶𝘀𝘀𝗶𝗻𝗴\n\n https://x.com/ama_protocol/status/2132914622659223638/video/1",
+     "url": "https://x.com/kafisayz/status/2134140244530446347"
     }
    ]
   },
@@ -10499,16 +10517,20 @@
    "official_handle": "@HonestBullBSC",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
+   "score": 3,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-01T11:10:44+08:00",
-   "last_seen_iso": "2026-12-01T11:10:44+08:00",
-   "summary": "HonestBull 是新项目：BNB Chain 公平 mint，现已开放铸造，tier 1 满额或明日 12:00 CST 开池，上线即烧 LP、团队零持仓；附带抽奖参与规则：关注/转推/点赞/留 BNB 钱包/引用置顶帖，每 10 个有效参与抽 1 人得 0.005 BNB。二姐（@erjie22）12/01 11:10 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @HonestBullBSC（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-19T15:25:02+08:00",
+   "summary": "HonestBull 是新项目：BNB Chain 公平 mint，现已开放铸造，tier 1 满额或明日 12:00 CST 开池，上线即烧 LP、团队零持仓；附带抽奖参与规则：关注/转推/点赞/留 BNB 钱包/引用置顶帖，每 10 个有效参与抽 1 人得 0.005 BNB。二姐（@erjie22）12/01 11:10 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @HonestBullBSC（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。HonestBull 第 2 次提及：Early Builder NFT 铸造与空投登记，帖称 12 月 12 日 20:00（UTC+8）开放（该时点已过、登记是否仍开未核实），规则在官网 Documents，任务帖要求关注官方号 @HonestBullBSC 并点赞。",
    "handles": [
     {
      "name": "erjie22",
      "id": ""
+    },
+    {
+     "name": "Louis.霍霍",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -10524,6 +10546,15 @@
      "text_zh": "HonestBull 新项目首提：BNB Chain 公平 mint，现已开放铸造，tier 1 满额或明日 12:00 CST 开池，上线即烧 LP、团队零持仓；官方号 @HonestBullBSC。",
      "text_en": "HonestBull is live.\n\nA fair mint on BNB Chain. Every rule is in the contract: minting is open now, the pool opens when tier 1 fills or at 12:00 CST tomorrow, LP is burned on listing, and the team holds zero tokens.\n\nGiveaway.\n\nTo enter:\n\nI. Follow @HonestBullBSC\nII. Repost this post\nIII. Like this post\nIV. Comment your BNB Chain wallet address\nV. Quote the pinned post\nFor every 10 valid entries, 1 winner gets 0.005 BNB. More entries, more winners.\n\nAll five steps are required to count as a valid entry.Entries close when the mint window closes, and the draw takes place after that.",
      "url": "https://x.com/erjie22/status/2127601255191330910"
+    },
+    {
+     "id": "tg-978003803",
+     "who_name": "Louis.霍霍",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T15:25:02+08:00",
+     "text_zh": "HonestBull 第 2 次提及：Early Builder NFT 铸造与空投登记，帖称 12 月 12 日 20:00（UTC+8）开放（该时点已过、登记是否仍开未核实），规则在官网 Documents，任务帖要求关注官方号 @HonestBullBSC 并点赞。",
+     "text_en": "Registration opens tonight.\n\nHonestBull Early Builder NFT minting and airdrop registration open today, Dec 12 at 20:00 (UTC+8). All rules and the guide are under Documents on our official website.\n\nThis is the current task post:\n\nFollow @HonestBullBSC and like this post.…",
+     "url": "https://x.com/FokLouis144/status/2134188206363185301"
     }
    ]
   },
@@ -15700,12 +15731,12 @@
    "official_handle": "@4Dlabs_Official",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 2,
-   "authors": 1,
+   "score": 3,
+   "mentions": 3,
+   "authors": 2,
    "first_seen_iso": "2026-11-24T13:05:27+08:00",
-   "last_seen_iso": "2026-12-06T12:24:01+08:00",
-   "summary": "4DLabs 是新项目：Zealy 活动进行中。每日空投（@yujuhao）11/24 13:05 发帖挖出（第 1 次提及，雷达首次收录）：奖励 30 份 10 USDC + 300 个 App 提前通行证，截止 12 月 7 日 08:00 ET，双奖池可一起冲。入口 zealy.io/cw/4dlabs/questboard/。原帖未给官方 X 号，卡片链接走 X 搜索、不编造。无 ticker / CA。每日空投（@yujuhao）12/06 12:24 第 2 次提及：YZi Labs 投资的 4D Labs 开放免费空投积分任务，钱包登录 dApp（dapp.4dlabs.space）后完成每日签到与社交任务攒积分、高级账户任务分更高，项目定位是把现实世界打造成机器人的训练场；官方账号 @4Dlabs_Official，卡片链接已改为直链官方号。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-19T12:15:02+08:00",
+   "summary": "4DLabs 是新项目：Zealy 活动进行中。每日空投（@yujuhao）11/24 13:05 发帖挖出（第 1 次提及，雷达首次收录）：奖励 30 份 10 USDC + 300 个 App 提前通行证，截止 12 月 7 日 08:00 ET，双奖池可一起冲。入口 zealy.io/cw/4dlabs/questboard/。原帖未给官方 X 号，卡片链接走 X 搜索、不编造。无 ticker / CA。每日空投（@yujuhao）12/06 12:24 第 2 次提及：YZi Labs 投资的 4D Labs 开放免费空投积分任务，钱包登录 dApp（dapp.4dlabs.space）后完成每日签到与社交任务攒积分、高级账户任务分更高，项目定位是把现实世界打造成机器人的训练场；官方账号 @4Dlabs_Official，卡片链接已改为直链官方号。累计 2 次提及、1 人提及。4DLabs 第 3 次提及：每日空投（yujuhao）任务清单列 @4Dlabs_Official，签到参与，入口 dapp.4dlabs.space/join/38B27NTM（博主邀请链接）。",
    "handles": [
     {
      "name": "yujuhao",
@@ -15734,6 +15765,15 @@
      "text_zh": "免费的空投任务\n\n由 YZi Labs 投资的 4D Labs\n\n加入：https://dapp.4dlabs.space/join/38B27NTM\n\n1. 使用钱包链接登录\n\n2. 完成每日签到任务获得积分\n\n3. 完成社交任务获得积分\n\n完成社交任务攒积分，高级账户任务分更高\n\n@4Dlabs_Official 是一个将现实世界打造为机器人的终极训练场",
      "text_en": "4DLabs 第 2 次提及（每日空投 @yujuhao）：YZi Labs 投资的 4D Labs 开放免费空投积分任务，钱包登录 dApp（dapp.4dlabs.space）后完成每日签到与社交任务攒积分、高级账户任务分更高，项目定位是把现实世界打造成机器人的训练场。",
      "url": "https://x.com/yujuhao/status/2129431638459441381"
+    },
+    {
+     "id": "tg-978003775",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T12:15:02+08:00",
+     "text_zh": "这几个项目可以参与一下\n\n1.  @Didotxyz_ （做任务拿积分）\n🔗：di.xyz/check-in\n\n2. @Bullshot911 （每日挖矿）\n🔗：gem.bullshot.io/r/0xdcd03703\n\n3.  @4Dlabs_Official （签到）\n🔗：dapp.4dlabs.space/join/38B27NTM\n\n4. @DowProtocol (做任务拿积分）\n🔗：app.dowprotocol.com/points?invite_…\n\n5. @Farooxyz （做任务拿积分）\n🔗：app.faroo.xyz/points?ref=0x5…\n\n6. @Cancore （做任务拿积分）\n🔗：genesis.cancore.io/?ref=CG91F5EE31\n\n提示：仅为信息整理，不构成投资建议，DYOR",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2134140416098484486"
     }
    ]
   },
@@ -22283,12 +22323,12 @@
    "official_handle": "@DowProtocol",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 7,
+   "score": 3,
+   "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-11-16T16:29:02+08:00",
-   "last_seen_iso": "2026-12-08T12:22:01+08:00",
-   "summary": "DowProtocol 是新项目：基于区块链的电商融资 RWA 平台，专注于为跨境电商商家提供短期营运资金。每日空投（@yujuhao）11/16 16:29 发帖挖出（第 1 次提及，雷达首次收录）：Dow AI 任务｜BNB Chain 上线，做 RWA&DeFi AI 测验，赚 Dow XP；新项目互动额外奖励，任务持续更新；后续 XP 开放权益，零存款也能体验 RWAFi 质押；入口 https://app.dowprotocol.com/points；每日签到任务、AI 测验任务、社交任务；先绑定 X（+50XP）→ 发 DOW 推文提交审核（+50XP）；审核通过才解锁邀请好友、绑定 TG 任务，各 +50XP。机制：BNB Chain 上线的 RWA&DeFi AI 测验赚 Dow XP，每日签到/AI 测验/社交任务赚 XP，后续 XP 开放权益、零存款可体验 RWAFi 质押。官方账号 @DowProtocol（原帖给出），卡片链接直链官方号。无 ticker / CA（Dow XP 是积分，不是代币代码）。P A N D A（@0xpandasol）11/17 20:52 第 2 次提及（新提及者）：Dow Protocol 积分计划已上线，做任务攒 DOW Points 与 XP，连 EVM 钱包、绑 X 与 Telegram、填邀请码 9Z8Q4、完成任务赚 XP，入口 https://app.dowprotocol.com/points，官方 @DowProtocol。卡片入口保持 https://app.dowprotocol.com/points。每日空投（@yujuhao）11/17 21:31 第 3 次提及：融资 1050 万美元的 RWA 电商融资平台，做每日签到 / AI 测验 / 社交任务赚 Dow XP，入口 https://app.dowprotocol.com/points。第 4 次提及随攒批补入。RK_Rocky（@RK_Bitcoin）第 5 次提及（新提及者）：做 AI Quest 任务赚 Dow XP，入口 app.dowprotocol.com/points。聪哥.sats（@congge918）12/04 13:18 第 6 次提及（新提及者）：融资 1050 万美元的 RWA 电商融资平台，积分系统已上线，做 AI 问答、社交任务与每日签到赚 Dow XP、潜在空投、零成本参与，入口 app.dowprotocol.com/points。每日空投（@yujuhao）12/08 12:22 第 7 次提及：每日 2 次 AI 测试选择题与每日签到攒积分，博主已累计 2745 积分并完成全部测试题，入口 app.dowprotocol.com/points。累计 7 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-19T12:15:02+08:00",
+   "summary": "DowProtocol 是新项目：基于区块链的电商融资 RWA 平台，专注于为跨境电商商家提供短期营运资金。每日空投（@yujuhao）11/16 16:29 发帖挖出（第 1 次提及，雷达首次收录）：Dow AI 任务｜BNB Chain 上线，做 RWA&DeFi AI 测验，赚 Dow XP；新项目互动额外奖励，任务持续更新；后续 XP 开放权益，零存款也能体验 RWAFi 质押；入口 https://app.dowprotocol.com/points；每日签到任务、AI 测验任务、社交任务；先绑定 X（+50XP）→ 发 DOW 推文提交审核（+50XP）；审核通过才解锁邀请好友、绑定 TG 任务，各 +50XP。机制：BNB Chain 上线的 RWA&DeFi AI 测验赚 Dow XP，每日签到/AI 测验/社交任务赚 XP，后续 XP 开放权益、零存款可体验 RWAFi 质押。官方账号 @DowProtocol（原帖给出），卡片链接直链官方号。无 ticker / CA（Dow XP 是积分，不是代币代码）。P A N D A（@0xpandasol）11/17 20:52 第 2 次提及（新提及者）：Dow Protocol 积分计划已上线，做任务攒 DOW Points 与 XP，连 EVM 钱包、绑 X 与 Telegram、填邀请码 9Z8Q4、完成任务赚 XP，入口 https://app.dowprotocol.com/points，官方 @DowProtocol。卡片入口保持 https://app.dowprotocol.com/points。每日空投（@yujuhao）11/17 21:31 第 3 次提及：融资 1050 万美元的 RWA 电商融资平台，做每日签到 / AI 测验 / 社交任务赚 Dow XP，入口 https://app.dowprotocol.com/points。第 4 次提及随攒批补入。RK_Rocky（@RK_Bitcoin）第 5 次提及（新提及者）：做 AI Quest 任务赚 Dow XP，入口 app.dowprotocol.com/points。聪哥.sats（@congge918）12/04 13:18 第 6 次提及（新提及者）：融资 1050 万美元的 RWA 电商融资平台，积分系统已上线，做 AI 问答、社交任务与每日签到赚 Dow XP、潜在空投、零成本参与，入口 app.dowprotocol.com/points。每日空投（@yujuhao）12/08 12:22 第 7 次提及：每日 2 次 AI 测试选择题与每日签到攒积分，博主已累计 2745 积分并完成全部测试题，入口 app.dowprotocol.com/points。累计 7 次提及、4 人提及。DowProtocol 第 8 次提及：每日空投（yujuhao）任务清单列 @DowProtocol，做任务拿积分，入口 app.dowprotocol.com/points（帖中邀请链接截断）。",
    "handles": [
     {
      "name": "yujuhao",
@@ -22374,6 +22414,15 @@
      "text_zh": "已经累计了2,745积分\n\n别忘记了每天2次的 Ai 测试选择题\n\n✅参与：https://app.dowprotocol.com/points?invite_code=XWVLN\n\n保持每日签到积累积分\n\n测试选择题，数量有限，我已全部完成\n\n@DowProtocol RWA 电商融资平台 Dow Protocol 完成 1050 万美元种子轮融资，MH Ventures 等参投",
      "text_en": "DowProtocol 第 7 次提及（每日空投 @yujuhao）：每日 2 次 AI 测试选择题与每日签到攒积分，博主已累计 2745 积分并完成全部测试题，入口 app.dowprotocol.com/points。官方 @DowProtocol。",
      "url": "https://x.com/yujuhao/status/2130155911033311507"
+    },
+    {
+     "id": "tg-978003775",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T12:15:02+08:00",
+     "text_zh": "这几个项目可以参与一下\n\n1.  @Didotxyz_ （做任务拿积分）\n🔗：di.xyz/check-in\n\n2. @Bullshot911 （每日挖矿）\n🔗：gem.bullshot.io/r/0xdcd03703\n\n3.  @4Dlabs_Official （签到）\n🔗：dapp.4dlabs.space/join/38B27NTM\n\n4. @DowProtocol (做任务拿积分）\n🔗：app.dowprotocol.com/points?invite_…\n\n5. @Farooxyz （做任务拿积分）\n🔗：app.faroo.xyz/points?ref=0x5…\n\n6. @Cancore （做任务拿积分）\n🔗：genesis.cancore.io/?ref=CG91F5EE31\n\n提示：仅为信息整理，不构成投资建议，DYOR",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2134140416098484486"
     }
    ]
   },
@@ -26090,12 +26139,12 @@
    "official_handle": "@Didotxyz_",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 3,
+   "score": 6,
+   "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-11-14T14:12:01+08:00",
-   "last_seen_iso": "2026-12-17T22:17:01+08:00",
-   "summary": "DI 是新项目：AI 金融代理，支持美股 + 加密市场分析。每日空投/New Airdrop🪂（@yujuhao）11/14 14:12 发帖挖出（第 1 次提及，雷达首次收录）：DI @Didotxyz_ 官宣融资，估值 1 亿美元，OKX Ventures 等参投；目前有每日签到任务，赚取白名单资格；即将上线 Event Engine，多 AI 代理自主研判市场、输出多视角观点。官方账号 @Didotxyz_（原帖给出）。入口 https://di.xyz/check-in（原帖给出）。无 ticker / CA。每日空投（@yujuhao）11/18 14:16 第 2 次提及（同一博主）：断断续续签到满 30 天，30 天是未来 NFT 白名单的证明，入口 di.xyz/check-in；@Didotxyz_ 前几天刚完成融资、估值 1 亿美元（与首提一致）。卡片入口保持 https://di.xyz/check-in。累计 2 次提及、1 人提及。DI 第 3 次：官方号 @Didotxyz_，做加密与美股 AI 投研，OKX Ventures 参投；链上签到满 30 天可拿白名单，入口 di.xyz/check-in；新上 Event Engine 推演每天一次得 300 积分，分享到 X 再加 100 分。",
+   "last_seen_iso": "2026-12-19T12:15:02+08:00",
+   "summary": "DI 是新项目：AI 金融代理，支持美股 + 加密市场分析。每日空投/New Airdrop🪂（@yujuhao）11/14 14:12 发帖挖出（第 1 次提及，雷达首次收录）：DI @Didotxyz_ 官宣融资，估值 1 亿美元，OKX Ventures 等参投；目前有每日签到任务，赚取白名单资格；即将上线 Event Engine，多 AI 代理自主研判市场、输出多视角观点。官方账号 @Didotxyz_（原帖给出）。入口 https://di.xyz/check-in（原帖给出）。无 ticker / CA。每日空投（@yujuhao）11/18 14:16 第 2 次提及（同一博主）：断断续续签到满 30 天，30 天是未来 NFT 白名单的证明，入口 di.xyz/check-in；@Didotxyz_ 前几天刚完成融资、估值 1 亿美元（与首提一致）。卡片入口保持 https://di.xyz/check-in。累计 2 次提及、1 人提及。DI 第 4 次提及：每日空投（yujuhao）任务清单列 @Didotxyz_，做任务拿积分，入口 di.xyz/check-in。",
    "handles": [
     {
      "name": "yujuhao",
@@ -26132,6 +26181,15 @@
      "text_zh": "DI 的链上签到参与下 \n\n官推 @Didotxyz_，做的是加密和美股 AI 投研，OKX Ventures 投的\n\n签到 30天可以拿到白 \n\n今天刚上的 Event Engine 推演是积分大头 每天一次 一次300积分 分享到x+100分\n\n链接：https://di.xyz/check-in",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2133567138719830389"
+    },
+    {
+     "id": "tg-978003775",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T12:15:02+08:00",
+     "text_zh": "这几个项目可以参与一下\n\n1.  @Didotxyz_ （做任务拿积分）\n🔗：di.xyz/check-in\n\n2. @Bullshot911 （每日挖矿）\n🔗：gem.bullshot.io/r/0xdcd03703\n\n3.  @4Dlabs_Official （签到）\n🔗：dapp.4dlabs.space/join/38B27NTM\n\n4. @DowProtocol (做任务拿积分）\n🔗：app.dowprotocol.com/points?invite_…\n\n5. @Farooxyz （做任务拿积分）\n🔗：app.faroo.xyz/points?ref=0x5…\n\n6. @Cancore （做任务拿积分）\n🔗：genesis.cancore.io/?ref=CG91F5EE31\n\n提示：仅为信息整理，不构成投资建议，DYOR",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2134140416098484486"
     }
    ]
   },
@@ -28450,7 +28508,7 @@
    "official_handle": "@variational_io",
    "ticker": "$VAR",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 6,
    "authors": 1,
    "first_seen_iso": "2026-11-13T09:54:59+08:00",
@@ -32343,12 +32401,12 @@
    "official_handle": "@Backpack_CN",
    "ticker": "$BP",
    "ca": null,
-   "score": 3,
-   "mentions": 3,
+   "score": 6,
+   "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-11-08T10:38:45+08:00",
-   "last_seen_iso": "2026-12-18T11:59:14+08:00",
-   "summary": "Backpack 通过 DFlow API 大规模开放 B 端接入，为合作伙伴提供合规美股接口，已有 6 家平台接入、1 万只股票代币排队上链。Backpack 第3次提及：12月14日上线定投功能，可按天、周、两周或月自动买币或美股，订单栏可查看和管理定投计划；持仓时可在 K 线图上直接拖动止盈、止损线，钱包端支持 Passkey 建钱包，TradingView 官网可看 Backpack 行情，新上 Solana 链上美股代币 $BXBL、$NET、$BRK.B，交易所美股入口在左侧栏股票里。原帖未给官方号、合约地址或参与入口。",
+   "last_seen_iso": "2026-12-19T13:00:45+08:00",
+   "summary": "Backpack 通过 DFlow API 大规模开放 B 端接入，为合作伙伴提供合规美股接口，已有 6 家平台接入、1 万只股票代币排队上链。Backpack 第 4 次提及：稳定币进平台买美股后可免费转仓到传统券商，转仓环节不用港卡也不用 ACH 入金，帖中称其转仓费为 0 美元，对比币安、大门、富途各约 150 美元；支持双向转仓至富途、盈透、长桥等券商，美股 0 佣金，官方号 @Backpack 与 @Backpack_CN，无 CA。",
    "handles": [
     {
      "name": "vivimoneya",
@@ -32394,6 +32452,15 @@
      "text_zh": "上线了几个新功能，解析一下。\n\n•  在12 月 14 日 Backpack 上线了定投功能，在右下角“定投 → 按计划定期买入 BP”，点进去可以设按天、周、两周或月自动买币/美股。\n\n简单说就是让系统按你设好的时间，定时自动帮你买，跟支付宝/银行里的基金定投是一个道理。\n\n•  下方订单栏的“定投”标签，用来看和管理已经设好的定投计划。\n\n•   还有一个功能， 在中间 K 线图里，有持仓时可以直接在图上上下拖动止盈、止损线。当然只有在持仓的图上才能看到。\n\n同时，还有 Passkey 钱包在 Backpack 钱包端建钱包时用；接入 TradingView 是去 TradingView 官网可以直接看 Backpack 的行情；\n\n新上的链上美股代币（$BXBL、$NET、$BRK.B），主要在 Solana 链上（交易所里的美股入口在左侧栏“股票”里）。",
      "text_en": "",
      "url": "https://x.com/erjie22/status/2133774052968075435"
+    },
+    {
+     "id": "tg-978003782",
+     "who_name": "vivimoney AI交易分析师 Bluebird🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T13:00:45+08:00",
+     "text_zh": "如何构建出海基建？币圈出金三大通道：Kraken、Neverless、Backpack\n\n把加密货币换成法币，比如欧元、英镑、美元，再出金到传统金融平台里，比如香港银行、iFAST、Wise这些…你最爱用哪个路径？\n\n卖U冻卡越来越频繁，背包Backpack @Backpack @Backpack_CN 这条免费转仓通道来得正是时候。\n\n稳定币进平台买美股，再转仓到传统券商，后续卖出提现对应的是券商交易款，有完整交易和交割记录。\n\n转仓环节不用港卡也不用ACH入金。费用对比直接打脸：币安Binance 150 USDC一只，大门Gate 150 USDT，富途Moomo 150 USD，Backpack 0 USD。\n\n转10只不同美股，手续费相差1万块RMB左右。2027银行风控只会更严，C2C一旦碰上涉案资金，冻卡和举证来源都是大麻烦。\n\n这条路径资金干净，可追溯，成本还低到离谱。结合双向转仓支持富途盈透长桥等，加上美股本身0佣金、香港银行卡出入金，它把币圈和传统市场真正打通了。\n\n很多人只看省手续费，但它开始把资产进出自由也考虑进去。格局大就在于敢开0费转出，而不是把用户死死锁住。对国内用户来说，这确实是值得拥有的。#Backpack #美股转仓 #安全出金 #0Fee #RWA #冻卡避坑",
+     "text_en": "",
+     "url": "https://x.com/vivimoneya/status/2134151912417058926"
     }
    ]
   },
@@ -32536,12 +32603,12 @@
    "official_handle": "@Bullshot911",
    "ticker": null,
    "ca": null,
-   "score": 9,
-   "mentions": 22,
+   "score": 7,
+   "mentions": 23,
    "authors": 2,
    "first_seen_iso": "2026-11-09T13:16:30+08:00",
-   "last_seen_iso": "2026-12-18T17:26:22+08:00",
-   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 第22次提及：Asahi 周度挖矿更新，本周挖到 25843 GEMS、升至 Lv.9 并继续升级装备，称发射台、AI agents 与挖矿游戏组合完整，每日挖矿和任务可参与，官方号 @Bullshot911。",
+   "last_seen_iso": "2026-12-19T12:15:02+08:00",
+   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 第 23 次提及：每日空投（yujuhao）任务清单列 @Bullshot911，每日挖矿，入口 gem.bullshot.io/r/0xdcd03703（博主邀请链接）。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -32758,6 +32825,15 @@
      "text_zh": "Bullshot 第22次提及：Asahi 周度挖矿更新，本周挖到 25843 GEMS、升至 Lv.9 并继续升级装备，称发射台、AI agents 与挖矿游戏组合完整，每日挖矿和任务可参与，官方号 @Bullshot911。",
      "text_en": "@Bullshot911 Weekly Bullshot mining update ⛏️Kept grinding on Bull Gems this week — mined 25843 GEMS total, leveled up to Lv.9, and still upgrading my gear.Pretty solid project overall. The launchpad + AI agents + mining game combo feels well put together. Daily mining and quests are actually fun.Keep stacking, let’s see how far we can go 🐂@Bullshot911",
      "url": "https://x.com/zx23884486/status/2133856371749925192"
+    },
+    {
+     "id": "tg-978003775",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T12:15:02+08:00",
+     "text_zh": "这几个项目可以参与一下\n\n1.  @Didotxyz_ （做任务拿积分）\n🔗：di.xyz/check-in\n\n2. @Bullshot911 （每日挖矿）\n🔗：gem.bullshot.io/r/0xdcd03703\n\n3.  @4Dlabs_Official （签到）\n🔗：dapp.4dlabs.space/join/38B27NTM\n\n4. @DowProtocol (做任务拿积分）\n🔗：app.dowprotocol.com/points?invite_…\n\n5. @Farooxyz （做任务拿积分）\n🔗：app.faroo.xyz/points?ref=0x5…\n\n6. @Cancore （做任务拿积分）\n🔗：genesis.cancore.io/?ref=CG91F5EE31\n\n提示：仅为信息整理，不构成投资建议，DYOR",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2134140416098484486"
     }
    ]
   },
@@ -36665,7 +36741,7 @@
    "official_handle": "@mezzanine_fi",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 9,
    "authors": 2,
    "first_seen_iso": "2026-11-07T06:58:54+08:00",
@@ -36904,7 +36980,7 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 43,
    "authors": 7,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
@@ -38204,12 +38280,12 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 7,
-   "mentions": 31,
+   "score": 10,
+   "mentions": 32,
    "authors": 3,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
-   "last_seen_iso": "2026-12-18T19:44:28+08:00",
-   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第31次提及：比特币 RGB 生态钱包已在主网运行，发射台暂定1月15日开放；12月16日开放首个模因项目申请，次日申请已超200个，首个项目由骑士与马蹄铁持有者投票选出，胜者获3k激励金与主网首个模因推荐发射席位，投票站即将推出，原生空投工具仍在开发、发射代币总量暂定10亿枚。博主纠正：马蹄铁是积分、不是平台币，也不是空投唯一评判标准，平台币空投占总量6%。官网活动尚未公布关闭时间，未注册/未做任务或持续挖矿者可经 dhorse.fun 与 genesis.dhorse.fun 核对参与，官方号 @RGBHorse、开发者 @julnweber；无 ticker/CA，帖中邀请链接为博主链接。",
+   "last_seen_iso": "2026-12-19T11:15:06+08:00",
+   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第 32 次提及：黑马钱包限时免费领主网 RGB，连接旧 BTC/Ordinals/Runes/BRC20 钱包按 Power 领取 2100 万枚空投份额、开盲盒得 OG NFT 与 UNSEEN 白单机会；连接钱包挖马蹄铁（每轮约 12 小时须领取、对应未来代币最多 6% 分配），安卓预览注册多得 300 马蹄铁。官方号 @RGBHorse，入口 genesis.dhorse.fun、rgb.dhorse.fun（帖中链接带邀请参数），无 ticker、CA。",
    "handles": [
     {
      "name": "aFangYuan",
@@ -38531,6 +38607,15 @@
      "text_zh": "同步一下 @RGBHorse 项目的最新消息\n\n最近大概休息了一周左右\n主要还是没行情 不想盯着电脑发呆\n今天开始上班 有新东西会同步发\n\n比特币上的RGB生态应用钱包与发射台\n项目的开发者 @julnweber\n钱包应用已经在主网正式运行\n发射台开放时间暂定为1月15日\n\n12月16日 开放了首个模因项目申请\n12月17日 申请项目已经超过200个\n首个模因项目并非官方平台指定 需要投票选出\n投票权掌握在骑士与马蹄铁持有者手上\n通过成功投票选出的首个项目可获得3ku激励金\n以及主网的第一个模因推荐发射席位\n\n模因项目投票官网官推表明即将推出\n原生的空投工具公布在持续开发中 暂未公布\n在发射台上发射的项目代币总量暂定为10亿枚\n\n纠正几点 马蹄铁是积分并非平台币\n也同样并非空投唯一的评判标准\n平台币空投 按代币总量的6%进行空投\n并非全部空投 这样子也方便团队后续操作\n至于后续发展结果如何 尚未可知\n需要观察团队的实际操作情况以及市场的反馈\n\n目前官网的活动尚未结束 尚未公布关闭时间\n若是尚未注册或没做任务的 可适当做一下\n持续挖的也抽空去领领 跑程序领也行 也就一个月左右\n具体细节就不多赘述了 之前也说过 具体看官网\n\n官网 https://dhorse.fun/\n创世 https://genesis.dhorse.fun/\n邀请 https://genesis.dhorse.fun/apply?r=3EA30M\n挖矿 https://genesis.dhorse.fun/mine\n报名 https://dhorse.fun/apply\n插件 https://chromewebstore.google.com/detail/darkhorse-wallet/fegliconnjmegcbkelmcbmhniphafiem\nhttps://x.com/zenyield/status/2108622465048195182?a=mvX9C18von_MFz_TAGk&s=20",
      "text_en": "",
      "url": "https://x.com/zenyield/status/2133891130618191935"
+    },
+    {
+     "id": "tg-978003757",
+     "who_name": "vivimoney AI交易分析师 Bluebird🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T11:15:06+08:00",
+     "text_zh": "黑马钱包免费领主网RGB，老BTC用户这波真能白嫖！黑马DarkHorse @RGBHorse 无疑是RGB生态上的真正黑马！\n\n黑马钱包号称是比特币主网第一个可用的RGB v0.11钱包，自托管，密钥和consignment都在本地。\n\n配合上线搞了个限时免费活动，2100万枚主网$RGB直接空投，0 gas。\n\n怎么领？连以前用过的BTC、Ordinals、Runes、BRC20老钱包检查Power。\n\n历史持仓越多、在LNFi交易过相关资产、或者X粉丝够多/有蓝标，Power就能叠加。\n\nPower越高领越多，还能顺手拿OG NFT和UNSEEN白单机会。没Power就领不了，有一点就能开盲盒。\n\n更关键的是挖矿。用钱包连上就能挖马蹄铁，BTC余额和历史交互都算算力，官方说对应未来DarkHorse代币最多6%的分配。\n\n每轮大概12小时，记得点领取，不领就烧。安卓App预览也出了，装完注册还能多拿300马蹄铁。黑马挖矿赚Horseshoes：https://genesis.dhorse.fun/apply?r=4BNR4T\n\n现在行情枯，能白嫖主网资产+早期身份，还不费事。女巫已经刷了两千多号，小账户也有奖励，不至于全被吃光。\n\n老钱包多的兄弟可以去扫一遍，符合条件的直接领。我自己扫完就领了，继续挖着。你们Power高的晒一下，我看看差距有多大。#Bitcoin #RGB #DarkHorse #Horseshoe\n\nDarkhorse Wallet mystery boxes each include an OG medal and a chance at an UNSEEN whitelist! UNSEEN is the first UDA collection on Bitcoin RGB. Going to try my luck 🎁 https://rgb.dhorse.fun/?ref=4BNR4T&lang=en",
+     "text_en": "",
+     "url": "https://x.com/vivimoneya/status/2134125331120271802"
     }
    ]
   },
@@ -39859,12 +39944,12 @@
    "official_handle": "@predictdotfun",
    "ticker": "$predict",
    "ca": null,
-   "score": 0,
-   "mentions": 42,
+   "score": 3,
+   "mentions": 43,
    "authors": 5,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
-   "last_seen_iso": "2026-12-11T19:15:59+08:00",
-   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 42 次提及：Asher 按链上数据分析 S1 空投解锁结构——持币第一地址即 S1 空投发放地址，下午 3 点领取方式截止时两笔共提走 1000 万枚，即 S1 已解锁份额，仅占币安 Alpha 份额的 1%，抛压较小；17:00 币安 Alpha 开盘一度跌至 0.55 美元，博主称这波卖压已基本消化，并预期后续新功能与代币赋能上新（均未公布细节）；帖中首次给出合约地址 0x8888cef3923385c7f90ade66d09f41fb16668888（博主所给，交易前须经官方渠道核对）。第 40 次的结算 bug 高风险标记保留。",
+   "last_seen_iso": "2026-12-19T12:40:49+08:00",
+   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 43 次提及：S2 积分季开启，博主称要多拿积分等新一季度 $PREDICT 空投；平台上线一周年回顾可抽交易称号。",
    "handles": [
     {
      "name": "Asher_0210",
@@ -40297,6 +40382,15 @@
      "text_zh": "都跟你们说了 $PREDICT 前排大佬都锁仓了。\n\n根据链上数据，predict 持币第一地址就是用来发 S1 空投的，下午 3 点通过 2 笔交易一共提走了 1000 万枚，要知道 3 点是领取方式的截止点，并且根据目前情况这 1000 万枚就是 S1 解锁的份额，空投解锁份额只有币安 Alpha 份额的 1%，抛压很小。\n\n5 点币安 Alpha 开放交易那波跌的确实猛，一度跌至 0.55 美元，但很明显，这帮撸子领到都是要卖的，算是已经消化了这部分抛压。\n\n现在期待 @dingalingts 的下一步计划了，几个新功能要上线，代币赋能估计也快了，盲猜还有其他活动。\n\n最后，必须要吹下 predict 合约，这个 ca 太靓了，开头结尾都是 4 个 8888，冲这个号地址都会有好运的~\n\n合约地址：0x8888cef3923385c7f90ade66d09f41fb16668888",
      "text_en": "",
      "url": "https://x.com/Asher_0210/status/2131347244813046192"
+    },
+    {
+     "id": "tg-978003778",
+     "who_name": "Asher",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T12:40:49+08:00",
+     "text_zh": "predict 上线一年啦，日子过的真快，也没想到熊市如此漫长...\n\n刚开了下 predict 昨晚上线的回顾过去一年在平台的交易活动，没想到我抽出来的竟是“庄家”！\n\n早期一起玩的小伙伴都知道，我是纯手刷的，根本就没申请过 API，更别说 AI 策略交易了，纯手动平均每日交易近 120 笔，交易量的 84% 来自挂单，甚至去年过年期间也在拿手机猛猛点，为了多拿分还学了不少体育和电竞比赛的知识。\n\n现在，S1 已过，S2 开启，我已彻底进化，狂学狂用各种 AI，拥抱 AI 时代，S2 不仅要多拿积分，等新一季度的 $PREDICT 空投，也要能通过 AI 策略想办法赚钱。\n\nPS：玩过 predict 的兄弟们，也来抽抽，看看会获得什么称号（图三是群友总结的各类称号），明年抽卡，我要当“神枪手”！\n\n#预测市场",
+     "text_en": "",
+     "url": "https://x.com/Asher_0210/status/2134146902212120983"
     }
    ]
   },
@@ -40452,7 +40546,7 @@
    "official_handle": "@QMSNetwork",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 6,
    "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-16T13:29:10+08:00",
@@ -42630,7 +42724,7 @@
    "official_handle": "@EtchydotFun",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-14T05:56:20+08:00",
@@ -44040,7 +44134,7 @@
    "official_handle": "@agentic404",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 6,
    "authors": 1,
    "first_seen_iso": "2026-12-15T14:27:09+08:00",
@@ -44590,7 +44684,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-16T12:35:05+08:00",
@@ -44629,7 +44723,7 @@
    "official_handle": "@selfxyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-16T14:30:02+08:00",
@@ -44667,7 +44761,7 @@
    "official_handle": "@blinktrade",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-16T15:44:11+08:00",
@@ -44705,7 +44799,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-16T16:43:44+08:00",
@@ -45238,12 +45332,12 @@
    "official_handle": "@Farooxyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-17T13:15:02+08:00",
-   "last_seen_iso": "2026-12-17T13:15:02+08:00",
-   "summary": "Faroo（官方号 @Farooxyz）是 Pharos 网络主网代币 PROS 的流动性质押协议，积分活动已开：分资产、使用、生态三个奖励池，铸造并持有 stPROS 有额外加成，使用产品、完成活动、社区互动与邀请好友也可攒分，入口 app.faroo.xyz/points（原帖为博主邀请链接）；原帖未给 ticker、CA 或截止时间。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-19T12:15:02+08:00",
+   "summary": "Faroo 第 2 次提及：每日空投（yujuhao）任务清单列 @Farooxyz，做任务拿积分，入口 app.faroo.xyz/points（帖中邀请链接截断）。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -45264,6 +45358,15 @@
      "text_zh": "Faroo 推出了积分活动\n\n积累积分，提升等级，解锁专属生态权益\n\n积分为三个独立奖励池，分别认可不同类型的生态贡献：\n\n资产积分：铸造并持有 stPROS，可获得额外加成\n\n使用积分：使用 Faroo 产品、完成符合条件的活动\n\n生态积分：社区互动、内容创作、邀请好友\n\n✅🔗：app.faroo.xyz/points?ref=0x5…\n\n@Farooxyz 是 Pharos 网络主网代币 PROS 的流动性质押协议",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2133430739769122903"
+    },
+    {
+     "id": "tg-978003775",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T12:15:02+08:00",
+     "text_zh": "这几个项目可以参与一下\n\n1.  @Didotxyz_ （做任务拿积分）\n🔗：di.xyz/check-in\n\n2. @Bullshot911 （每日挖矿）\n🔗：gem.bullshot.io/r/0xdcd03703\n\n3.  @4Dlabs_Official （签到）\n🔗：dapp.4dlabs.space/join/38B27NTM\n\n4. @DowProtocol (做任务拿积分）\n🔗：app.dowprotocol.com/points?invite_…\n\n5. @Farooxyz （做任务拿积分）\n🔗：app.faroo.xyz/points?ref=0x5…\n\n6. @Cancore （做任务拿积分）\n🔗：genesis.cancore.io/?ref=CG91F5EE31\n\n提示：仅为信息整理，不构成投资建议，DYOR",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2134140416098484486"
     }
    ]
   },
@@ -45932,12 +46035,12 @@
    "official_handle": "@quantinks",
    "ticker": null,
    "ca": null,
-   "score": 8,
-   "mentions": 4,
+   "score": 11,
+   "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-18T20:01:25+08:00",
-   "last_seen_iso": "2026-12-19T09:27:39+08:00",
-   "summary": "Quantinks 第 4 次提及：frank 自述已加入 @quantinks 白名单，称 4,444 台量子计算机以文本绘制、全部存储在 Ink 上，白名单入口 quantinks.xyz/?wl；无 ticker/CA，参与前先经官方号核对入口、勿向仿冒页面签名或付款。累计 4 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-19T13:12:31+08:00",
+   "summary": "Quantinks 第 5 次提及：Ink 链上 4,444 个白名单申请已开，做社交任务后填写 X 账号与地址，一个 X 号只能绑一个钱包；博主称有人 X 用户名已被抢先绑定，官推 12 月 18 日新注册、mint 时间未知，申请免费，入口 quantinks.xyz，官方号 @quantinks，无 ticker/CA，填写前先核对自己的 X 用户名未被占用、勿向仿冒页面签名或付款。累计 5 次提及、1 人提及。",
    "handles": [
     {
      "name": "Chuk$",
@@ -45985,6 +46088,15 @@
      "text_zh": "Quantinks 第 4 次提及：frank 自述已加入 @quantinks 白名单，称 4,444 台量子计算机以文本绘制、全部存储在 Ink 上，白名单入口 quantinks.xyz/?wl；无 ticker/CA，参与前先经官方号核对入口、勿向仿冒页面签名或付款。",
      "text_en": "I just joined the @quantinks whitelist.\n\n4,444 quantum computers, drawn in text and stored entirely on Ink.\n\nhttps://www.quantinks.xyz/?wl",
      "url": "https://x.com/Gunzvzz/status/2134098293600997813"
+    },
+    {
+     "id": "tg-978003785",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T13:12:31+08:00",
+     "text_zh": "Ink 链上的 QuantInk  申请下白单\n\n一共 4,444 个  几个社交任务 然后填写x+地址\n\n一个 X 号只能绑一个钱包\n\n我看评论区有兄弟的 X 用户名已经被别人抢先绑了别的钱包🤣 \n\n官推是 12 月 18 号才注册的新号 mint时间未知\n\n反正申请免费，顺手填一下就行，别抱太高预期\n\n链接：https://quantinks.xyz",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2134154885394501897"
     }
    ]
   },
@@ -46109,12 +46221,12 @@
    "official_handle": "@GoBull_AI",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-18T23:58:45+08:00",
-   "last_seen_iso": "2026-12-18T23:58:45+08:00",
-   "summary": "GoBull 候补名单已开，加入可赚股票盲盒、StockBack 与 Pro 权益；官方号 @GoBull_AI，入口 gobull.ai/waitlist（原帖为博主邀请链接），原帖未给 ticker 或 CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-19T12:05:04+08:00",
+   "summary": "GoBull 第 2 次提及：THE 10K TRADE CHALLENGE 已开，5 次选择模拟 20 年交易，完成可开免费美股盲盒并拿最高 2% StockBack；官方号 @GoBull_AI，入口 gobull.ai/waitlist/challenge（原帖为博主邀请链接），原帖未给 ticker 或 CA。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "frank",
@@ -46123,7 +46235,8 @@
    ],
    "tags": [
     "whitelist",
-    "early"
+    "early",
+    "mechanism"
    ],
    "tweets": [
     {
@@ -46134,6 +46247,15 @@
      "text_zh": "GoBull 候补名单已开，加入可赚股票盲盒、StockBack 与 Pro 权益；官方号 @GoBull_AI，入口 gobull.ai/waitlist（原帖为博主邀请链接），原帖未给 ticker 或 CA。",
      "text_en": "Join me on GoBull Waitlist @GoBull_AI . Earn stock mystery boxes, StockBack and Pro benefits! https://gobull.ai/waitlist?invite_code=JZKH8YYX",
      "url": "https://x.com/Gunzvzz/status/2133955126469837129"
+    },
+    {
+     "id": "tg-978003770",
+     "who_name": "frank",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T12:05:04+08:00",
+     "text_zh": "GoBull 第 2 次提及：THE 10K TRADE CHALLENGE 已开，5 次选择模拟 20 年交易，完成可开免费美股盲盒并拿最高 2% StockBack；官方号 @GoBull_AI，入口 gobull.ai/waitlist/challenge（原帖为博主邀请链接），原帖未给 ticker 或 CA。",
+     "text_en": "I turned $10,000 into $188,556.58 (10x Club) in @GoBull_AI’s THE $10K TRADE CHALLENGE 🔥\n\n5 choices. 20 years. Can you beat me? Finish to open a free US stock mystery box + get up to 2% StockBack 👇 #GoBull #StockBack https://gobull.ai/waitlist/challenge?invite_code=JZKH8YYX",
+     "url": "https://x.com/Gunzvzz/status/2134137905669132668"
     }
    ]
   },
@@ -46290,18 +46412,18 @@
   {
    "slug": "onekey",
    "name": "OneKey",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=OneKey",
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 12,
+   "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-19T10:53:01+08:00",
-   "last_seen_iso": "2026-12-19T10:53:01+08:00",
-   "summary": "OneKey 圣诞空投 Lore Drop：约 3000 个白名单名额可查，有白直接领、先到先得，领完可再送 3 个朋友；一万多份奖品含旗舰硬件钱包（有白不保证领到），没白可玩页面小游戏并去官推互动。原帖未给官方号、ticker、CA 或入口。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-19T13:06:51+08:00",
+   "summary": "OneKey 圣诞活动第 4 次提及：白名单可直接领空投（含硬件钱包奖品），用 X 账号或 Hyperliquid 地址查询、先到先得，领后可送 3 位朋友；不在白名单可玩 Bitcoin Odyssey 小游戏刮卡得奖并做任务抽奖，帖中点名 @OneKeyCN，无 ticker、CA。累计 4 次提及、1 人提及。",
    "handles": [
     {
      "name": "Kithe",
@@ -46321,6 +46443,329 @@
      "text_zh": "OneKey 这个圣诞空投 Lore Drop 可以去查下白，免费撸的。\n\n大概有 3,000 个白名单名额，有白的可以直接领，先到先得。\n\n领完还能再送 3 个朋友。\n\n一共一万多份奖品，里面有 OneKey 的旗舰硬件钱包，不过有白也不一定能领到硬件钱包哈🤣\n\n没白的也能去页面上免费玩个小游戏，再去官推点赞转发评论，每…",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2134119780076646575"
+    },
+    {
+     "id": "tg-978003756",
+     "who_name": "Kong",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T11:08:46+08:00",
+     "text_zh": "手残党的我居然一下子就通关了哈哈😄\n\nOneKey 圣诞节空投不知道有啥，玩小游戏通关后，再给官推点赞、评论、转发，就能参加抽奖  @OneKeyHQ \n\nhttps://onekey.so/campaign/lore-drop/?r=0x_xifeng&by=XALKBB3T",
+     "text_en": "",
+     "url": "https://x.com/kongxairdrop/status/2134123740908929436"
+    },
+    {
+     "id": "tg-978003780",
+     "who_name": "SuperLeo",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T12:53:21+08:00",
+     "text_zh": "还没有睡的来领 OneKey  @OneKeyCN 圣诞空投\n\n入口：https://onekey.so/campaign/lore-drop/?r=SQ2RPZG8\n\n如果进去显示没有空投资格的就玩游戏就行\n里面是这样说的~\n\n游戏是经典的飞行游戏 不能触碰上下两个边界~",
+     "text_en": "",
+     "url": "https://x.com/Big_Tea_Rice/status/2134150062653771860"
+    },
+    {
+     "id": "tg-978003784",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T13:06:51+08:00",
+     "text_zh": "OneKey 圣诞活动来了，白名单可以直接领空投，奖品里有硬件钱包。\n\n用自己的 X 账号或者 Hyperliquid 地址查一下，在白名单里就能直接领取，先到先得，领到之后还能再送给3位朋友。\n\n没在白名单也没关系，可以玩 Bitcoin Odyssey 小游戏，刮到的卡每张都有奖，完成任务还有机会被抽中。\n\n参与链接：\nonekey.so/campaign/lore-…\n\n@OneKeyCN 😼 x.com/0xlouie66/stat…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2134153447096390060"
+    }
+   ]
+  },
+  {
+   "slug": "anytime-markets",
+   "name": "Anytime Markets",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/anytimemarkets",
+   "official_handle": "@anytimemarkets",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-19T17:00:09+08:00",
+   "last_seen_iso": "2026-12-19T17:00:09+08:00",
+   "summary": "Anytime Markets 新项目首提：官方号 @anytimemarkets，crypto 媒体 blocmates 在做的 24/7 交易应用，可交易股票、大宗商品、主流加密货币与拟上市前公司，称按费后最优价路由订单且不托管用户资金。原帖未给 ticker/CA 或参与入口，参与前先经官方号核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003833",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T17:00:09+08:00",
+     "text_zh": "Anytime Markets 新项目首提：官方号 @anytimemarkets，crypto 媒体 blocmates 在做的 24/7 交易应用，可交易股票、大宗商品、主流加密货币与拟上市前公司，称按费后最优价路由订单且不托管用户资金。原帖未给 ticker/CA 或参与入口，参与前先经官方号核对。",
+     "text_en": "➥ Project Spotlight - Week 51/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @anytimemarkets\n➢ @z0network\n➢ @e4_xyz\n➢ @AugmentMarkets\n➢ @quadracomputer\n➢ @Houdini_Ai\n➢ @setzapp\n➢ @kickpadorg\n➢ @Lattica\n\nHere’s what each one does and where the trade-offs are.\n\n…\n\n— | Anytime Markets\n\n@blocmates, the crypto media brand, is building a 24/7 trading app for stocks, commodities, major cryptocurrencies and pre-IPO companies. Anytime says it’ll route orders to the best price after fees without taking custody of your funds.\n\n— | z0\n\nAn independent payments chain that shields transactions with zero-knowledge proofs and uses standard post-quantum cryptography. It supports merge mining across three proof-of-work families, with stakers finalizing blocks.\n\n— | e4\n\nAn onchain perps exchange with uncapped leverage on stocks, indices, commodities, FX and crypto. You trade against a protocol-owned pool at an index price drawn from multiple sources. e4 advertises zero spread and slippage.\n\nAccording to e4’s pinned post, a founding engineer at @Lighter_xyz and a former IG employee built the exchange.\n\n— | Augment\n\nA non-crypto marketplace where accredited and institutional investors trade shares in private tech companies through an affiliated FINRA broker-dealer. It also offers managed funds and private-market news.\n\n— | Quadra\n\nQuadra says you can trade 435 tokenized stocks on @Base individually or in baskets, scan tokens before buying and launch a coin paired with a stock. The liquidity pool stays locked permanently.\n\nCreators earn 80% of fees in the paired stock. Some fees fund $QUADRA buybacks and burns. Quadra also targets AI agents.\n\n— | Houdini AI\n\nA private AI chat and image generation app launched on @AscendLaunch. Its models run in secure hardware designed to hide your chats even from the machine’s owner.\n\n— | SETZ\n\nCommunities on Base and @RobinhoodCrypto can launch a gacha machine. Each spin gives you a collectible card backed by tokens in an onchain vault. Keep the card, trade it or burn it to claim the tokens.\n\n— | Kickpad\n\nPick a sneaker like the Jordan 1 Chicago, choose a ticker and launch a community token. A bonding curve sets the price. The creator earns 1% of every trade, and holders get no ownership of the shoe.\n\n— | Lattica\n\nLets @Polymarket traders use up to 10x leverage or borrow USDC against existing positions. A shared USDC pool funds both.\n\nLattica’s potential edge in this niche is how it handles sudden moves. Its risk engine, WARHORSE, charges traders an upfront premium for the risk that the odds jump.",
+     "url": "https://x.com/Eli5defi/status/2134212157818708373"
+    }
+   ]
+  },
+  {
+   "slug": "z0",
+   "name": "z0",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/z0network",
+   "official_handle": "@z0network",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-19T17:00:09+08:00",
+   "last_seen_iso": "2026-12-19T17:00:09+08:00",
+   "summary": "z0 新项目首提：官方号 @z0network，独立支付链，用零知识证明屏蔽交易并采用标准后量子密码，支持三种工作量证明家族合并挖矿、由质押者确认区块。原帖未给 ticker/CA 或参与入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003833",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T17:00:09+08:00",
+     "text_zh": "z0 新项目首提：官方号 @z0network，独立支付链，用零知识证明屏蔽交易并采用标准后量子密码，支持三种工作量证明家族合并挖矿、由质押者确认区块。原帖未给 ticker/CA 或参与入口。",
+     "text_en": "➥ Project Spotlight - Week 51/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @anytimemarkets\n➢ @z0network\n➢ @e4_xyz\n➢ @AugmentMarkets\n➢ @quadracomputer\n➢ @Houdini_Ai\n➢ @setzapp\n➢ @kickpadorg\n➢ @Lattica\n\nHere’s what each one does and where the trade-offs are.\n\n…\n\n— | Anytime Markets\n\n@blocmates, the crypto media brand, is building a 24/7 trading app for stocks, commodities, major cryptocurrencies and pre-IPO companies. Anytime says it’ll route orders to the best price after fees without taking custody of your funds.\n\n— | z0\n\nAn independent payments chain that shields transactions with zero-knowledge proofs and uses standard post-quantum cryptography. It supports merge mining across three proof-of-work families, with stakers finalizing blocks.\n\n— | e4\n\nAn onchain perps exchange with uncapped leverage on stocks, indices, commodities, FX and crypto. You trade against a protocol-owned pool at an index price drawn from multiple sources. e4 advertises zero spread and slippage.\n\nAccording to e4’s pinned post, a founding engineer at @Lighter_xyz and a former IG employee built the exchange.\n\n— | Augment\n\nA non-crypto marketplace where accredited and institutional investors trade shares in private tech companies through an affiliated FINRA broker-dealer. It also offers managed funds and private-market news.\n\n— | Quadra\n\nQuadra says you can trade 435 tokenized stocks on @Base individually or in baskets, scan tokens before buying and launch a coin paired with a stock. The liquidity pool stays locked permanently.\n\nCreators earn 80% of fees in the paired stock. Some fees fund $QUADRA buybacks and burns. Quadra also targets AI agents.\n\n— | Houdini AI\n\nA private AI chat and image generation app launched on @AscendLaunch. Its models run in secure hardware designed to hide your chats even from the machine’s owner.\n\n— | SETZ\n\nCommunities on Base and @RobinhoodCrypto can launch a gacha machine. Each spin gives you a collectible card backed by tokens in an onchain vault. Keep the card, trade it or burn it to claim the tokens.\n\n— | Kickpad\n\nPick a sneaker like the Jordan 1 Chicago, choose a ticker and launch a community token. A bonding curve sets the price. The creator earns 1% of every trade, and holders get no ownership of the shoe.\n\n— | Lattica\n\nLets @Polymarket traders use up to 10x leverage or borrow USDC against existing positions. A shared USDC pool funds both.\n\nLattica’s potential edge in this niche is how it handles sudden moves. Its risk engine, WARHORSE, charges traders an upfront premium for the risk that the odds jump.",
+     "url": "https://x.com/Eli5defi/status/2134212157818708373"
+    }
+   ]
+  },
+  {
+   "slug": "e4",
+   "name": "e4",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/e4_xyz",
+   "official_handle": "@e4_xyz",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-19T17:00:09+08:00",
+   "last_seen_iso": "2026-12-19T17:00:09+08:00",
+   "summary": "e4 新项目首提：官方号 @e4_xyz，链上永续合约交易所，股票、指数、外汇、大宗商品与加密资产称无上限杠杆，与协议自有资金池按多源指数价成交，宣称零价差零滑点；团队含前 Lighter 创始工程师。无上限杠杆风险极高，原帖未给 ticker/CA 或入口，参与前先经官方号核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003833",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T17:00:09+08:00",
+     "text_zh": "e4 新项目首提：官方号 @e4_xyz，链上永续合约交易所，股票、指数、外汇、大宗商品与加密资产称无上限杠杆，与协议自有资金池按多源指数价成交，宣称零价差零滑点；团队含前 Lighter 创始工程师。无上限杠杆风险极高，原帖未给 ticker/CA 或入口，参与前先经官方号核对。",
+     "text_en": "➥ Project Spotlight - Week 51/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @anytimemarkets\n➢ @z0network\n➢ @e4_xyz\n➢ @AugmentMarkets\n➢ @quadracomputer\n➢ @Houdini_Ai\n➢ @setzapp\n➢ @kickpadorg\n➢ @Lattica\n\nHere’s what each one does and where the trade-offs are.\n\n…\n\n— | Anytime Markets\n\n@blocmates, the crypto media brand, is building a 24/7 trading app for stocks, commodities, major cryptocurrencies and pre-IPO companies. Anytime says it’ll route orders to the best price after fees without taking custody of your funds.\n\n— | z0\n\nAn independent payments chain that shields transactions with zero-knowledge proofs and uses standard post-quantum cryptography. It supports merge mining across three proof-of-work families, with stakers finalizing blocks.\n\n— | e4\n\nAn onchain perps exchange with uncapped leverage on stocks, indices, commodities, FX and crypto. You trade against a protocol-owned pool at an index price drawn from multiple sources. e4 advertises zero spread and slippage.\n\nAccording to e4’s pinned post, a founding engineer at @Lighter_xyz and a former IG employee built the exchange.\n\n— | Augment\n\nA non-crypto marketplace where accredited and institutional investors trade shares in private tech companies through an affiliated FINRA broker-dealer. It also offers managed funds and private-market news.\n\n— | Quadra\n\nQuadra says you can trade 435 tokenized stocks on @Base individually or in baskets, scan tokens before buying and launch a coin paired with a stock. The liquidity pool stays locked permanently.\n\nCreators earn 80% of fees in the paired stock. Some fees fund $QUADRA buybacks and burns. Quadra also targets AI agents.\n\n— | Houdini AI\n\nA private AI chat and image generation app launched on @AscendLaunch. Its models run in secure hardware designed to hide your chats even from the machine’s owner.\n\n— | SETZ\n\nCommunities on Base and @RobinhoodCrypto can launch a gacha machine. Each spin gives you a collectible card backed by tokens in an onchain vault. Keep the card, trade it or burn it to claim the tokens.\n\n— | Kickpad\n\nPick a sneaker like the Jordan 1 Chicago, choose a ticker and launch a community token. A bonding curve sets the price. The creator earns 1% of every trade, and holders get no ownership of the shoe.\n\n— | Lattica\n\nLets @Polymarket traders use up to 10x leverage or borrow USDC against existing positions. A shared USDC pool funds both.\n\nLattica’s potential edge in this niche is how it handles sudden moves. Its risk engine, WARHORSE, charges traders an upfront premium for the risk that the odds jump.",
+     "url": "https://x.com/Eli5defi/status/2134212157818708373"
+    }
+   ]
+  },
+  {
+   "slug": "quadra",
+   "name": "Quadra",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/quadracomputer",
+   "official_handle": "@quadracomputer",
+   "ticker": "$QUADRA",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-19T17:00:09+08:00",
+   "last_seen_iso": "2026-12-19T17:00:09+08:00",
+   "summary": "Quadra 新项目首提：官方号 @quadracomputer，可在 Base 上单独或篮子交易 435 只代币化股票，买前可扫描代币、还可发行与股票配对的币，流动性池永久锁定；创作者拿配对股票计价费用的 80%，部分费用用于 $QUADRA 回购销毁，并面向 AI Agent。原帖未给 CA 或入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003833",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T17:00:09+08:00",
+     "text_zh": "Quadra 新项目首提：官方号 @quadracomputer，可在 Base 上单独或篮子交易 435 只代币化股票，买前可扫描代币、还可发行与股票配对的币，流动性池永久锁定；创作者拿配对股票计价费用的 80%，部分费用用于 $QUADRA 回购销毁，并面向 AI Agent。原帖未给 CA 或入口。",
+     "text_en": "➥ Project Spotlight - Week 51/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @anytimemarkets\n➢ @z0network\n➢ @e4_xyz\n➢ @AugmentMarkets\n➢ @quadracomputer\n➢ @Houdini_Ai\n➢ @setzapp\n➢ @kickpadorg\n➢ @Lattica\n\nHere’s what each one does and where the trade-offs are.\n\n…\n\n— | Anytime Markets\n\n@blocmates, the crypto media brand, is building a 24/7 trading app for stocks, commodities, major cryptocurrencies and pre-IPO companies. Anytime says it’ll route orders to the best price after fees without taking custody of your funds.\n\n— | z0\n\nAn independent payments chain that shields transactions with zero-knowledge proofs and uses standard post-quantum cryptography. It supports merge mining across three proof-of-work families, with stakers finalizing blocks.\n\n— | e4\n\nAn onchain perps exchange with uncapped leverage on stocks, indices, commodities, FX and crypto. You trade against a protocol-owned pool at an index price drawn from multiple sources. e4 advertises zero spread and slippage.\n\nAccording to e4’s pinned post, a founding engineer at @Lighter_xyz and a former IG employee built the exchange.\n\n— | Augment\n\nA non-crypto marketplace where accredited and institutional investors trade shares in private tech companies through an affiliated FINRA broker-dealer. It also offers managed funds and private-market news.\n\n— | Quadra\n\nQuadra says you can trade 435 tokenized stocks on @Base individually or in baskets, scan tokens before buying and launch a coin paired with a stock. The liquidity pool stays locked permanently.\n\nCreators earn 80% of fees in the paired stock. Some fees fund $QUADRA buybacks and burns. Quadra also targets AI agents.\n\n— | Houdini AI\n\nA private AI chat and image generation app launched on @AscendLaunch. Its models run in secure hardware designed to hide your chats even from the machine’s owner.\n\n— | SETZ\n\nCommunities on Base and @RobinhoodCrypto can launch a gacha machine. Each spin gives you a collectible card backed by tokens in an onchain vault. Keep the card, trade it or burn it to claim the tokens.\n\n— | Kickpad\n\nPick a sneaker like the Jordan 1 Chicago, choose a ticker and launch a community token. A bonding curve sets the price. The creator earns 1% of every trade, and holders get no ownership of the shoe.\n\n— | Lattica\n\nLets @Polymarket traders use up to 10x leverage or borrow USDC against existing positions. A shared USDC pool funds both.\n\nLattica’s potential edge in this niche is how it handles sudden moves. Its risk engine, WARHORSE, charges traders an upfront premium for the risk that the odds jump.",
+     "url": "https://x.com/Eli5defi/status/2134212157818708373"
+    }
+   ]
+  },
+  {
+   "slug": "houdini-ai",
+   "name": "Houdini AI",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Houdini_Ai",
+   "official_handle": "@Houdini_Ai",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-19T17:00:09+08:00",
+   "last_seen_iso": "2026-12-19T17:00:09+08:00",
+   "summary": "Houdini AI 新项目首提：官方号 @Houdini_Ai，在 AscendLaunch 上线的私密 AI 聊天与图片生成应用，模型运行在安全硬件中，称连机器所有者也看不到聊天内容。原帖未给 ticker/CA 或参与入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003833",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T17:00:09+08:00",
+     "text_zh": "Houdini AI 新项目首提：官方号 @Houdini_Ai，在 AscendLaunch 上线的私密 AI 聊天与图片生成应用，模型运行在安全硬件中，称连机器所有者也看不到聊天内容。原帖未给 ticker/CA 或参与入口。",
+     "text_en": "➥ Project Spotlight - Week 51/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @anytimemarkets\n➢ @z0network\n➢ @e4_xyz\n➢ @AugmentMarkets\n➢ @quadracomputer\n➢ @Houdini_Ai\n➢ @setzapp\n➢ @kickpadorg\n➢ @Lattica\n\nHere’s what each one does and where the trade-offs are.\n\n…\n\n— | Anytime Markets\n\n@blocmates, the crypto media brand, is building a 24/7 trading app for stocks, commodities, major cryptocurrencies and pre-IPO companies. Anytime says it’ll route orders to the best price after fees without taking custody of your funds.\n\n— | z0\n\nAn independent payments chain that shields transactions with zero-knowledge proofs and uses standard post-quantum cryptography. It supports merge mining across three proof-of-work families, with stakers finalizing blocks.\n\n— | e4\n\nAn onchain perps exchange with uncapped leverage on stocks, indices, commodities, FX and crypto. You trade against a protocol-owned pool at an index price drawn from multiple sources. e4 advertises zero spread and slippage.\n\nAccording to e4’s pinned post, a founding engineer at @Lighter_xyz and a former IG employee built the exchange.\n\n— | Augment\n\nA non-crypto marketplace where accredited and institutional investors trade shares in private tech companies through an affiliated FINRA broker-dealer. It also offers managed funds and private-market news.\n\n— | Quadra\n\nQuadra says you can trade 435 tokenized stocks on @Base individually or in baskets, scan tokens before buying and launch a coin paired with a stock. The liquidity pool stays locked permanently.\n\nCreators earn 80% of fees in the paired stock. Some fees fund $QUADRA buybacks and burns. Quadra also targets AI agents.\n\n— | Houdini AI\n\nA private AI chat and image generation app launched on @AscendLaunch. Its models run in secure hardware designed to hide your chats even from the machine’s owner.\n\n— | SETZ\n\nCommunities on Base and @RobinhoodCrypto can launch a gacha machine. Each spin gives you a collectible card backed by tokens in an onchain vault. Keep the card, trade it or burn it to claim the tokens.\n\n— | Kickpad\n\nPick a sneaker like the Jordan 1 Chicago, choose a ticker and launch a community token. A bonding curve sets the price. The creator earns 1% of every trade, and holders get no ownership of the shoe.\n\n— | Lattica\n\nLets @Polymarket traders use up to 10x leverage or borrow USDC against existing positions. A shared USDC pool funds both.\n\nLattica’s potential edge in this niche is how it handles sudden moves. Its risk engine, WARHORSE, charges traders an upfront premium for the risk that the odds jump.",
+     "url": "https://x.com/Eli5defi/status/2134212157818708373"
+    }
+   ]
+  },
+  {
+   "slug": "setz",
+   "name": "SETZ",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/setzapp",
+   "official_handle": "@setzapp",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-19T17:00:09+08:00",
+   "last_seen_iso": "2026-12-19T17:00:09+08:00",
+   "summary": "SETZ 新项目首提：官方号 @setzapp，Base 与 Robinhood Chain 上的社区扭蛋机，每抽得一张由链上金库代币背书的收藏卡，可保留、交易或销毁卡片领取代币。原帖未给 ticker/CA 或入口，参与前先经官方号核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003833",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T17:00:09+08:00",
+     "text_zh": "SETZ 新项目首提：官方号 @setzapp，Base 与 Robinhood Chain 上的社区扭蛋机，每抽得一张由链上金库代币背书的收藏卡，可保留、交易或销毁卡片领取代币。原帖未给 ticker/CA 或入口，参与前先经官方号核对。",
+     "text_en": "➥ Project Spotlight - Week 51/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @anytimemarkets\n➢ @z0network\n➢ @e4_xyz\n➢ @AugmentMarkets\n➢ @quadracomputer\n➢ @Houdini_Ai\n➢ @setzapp\n➢ @kickpadorg\n➢ @Lattica\n\nHere’s what each one does and where the trade-offs are.\n\n…\n\n— | Anytime Markets\n\n@blocmates, the crypto media brand, is building a 24/7 trading app for stocks, commodities, major cryptocurrencies and pre-IPO companies. Anytime says it’ll route orders to the best price after fees without taking custody of your funds.\n\n— | z0\n\nAn independent payments chain that shields transactions with zero-knowledge proofs and uses standard post-quantum cryptography. It supports merge mining across three proof-of-work families, with stakers finalizing blocks.\n\n— | e4\n\nAn onchain perps exchange with uncapped leverage on stocks, indices, commodities, FX and crypto. You trade against a protocol-owned pool at an index price drawn from multiple sources. e4 advertises zero spread and slippage.\n\nAccording to e4’s pinned post, a founding engineer at @Lighter_xyz and a former IG employee built the exchange.\n\n— | Augment\n\nA non-crypto marketplace where accredited and institutional investors trade shares in private tech companies through an affiliated FINRA broker-dealer. It also offers managed funds and private-market news.\n\n— | Quadra\n\nQuadra says you can trade 435 tokenized stocks on @Base individually or in baskets, scan tokens before buying and launch a coin paired with a stock. The liquidity pool stays locked permanently.\n\nCreators earn 80% of fees in the paired stock. Some fees fund $QUADRA buybacks and burns. Quadra also targets AI agents.\n\n— | Houdini AI\n\nA private AI chat and image generation app launched on @AscendLaunch. Its models run in secure hardware designed to hide your chats even from the machine’s owner.\n\n— | SETZ\n\nCommunities on Base and @RobinhoodCrypto can launch a gacha machine. Each spin gives you a collectible card backed by tokens in an onchain vault. Keep the card, trade it or burn it to claim the tokens.\n\n— | Kickpad\n\nPick a sneaker like the Jordan 1 Chicago, choose a ticker and launch a community token. A bonding curve sets the price. The creator earns 1% of every trade, and holders get no ownership of the shoe.\n\n— | Lattica\n\nLets @Polymarket traders use up to 10x leverage or borrow USDC against existing positions. A shared USDC pool funds both.\n\nLattica’s potential edge in this niche is how it handles sudden moves. Its risk engine, WARHORSE, charges traders an upfront premium for the risk that the odds jump.",
+     "url": "https://x.com/Eli5defi/status/2134212157818708373"
+    }
+   ]
+  },
+  {
+   "slug": "kickpad",
+   "name": "Kickpad",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/kickpadorg",
+   "official_handle": "@kickpadorg",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-19T17:00:09+08:00",
+   "last_seen_iso": "2026-12-19T17:00:09+08:00",
+   "summary": "Kickpad 新项目首提：官方号 @kickpadorg，选一款球鞋（如 Jordan 1 Chicago）并定 ticker 即可发行社区代币，bonding curve 定价，创作者拿每笔交易 1%，持有人不享有球鞋所有权。原帖未给 ticker/CA 或入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003833",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T17:00:09+08:00",
+     "text_zh": "Kickpad 新项目首提：官方号 @kickpadorg，选一款球鞋（如 Jordan 1 Chicago）并定 ticker 即可发行社区代币，bonding curve 定价，创作者拿每笔交易 1%，持有人不享有球鞋所有权。原帖未给 ticker/CA 或入口。",
+     "text_en": "➥ Project Spotlight - Week 51/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @anytimemarkets\n➢ @z0network\n➢ @e4_xyz\n➢ @AugmentMarkets\n➢ @quadracomputer\n➢ @Houdini_Ai\n➢ @setzapp\n➢ @kickpadorg\n➢ @Lattica\n\nHere’s what each one does and where the trade-offs are.\n\n…\n\n— | Anytime Markets\n\n@blocmates, the crypto media brand, is building a 24/7 trading app for stocks, commodities, major cryptocurrencies and pre-IPO companies. Anytime says it’ll route orders to the best price after fees without taking custody of your funds.\n\n— | z0\n\nAn independent payments chain that shields transactions with zero-knowledge proofs and uses standard post-quantum cryptography. It supports merge mining across three proof-of-work families, with stakers finalizing blocks.\n\n— | e4\n\nAn onchain perps exchange with uncapped leverage on stocks, indices, commodities, FX and crypto. You trade against a protocol-owned pool at an index price drawn from multiple sources. e4 advertises zero spread and slippage.\n\nAccording to e4’s pinned post, a founding engineer at @Lighter_xyz and a former IG employee built the exchange.\n\n— | Augment\n\nA non-crypto marketplace where accredited and institutional investors trade shares in private tech companies through an affiliated FINRA broker-dealer. It also offers managed funds and private-market news.\n\n— | Quadra\n\nQuadra says you can trade 435 tokenized stocks on @Base individually or in baskets, scan tokens before buying and launch a coin paired with a stock. The liquidity pool stays locked permanently.\n\nCreators earn 80% of fees in the paired stock. Some fees fund $QUADRA buybacks and burns. Quadra also targets AI agents.\n\n— | Houdini AI\n\nA private AI chat and image generation app launched on @AscendLaunch. Its models run in secure hardware designed to hide your chats even from the machine’s owner.\n\n— | SETZ\n\nCommunities on Base and @RobinhoodCrypto can launch a gacha machine. Each spin gives you a collectible card backed by tokens in an onchain vault. Keep the card, trade it or burn it to claim the tokens.\n\n— | Kickpad\n\nPick a sneaker like the Jordan 1 Chicago, choose a ticker and launch a community token. A bonding curve sets the price. The creator earns 1% of every trade, and holders get no ownership of the shoe.\n\n— | Lattica\n\nLets @Polymarket traders use up to 10x leverage or borrow USDC against existing positions. A shared USDC pool funds both.\n\nLattica’s potential edge in this niche is how it handles sudden moves. Its risk engine, WARHORSE, charges traders an upfront premium for the risk that the odds jump.",
+     "url": "https://x.com/Eli5defi/status/2134212157818708373"
+    }
+   ]
+  },
+  {
+   "slug": "lattica",
+   "name": "Lattica",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Lattica",
+   "official_handle": "@Lattica",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-19T17:00:09+08:00",
+   "last_seen_iso": "2026-12-19T17:00:09+08:00",
+   "summary": "Lattica 新项目首提：官方号 @Lattica，让 Polymarket 交易者最高 10 倍杠杆或以现有仓位抵押借 USDC，由共享 USDC 池供资；风险引擎 WARHORSE 对赔率跳变风险预收保费。原帖未给 ticker/CA 或入口，杠杆参与前先经官方号核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003833",
+     "who_name": "Eli5DeFi",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T17:00:09+08:00",
+     "text_zh": "Lattica 新项目首提：官方号 @Lattica，让 Polymarket 交易者最高 10 倍杠杆或以现有仓位抵押借 USDC，由共享 USDC 池供资；风险引擎 WARHORSE 对赔率跳变风险预收保费。原帖未给 ticker/CA 或入口，杠杆参与前先经官方号核对。",
+     "text_en": "➥ Project Spotlight - Week 51/2026\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @anytimemarkets\n➢ @z0network\n➢ @e4_xyz\n➢ @AugmentMarkets\n➢ @quadracomputer\n➢ @Houdini_Ai\n➢ @setzapp\n➢ @kickpadorg\n➢ @Lattica\n\nHere’s what each one does and where the trade-offs are.\n\n…\n\n— | Anytime Markets\n\n@blocmates, the crypto media brand, is building a 24/7 trading app for stocks, commodities, major cryptocurrencies and pre-IPO companies. Anytime says it’ll route orders to the best price after fees without taking custody of your funds.\n\n— | z0\n\nAn independent payments chain that shields transactions with zero-knowledge proofs and uses standard post-quantum cryptography. It supports merge mining across three proof-of-work families, with stakers finalizing blocks.\n\n— | e4\n\nAn onchain perps exchange with uncapped leverage on stocks, indices, commodities, FX and crypto. You trade against a protocol-owned pool at an index price drawn from multiple sources. e4 advertises zero spread and slippage.\n\nAccording to e4’s pinned post, a founding engineer at @Lighter_xyz and a former IG employee built the exchange.\n\n— | Augment\n\nA non-crypto marketplace where accredited and institutional investors trade shares in private tech companies through an affiliated FINRA broker-dealer. It also offers managed funds and private-market news.\n\n— | Quadra\n\nQuadra says you can trade 435 tokenized stocks on @Base individually or in baskets, scan tokens before buying and launch a coin paired with a stock. The liquidity pool stays locked permanently.\n\nCreators earn 80% of fees in the paired stock. Some fees fund $QUADRA buybacks and burns. Quadra also targets AI agents.\n\n— | Houdini AI\n\nA private AI chat and image generation app launched on @AscendLaunch. Its models run in secure hardware designed to hide your chats even from the machine’s owner.\n\n— | SETZ\n\nCommunities on Base and @RobinhoodCrypto can launch a gacha machine. Each spin gives you a collectible card backed by tokens in an onchain vault. Keep the card, trade it or burn it to claim the tokens.\n\n— | Kickpad\n\nPick a sneaker like the Jordan 1 Chicago, choose a ticker and launch a community token. A bonding curve sets the price. The creator earns 1% of every trade, and holders get no ownership of the shoe.\n\n— | Lattica\n\nLets @Polymarket traders use up to 10x leverage or borrow USDC against existing positions. A shared USDC pool funds both.\n\nLattica’s potential edge in this niche is how it handles sudden moves. Its risk engine, WARHORSE, charges traders an upfront premium for the risk that the odds jump.",
+     "url": "https://x.com/Eli5defi/status/2134212157818708373"
     }
    ]
   }
@@ -46335,22 +46780,22 @@
     "focus_question": "Primordia 第 5 次提及：官方确认 Zaibatsu Wagies 持仓可获 Primordia 优先铸造权（非 Free Mint），每钱包限 1 个名额、多枚不叠加，公众前 15 分钟有高额防狙击费；铸造在 Ink 链需备 ETH，合约钱包不在范围内，官方号 @PrimordiaInk。"
    },
    {
-    "slug": "primus",
-    "name": "Primus",
-    "archetype": "mechanism · early",
-    "focus_question": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。"
+    "slug": "onekey",
+    "name": "OneKey",
+    "archetype": "whitelist · airdrop",
+    "focus_question": "OneKey 圣诞活动第 4 次提及：白名单可直接领空投（含硬件钱包奖品），用 X 账号或 Hyperliquid 地址查询、先到先得，领后可送 3 位朋友；不在白名单可玩 Bitcoin Odyssey 小游戏刮卡得奖并做任务抽奖，帖中点名 @OneKeyCN，无 ticker、CA。"
    },
    {
-    "slug": "bullshot",
-    "name": "Bullshot",
-    "archetype": "early · mechanism",
-    "focus_question": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。"
+    "slug": "quantinks",
+    "name": "Quantinks",
+    "archetype": "whitelist · early",
+    "focus_question": "Quantinks 第 5 次提及：Ink 链上 4,444 个白名单申请已开，做社交任务后填写 X 账号与地址，一个 X 号只能绑一个钱包；博主称有人 X 用户名已被抢先绑定，官推 12 月 18 日新注册、mint 时间未知，申请免费，入口 quantinks.xyz，官方号 @quantinks，无 ticker/CA，填写前先核对自己的 X 用户名未被占用、勿向仿冒页面签名或付款。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Stoxes、Wizdom NFT、Meow Cards、PiSquared、OneKey",
+   "今日新上站项目：Stoxes、Wizdom NFT、Meow Cards、PiSquared、OneKey、Anytime Markets、z0、e4、Quadra、Houdini AI、SETZ、Kickpad、Lattica",
    "当前热度最高：Primordia（指数 15，5 次提及）",
-   "雷达累计追踪 741 个项目、2516 次有效提及（快照 2026-12-19 10:54）"
+   "雷达累计追踪 749 个项目、2540 次有效提及（快照 2026-12-19 17:01）"
   ]
  }
 }
