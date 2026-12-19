@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-19T19:11:15+08:00",
+ "generated_at_iso": "2026-12-19T20:28:18+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -44893,7 +44893,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-16T19:12:43+08:00",
@@ -44930,7 +44930,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-16T20:25:14+08:00",
@@ -46045,12 +46045,12 @@
    "official_handle": "@quantinks",
    "ticker": null,
    "ca": null,
-   "score": 11,
-   "mentions": 5,
+   "score": 15,
+   "mentions": 7,
    "authors": 1,
    "first_seen_iso": "2026-12-18T20:01:25+08:00",
-   "last_seen_iso": "2026-12-19T13:12:31+08:00",
-   "summary": "Quantinks 第 5 次提及：Ink 链上 4,444 个白名单申请已开，做社交任务后填写 X 账号与地址，一个 X 号只能绑一个钱包；博主称有人 X 用户名已被抢先绑定，官推 12 月 18 日新注册、mint 时间未知，申请免费，入口 quantinks.xyz，官方号 @quantinks，无 ticker/CA，填写前先核对自己的 X 用户名未被占用、勿向仿冒页面签名或付款。累计 5 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-19T19:16:07+08:00",
+   "summary": "Quantinks 第 7 次提及：K ∆F I 称刚加入 @quantinks 白名单，4444 台以文本绘制、全部存储在 Ink 上的量子计算机，白名单入口 quantinks.xyz/?wl；无 ticker/CA，填写前先经官方号 @quantinks 核对入口、勿向仿冒页面签名或付款。累计 7 次提及、1 人提及。",
    "handles": [
     {
      "name": "Chuk$",
@@ -46107,6 +46107,24 @@
      "text_zh": "Ink 链上的 QuantInk  申请下白单\n\n一共 4,444 个  几个社交任务 然后填写x+地址\n\n一个 X 号只能绑一个钱包\n\n我看评论区有兄弟的 X 用户名已经被别人抢先绑了别的钱包🤣 \n\n官推是 12 月 18 号才注册的新号 mint时间未知\n\n反正申请免费，顺手填一下就行，别抱太高预期\n\n链接：https://quantinks.xyz",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2134154885394501897"
+    },
+    {
+     "id": "tg-978003859",
+     "who_name": "K ∆F I",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T19:14:51+08:00",
+     "text_zh": "Quantinks 第 6 次提及：K ∆F I 转推称 4444 quant 即将在 Ink（@ink）推出，白名单入口 Quantinks.xyz；官方号 @quantinks 已由第 2 次提及确认，无 ticker/CA，填写前先经官方号核对入口、勿向仿冒页面签名或付款。",
+     "text_en": "4444 quant coming on @ink\n\nGet whitelist :- https://Quantinks.xyz",
+     "url": "https://x.com/kafisayz/status/2134246059962716209"
+    },
+    {
+     "id": "tg-978003860",
+     "who_name": "K ∆F I",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T19:16:07+08:00",
+     "text_zh": "Quantinks 第 7 次提及：K ∆F I 称刚加入 @quantinks 白名单，4444 台以文本绘制、全部存储在 Ink 上的量子计算机，白名单入口 quantinks.xyz/?wl；无 ticker/CA，填写前先经官方号 @quantinks 核对入口、勿向仿冒页面签名或付款。",
+     "text_en": "I just joined the @quantinks whitelist.\n\n4,444 quantum computers, drawn in text and stored entirely on Ink.\n\nhttps://www.quantinks.xyz/?wl",
+     "url": "https://x.com/kafisayz/status/2134246376955597170"
     }
    ]
   },
@@ -46428,12 +46446,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 12,
-   "mentions": 4,
+   "score": 15,
+   "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-19T10:53:01+08:00",
-   "last_seen_iso": "2026-12-19T13:06:51+08:00",
-   "summary": "OneKey 圣诞活动第 4 次提及：白名单可直接领空投（含硬件钱包奖品），用 X 账号或 Hyperliquid 地址查询、先到先得，领后可送 3 位朋友；不在白名单可玩 Bitcoin Odyssey 小游戏刮卡得奖并做任务抽奖，帖中点名 @OneKeyCN，无 ticker、CA。累计 4 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-19T19:37:38+08:00",
+   "summary": "OneKey 第 5 次提及：@OneKeyHQ 周边活动，玩小游戏即可拿周边，入口 onekey.so/campaign/lore-drop（帖中链接带邀请参数），无 ticker、CA。累计 5 次提及、1 人提及。",
    "handles": [
     {
      "name": "Kithe",
@@ -46480,6 +46498,15 @@
      "text_zh": "OneKey 圣诞活动来了，白名单可以直接领空投，奖品里有硬件钱包。\n\n用自己的 X 账号或者 Hyperliquid 地址查一下，在白名单里就能直接领取，先到先得，领到之后还能再送给3位朋友。\n\n没在白名单也没关系，可以玩 Bitcoin Odyssey 小游戏，刮到的卡每张都有奖，完成任务还有机会被抽中。\n\n参与链接：\nonekey.so/campaign/lore-…\n\n@OneKeyCN 😼 x.com/0xlouie66/stat…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2134153447096390060"
+    },
+    {
+     "id": "tg-978003865",
+     "who_name": "0xTenson 美羊羊桑",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T19:37:38+08:00",
+     "text_zh": "刚看到 @OneKeyHQ 搞的周边活动 \n\n玩玩小游戏就能拿了\n\nhttps://onekey.so/campaign/lore-drop/?r=Ten1sion",
+     "text_en": "",
+     "url": "https://x.com/Ten1sion/status/2134251805618135290"
     }
    ]
   },
@@ -46821,6 +46848,12 @@
   "date": "2026/12/19",
   "top3_focus": [
    {
+    "slug": "quantinks",
+    "name": "Quantinks",
+    "archetype": "whitelist · early",
+    "focus_question": "Quantinks 第 7 次提及：K ∆F I 称刚加入 @quantinks 白名单，4444 台以文本绘制、全部存储在 Ink 上的量子计算机，白名单入口 quantinks.xyz/?wl；无 ticker/CA，填写前先经官方号 @quantinks 核对入口、勿向仿冒页面签名或付款。"
+   },
+   {
     "slug": "primordia",
     "name": "Primordia",
     "archetype": "mint · mechanism",
@@ -46830,19 +46863,13 @@
     "slug": "onekey",
     "name": "OneKey",
     "archetype": "whitelist · airdrop",
-    "focus_question": "OneKey 圣诞活动第 4 次提及：白名单可直接领空投（含硬件钱包奖品），用 X 账号或 Hyperliquid 地址查询、先到先得，领后可送 3 位朋友；不在白名单可玩 Bitcoin Odyssey 小游戏刮卡得奖并做任务抽奖，帖中点名 @OneKeyCN，无 ticker、CA。"
-   },
-   {
-    "slug": "quantinks",
-    "name": "Quantinks",
-    "archetype": "whitelist · early",
-    "focus_question": "Quantinks 第 5 次提及：Ink 链上 4,444 个白名单申请已开，做社交任务后填写 X 账号与地址，一个 X 号只能绑一个钱包；博主称有人 X 用户名已被抢先绑定，官推 12 月 18 日新注册、mint 时间未知，申请免费，入口 quantinks.xyz，官方号 @quantinks，无 ticker/CA，填写前先核对自己的 X 用户名未被占用、勿向仿冒页面签名或付款。"
+    "focus_question": "OneKey 第 5 次提及：@OneKeyHQ 周边活动，玩小游戏即可拿周边，入口 onekey.so/campaign/lore-drop（帖中链接带邀请参数），无 ticker、CA。"
    }
   ],
   "overnight_changes": [
    "今日新上站项目：Stoxes、Wizdom NFT、Meow Cards、PiSquared、OneKey、Anytime Markets、z0、e4、Quadra、Houdini AI、SETZ、Kickpad、Lattica、GiftedStock",
-   "当前热度最高：Primordia（指数 15，5 次提及）",
-   "雷达累计追踪 750 个项目、2542 次有效提及（快照 2026-12-19 19:11）"
+   "当前热度最高：Quantinks（指数 15，7 次提及）",
+   "雷达累计追踪 750 个项目、2545 次有效提及（快照 2026-12-19 20:28）"
   ]
  }
 }
