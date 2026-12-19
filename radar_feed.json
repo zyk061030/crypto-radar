@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-19T17:01:42+08:00",
+ "generated_at_iso": "2026-12-19T19:11:15+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -31450,7 +31450,7 @@
    "official_handle": "@iris_credit",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 6,
    "authors": 1,
    "first_seen_iso": "2026-11-10T13:26:12+08:00",
@@ -40500,7 +40500,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-16T17:12:01+08:00",
@@ -41115,12 +41115,12 @@
    "official_handle": "",
    "ticker": "$CWC",
    "ca": null,
-   "score": 0,
-   "mentions": 4,
+   "score": 3,
+   "mentions": 5,
    "authors": 2,
    "first_seen_iso": "2026-12-11T20:12:44+08:00",
-   "last_seen_iso": "2026-12-14T21:30:03+08:00",
-   "summary": "CoinW 第 4 次提及：博主梳理旧平台币 CWT 兑换规则——据其引述的官方公告，CWT 停二级交易并下架后开放 180 天专属兑换窗口，持有人可按约 0.0922 USDT 兑 USDT 退出，或按约 1 CWT 兑 0.2305 CWC 换新平台币 CWC（每 UID 上限 1000 CWC，兑换后立即解锁 50%、第 60 天与第 90 天各解锁 25%）；窗口结束后未兑换 CWT 仅保留手续费抵扣等站内基础权益。原帖未给 CA 与兑换入口，参与前须经官方号 @CoinWZH 或 CoinW 官网核对公告与截止时间。累计 4 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-19T18:19:49+08:00",
+   "summary": "CoinW 第 5 次提及：注册过 CoinW 的老用户可领取平台币 CWC，按注册年份计算、一年给一个币，博主称自己 9 年前就注册过该交易所；原帖未给领取入口、截止时间与 CA，领取前须经官方号 @CoinWZH 或 CoinW 官网核对规则，勿点仿冒领取页。累计 5 次提及、2 人提及。",
    "handles": [
     {
      "name": "spark🌟",
@@ -41134,7 +41134,8 @@
    "tags": [
     "mechanism",
     "TGE",
-    "allocation"
+    "allocation",
+    "airdrop"
    ],
    "tweets": [
     {
@@ -41172,6 +41173,15 @@
      "text_zh": "最近大家对CoinW @CoinWZH 即将发行新币CWC争议挺大\n\n我自己最近也一直在关注，但作为曾经持有CWT的用户，我更在意的是我的CWT怎么办？能不能退出？兑换规则会不会临时改变？\n\n根据CoinW 2026年7月21日发布的官方公告，CWT从当天起停止二级市场交易并下架，同时开放了180天的专属兑换窗口，用户有两个选择：\n1、兑换成USDT，按停盘前一个月均价的固定价格兑换。后续公开说明中，这个价格大约是0.0922 USDT\n2、兑换成CWC，按CWC私募价0.5 USDT打8折的专属价格兑换，折合比例大约是1 CWT ≈ 0.2305 CWC，每个UID兑换上限为1000 CWC。兑换得到的CWC分阶段解锁：兑换后立即解锁50%，第60天解锁25%，第90天解锁25%。\n\n窗口结束后，未兑换的CWT仍保留站内基础权益（比如手续费抵扣），但不再支持二级市场交易。这个方案不可能让所有人满意，每人1000 CWC的上限对持仓量不同的人影响差别很大，但官方又给了兑换稳定币退出的方案。\n\n我个人而言不爽的地方大概就是兑换新币的额度太少了，投资平台币的亏损没法说，毕竟其他平台币也在跌，还有的平台都倒闭跑路了，总的来说CoinW还算良心的。如今即将发行的新币CWC不用看多也没必要看空，历史不会因为改了个名字就消失，但也不必把每一次平台币升级都直接等同于风险事件，可以看看CoinW官方后续有没有一些其他的方案和活动出来吧",
      "text_en": "",
      "url": "https://x.com/WY_mask/status/2132468156211896470"
+    },
+    {
+     "id": "tg-978003850",
+     "who_name": "每日空投/New Airdrop",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T18:19:49+08:00",
+     "text_zh": "有注册过 @CoinWZH 的\n\n可以去领取 CWC 平台币\n\n按注册年份，一年给一个币\n\n原来我 9 年前就玩过这个交易所了",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2134232207590117509"
     }
    ]
   },
@@ -44846,7 +44856,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-16T18:23:49+08:00",
@@ -46476,7 +46486,7 @@
   {
    "slug": "anytime-markets",
    "name": "Anytime Markets",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/anytimemarkets",
    "official_handle": "@anytimemarkets",
@@ -46513,7 +46523,7 @@
   {
    "slug": "z0",
    "name": "z0",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/z0network",
    "official_handle": "@z0network",
@@ -46550,7 +46560,7 @@
   {
    "slug": "e4",
    "name": "e4",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/e4_xyz",
    "official_handle": "@e4_xyz",
@@ -46587,7 +46597,7 @@
   {
    "slug": "quadra",
    "name": "Quadra",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/quadracomputer",
    "official_handle": "@quadracomputer",
@@ -46624,7 +46634,7 @@
   {
    "slug": "houdini-ai",
    "name": "Houdini AI",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/Houdini_Ai",
    "official_handle": "@Houdini_Ai",
@@ -46661,7 +46671,7 @@
   {
    "slug": "setz",
    "name": "SETZ",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/setzapp",
    "official_handle": "@setzapp",
@@ -46698,7 +46708,7 @@
   {
    "slug": "kickpad",
    "name": "Kickpad",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/kickpadorg",
    "official_handle": "@kickpadorg",
@@ -46735,7 +46745,7 @@
   {
    "slug": "lattica",
    "name": "Lattica",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/Lattica",
    "official_handle": "@Lattica",
@@ -46768,6 +46778,43 @@
      "url": "https://x.com/Eli5defi/status/2134212157818708373"
     }
    ]
+  },
+  {
+   "slug": "giftedstock",
+   "name": "GiftedStock",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=GiftedStock",
+   "official_handle": "",
+   "ticker": "$BOX",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-19T19:10:22+08:00",
+   "last_seen_iso": "2026-12-19T19:10:22+08:00",
+   "summary": "GiftedStock 新项目首提：Base 链礼物盒玩法，博主称打开朋友送的礼物得 0.71 美元等值 $BOX，入口 giftedstock.com/gift 可创建礼物盒送人；原帖未给官方号、CA 与机制细节，参与前须经官网核对合约与规则，勿向陌生链接签名或充值。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "frank",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003856",
+     "who_name": "frank",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T19:10:22+08:00",
+     "text_zh": "GiftedStock 新项目首提：Base 链礼物盒玩法，博主称打开朋友送的礼物得 0.71 美元等值 $BOX，入口 giftedstock.com/gift 可创建礼物盒送人；原帖未给官方号、CA 与机制细节，参与前须经官网核对合约与规则，勿向陌生链接签名或充值。",
+     "text_en": "Opened a gift from a fren: $0.71 of $BOX on @base 🟦\n\nYour turn. Create a box: https://www.giftedstock.com/gift",
+     "url": "https://x.com/Gunzvzz/status/2134244936795238693"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -46793,9 +46840,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Stoxes、Wizdom NFT、Meow Cards、PiSquared、OneKey、Anytime Markets、z0、e4、Quadra、Houdini AI、SETZ、Kickpad、Lattica",
+   "今日新上站项目：Stoxes、Wizdom NFT、Meow Cards、PiSquared、OneKey、Anytime Markets、z0、e4、Quadra、Houdini AI、SETZ、Kickpad、Lattica、GiftedStock",
    "当前热度最高：Primordia（指数 15，5 次提及）",
-   "雷达累计追踪 749 个项目、2540 次有效提及（快照 2026-12-19 17:01）"
+   "雷达累计追踪 750 个项目、2542 次有效提及（快照 2026-12-19 19:11）"
   ]
  }
 }
