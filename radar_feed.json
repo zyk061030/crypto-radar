@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-19T07:58:50+08:00",
+ "generated_at_iso": "2026-12-19T08:25:35+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -35480,7 +35480,7 @@
    "official_handle": "@gangdotfun",
    "ticker": "$GANG",
    "ca": "0x0c6302401aa5325C2E36F170f52C00B1d220B405",
-   "score": 3,
+   "score": 0,
    "mentions": 24,
    "authors": 3,
    "first_seen_iso": "2026-11-08T00:21:17+08:00",
@@ -42033,7 +42033,7 @@
    "official_handle": "@symphonyopus",
    "ticker": "$OPUS",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 5,
    "authors": 2,
    "first_seen_iso": "2026-12-13T09:18:31+08:00",
@@ -43964,7 +43964,7 @@
    "official_handle": "@agentic404",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 6,
    "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-15T14:27:09+08:00",
@@ -44382,7 +44382,7 @@
    "official_handle": "@TheForgeEN_",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-16T08:25:14+08:00",
@@ -44420,7 +44420,7 @@
    "official_handle": "",
    "ticker": "$oOPENAI",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-16T08:25:14+08:00",
@@ -46134,7 +46134,7 @@
   "overnight_changes": [
    "今日新上站项目：Stoxes、Wizdom NFT",
    "当前热度最高：Primordia（指数 15，5 次提及）",
-   "雷达累计追踪 738 个项目、2502 次有效提及（快照 2026-12-19 07:58）"
+   "雷达累计追踪 738 个项目、2502 次有效提及（快照 2026-12-19 08:25）"
   ]
  }
 }
