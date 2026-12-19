@@ -604,6 +604,32 @@ button, input, select, textarea {
   color: var(--accent-ink);
 }
 
+.link-icon-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  color: var(--ink-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: color 150ms ease, border-color 150ms ease, background 150ms ease;
+}
+.link-icon-btn:hover {
+  color: var(--accent-ink);
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  text-decoration: none;
+}
+.link-icon-btn.is-fallback {
+  border-style: dashed;
+  color: var(--sig-warn);
+  border-color: var(--sig-warn-border);
+  background: var(--sig-warn-bg);
+}
+
 /* Ledger Frame */
 .ledger-frame {
   background: var(--bg-surface);

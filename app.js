@@ -1,5 +1,7 @@
 (() => {
   const FEED_URL = "./radar_feed.json";
+  const DISCOVERY_REMOTE_URL = "https://raw.githubusercontent.com/zyk061030/crypto-radar/discovery-data/discovery_feed.json";
+  const DISCOVERY_LOCAL_URL = "./discovery_feed.json";
   const REFRESH_MS = 180_000; // 3 minutes auto-refresh
   const PREF_KEY = "needlepoint_public_prefs_v1";
 
@@ -8,7 +10,9 @@
     warn: `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>`,
     ext: `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>`,
     copy: `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>`,
-    check: `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>`
+    check: `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>`,
+    xLogo: `<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>`,
+    globe: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>`
   };
 
   let saved = {};
@@ -103,13 +107,16 @@
   }
 
   /**
-   * Auto-adapts BOTH our standard `radar_feed.json` and Muse's native `PROJECTS` schema!
+   * Auto-adapts BOTH our standard `radar_feed.json` and Muse's native `PROJECTS` schema,
+   * and fuses `discovery_feed.json` (GitHub PR / CT Logs / DeFiLlama / Major-6 Spot Gate).
    */
-  function normalizeFeed(raw) {
+  function normalizeFeed(raw, discRaw) {
     const rawList = Array.isArray(raw) ? raw : raw.projects || raw.PROJECTS || raw.x_stream_items || raw.items || [];
     const genIso = (!Array.isArray(raw) && (raw.generated_at_iso || raw.generated_at || raw.updated_at)) || new Date().toISOString();
     const snapTime = fmtShortDt(genIso);
     const todayStr = String(genIso).slice(0, 10).replace(/-/g, "/");
+    const spotSymbols = (discRaw && discRaw.major6_spot_gate && discRaw.major6_spot_gate.symbols) || {};
+    const spotExOk = (discRaw && discRaw.major6_spot_gate && discRaw.major6_spot_gate.exchanges_ok) || [];
 
     const tagSet = new Set();
     const kolStats = new Map();
@@ -207,11 +214,24 @@
           timeline_logs: logs,
           handles,
           tags,
-          tweets
+          tweets,
+          curated: !!r.curated,
+          curated_reason: r.curated_reason ? String(r.curated_reason).trim() : ""
         };
       });
 
-    const sortedHot = [...xItems].sort((a, b) => b.score - a.score || b.mentions - a.mentions);
+    // Deduplicate projects by normalized name (keep highest score / most mentions)
+    const dedupMap = new Map();
+    xItems.forEach((it) => {
+      const k = it.name.trim().toLowerCase();
+      const prev = dedupMap.get(k);
+      if (!prev || it.score > prev.score || (it.score === prev.score && it.mentions > prev.mentions)) {
+        dedupMap.set(k, it);
+      }
+    });
+    const dedupItems = [...dedupMap.values()];
+
+    const sortedHot = [...dedupItems].sort((a, b) => b.score - a.score || b.mentions - a.mentions);
     const xTopIndex = sortedHot.slice(0, 40).map((it, idx) => ({
       rank: idx + 1,
       slug: it.slug,
@@ -235,11 +255,48 @@
       .sort((a, b) => b.first_mover_hits - a.first_mover_hits || b.total_projects - a.total_projects)
       .slice(0, 30);
 
-    // Open windows: use explicit `raw.open_windows` if provided, otherwise derive actionable slots
+    const defaultChannels = [
+      { channel_id: "github_prs", name: "GitHub 上游适配器 PR 抢跑流", status: "等待云端首次运行", lead_advantage: "比 DeFiLlama 正式上榜早 24–72 小时发现新项目", items: [] },
+      { channel_id: "ct_subdomains", name: "证书透明度子域名雷达 (CT Logs)", status: "等待云端首次运行", lead_advantage: "发推官宣前捕获 claim. / points. / vault. 新入口", items: [] },
+      { channel_id: "onchain_vaults", name: "无币新协议与金库异动探针", status: "等待云端首次运行", lead_advantage: "近 14 天新增未发币 DeFi 协议与新开金库", items: [] },
+      { channel_id: "topic_sprints", name: "48–72h 热点专题快反追踪舱", status: "交互式公式就绪", lead_advantage: "突发大叙事出现时定向捕捉第一批早期小项目", items: [] }
+    ];
+
+    const discChannels =
+      (discRaw && Array.isArray(discRaw.discovery_channels) && discRaw.discovery_channels.length && discRaw.discovery_channels) ||
+      (!Array.isArray(raw) && Array.isArray(raw.discovery_channels) && raw.discovery_channels.length && raw.discovery_channels) ||
+      defaultChannels;
+
+    // Extract high-priority CT subdomain alerts (★★★) into 持续追踪
+    const ctCh = discChannels.find((c) => c.channel_id === "ct_subdomains");
+    const ctWindows = (ctCh && Array.isArray(ctCh.items) ? ctCh.items : [])
+      .filter((it) => String(it.tag || "").includes("★★★"))
+      .slice(0, 4)
+      .map((it, idx) => ({
+        id: `win_ct_${idx}`,
+        slug: "",
+        project_name: it.domain || it.host || "CT 子域名抢跑",
+        slot_label: it.tag.replace(/^★+\s*/, ""),
+        overview: it.detail,
+        tge_status: "未TGE",
+        trust: "green",
+        trust_text: "母域名官方 TLS 证书签发",
+        happened_at: it.time || "近期",
+        happened_sort: Number(it.ts_ms || 0),
+        action_now: `先只读访问 ${it.host || it.url}，核对官推是否已同步公告。`,
+        entry_url: it.url || "#",
+        evidence_url: it.url || "#",
+        reward_level: "早期抢跑信号（以官推公告为准）",
+        unverified: "证书刚签发，页面可能尚未正式对外开放",
+        deadline_at: null,
+        deadline_text: "官宣前抢跑窗口"
+      }));
+
+    // Open windows: Muse actionable slots + CT high-priority alerts
     const actionTags = new Set(["whitelist", "waitlist", "testnet", "mint", "claim", "airdrop", "points", "launchpad"]);
-    const openWindows =
+    const museWindows =
       (!Array.isArray(raw) && Array.isArray(raw.open_windows) && raw.open_windows) ||
-      xItems
+      dedupItems
         .filter((it) => !it.high_risk && it.tags.some((t) => actionTags.has(t.toLowerCase())))
         .slice(0, 12)
         .map((it) => ({
@@ -261,24 +318,53 @@
           deadline_at: null,
           deadline_text: "按官方开放进度，无固定截止"
         }));
+    const openWindows = [...ctWindows, ...museWindows];
 
-    // Watchlist: use explicit `raw.watchlist_projects` if provided, otherwise top 25 curated items
-    const watchlist =
+    // Watchlist: Muse top 30 (checked against Major-6 Spot Gate) + DeFiLlama untokenized new protocols
+    const museWatch =
       (!Array.isArray(raw) && Array.isArray(raw.watchlist_projects) && raw.watchlist_projects) ||
-      sortedHot.slice(0, 25).map((it) => ({
-        slug: it.slug,
-        name: it.name,
-        ticker: it.ticker ? it.ticker.replace(/^\$/, "") : null,
-        category: it.tags.some((t) => ["game", "nft", "meme", "CA"].includes(t)) ? "wild_mechanic" : "early_protocol",
-        high_risk: it.high_risk,
-        official_x: it.official_handle,
-        entry_url: it.url,
-        tags: it.tags,
-        token_gate: it.ca ? "仅链上 CA · 未上六大所" : "未发币",
-        one_liner: it.core_thesis,
-        heat_72h: it.score,
-        mentions: it.mentions
-      }));
+      sortedHot.slice(0, 30).map((it) => {
+        const cleanTicker = it.ticker ? it.ticker.replace(/^\$/, "").toUpperCase() : null;
+        const listedEx = cleanTicker && spotSymbols[cleanTicker] ? spotSymbols[cleanTicker] : [];
+        const isSpotListed = listedEx.length > 0;
+        return {
+          slug: it.slug,
+          name: it.name,
+          ticker: cleanTicker,
+          category: it.tags.some((t) => ["game", "nft", "meme", "CA"].includes(t)) ? "wild_mechanic" : "early_protocol",
+          high_risk: it.high_risk,
+          archived: isSpotListed,
+          official_x: it.official_handle,
+          entry_url: it.url,
+          tags: it.tags,
+          token_gate: isSpotListed
+            ? `已上现货 (${listedEx.slice(0, 2).join("/")})`
+            : it.ca
+              ? "仅链上 CA · 未上六大所"
+              : "未发币",
+          one_liner: it.core_thesis,
+          heat_72h: it.score,
+          mentions: it.mentions
+        };
+      });
+
+    const llamaCh = discChannels.find((c) => c.channel_id === "onchain_vaults");
+    const llamaWatch = (llamaCh && Array.isArray(llamaCh.items) ? llamaCh.items : []).slice(0, 12).map((it) => ({
+      slug: "",
+      name: it.name || it.title,
+      ticker: null,
+      category: "defillama_new",
+      high_risk: false,
+      archived: false,
+      official_x: it.chains || "DeFiLlama",
+      entry_url: it.url || "#",
+      tags: ["untokenized"],
+      token_gate: "DeFiLlama 无币新协议",
+      one_liner: it.detail,
+      heat_72h: it.tvl_usd >= 1e6 ? Math.round(it.tvl_usd / 1e5) : 0,
+      mentions: 1
+    }));
+    const watchlist = [...museWatch, ...llamaWatch];
 
     // Morning Brief: prefer Muse's generated brief if present, else auto-pick top 3
     const mbRaw = !Array.isArray(raw) && raw.morning_brief ? raw.morning_brief : null;
@@ -297,36 +383,30 @@
           })),
       overnight_changes:
         (mbRaw && Array.isArray(mbRaw.overnight_changes) && mbRaw.overnight_changes.length && mbRaw.overnight_changes) || [
-          `云端 Muse 当前累计追踪 ${xItems.length} 个项目、${xItems.reduce((s, x) => s + x.mentions, 0)} 次有效提及`,
-          `其中标记为 NEW 的最新异动项目共 ${xItems.filter((x) => x.is_new).length} 个`,
+          `云端 Muse 当前累计追踪 ${dedupItems.length} 个项目、${dedupItems.reduce((s, x) => s + x.mentions, 0)} 次有效提及`,
+          `六大所现货闸门在线：${spotExOk.length}/6 家交易所，已自动拦截已上现货标的`,
           `昨日最热前列：${yesterdayHot.map((y) => y.name).join("、") || "同步中"}`
         ]
     };
 
-    const defaultChannels = [
-      { channel_id: "github_prs", name: "GitHub 上游适配器 PR 抢跑流", status: "云端接口就绪", lead_advantage: "比 DeFiLlama 正式上榜早 24–72 小时发现新项目", items: [] },
-      { channel_id: "ct_subdomains", name: "证书透明度子域名雷达 (CT Logs)", status: "云端接口就绪", lead_advantage: "发推官宣前捕获 claim. / points. / vault. 新入口", items: [] },
-      { channel_id: "onchain_vaults", name: "无币新协议与金库异动探针", status: "云端接口就绪", lead_advantage: "近 14 天新增未发币 DeFi 协议与新开金库", items: [] },
-      { channel_id: "topic_sprints", name: "48–72h 热点专题快反追踪舱", status: "按需开启", lead_advantage: "突发大叙事出现时定向捕捉第一批早期小项目", items: [] }
-    ];
-
     return {
       meta: {
         snapshot_at: `${snapTime}（云端）`,
-        x_total_projects: xItems.length,
-        x_total_mentions: xItems.reduce((s, x) => s + x.mentions, 0),
-        health_ok: xItems.length > 0,
-        health_text: xItems.length > 0 ? `云端 Muse 实时同步正常 (${xItems.length} 项目)` : "已连接但暂无项目数据"
+        x_total_projects: dedupItems.length,
+        x_total_mentions: dedupItems.reduce((s, x) => s + x.mentions, 0),
+        health_ok: dedupItems.length > 0,
+        health_text: dedupItems.length > 0 ? `云端同步正常 · ${dedupItems.length} 项目` : "已连接但暂无项目数据",
+        spot_ex_ok: spotExOk.length
       },
       yesterday_hot: yesterdayHot,
       all_x_tags: [...tagSet].sort(),
-      x_stream_items: xItems,
+      x_stream_items: dedupItems,
       x_top_index: xTopIndex,
       source_leaderboard: leaderboard,
       open_windows: openWindows,
       morning_brief: morningBrief,
       watchlist_projects: watchlist,
-      discovery_channels: (!Array.isArray(raw) && Array.isArray(raw.discovery_channels) && raw.discovery_channels.length && raw.discovery_channels) || defaultChannels
+      discovery_channels: discChannels
     };
   }
 
@@ -379,54 +459,72 @@
     document.getElementById("btn-translate-all").textContent = state.globalShowEn ? "全部切回中文译文" : "全部显示英文原帖";
 
     const streamEl = document.getElementById("x-stream-list");
-    if (state.xSort === "kol") {
-      const lb = DATA.source_leaderboard || [];
-      streamEl.innerHTML = lb.length
-        ? `<div class="ledger-row" style="font-size:12.5px;color:var(--ink-secondary);">按「首个捕获新项目次数」排行，反映各 Alpha 博主的一手发现能力。</div>` +
-          lb
-            .map(
-              (k, idx) => `
-                <div class="ledger-row" style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
-                  <div style="display:flex;align-items:center;gap:10px;">
-                    <span class="pill ${idx < 3 ? "pill-accent" : ""} num">#${idx + 1}</span>
-                    <strong>${esc(k.name)}</strong>
-                    <span class="num" style="font-size:12.5px;color:var(--ink-muted);">${esc(k.account)}</span>
-                  </div>
-                  <div style="display:flex;align-items:center;gap:8px;">
-                    <span class="pill pill-safe num">首发 ${k.first_mover_hits} 次</span>
-                    <span class="pill num">覆盖 ${k.total_projects} 项目</span>
-                  </div>
-                </div>
-              `
-            )
-            .join("")
-        : `<div class="ledger-row" style="color:var(--ink-muted);">暂无博主首发统计。</div>`;
-    } else {
-      const q = state.query.trim().toLowerCase();
-      let list = DATA.x_stream_items.filter((item) => {
-        if (state.xTag && !item.tags.includes(state.xTag)) return false;
-        if (!q) return true;
-        return [item.name, item.ticker, item.official_handle, item.ca, item.core_thesis, ...item.handles.map((h) => `${h.name} ${h.id}`)]
-          .join(" ")
-          .toLowerCase()
-          .includes(q);
-      });
-      list =
-        state.xSort === "hot"
-          ? [...list].sort((a, b) => b.mentions - a.mentions || b.score - a.score)
-          : [...list].sort((a, b) => b.first_seen_sort - a.first_seen_sort);
+    const q = state.query.trim().toLowerCase();
+    const ONE_WAVE_TAGS = new Set(["meme", "nft", "agent-mint", "high-risk"]);
+    const QUALITY_TAGS = new Set(["early", "mechanism", "testnet", "points", "tge", "airdrop", "whitelist", "waitlist", "launchpad"]);
 
-      streamEl.innerHTML = list.length
-        ? list
+    const isCuratedItem = (item) => {
+      if (item.curated) return true;
+      if (item.high_risk) return false;
+      const lowerTags = (item.tags || []).map((t) => t.toLowerCase());
+      if (lowerTags.some((t) => ONE_WAVE_TAGS.has(t))) return false;
+      const hasQualityTag = lowerTags.some((t) => QUALITY_TAGS.has(t));
+      const multiWitness = item.authors >= 2 || item.mentions >= 3;
+      return item.verified_x && (multiWitness || item.score >= 10) && (hasQualityTag || item.score >= 12);
+    };
+
+    const curatedScore = (item) =>
+      (item.curated ? 100 : 0) +
+      item.authors * 12 +
+      item.score * 2 +
+      Math.min(item.mentions, 20) +
+      ((item.tags || []).some((t) => QUALITY_TAGS.has(t.toLowerCase())) ? 10 : 0);
+
+    let list = DATA.x_stream_items.filter((item) => {
+      if (state.xSort === "curated" && !isCuratedItem(item)) return false;
+      if (state.xTag && !item.tags.includes(state.xTag)) return false;
+      if (!q) return true;
+      return [item.name, item.ticker, item.official_handle, item.ca, item.core_thesis, ...item.handles.map((h) => `${h.name} ${h.id}`)]
+        .join(" ")
+        .toLowerCase()
+        .includes(q);
+    });
+
+    if (state.xSort === "curated") {
+      list = [...list].sort((a, b) => curatedScore(b) - curatedScore(a));
+    } else if (state.xSort === "hot") {
+      list = [...list].sort((a, b) => b.mentions - a.mentions || b.score - a.score);
+    } else {
+      list = [...list].sort((a, b) => b.first_seen_sort - a.first_seen_sort);
+    }
+
+    const curatedBanner =
+      state.xSort === "curated"
+        ? `<div class="ledger-row" style="font-size:12.5px;color:var(--ink-secondary);background:var(--bg-elevated);">精选榜 · 自动过滤高风险与一波流土狗/短期 Mint，仅保留已核验官推、多位博主共振且具实质产品机制的中长线项目（共 ${list.length} 个）。</div>`
+        : "";
+
+    streamEl.innerHTML = list.length
+      ? curatedBanner +
+        list
             .map((item, idx) => {
               const isExpanded = !!state.expandedSlugs[item.slug];
-              const rankBadge = state.xSort === "hot" ? `<span class="pill pill-accent num">#${idx + 1}</span>` : "";
+              const rankBadge =
+                state.xSort === "hot" || state.xSort === "curated"
+                  ? `<span class="pill pill-accent num">#${idx + 1}</span>`
+                  : "";
+              const curatedPill =
+                state.xSort === "curated"
+                  ? `<span class="pill pill-safe">${esc(item.curated_reason || `官推核验 · ${item.authors} 位博主共振`)}</span>`
+                  : "";
               const newBadge = item.is_new ? `<span class="pill pill-accent">NEW</span>` : "";
               const riskBadge = item.high_risk ? `<span class="pill pill-danger">${ICONS.warn} 高风险警示</span>` : "";
               const tickerBadge = item.ticker ? `<span class="pill num">${esc(item.ticker)}</span>` : "";
+              const isXUrl = /(?:x\.com|twitter\.com)\//i.test(item.url || "");
               const xAuthBadge = item.verified_x
-                ? `<a class="pill" href="${esc(item.url)}" target="_blank" rel="noopener">官推 ${esc(item.official_handle)} ${ICONS.ext}</a>`
-                : `<a class="pill pill-warn" href="${esc(item.url)}" target="_blank" rel="noopener">${esc(item.official_handle)} ${ICONS.ext}</a>`;
+                ? isXUrl
+                  ? `<a class="link-icon-btn" href="${esc(item.url)}" target="_blank" rel="noopener" title="官推 ${esc(item.official_handle)}" aria-label="官推 ${esc(item.official_handle)}">${ICONS.xLogo}</a>`
+                  : `<a class="link-icon-btn" href="${esc(item.url)}" target="_blank" rel="noopener" title="官网 ${esc(item.official_handle)}" aria-label="官网 ${esc(item.official_handle)}">${ICONS.globe}</a>`
+                : `<a class="link-icon-btn is-fallback" href="${esc(item.url)}" target="_blank" rel="noopener" title="暂无官推 · 点击去 X 搜索" aria-label="去 X 搜索">${ICONS.xLogo}</a>`;
 
               const caHtml = item.ca
                 ? `<div class="ca-bar"><span style="color:var(--ink-muted);font-weight:600;">CA</span><code class="num">${esc(item.ca)}</code><button class="btn btn-sm btn-subtle" type="button" data-copy-ca="${esc(item.ca)}">${ICONS.copy} 复制</button></div>`
@@ -457,7 +555,7 @@
                     <div class="x-title-row">
                       ${rankBadge}
                       <h3 class="x-proj-title">${esc(item.name)}</h3>
-                      ${newBadge}${tickerBadge}${riskBadge}${xAuthBadge}
+                      ${curatedPill}${newBadge}${tickerBadge}${riskBadge}${xAuthBadge}
                     </div>
                     <div style="display:flex;align-items:center;gap:8px;flex-shrink:0;">
                       <button class="btn btn-sm btn-subtle" type="button" data-open-drawer="${esc(item.slug)}">详情</button>
@@ -484,8 +582,7 @@
               `;
             })
             .join("")
-        : `<div class="ledger-row" style="color:var(--ink-muted);">没有匹配当前搜索词或标签的项目。</div>`;
-    }
+      : `<div class="ledger-row" style="color:var(--ink-muted);">${state.xSort === "curated" ? "当前暂无满足精选门槛的项目。" : "没有匹配当前搜索词或标签的项目。"}</div>`;
 
     document.getElementById("x-top-list").innerHTML = DATA.x_top_index.length
       ? DATA.x_top_index
@@ -570,28 +667,42 @@
 
   function renderWatchlist() {
     const q = state.query.trim().toLowerCase();
+    const catMap = {
+      early_protocol: { text: "早期协议", cls: "pill-accent" },
+      wild_mechanic: { text: "野生新机制", cls: "pill-warn" },
+      defillama_new: { text: "DeFiLlama 无币", cls: "pill-safe" }
+    };
     const rows = DATA.watchlist_projects.filter((p) => {
       if (state.hideHighRisk && p.high_risk) return false;
-      if (state.watchFilter !== "active_all" && p.category !== state.watchFilter) return false;
+      if (state.watchFilter === "archived") {
+        if (!p.archived) return false;
+      } else {
+        if (p.archived) return false;
+        if (state.watchFilter !== "active_all" && p.category !== state.watchFilter) return false;
+      }
       if (!q) return true;
       return `${p.name} ${p.ticker || ""} ${p.one_liner}`.toLowerCase().includes(q);
     });
     document.getElementById("watchlist-tbody").innerHTML = rows.length
       ? rows
-          .map(
-            (p) => `
-              <tr data-open-drawer="${esc(p.slug || "")}">
+          .map((p) => {
+            const cm = catMap[p.category] || { text: "早期协议", cls: "pill-accent" };
+            const titleHtml = p.slug
+              ? esc(p.name)
+              : `<a href="${esc(p.entry_url || "#")}" target="_blank" rel="noopener">${esc(p.name)} ${ICONS.ext}</a>`;
+            return `
+              <tr ${p.slug ? `data-open-drawer="${esc(p.slug)}"` : ""}>
                 <td>
-                  <div style="font-weight:700;">${esc(p.name)} ${p.ticker ? `<span class="num" style="font-size:12px;color:var(--ink-muted);">$${esc(p.ticker)}</span>` : ""} ${p.high_risk ? `<span class="pill pill-danger">高风险</span>` : ""}</div>
+                  <div style="font-weight:700;">${titleHtml} ${p.ticker ? `<span class="num" style="font-size:12px;color:var(--ink-muted);">$${esc(p.ticker)}</span>` : ""} ${p.high_risk ? `<span class="pill pill-danger">高风险</span>` : ""}</div>
                   <div class="num" style="font-size:12px;color:var(--ink-muted);margin-top:2px;">${esc(p.official_x || "--")}</div>
                 </td>
-                <td><span class="pill ${p.category === "wild_mechanic" ? "pill-warn" : "pill-accent"}">${p.category === "wild_mechanic" ? "野生新机制" : "早期协议"}</span></td>
-                <td><span class="pill pill-safe">${esc(p.token_gate)}</span></td>
+                <td><span class="pill ${cm.cls}">${esc(cm.text)}</span></td>
+                <td><span class="pill ${p.archived ? "" : "pill-safe"}">${esc(p.token_gate)}</span></td>
                 <td style="max-width:420px;">${esc(p.one_liner)}</td>
                 <td class="hide-sm num"><div>指数 ${p.heat_72h}</div><div style="color:var(--ink-muted);font-size:12px;">${p.mentions} 次提及</div></td>
               </tr>
-            `
-          )
+            `;
+          })
           .join("")
       : `<tr><td colspan="5" style="text-align:center;color:var(--ink-muted);padding:24px;">当前分类下暂无项目。</td></tr>`;
   }
@@ -611,8 +722,19 @@
     const gridEl = document.getElementById("discovery-grid");
     gridEl.classList.toggle("single-focus", state.discChannel !== "all");
     gridEl.innerHTML = visible
-      .map(
-        (ch) => `
+      .map((ch) => {
+        const isTopic = ch.channel_id === "topic_sprints";
+        const topicForm = isTopic
+          ? `
+            <div class="ledger-row" style="background:var(--bg-elevated);">
+              <form id="public-sprint-form" style="display:flex;flex-wrap:wrap;gap:6px;">
+                <input type="text" id="public-sprint-input" class="search-box" style="padding-left:10px;flex:1;min-width:160px;" placeholder="输入突发热点词（如 抗量子、AI Agent、预测市场）" required />
+                <button type="submit" class="btn btn-sm btn-primary">生成 X 搜捕公式</button>
+              </form>
+            </div>
+          `
+          : "";
+        return `
           <article class="channel-panel">
             <div class="channel-head">
               <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:3px;">
@@ -625,28 +747,40 @@
               <div style="font-size:12.5px;color:var(--ink-secondary);">${esc(ch.lead_advantage)}</div>
             </div>
             <div class="channel-body">
+              ${topicForm}
               ${
                 ch.items && ch.items.length
                   ? ch.items
-                      .map(
-                        (it) => `
+                      .map((it) => {
+                        const tagCls = String(it.tag || "").includes("★★★")
+                          ? "pill-accent"
+                          : String(it.tag || "").includes("★★")
+                            ? "pill-safe"
+                            : "";
+                        const copyBtn = isTopic
+                          ? `<button class="btn btn-sm btn-subtle" type="button" data-copy-ca="${esc(it.detail)}">${ICONS.copy} 复制公式</button>`
+                          : "";
+                        return `
                           <div class="ledger-row">
                             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:3px;">
-                              <span class="pill ${String(it.tag || "").includes("★★★") ? "pill-accent" : ""}">${esc(it.tag)}</span>
+                              <span class="pill ${tagCls}">${esc(it.tag)}</span>
                               <span class="num" style="font-size:12px;color:var(--ink-muted);">${esc(it.source)} · ${esc(it.time)}</span>
                             </div>
                             <div style="font-weight:600;margin-bottom:3px;font-size:13.5px;">${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)} ${ICONS.ext}</a>` : esc(it.title)}</div>
-                            <div class="disc-detail" style="font-size:12.5px;color:var(--ink-secondary);">${esc(it.detail)}</div>
+                            <div style="font-size:12.5px;color:var(--ink-secondary);display:flex;justify-content:space-between;align-items:flex-end;gap:10px;">
+                              <span class="disc-detail">${esc(it.detail)}</span>
+                              ${copyBtn}
+                            </div>
                           </div>
-                        `
-                      )
+                        `;
+                      })
                       .join("")
-                  : `<div class="ledger-row" style="color:var(--ink-muted);font-size:13px;">云端脚本接入该通道后自动展示实时信号。</div>`
+                  : `<div class="ledger-row" style="color:var(--ink-muted);font-size:13px;">云端自动采集每 30 分钟刷新一次，等待首次运行。</div>`
               }
             </div>
           </article>
-        `
-      )
+        `;
+      })
       .join("");
   }
 
@@ -736,10 +870,17 @@
     const lbl = document.getElementById("refresh-label");
     if (manual && lbl) lbl.textContent = "刷新中…";
     try {
-      const resp = await fetch(`${FEED_URL}?t=${Date.now()}`, { cache: "no-store" });
-      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-      const raw = await resp.json();
-      DATA = normalizeFeed(raw);
+      const ts = Date.now();
+      const [feedResp, discResp] = await Promise.all([
+        fetch(`${FEED_URL}?t=${ts}`, { cache: "no-store" }),
+        fetch(`${DISCOVERY_REMOTE_URL}?t=${ts}`, { cache: "no-store" })
+          .then((r) => (r.ok ? r : fetch(`${DISCOVERY_LOCAL_URL}?t=${ts}`, { cache: "no-store" })))
+          .catch(() => fetch(`${DISCOVERY_LOCAL_URL}?t=${ts}`, { cache: "no-store" }).catch(() => null))
+      ]);
+      if (!feedResp.ok) throw new Error(`HTTP ${feedResp.status}`);
+      const raw = await feedResp.json();
+      const discRaw = discResp && discResp.ok ? await discResp.json().catch(() => null) : null;
+      DATA = normalizeFeed(raw, discRaw);
       renderAll();
       if (manual && lbl) lbl.textContent = "已更新";
     } catch (err) {
@@ -862,6 +1003,43 @@
     const drwBtn = e.target.closest("[data-open-drawer]");
     if (drwBtn && !e.target.closest("a")) return openDrawer(drwBtn.dataset.openDrawer);
     if (e.target.id === "btn-close-drawer" || e.target.id === "overlay-scrim") return closeOverlays();
+  });
+
+  document.addEventListener("submit", (e) => {
+    if (e.target && e.target.id === "public-sprint-form") {
+      e.preventDefault();
+      const inp = document.getElementById("public-sprint-input");
+      const topic = (inp ? inp.value : "").trim();
+      if (!topic) return;
+      const kwMap = {
+        抗量子: ['"post-quantum"', '"WOTS+"', '"qubit"'],
+        量子: ['"post-quantum"', '"WOTS+"', '"qubit"'],
+        币安: ['"Binance Agent"', '"Binance ID"', '"BSC"'],
+        预测: ['"prediction market"', '"polymarket"', '"kalshi"'],
+        隐私: ['"privacy"', '"FHE"', '"confidential"'],
+        AI: ['"AI agent"', '"llms.txt"', '"x402"'],
+        游戏: ['"onchain game"', '"commit-reveal"']
+      };
+      let terms = [];
+      Object.keys(kwMap).forEach((k) => {
+        if (topic.includes(k)) terms = terms.concat(kwMap[k]);
+      });
+      if (!terms.length) terms = [`"${topic}"`];
+      const qStr = `(${[...new Set(terms)].slice(0, 4).join(" OR ")}) ("mint" OR "live" OR "testnet" OR "llms.txt" OR "0x") filter:links -filter:retweets -"giveaway"`;
+      const ch = (DATA.discovery_channels || []).find((c) => c.channel_id === "topic_sprints");
+      if (ch) {
+        ch.items = ch.items || [];
+        ch.items.unshift({
+          tag: "★★★ 刚生成公式",
+          title: `专题：${topic}（点链接直达 X 最新原帖）`,
+          source: "Topic Sprint",
+          time: "刚刚",
+          detail: qStr,
+          url: `https://x.com/search?q=${encodeURIComponent(qStr)}&f=live`
+        });
+        renderDiscoveryHub();
+      }
+    }
   });
 
   document.addEventListener("keydown", (e) => {

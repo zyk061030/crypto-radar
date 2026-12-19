@@ -1,0 +1,38 @@
+name: Update Discovery & Spot Gate Feed
+
+on:
+  schedule:
+    # Run every 30 minutes automatically ($0 on GitHub Actions)
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main for collector script
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run zero-cost discovery & Major-6 spot collector
+        run: python cloud_collector.py /tmp/discovery_feed.json
+
+      - name: Push discovery_feed.json to isolated discovery-data branch (zero conflict with Muse)
+        run: |
+          mkdir -p /tmp/disc_repo
+          cd /tmp/disc_repo
+          git init -b discovery-data
+          git config user.name "needlepoint-bot"
+          git config user.email "needlepoint-bot@users.noreply.github.com"
+          cp /tmp/discovery_feed.json ./discovery_feed.json
+          git add discovery_feed.json
+          git commit -m "chore: update discovery_feed.json"
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push --force origin discovery-data
