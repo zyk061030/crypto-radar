@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-20T20:28:27+08:00",
+ "generated_at_iso": "2026-12-21T06:37:47+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -760,12 +760,12 @@
    "official_handle": "@Ordcraft_World",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 4,
+   "score": 4,
+   "mentions": 5,
    "authors": 2,
    "first_seen_iso": "2026-12-10T00:22:55+08:00",
-   "last_seen_iso": "2026-12-19T07:48:50+08:00",
-   "summary": "Ordcraft 新项目首提：官方号 @Ordcraft_World 以泰坦 lore 预告其世界观并给出入口 ordcraft.world；供应量、mint 价格与日期等细节尚未公布。Chuk$（@0xdonchuks）12/10 00:23 第 2 次提及：已加入 The Fall of Vaelor 并领取 Frostcrown 席位，入口 ordcraft.world，席位总量、领取截止与后续 mint 细节未公布。累计 2 次提及、1 人提及。Ordcraft 第4次提及：改为免费铸造，12月21日在 @ordinalgenesis 发射（钟点未公布），官网白名单已开。官方号 @Ordcraft_World，无 ticker/CA。",
+   "last_seen_iso": "2026-12-21T06:32:05+08:00",
+   "summary": "Ordcraft 新项目首提：官方号 @Ordcraft_World 以泰坦 lore 预告其世界观并给出入口 ordcraft.world；供应量、mint 价格与日期等细节尚未公布。Chuk$（@0xdonchuks）12/10 00:23 第 2 次提及：已加入 The Fall of Vaelor 并领取 Frostcrown 席位，入口 ordcraft.world，席位总量、领取截止与后续 mint 细节未公布。累计 2 次提及、1 人提及。Ordcraft 第5次提及：总量 3,333 枚，今晚 2026-12-21 在 @ordinalgenesis 免费铸造，白名单查询器已上线、官网仍在收最后一批申请；一阶段北京时间 22:00-23:00、每钱包限 2 枚，二阶段 23:00 至 12-22 00:00、每钱包限 5 枚。官方号 @Ordcraft_World，无 ticker/CA。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -815,6 +815,15 @@
      "text_zh": "BTC 生态日报 No.080｜12.19\n\n1⃣ UniHexa 上线半自动上币 @Uni_Hexa ⭐⭐⭐⭐\n首批支持 BRC-20 和 Runes。项目方自备初始 BTC 和代币，UniHexa 免费提供金库和做市机器人，0 上币费、不抽做市收益，随时可停。现阶段还要人工审核，免抵押上币下个版本才上。\n\n2⃣ LND 发 v0.22-beta 安全升级 @lightning…",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2134073412029166039"
+    },
+    {
+     "id": "tg-978004156",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-21T06:32:05+08:00",
+     "text_zh": "BTC 生态日报 No.082｜12.21\n\n1⃣ Etchy One 非托管上线，纯 BTC 钱包交易符文 @EtchydotFun ⭐⭐⭐⭐\n老账号之前由平台托管，现在改成非托管并全面开放。连 Xverse、UniSat 或 OKX 就能买卖 Runes，不用 Solana 钱包也不用买 SOL，手续费用聪付。资金锁在绑定你 BTC 地址的 Solana 合约里，还开源了 Exit Kit，平台挂了也能自己提出来。累计成交刚破 1.45 亿美元。\n\n2⃣ 比特币抗量子提案分成两派：Hashstone 和 Waystone @jamesob ⭐⭐⭐⭐\n开发者 James O'Beirne 在北京 12/20 凌晨发布抗量子软分叉提案 Hashstone，针对 12/17 Pieter Wuille（@pwuille）等人发的 Waystone。两套都加 bc1z 新地址。Hashstone 允许继续只用现有 secp256k1 签名，把抗量子当备用，让用户自己选。Wuille 说这在大规模下会带来系统性风险。两边都还在早期讨论，没有激活日期。\n\n3⃣ MASKED 钱包 v2.32.62 上线 Chrome @ratsonchain ⭐⭐⭐\n北京 12/21 凌晨更新。从 UTEXO 的 rgb-lib-wasm 163 条更新里挑了资产保护补丁：防止 RGB 代币被当普通 BTC 花掉，发送或广播失败也能保住记录。会强制迁移钱包的改动没合，老用户不用重导。\n\n4⃣ Ordcraft 今晚免费铸造，白名单查询已开 @Ordcraft_World ⭐⭐⭐\n总量 3,333 枚，今晚 12/21 在 @ordinalgenesis 发射。白名单查询器已上线，官网还在收最后一批申请。一阶段北京 22:00–23:00，每钱包限 2 枚；二阶段 23:00 到 12/22 00:00，每钱包限 5 枚。\n\n5⃣ TAP 钱包 iOS 版上线双设备共签 @tap_protocol ⭐⭐⭐\nApp Store 新版把私钥拆成两份，分别存在 iPhone 和另一台设备上。单台拿不到完整私钥，转出 BTC、铭文或 TAP 资产要两台一起签。\n\n📡 雷达\n· Shielded CSV（@idealgroup）：隐私加后量子的比特币支付在主网开了实验版，金额和收款人不上链。钱包页写明未审计、演示币没有 BTC 兑付，提现取决于运营方剩余资金。\n· OrdiNetwork（@ordinetwork）：在 Signet 开了治理测试。创建者提名代币，持有人用 wORDI 投票，达标后买入，一半销毁一半给投票者，没达标全额退回。\n· 私密转账实验（@RAF_BTC）：称已在本地 regtest 跑通比特币私密转账，只靠助记词和链上数据就能恢复钱包。代码已开源，未审计，也没发币。\n· 跟进：@ShieldedNaka 的 ORDOK 空投验证今天约 07:34 截止，有挂单就拿不到；$WIZ 在 MASKED 认购到 174.23 万枚，50 人，约占 41.5%；$RGB 水龙头已领 98.96%，13.34 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2134778884684124524"
     }
    ]
   },
@@ -3569,7 +3578,7 @@
    "official_handle": "@RGBVOX",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 16,
    "authors": 9,
    "first_seen_iso": "2026-12-07T07:03:32+08:00",
@@ -4836,7 +4845,7 @@
    "official_handle": "@TheEyesBTC",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 12,
    "authors": 4,
    "first_seen_iso": "2026-12-06T11:53:05+08:00",
@@ -7403,7 +7412,7 @@
    "official_handle": "@SatlingsRGB",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 32,
    "authors": 7,
    "first_seen_iso": "2026-12-04T07:30:37+08:00",
@@ -10812,7 +10821,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 15,
+   "score": 12,
    "mentions": 32,
    "authors": 19,
    "first_seen_iso": "2026-12-01T00:13:17+08:00",
@@ -14300,7 +14309,7 @@
    "official_handle": "@secretwiz_rgb",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 15,
    "authors": 4,
    "first_seen_iso": "2026-11-26T05:54:09+08:00",
@@ -18556,7 +18565,7 @@
    "official_handle": "@MPC_RWA_Global",
    "ticker": "$MPC",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-11-20T16:46:21+08:00",
@@ -24043,12 +24052,12 @@
    "official_handle": "@masked_wallet",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 5,
+   "score": 3,
+   "mentions": 6,
    "authors": 1,
    "first_seen_iso": "2026-11-15T07:56:11+08:00",
-   "last_seen_iso": "2026-12-13T07:38:53+08:00",
-   "summary": "MASKED 是新项目：独立开源自托管钱包。观心☯️（@8x8x8_x）11/15 07:56 在 BTC 生态日报 No.046 里发帖挖出（第 1 次提及，雷达首次收录）：@masked_wallet 发布首个 Android 版（v2.29.14），与现有 Chrome 扩展是同一套钱包：公开地址和静默收款、BRC-20、铭文，也接 RGB；应用里已有 RGB 市场和发射台，目前是在 Signet 测试网，每一步都要自己确认；还没上 Google Play，要去官方 GitHub 发版页下 APK，并核对给出的 SHA-256。这不是 BitMask，也不是 UniSat 官方钱包。$SPPT 是在其市场挂单的另一代币，不是本项目 ticker。官方账号 @masked_wallet（原帖给出），卡片链接直链官方号。无卡片入口链接：原帖给出的 GitHub 链接在原帖转发里被截断（只剩 github.com/buildOrDie/mas…），不猜测补全。无 ticker / CA。观心☯️ 11/30 在 BTC 生态日报 No.061 里第 2 次提及。累计 2 次提及、1 人提及。MASKED 第 5 次提及：开发者回复质疑称其交换为挂单式而非 AMM，并给出 Signet 试用入口 signet.maskedwallet.com/rgb/tokens/sppt；主网 VOX 与 USDT 能否直接换仍无明确说法，不要把测试网试用当成主网已上线。",
+   "last_seen_iso": "2026-12-21T06:32:05+08:00",
+   "summary": "MASKED 是新项目：独立开源自托管钱包。观心☯️（@8x8x8_x）11/15 07:56 在 BTC 生态日报 No.046 里发帖挖出（第 1 次提及，雷达首次收录）：@masked_wallet 发布首个 Android 版（v2.29.14），与现有 Chrome 扩展是同一套钱包：公开地址和静默收款、BRC-20、铭文，也接 RGB；应用里已有 RGB 市场和发射台，目前是在 Signet 测试网，每一步都要自己确认；还没上 Google Play，要去官方 GitHub 发版页下 APK，并核对给出的 SHA-256。这不是 BitMask，也不是 UniSat 官方钱包。$SPPT 是在其市场挂单的另一代币，不是本项目 ticker。官方账号 @masked_wallet（原帖给出），卡片链接直链官方号。无卡片入口链接：原帖给出的 GitHub 链接在原帖转发里被截断（只剩 github.com/buildOrDie/mas…），不猜测补全。无 ticker / CA。观心☯️ 11/30 在 BTC 生态日报 No.061 里第 2 次提及。累计 2 次提及、1 人提及。MASKED 第6次提及：MASKED 钱包 v2.32.62 已上线 Chrome，合入资产保护补丁，防止 RGB 代币被当普通 BTC 花掉，发送或广播失败也能保住记录；会强制迁移钱包的改动未合入，老用户不用重新导入。帖中点名开发者 @ratsonchain，未给官方号，ticker 按历史为 null、无 CA。",
    "handles": [
     {
      "name": "8x8x8_x",
@@ -24108,6 +24117,15 @@
      "text_zh": "BTC 生态日报 No.074｜12.13\n\n今天最大的事：Ledger 那件事还在发酵，社区一直在报铭文、$DOG 这些 Runes 被掏，Ledger 在回复里补了一句，铭文和 Runes 要先用能识别的钱包转到新助记词。UniHexa 也因为 DOG 和 MAGIC•INTERNET•MONEY 两个交易对的异常流动，暂停了这两对交易。\n\n1⃣ Ledger：被掏的铭文和 Runes 还在被数，完整技术报告仍没出 @Ledger ⭐⭐⭐\n\n后续。昨天写的是旧版 Bitcoin app 签名随机数有问题。今天 Ledger 没有发新的主帖，北京 12/12 17:17 那条只是说调查已完成、修复已放出，完整技术报告还没看到。\n\n变化在社区这边。Ordinals 这边的 @LeonidasNFT 转了一条统计，称约 20,841 个 Ordinals、约 1 亿 $DOG 被盗，事情还在继续。@cryptolution101 在 12/12 中午发损失报告，说追到 9 个收款钱包，14,547 个铭文被拿走。这些都是社区自己统计的，Ledger 没公布损失数。\n\nLedger 在回复里给了铭文用户的做法：把 Taproot 资金转到 Native SegWit（bc1q）账户；有 Ordinals、铭文和 Runes 的，先用能识别铭文的钱包（比如 Xverse）把它们转到新助记词，再转剩下的 BTC，不然铭文可能永久丢掉。还提醒别信自称 Ledger 员工、说能帮你找回资产的账号。\n\n（铭文大多就在 bc1p 上，用 Ledger 的今天再查一遍有没有被动过）\n\n2⃣ UniHexa：DOG、MAGIC 两个交易对异常流动，已暂停交易 @Uni_Hexa ⭐⭐⭐\n\n北京 12/12 19:46，@Uni_Hexa 发帖说，当天发现 DOG•GO•TO•THE•MOON/BTC 和 MAGIC•INTERNET•MONEY/BTC 两个交易对有异常的链上资产流动和交易，并说 UniHexa 自己的系统没被攻破。初步判断可能涉及未经授权的资产转移，这些资产从哪来、归谁，还在查。\n\n他们先暂停了这两个交易对，把识别出的高风险地址拉黑、停掉交易，帖子末尾也提醒受影响的 Ledger Taproot 用户先升级再迁移。北京 12/12 21:19，@unisat_wallet 跟进，把相关高风险地址也拉黑，限制这些地址用 UniSat 钱包、Marketplace 和 InSwap，说只针对已识别的地址。\n\nUniHexa 是 UniSat 系的流动性市场，不是 @unisat_wallet 官方钱包本身，这次也不是上币或新交易窗口。帖子没直接说这些资产是不是 Ledger 被盗的，不过时间跟 Ledger 那件事挨得很近。\n\n3⃣ Satlings：1 sat 预售卖完，又加了集齐物种的奖励 @SatlingsRGB ⭐⭐\n\n后续。昨天 1 sat 价位卖出 83,500 个。北京 12/12 18:04，@SatlingsRGB 说预售售罄，1,000,000 个 $SATLINGS 都按 1 sat 卖完了。之后买单开着，卖出仍等 12 月 16 日跟领取一起开。入口：trade.satlings.xyz\n\n领取规则官号也写清楚了：区块 980,000 快照时拿着一只 Satling，约 7,300 个 $SATLINGS 空投，金色款约 73,000，挖到的矿石按 1:1 另算。\n\n北京 12/12 23:38 官号加了新奖励：快照时集齐 8 个物种，另给 50,000 个；12/13 01:27 又放宽，至少 5 个不同物种给 10,000 个。\n\n至交稿时比特币高度 979,874，离快照 980,000 还差约 126 块（昨约 277）。SatSea 接口：地板约 8,000 sats（持平），封存约 2,016 枚、849 人（昨约 1,952／847）。（想凑物种的，注意地板挂单本来就不多）\n\n4⃣ OrdiLink：BRC-20 可以用 SOL 买了 @OrdiLinkTrade ⭐⭐\n\n北京 12/12 23:41，@OrdiLinkTrade 发帖说 BRC-20 可以用 SOL 买。选一个 ticker，用 SOL 付款，订单发到 UniSat，代币落到自己的比特币地址。SOL 先放托管，比特币那边确认后才结算，比特币那边失败就原路退回。不用先准备 BTC，也不用 UniSat 账号。入口：ordilink.trade/brc20\n\n同一天他们还上了用 SOL 一次签名完成铭刻，并发了回购销毁，称第一轮 16,000,000 个 $ORDILINK 已买回烧掉。（跨链买，中间多了一层托管，先小额试）\n\n📡 雷达\n· RGBVOX（@RGBVOX）：发射台接口显示已铸 1,241／6,666（昨 1,108），公售还开着。官号北京 12/12 23:22 说可以在官网登记 MASKED 公开地址拿免费铸造名额。MASKED 开发者回复质疑时说，这套交换是挂单式的，不是 AMM，并让人去 Signet 试：signet.maskedwallet.com/rgb/tokens/sppt 。主网 VOX ⇄ USDT 能不能直接换，仍没看到明确说法。入口：maskedwallet.com/rgb/launchpad/…\n· UNSEEN（@UnseenOrdo）：北京 12/12 15:30 发帖说已把铸造募到的钱 100% 退回社区，超过 10.4 万美元的 BTC，正在做一个能自己赚钱的产品，NFT 持有人和早期支持者优先体验，产品是什么没说。地板约 40,400 sats（昨约 41,880）\n· DarkHorse（@RGBHorse）：发了一篇长文讲 UTEXO 12 月 11 日放出的 rgb-lib-wasm 1.0.0-beta.8，说 DarkHorse 暂时不直接接入，现有用户不用迁移。上线日期仍没公布\n· RGBStone × MASK/OFF：盲盒活动接口仍是 open，没给截止时间。地板约 26,800 sats（昨约 33,000）\n· $RGB 水龙头：现约已领 204.23M／210M（约 97.3%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nLedger 这件事还没完，被掏的铭文和 Runes 还在被社区一笔笔数。用 Ledger 放铭文的，今天再看一眼地址。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2131896588738138426"
+    },
+    {
+     "id": "tg-978004156",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-21T06:32:05+08:00",
+     "text_zh": "BTC 生态日报 No.082｜12.21\n\n1⃣ Etchy One 非托管上线，纯 BTC 钱包交易符文 @EtchydotFun ⭐⭐⭐⭐\n老账号之前由平台托管，现在改成非托管并全面开放。连 Xverse、UniSat 或 OKX 就能买卖 Runes，不用 Solana 钱包也不用买 SOL，手续费用聪付。资金锁在绑定你 BTC 地址的 Solana 合约里，还开源了 Exit Kit，平台挂了也能自己提出来。累计成交刚破 1.45 亿美元。\n\n2⃣ 比特币抗量子提案分成两派：Hashstone 和 Waystone @jamesob ⭐⭐⭐⭐\n开发者 James O'Beirne 在北京 12/20 凌晨发布抗量子软分叉提案 Hashstone，针对 12/17 Pieter Wuille（@pwuille）等人发的 Waystone。两套都加 bc1z 新地址。Hashstone 允许继续只用现有 secp256k1 签名，把抗量子当备用，让用户自己选。Wuille 说这在大规模下会带来系统性风险。两边都还在早期讨论，没有激活日期。\n\n3⃣ MASKED 钱包 v2.32.62 上线 Chrome @ratsonchain ⭐⭐⭐\n北京 12/21 凌晨更新。从 UTEXO 的 rgb-lib-wasm 163 条更新里挑了资产保护补丁：防止 RGB 代币被当普通 BTC 花掉，发送或广播失败也能保住记录。会强制迁移钱包的改动没合，老用户不用重导。\n\n4⃣ Ordcraft 今晚免费铸造，白名单查询已开 @Ordcraft_World ⭐⭐⭐\n总量 3,333 枚，今晚 12/21 在 @ordinalgenesis 发射。白名单查询器已上线，官网还在收最后一批申请。一阶段北京 22:00–23:00，每钱包限 2 枚；二阶段 23:00 到 12/22 00:00，每钱包限 5 枚。\n\n5⃣ TAP 钱包 iOS 版上线双设备共签 @tap_protocol ⭐⭐⭐\nApp Store 新版把私钥拆成两份，分别存在 iPhone 和另一台设备上。单台拿不到完整私钥，转出 BTC、铭文或 TAP 资产要两台一起签。\n\n📡 雷达\n· Shielded CSV（@idealgroup）：隐私加后量子的比特币支付在主网开了实验版，金额和收款人不上链。钱包页写明未审计、演示币没有 BTC 兑付，提现取决于运营方剩余资金。\n· OrdiNetwork（@ordinetwork）：在 Signet 开了治理测试。创建者提名代币，持有人用 wORDI 投票，达标后买入，一半销毁一半给投票者，没达标全额退回。\n· 私密转账实验（@RAF_BTC）：称已在本地 regtest 跑通比特币私密转账，只靠助记词和链上数据就能恢复钱包。代码已开源，未审计，也没发币。\n· 跟进：@ShieldedNaka 的 ORDOK 空投验证今天约 07:34 截止，有挂单就拿不到；$WIZ 在 MASKED 认购到 174.23 万枚，50 人，约占 41.5%；$RGB 水龙头已领 98.96%，13.34 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2134778884684124524"
     }
    ]
   },
@@ -26292,7 +26310,7 @@
    "official_handle": "@Didotxyz_",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-11-14T14:12:01+08:00",
@@ -33232,7 +33250,7 @@
    "official_handle": "@42space",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 29,
    "authors": 7,
    "first_seen_iso": "2026-11-09T08:43:39+08:00",
@@ -36119,12 +36137,12 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 18,
-   "mentions": 46,
+   "score": 20,
+   "mentions": 48,
    "authors": 18,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
-   "last_seen_iso": "2026-12-20T19:41:41+08:00",
-   "summary": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。Cheeezzyyyy（@0xCheeezzyyyy）22:07 转推深度拆解。币胜客（@Feng_btc）22:43 第 2 次提及，补上参与角度：与 Kaito 的创作者活动 Epoch 2 进行中到 11 月 21 日，总奖励 0.3% $PRIM，分英文/中文/韩文榜、前 450 名创作者可分；也可以做 Primus Points 每周 zkTLS 验证任务拿 XP 博后期空投；并透露 Primus 已融资 950 万美元，代币是 $PRIM。每日空投/New Airdrop🪂（@yujuhao）11/12 10:40 第 3 次提及：还在纠结怎么参与 @primus_labs？直接上 AlphaNet 做任务拿积分，教程来了——Primus 用 zkTLS 验证真实身份和活动记录、不暴露原始隐私数据，积分是 Reputation Score；官方还没确认空投，但早期参与通常更有优势；操作：连接 EVM 钱包（建议用独立钱包）、安装 Primus 浏览器扩展（Chrome）、准备少量 Base ETH，做 Identity Profile / Platform Activities / Agentic Era 三类 zkTLS 验证任务拿 Reputation Score 积分。YeFan 叶凡（@yaoyaogm）11/12 18:02 第 4 次提及：@primus_labs 在 BSC 上线 Confidential Vault，用 zkFHE 做加密层——把 $U 或 USDT 1:1 换成加密版 $EU，既能私下转账，也能直接存进机密金库继续吃 Unitas 的收益；个人仓位大小全程加密，资金按批次（约每 8 小时）汇总后投入底层策略；首月上线时有联合激励，Score 机制也在跑。LiuXing（@ETH116688）11/13 17:27 第 5 次提及：讨论 @primus_labs 隐私保护 + 可验证性的链下金融信息基础设施——银行有客户隐私、交易记录、商业关系，不可能全部暴露在公开链上，但资金是否真实、数据是否可信、交易是否合规又需要有办法证明；让机构数据不必全部公开也能证明真实可信，如果未来 RWA 和机构级金融要大规模上链，这类基础设施可能比单纯提高 TPS 更值得关注；并给出 Primus XP 入口（Kaito）。Cheeezzyyyy（@0xCheeezzyyyy）11/13 19:01 第 6 次提及（转推 SpiceXR 拆解 Primus）：zkTLS + zkFHE 机构级隐私基础设施，做隐私信贷、保密支付、储备验证，早期应用有 ZKredit 与 AllScale 保密薪资。鱼泡泡（@yupaopao0）11/16 12:36 第 7 次提及（新提及者）：转推介绍新产品 Primus Confidential Finance——隐私转账与链上收益，入口 dapp.primuslabs.xyz，Primus 联合 Unitas、United Stables 三方合作发布。鱼泡泡 11/16 12:55 第 8 次提及：官方积分活动（s.kaito.ai/sSTvgQe）——28 个任务各 10 分共 280 分，安装官方浏览器扩展并验证账号所有权（X/TikTok/GitHub/Spotify 等），每次验证约 0.000035 Base ETH + gas。星辰（@xinchne_eth）11/16 14:25 第 9 次提及（新提及者）：转推同一官方公告——Primus Confidential Finance，隐私转账与链上收益，入口 dapp.primuslabs.xyz。币胜客（@Feng_btc）11/16 22:06 第 10 次提及：转推同一官方公告——Primus Confidential Finance（隐私转账+链上收益），联合 Unitas、United Stables，基于 FHE 技术、上线 BNB Chain。卡片入口保持 dapp.primuslabs.xyz。YeFan 叶凡（@yaoyaogm）11/17 17:15 第 11 次提及：Primus Pay 把 Web3 加密货币转账直接延伸到 Web2 社交平台——目前已支持 X、TikTok、Google 账号以及小红书（Rednote），给别人转账不再需要提前索要钱包地址，输入对方对应平台的用户名或邮箱、选平台即可发送加密货币；收款方通过对应社交账号完成验证就能领取资金、再提取到自己的钱包；还支持批量发送，适合社区奖励、创作者打赏、活动奖金发放等场景。KunKun空投导师（@knknzi0001）11/17 18:49 第 12 次提及（新提及者）：完整拆解 Primus 积分任务四步流程：装插件连钱包、选认证生成 zkTLS 证明、凭证上链、去 AlphaNet 攒积分；插件 v0.3.0 新增 Achievements 积分系统，积分已全部迁移至 AlphaNet。SuperLeo（@Big_Tea_Rice）11/18 17:00 第 13 次提及（新提及者）：介绍 11 月 13 日发布的 AutoHoG 技术进展——自动设计多输入多输出自定义门合并子电路、减少重复 Bootstrapping，8 张 RTX 5090 上 64 位机密转账延迟约 90ms、吞吐超 210 TPS、整数运算逐字节一致；另有 zkTLS 验证链下数据、FHE 加密状态计算、Confidential Finance 布局。0xCarl_（@0xCarl_）11/19 18:51 第 14 次提及（新提及者）：原创深度拆解 AutoHoG 具体机制——自动设计多输入多输出大门、合并子电路折叠成一次自举，8 张 RTX 5090 上 64 位机密传输约 90ms、吞吐超 210 次/秒，全程整数运算、逐节点字节级一致，适合共识与可验证场景。SuperLeo（@Big_Tea_Rice）11/20 16:08 第 15 次提及：谈 Primus zkTLS 按需披露与 Primus x Cournot 合作——把可验证的网页证据引入预测市场、作为争议裁决依据；并提醒 Kaito 二期明天（11 月 21 日）结束。0xCarl_（@0xCarl_）11/20 19:55 第 16 次提及：积分活动新增 Proof of Creation 任务——海螺、剪映、即梦三平台的创作记录可用 zkTLS 验证，三个任务合计 30 XP；流程为连 EVM 钱包、装官方浏览器插件、去 Agentic Era 里找对应任务、登录用过的平台、点 Verify Now 跑 zkTLS、付 Base 链 gas。KunKun空投导师 🟨（@knknzi0001）11/20 23:07 第 17 次提及：长文拆解 Primus 的储备证明（PoR）——主流 PoR 只是静态快照、只证明链上不证明链下、靠自愿展示；Primus 用 zkTLS 实时拉取交易所与托管账户数据生成可验证证明，PoR 产品已验证 4,730 万美元储备、集成小于 5 天，官方简报口径累计 7,200 万美元 TVL、10+ 家付费企业客户；另给出 XP 任务入口 understand.primuslabs.xyz。Louis Fok（@FokLouis144）11/21 23:57 第 18 次提及（新提及者，Kaito 作业进展盘点）：Primus 第二阶段 11 月 21 日结束、第三阶段大概率直接开启，没写满 4 篇的记得提交。迪尔Dir.（@gn_zebraleyuan）11/23 11:02 第 19 次提及（新提及者）：首次给出 Kaito Epoch 3 的具体起止——11 月 22 日开始、12 月 21 日结束，第四期目前是 TBA 待定；无论增加多少期活动总奖励不变；白皮书标记的 11 月 30 日是目前公开信息里唯一能看到具体日期的 TGE 信号，但不等于代币当天一定上线交易所或进行公开销售；博主选 Primus 来写正是因为 TGE 无锁仓、100% 解锁。乔帮主退休月球收租（@Joensmoon）11/23 18:06 第 20 次提及（新提及者）：Kaito Epoch 3 细节——5046 名创作者入局、奖池 0.30% $PRIM（0.24% 给创作者、0.06% 给 Kaito 质押者）、三语言区各取前 150 名共 450 席、每周期上限 10 篇只算最好的 4 篇，周期 11/22–12/21。迪尔Dir.（@gn_zebraleyuan）第 22 次提及：首次给出 Primus Discord 积分活动参与全流程指南——#rules-verification 频道读规则、BindX & Get Started、答两题、绑定 X 账号，内容积分每周更新。Eden（@Web3Eden01）11/25 22:58 第 23 次提及（新提及者）：AllScale 隐私工资单——FHETransform 技术、TVL 7200 万美元以上、AlphaNet 已上线 Base 链、zkFHE 论文入选 USENIX Security 2026，XP 任务入口 s.kaito.ai/aczttc0。币天天（@xiaofeilong99）11/28 20:11 第 24 次提及（新提及者）：翻了 Primus 的 GitHub——已有针对 Binance 与 OKX OnchainOS 的可验证 Skills，用 zkTLS 对交易所 API 返回数据生成可验证证明、不必公开完整账户数据，支持 Codex、Claude Code、Cursor 等 AI 开发工具；其提到的 Kaito Epoch 3 已开始为重复信息（起止 11 月 22 日–12 月 21 日已记录），不另计。Louis Fok（@FokLouis144）11/29 01:01 第 25 次提及：KAITO 新版 Pulse 用 Primus 的 zkTLS 隐私验证技术验证用户在主流平台的持仓与交易行为，创作者活动伙伴需去 KAITO 面板重新验证 X。Eden（@Web3Eden01）12/01 20:30 第 26 次提及：首次实测 zkTLS 验证币安提现资金来源的场外交易场景，AutoHoG 新测试数据（8 张 RTX 5090、64 位保密转账 90 毫秒、TPS 超 210），Confidential Vault TVL 突破 4400 万美元。Mulight 沐光（@Mulight）12/02 17:22 第 27 次提及（新提及者）：Kaito 上 Primus 最新榜单排名出炉，后续还有第三、四、五季。spark🌟（@spark888）12/02 17:54 第 28 次提及（新提及者）：以川皇钱包地址全透明、被发现其子偷卖币引发 FUD 砸盘为例，讲 Primus 的 zkTLS + FHE 隐私技术能把这类信息藏起来。LiuXing（@ETH116688）12/05 22:32 第 29 次提及：以组件化接入现有生态为主线详解 zkTLS+FHE 机制，附 Kaito 积分任务参与链接。Eden（@Web3Eden01）12/06 15:58 第 30 次提及：详解 Primus 新角度——后量子格密码算法 Aigis-Enc/Aigis-Sig（适配 x86 与 ARM）、把闲置资产放入加密金库后仓位波动对外不可见；跑节点可在 Base、HashKey Chain 经白名单准入接入，靠 TEE 硬件级保护在隐私网络中获得收益。YeFan 叶凡（@yaoyaogm）12/07 14:21 第 31 次提及：详解后量子密码技术积累——郁昱教授团队格密码研究、自研算法 Aigis-Enc/Aigis-Sig 与 SPHINCS-Alpha、PQMagic 后量子密码工具箱（官方测试称部分算法性能接近 liboqs 两倍），并布局 GPU 与 FPGA 硬件加速。SuperLeo（@Big_Tea_Rice）12/07 19:13 第 32 次提及：作者称 Primus 第二期拿到第 42 名、第三期参与者依然很多且预计还会有第四期，并介绍其后量子密码进展（Aigis-enc/Aigis-sig、PQMagic 已支持 ML-KEM、ML-DSA、SLH-DSA，并涉及 GPU/FPGA 加速）。每日空投（@yujuhao）12/08 14:16 第 33 次提及：以研究、工程、硬件三层拆解 Primus 后量子密码机制（Aigis-enc/Aigis-sig、PQMagic、FPGA 加速），附 Kaito 入口。Eden（@Web3Eden01）12/10 15:58 第 34 次提及：把 @primus_labs 参与的 PQMagic 代码库拉到本地编译测试，ML-KEM 与 ML-DSA 六组参数全部跑通，单比特篡改原文或签名均被验签拒绝；文中还称 Primus 团队用最多 10240 个 AMD EPYC 核心运算 3.5 天、累积约 6.81x10^16 次椭圆曲线群运算破解 secp112k1，并明确这不等于击穿比特币的 secp256k1。累计 34 次提及、17 人提及。未给 CA。Primus 第 46 次提及：SuperLeo 汇总 Primus Labs（@primus_labs）近期动态，称其在隐私金融、AI 数据验证与后量子密码学均有新进展；可见部分称 Primus 已被收录进 BNB Chain Privacy Whitepaper，归入 Private Web2 Data Verification 方向，通过 zkTLS 验证链下数据（TG 文本在此截断，后续未读到）。",
+   "last_seen_iso": "2026-12-20T21:52:54+08:00",
+   "summary": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。Cheeezzyyyy（@0xCheeezzyyyy）22:07 转推深度拆解。币胜客（@Feng_btc）22:43 第 2 次提及，补上参与角度：与 Kaito 的创作者活动 Epoch 2 进行中到 11 月 21 日，总奖励 0.3% $PRIM，分英文/中文/韩文榜、前 450 名创作者可分；也可以做 Primus Points 每周 zkTLS 验证任务拿 XP 博后期空投；并透露 Primus 已融资 950 万美元，代币是 $PRIM。每日空投/New Airdrop🪂（@yujuhao）11/12 10:40 第 3 次提及：还在纠结怎么参与 @primus_labs？直接上 AlphaNet 做任务拿积分，教程来了——Primus 用 zkTLS 验证真实身份和活动记录、不暴露原始隐私数据，积分是 Reputation Score；官方还没确认空投，但早期参与通常更有优势；操作：连接 EVM 钱包（建议用独立钱包）、安装 Primus 浏览器扩展（Chrome）、准备少量 Base ETH，做 Identity Profile / Platform Activities / Agentic Era 三类 zkTLS 验证任务拿 Reputation Score 积分。YeFan 叶凡（@yaoyaogm）11/12 18:02 第 4 次提及：@primus_labs 在 BSC 上线 Confidential Vault，用 zkFHE 做加密层——把 $U 或 USDT 1:1 换成加密版 $EU，既能私下转账，也能直接存进机密金库继续吃 Unitas 的收益；个人仓位大小全程加密，资金按批次（约每 8 小时）汇总后投入底层策略；首月上线时有联合激励，Score 机制也在跑。LiuXing（@ETH116688）11/13 17:27 第 5 次提及：讨论 @primus_labs 隐私保护 + 可验证性的链下金融信息基础设施——银行有客户隐私、交易记录、商业关系，不可能全部暴露在公开链上，但资金是否真实、数据是否可信、交易是否合规又需要有办法证明；让机构数据不必全部公开也能证明真实可信，如果未来 RWA 和机构级金融要大规模上链，这类基础设施可能比单纯提高 TPS 更值得关注；并给出 Primus XP 入口（Kaito）。Cheeezzyyyy（@0xCheeezzyyyy）11/13 19:01 第 6 次提及（转推 SpiceXR 拆解 Primus）：zkTLS + zkFHE 机构级隐私基础设施，做隐私信贷、保密支付、储备验证，早期应用有 ZKredit 与 AllScale 保密薪资。鱼泡泡（@yupaopao0）11/16 12:36 第 7 次提及（新提及者）：转推介绍新产品 Primus Confidential Finance——隐私转账与链上收益，入口 dapp.primuslabs.xyz，Primus 联合 Unitas、United Stables 三方合作发布。鱼泡泡 11/16 12:55 第 8 次提及：官方积分活动（s.kaito.ai/sSTvgQe）——28 个任务各 10 分共 280 分，安装官方浏览器扩展并验证账号所有权（X/TikTok/GitHub/Spotify 等），每次验证约 0.000035 Base ETH + gas。星辰（@xinchne_eth）11/16 14:25 第 9 次提及（新提及者）：转推同一官方公告——Primus Confidential Finance，隐私转账与链上收益，入口 dapp.primuslabs.xyz。币胜客（@Feng_btc）11/16 22:06 第 10 次提及：转推同一官方公告——Primus Confidential Finance（隐私转账+链上收益），联合 Unitas、United Stables，基于 FHE 技术、上线 BNB Chain。卡片入口保持 dapp.primuslabs.xyz。YeFan 叶凡（@yaoyaogm）11/17 17:15 第 11 次提及：Primus Pay 把 Web3 加密货币转账直接延伸到 Web2 社交平台——目前已支持 X、TikTok、Google 账号以及小红书（Rednote），给别人转账不再需要提前索要钱包地址，输入对方对应平台的用户名或邮箱、选平台即可发送加密货币；收款方通过对应社交账号完成验证就能领取资金、再提取到自己的钱包；还支持批量发送，适合社区奖励、创作者打赏、活动奖金发放等场景。KunKun空投导师（@knknzi0001）11/17 18:49 第 12 次提及（新提及者）：完整拆解 Primus 积分任务四步流程：装插件连钱包、选认证生成 zkTLS 证明、凭证上链、去 AlphaNet 攒积分；插件 v0.3.0 新增 Achievements 积分系统，积分已全部迁移至 AlphaNet。SuperLeo（@Big_Tea_Rice）11/18 17:00 第 13 次提及（新提及者）：介绍 11 月 13 日发布的 AutoHoG 技术进展——自动设计多输入多输出自定义门合并子电路、减少重复 Bootstrapping，8 张 RTX 5090 上 64 位机密转账延迟约 90ms、吞吐超 210 TPS、整数运算逐字节一致；另有 zkTLS 验证链下数据、FHE 加密状态计算、Confidential Finance 布局。0xCarl_（@0xCarl_）11/19 18:51 第 14 次提及（新提及者）：原创深度拆解 AutoHoG 具体机制——自动设计多输入多输出大门、合并子电路折叠成一次自举，8 张 RTX 5090 上 64 位机密传输约 90ms、吞吐超 210 次/秒，全程整数运算、逐节点字节级一致，适合共识与可验证场景。SuperLeo（@Big_Tea_Rice）11/20 16:08 第 15 次提及：谈 Primus zkTLS 按需披露与 Primus x Cournot 合作——把可验证的网页证据引入预测市场、作为争议裁决依据；并提醒 Kaito 二期明天（11 月 21 日）结束。0xCarl_（@0xCarl_）11/20 19:55 第 16 次提及：积分活动新增 Proof of Creation 任务——海螺、剪映、即梦三平台的创作记录可用 zkTLS 验证，三个任务合计 30 XP；流程为连 EVM 钱包、装官方浏览器插件、去 Agentic Era 里找对应任务、登录用过的平台、点 Verify Now 跑 zkTLS、付 Base 链 gas。KunKun空投导师 🟨（@knknzi0001）11/20 23:07 第 17 次提及：长文拆解 Primus 的储备证明（PoR）——主流 PoR 只是静态快照、只证明链上不证明链下、靠自愿展示；Primus 用 zkTLS 实时拉取交易所与托管账户数据生成可验证证明，PoR 产品已验证 4,730 万美元储备、集成小于 5 天，官方简报口径累计 7,200 万美元 TVL、10+ 家付费企业客户；另给出 XP 任务入口 understand.primuslabs.xyz。Louis Fok（@FokLouis144）11/21 23:57 第 18 次提及（新提及者，Kaito 作业进展盘点）：Primus 第二阶段 11 月 21 日结束、第三阶段大概率直接开启，没写满 4 篇的记得提交。迪尔Dir.（@gn_zebraleyuan）11/23 11:02 第 19 次提及（新提及者）：首次给出 Kaito Epoch 3 的具体起止——11 月 22 日开始、12 月 21 日结束，第四期目前是 TBA 待定；无论增加多少期活动总奖励不变；白皮书标记的 11 月 30 日是目前公开信息里唯一能看到具体日期的 TGE 信号，但不等于代币当天一定上线交易所或进行公开销售；博主选 Primus 来写正是因为 TGE 无锁仓、100% 解锁。乔帮主退休月球收租（@Joensmoon）11/23 18:06 第 20 次提及（新提及者）：Kaito Epoch 3 细节——5046 名创作者入局、奖池 0.30% $PRIM（0.24% 给创作者、0.06% 给 Kaito 质押者）、三语言区各取前 150 名共 450 席、每周期上限 10 篇只算最好的 4 篇，周期 11/22–12/21。迪尔Dir.（@gn_zebraleyuan）第 22 次提及：首次给出 Primus Discord 积分活动参与全流程指南——#rules-verification 频道读规则、BindX & Get Started、答两题、绑定 X 账号，内容积分每周更新。Eden（@Web3Eden01）11/25 22:58 第 23 次提及（新提及者）：AllScale 隐私工资单——FHETransform 技术、TVL 7200 万美元以上、AlphaNet 已上线 Base 链、zkFHE 论文入选 USENIX Security 2026，XP 任务入口 s.kaito.ai/aczttc0。币天天（@xiaofeilong99）11/28 20:11 第 24 次提及（新提及者）：翻了 Primus 的 GitHub——已有针对 Binance 与 OKX OnchainOS 的可验证 Skills，用 zkTLS 对交易所 API 返回数据生成可验证证明、不必公开完整账户数据，支持 Codex、Claude Code、Cursor 等 AI 开发工具；其提到的 Kaito Epoch 3 已开始为重复信息（起止 11 月 22 日–12 月 21 日已记录），不另计。Louis Fok（@FokLouis144）11/29 01:01 第 25 次提及：KAITO 新版 Pulse 用 Primus 的 zkTLS 隐私验证技术验证用户在主流平台的持仓与交易行为，创作者活动伙伴需去 KAITO 面板重新验证 X。Eden（@Web3Eden01）12/01 20:30 第 26 次提及：首次实测 zkTLS 验证币安提现资金来源的场外交易场景，AutoHoG 新测试数据（8 张 RTX 5090、64 位保密转账 90 毫秒、TPS 超 210），Confidential Vault TVL 突破 4400 万美元。Mulight 沐光（@Mulight）12/02 17:22 第 27 次提及（新提及者）：Kaito 上 Primus 最新榜单排名出炉，后续还有第三、四、五季。spark🌟（@spark888）12/02 17:54 第 28 次提及（新提及者）：以川皇钱包地址全透明、被发现其子偷卖币引发 FUD 砸盘为例，讲 Primus 的 zkTLS + FHE 隐私技术能把这类信息藏起来。LiuXing（@ETH116688）12/05 22:32 第 29 次提及：以组件化接入现有生态为主线详解 zkTLS+FHE 机制，附 Kaito 积分任务参与链接。Eden（@Web3Eden01）12/06 15:58 第 30 次提及：详解 Primus 新角度——后量子格密码算法 Aigis-Enc/Aigis-Sig（适配 x86 与 ARM）、把闲置资产放入加密金库后仓位波动对外不可见；跑节点可在 Base、HashKey Chain 经白名单准入接入，靠 TEE 硬件级保护在隐私网络中获得收益。YeFan 叶凡（@yaoyaogm）12/07 14:21 第 31 次提及：详解后量子密码技术积累——郁昱教授团队格密码研究、自研算法 Aigis-Enc/Aigis-Sig 与 SPHINCS-Alpha、PQMagic 后量子密码工具箱（官方测试称部分算法性能接近 liboqs 两倍），并布局 GPU 与 FPGA 硬件加速。SuperLeo（@Big_Tea_Rice）12/07 19:13 第 32 次提及：作者称 Primus 第二期拿到第 42 名、第三期参与者依然很多且预计还会有第四期，并介绍其后量子密码进展（Aigis-enc/Aigis-sig、PQMagic 已支持 ML-KEM、ML-DSA、SLH-DSA，并涉及 GPU/FPGA 加速）。每日空投（@yujuhao）12/08 14:16 第 33 次提及：以研究、工程、硬件三层拆解 Primus 后量子密码机制（Aigis-enc/Aigis-sig、PQMagic、FPGA 加速），附 Kaito 入口。Eden（@Web3Eden01）12/10 15:58 第 34 次提及：把 @primus_labs 参与的 PQMagic 代码库拉到本地编译测试，ML-KEM 与 ML-DSA 六组参数全部跑通，单比特篡改原文或签名均被验签拒绝；文中还称 Primus 团队用最多 10240 个 AMD EPYC 核心运算 3.5 天、累积约 6.81x10^16 次椭圆曲线群运算破解 secp112k1，并明确这不等于击穿比特币的 secp256k1。累计 34 次提及、17 人提及。未给 CA。Primus 第 48 次提及：YeFan 叶凡自述因 Primus 做隐私赛道且有 YZi Labs 投资，装了插件做验证任务刷 XP；称 Discord 公告显示 Community XP 已进入倒计时，12 月 27 日为内容提交与 Builder 贡献截止（TG 文本在此截断）。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -36642,6 +36660,24 @@
      "text_zh": "Primus Labs 近期动态汇总 \n\n@primus_labs  最近的动作还不少\n隐私金融、AI 数据验证、后量子密码学都有新进展\n\n简单整理一下近期值得关注的几个消息：\n\n1️⃣ BNB Chain 隐私生态再添进展\n\nPrimus 已被收录进 @BNBCHAIN Privacy Whitepaper，归入 Private Web2 Data Verification 方向。\n\n通过 zkTLS…",
      "text_en": "",
      "url": "https://x.com/Big_Tea_Rice/status/2134615211625828859"
+    },
+    {
+     "id": "tg-978004092",
+     "who_name": "鱼泡泡",
+     "who_id": "@yupaopao0",
+     "time": "2026-12-20T21:05:48+08:00",
+     "text_zh": "primus重要更新：Community XP 系统即将结束\n\nDC 已发公告，Primus 社区 XP 将于 12 月 31 日正式结束，之后不再发放 XP。Community Host Initiative 也已关闭，不再接受新申请，也不会安排新的 Host 活动\n\n关键时间节点：\n\n12 月 27 日：内容提交和 Builder 贡献计入 XP 的最后期限\n12 月 30 日：最终…",
+     "text_en": "",
+     "url": "https://x.com/yupaopao0/status/2134636378516246579"
+    },
+    {
+     "id": "tg-978004101",
+     "who_name": "YeFan 叶凡",
+     "who_id": "@yaoyaogm",
+     "time": "2026-12-20T21:52:54+08:00",
+     "text_zh": "我为什么还在冲 Primus 的最后几天 XP\n\n前段时间开始刷 Primus，其实没想太多。主要是看到它在做隐私赛道，而且背后有 YZi Labs 投资，就顺手装了插件，做了几个验证任务。\n\n最近看到 Discord 的公告，才发现 Community XP 已经进入倒计时了：\n\n12 月 27 日：内容提交和 Builder…",
+     "text_en": "",
+     "url": "https://x.com/yaoyaogm/status/2134648227752460536"
     }
    ]
   },
@@ -37981,7 +38017,7 @@
    "official_handle": "@UnseenOrdo",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 24,
    "authors": 7,
    "first_seen_iso": "2026-11-07T14:03:55+08:00",
@@ -38650,7 +38686,7 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 32,
    "authors": 10,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
@@ -39011,11 +39047,11 @@
    "ticker": "$MOTES",
    "ca": null,
    "score": 4,
-   "mentions": 51,
+   "mentions": 52,
    "authors": 8,
    "first_seen_iso": "2026-11-07T09:13:13+08:00",
-   "last_seen_iso": "2026-12-20T03:25:09+08:00",
-   "summary": "Motes 探索后量子时代的 agent 身份延续机制：身份由 NFT、智能账户、签名密钥与权限组成，提出 crypto-agile 密钥槽与混合授权等路线图方向，使身份可随密码学标准演进而不中断 agent 连续性（尚未落地）。第 42 次提及宣布与 Kalshi 集成，预测市场执行仅在技术与法律支持的地区适用，适配器设计包含交易场所与司法辖区资格检查。Motes 第 51 次提及：Joeyyy 称 Aura 测试网定于 12 月 20 日开启、参与资格为预留制，准入只能来自 Motes 官方，任何私信、群组或链接兜售提前名额、白名单或付费准入均可疑，要求连钱包验证的同样可疑；只认官方号 @meetmotes 渠道，勿签看不懂的交易，测试网先勿用主钱包。原帖未公布开启钟点与参与入口。",
+   "last_seen_iso": "2026-12-21T02:01:07+08:00",
+   "summary": "Motes 探索后量子时代的 agent 身份延续机制：身份由 NFT、智能账户、签名密钥与权限组成，提出 crypto-agile 密钥槽与混合授权等路线图方向，使身份可随密码学标准演进而不中断 agent 连续性（尚未落地）。第 42 次提及宣布与 Kalshi 集成，预测市场执行仅在技术与法律支持的地区适用，适配器设计包含交易场所与司法辖区资格检查。Motes 第 52 次提及：Joeyyy 拆解其滑点保护设计——交易提案展示输入、金额、许可场所、预期输出与最低可接受输出，过期路由报价会被拒绝；但最低输出检查只守报价结果、不防成交后下跌，且 Motes 未标注哪些功能今日已上线，应读作设计意图，无参与入口与时间点。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -39511,6 +39547,15 @@
      "text_zh": "Motes 第 51 次提及：Joeyyy 称 Aura 测试网定于 12 月 20 日开启、参与资格为预留制，准入只能来自 Motes 官方，任何私信、群组或链接兜售提前名额、白名单或付费准入均可疑，要求连钱包验证的同样可疑；只认官方号 @meetmotes 渠道，勿签看不懂的交易，测试网先勿用主钱包。原帖未公布开启钟点与参与入口。",
      "text_en": "Two days until the Motes Aura Testnet is scheduled to start on 20 December, and the announcement says participation is reserved.\n\nIf I read that right, access comes from Motes, not from a stranger. So any DM, group or link offering an early spot, a whitelist or paid access is already suspicious, and the same goes for anyone asking you to connect your wallet to verify for it.\n\nMy routine before any testnet is simple. I only trust the @meetmotes channels, I never sign something I can't read, and I keep my main wallet away from anything labelled testnet until I know exactly what it asks for.\n\nPart of the Motes campaign by @0xhazels",
      "url": "https://x.com/0xLittlejoey/status/2134369438124343566"
+    },
+    {
+     "id": "tg-978004136",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-21T02:01:07+08:00",
+     "text_zh": "Motes 第 52 次提及：Joeyyy 拆解其滑点保护设计——交易提案展示输入、金额、许可场所、预期输出与最低可接受输出，过期路由报价会被拒绝；但最低输出检查只守报价结果、不防成交后下跌，且 Motes 未标注哪些功能今日已上线，应读作设计意图，无参与入口与时间点。",
+     "text_en": "Slippage protection is one of the most misunderstood settings in DeFi. A minimum-output check makes sure a swap doesn't execute much worse than the quote. It doesn't protect you from the price moving after the swap is done.\n\nI liked seeing Motes say that plainly. A trade proposal is designed to show the input, the amount, the permitted venue, the expected output and the minimum acceptable output, and stale route quotes are rejected. But the minimum-output check guards the quoted result, not what the market does afterwards.\n\nThose are two different risks that people mix up all the time. One is getting a bad fill. The other is holding something that falls after a perfect fill.\n\nMotes doesn't label what's live today, so I read this as design intent, but it's the kind of honesty I want near my funds.\n\nPart of the Motes campaign by @0xhazels and @meetmotes",
+     "url": "https://x.com/0xLittlejoey/status/2134710687641514014"
     }
    ]
   },
@@ -39733,7 +39778,7 @@
    "official_handle": "@CashmereLabs",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 45,
    "authors": 7,
    "first_seen_iso": "2026-11-07T05:04:38+08:00",
@@ -40364,12 +40409,12 @@
    "official_handle": "@predictdotfun",
    "ticker": "$predict",
    "ca": null,
-   "score": 3,
-   "mentions": 43,
+   "score": 4,
+   "mentions": 44,
    "authors": 8,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
-   "last_seen_iso": "2026-12-19T12:40:49+08:00",
-   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 43 次提及：S2 积分季开启，博主称要多拿积分等新一季度 $PREDICT 空投；平台上线一周年回顾可抽交易称号。",
+   "last_seen_iso": "2026-12-20T22:48:59+08:00",
+   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 44 次提及：博主预测多场 NBA 并号召来 predict 玩，周末有 1 万美元奖池。",
    "handles": [
     {
      "name": "Asher_0210",
@@ -40807,6 +40852,15 @@
      "text_zh": "predict 上线一年啦，日子过的真快，也没想到熊市如此漫长...\n\n刚开了下 predict 昨晚上线的回顾过去一年在平台的交易活动，没想到我抽出来的竟是“庄家”！\n\n早期一起玩的小伙伴都知道，我是纯手刷的，根本就没申请过 API，更别说 AI 策略交易了，纯手动平均每日交易近 120 笔，交易量的 84% 来自挂单，甚至去年过年期间也在拿手机猛猛点，为了多拿分还学了不少体育和电竞比赛的知识。\n\n现在，S1 已过，S2 开启，我已彻底进化，狂学狂用各种 AI，拥抱 AI 时代，S2 不仅要多拿积分，等新一季度的 $PREDICT 空投，也要能通过 AI 策略想办法赚钱。\n\nPS：玩过 predict 的兄弟们，也来抽抽，看看会获得什么称号（图三是群友总结的各类称号），明年抽卡，我要当“神枪手”！\n\n#预测市场",
      "text_en": "",
      "url": "https://x.com/Asher_0210/status/2134146902212120983"
+    },
+    {
+     "id": "tg-978004111",
+     "who_name": "Asher",
+     "who_id": "@Asher_0210",
+     "time": "2026-12-20T22:48:59+08:00",
+     "text_zh": "GPT 6.3 Astra 这么强，拿它预测下明儿热度比较高的几场 NBA，测测实力，记得来 predict 玩，周末还有 1 万美元将池呢。\n\n第一场：04:30｜火箭客场挑战猛龙\n\n猛龙上场赢勇士，整个下半场居然没用一个正牌中锋。明天巴恩斯、伦纳德继续缺阵，珀尔特尔出战成疑。火箭这边近 11 场赢了 9 场，刚刚又血洗灰熊 27 分。\n\n预测：火箭 胜 猛龙\n\n第二场：07:00｜国王客场挑战热火\n\n热火近 18 场赢了 15 场，国王整个赛季才赢了 4 场。小萨上场虽然拿到 22 分 19 篮板，但明天面对字母哥和阿德巴约，内线还能占到多少便宜？这场最没悬念，看好热火三节打卡。\n\n预测：热火 胜 国王  \n\n第三场：08:00｜马刺客场挑战鹈鹕\n\n马刺刚爆冷输给公牛，鹈鹕恐怕要成为出气筒了。福克斯伤缺确实影响马刺的进攻，但文班亚马本赛季场均 32 分、3.7 次盖帽。鹈鹕刚刚三连败，上一场打国王命中率都不到 40%。明天最想看锡安和文班在篮下的对决。\n\n预测：马刺 胜 鹈鹕\n\n08:00｜雷霆客场挑战老鹰\n\n这场想搏个冷门。上次交手，亚历山大在场 36 分钟，雷霆净胜 12 分；下场休息不到 12 分钟，雷霆净负 17 分。现在好了，霍姆格伦、杰威、卡鲁索打不了，场均 17.2 分的米切尔又赛季报销。老鹰虽然背靠背作战，自己也缺了不少主力，但雷霆这套残阵，亚历山大怕是连休息都不敢休息。\n\n预测：老鹰 胜 雷霆\n\n09:00｜活塞客场挑战凯尔特人\n\n塔图姆最近有点猛，连续 3 场 35+，绿军上场更是扔进了 28 记三分。反观活塞，康宁汉姆继续缺阵，杜伦也不一定能打。上次交手活塞半场领先 8 分，最终却输了 14 分。这场甚至可以看看绿军下半场的表现。\n\n预测：凯尔特人 胜 活塞\n\n09:00｜勇士客场挑战雄鹿\n\n勇士客场 4 胜 11 负，雄鹿主场 4 胜 11 负。勇士三连败，雄鹿六连败。好消息是，明天终于有一支球队能结束连败了。雄鹿近 10 场场均丢 121.4 分，勇士难得碰到这么好的机会。不过库里和追梦都出战成疑，库里打就看勇士，不打就看雄鹿。\n\n预测：勇士 胜 雄鹿（库里出战）",
+     "text_en": "",
+     "url": "https://x.com/Asher_0210/status/2134662346576703704"
     }
    ]
   },
@@ -40854,6 +40908,67 @@
      "text_zh": "GTA6 马上要正式上线了，不限于这些Meme，正版上线后，也多关注一些新的IP的出现\n\n2026，罪城开场：GTA VI 热门 Meme 图鉴\n\n1. $GTA6\n以新作名称形成直接联想，发售、实况与玩家讨论都是话题入口。\n\nCA：4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz\n\n2. $DacityCoin\n围绕游戏中虚构加密货币的讽刺梗，把游戏里的炒币笑话带到现实市场。\n\nCA：DKYcjobF7HPtL9RyQBRdeRQ2iWvizpfbgWwPWNXdpump\n\n3. $ROCCO | @GTA6Rocco\n\nROCCO=ROCK RockStar 官网协议，主角Jason的宠物狗Meme，曝光率将持续\n\nCA：HZbiEpF2oM658EpjNRRqxharz5L9Ddm8akpSH2R5pump\n\n4. $GTA | X：@GTAmemesSOL\n围绕 GTA 游戏梗与玩家剪辑，通过社区二创承接系列文化热度。\n\nCA：BsbsB3WLq7vbY5En3MBCAsTrcwaCxNKY2Mp5pGuLpump\n\n5. $GATO | @TheGTA6cat\n从便利店 ATM 上的猫发展出社区，把短暂背景镜头做成独立猫咪叙事。\n\nCA：HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump\n\n6. $MACCA | @_MaccaTheGator\n\n粉红鳄鱼来自游戏中的电视文化，夸张造型与周边形象适合表情包传播。\n\nCA：AKotzk1dhcNangAJBtvNKtT9bhbSVZc2mMhRFgkFpump\n\n7. $LUCIA | @LuciaOnSolana\n\n围绕 GTA VI 女主角 Lucia 展开，剧情、人物关系与角色剪辑构成素材池。\n\nCA：2FcsqRrhvgSfYxJWh32xW873vyqBZ9jmMyXqYSPgNtuZ\n\n8. $BAWSAQ | @bawsaqfund\n\n借用 GTA 虚构交易所的金融文化，延伸为社区发行与虚构资产交易主题。\n\nCA：4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump\n\n----------\n但注意：发售前后有些要警惕“卖事实”",
      "text_en": "$ROCCO | ROCCO=ROCK RockStar 官网协议，主角 Jason 的宠物狗 Meme，曝光率将持续\n\nCA：HZbiEpF2oM658EpjNRRqxharz5L9Ddm8akpSH2R5pump\n\n@GTA6Rocco",
      "url": "https://x.com/btc2ai/status/2122909454673088750"
+    }
+   ]
+  },
+  {
+   "slug": "shielded-naka",
+   "name": "Shielded Naka",
+   "is_new": false,
+   "high_risk": false,
+   "url": "https://x.com/ShieldedNaka",
+   "official_handle": "@ShieldedNaka",
+   "ticker": "$SHNAKAS",
+   "ca": null,
+   "score": 3,
+   "mentions": 3,
+   "authors": 1,
+   "first_seen_iso": "2026-11-07T12:00:00+08:00",
+   "last_seen_iso": "2026-12-21T06:32:05+08:00",
+   "summary": "Shielded Naka 第3次提及：ORDOK 空投验证今天 2026-12-21 约 07:34（北京时间）截止，有挂单就拿不到空投。官方号 @ShieldedNaka，ticker 按历史为 SHNAKAS、无 CA；验证前经官方号核对入口、勿点陌生链接。累计 3 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": ""
+    },
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism",
+    "airdrop",
+    "allocation"
+   ],
+   "tweets": [
+    {
+     "id": "tg-977991030",
+     "who_name": "zsygtbbbbot",
+     "who_id": "",
+     "time": "2026-11-07T12:00:00+08:00",
+     "text_zh": "隐私符文 $SHNAKAS 二级市场开了\n\n买卖都在 @Ord_Dropz 的隐私金库里做，不是去普通交易所。\n都是整袋成交：一袋数量固定，按原样卖；卖家匿名，编号和数量公开。\n买完要等一个比特币区块，才会进你的金库。\n截图时（东八 11/7 约 10:40）页面地板价 279 sats／枚（约 $0.21），挂单里也能看到 269 sats；市值 1.0624 BTC。上限 2100 万，当时已发行 381,661、流通 380,973。这些会变，以当时页面为准。\n📌 买\n1.打开 ord-dropz.xyz/secondary/coll…\n2.按「每枚价格：从低到高」挑一笔\n3.核对数量、单价和平台费（成交价的 2%，至少 1000 sats，买家出）\n4.连 UniSat 或 Xverse 签名后再点购买\n\n📌 挂单\n1.打开 ord-dropz.xyz/wallet 进金库\n2.底栏「代币」→ Shielded Nakas →「上架」\n3.选要挂的袋子，输入价格（BTC），收款优先选「私密」\n4.点挂牌出售\n\n⚠️ 挂 Naka 藏品会停挖，挂 $SHNAKAS 不是一回事。\n━━━\n市场：ord-dropz.xyz/secondary/coll…\n金库：ord-dropz.xyz/wallet\n官号：@ShieldedNaka @Ord_Dropz\n只认官站 ord-dropz.xyz。",
+     "text_en": "",
+     "url": ""
+    },
+    {
+     "id": "tg-977991069",
+     "who_name": "zsygtbbbbot",
+     "who_id": "",
+     "time": "2026-11-07T18:00:00+08:00",
+     "text_zh": "打了的有福了\n\nElysium Machines \n\n一台机器地板为1.93Hype了\n\n可惜全部扔去质押了 等后续开市场\n\n同时 @ShieldedNaka 的隐私符文代币\n\n$SHNAKAS 已经可以开始交易了\n\n交易链接:https://ord-dropz.xyz/secondary/collections/shnakas\n\n目前地板 277sats /枚 \n\n目前来看 每周的挖的符文收益还是非常可观的",
+     "text_en": "",
+     "url": ""
+    },
+    {
+     "id": "tg-978004156",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-21T06:32:05+08:00",
+     "text_zh": "BTC 生态日报 No.082｜12.21\n\n1⃣ Etchy One 非托管上线，纯 BTC 钱包交易符文 @EtchydotFun ⭐⭐⭐⭐\n老账号之前由平台托管，现在改成非托管并全面开放。连 Xverse、UniSat 或 OKX 就能买卖 Runes，不用 Solana 钱包也不用买 SOL，手续费用聪付。资金锁在绑定你 BTC 地址的 Solana 合约里，还开源了 Exit Kit，平台挂了也能自己提出来。累计成交刚破 1.45 亿美元。\n\n2⃣ 比特币抗量子提案分成两派：Hashstone 和 Waystone @jamesob ⭐⭐⭐⭐\n开发者 James O'Beirne 在北京 12/20 凌晨发布抗量子软分叉提案 Hashstone，针对 12/17 Pieter Wuille（@pwuille）等人发的 Waystone。两套都加 bc1z 新地址。Hashstone 允许继续只用现有 secp256k1 签名，把抗量子当备用，让用户自己选。Wuille 说这在大规模下会带来系统性风险。两边都还在早期讨论，没有激活日期。\n\n3⃣ MASKED 钱包 v2.32.62 上线 Chrome @ratsonchain ⭐⭐⭐\n北京 12/21 凌晨更新。从 UTEXO 的 rgb-lib-wasm 163 条更新里挑了资产保护补丁：防止 RGB 代币被当普通 BTC 花掉，发送或广播失败也能保住记录。会强制迁移钱包的改动没合，老用户不用重导。\n\n4⃣ Ordcraft 今晚免费铸造，白名单查询已开 @Ordcraft_World ⭐⭐⭐\n总量 3,333 枚，今晚 12/21 在 @ordinalgenesis 发射。白名单查询器已上线，官网还在收最后一批申请。一阶段北京 22:00–23:00，每钱包限 2 枚；二阶段 23:00 到 12/22 00:00，每钱包限 5 枚。\n\n5⃣ TAP 钱包 iOS 版上线双设备共签 @tap_protocol ⭐⭐⭐\nApp Store 新版把私钥拆成两份，分别存在 iPhone 和另一台设备上。单台拿不到完整私钥，转出 BTC、铭文或 TAP 资产要两台一起签。\n\n📡 雷达\n· Shielded CSV（@idealgroup）：隐私加后量子的比特币支付在主网开了实验版，金额和收款人不上链。钱包页写明未审计、演示币没有 BTC 兑付，提现取决于运营方剩余资金。\n· OrdiNetwork（@ordinetwork）：在 Signet 开了治理测试。创建者提名代币，持有人用 wORDI 投票，达标后买入，一半销毁一半给投票者，没达标全额退回。\n· 私密转账实验（@RAF_BTC）：称已在本地 regtest 跑通比特币私密转账，只靠助记词和链上数据就能恢复钱包。代码已开源，未审计，也没发币。\n· 跟进：@ShieldedNaka 的 ORDOK 空投验证今天约 07:34 截止，有挂单就拿不到；$WIZ 在 MASKED 认购到 174.23 万枚，50 人，约占 41.5%；$RGB 水龙头已领 98.96%，13.34 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2134778884684124524"
     }
    ]
   },
@@ -41157,7 +41272,7 @@
    ]
   },
   {
-   "slug": "project-611",
+   "slug": "project-612",
    "name": "羊来",
    "is_new": false,
    "high_risk": false,
@@ -41259,7 +41374,7 @@
    "official_handle": "@playthecrypt",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 3,
    "first_seen_iso": "2026-12-11T14:13:53+08:00",
@@ -43201,12 +43316,12 @@
    "official_handle": "@EtchydotFun",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 3,
+   "score": 3,
+   "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-12-14T05:56:20+08:00",
-   "last_seen_iso": "2026-12-16T14:14:04+08:00",
-   "summary": "Etchy 第3次提及：Bitget Wallet 行情页已加 Etchy memes 专用榜单（行情-加密货币-Etchy memes），集中列 Etchy 生态 meme 币；Etchy 官方号 @EtchydotFun，为 Solana 上的 BTC 原生发射平台，所发币可同时成为 BTC 上真正的 Runes，交易用 Solana 速度并可用 BTC 结算。博主建议按 24 小时交易额、市值与流动性筛选榜单币种；原帖未给 ticker/CA。累计 3 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-21T06:32:05+08:00",
+   "summary": "Etchy 第4次提及：Etchy One 非托管版上线并全面开放，连 Xverse、UniSat 或 OKX 等纯 BTC 钱包即可买卖 Runes，不用 Solana 钱包也不用买 SOL，手续费以聪支付；资金锁在绑定用户 BTC 地址的 Solana 合约里，并开源 Exit Kit，平台出问题也能自行提取。累计成交刚破 1.45 亿美元。官方号 @EtchydotFun，ticker 按历史为 null、无 CA。累计 4 次提及、2 人提及。",
    "handles": [
     {
      "name": "观心☯️",
@@ -43249,6 +43364,15 @@
      "text_zh": "想找最近活跃的 Meme 币，我建议先去 Bitget Wallet 的 Etchy memes 榜单逛一圈，这里把 Etchy 生态的 Meme 币单独放在一起，不用在一堆杂乱的榜单里来回翻，找起来省事很多。\n\n🔹 入口在哪\n\n打开 Bitget Wallet → 行情 → 加密货币 → Etchy memes 就能看到。\n\n这个榜单就是 Bitget Wallet 官方（@BitgetWallet）专门给 Runes 和 Meme 币交易加的。Bitget Wallet 本身就是自托管钱包，榜单直接放在钱包的行情页里，平时习惯在手机上看链上的人打开就能逛，特别顺手。\n\n🔹 Etchy 生态有什么不一样\n\nEtchy 官方（@EtchydotFun）做的这个生态本身就挺有意思，它是一个跑在 Solana 上的 $BTC 原生发射平台，发出来的币可以同时成为 $BTC 上真正的 Runes，交易却用的是 Solana 的速度，还可以用 $BTC 结算。\n\n等于把 $BTC 上的资产和 Solana 上的流动性接到了一起，所以这个榜单上的币，跟普通的 Meme 币比起来多了一层 $BTC 生态的味道，值得单独拿出来看。\n\n我逛这个榜单的方法也不复杂，主要是三步。\n\n🔹 先按交易额排\n\n我第一眼从来不看涨幅，涨幅榜最上面那几只，很多时候等你点进去的时候已经涨完了。我会先看24小时交易额排在前面的币，交易额高说明这一天里有人在反复买卖，注意力还在这只币身上，比单看涨幅更能反映它现在活不活跃。\n\n🔹 再对一下涨跌幅\n\n排完交易额，我会去找交易额靠前、涨幅却不大甚至是负数的币。交易一直有，价格却推不上去，说明卖的人不比买的人少，这种情况我会多看两眼，但不会直接下结论。\n\n🔹 最后看市值和流动性\n\n同样的交易额，放在市值很小的币上，可能只是几笔大单来回刷出来的，放在市值大一些的币上才更有参考价值，所以我会把市值和流动性池一起看，流动性太薄的币，涨跌幅再好看也容易失真。\n\n🔹 挑出来以后还会查什么\n\n这些成交是真实换手还是来回倒腾。\n持币地址是不是越来越分散。\n这个项目在 Etchy 上有没有持续的新动态。\n同赛道有没有新的热点把注意力分走。\n\n这个榜单最好的地方，是把一个还挺新的生态集中到了一个入口里，想了解 Etchy 生态最近哪些币在活跃，打开就能看到，再配合上面的方法，就能很快筛出值得继续研究的币。\n\n最近想找点新东西看的朋友，可以自己逛一逛，看看榜单上有没有让你多看两眼的币😼",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2133083172737008003"
+    },
+    {
+     "id": "tg-978004156",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-21T06:32:05+08:00",
+     "text_zh": "BTC 生态日报 No.082｜12.21\n\n1⃣ Etchy One 非托管上线，纯 BTC 钱包交易符文 @EtchydotFun ⭐⭐⭐⭐\n老账号之前由平台托管，现在改成非托管并全面开放。连 Xverse、UniSat 或 OKX 就能买卖 Runes，不用 Solana 钱包也不用买 SOL，手续费用聪付。资金锁在绑定你 BTC 地址的 Solana 合约里，还开源了 Exit Kit，平台挂了也能自己提出来。累计成交刚破 1.45 亿美元。\n\n2⃣ 比特币抗量子提案分成两派：Hashstone 和 Waystone @jamesob ⭐⭐⭐⭐\n开发者 James O'Beirne 在北京 12/20 凌晨发布抗量子软分叉提案 Hashstone，针对 12/17 Pieter Wuille（@pwuille）等人发的 Waystone。两套都加 bc1z 新地址。Hashstone 允许继续只用现有 secp256k1 签名，把抗量子当备用，让用户自己选。Wuille 说这在大规模下会带来系统性风险。两边都还在早期讨论，没有激活日期。\n\n3⃣ MASKED 钱包 v2.32.62 上线 Chrome @ratsonchain ⭐⭐⭐\n北京 12/21 凌晨更新。从 UTEXO 的 rgb-lib-wasm 163 条更新里挑了资产保护补丁：防止 RGB 代币被当普通 BTC 花掉，发送或广播失败也能保住记录。会强制迁移钱包的改动没合，老用户不用重导。\n\n4⃣ Ordcraft 今晚免费铸造，白名单查询已开 @Ordcraft_World ⭐⭐⭐\n总量 3,333 枚，今晚 12/21 在 @ordinalgenesis 发射。白名单查询器已上线，官网还在收最后一批申请。一阶段北京 22:00–23:00，每钱包限 2 枚；二阶段 23:00 到 12/22 00:00，每钱包限 5 枚。\n\n5⃣ TAP 钱包 iOS 版上线双设备共签 @tap_protocol ⭐⭐⭐\nApp Store 新版把私钥拆成两份，分别存在 iPhone 和另一台设备上。单台拿不到完整私钥，转出 BTC、铭文或 TAP 资产要两台一起签。\n\n📡 雷达\n· Shielded CSV（@idealgroup）：隐私加后量子的比特币支付在主网开了实验版，金额和收款人不上链。钱包页写明未审计、演示币没有 BTC 兑付，提现取决于运营方剩余资金。\n· OrdiNetwork（@ordinetwork）：在 Signet 开了治理测试。创建者提名代币，持有人用 wORDI 投票，达标后买入，一半销毁一半给投票者，没达标全额退回。\n· 私密转账实验（@RAF_BTC）：称已在本地 regtest 跑通比特币私密转账，只靠助记词和链上数据就能恢复钱包。代码已开源，未审计，也没发币。\n· 跟进：@ShieldedNaka 的 ORDOK 空投验证今天约 07:34 截止，有挂单就拿不到；$WIZ 在 MASKED 认购到 174.23 万枚，50 人，约占 41.5%；$RGB 水龙头已领 98.96%，13.34 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2134778884684124524"
     }
    ]
   },
@@ -43714,7 +43838,7 @@
    ]
   },
   {
-   "slug": "project-664",
+   "slug": "project-665",
    "name": "羊墩墩",
    "is_new": false,
    "high_risk": false,
@@ -46177,7 +46301,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-18T01:17:17+08:00",
@@ -46215,7 +46339,7 @@
    "official_handle": "@whalespaint",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-18T02:51:09+08:00",
@@ -46252,7 +46376,7 @@
    "official_handle": "@ouragency",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-18T03:02:42+08:00",
@@ -46288,7 +46412,7 @@
    "official_handle": "@BitlightLabs",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-18T06:00:17+08:00",
@@ -46325,7 +46449,7 @@
    "official_handle": "@citrea_xyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-18T06:00:17+08:00",
@@ -47981,7 +48105,7 @@
   {
    "slug": "declaude",
    "name": "Declaude",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=Declaude",
    "official_handle": "",
@@ -48015,22 +48139,135 @@
      "url": "https://x.com/nineteen_888/status/2134613275300274372"
     }
    ]
+  },
+  {
+   "slug": "tap-protocol",
+   "name": "TAP Protocol",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/tap_protocol",
+   "official_handle": "@tap_protocol",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-21T06:32:05+08:00",
+   "last_seen_iso": "2026-12-21T06:32:05+08:00",
+   "summary": "TAP Protocol 新项目首提：TAP 钱包 iOS 版上线双设备共签，私钥拆成两份分别存在 iPhone 与另一台设备上，单台拿不到完整私钥，转出 BTC、铭文或 TAP 资产须两台一起签。官方号 @tap_protocol，原帖未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004156",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-21T06:32:05+08:00",
+     "text_zh": "BTC 生态日报 No.082｜12.21\n\n1⃣ Etchy One 非托管上线，纯 BTC 钱包交易符文 @EtchydotFun ⭐⭐⭐⭐\n老账号之前由平台托管，现在改成非托管并全面开放。连 Xverse、UniSat 或 OKX 就能买卖 Runes，不用 Solana 钱包也不用买 SOL，手续费用聪付。资金锁在绑定你 BTC 地址的 Solana 合约里，还开源了 Exit Kit，平台挂了也能自己提出来。累计成交刚破 1.45 亿美元。\n\n2⃣ 比特币抗量子提案分成两派：Hashstone 和 Waystone @jamesob ⭐⭐⭐⭐\n开发者 James O'Beirne 在北京 12/20 凌晨发布抗量子软分叉提案 Hashstone，针对 12/17 Pieter Wuille（@pwuille）等人发的 Waystone。两套都加 bc1z 新地址。Hashstone 允许继续只用现有 secp256k1 签名，把抗量子当备用，让用户自己选。Wuille 说这在大规模下会带来系统性风险。两边都还在早期讨论，没有激活日期。\n\n3⃣ MASKED 钱包 v2.32.62 上线 Chrome @ratsonchain ⭐⭐⭐\n北京 12/21 凌晨更新。从 UTEXO 的 rgb-lib-wasm 163 条更新里挑了资产保护补丁：防止 RGB 代币被当普通 BTC 花掉，发送或广播失败也能保住记录。会强制迁移钱包的改动没合，老用户不用重导。\n\n4⃣ Ordcraft 今晚免费铸造，白名单查询已开 @Ordcraft_World ⭐⭐⭐\n总量 3,333 枚，今晚 12/21 在 @ordinalgenesis 发射。白名单查询器已上线，官网还在收最后一批申请。一阶段北京 22:00–23:00，每钱包限 2 枚；二阶段 23:00 到 12/22 00:00，每钱包限 5 枚。\n\n5⃣ TAP 钱包 iOS 版上线双设备共签 @tap_protocol ⭐⭐⭐\nApp Store 新版把私钥拆成两份，分别存在 iPhone 和另一台设备上。单台拿不到完整私钥，转出 BTC、铭文或 TAP 资产要两台一起签。\n\n📡 雷达\n· Shielded CSV（@idealgroup）：隐私加后量子的比特币支付在主网开了实验版，金额和收款人不上链。钱包页写明未审计、演示币没有 BTC 兑付，提现取决于运营方剩余资金。\n· OrdiNetwork（@ordinetwork）：在 Signet 开了治理测试。创建者提名代币，持有人用 wORDI 投票，达标后买入，一半销毁一半给投票者，没达标全额退回。\n· 私密转账实验（@RAF_BTC）：称已在本地 regtest 跑通比特币私密转账，只靠助记词和链上数据就能恢复钱包。代码已开源，未审计，也没发币。\n· 跟进：@ShieldedNaka 的 ORDOK 空投验证今天约 07:34 截止，有挂单就拿不到；$WIZ 在 MASKED 认购到 174.23 万枚，50 人，约占 41.5%；$RGB 水龙头已领 98.96%，13.34 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2134778884684124524"
+    }
+   ]
+  },
+  {
+   "slug": "shielded-csv",
+   "name": "Shielded CSV",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/idealgroup",
+   "official_handle": "@idealgroup",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-21T06:32:05+08:00",
+   "last_seen_iso": "2026-12-21T06:32:05+08:00",
+   "summary": "风险警示：Shielded CSV 新项目首提，隐私加抗量子的比特币支付已在主网开实验版，金额与收款人不上链；钱包页写明未审计、演示币没有 BTC 兑付，提现取决于运营方剩余资金。参与前经官方号 @idealgroup 核对，勿投入大额。原帖未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004156",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-21T06:32:05+08:00",
+     "text_zh": "BTC 生态日报 No.082｜12.21\n\n1⃣ Etchy One 非托管上线，纯 BTC 钱包交易符文 @EtchydotFun ⭐⭐⭐⭐\n老账号之前由平台托管，现在改成非托管并全面开放。连 Xverse、UniSat 或 OKX 就能买卖 Runes，不用 Solana 钱包也不用买 SOL，手续费用聪付。资金锁在绑定你 BTC 地址的 Solana 合约里，还开源了 Exit Kit，平台挂了也能自己提出来。累计成交刚破 1.45 亿美元。\n\n2⃣ 比特币抗量子提案分成两派：Hashstone 和 Waystone @jamesob ⭐⭐⭐⭐\n开发者 James O'Beirne 在北京 12/20 凌晨发布抗量子软分叉提案 Hashstone，针对 12/17 Pieter Wuille（@pwuille）等人发的 Waystone。两套都加 bc1z 新地址。Hashstone 允许继续只用现有 secp256k1 签名，把抗量子当备用，让用户自己选。Wuille 说这在大规模下会带来系统性风险。两边都还在早期讨论，没有激活日期。\n\n3⃣ MASKED 钱包 v2.32.62 上线 Chrome @ratsonchain ⭐⭐⭐\n北京 12/21 凌晨更新。从 UTEXO 的 rgb-lib-wasm 163 条更新里挑了资产保护补丁：防止 RGB 代币被当普通 BTC 花掉，发送或广播失败也能保住记录。会强制迁移钱包的改动没合，老用户不用重导。\n\n4⃣ Ordcraft 今晚免费铸造，白名单查询已开 @Ordcraft_World ⭐⭐⭐\n总量 3,333 枚，今晚 12/21 在 @ordinalgenesis 发射。白名单查询器已上线，官网还在收最后一批申请。一阶段北京 22:00–23:00，每钱包限 2 枚；二阶段 23:00 到 12/22 00:00，每钱包限 5 枚。\n\n5⃣ TAP 钱包 iOS 版上线双设备共签 @tap_protocol ⭐⭐⭐\nApp Store 新版把私钥拆成两份，分别存在 iPhone 和另一台设备上。单台拿不到完整私钥，转出 BTC、铭文或 TAP 资产要两台一起签。\n\n📡 雷达\n· Shielded CSV（@idealgroup）：隐私加后量子的比特币支付在主网开了实验版，金额和收款人不上链。钱包页写明未审计、演示币没有 BTC 兑付，提现取决于运营方剩余资金。\n· OrdiNetwork（@ordinetwork）：在 Signet 开了治理测试。创建者提名代币，持有人用 wORDI 投票，达标后买入，一半销毁一半给投票者，没达标全额退回。\n· 私密转账实验（@RAF_BTC）：称已在本地 regtest 跑通比特币私密转账，只靠助记词和链上数据就能恢复钱包。代码已开源，未审计，也没发币。\n· 跟进：@ShieldedNaka 的 ORDOK 空投验证今天约 07:34 截止，有挂单就拿不到；$WIZ 在 MASKED 认购到 174.23 万枚，50 人，约占 41.5%；$RGB 水龙头已领 98.96%，13.34 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2134778884684124524"
+    }
+   ]
+  },
+  {
+   "slug": "ordinetwork",
+   "name": "OrdiNetwork",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/ordinetwork",
+   "official_handle": "@ordinetwork",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-21T06:32:05+08:00",
+   "last_seen_iso": "2026-12-21T06:32:05+08:00",
+   "summary": "OrdiNetwork 新项目首提：在 Signet 开了治理测试，创建者提名代币、持有人用 wORDI 投票，达标后买入且一半销毁一半给投票者，未达标全额退回。官方号 @ordinetwork，原帖未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
+    }
+   ],
+   "tags": [
+    "testnet",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004156",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-21T06:32:05+08:00",
+     "text_zh": "BTC 生态日报 No.082｜12.21\n\n1⃣ Etchy One 非托管上线，纯 BTC 钱包交易符文 @EtchydotFun ⭐⭐⭐⭐\n老账号之前由平台托管，现在改成非托管并全面开放。连 Xverse、UniSat 或 OKX 就能买卖 Runes，不用 Solana 钱包也不用买 SOL，手续费用聪付。资金锁在绑定你 BTC 地址的 Solana 合约里，还开源了 Exit Kit，平台挂了也能自己提出来。累计成交刚破 1.45 亿美元。\n\n2⃣ 比特币抗量子提案分成两派：Hashstone 和 Waystone @jamesob ⭐⭐⭐⭐\n开发者 James O'Beirne 在北京 12/20 凌晨发布抗量子软分叉提案 Hashstone，针对 12/17 Pieter Wuille（@pwuille）等人发的 Waystone。两套都加 bc1z 新地址。Hashstone 允许继续只用现有 secp256k1 签名，把抗量子当备用，让用户自己选。Wuille 说这在大规模下会带来系统性风险。两边都还在早期讨论，没有激活日期。\n\n3⃣ MASKED 钱包 v2.32.62 上线 Chrome @ratsonchain ⭐⭐⭐\n北京 12/21 凌晨更新。从 UTEXO 的 rgb-lib-wasm 163 条更新里挑了资产保护补丁：防止 RGB 代币被当普通 BTC 花掉，发送或广播失败也能保住记录。会强制迁移钱包的改动没合，老用户不用重导。\n\n4⃣ Ordcraft 今晚免费铸造，白名单查询已开 @Ordcraft_World ⭐⭐⭐\n总量 3,333 枚，今晚 12/21 在 @ordinalgenesis 发射。白名单查询器已上线，官网还在收最后一批申请。一阶段北京 22:00–23:00，每钱包限 2 枚；二阶段 23:00 到 12/22 00:00，每钱包限 5 枚。\n\n5⃣ TAP 钱包 iOS 版上线双设备共签 @tap_protocol ⭐⭐⭐\nApp Store 新版把私钥拆成两份，分别存在 iPhone 和另一台设备上。单台拿不到完整私钥，转出 BTC、铭文或 TAP 资产要两台一起签。\n\n📡 雷达\n· Shielded CSV（@idealgroup）：隐私加后量子的比特币支付在主网开了实验版，金额和收款人不上链。钱包页写明未审计、演示币没有 BTC 兑付，提现取决于运营方剩余资金。\n· OrdiNetwork（@ordinetwork）：在 Signet 开了治理测试。创建者提名代币，持有人用 wORDI 投票，达标后买入，一半销毁一半给投票者，没达标全额退回。\n· 私密转账实验（@RAF_BTC）：称已在本地 regtest 跑通比特币私密转账，只靠助记词和链上数据就能恢复钱包。代码已开源，未审计，也没发币。\n· 跟进：@ShieldedNaka 的 ORDOK 空投验证今天约 07:34 截止，有挂单就拿不到；$WIZ 在 MASKED 认购到 174.23 万枚，50 人，约占 41.5%；$RGB 水龙头已领 98.96%，13.34 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2134778884684124524"
+    }
+   ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/20",
+  "date": "2026/12/21",
   "top3_focus": [
-   {
-    "slug": "onekey",
-    "name": "OneKey",
-    "archetype": "whitelist · airdrop",
-    "focus_question": "OneKey 第 7 次提及：圣诞空投已开始，玩小游戏通关后给官推点赞、评论、转发即可参加抽奖，官方号 @OneKeyHQ，入口 onekey.so/campaign/lore-drop（帖中链接带邀请参数），无 ticker、CA。"
-   },
    {
     "slug": "primus",
     "name": "Primus",
     "archetype": "mechanism · early",
     "focus_question": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。"
+   },
+   {
+    "slug": "onekey",
+    "name": "OneKey",
+    "archetype": "whitelist · airdrop",
+    "focus_question": "OneKey 第 7 次提及：圣诞空投已开始，玩小游戏通关后给官推点赞、评论、转发即可参加抽奖，官方号 @OneKeyHQ，入口 onekey.so/campaign/lore-drop（帖中链接带邀请参数），无 ticker、CA。"
    },
    {
     "slug": "quantinks",
@@ -48040,9 +48277,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Agentic Punk、VEXENT、Phoenix、Re Protocol、Inkubit、Scroll、Blinkers、RallyOnChain、GoblinVerse、D3、Declaude",
-   "当前热度最高：OneKey（指数 19，7 次提及）",
-   "雷达累计追踪 764 个项目、2590 次有效提及（快照 2026-12-20 20:28）"
+   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork",
+   "当前热度最高：Primus（指数 20，48 次提及）",
+   "雷达累计追踪 768 个项目、2603 次有效提及（快照 2026-12-21 06:37）"
   ]
  }
 }
