@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-20T19:35:15+08:00",
+ "generated_at_iso": "2026-12-20T20:28:27+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -36119,12 +36119,12 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 12,
-   "mentions": 44,
+   "score": 18,
+   "mentions": 46,
    "authors": 18,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
-   "last_seen_iso": "2026-12-20T15:18:01+08:00",
-   "summary": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。Cheeezzyyyy（@0xCheeezzyyyy）22:07 转推深度拆解。币胜客（@Feng_btc）22:43 第 2 次提及，补上参与角度：与 Kaito 的创作者活动 Epoch 2 进行中到 11 月 21 日，总奖励 0.3% $PRIM，分英文/中文/韩文榜、前 450 名创作者可分；也可以做 Primus Points 每周 zkTLS 验证任务拿 XP 博后期空投；并透露 Primus 已融资 950 万美元，代币是 $PRIM。每日空投/New Airdrop🪂（@yujuhao）11/12 10:40 第 3 次提及：还在纠结怎么参与 @primus_labs？直接上 AlphaNet 做任务拿积分，教程来了——Primus 用 zkTLS 验证真实身份和活动记录、不暴露原始隐私数据，积分是 Reputation Score；官方还没确认空投，但早期参与通常更有优势；操作：连接 EVM 钱包（建议用独立钱包）、安装 Primus 浏览器扩展（Chrome）、准备少量 Base ETH，做 Identity Profile / Platform Activities / Agentic Era 三类 zkTLS 验证任务拿 Reputation Score 积分。YeFan 叶凡（@yaoyaogm）11/12 18:02 第 4 次提及：@primus_labs 在 BSC 上线 Confidential Vault，用 zkFHE 做加密层——把 $U 或 USDT 1:1 换成加密版 $EU，既能私下转账，也能直接存进机密金库继续吃 Unitas 的收益；个人仓位大小全程加密，资金按批次（约每 8 小时）汇总后投入底层策略；首月上线时有联合激励，Score 机制也在跑。LiuXing（@ETH116688）11/13 17:27 第 5 次提及：讨论 @primus_labs 隐私保护 + 可验证性的链下金融信息基础设施——银行有客户隐私、交易记录、商业关系，不可能全部暴露在公开链上，但资金是否真实、数据是否可信、交易是否合规又需要有办法证明；让机构数据不必全部公开也能证明真实可信，如果未来 RWA 和机构级金融要大规模上链，这类基础设施可能比单纯提高 TPS 更值得关注；并给出 Primus XP 入口（Kaito）。Cheeezzyyyy（@0xCheeezzyyyy）11/13 19:01 第 6 次提及（转推 SpiceXR 拆解 Primus）：zkTLS + zkFHE 机构级隐私基础设施，做隐私信贷、保密支付、储备验证，早期应用有 ZKredit 与 AllScale 保密薪资。鱼泡泡（@yupaopao0）11/16 12:36 第 7 次提及（新提及者）：转推介绍新产品 Primus Confidential Finance——隐私转账与链上收益，入口 dapp.primuslabs.xyz，Primus 联合 Unitas、United Stables 三方合作发布。鱼泡泡 11/16 12:55 第 8 次提及：官方积分活动（s.kaito.ai/sSTvgQe）——28 个任务各 10 分共 280 分，安装官方浏览器扩展并验证账号所有权（X/TikTok/GitHub/Spotify 等），每次验证约 0.000035 Base ETH + gas。星辰（@xinchne_eth）11/16 14:25 第 9 次提及（新提及者）：转推同一官方公告——Primus Confidential Finance，隐私转账与链上收益，入口 dapp.primuslabs.xyz。币胜客（@Feng_btc）11/16 22:06 第 10 次提及：转推同一官方公告——Primus Confidential Finance（隐私转账+链上收益），联合 Unitas、United Stables，基于 FHE 技术、上线 BNB Chain。卡片入口保持 dapp.primuslabs.xyz。YeFan 叶凡（@yaoyaogm）11/17 17:15 第 11 次提及：Primus Pay 把 Web3 加密货币转账直接延伸到 Web2 社交平台——目前已支持 X、TikTok、Google 账号以及小红书（Rednote），给别人转账不再需要提前索要钱包地址，输入对方对应平台的用户名或邮箱、选平台即可发送加密货币；收款方通过对应社交账号完成验证就能领取资金、再提取到自己的钱包；还支持批量发送，适合社区奖励、创作者打赏、活动奖金发放等场景。KunKun空投导师（@knknzi0001）11/17 18:49 第 12 次提及（新提及者）：完整拆解 Primus 积分任务四步流程：装插件连钱包、选认证生成 zkTLS 证明、凭证上链、去 AlphaNet 攒积分；插件 v0.3.0 新增 Achievements 积分系统，积分已全部迁移至 AlphaNet。SuperLeo（@Big_Tea_Rice）11/18 17:00 第 13 次提及（新提及者）：介绍 11 月 13 日发布的 AutoHoG 技术进展——自动设计多输入多输出自定义门合并子电路、减少重复 Bootstrapping，8 张 RTX 5090 上 64 位机密转账延迟约 90ms、吞吐超 210 TPS、整数运算逐字节一致；另有 zkTLS 验证链下数据、FHE 加密状态计算、Confidential Finance 布局。0xCarl_（@0xCarl_）11/19 18:51 第 14 次提及（新提及者）：原创深度拆解 AutoHoG 具体机制——自动设计多输入多输出大门、合并子电路折叠成一次自举，8 张 RTX 5090 上 64 位机密传输约 90ms、吞吐超 210 次/秒，全程整数运算、逐节点字节级一致，适合共识与可验证场景。SuperLeo（@Big_Tea_Rice）11/20 16:08 第 15 次提及：谈 Primus zkTLS 按需披露与 Primus x Cournot 合作——把可验证的网页证据引入预测市场、作为争议裁决依据；并提醒 Kaito 二期明天（11 月 21 日）结束。0xCarl_（@0xCarl_）11/20 19:55 第 16 次提及：积分活动新增 Proof of Creation 任务——海螺、剪映、即梦三平台的创作记录可用 zkTLS 验证，三个任务合计 30 XP；流程为连 EVM 钱包、装官方浏览器插件、去 Agentic Era 里找对应任务、登录用过的平台、点 Verify Now 跑 zkTLS、付 Base 链 gas。KunKun空投导师 🟨（@knknzi0001）11/20 23:07 第 17 次提及：长文拆解 Primus 的储备证明（PoR）——主流 PoR 只是静态快照、只证明链上不证明链下、靠自愿展示；Primus 用 zkTLS 实时拉取交易所与托管账户数据生成可验证证明，PoR 产品已验证 4,730 万美元储备、集成小于 5 天，官方简报口径累计 7,200 万美元 TVL、10+ 家付费企业客户；另给出 XP 任务入口 understand.primuslabs.xyz。Louis Fok（@FokLouis144）11/21 23:57 第 18 次提及（新提及者，Kaito 作业进展盘点）：Primus 第二阶段 11 月 21 日结束、第三阶段大概率直接开启，没写满 4 篇的记得提交。迪尔Dir.（@gn_zebraleyuan）11/23 11:02 第 19 次提及（新提及者）：首次给出 Kaito Epoch 3 的具体起止——11 月 22 日开始、12 月 21 日结束，第四期目前是 TBA 待定；无论增加多少期活动总奖励不变；白皮书标记的 11 月 30 日是目前公开信息里唯一能看到具体日期的 TGE 信号，但不等于代币当天一定上线交易所或进行公开销售；博主选 Primus 来写正是因为 TGE 无锁仓、100% 解锁。乔帮主退休月球收租（@Joensmoon）11/23 18:06 第 20 次提及（新提及者）：Kaito Epoch 3 细节——5046 名创作者入局、奖池 0.30% $PRIM（0.24% 给创作者、0.06% 给 Kaito 质押者）、三语言区各取前 150 名共 450 席、每周期上限 10 篇只算最好的 4 篇，周期 11/22–12/21。迪尔Dir.（@gn_zebraleyuan）第 22 次提及：首次给出 Primus Discord 积分活动参与全流程指南——#rules-verification 频道读规则、BindX & Get Started、答两题、绑定 X 账号，内容积分每周更新。Eden（@Web3Eden01）11/25 22:58 第 23 次提及（新提及者）：AllScale 隐私工资单——FHETransform 技术、TVL 7200 万美元以上、AlphaNet 已上线 Base 链、zkFHE 论文入选 USENIX Security 2026，XP 任务入口 s.kaito.ai/aczttc0。币天天（@xiaofeilong99）11/28 20:11 第 24 次提及（新提及者）：翻了 Primus 的 GitHub——已有针对 Binance 与 OKX OnchainOS 的可验证 Skills，用 zkTLS 对交易所 API 返回数据生成可验证证明、不必公开完整账户数据，支持 Codex、Claude Code、Cursor 等 AI 开发工具；其提到的 Kaito Epoch 3 已开始为重复信息（起止 11 月 22 日–12 月 21 日已记录），不另计。Louis Fok（@FokLouis144）11/29 01:01 第 25 次提及：KAITO 新版 Pulse 用 Primus 的 zkTLS 隐私验证技术验证用户在主流平台的持仓与交易行为，创作者活动伙伴需去 KAITO 面板重新验证 X。Eden（@Web3Eden01）12/01 20:30 第 26 次提及：首次实测 zkTLS 验证币安提现资金来源的场外交易场景，AutoHoG 新测试数据（8 张 RTX 5090、64 位保密转账 90 毫秒、TPS 超 210），Confidential Vault TVL 突破 4400 万美元。Mulight 沐光（@Mulight）12/02 17:22 第 27 次提及（新提及者）：Kaito 上 Primus 最新榜单排名出炉，后续还有第三、四、五季。spark🌟（@spark888）12/02 17:54 第 28 次提及（新提及者）：以川皇钱包地址全透明、被发现其子偷卖币引发 FUD 砸盘为例，讲 Primus 的 zkTLS + FHE 隐私技术能把这类信息藏起来。LiuXing（@ETH116688）12/05 22:32 第 29 次提及：以组件化接入现有生态为主线详解 zkTLS+FHE 机制，附 Kaito 积分任务参与链接。Eden（@Web3Eden01）12/06 15:58 第 30 次提及：详解 Primus 新角度——后量子格密码算法 Aigis-Enc/Aigis-Sig（适配 x86 与 ARM）、把闲置资产放入加密金库后仓位波动对外不可见；跑节点可在 Base、HashKey Chain 经白名单准入接入，靠 TEE 硬件级保护在隐私网络中获得收益。YeFan 叶凡（@yaoyaogm）12/07 14:21 第 31 次提及：详解后量子密码技术积累——郁昱教授团队格密码研究、自研算法 Aigis-Enc/Aigis-Sig 与 SPHINCS-Alpha、PQMagic 后量子密码工具箱（官方测试称部分算法性能接近 liboqs 两倍），并布局 GPU 与 FPGA 硬件加速。SuperLeo（@Big_Tea_Rice）12/07 19:13 第 32 次提及：作者称 Primus 第二期拿到第 42 名、第三期参与者依然很多且预计还会有第四期，并介绍其后量子密码进展（Aigis-enc/Aigis-sig、PQMagic 已支持 ML-KEM、ML-DSA、SLH-DSA，并涉及 GPU/FPGA 加速）。每日空投（@yujuhao）12/08 14:16 第 33 次提及：以研究、工程、硬件三层拆解 Primus 后量子密码机制（Aigis-enc/Aigis-sig、PQMagic、FPGA 加速），附 Kaito 入口。Eden（@Web3Eden01）12/10 15:58 第 34 次提及：把 @primus_labs 参与的 PQMagic 代码库拉到本地编译测试，ML-KEM 与 ML-DSA 六组参数全部跑通，单比特篡改原文或签名均被验签拒绝；文中还称 Primus 团队用最多 10240 个 AMD EPYC 核心运算 3.5 天、累积约 6.81x10^16 次椭圆曲线群运算破解 secp112k1，并明确这不等于击穿比特币的 secp256k1。累计 34 次提及、17 人提及。未给 CA。Primus 第 44 次提及：币胜客速览 Primus Labs（@primus_labs）近期动态，定位机构级链上金融机密基础设施，核心技术 zkTLS+zkFHE；入选 BNB Chain Privacy Whitepaper 的 Private Web2 data verification，用 zkTLS 实现选择性可见、无需把原始数据上链即可证明特定属性，并提及与 GenLayer 的合作（TG 文本在此截断）。",
+   "last_seen_iso": "2026-12-20T19:41:41+08:00",
+   "summary": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。Cheeezzyyyy（@0xCheeezzyyyy）22:07 转推深度拆解。币胜客（@Feng_btc）22:43 第 2 次提及，补上参与角度：与 Kaito 的创作者活动 Epoch 2 进行中到 11 月 21 日，总奖励 0.3% $PRIM，分英文/中文/韩文榜、前 450 名创作者可分；也可以做 Primus Points 每周 zkTLS 验证任务拿 XP 博后期空投；并透露 Primus 已融资 950 万美元，代币是 $PRIM。每日空投/New Airdrop🪂（@yujuhao）11/12 10:40 第 3 次提及：还在纠结怎么参与 @primus_labs？直接上 AlphaNet 做任务拿积分，教程来了——Primus 用 zkTLS 验证真实身份和活动记录、不暴露原始隐私数据，积分是 Reputation Score；官方还没确认空投，但早期参与通常更有优势；操作：连接 EVM 钱包（建议用独立钱包）、安装 Primus 浏览器扩展（Chrome）、准备少量 Base ETH，做 Identity Profile / Platform Activities / Agentic Era 三类 zkTLS 验证任务拿 Reputation Score 积分。YeFan 叶凡（@yaoyaogm）11/12 18:02 第 4 次提及：@primus_labs 在 BSC 上线 Confidential Vault，用 zkFHE 做加密层——把 $U 或 USDT 1:1 换成加密版 $EU，既能私下转账，也能直接存进机密金库继续吃 Unitas 的收益；个人仓位大小全程加密，资金按批次（约每 8 小时）汇总后投入底层策略；首月上线时有联合激励，Score 机制也在跑。LiuXing（@ETH116688）11/13 17:27 第 5 次提及：讨论 @primus_labs 隐私保护 + 可验证性的链下金融信息基础设施——银行有客户隐私、交易记录、商业关系，不可能全部暴露在公开链上，但资金是否真实、数据是否可信、交易是否合规又需要有办法证明；让机构数据不必全部公开也能证明真实可信，如果未来 RWA 和机构级金融要大规模上链，这类基础设施可能比单纯提高 TPS 更值得关注；并给出 Primus XP 入口（Kaito）。Cheeezzyyyy（@0xCheeezzyyyy）11/13 19:01 第 6 次提及（转推 SpiceXR 拆解 Primus）：zkTLS + zkFHE 机构级隐私基础设施，做隐私信贷、保密支付、储备验证，早期应用有 ZKredit 与 AllScale 保密薪资。鱼泡泡（@yupaopao0）11/16 12:36 第 7 次提及（新提及者）：转推介绍新产品 Primus Confidential Finance——隐私转账与链上收益，入口 dapp.primuslabs.xyz，Primus 联合 Unitas、United Stables 三方合作发布。鱼泡泡 11/16 12:55 第 8 次提及：官方积分活动（s.kaito.ai/sSTvgQe）——28 个任务各 10 分共 280 分，安装官方浏览器扩展并验证账号所有权（X/TikTok/GitHub/Spotify 等），每次验证约 0.000035 Base ETH + gas。星辰（@xinchne_eth）11/16 14:25 第 9 次提及（新提及者）：转推同一官方公告——Primus Confidential Finance，隐私转账与链上收益，入口 dapp.primuslabs.xyz。币胜客（@Feng_btc）11/16 22:06 第 10 次提及：转推同一官方公告——Primus Confidential Finance（隐私转账+链上收益），联合 Unitas、United Stables，基于 FHE 技术、上线 BNB Chain。卡片入口保持 dapp.primuslabs.xyz。YeFan 叶凡（@yaoyaogm）11/17 17:15 第 11 次提及：Primus Pay 把 Web3 加密货币转账直接延伸到 Web2 社交平台——目前已支持 X、TikTok、Google 账号以及小红书（Rednote），给别人转账不再需要提前索要钱包地址，输入对方对应平台的用户名或邮箱、选平台即可发送加密货币；收款方通过对应社交账号完成验证就能领取资金、再提取到自己的钱包；还支持批量发送，适合社区奖励、创作者打赏、活动奖金发放等场景。KunKun空投导师（@knknzi0001）11/17 18:49 第 12 次提及（新提及者）：完整拆解 Primus 积分任务四步流程：装插件连钱包、选认证生成 zkTLS 证明、凭证上链、去 AlphaNet 攒积分；插件 v0.3.0 新增 Achievements 积分系统，积分已全部迁移至 AlphaNet。SuperLeo（@Big_Tea_Rice）11/18 17:00 第 13 次提及（新提及者）：介绍 11 月 13 日发布的 AutoHoG 技术进展——自动设计多输入多输出自定义门合并子电路、减少重复 Bootstrapping，8 张 RTX 5090 上 64 位机密转账延迟约 90ms、吞吐超 210 TPS、整数运算逐字节一致；另有 zkTLS 验证链下数据、FHE 加密状态计算、Confidential Finance 布局。0xCarl_（@0xCarl_）11/19 18:51 第 14 次提及（新提及者）：原创深度拆解 AutoHoG 具体机制——自动设计多输入多输出大门、合并子电路折叠成一次自举，8 张 RTX 5090 上 64 位机密传输约 90ms、吞吐超 210 次/秒，全程整数运算、逐节点字节级一致，适合共识与可验证场景。SuperLeo（@Big_Tea_Rice）11/20 16:08 第 15 次提及：谈 Primus zkTLS 按需披露与 Primus x Cournot 合作——把可验证的网页证据引入预测市场、作为争议裁决依据；并提醒 Kaito 二期明天（11 月 21 日）结束。0xCarl_（@0xCarl_）11/20 19:55 第 16 次提及：积分活动新增 Proof of Creation 任务——海螺、剪映、即梦三平台的创作记录可用 zkTLS 验证，三个任务合计 30 XP；流程为连 EVM 钱包、装官方浏览器插件、去 Agentic Era 里找对应任务、登录用过的平台、点 Verify Now 跑 zkTLS、付 Base 链 gas。KunKun空投导师 🟨（@knknzi0001）11/20 23:07 第 17 次提及：长文拆解 Primus 的储备证明（PoR）——主流 PoR 只是静态快照、只证明链上不证明链下、靠自愿展示；Primus 用 zkTLS 实时拉取交易所与托管账户数据生成可验证证明，PoR 产品已验证 4,730 万美元储备、集成小于 5 天，官方简报口径累计 7,200 万美元 TVL、10+ 家付费企业客户；另给出 XP 任务入口 understand.primuslabs.xyz。Louis Fok（@FokLouis144）11/21 23:57 第 18 次提及（新提及者，Kaito 作业进展盘点）：Primus 第二阶段 11 月 21 日结束、第三阶段大概率直接开启，没写满 4 篇的记得提交。迪尔Dir.（@gn_zebraleyuan）11/23 11:02 第 19 次提及（新提及者）：首次给出 Kaito Epoch 3 的具体起止——11 月 22 日开始、12 月 21 日结束，第四期目前是 TBA 待定；无论增加多少期活动总奖励不变；白皮书标记的 11 月 30 日是目前公开信息里唯一能看到具体日期的 TGE 信号，但不等于代币当天一定上线交易所或进行公开销售；博主选 Primus 来写正是因为 TGE 无锁仓、100% 解锁。乔帮主退休月球收租（@Joensmoon）11/23 18:06 第 20 次提及（新提及者）：Kaito Epoch 3 细节——5046 名创作者入局、奖池 0.30% $PRIM（0.24% 给创作者、0.06% 给 Kaito 质押者）、三语言区各取前 150 名共 450 席、每周期上限 10 篇只算最好的 4 篇，周期 11/22–12/21。迪尔Dir.（@gn_zebraleyuan）第 22 次提及：首次给出 Primus Discord 积分活动参与全流程指南——#rules-verification 频道读规则、BindX & Get Started、答两题、绑定 X 账号，内容积分每周更新。Eden（@Web3Eden01）11/25 22:58 第 23 次提及（新提及者）：AllScale 隐私工资单——FHETransform 技术、TVL 7200 万美元以上、AlphaNet 已上线 Base 链、zkFHE 论文入选 USENIX Security 2026，XP 任务入口 s.kaito.ai/aczttc0。币天天（@xiaofeilong99）11/28 20:11 第 24 次提及（新提及者）：翻了 Primus 的 GitHub——已有针对 Binance 与 OKX OnchainOS 的可验证 Skills，用 zkTLS 对交易所 API 返回数据生成可验证证明、不必公开完整账户数据，支持 Codex、Claude Code、Cursor 等 AI 开发工具；其提到的 Kaito Epoch 3 已开始为重复信息（起止 11 月 22 日–12 月 21 日已记录），不另计。Louis Fok（@FokLouis144）11/29 01:01 第 25 次提及：KAITO 新版 Pulse 用 Primus 的 zkTLS 隐私验证技术验证用户在主流平台的持仓与交易行为，创作者活动伙伴需去 KAITO 面板重新验证 X。Eden（@Web3Eden01）12/01 20:30 第 26 次提及：首次实测 zkTLS 验证币安提现资金来源的场外交易场景，AutoHoG 新测试数据（8 张 RTX 5090、64 位保密转账 90 毫秒、TPS 超 210），Confidential Vault TVL 突破 4400 万美元。Mulight 沐光（@Mulight）12/02 17:22 第 27 次提及（新提及者）：Kaito 上 Primus 最新榜单排名出炉，后续还有第三、四、五季。spark🌟（@spark888）12/02 17:54 第 28 次提及（新提及者）：以川皇钱包地址全透明、被发现其子偷卖币引发 FUD 砸盘为例，讲 Primus 的 zkTLS + FHE 隐私技术能把这类信息藏起来。LiuXing（@ETH116688）12/05 22:32 第 29 次提及：以组件化接入现有生态为主线详解 zkTLS+FHE 机制，附 Kaito 积分任务参与链接。Eden（@Web3Eden01）12/06 15:58 第 30 次提及：详解 Primus 新角度——后量子格密码算法 Aigis-Enc/Aigis-Sig（适配 x86 与 ARM）、把闲置资产放入加密金库后仓位波动对外不可见；跑节点可在 Base、HashKey Chain 经白名单准入接入，靠 TEE 硬件级保护在隐私网络中获得收益。YeFan 叶凡（@yaoyaogm）12/07 14:21 第 31 次提及：详解后量子密码技术积累——郁昱教授团队格密码研究、自研算法 Aigis-Enc/Aigis-Sig 与 SPHINCS-Alpha、PQMagic 后量子密码工具箱（官方测试称部分算法性能接近 liboqs 两倍），并布局 GPU 与 FPGA 硬件加速。SuperLeo（@Big_Tea_Rice）12/07 19:13 第 32 次提及：作者称 Primus 第二期拿到第 42 名、第三期参与者依然很多且预计还会有第四期，并介绍其后量子密码进展（Aigis-enc/Aigis-sig、PQMagic 已支持 ML-KEM、ML-DSA、SLH-DSA，并涉及 GPU/FPGA 加速）。每日空投（@yujuhao）12/08 14:16 第 33 次提及：以研究、工程、硬件三层拆解 Primus 后量子密码机制（Aigis-enc/Aigis-sig、PQMagic、FPGA 加速），附 Kaito 入口。Eden（@Web3Eden01）12/10 15:58 第 34 次提及：把 @primus_labs 参与的 PQMagic 代码库拉到本地编译测试，ML-KEM 与 ML-DSA 六组参数全部跑通，单比特篡改原文或签名均被验签拒绝；文中还称 Primus 团队用最多 10240 个 AMD EPYC 核心运算 3.5 天、累积约 6.81x10^16 次椭圆曲线群运算破解 secp112k1，并明确这不等于击穿比特币的 secp256k1。累计 34 次提及、17 人提及。未给 CA。Primus 第 46 次提及：SuperLeo 汇总 Primus Labs（@primus_labs）近期动态，称其在隐私金融、AI 数据验证与后量子密码学均有新进展；可见部分称 Primus 已被收录进 BNB Chain Privacy Whitepaper，归入 Private Web2 Data Verification 方向，通过 zkTLS 验证链下数据（TG 文本在此截断，后续未读到）。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -36624,6 +36624,24 @@
      "text_zh": "Primus Labs 近期动态速览\n\n@primus_labs 定位机构级链上金融机密基础设施，核心技术 zkTLS + zkFHE，持续推进隐私与可验证性\n\n最新进展：\n1⃣入选 @BNBCHAIN Privacy Whitepaper「Private Web2 data verification」，用 zkTLS 实现选择性可见，无需把原始数据上链即可证明特定属性\n\n2⃣与 GenLayer…",
      "text_en": "",
      "url": "https://x.com/Feng_btc/status/2134548857409421369"
+    },
+    {
+     "id": "tg-978004075",
+     "who_name": "Eden",
+     "who_id": "@Web3Eden01",
+     "time": "2026-12-20T19:36:15+08:00",
+     "text_zh": "我参加过不少交易量活动，每次到了交截图环节就头疼。截图上除了交易额，还有我的持仓分布、当前余额、未实现盈亏……我只是想证明自己交易量够了，不是来做财务披露的。\n\n前阵子试了一下 @primus_labs，体验流程大概是这样的：打开浏览器插件，访问交易所对应页面，插件帮你生成一份 zkTLS 证明。这份证明只包含一个结论——交易量达标或者不达标——其他所有数据留在你自己的浏览器里，不会被传出去。\n\n这背后的技术叫 zkTLS，原理是在 TLS 加密通道上叠加零知识证明。zkTLS 建立在传输层安全协议之上，通过添加零知识证明，让你可以验证数据真实性而不暴露数据本身。用人话说：交易所确实给你返回了这个数据，但验证方只看得到你想展示的那个结论。\n\nBNB Chain 12 月 14 日发的隐私白皮书里就提到了 Primus。\n\nBNB Smart Chain 上已经部署了一套模块化隐私工具集：Primus 和 zkPass 允许用户验证特定数据点而不暴露原始记录。白皮书的核心思路是\"选择性可见\"——控制哪些信息保持私密、哪些细节可以被授权方验证。\n\n我还挺喜欢 Primus Developer Hub 里的 Templates Market。开发者把验证流程做成模板，配好数据来源和请求格式，可以自用也可以发布到市场给别人复用。但复用的是这个空白配置，不是已经验证过的用户数据。就像一份报名表格式谁都能拿，里面填的手机号可不会跟着走。\n\n融资方面，Primus 完成了 650 万美元种子轮融资，由 VanEck、Dispersion、Symbolic 领投，今年又拿到了 YZi Labs 的孵化投资。BNB Chain 上的 Confidential Vault 据报道首日就吸引了超过 100 万美元的加密存款。\n\n现在 XP 积分系统即将在 12 月 31 日关闭，27 号是内容和 Builder 贡献计入 XP 的截止日。\n\n$PRIM 目前还没有 TGE，积分计划仍在运行中——但年底关门结算这个动作，很难不让人往快照方向想。\n\n还没提交贡献的，抓紧。\n\n🔗 https://s.kaito.ai/aczttc0",
+     "text_en": "",
+     "url": "https://x.com/Web3Eden01/status/2134613831670501787"
+    },
+    {
+     "id": "tg-978004076",
+     "who_name": "SuperLeo",
+     "who_id": "@Big_Tea_Rice",
+     "time": "2026-12-20T19:41:41+08:00",
+     "text_zh": "Primus Labs 近期动态汇总 \n\n@primus_labs  最近的动作还不少\n隐私金融、AI 数据验证、后量子密码学都有新进展\n\n简单整理一下近期值得关注的几个消息：\n\n1️⃣ BNB Chain 隐私生态再添进展\n\nPrimus 已被收录进 @BNBCHAIN Privacy Whitepaper，归入 Private Web2 Data Verification 方向。\n\n通过 zkTLS…",
+     "text_en": "",
+     "url": "https://x.com/Big_Tea_Rice/status/2134615211625828859"
     }
    ]
   },
@@ -46084,7 +46102,7 @@
    "official_handle": "@Noodle_Fi",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-17T19:49:42+08:00",
@@ -46122,7 +46140,7 @@
    "official_handle": "@Pixelateids",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-17T20:22:01+08:00",
@@ -47845,20 +47863,25 @@
    "official_handle": "@RallyOnChain",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-20T18:35:12+08:00",
-   "last_seen_iso": "2026-12-20T18:35:12+08:00",
-   "summary": "RallyOnChain 新项目首提：博主称成为其 Inner Circle 一员并拿到第一批金钥匙，称搞创作者收益的没搞过这个就落伍了，有机会成为黑马；入口 app.rally.fun/ic/xiaofeilong99（博主邀请链接），官方号 @RallyOnChain，原帖未给 ticker 或 CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-20T19:36:01+08:00",
+   "summary": "RallyOnChain 第 2 次提及：Inner Circle 开始招创作者，入口 app.rally.fun/profile 申请，CEO @SergioSharky 亲自审核、48 小时内出结果，通过后主页带认证标；创作者自定推广报价，项目方按领域与报价挑人发邀请，推广费经 Rally 支付。官方号 @RallyOnChain，原帖未给 ticker 或 CA。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "币天天",
      "id": "@xiaofeilong99"
+    },
+    {
+     "name": "Kithe",
+     "id": "@kuk47377341"
     }
    ],
    "tags": [
-    "early"
+    "early",
+    "mechanism"
    ],
    "tweets": [
     {
@@ -47869,6 +47892,15 @@
      "text_zh": "很荣幸成为 @RallyOnChain Inner Circle 的一员，拿到了属于自己的第一批金钥匙 🗝️\n\n在搞创作者收益的如果没搞过这个我只能说兄弟OUT了，很有机会成为一匹黑马\n\n项目传送门：\nhttps://app.rally.fun/ic/xiaofeilong99",
      "text_en": "",
      "url": "https://x.com/xiaofeilong99/status/2134598448989225219"
+    },
+    {
+     "id": "tg-978004074",
+     "who_name": "Kithe",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-20T19:36:01+08:00",
+     "text_zh": "好久没关注 Rally 了，上次参与嘴撸还是暑假呢\n\n现在他们（@RallyOnChain）的 Inner Circle 开始招创作者了，平时做嘴撸、写内容发帖的兄弟可以顺手去申一下\n\n我看这两天中文区已经有不少兄弟晒通过了\n\n点下面的链接进个人主页就能申请\n\nRally 的 CEO @SergioSharky 亲自一个个审，不是谁都能进\n\n提交后 48 小时内出结果\n\n过了主页会多一个 Inner Circle 的认证标\n\n接推广报多少钱自己定\n\n项目方看你平时写哪一块、报价多少，再挑人发邀请\n\n推广费也是项目方通过 Rally 付给你\n\n链接：http://app.rally.fun/profile/\nhttps://x.com/SergioSharky/status/2133306099440722076",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2134613785432183236"
     }
    ]
   },
@@ -47995,22 +48027,22 @@
     "focus_question": "OneKey 第 7 次提及：圣诞空投已开始，玩小游戏通关后给官推点赞、评论、转发即可参加抽奖，官方号 @OneKeyHQ，入口 onekey.so/campaign/lore-drop（帖中链接带邀请参数），无 ticker、CA。"
    },
    {
-    "slug": "quantinks",
-    "name": "Quantinks",
-    "archetype": "whitelist · early",
-    "focus_question": "Quantinks 第 7 次提及：K ∆F I 称刚加入 @quantinks 白名单，4444 台以文本绘制、全部存储在 Ink 上的量子计算机，白名单入口 quantinks.xyz/?wl；无 ticker/CA，填写前先经官方号 @quantinks 核对入口、勿向仿冒页面签名或付款。"
-   },
-   {
     "slug": "primus",
     "name": "Primus",
     "archetype": "mechanism · early",
     "focus_question": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。"
+   },
+   {
+    "slug": "quantinks",
+    "name": "Quantinks",
+    "archetype": "whitelist · early",
+    "focus_question": "Quantinks 第 7 次提及：K ∆F I 称刚加入 @quantinks 白名单，4444 台以文本绘制、全部存储在 Ink 上的量子计算机，白名单入口 quantinks.xyz/?wl；无 ticker/CA，填写前先经官方号 @quantinks 核对入口、勿向仿冒页面签名或付款。"
    }
   ],
   "overnight_changes": [
    "今日新上站项目：Agentic Punk、VEXENT、Phoenix、Re Protocol、Inkubit、Scroll、Blinkers、RallyOnChain、GoblinVerse、D3、Declaude",
    "当前热度最高：OneKey（指数 19，7 次提及）",
-   "雷达累计追踪 764 个项目、2587 次有效提及（快照 2026-12-20 19:35）"
+   "雷达累计追踪 764 个项目、2590 次有效提及（快照 2026-12-20 20:28）"
   ]
  }
 }
