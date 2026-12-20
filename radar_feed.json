@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-20T09:15:24+08:00",
+ "generated_at_iso": "2026-12-20T10:31:24+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -5008,7 +5008,7 @@
    "official_handle": "@agenxbnb",
    "ticker": "$AGENX",
    "ca": "0x911f646a2D32Ac424f33caCab20D4d0c836B17a5",
-   "score": 4,
+   "score": 3,
    "mentions": 11,
    "authors": 2,
    "first_seen_iso": "2026-12-06T08:53:11+08:00",
@@ -34719,7 +34719,7 @@
    "official_handle": "@Agentic_coin",
    "ticker": "$AGC",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 34,
    "authors": 4,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -37729,7 +37729,7 @@
    "official_handle": "@UnseenOrdo",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 24,
    "authors": 3,
    "first_seen_iso": "2026-11-07T14:03:55+08:00",
@@ -42948,7 +42948,7 @@
    "official_handle": "@Ignis_bnb",
    "ticker": "$IGNIS",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 6,
    "authors": 3,
    "first_seen_iso": "2026-12-14T08:56:54+08:00",
@@ -45282,7 +45282,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-17T09:21:06+08:00",
@@ -45320,7 +45320,7 @@
    "official_handle": "",
    "ticker": "$XMF",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-17T09:21:06+08:00",
@@ -45369,7 +45369,7 @@
    "official_handle": "@Levr_Bet",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-17T10:30:04+08:00",
@@ -47115,7 +47115,7 @@
   {
    "slug": "agentic-punk",
    "name": "Agentic Punk",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/BNB_PUNKS_NFT",
    "official_handle": "@BNB_PUNKS_NFT",
@@ -47154,7 +47154,7 @@
   {
    "slug": "vexent",
    "name": "VEXENT",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/vexent_ai",
    "official_handle": "@vexent_ai",
@@ -47189,6 +47189,42 @@
      "url": "https://x.com/_mlnbro/status/2134456806848250299"
     }
    ]
+  },
+  {
+   "slug": "phoenix",
+   "name": "Phoenix",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/PhoenixTrade",
+   "official_handle": "@PhoenixTrade",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-20T10:30:01+08:00",
+   "last_seen_iso": "2026-12-20T10:30:01+08:00",
+   "summary": "Phoenix（官方号 @PhoenixTrade）给交易用户发节日礼物：到 phoenix.trade 查看领取资格，已有人领到 50U 奖励；原帖未给 ticker/CA，领取认准官网、勿点仿冒链接。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003980",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-20T10:30:01+08:00",
+     "text_zh": "有在 Phoenix 交易的可以看下\n\n项目方给你送来了节日礼物了🎁\n\n查看：https://www.phoenix.trade/\n\n看到有兄弟领到了 50U 的奖励",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2134476381732106741"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -47214,9 +47250,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Agentic Punk、VEXENT",
+   "今日新上站项目：Agentic Punk、VEXENT、Phoenix",
    "当前热度最高：OneKey（指数 19，7 次提及）",
-   "雷达累计追踪 755 个项目、2566 次有效提及（快照 2026-12-20 09:15）"
+   "雷达累计追踪 756 个项目、2567 次有效提及（快照 2026-12-20 10:31）"
   ]
  }
 }
