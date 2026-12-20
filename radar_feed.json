@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-20T18:34:36+08:00",
+ "generated_at_iso": "2026-12-20T18:38:49+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -12086,16 +12086,20 @@
    "official_handle": "@AlphioAI",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
-   "authors": 1,
+   "score": 3,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-11-29T09:23:07+08:00",
-   "last_seen_iso": "2026-11-29T09:23:07+08:00",
-   "summary": "Alphio 是新项目：永续合约排行榜跟单平台。melo₿oy（@_mlnbro）11/29 09:23 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录，早报第 8 条）：排行榜跟单已在平台上线——打开永续合约排行榜，挑一个在赚钱的交易员，点 Copy 就能跟单；前一天刚拿了 BNB Bangkok Demo Night 创业赛道第三。官方账号 @AlphioAI（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-20T18:36:05+08:00",
+   "summary": "Alphio 是新项目：永续合约排行榜跟单平台。melo₿oy（@_mlnbro）11/29 09:23 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录，早报第 8 条）：排行榜跟单已在平台上线——打开永续合约排行榜，挑一个在赚钱的交易员，点 Copy 就能跟单；前一天刚拿了 BNB Bangkok Demo Night 创业赛道第三。官方账号 @AlphioAI（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。Alphio 第 2 次提及：圣诞活动开启，奖金最高 20,000 美元，完成任务、交易或邀请好友可赚神秘盒（10,000 个普通、800 个稀有、100 个珍稀，珍稀盒含定制周边或 19.99-48 USDC），合作任务涉及多个账号；原帖未给官方号、ticker、CA 或入口。",
    "handles": [
     {
      "name": "_mlnbro",
      "id": ""
+    },
+    {
+     "name": "Joeyyy",
+     "id": "@0xLittlejoey"
     }
    ],
    "tags": [
@@ -12110,6 +12114,15 @@
      "text_zh": "11月29日 币安 Agent ID 早报⬇️\n\n$ORIPA 今晚20:00就能转了，已经拆了25000多包、兑出约33万USDC， $JAGENT 单ID配额提到1000份，四meme曼谷展位今天最后一天😼\n\n1️⃣ $ORIPA 今晚就能转了\n\n@oripaxyz 昨天下午又报了一遍，转账会在24小时后开放，对上时间就是今晚20:00。同一天中午官号还更新了进度，公开拆包已经拆掉25000多包，累计兑出约33万USDC。白名单和Early Bird早就走完了，现在就等今晚转账打开。\n\n2️⃣ $JAGENT 配额提到1000\n\n@jagerbnb_ 昨天下午更新，单个 .ai 的基础铸造配额从200份提到1000份，每成功邀请一个新 .ai 还是多5份。一键铸造页已经上线，连上钱包会自动识别 .ai ，可选10、50、100、500份或自己填，大单会自动拆开。原来大约5%拿去回购销毁的那部分，改进行卡库，卡还在做，钱先囤着，后面用来做奖励和官方兑奖，不会动LP。预告是每铸100份送1次免费抽卡。晚上还跟工作室和大使说，新币铸造也有邀请奖励，每成功邀请一笔，邀请人拿该笔铸造量的5%。\n\n3️⃣ 内容赛池子2000U\n\n@jagerbnb_ 同步开了为期两周的内容赛，奖池2000 USDT，20个名额、每人100 USDT。要发跟 Agent ID、AI Pro 和 JAGER 铸造、发射台或NFT相关的原创帖，必须关注并提及 @jagerbnb_ ，再把链接交到官方表单，还得有 .ai 。持有NFT加权1.3倍，官方铸造者1.2倍，持仓不少于100万枚新币1.1倍，可以叠。时间从28日0:00到12月12日0:00。\n\n4️⃣ BORT能用钱包登录了\n\n@BortOnBsc 昨天傍晚发了应用更新，现在可以直接用 @BinanceWallet 登录。界面和用词往网页版靠，做3D Agent的时候能先预览再创建，市场上的报价会先校验再让你接受，相关链接也会直接打开应用。顺便修了Agent排行榜，以及部分网络下连不上 @BNBCHAIN 的问题。\n\n5️⃣ 42的通行证铸过半了\n\n@42space 昨天早上说，Agentic Pass已经铸掉60%，铸造12月3日截止。拿着这张通行证，Agent成交能计积分，自己交易也有加成。\n\n6️⃣ $AGC 也在征文\n\n@Agentic_coin 昨晚响应 @BinanceWallet 的内容奖，让大家写自己的 $AGC 故事，带上#BinanceWalletHackathon和#AgenticWallet，再交到钱包官方表单。他们会另挑10个创作者，每人发2000万枚 $AGC ，一共2亿枚，等12月初营销钱包解锁5亿枚之后再发。\n\n7️⃣ 四meme展位最后一天\n\n@fourdotmemezh 在币安区块链周的展位还在QSNCC的S8，今天是最后一天。昨天他们还转发了 @OpenFour_dev 的OpenFour Challenge结果，第一名IndexFi拿5000美元，第二名OpenReputation拿3000美元，第三名Octopunk City拿2000美元。\n\n8️⃣ Alphio跟单开了\n\n@AlphioAI 昨天下午宣布，排行榜跟单已经在平台上线，打开永续合约排行榜，挑一个在赚钱的交易员，点Copy就能跟。他们前一天刚拿了BNB Bangkok Demo Night创业赛道第三。\n\n9️⃣ 税改锁今天到期\n\n@jagerbnb_ 27日17:39那条公告写明，管理员权限加了48小时时间锁，买卖税将各改到3%，利润税取消，要等锁到期才会在链上生效。按这条公告的时间推，锁大概今天下午17:39前后到期，这24小时官号还没有宣布已经改完。\n\n今晚先看 $ORIPA 转账开不开， $JAGENT 的税改也还压在时间锁里😼\n#AgentID #BNBBangkok\n@cz_binance @heyibinance @nina_rong @AncoBinance x.com/_mlnbro/status…",
      "text_en": "11月29日 币安 Agent ID 生态早报⬇️\n\nAlphio（@AlphioAI）排行榜跟单已上线：打开永续合约排行榜，挑一个在赚钱的交易员，点 Copy 就能跟单；前一天刚拿了 BNB Bangkok Demo Night 创业赛道第三。",
      "url": "https://x.com/_mlnbro/status/2126849396386267488"
+    },
+    {
+     "id": "tg-978004061",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-20T18:36:05+08:00",
+     "text_zh": "Alphio 第 2 次提及：圣诞活动开启，奖金最高 20,000 美元，完成任务、交易或邀请好友可赚神秘盒（10,000 个普通、800 个稀有、100 个珍稀，珍稀盒含定制周边或 19.99-48 USDC），合作任务涉及多个账号；原帖未给官方号、ticker、CA 或入口。",
+     "text_en": "Alphio Christmas is here 🎄 Up to $20,000 in prizes.\n\nComplete quests, trade or invite friends to earn mystery boxes:\n🎁 10,000 Common · 800 Uncommon · 100 Rare\nRare boxes: custom Alphio gear or 19.99–48 USDC\n\nPartner quests with @XAgent_official  @FreedaoHome  @ChainInsightLab…",
+     "url": "https://x.com/0xLittlejoey/status/2134598691428368850"
     }
    ]
   },
@@ -45735,7 +45748,7 @@
    "official_handle": "@PrimordiaInk",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 5,
    "authors": 5,
    "first_seen_iso": "2026-12-17T12:36:01+08:00",
@@ -47503,12 +47516,12 @@
    "official_handle": "@PumpMindAi",
    "ticker": "$MIND",
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-19T22:29:02+08:00",
-   "last_seen_iso": "2026-12-19T22:29:02+08:00",
-   "summary": "高风险：PumpMind（官方号 @PumpMindAi）新项目首提，Solana 代币 $MIND 称今日向钱包空投 20,000 枚，参与需关注官方号、点赞转推并在评论区留 Solana 钱包；代币分配自述 40% 销毁、40% $PUMP 奖励、20% 开发，原帖未给 CA，留地址前须经官方号核对、勿点私信链接或签名。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-20T18:35:51+08:00",
+   "summary": "高风险：PumpMind 第 2 次提及，称已有 597 个钱包收到 MIND、距 600 个只差 3 个，关注者 650+，称每笔交易链上可查、靠社区日常参与有机增长；原帖未给 CA，参与前须经官方号 @PumpMindAi 核对、勿点私信链接或签名。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "frank",
@@ -47529,6 +47542,15 @@
      "text_zh": "高风险：PumpMind（官方号 @PumpMindAi）新项目首提，Solana 代币 $MIND 称今日向钱包空投 20,000 枚，参与需关注官方号、点赞转推并在评论区留 Solana 钱包；代币分配自述 40% 销毁、40% $PUMP 奖励、20% 开发，原帖未给 CA，留地址前须经官方号核对、勿点私信链接或签名。",
      "text_en": "Good morning Solana! 🧠✨\n\nWe're welcoming new holders to the $MIND community — dropping 20,000 $MIND to wallets today!\n\nHow to join:\n1. Follow @PumpMindAi\n2. Like & Repost\n3. Drop your Solana wallet below\n\n40% Burns • 40% $PUMP Rewards • 20% Development 🚀\n#Solana #PumpMind",
      "url": "https://x.com/Gunzvzz/status/2134294926829469972"
+    },
+    {
+     "id": "tg-978004060",
+     "who_name": "frank",
+     "who_id": "@Gunzvzz",
+     "time": "2026-12-20T18:35:51+08:00",
+     "text_zh": "高风险：PumpMind 第 2 次提及，称已有 597 个钱包收到 MIND、距 600 个只差 3 个，关注者 650+，称每笔交易链上可查、靠社区日常参与有机增长；原帖未给 CA，参与前须经官方号 @PumpMindAi 核对、勿点私信链接或签名。",
+     "text_en": "597 wallets have now received $MIND — and we're just 3 wallets away from 600. 🧠✨\n\n650+ followers, real people, every single transaction verifiable on-chain. No hype games, no shortcuts — just steady organic growth with a community that shows up every day.\n\nStill want in on the…",
+     "url": "https://x.com/Gunzvzz/status/2134598634717270143"
     }
    ]
   },
@@ -47761,7 +47783,7 @@
   {
    "slug": "blinkers",
    "name": "Blinkers",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Blinkers",
    "official_handle": "",
@@ -47795,6 +47817,42 @@
      "url": "https://x.com/0xdonchuks/status/2134597963590598916"
     }
    ]
+  },
+  {
+   "slug": "rallyonchain",
+   "name": "RallyOnChain",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/RallyOnChain",
+   "official_handle": "@RallyOnChain",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-20T18:35:12+08:00",
+   "last_seen_iso": "2026-12-20T18:35:12+08:00",
+   "summary": "RallyOnChain 新项目首提：博主称成为其 Inner Circle 一员并拿到第一批金钥匙，称搞创作者收益的没搞过这个就落伍了，有机会成为黑马；入口 app.rally.fun/ic/xiaofeilong99（博主邀请链接），官方号 @RallyOnChain，原帖未给 ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "币天天",
+     "id": "@xiaofeilong99"
+    }
+   ],
+   "tags": [
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004058",
+     "who_name": "币天天",
+     "who_id": "@xiaofeilong99",
+     "time": "2026-12-20T18:35:12+08:00",
+     "text_zh": "很荣幸成为 @RallyOnChain Inner Circle 的一员，拿到了属于自己的第一批金钥匙 🗝️\n\n在搞创作者收益的如果没搞过这个我只能说兄弟OUT了，很有机会成为一匹黑马\n\n项目传送门：\nhttps://app.rally.fun/ic/xiaofeilong99",
+     "text_en": "",
+     "url": "https://x.com/xiaofeilong99/status/2134598448989225219"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -47820,9 +47878,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Agentic Punk、VEXENT、Phoenix、Re Protocol、Inkubit、Scroll、Blinkers",
+   "今日新上站项目：Agentic Punk、VEXENT、Phoenix、Re Protocol、Inkubit、Scroll、Blinkers、RallyOnChain",
    "当前热度最高：OneKey（指数 19，7 次提及）",
-   "雷达累计追踪 760 个项目、2579 次有效提及（快照 2026-12-20 18:34）"
+   "雷达累计追踪 761 个项目、2582 次有效提及（快照 2026-12-20 18:38）"
   ]
  }
 }
