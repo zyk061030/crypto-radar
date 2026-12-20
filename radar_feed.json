@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-20T19:00:25+08:00",
+ "generated_at_iso": "2026-12-20T19:03:19+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -47899,6 +47899,43 @@
      "url": "https://x.com/kuk47377341/status/2134604502099763333"
     }
    ]
+  },
+  {
+   "slug": "d3",
+   "name": "D3",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=D3",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-20T19:00:06+08:00",
+   "last_seen_iso": "2026-12-20T19:00:06+08:00",
+   "summary": "D3 新项目：假日打卡活动 12月20日至31日，Frontier 每日打卡加250积分、连续12天额外加1000积分、最高合计4000积分，积分用于获得优先排队资格抢先注册新域名后缀，入口 frontier.d3.com/deposit，第一天已开启；原帖未给官方号、ticker 或 CA，参与前先经官方渠道核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004066",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-20T19:00:06+08:00",
+     "text_zh": "D3 假日打卡活动\n\n活动时间：12.20–12.31\n\n每日打卡：Frontier 打卡一次，+250 积分\n\n连续打卡奖励：连续 12 天打卡，额外 +1000 积分，最高合计 4000 积分\n\n积分用途：获得优先排队资格，抢先注册新域名后缀\n\n入口：https://frontier.d3.com/deposit\n\n第一天已经开启",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2134604746376069313"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -47924,9 +47961,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Agentic Punk、VEXENT、Phoenix、Re Protocol、Inkubit、Scroll、Blinkers、RallyOnChain、GoblinVerse",
+   "今日新上站项目：Agentic Punk、VEXENT、Phoenix、Re Protocol、Inkubit、Scroll、Blinkers、RallyOnChain、GoblinVerse、D3",
    "当前热度最高：OneKey（指数 19，7 次提及）",
-   "雷达累计追踪 762 个项目、2584 次有效提及（快照 2026-12-20 19:00）"
+   "雷达累计追踪 763 个项目、2585 次有效提及（快照 2026-12-20 19:03）"
   ]
  }
 }
