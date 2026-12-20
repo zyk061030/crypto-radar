@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-20T18:38:49+08:00",
+ "generated_at_iso": "2026-12-20T19:00:25+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -12086,12 +12086,12 @@
    "official_handle": "@AlphioAI",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 2,
+   "score": 4,
+   "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-11-29T09:23:07+08:00",
-   "last_seen_iso": "2026-12-20T18:36:05+08:00",
-   "summary": "Alphio 是新项目：永续合约排行榜跟单平台。melo₿oy（@_mlnbro）11/29 09:23 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录，早报第 8 条）：排行榜跟单已在平台上线——打开永续合约排行榜，挑一个在赚钱的交易员，点 Copy 就能跟单；前一天刚拿了 BNB Bangkok Demo Night 创业赛道第三。官方账号 @AlphioAI（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。Alphio 第 2 次提及：圣诞活动开启，奖金最高 20,000 美元，完成任务、交易或邀请好友可赚神秘盒（10,000 个普通、800 个稀有、100 个珍稀，珍稀盒含定制周边或 19.99-48 USDC），合作任务涉及多个账号；原帖未给官方号、ticker、CA 或入口。",
+   "last_seen_iso": "2026-12-20T18:38:26+08:00",
+   "summary": "Alphio 是新项目：永续合约排行榜跟单平台。melo₿oy（@_mlnbro）11/29 09:23 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录，早报第 8 条）：排行榜跟单已在平台上线——打开永续合约排行榜，挑一个在赚钱的交易员，点 Copy 就能跟单；前一天刚拿了 BNB Bangkok Demo Night 创业赛道第三。官方账号 @AlphioAI（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。Alphio 第 3 次提及：圣诞活动奖金 20,000 美元（含 USDC、Pro、定制键盘等），官方号 @alphioai，参与入口 app.alphio.ai/christmas（博主邀请链接）；原帖未给 ticker 或 CA。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -12123,6 +12123,15 @@
      "text_zh": "Alphio 第 2 次提及：圣诞活动开启，奖金最高 20,000 美元，完成任务、交易或邀请好友可赚神秘盒（10,000 个普通、800 个稀有、100 个珍稀，珍稀盒含定制周边或 19.99-48 USDC），合作任务涉及多个账号；原帖未给官方号、ticker、CA 或入口。",
      "text_en": "Alphio Christmas is here 🎄 Up to $20,000 in prizes.\n\nComplete quests, trade or invite friends to earn mystery boxes:\n🎁 10,000 Common · 800 Uncommon · 100 Rare\nRare boxes: custom Alphio gear or 19.99–48 USDC\n\nPartner quests with @XAgent_official  @FreedaoHome  @ChainInsightLab…",
      "url": "https://x.com/0xLittlejoey/status/2134598691428368850"
+    },
+    {
+     "id": "tg-978004062",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-20T18:38:26+08:00",
+     "text_zh": "Alphio 第 3 次提及：圣诞活动奖金 20,000 美元（含 USDC、Pro、定制键盘等），官方号 @alphioai，参与入口 app.alphio.ai/christmas（博主邀请链接）；原帖未给 ticker 或 CA。",
+     "text_en": "Lumayan nih rewardnya buat natalan & tahun baruan🎄\n\n$20,000 in prizes — USDC, Pro, custom keyboard and more.\n\n@alphioai #AlphioChristmas\n\n https://app.alphio.ai/christmas?ref=EVJ3XFD8",
+     "url": "https://x.com/0xLittlejoey/status/2134599291067093464"
     }
    ]
   },
@@ -14945,7 +14954,7 @@
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-11-25T13:21:55+08:00",
-   "last_seen_iso": "2026-11-25T13:15:05+08:00",
+   "last_seen_iso": "2026-11-25T13:21:55+08:00",
    "summary": "Azad 是新项目：Solana 新代币。Chuk$（@0xdonchuks）11/25 发帖挖出（第 1 次提及，雷达首次收录）：原帖仅给出 CA 与 $Azad。原帖未给官方 X 号，卡片链接走 X 搜索、不编造。ticker Azad，CA 见下方。累计 1 次提及、1 人提及。",
    "handles": [
     {
@@ -39697,7 +39706,7 @@
    "official_handle": "@CashmereLabs",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 6,
    "mentions": 45,
    "authors": 7,
    "first_seen_iso": "2026-11-07T05:04:38+08:00",
@@ -47821,7 +47830,7 @@
   {
    "slug": "rallyonchain",
    "name": "RallyOnChain",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/RallyOnChain",
    "official_handle": "@RallyOnChain",
@@ -47853,6 +47862,43 @@
      "url": "https://x.com/xiaofeilong99/status/2134598448989225219"
     }
    ]
+  },
+  {
+   "slug": "goblinverse",
+   "name": "GoblinVerse",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=GoblinVerse",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-20T18:59:07+08:00",
+   "last_seen_iso": "2026-12-20T18:59:07+08:00",
+   "summary": "GoblinVerse 新项目：ETH 链 NFT 总量 2,222 个，本轮放 100 个白名单名额，完成社交任务、确认 X 用户名并填 ETH 地址提交申请，入口 goblinversenft.xyz/application；mint 价格 0.0007 ETH、时间未公布，原帖未给官方号、ticker 或 CA，申请前先经官方渠道核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@kuk47377341"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004065",
+     "who_name": "Kithe",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-20T18:59:07+08:00",
+     "text_zh": "申请下ETH 链上的 GoblinVerse 白单\n\nNFT 总量 2,222 个，这次就放了 100 个白单名额\n\n完成社交任务，确认下 X 用户名，填个 ETH 地址就能提交\n\nmint 价格 0.0007 ETH，时间还没出\n\n名额有点少就100个 依旧先申请！\n\n链接：https://goblinversenft.xyz/application",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2134604502099763333"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -47878,9 +47924,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Agentic Punk、VEXENT、Phoenix、Re Protocol、Inkubit、Scroll、Blinkers、RallyOnChain",
+   "今日新上站项目：Agentic Punk、VEXENT、Phoenix、Re Protocol、Inkubit、Scroll、Blinkers、RallyOnChain、GoblinVerse",
    "当前热度最高：OneKey（指数 19，7 次提及）",
-   "雷达累计追踪 761 个项目、2582 次有效提及（快照 2026-12-20 18:38）"
+   "雷达累计追踪 762 个项目、2584 次有效提及（快照 2026-12-20 19:00）"
   ]
  }
 }
