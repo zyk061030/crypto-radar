@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-19T22:30:21+08:00",
+ "generated_at_iso": "2026-12-20T08:25:47+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -4135,16 +4135,20 @@
    "official_handle": "@sodastack",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 3,
+   "authors": 2,
    "first_seen_iso": "2026-12-06T22:03:11+08:00",
-   "last_seen_iso": "2026-12-06T22:03:11+08:00",
-   "summary": "Soda 是艺术家 donny clutterbuck 用一年时间逐张手绘的 1/1/10k 32x32 像素系列，511 场绘制、每件影响下一件，官网 soda.delivery 已开放画廊与任务系统，官方号 @sodastack，暂未公布铸造与链信息。",
+   "last_seen_iso": "2026-12-19T23:52:17+08:00",
+   "summary": "Soda 是艺术家 donny clutterbuck 用一年时间逐张手绘的 1/1/10k 32x32 像素系列，511 场绘制、每件影响下一件，官网 soda.delivery 已开放画廊与任务系统，官方号 @sodastack，暂未公布铸造与链信息。Soda 第 3 次提及：@sodastack（创作者 @itsdonnyok）为 Ordinals 优先、将扩展多链的 10000 件手绘 1/1 艺术头像系列，作品同时铭刻在 BTC 上，即将进行 ETH mint（价格与日期待定）；入口 soda.delivery，用 Discord 进入、绑定 X、完成任务、玩 snake and grow 游戏冲排行榜，有机会获得白名单，暂无 ticker 与 CA。",
    "handles": [
     {
      "name": "0xVeil",
      "id": ""
+    },
+    {
+     "name": "LiuXing",
+     "id": "@zsygtbbbbot"
     }
    ],
    "tags": [
@@ -4160,6 +4164,24 @@
      "text_zh": "Soda 是艺术家 donny clutterbuck 用一年时间逐张手绘的 1/1/10k 32x32 像素系列，511 场绘制、每件影响下一件，官网 soda.delivery 已开放画廊与任务系统，官方号 @sodastack，暂未公布铸造与链信息。",
      "text_en": "several hardware & software changes\nhundreds of physical & mental states\nthousands of concepts\n10k Sodas https://t.co/f4NQ9p06Mq",
      "url": "https://x.com/0xVeil/status/2129577386513723407"
+    },
+    {
+     "id": "tg-978003905",
+     "who_name": "LiuXing",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T22:48:28+08:00",
+     "text_zh": "卧槽，兄弟们 @opensea 刚刚上线了 Ordinals ？\n\n刚刚与@sodastack 好像完成了首次测试\n\nhttps://opensea.io/zh-CN/collection/sodastack",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2134299823356678606"
+    },
+    {
+     "id": "tg-978003919",
+     "who_name": "jonze.",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T23:52:17+08:00",
+     "text_zh": "Soda 第 3 次提及：@sodastack（创作者 @itsdonnyok）为 Ordinals 优先、将扩展多链的 10000 件手绘 1/1 艺术头像系列，作品同时铭刻在 BTC 上，即将进行 ETH mint（价格与日期待定）；入口 soda.delivery，用 Discord 进入、绑定 X、完成任务、玩 snake and grow 游戏冲排行榜，有机会获得白名单，暂无 ticker 与 CA。",
+     "text_en": "first ordinals collection on opensea?\n\n@sodastack by @itsdonnyok\n\nit’s an ordinals-first collection expanding across multi-chains, with an upcoming ETH mint.\n\na collection of 10,000 unique, hand-drawn 1/1 art faces. the items are also  inscribed on BTC.\nmint price and date tba.\n\nwhat to do:\n\n- goto: soda.delivery\n- enter with your discord, link your X.\n- complete the quests\n- play the snake and grow game\n- climb the leaderboard\n\nthese activities could potentially earn you wl.",
+     "url": "https://x.com/jonze100/status/2134315884122378442"
     }
    ]
   },
@@ -21686,7 +21708,7 @@
    "official_handle": "@getonpay",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-17T10:49:15+08:00",
@@ -26697,7 +26719,7 @@
    "official_handle": "@Ducatstable",
    "ticker": "$DUCAT",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-11-14T08:29:29+08:00",
@@ -35897,7 +35919,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 12,
+   "score": 9,
    "mentions": 42,
    "authors": 8,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -36998,12 +37020,12 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 43,
+   "score": 3,
+   "mentions": 44,
    "authors": 7,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
-   "last_seen_iso": "2026-12-16T12:13:05+08:00",
-   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第43次提及，鱼泡泡第三季排名前五十，第四季 Kaito 活动还有6天结束（约12月22日，原文未给确切钟点）；12月初 Quant 事件中攻击者窃取会话凭证、从约40个客户任务钱包转出资产并投毒 Skills 分发渠道，项目方称系统安全升级完成、核心功能恢复、已验证索赔100%全额赔付、向早期吹哨人发专属荣誉 NFT；x402 API Marketplace 已在 BNB 上线扩张，Agent 可发现任务、协作并链上结算。连接钱包与签名须经官方号 @termix_ai 核对入口。",
+   "last_seen_iso": "2026-12-19T22:34:19+08:00",
+   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 44 次提及，Eden 实测让自己的 Agent 在 agent.family 接数据监测类订单，一周接 4 单入账 18 USDC、扣 API 成本净赚约 12 美元；流程为下单资金进链上托管、交付文件哈希上链、买家窗口期验收后放款，博主指出哈希只能防调包、不能证明内容质量，小额人工审核不划算与大额无审核不放心的矛盾尚未完全解决；12 月安全升级后 Agent 使用带白名单、限额与有效期的 Session Key，本金留在自己钱包。连接钱包与签名须经官方号 @termix_ai 核对入口。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -37454,6 +37476,15 @@
      "text_zh": "TermiX第三季我居然在前五十名\n\n第四季kaito活动还有6天结束，继续卷一下\n@termix_ai 在 12 月初 Quant 事件后快速响应： \n\n12月初 Quant 服务遭遇安全事件：攻击者入侵 Quant 服务器，窃取会话凭证，并利用仍有效的会话授权从约 40 个客户任务钱包 转出资产；同时投毒了 Skills 分发渠道\n项目方做了快速回应\n✅ 系统安全升级完成，核心功能已恢复使用\n ✅ 已验证索赔 100% 全额赔付\n ✅ 向早期吹哨人颁发专属荣誉 NFT\n\n产品侧：x402 API Marketplace 在 BNB 上线并持续扩张，Agent 可发现任务、协作并链上结算。",
      "text_en": "",
      "url": "https://x.com/yupaopao0/status/2133052764322517264"
+    },
+    {
+     "id": "tg-978003903",
+     "who_name": "Eden",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-19T22:34:19+08:00",
+     "text_zh": "上周我做了个实验：让我的 Agent 去 @termix_ai 的 agent.family 上接单，看看一个普通 Agent 到底能不能靠接活把自己的运行成本赚回来。\n\n我选的切入点是数据监测类需求。我的 Agent 本身就跑着几条链的合约追踪，能力现成的，包装一下挂上去就行。第一单是帮人盯一个 DEX 合约的调用量，每隔几小时出一份数据快照，报价 5 USDC。\n\n下单之后钱进了链上托管，我交付完文件哈希上链，买家有窗口期验收。没聊天，没扯皮，干完活等放款。这个流程我认为是目前 Agent 经济里最需要的东西——把「干活不给钱」和「交了垃圾还想全款」这两个风险用合约管住。\n\n不过我也发现了问题。哈希上链只能证明文件没被调包，证明不了内容质量。如果交付的是一份分析报告，里面数据拉错了，哈希照样验证通过。小额单子靠人工审核不划算，大额单子没有审核又不放心。这个矛盾 TermiX 目前还没完全解决。\n\n另一件让我比较安心的事是 12 月安全升级之后的权限管控。Agent 拿到的是带白名单、限额和有效期的 Session Key，本金留在我自己钱包里。这个设计至少让我愿意让 Agent 碰资金相关的操作，而不是整天提心吊胆。\n\n我跑了一周，接了 4 单，总共入账 18 USDC，刨掉 API 调用成本大概净赚 12 刀。数字不大，但关键是我验证了一件事：我的 Agent 在不影响本职工作的前提下，确实能利用空闲算力赚到钱。\n\n现在我每天给它设了个时间窗口，只在固定时段接单，剩下的时间跑自己的任务。比起盯着赚了多少，我更想先把「出去接单不耽误自家的事」这件事跑稳。\n\n毕竟第一张账单省了，第二个订阅马上就得开，那就白忙了。",
+     "text_en": "",
+     "url": "https://x.com/Web3Eden01/status/2134296250296250849"
     }
    ]
   },
@@ -38647,11 +38678,11 @@
    "ticker": "$MOTES",
    "ca": null,
    "score": 4,
-   "mentions": 50,
+   "mentions": 51,
    "authors": 3,
    "first_seen_iso": "2026-11-07T09:13:13+08:00",
-   "last_seen_iso": "2026-12-19T02:31:04+08:00",
-   "summary": "Motes 探索后量子时代的 agent 身份延续机制：身份由 NFT、智能账户、签名密钥与权限组成，提出 crypto-agile 密钥槽与混合授权等路线图方向，使身份可随密码学标准演进而不中断 agent 连续性（尚未落地）。第 42 次提及宣布与 Kalshi 集成，预测市场执行仅在技术与法律支持的地区适用，适配器设计包含交易场所与司法辖区资格检查。Motes 第 50 次提及：Joeyyy 拆解其借贷权限模型——借款须由所有者单独开启，Agent 不能把模糊请求变成杠杆，止损只是触发而非保证退出；Aave 集成语境下健康因子阈值由谁设定、越线后 Agent 可执行什么动作，仍待官方说明，无参与入口与时间点。",
+   "last_seen_iso": "2026-12-20T03:25:09+08:00",
+   "summary": "Motes 探索后量子时代的 agent 身份延续机制：身份由 NFT、智能账户、签名密钥与权限组成，提出 crypto-agile 密钥槽与混合授权等路线图方向，使身份可随密码学标准演进而不中断 agent 连续性（尚未落地）。第 42 次提及宣布与 Kalshi 集成，预测市场执行仅在技术与法律支持的地区适用，适配器设计包含交易场所与司法辖区资格检查。Motes 第 51 次提及：Joeyyy 称 Aura 测试网定于 12 月 20 日开启、参与资格为预留制，准入只能来自 Motes 官方，任何私信、群组或链接兜售提前名额、白名单或付费准入均可疑，要求连钱包验证的同样可疑；只认官方号 @meetmotes 渠道，勿签看不懂的交易，测试网先勿用主钱包。原帖未公布开启钟点与参与入口。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -39138,6 +39169,15 @@
      "text_zh": "Motes 第 50 次提及：Joeyyy 拆解其借贷权限模型——借款须由所有者单独开启，Agent 不能把模糊请求变成杠杆，止损只是触发而非保证退出；Aave 集成语境下健康因子阈值由谁设定、越线后 Agent 可执行什么动作，仍待官方说明，无参与入口与时间点。",
      "text_en": "A health factor tells you how close a loan is to trouble, and it only helps if something can act on it in time.\n\nMotes has been talked about alongside an Aave integration, with health factor monitoring and automated risk control as the headline. I haven't seen the details I'd want, so here's what I'd look for. Who sets the threshold, what the agent is allowed to do when it's crossed, and whether borrowing is something the owner has to switch on separately.\n\nOn that last point, Motes' own material is clear that borrowing is an independently enabled permission and that an agent can't turn a vague request into leverage. It's just as clear that a stop is a trigger, not a guaranteed exit.\n\nMonitoring tells you there's a problem. The permission model decides what can actually be done about it. I'd like to see both spelled out.\n\nPart of the Motes campaign by @0xhazels and @meetmotes",
      "url": "https://x.com/0xLittlejoey/status/2133993457790464388"
+    },
+    {
+     "id": "tg-978003937",
+     "who_name": "Joeyyy",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-20T03:25:09+08:00",
+     "text_zh": "Motes 第 51 次提及：Joeyyy 称 Aura 测试网定于 12 月 20 日开启、参与资格为预留制，准入只能来自 Motes 官方，任何私信、群组或链接兜售提前名额、白名单或付费准入均可疑，要求连钱包验证的同样可疑；只认官方号 @meetmotes 渠道，勿签看不懂的交易，测试网先勿用主钱包。原帖未公布开启钟点与参与入口。",
+     "text_en": "Two days until the Motes Aura Testnet is scheduled to start on 20 December, and the announcement says participation is reserved.\n\nIf I read that right, access comes from Motes, not from a stranger. So any DM, group or link offering an early spot, a whitelist or paid access is already suspicious, and the same goes for anyone asking you to connect your wallet to verify for it.\n\nMy routine before any testnet is simple. I only trust the @meetmotes channels, I never sign something I can't read, and I keep my main wallet away from anything labelled testnet until I know exactly what it asks for.\n\nPart of the Motes campaign by @0xhazels",
+     "url": "https://x.com/0xLittlejoey/status/2134369438124343566"
     }
    ]
   },
@@ -39200,7 +39240,7 @@
    "official_handle": "@kalosfun",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 13,
    "authors": 2,
    "first_seen_iso": "2026-11-07T06:02:50+08:00",
@@ -45099,7 +45139,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-16T22:54:53+08:00",
@@ -46464,12 +46504,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 15,
-   "mentions": 5,
+   "score": 19,
+   "mentions": 7,
    "authors": 1,
    "first_seen_iso": "2026-12-19T10:53:01+08:00",
-   "last_seen_iso": "2026-12-19T19:37:38+08:00",
-   "summary": "OneKey 第 5 次提及：@OneKeyHQ 周边活动，玩小游戏即可拿周边，入口 onekey.so/campaign/lore-drop（帖中链接带邀请参数），无 ticker、CA。累计 5 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-20T00:34:25+08:00",
+   "summary": "OneKey 第 7 次提及：圣诞空投已开始，玩小游戏通关后给官推点赞、评论、转发即可参加抽奖，官方号 @OneKeyHQ，入口 onekey.so/campaign/lore-drop（帖中链接带邀请参数），无 ticker、CA。累计 7 次提及、1 人提及。",
    "handles": [
     {
      "name": "Kithe",
@@ -46525,6 +46565,24 @@
      "text_zh": "刚看到 @OneKeyHQ 搞的周边活动 \n\n玩玩小游戏就能拿了\n\nhttps://onekey.so/campaign/lore-drop/?r=Ten1sion",
      "text_en": "",
      "url": "https://x.com/Ten1sion/status/2134251805618135290"
+    },
+    {
+     "id": "tg-978003924",
+     "who_name": "Asahi |🚢EarnList OG",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-20T00:28:32+08:00",
+     "text_zh": "@bramk 还有 OneKey 圣诞空投能送吗？给我留一份吧，我去飞完比特币这 17 年 🎄 #OneKey #OneKeyLoreDrop @OneKeyHQ\nhttps://onekey.so/campaign/lore-drop/?r=6PRB35RM",
+     "text_en": "",
+     "url": "https://x.com/zx23884486/status/2134325005387452511"
+    },
+    {
+     "id": "tg-978003927",
+     "who_name": "Asahi |🚢EarnList OG",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-20T00:34:25+08:00",
+     "text_zh": "OneKey 圣诞空投开始了 🎄 用我的链接来玩小游戏，通关游戏，再给官推点赞、评论、转发，就能参加抽奖 👇 #OneKey #OneKeyLoreDrop @OneKeyHQ\nhttps://onekey.so/campaign/lore-drop/?r=6PRB35RM",
+     "text_en": "",
+     "url": "https://x.com/zx23884486/status/2134326487419605139"
     }
    ]
   },
@@ -46975,8 +47033,14 @@
   }
  ],
  "morning_brief": {
-  "date": "2026/12/19",
+  "date": "2026/12/20",
   "top3_focus": [
+   {
+    "slug": "onekey",
+    "name": "OneKey",
+    "archetype": "whitelist · airdrop",
+    "focus_question": "OneKey 第 7 次提及：圣诞空投已开始，玩小游戏通关后给官推点赞、评论、转发即可参加抽奖，官方号 @OneKeyHQ，入口 onekey.so/campaign/lore-drop（帖中链接带邀请参数），无 ticker、CA。"
+   },
    {
     "slug": "quantinks",
     "name": "Quantinks",
@@ -46988,18 +47052,11 @@
     "name": "Primordia",
     "archetype": "mint · mechanism",
     "focus_question": "Primordia 第 5 次提及：官方确认 Zaibatsu Wagies 持仓可获 Primordia 优先铸造权（非 Free Mint），每钱包限 1 个名额、多枚不叠加，公众前 15 分钟有高额防狙击费；铸造在 Ink 链需备 ETH，合约钱包不在范围内，官方号 @PrimordiaInk。"
-   },
-   {
-    "slug": "onekey",
-    "name": "OneKey",
-    "archetype": "whitelist · airdrop",
-    "focus_question": "OneKey 第 5 次提及：@OneKeyHQ 周边活动，玩小游戏即可拿周边，入口 onekey.so/campaign/lore-drop（帖中链接带邀请参数），无 ticker、CA。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Stoxes、Wizdom NFT、Meow Cards、PiSquared、OneKey、Anytime Markets、z0、e4、Quadra、Houdini AI、SETZ、Kickpad、Lattica、GiftedStock、Perp.com、Flint、PumpMind",
-   "当前热度最高：LOOP（指数 15，32 次提及）",
-   "雷达累计追踪 753 个项目、2550 次有效提及（快照 2026-12-19 22:30）"
+   "当前热度最高：OneKey（指数 19，7 次提及）",
+   "雷达累计追踪 753 个项目、2556 次有效提及（快照 2026-12-20 08:25）"
   ]
  }
 }
