@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-20T10:31:24+08:00",
+ "generated_at_iso": "2026-12-20T10:52:08+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -47193,7 +47193,7 @@
   {
    "slug": "phoenix",
    "name": "Phoenix",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/PhoenixTrade",
    "official_handle": "@PhoenixTrade",
@@ -47225,6 +47225,43 @@
      "url": "https://x.com/yujuhao/status/2134476381732106741"
     }
    ]
+  },
+  {
+   "slug": "re-protocol",
+   "name": "Re Protocol",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/re",
+   "official_handle": "@re",
+   "ticker": null,
+   "ca": "0x526526528f35ac738177003b8773b402b8df8143",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-20T10:50:52+08:00",
+   "last_seen_iso": "2026-12-20T10:50:52+08:00",
+   "summary": "Re Protocol（官方号 @re）第二季空投已可查：本季共分 3,500 万枚（占总量 3.5%），在 Solana 上刷分的用户须先到 app.re.xyz/points 绑定 EVM 钱包再查；帖中以太坊 CA 0x526526528f35ac738177003b8773b402b8df8143，未给 ticker，查询认准官网、勿点仿冒链接。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@zsygtbbbbot"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "CA"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978003984",
+     "who_name": "Kithe",
+     "who_id": "@zsygtbbbbot",
+     "time": "2026-12-20T10:50:52+08:00",
+     "text_zh": "Re Protocol（@re）第二季 ethereum:0x526526528f35ac738177003b8773b402b8df8143 空投可以查了！\n\n刷过的兄弟赶紧去查下\n\n在 Solana 上刷的分，记得先去 https://app.re.xyz/points 绑定 EVM 钱包。\n\n这季一共分 3,500 万枚 ethereum:0x526526528f35ac738177003b8773b402b8df8143，占总量的 3.5%…",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2134481625790775762"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -47250,9 +47287,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Agentic Punk、VEXENT、Phoenix",
+   "今日新上站项目：Agentic Punk、VEXENT、Phoenix、Re Protocol",
    "当前热度最高：OneKey（指数 19，7 次提及）",
-   "雷达累计追踪 756 个项目、2567 次有效提及（快照 2026-12-20 10:31）"
+   "雷达累计追踪 757 个项目、2568 次有效提及（快照 2026-12-20 10:52）"
   ]
  }
 }
