@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-21T12:59:20+08:00",
+ "generated_at_iso": "2026-12-21T13:05:33+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -48597,7 +48597,7 @@
   {
    "slug": "c2",
    "name": "C2",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=C2",
    "official_handle": "",
@@ -48631,6 +48631,44 @@
      "url": "https://x.com/nineteen_888/status/2134875812788924603"
     }
    ]
+  },
+  {
+   "slug": "sovereign-cats-society",
+   "name": "Sovereign Cats Society",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Sovereign%20Cats%20Society",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-21T13:03:01+08:00",
+   "last_seen_iso": "2026-12-21T13:03:01+08:00",
+   "summary": "Sovereign Cats Society 新项目首提：Robinhood 链上猫咪 NFT 开白名单申请，大概 2026-12-27 晚上截止，总量 30% 给白名单（85% GTD 免费铸、15% LTD），须引用转发官方白名单帖并贴回链接过人机验证，入口 sovereigncats.com；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Kithe",
+     "id": "@kuk47377341"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004227",
+     "who_name": "Kithe",
+     "who_id": "@kuk47377341",
+     "time": "2026-12-21T13:03:01+08:00",
+     "text_zh": "Robinhood 链上的 Sovereign Cats Society 开白单申请了，顺手申请了下\n\n大概到 12 月 27 号晚上截止\n\n猫咪 NFT，拿了总量的 30% 出来给白单\n\n白单里 85% 是 GTD 免费铸，剩下 15% 是 LTD\n\n得引用转发官推那条白单帖，把自己引用帖的链接贴回去，过下人机验证\n\n链接：https://sovereigncats.com",
+     "text_en": "",
+     "url": "https://x.com/kuk47377341/status/2134877271442022560"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -48656,9 +48694,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2",
+   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society",
    "当前热度最高：Primus（指数 26，50 次提及）",
-   "雷达累计追踪 774 个项目、2624 次有效提及（快照 2026-12-21 12:59）"
+   "雷达累计追踪 775 个项目、2625 次有效提及（快照 2026-12-21 13:05）"
   ]
  }
 }
