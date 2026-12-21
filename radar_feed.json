@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T03:43:56+08:00",
+ "generated_at_iso": "2026-12-22T06:27:31+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -761,11 +761,11 @@
    "ticker": null,
    "ca": null,
    "score": 7,
-   "mentions": 6,
+   "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-12-10T00:22:55+08:00",
-   "last_seen_iso": "2026-12-22T02:04:09+08:00",
-   "summary": "Ordcraft 新项目首提：官方号 @Ordcraft_World 以泰坦 lore 预告其世界观并给出入口 ordcraft.world；供应量、mint 价格与日期等细节尚未公布。Chuk$（@0xdonchuks）12/10 00:23 第 2 次提及：已加入 The Fall of Vaelor 并领取 Frostcrown 席位，入口 ordcraft.world，席位总量、领取截止与后续 mint 细节未公布。累计 2 次提及、1 人提及。Ordcraft 第6次提及：Chuk$ 自述今日已铸造一些 @Ordcraft_World，观望后续表现；承接 12月21日免费铸造，官方号 @Ordcraft_World，无 ticker/CA。原帖 https://x.com/0xdonchuks/status/2135073840657236375",
+   "last_seen_iso": "2026-12-22T06:25:26+08:00",
+   "summary": "Ordcraft 新项目首提：官方号 @Ordcraft_World 以泰坦 lore 预告其世界观并给出入口 ordcraft.world；供应量、mint 价格与日期等细节尚未公布。Chuk$（@0xdonchuks）12/10 00:23 第 2 次提及：已加入 The Fall of Vaelor 并领取 Frostcrown 席位，入口 ordcraft.world，席位总量、领取截止与后续 mint 细节未公布。累计 2 次提及、1 人提及。Ordcraft 第7次提及：白名单两阶段已走完，现已开放免费公开铸、不限白、每钱包最多 10 枚，总量 3,333 枚已铸 770 枚，官方号 @Ordcraft_World，无 ticker/CA。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -837,6 +837,15 @@
      "text_zh": "Ordcraft 第6次提及：Chuk$ 自述今日已铸造一些 @Ordcraft_World，观望后续表现；承接 12月21日免费铸造，官方号 @Ordcraft_World，无 ticker/CA。原帖 https://x.com/0xdonchuks/status/2135073840657236375",
      "text_en": "Ordinals been cooking lately\n\n@ShieldedNaka airdropped holders today some ORDOK NFTs\n\nHuge respect to @Ob1_Wan_Satoshi  \n\nMeanwhile Strange TV by @strangersolemn is still overlooked\n\nAs the first Live Video on Ordinals... might be on the move soon\n\nIt all depends on community!\n\nI minted some @Ordcraft_World today\n\nLet`s see how it goes",
      "url": "https://x.com/0xdonchuks/status/2135073840657236375"
+    },
+    {
+     "id": "tg-978004420",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-22T06:25:26+08:00",
+     "text_zh": "BTC 生态日报 No.083｜12.22\n\n1⃣ Stacks 后量子金库上线测试网 @Stacks ⭐⭐⭐⭐\n金库已开测，动里面的钱必须同时签常规钱包私钥和 NIST 标准化的 LMS 后量子私钥，只拿到钱包私钥转不走里面的币。团队在 Leather 测试网钱包跑通了建库、存 5 STX 和提现全流程。下一步目标 2027 年 3 月 31 日前备好主网升级，把后量子签名扩到区块、交易和账户。目前还在测试网，STX 持有人暂时不用操作。\n\n2⃣ Xverse 上线手机 + 插件双设备 2FA @xverse ⭐⭐⭐⭐\n手机端 Xverse 和浏览器插件配对后，一端发起转账、另一端确认才放行。不用另买硬件钱包，也不靠第三方共签，手机配电脑就能开。电脑被盗或手滑点错恶意链接，单台设备动不了资金，现已正式上线。\n\n3⃣ UniHexa v1.3.0 上线持仓成本与盈亏统计 @Uni_Hexa ⭐⭐⭐\n半自动上币之后，UniHexa 又推了 1.3.0。Portfolio 页补上了 24H 到 1Y 的资产走势图、加权平均成本和未实现盈亏，交易和订单历史也改成按成交当时美元价记。下一版在做免金库开市，上线时间还没定。\n\n4⃣ DarkHorse 首个主网 Meme 席位收超 250 份报名 @RGBHorse ⭐⭐⭐\nRGB 发射台 DarkHorse 首批主网 Meme 征集已经有 250 多个项目报名，接下来交给 DarkHorse Knights 和马蹄铁持有人投票。冠军拿 3,000 美元奖金加主网第一个发射席位，报名还开着，投票入口和规则稍后公布。\n\n5⃣ ORDOK Kageshima 1,314 枚空投发完并开二级 @ShieldedNaka ⭐⭐⭐\n12/21 下午全部免费发给社区，通过验证的持有人每人拿 3 枚，最早验完的 106 人多拿 1 枚。全套父子铭文上链，连点三下能唤出内置 AI 终端。已在 Ord Dropz 开二级，402 名持有人，开盘地板一度到 0.0033 BTC，最近成交回落到 10.5 万聪（约 0.0010 BTC）附近。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：在测试网演示用一笔 BTC 交易把铭文 #528147 按 1:1 封装成 RGB UDA，可以再赎回原铭文 UTXO，仍在测试阶段。\n· Ordcraft（@Ordcraft_World）：白名单两阶段已走完，现已开放免费公开铸，不限白、每钱包最多 10 枚，总量 3,333 枚已铸 770 枚。\n· 跟进：@unisat_wallet 回复社区称当前重心在主网 RGB 和 RGB 版 USDT，UDA 支持会提给团队；$WIZ 在 MASKED 认购到 194.84 万枚、56 人（约占 46.4%）；$RGB 水龙头已领 99.17%、13.35 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2135139605360124286"
     }
    ]
   },
@@ -1565,12 +1574,12 @@
    "official_handle": "@MaskOff_BTC",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 7,
+   "score": 3,
+   "mentions": 8,
    "authors": 4,
    "first_seen_iso": "2026-12-09T00:35:10+08:00",
-   "last_seen_iso": "2026-12-12T07:22:12+08:00",
-   "summary": "MASK/OFF 新项目首提：比特币 RGB 上首个街头文化 PFP 系列 Night City 即将开放，五大街区面具主题、隐藏身份仅持有者可揭晓；现送出 5 个免费 mint 白名单名额，评论区留 Taproot 钱包并点赞转发参与；官网 maskoff.cc，铸造日期与总供应未公布。LiuXing 12/10 11:32 第 2 次提及：比特币隐私头像 NFT 系列，5 个霓虹街区共 8,914 枚，链上戴面具、仅持有者能摘面具看真容；现抽 8 个四折折扣白与 2 个免费白，关注 @MaskOff_BTC 与 @ETH116688、点赞转发置顶帖并留 bc1p 地址参与，约 2026-12-11 11:32 开奖，价格与 mint 日期未公布。累计 2 次提及、2 人提及。MASK/OFF 第 7 次提及：经 RGBStone 的盲盒仍开着，资格顺序已补清，质押快照按积分档，没质押的 RGBStone 持有人 3 个 Iron 盒，创世白名单 1 个 Iron 盒，V1（4,000 分以上）起 Iron 盒升成 Flare 盒；活动接口没给截止时间，入口 rgbstone.com/campaigns/mask-off。",
+   "last_seen_iso": "2026-12-22T06:25:26+08:00",
+   "summary": "MASK/OFF 新项目首提：比特币 RGB 上首个街头文化 PFP 系列 Night City 即将开放，五大街区面具主题、隐藏身份仅持有者可揭晓；现送出 5 个免费 mint 白名单名额，评论区留 Taproot 钱包并点赞转发参与；官网 maskoff.cc，铸造日期与总供应未公布。LiuXing 12/10 11:32 第 2 次提及：比特币隐私头像 NFT 系列，5 个霓虹街区共 8,914 枚，链上戴面具、仅持有者能摘面具看真容；现抽 8 个四折折扣白与 2 个免费白，关注 @MaskOff_BTC 与 @ETH116688、点赞转发置顶帖并留 bc1p 地址参与，约 2026-12-11 11:32 开奖，价格与 mint 日期未公布。累计 2 次提及、2 人提及。MASK/OFF 第8次提及：在测试网演示用一笔 BTC 交易把铭文 #528147 按 1:1 封装成 RGB UDA、且可再赎回原铭文 UTXO，仍在测试阶段，官方号 @MaskOff_BTC，无 ticker/CA。",
    "handles": [
     {
      "name": "indak88",
@@ -1661,6 +1670,15 @@
      "text_zh": "BTC 生态日报 No.073｜12.12\n\n今天最大的事：Ledger 承认旧版 Bitcoin app 有签名随机数问题，用低于 2.6.0 的版本从 Taproot（bc1p）地址发过币的，整个账户都可能有风险，Xverse 和 Stacks 都发了提醒。MASKED 发射台上的新 RGB 合集 RGBVOX 昨晚开铸，6,666 张。\n\n1⃣ Ledger：旧版 Bitcoin app 的 Taproot 签名有问题 @Ledger ⭐⭐⭐⭐\n\n北京 12/11 11:02，@xverse 发帖说在查一个可能影响 Ledger 设备配比特币 Taproot（bc1p）地址的问题，让用 Ledger 的人马上更新 Ledger OS，Bitcoin app 升到 v2.6.0 以上，并把 Taproot 地址上的资产转到新生成的账户。3 分钟后 @Stacks 也提醒了用 Ledger 的人。\n\nLedger 自己的说法：用低于 2.6.0 的 Ledger Bitcoin app 从 Taproot 地址发过币的，就算之后更新了，也把整个账户当有风险。先把 Bitcoin app 升到 2.6.0，再转到别的账户或 bc1q 地址，同一个 Taproot 账户里的下一个地址不算数。助记词不受影响。\n\n北京 12/12 00:55，Ledger 说调查结束，根子在 Ledger SDK 的一个随机数接口，签名用的一次性秘密不够均匀，同一把钥匙签得多了，就可能被反推出私钥。另外还有 Kaspa、Qtum、Acre、Babylon Vault、Core、Hashi、Solar 这些设备应用受影响，修复已经放出。完整技术报告还没出。\n\nUniSat 创始人 @lorenzonical 回复说，查过 UniSat 钱包的 Taproot 签名，随机数按 BIP340 生成，没发现 UniSat 受这个问题影响。\n\n（铭文和 RGB 资产大多放在 Taproot 地址上。用 Ledger 的先看 Bitcoin app 版本；更新只在 Ledger Wallet 里装，别点别人发来的更新链接）\n\n2⃣ RGBVOX：MASKED 发射台开铸，已铸 1,108／6,666 @RGBVOX ⭐⭐\n\n新项目。RGBVOX 是 6,666 张的体素风 PFP，在 MASKED 发射台上铸，直接进自己的 MASKED 钱包。北京 12/11 22:00 GTD／白名单阶段开，23:00 转公售。入口：maskedwallet.com/rgb/launchpad/…\n\n官帖写 GTD 白名单免费，另付 1,800 sats 封装费；公售 7,500 sats 加封装费。发射台接口显示每个钱包最多 4 张，GTD 名单 6,792 个地址。至交稿时已铸 1,108 张、1,017 个买家，还剩 5,558，公售还开着。铸造那阵有社区帖说服务器挂了、内存池也堵。\n\nMASKED 开发者 @ratsonchain 说，RGBVOX 选 MASKED 是冲着链上点对点换币来的：钱包对钱包，一笔原子交易，不托管，0% 手续费。凌晨他又讲了做法：RGB21 的图和 RGB20 的资产放在同一个一次性封印上，卖家先签，买家补完，两边要么都换成功要么都不换。VOX ⇄ USDT 的交换现在能不能用、入口在哪，官帖没说。（先当宣传看）\n\n发射台页面自己写着 Experimental: start small。官号在开铸前还让恢复钱包遇到问题的人私信 MASKED 地址，这种事先问清楚再说。\n\n3⃣ Satlings：预售开了，1 个 $SATLINGS 卖 1 sat @SatlingsRGB ⭐⭐\n\n后续。昨天写的是买单墙开了。北京 12/11 21:01（13:00 UTC），@SatlingsRGB 发帖说预售开了：从流动性份额里拿出 1,000,000 个 $SATLINGS，每个 1 sat，认证持有人先买 24 小时，之后公开。官号强调这不是募资，整批最多收 0.01 BTC，目的是在领取开放前先定个开盘价。买到的币马上进市场余额，卖出要等 12 月 16 日跟领取一起开。\n\n北京 12/12 03:14，官号说 1 sat 价位已卖出 83,500 个，订单簿还剩 916,500 个。入口：trade.satlings.xyz\n\n快照仍是区块 980,000。至交稿时比特币高度 979,723，还差约 277 块（昨约 398）。\n\nSatSea 接口：地板约 8,000 sats（昨约 9,000），封存约 1,952 枚、847 人（昨约 1,919／829）。\n\n4⃣ Bitlight：RGB 闪电节点 v0.0.10.1，加上 RFQ 换币 @BitlightLabs ⭐⭐\n\n北京 12/11 22:22，@BitlightLabs 发了 RGB Lightning Node v0.0.10.1 的更新说明。LSP 那边加了取消未付款订单、防止重复下单；开 RGB 通道时可以把 RGB 资产推给对方。\n\n新加的是 RFQ（询价）：用户付一张 BTC 闪电发票就能买 RGB 资产，外面付钱的人不用支持 RGB；反过来也能用 RGB 资产去付外面商家开的 BTC 闪电发票。成交前能先看报价和手续费。这是给节点跑的软件更新，普通用户暂时用不上。（RGB 在闪电上的买卖，先在节点这层打通）\n\n📡 雷达\n· DarkHorse（@RGBHorse）：发了「12 / ██ / 26」，让大家猜上线日期，猜中并写理由的随机抽 5 人，每人 500 马蹄铁。具体哪天没公布\n· Utexo：官号发「Coming (very) soon to all your favorite wallets. $ on ₿」，还是没给日期，主网 USDT 不能当成已经上了\n· RGBStone × MASK/OFF：盲盒还开着。官号补了资格顺序：质押快照看积分档；没质押的持有人 3 个 Iron 盒；创世白名单 1 个 Iron 盒；V1（4,000+ 分）起 Iron 盒直接升成 Flare 盒。活动接口没给截止时间。地板约 33,000 sats（昨约 36,600）\n· Quantum（@OrdPqsb）：北京 12/11 16:00 发帖道歉，说想做点东西但市场死了；接口 status 为 paused，已铸仍 14\n· UniScan：加了 Satoshi Addresses 页，官称跟踪 21,900+ 个地址、超过 1.09 million BTC，地址和交易页也支持解析 P2PK\n· $RGB 水龙头：现约已领 203.73M／210M（约 97.0%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nLedger 这件事跟 Taproot 地址直接相关，用硬件钱包的今天先查一下版本。RGBVOX 一晚上铸了一千多张，后面的交换能不能用还得看。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2131530010796478577"
+    },
+    {
+     "id": "tg-978004420",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-22T06:25:26+08:00",
+     "text_zh": "BTC 生态日报 No.083｜12.22\n\n1⃣ Stacks 后量子金库上线测试网 @Stacks ⭐⭐⭐⭐\n金库已开测，动里面的钱必须同时签常规钱包私钥和 NIST 标准化的 LMS 后量子私钥，只拿到钱包私钥转不走里面的币。团队在 Leather 测试网钱包跑通了建库、存 5 STX 和提现全流程。下一步目标 2027 年 3 月 31 日前备好主网升级，把后量子签名扩到区块、交易和账户。目前还在测试网，STX 持有人暂时不用操作。\n\n2⃣ Xverse 上线手机 + 插件双设备 2FA @xverse ⭐⭐⭐⭐\n手机端 Xverse 和浏览器插件配对后，一端发起转账、另一端确认才放行。不用另买硬件钱包，也不靠第三方共签，手机配电脑就能开。电脑被盗或手滑点错恶意链接，单台设备动不了资金，现已正式上线。\n\n3⃣ UniHexa v1.3.0 上线持仓成本与盈亏统计 @Uni_Hexa ⭐⭐⭐\n半自动上币之后，UniHexa 又推了 1.3.0。Portfolio 页补上了 24H 到 1Y 的资产走势图、加权平均成本和未实现盈亏，交易和订单历史也改成按成交当时美元价记。下一版在做免金库开市，上线时间还没定。\n\n4⃣ DarkHorse 首个主网 Meme 席位收超 250 份报名 @RGBHorse ⭐⭐⭐\nRGB 发射台 DarkHorse 首批主网 Meme 征集已经有 250 多个项目报名，接下来交给 DarkHorse Knights 和马蹄铁持有人投票。冠军拿 3,000 美元奖金加主网第一个发射席位，报名还开着，投票入口和规则稍后公布。\n\n5⃣ ORDOK Kageshima 1,314 枚空投发完并开二级 @ShieldedNaka ⭐⭐⭐\n12/21 下午全部免费发给社区，通过验证的持有人每人拿 3 枚，最早验完的 106 人多拿 1 枚。全套父子铭文上链，连点三下能唤出内置 AI 终端。已在 Ord Dropz 开二级，402 名持有人，开盘地板一度到 0.0033 BTC，最近成交回落到 10.5 万聪（约 0.0010 BTC）附近。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：在测试网演示用一笔 BTC 交易把铭文 #528147 按 1:1 封装成 RGB UDA，可以再赎回原铭文 UTXO，仍在测试阶段。\n· Ordcraft（@Ordcraft_World）：白名单两阶段已走完，现已开放免费公开铸，不限白、每钱包最多 10 枚，总量 3,333 枚已铸 770 枚。\n· 跟进：@unisat_wallet 回复社区称当前重心在主网 RGB 和 RGB 版 USDT，UDA 支持会提给团队；$WIZ 在 MASKED 认购到 194.84 万枚、56 人（约占 46.4%）；$RGB 水龙头已领 99.17%、13.35 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2135139605360124286"
     }
    ]
   },
@@ -2464,16 +2482,20 @@
    "official_handle": "@xverse",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
+   "score": 3,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-08T07:30:03+08:00",
-   "last_seen_iso": "2026-12-08T07:30:03+08:00",
-   "summary": "Xverse 新项目首提：第 5 轮比特币质押预登记已开启，先预约额度再质押 sBTC，奖励每两周以 sBTC 发放；上轮 3 天填满、本轮填充亦快，入口 portfolio.xverse.app/earn/stake-bit…（原文链接截断）；目前只是预登记、非今日直接质押进账，博主未实测，官方号 @xverse。观心☯️（@8x8x8_x）12/08 07:30 发帖挖出（第 1 次提及，雷达首次收录）。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-22T06:25:26+08:00",
+   "summary": "Xverse 新项目首提：第 5 轮比特币质押预登记已开启，先预约额度再质押 sBTC，奖励每两周以 sBTC 发放；上轮 3 天填满、本轮填充亦快，入口 portfolio.xverse.app/earn/stake-bit…（原文链接截断）；目前只是预登记、非今日直接质押进账，博主未实测，官方号 @xverse。观心☯️（@8x8x8_x）12/08 07:30 发帖挖出（第 1 次提及，雷达首次收录）。累计 1 次提及、1 人提及。Xverse 第2次提及：手机端与浏览器插件双设备 2FA 已正式上线，两端配对后一端发起转账、另一端确认才放行，不用另买硬件钱包也不靠第三方共签，单台设备被盗或误点恶意链接动不了资金，官方号 @xverse，无 ticker/CA。",
    "handles": [
     {
      "name": "8x8x8_x",
      "id": ""
+    },
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
     }
    ],
    "tags": [
@@ -2488,6 +2510,15 @@
      "text_zh": "BTC 生态日报 No.069｜12.8\n\n今天几个重点：Satlings 公售 3 分钟秒光，现在直接进挖矿阶段；Xverse 开了第 5 轮比特币质押预登记；Quantum 预约名额从 1 万砍到 999，还剩最后七八十个。\n\n1️⃣ Satlings：3 分钟打完，持仓记得去挖矿 @SatlingsRGB ⭐⭐⭐\n\n· 进度：昨天中午 12:00 切公售（官称剩约 1,988 张），3 分钟售罄。目前 3,333/3,333，持有人约 1,763，地板回落到 12,800 sats 左右（昨约 17,687），二级可直接扫。\n· 玩法：持仓就能挖 ore，等区块 980,000 快照后兑 $SATLINGS（总量和兑换比例未定）。Diamond Hands 封存积分也开了，12/13 前算早鸟多给 25%。\n· 注意：昨天官号还说没 TG，今天自己开了官方群，防骗只认官号贴出来的这个：t.me/SatlingsRGBOff…\n\n挖矿：satlings.xyz/dig\n二级：satsea.xyz/?ref=TBUPG\n\n2️⃣ Xverse：第 5 轮比特币质押预登记开启 @xverse ⭐⭐\nRound 5 预登记已开，上轮 3 天就满，这轮填得也很快。先约额度再质押 sBTC，奖励每两周发一次 sBTC。注意目前只是预约，不是今天直接质押进账。（未实测）\n入口：portfolio.xverse.app/earn/stake-bit…\n\n3️⃣ Quantum：名额砍到 999，余席剩七八十 @t_wixie ⭐⭐\n@t_wixie 称 Launchpad 已上线（ordpqsb.com），首发项目就是 Quantum。原定 1 万预约没跑顺，直接砍成 999 席，每席自带 Founder Pass。\n\n目前公开阶段，单价 5,500 sats，接口显示已付约 918/999，余席在 71–81 之间跳动（有人占位未付会释放）。同样注意这是预约位，不是今天直接铸进钱包。（未实测）\n\n预约：shhhhh.site/quantum/reserve\n改口径说明：x.com/t_wixie/status…\n\n📡 生态雷达\n· The Eyes：官称周二 Free Mint 21,000 枚 Ordinals，藏 10 张传奇图对应 Ape；细则在 Discord，具体开铸钟点官帖还没写死\n· Stacks Bond 4：当前链高约 979,199，已过 978,950 但仍未见起息确认；官号预告 12/17 发 2027 Outlook\n· RGBStone：已封存约 5,495 枚、3,355 人，地板约 37,000 sats（昨约 45,000）\n· $RGB 水龙头：已领约 201.93M / 210M（96.2%），接口截止仍为东八 12/25 12:00。入口：rgb.dhorse.fun/?ref=DHORSE-HW…\n· DOG CITY：公开铸还在继续，费率约 1 sat/vB，现已打约 934 块（昨 924）\n\n今天就到这~\n打完了就去挖，护好助记词~\n非投资建议，DYOR\n\n#比特币 #BTCFi #RGB #Ordinals",
      "text_en": "Xverse 第 1 次提及（观心☯️ @8x8x8_x）：第 5 轮比特币质押预登记已开启，先预约额度再质押 sBTC，奖励每两周以 sBTC 发放；上轮 3 天填满、本轮填充亦快，入口 portfolio.xverse.app/earn/stake-bitcoin。目前只是预登记、非今日直接质押进账，博主未实测。官方号 @xverse",
      "url": "https://x.com/8x8x8_x/status/2130082432514687480"
+    },
+    {
+     "id": "tg-978004420",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-22T06:25:26+08:00",
+     "text_zh": "BTC 生态日报 No.083｜12.22\n\n1⃣ Stacks 后量子金库上线测试网 @Stacks ⭐⭐⭐⭐\n金库已开测，动里面的钱必须同时签常规钱包私钥和 NIST 标准化的 LMS 后量子私钥，只拿到钱包私钥转不走里面的币。团队在 Leather 测试网钱包跑通了建库、存 5 STX 和提现全流程。下一步目标 2027 年 3 月 31 日前备好主网升级，把后量子签名扩到区块、交易和账户。目前还在测试网，STX 持有人暂时不用操作。\n\n2⃣ Xverse 上线手机 + 插件双设备 2FA @xverse ⭐⭐⭐⭐\n手机端 Xverse 和浏览器插件配对后，一端发起转账、另一端确认才放行。不用另买硬件钱包，也不靠第三方共签，手机配电脑就能开。电脑被盗或手滑点错恶意链接，单台设备动不了资金，现已正式上线。\n\n3⃣ UniHexa v1.3.0 上线持仓成本与盈亏统计 @Uni_Hexa ⭐⭐⭐\n半自动上币之后，UniHexa 又推了 1.3.0。Portfolio 页补上了 24H 到 1Y 的资产走势图、加权平均成本和未实现盈亏，交易和订单历史也改成按成交当时美元价记。下一版在做免金库开市，上线时间还没定。\n\n4⃣ DarkHorse 首个主网 Meme 席位收超 250 份报名 @RGBHorse ⭐⭐⭐\nRGB 发射台 DarkHorse 首批主网 Meme 征集已经有 250 多个项目报名，接下来交给 DarkHorse Knights 和马蹄铁持有人投票。冠军拿 3,000 美元奖金加主网第一个发射席位，报名还开着，投票入口和规则稍后公布。\n\n5⃣ ORDOK Kageshima 1,314 枚空投发完并开二级 @ShieldedNaka ⭐⭐⭐\n12/21 下午全部免费发给社区，通过验证的持有人每人拿 3 枚，最早验完的 106 人多拿 1 枚。全套父子铭文上链，连点三下能唤出内置 AI 终端。已在 Ord Dropz 开二级，402 名持有人，开盘地板一度到 0.0033 BTC，最近成交回落到 10.5 万聪（约 0.0010 BTC）附近。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：在测试网演示用一笔 BTC 交易把铭文 #528147 按 1:1 封装成 RGB UDA，可以再赎回原铭文 UTXO，仍在测试阶段。\n· Ordcraft（@Ordcraft_World）：白名单两阶段已走完，现已开放免费公开铸，不限白、每钱包最多 10 枚，总量 3,333 枚已铸 770 枚。\n· 跟进：@unisat_wallet 回复社区称当前重心在主网 RGB 和 RGB 版 USDT，UDA 支持会提给团队；$WIZ 在 MASKED 认购到 194.84 万枚、56 人（约占 46.4%）；$RGB 水龙头已领 99.17%、13.35 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2135139605360124286"
     }
    ]
   },
@@ -7794,12 +7825,12 @@
    "official_handle": "@Uni_Hexa",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 4,
+   "score": 4,
+   "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-04T07:11:02+08:00",
-   "last_seen_iso": "2026-12-19T07:48:50+08:00",
-   "summary": "UniHexa 是新项目：12 月可申请为 brc-20 或 Runes 开现货市场，半自动上架系统在做最后测试。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里发帖挖出（第 1 次提及，雷达首次收录）：带流动性金库开市场——用 BTC 与代币注资，平台提供按设定下单的机器人、资金仍归申请人；同月还计划推出不交初始流动性也能申请，2027 年一季度目标同一交易对允许多人申请金库。官方账号 @Uni_Hexa（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。风险警示：UniHexa 第4次提及，半自动上币已上线，首批支持 BRC-20 和 Runes，项目方自备初始 BTC 与代币，平台免费提供金库和做市机器人、0 上币费且不抽做市收益、随时可停，现阶段仍需人工审核，免抵押上币下个版本才上。此前异常资产流动调查结果尚未公布，参与前经官方号 @Uni_Hexa 核对。无 ticker/CA。",
+   "last_seen_iso": "2026-12-22T06:25:26+08:00",
+   "summary": "UniHexa 是新项目：12 月可申请为 brc-20 或 Runes 开现货市场，半自动上架系统在做最后测试。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里发帖挖出（第 1 次提及，雷达首次收录）：带流动性金库开市场——用 BTC 与代币注资，平台提供按设定下单的机器人、资金仍归申请人；同月还计划推出不交初始流动性也能申请，2027 年一季度目标同一交易对允许多人申请金库。官方账号 @Uni_Hexa（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。UniHexa 第5次提及：v1.3.0 上线持仓成本与盈亏统计，Portfolio 页补 24H 到 1Y 资产走势图、加权平均成本与未实现盈亏，交易和订单历史改按成交当时美元价记录；下一版在做免金库开市、上线时间未定，官方号 @Uni_Hexa，无 ticker/CA。",
    "handles": [
     {
      "name": "8x8x8_x",
@@ -7850,6 +7881,15 @@
      "text_zh": "BTC 生态日报 No.080｜12.19\n\n1⃣ UniHexa 上线半自动上币 @Uni_Hexa ⭐⭐⭐⭐\n首批支持 BRC-20 和 Runes。项目方自备初始 BTC 和代币，UniHexa 免费提供金库和做市机器人，0 上币费、不抽做市收益，随时可停。现阶段还要人工审核，免抵押上币下个版本才上。\n\n2⃣ LND 发 v0.22-beta 安全升级 @lightning…",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2134073412029166039"
+    },
+    {
+     "id": "tg-978004420",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-22T06:25:26+08:00",
+     "text_zh": "BTC 生态日报 No.083｜12.22\n\n1⃣ Stacks 后量子金库上线测试网 @Stacks ⭐⭐⭐⭐\n金库已开测，动里面的钱必须同时签常规钱包私钥和 NIST 标准化的 LMS 后量子私钥，只拿到钱包私钥转不走里面的币。团队在 Leather 测试网钱包跑通了建库、存 5 STX 和提现全流程。下一步目标 2027 年 3 月 31 日前备好主网升级，把后量子签名扩到区块、交易和账户。目前还在测试网，STX 持有人暂时不用操作。\n\n2⃣ Xverse 上线手机 + 插件双设备 2FA @xverse ⭐⭐⭐⭐\n手机端 Xverse 和浏览器插件配对后，一端发起转账、另一端确认才放行。不用另买硬件钱包，也不靠第三方共签，手机配电脑就能开。电脑被盗或手滑点错恶意链接，单台设备动不了资金，现已正式上线。\n\n3⃣ UniHexa v1.3.0 上线持仓成本与盈亏统计 @Uni_Hexa ⭐⭐⭐\n半自动上币之后，UniHexa 又推了 1.3.0。Portfolio 页补上了 24H 到 1Y 的资产走势图、加权平均成本和未实现盈亏，交易和订单历史也改成按成交当时美元价记。下一版在做免金库开市，上线时间还没定。\n\n4⃣ DarkHorse 首个主网 Meme 席位收超 250 份报名 @RGBHorse ⭐⭐⭐\nRGB 发射台 DarkHorse 首批主网 Meme 征集已经有 250 多个项目报名，接下来交给 DarkHorse Knights 和马蹄铁持有人投票。冠军拿 3,000 美元奖金加主网第一个发射席位，报名还开着，投票入口和规则稍后公布。\n\n5⃣ ORDOK Kageshima 1,314 枚空投发完并开二级 @ShieldedNaka ⭐⭐⭐\n12/21 下午全部免费发给社区，通过验证的持有人每人拿 3 枚，最早验完的 106 人多拿 1 枚。全套父子铭文上链，连点三下能唤出内置 AI 终端。已在 Ord Dropz 开二级，402 名持有人，开盘地板一度到 0.0033 BTC，最近成交回落到 10.5 万聪（约 0.0010 BTC）附近。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：在测试网演示用一笔 BTC 交易把铭文 #528147 按 1:1 封装成 RGB UDA，可以再赎回原铭文 UTXO，仍在测试阶段。\n· Ordcraft（@Ordcraft_World）：白名单两阶段已走完，现已开放免费公开铸，不限白、每钱包最多 10 枚，总量 3,333 枚已铸 770 枚。\n· 跟进：@unisat_wallet 回复社区称当前重心在主网 RGB 和 RGB 版 USDT，UDA 支持会提给团队；$WIZ 在 MASKED 认购到 194.84 万枚、56 人（约占 46.4%）；$RGB 水龙头已领 99.17%、13.35 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2135139605360124286"
     }
    ]
   },
@@ -38889,12 +38929,12 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 33,
+   "score": 9,
+   "mentions": 34,
    "authors": 10,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
-   "last_seen_iso": "2026-12-21T16:17:40+08:00",
-   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第33次提及：二姐分析 RGB 生态抱团，黑马已通过 Utexo Mint 集成测试，以后黑马钱包和发射台都会支持比特币上的 USDT；黑马钱包已接入 PPRGB 的 P2P 市场，等 PPRGB 迁到主网后黑马将直接上线其交易、还支持用其作交易对发新 meme 币；Utexo 则对外接 SafePal、Aave、UniSat 等钱包与资金通道，把 USDT 入口引到 RGB。官方号 @RGBHorse，原帖未给 CA，ticker 按历史保持 null（文中 PPRGB 为合作方代币）。",
+   "last_seen_iso": "2026-12-22T06:25:26+08:00",
+   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第34次提及：RGB 发射台 DarkHorse 首个主网 Meme 席位征集已收超 250 份报名，接下来由 DarkHorse Knights 与马蹄铁持有人投票，冠军拿 3,000 美元奖金加主网第一个发射席位，报名还开着、投票入口和规则稍后公布，官方号 @RGBHorse，无 ticker/CA。",
    "handles": [
     {
      "name": "aFangYuan",
@@ -39246,6 +39286,15 @@
      "text_zh": "发现了一个有意思的事，理顺了感觉还有肉吃！\n\n黑马 × PPRGB 俩人 RGB 内部抱团，而 Utexo 去接 \nSafePal、Aave等，把外面的大钱包和大资金通道引到 \nRGB 里来。\n\n这一波分两头，里外抱团。这是要干事的架势。发射台、\n钱包、代币之间出现了技术合作。\n\n黑马通过了 Utexo Mint 集成测试，以后黑马钱包和发射台\n都会支持比特币上的 USDT。\n\n同时，黑马钱包已接入 PPRGB 的 P2P 市场；等 $PPRGB \n迁到主网后，黑马就会直接上线交易，以后还支持用做交\n易对发新 meme 币。\n\n而 Utexo（做比特币 RGB USDT 的基建）往外拉外部合\n作。整体看下来就是外面靠 Utexo 拉大钱包和 DeFi 把 \nUSDT 接进来，里面靠黑马、PPRGB、石头等先抱团把生\n态盘子做热。\n\n以前大家不碰 RGB，主要是钱包难用、不好入金、买了没\n地方卖。\n\n现在 Utexo 拉来 UniSat、SafePal等铺 USDT 入口，黑马\n又接 PPRGB 和发射台，先把基础工具和流动性串起来，\n外面想进来的资金就有了地方落脚。\n\n这样十几家项目抱团把交易量和讨论度一起做起来，整个 \nRGB 板块才更有机会拿到大平台接入和上所资源。\n\n核心圈子互相合作，其实天然带着一层“熟人背书”。纯想\n割一波就跑的草台班子很难融进核心合作网。\n\n抱团虽然不能立刻暴富，但它能把 RGB 从“散兵游勇的草\n台市场”往“接得住大资金的正规生态”推一步，大大提高它\n活到大行情真正来那天的概率。\n\n这么多动作，看来还得继续盯着这块，希望后续有看头，\n有肉吃。\n\n@RGBHorse",
      "text_en": "",
      "url": "https://x.com/erjie22/status/2134926248375947312"
+    },
+    {
+     "id": "tg-978004420",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-22T06:25:26+08:00",
+     "text_zh": "BTC 生态日报 No.083｜12.22\n\n1⃣ Stacks 后量子金库上线测试网 @Stacks ⭐⭐⭐⭐\n金库已开测，动里面的钱必须同时签常规钱包私钥和 NIST 标准化的 LMS 后量子私钥，只拿到钱包私钥转不走里面的币。团队在 Leather 测试网钱包跑通了建库、存 5 STX 和提现全流程。下一步目标 2027 年 3 月 31 日前备好主网升级，把后量子签名扩到区块、交易和账户。目前还在测试网，STX 持有人暂时不用操作。\n\n2⃣ Xverse 上线手机 + 插件双设备 2FA @xverse ⭐⭐⭐⭐\n手机端 Xverse 和浏览器插件配对后，一端发起转账、另一端确认才放行。不用另买硬件钱包，也不靠第三方共签，手机配电脑就能开。电脑被盗或手滑点错恶意链接，单台设备动不了资金，现已正式上线。\n\n3⃣ UniHexa v1.3.0 上线持仓成本与盈亏统计 @Uni_Hexa ⭐⭐⭐\n半自动上币之后，UniHexa 又推了 1.3.0。Portfolio 页补上了 24H 到 1Y 的资产走势图、加权平均成本和未实现盈亏，交易和订单历史也改成按成交当时美元价记。下一版在做免金库开市，上线时间还没定。\n\n4⃣ DarkHorse 首个主网 Meme 席位收超 250 份报名 @RGBHorse ⭐⭐⭐\nRGB 发射台 DarkHorse 首批主网 Meme 征集已经有 250 多个项目报名，接下来交给 DarkHorse Knights 和马蹄铁持有人投票。冠军拿 3,000 美元奖金加主网第一个发射席位，报名还开着，投票入口和规则稍后公布。\n\n5⃣ ORDOK Kageshima 1,314 枚空投发完并开二级 @ShieldedNaka ⭐⭐⭐\n12/21 下午全部免费发给社区，通过验证的持有人每人拿 3 枚，最早验完的 106 人多拿 1 枚。全套父子铭文上链，连点三下能唤出内置 AI 终端。已在 Ord Dropz 开二级，402 名持有人，开盘地板一度到 0.0033 BTC，最近成交回落到 10.5 万聪（约 0.0010 BTC）附近。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：在测试网演示用一笔 BTC 交易把铭文 #528147 按 1:1 封装成 RGB UDA，可以再赎回原铭文 UTXO，仍在测试阶段。\n· Ordcraft（@Ordcraft_World）：白名单两阶段已走完，现已开放免费公开铸，不限白、每钱包最多 10 枚，总量 3,333 枚已铸 770 枚。\n· 跟进：@unisat_wallet 回复社区称当前重心在主网 RGB 和 RGB 版 USDT，UDA 支持会提给团队；$WIZ 在 MASKED 认购到 194.84 万枚、56 人（约占 46.4%）；$RGB 水龙头已领 99.17%、13.35 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2135139605360124286"
     }
    ]
   },
@@ -41159,12 +41208,12 @@
    "official_handle": "@ShieldedNaka",
    "ticker": "$SHNAKAS",
    "ca": null,
-   "score": 6,
-   "mentions": 4,
+   "score": 7,
+   "mentions": 5,
    "authors": 2,
    "first_seen_iso": "2026-11-07T12:00:00+08:00",
-   "last_seen_iso": "2026-12-22T02:04:09+08:00",
-   "summary": "Shielded Naka 第4次提及：官方号 @ShieldedNaka 今日已向持有人空投 ORDOK NFT，Chuk$ 称 Ordinals 近期活跃；ticker 按历史为 SHNAKAS、无 CA，空投资格与领取细节原帖未给出，核对认准官方号。原帖 https://x.com/0xdonchuks/status/2135073840657236375 累计 4 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-22T06:25:26+08:00",
+   "summary": "Shielded Naka 第5次提及：ORDOK Kageshima 1,314 枚已于 12月21日下午全部免费发给社区，通过验证的持有人每人 3 枚、最早验完的 106 人多拿 1 枚，全套父子铭文上链、连点三下唤出内置 AI 终端；已在 Ord Dropz 开二级，402 名持有人，地板一度到 0.0033 BTC、最近成交回落到约 0.0010 BTC 附近，官方号 @ShieldedNaka，ticker 按历史为 SHNAKAS、无 CA。累计 5 次提及、2 人提及。",
    "handles": [
     {
      "name": "zsygtbbbbot",
@@ -41221,6 +41270,15 @@
      "text_zh": "Shielded Naka 第4次提及：官方号 @ShieldedNaka 今日已向持有人空投 ORDOK NFT，Chuk$ 称 Ordinals 近期活跃；ticker 按历史为 SHNAKAS、无 CA，空投资格与领取细节原帖未给出，核对认准官方号。原帖 https://x.com/0xdonchuks/status/2135073840657236375",
      "text_en": "Ordinals been cooking lately\n\n@ShieldedNaka airdropped holders today some ORDOK NFTs\n\nHuge respect to @Ob1_Wan_Satoshi  \n\nMeanwhile Strange TV by @strangersolemn is still overlooked\n\nAs the first Live Video on Ordinals... might be on the move soon\n\nIt all depends on community!\n\nI minted some @Ordcraft_World today\n\nLet`s see how it goes",
      "url": "https://x.com/0xdonchuks/status/2135073840657236375"
+    },
+    {
+     "id": "tg-978004420",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-22T06:25:26+08:00",
+     "text_zh": "BTC 生态日报 No.083｜12.22\n\n1⃣ Stacks 后量子金库上线测试网 @Stacks ⭐⭐⭐⭐\n金库已开测，动里面的钱必须同时签常规钱包私钥和 NIST 标准化的 LMS 后量子私钥，只拿到钱包私钥转不走里面的币。团队在 Leather 测试网钱包跑通了建库、存 5 STX 和提现全流程。下一步目标 2027 年 3 月 31 日前备好主网升级，把后量子签名扩到区块、交易和账户。目前还在测试网，STX 持有人暂时不用操作。\n\n2⃣ Xverse 上线手机 + 插件双设备 2FA @xverse ⭐⭐⭐⭐\n手机端 Xverse 和浏览器插件配对后，一端发起转账、另一端确认才放行。不用另买硬件钱包，也不靠第三方共签，手机配电脑就能开。电脑被盗或手滑点错恶意链接，单台设备动不了资金，现已正式上线。\n\n3⃣ UniHexa v1.3.0 上线持仓成本与盈亏统计 @Uni_Hexa ⭐⭐⭐\n半自动上币之后，UniHexa 又推了 1.3.0。Portfolio 页补上了 24H 到 1Y 的资产走势图、加权平均成本和未实现盈亏，交易和订单历史也改成按成交当时美元价记。下一版在做免金库开市，上线时间还没定。\n\n4⃣ DarkHorse 首个主网 Meme 席位收超 250 份报名 @RGBHorse ⭐⭐⭐\nRGB 发射台 DarkHorse 首批主网 Meme 征集已经有 250 多个项目报名，接下来交给 DarkHorse Knights 和马蹄铁持有人投票。冠军拿 3,000 美元奖金加主网第一个发射席位，报名还开着，投票入口和规则稍后公布。\n\n5⃣ ORDOK Kageshima 1,314 枚空投发完并开二级 @ShieldedNaka ⭐⭐⭐\n12/21 下午全部免费发给社区，通过验证的持有人每人拿 3 枚，最早验完的 106 人多拿 1 枚。全套父子铭文上链，连点三下能唤出内置 AI 终端。已在 Ord Dropz 开二级，402 名持有人，开盘地板一度到 0.0033 BTC，最近成交回落到 10.5 万聪（约 0.0010 BTC）附近。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：在测试网演示用一笔 BTC 交易把铭文 #528147 按 1:1 封装成 RGB UDA，可以再赎回原铭文 UTXO，仍在测试阶段。\n· Ordcraft（@Ordcraft_World）：白名单两阶段已走完，现已开放免费公开铸，不限白、每钱包最多 10 枚，总量 3,333 枚已铸 770 枚。\n· 跟进：@unisat_wallet 回复社区称当前重心在主网 RGB 和 RGB 版 USDT，UDA 支持会提给团队；$WIZ 在 MASKED 认购到 194.84 万枚、56 人（约占 46.4%）；$RGB 水龙头已领 99.17%、13.35 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2135139605360124286"
     }
    ]
   },
@@ -49483,7 +49541,7 @@
   {
    "slug": "moat",
    "name": "MOAT",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=MOAT",
    "official_handle": "",
@@ -49516,6 +49574,44 @@
      "url": "https://x.com/Mojito_cx/status/2135098684006371582"
     }
    ]
+  },
+  {
+   "slug": "stacks",
+   "name": "Stacks",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Stacks",
+   "official_handle": "@Stacks",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T06:25:26+08:00",
+   "last_seen_iso": "2026-12-22T06:25:26+08:00",
+   "summary": "Stacks 新项目首提：后量子金库已上线测试网，动用金库资金须同时签常规钱包私钥与 NIST 标准化的 LMS 后量子私钥，只拿到钱包私钥转不走币；团队已在 Leather 测试网钱包跑通建库、存 5 STX 与提现全流程，下一步目标 2027 年 3 月 31 日前备好主网升级、把后量子签名扩到区块/交易/账户，目前仍在测试网、STX 持有人暂时不用操作，官方号 @Stacks，无 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
+    }
+   ],
+   "tags": [
+    "testnet",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004420",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-22T06:25:26+08:00",
+     "text_zh": "BTC 生态日报 No.083｜12.22\n\n1⃣ Stacks 后量子金库上线测试网 @Stacks ⭐⭐⭐⭐\n金库已开测，动里面的钱必须同时签常规钱包私钥和 NIST 标准化的 LMS 后量子私钥，只拿到钱包私钥转不走里面的币。团队在 Leather 测试网钱包跑通了建库、存 5 STX 和提现全流程。下一步目标 2027 年 3 月 31 日前备好主网升级，把后量子签名扩到区块、交易和账户。目前还在测试网，STX 持有人暂时不用操作。\n\n2⃣ Xverse 上线手机 + 插件双设备 2FA @xverse ⭐⭐⭐⭐\n手机端 Xverse 和浏览器插件配对后，一端发起转账、另一端确认才放行。不用另买硬件钱包，也不靠第三方共签，手机配电脑就能开。电脑被盗或手滑点错恶意链接，单台设备动不了资金，现已正式上线。\n\n3⃣ UniHexa v1.3.0 上线持仓成本与盈亏统计 @Uni_Hexa ⭐⭐⭐\n半自动上币之后，UniHexa 又推了 1.3.0。Portfolio 页补上了 24H 到 1Y 的资产走势图、加权平均成本和未实现盈亏，交易和订单历史也改成按成交当时美元价记。下一版在做免金库开市，上线时间还没定。\n\n4⃣ DarkHorse 首个主网 Meme 席位收超 250 份报名 @RGBHorse ⭐⭐⭐\nRGB 发射台 DarkHorse 首批主网 Meme 征集已经有 250 多个项目报名，接下来交给 DarkHorse Knights 和马蹄铁持有人投票。冠军拿 3,000 美元奖金加主网第一个发射席位，报名还开着，投票入口和规则稍后公布。\n\n5⃣ ORDOK Kageshima 1,314 枚空投发完并开二级 @ShieldedNaka ⭐⭐⭐\n12/21 下午全部免费发给社区，通过验证的持有人每人拿 3 枚，最早验完的 106 人多拿 1 枚。全套父子铭文上链，连点三下能唤出内置 AI 终端。已在 Ord Dropz 开二级，402 名持有人，开盘地板一度到 0.0033 BTC，最近成交回落到 10.5 万聪（约 0.0010 BTC）附近。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：在测试网演示用一笔 BTC 交易把铭文 #528147 按 1:1 封装成 RGB UDA，可以再赎回原铭文 UTXO，仍在测试阶段。\n· Ordcraft（@Ordcraft_World）：白名单两阶段已走完，现已开放免费公开铸，不限白、每钱包最多 10 枚，总量 3,333 枚已铸 770 枚。\n· 跟进：@unisat_wallet 回复社区称当前重心在主网 RGB 和 RGB 版 USDT，UDA 支持会提给团队；$WIZ 在 MASKED 认购到 194.84 万枚、56 人（约占 46.4%）；$RGB 水龙头已领 99.17%、13.35 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2135139605360124286"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -49541,9 +49637,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT",
+   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 793 个项目、2659 次有效提及（快照 2026-12-22 03:43）"
+   "雷达累计追踪 794 个项目、2666 次有效提及（快照 2026-12-22 06:27）"
   ]
  }
 }
