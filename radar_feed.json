@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T06:27:31+08:00",
+ "generated_at_iso": "2026-12-22T07:43:18+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -49578,10 +49578,10 @@
   {
    "slug": "stacks",
    "name": "Stacks",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
-   "url": "https://x.com/Stacks",
-   "official_handle": "@Stacks",
+   "url": "https://x.com/search?q=Stacks",
+   "official_handle": "",
    "ticker": null,
    "ca": null,
    "score": 3,
@@ -49612,6 +49612,45 @@
      "url": "https://x.com/8x8x8_x/status/2135139605360124286"
     }
    ]
+  },
+  {
+   "slug": "jentri",
+   "name": "JENTRI",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=JENTRI",
+   "official_handle": "",
+   "ticker": "$JENTRI",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T07:42:15+08:00",
+   "last_seen_iso": "2026-12-22T07:42:15+08:00",
+   "summary": "高风险：即将推出的 Solana memecoin $JENTRI，称 95% 空投给持有人、5% 回购销毁，现以转发并留 SOL 钱包地址参与空投；无 CA、官方号与领取入口，谨防仿冒。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "mechanism",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004431",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-22T07:42:15+08:00",
+     "text_zh": "高风险：即将推出的 Solana memecoin $JENTRI，称 95% 空投给持有人、5% 回购销毁，现以转发并留 SOL 钱包地址参与空投；无 CA、官方号与领取入口，谨防仿冒。",
+     "text_en": "F*CK it, it's almost time to launch my own memecoin $JENTRI.\n\n95% will be airdropped to holders.\n5% will be bought back and BURNED.\n\nRT + drop your $SOL wallets for an airdrop.",
+     "url": "https://x.com/0xdonchuks/status/2135158929122267328"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -49637,9 +49676,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks",
+   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 794 个项目、2666 次有效提及（快照 2026-12-22 06:27）"
+   "雷达累计追踪 795 个项目、2667 次有效提及（快照 2026-12-22 07:43）"
   ]
  }
 }
