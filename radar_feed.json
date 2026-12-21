@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-21T23:01:29+08:00",
+ "generated_at_iso": "2026-12-22T00:06:29+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -47123,7 +47123,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-18T23:45:01+08:00",
@@ -47160,7 +47160,7 @@
    "official_handle": "@ecdlpio",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-18T23:48:31+08:00",
@@ -47197,7 +47197,7 @@
    "official_handle": "@GoBull_AI",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-18T23:58:45+08:00",
@@ -49308,7 +49308,7 @@
   {
    "slug": "tori-finance",
    "name": "Tori Finance",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Tori%20Finance",
    "official_handle": "",
@@ -49341,10 +49341,49 @@
      "url": "https://x.com/0xCheeezzyyyy/status/2135027262336700918"
     }
    ]
+  },
+  {
+   "slug": "sector-444",
+   "name": "Sector_444",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/Sector_444",
+   "official_handle": "@Sector_444",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T00:05:30+08:00",
+   "last_seen_iso": "2026-12-22T00:05:30+08:00",
+   "summary": "高风险：Sector_444（官方号 @Sector_444）为 444 枚总量的 mint 项目，博主称发现时已铸 76 枚、价格由 0 涨至 88 美元，其钱包不在 allowlist；原帖未给 ticker、CA 或 mint 入口，参与前须经官方号核对、勿向仿冒页面付款或签名。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "jonze.",
+     "id": "@jonze100"
+    }
+   ],
+   "tags": [
+    "mint",
+    "whitelist",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004388",
+     "who_name": "jonze.",
+     "who_id": "@jonze100",
+     "time": "2026-12-22T00:05:30+08:00",
+     "text_zh": "高风险：Sector_444（官方号 @Sector_444）为 444 枚总量的 mint 项目，博主称发现时已铸 76 枚、价格由 0 涨至 88 美元，其钱包不在 allowlist；原帖未给 ticker、CA 或 mint 入口，参与前须经官方号核对、勿向仿冒页面付款或签名。",
+     "text_en": "$0 to $88 on @Sector_444\n\nfound this when it was 76/444 minted, one of the wallets i was tracking minted it.\n\nsadly, my wallet wasn't on the allowlist. dev ignored me cos im not @Tma_420 💔 \n\ndegen mints >>> wl.",
+     "url": "https://x.com/jonze100/status/2135043973689356539"
+    }
+   ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/21",
+  "date": "2026/12/22",
   "top3_focus": [
    {
     "slug": "primus",
@@ -49366,9 +49405,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX、TAC、Vein、doge.gay、Decohereproof、Solana Classic、Afterparty、DYLI、quantum-inscriptions、Statics、咕咕嘎嘎、奶蛙、ScrapCage、Tori Finance",
+   "今日新上站项目：Sector_444",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 789 个项目、2653 次有效提及（快照 2026-12-21 23:01）"
+   "雷达累计追踪 790 个项目、2654 次有效提及（快照 2026-12-22 00:06）"
   ]
  }
 }
