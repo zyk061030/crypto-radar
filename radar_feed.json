@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-21T16:38:05+08:00",
+ "generated_at_iso": "2026-12-21T17:39:10+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -7178,7 +7178,7 @@
    "official_handle": "@ForecastFDN",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-12-04T13:10:28+08:00",
@@ -10843,7 +10843,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 32,
    "authors": 19,
    "first_seen_iso": "2026-12-01T00:13:17+08:00",
@@ -32881,7 +32881,7 @@
    "official_handle": "@Bullshot911",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 23,
    "authors": 5,
    "first_seen_iso": "2026-11-09T13:16:30+08:00",
@@ -46822,7 +46822,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-18T17:00:08+08:00",
@@ -49015,7 +49015,7 @@
   {
    "slug": "quantum-inscriptions",
    "name": "quantum-inscriptions",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=quantum-inscriptions",
    "official_handle": "",
@@ -49047,6 +49047,43 @@
      "url": "https://x.com/Reboottttttt/status/2134931046835826936"
     }
    ]
+  },
+  {
+   "slug": "statics",
+   "name": "Statics",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Statics",
+   "official_handle": "",
+   "ticker": "$STATICS",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-21T17:37:52+08:00",
+   "last_seen_iso": "2026-12-21T17:37:52+08:00",
+   "summary": "Statics Phase 3 推出 USDstx：基于期权序列、由以太坊背书的稳定币，代码以 LEAN 配合 verity 编译器完全重写并内置形式化验证，目前正在测试。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "🉐 Crypto Linn",
+     "id": "@crypto_linn"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004307",
+     "who_name": "🉐 Crypto Linn",
+     "who_id": "@crypto_linn",
+     "time": "2026-12-21T17:37:52+08:00",
+     "text_zh": "Statics Phase 3 推出 USDstx：基于期权序列、由以太坊背书的稳定币，代码以 LEAN 配合 verity 编译器完全重写并内置形式化验证，目前正在测试。",
+     "text_en": "$STATICS Phase 3 introduces USDstx, an Ethereum backed stablecoin built on Options series.\n\nCompletely rewritten in LEAN using the verity compiler with formal verification built into the development process.\n\nTesting is now underway.\n\nMore soon.",
+     "url": "https://x.com/crypto_linn/status/2134946433342341510"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -49072,9 +49109,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX、TAC、Vein、doge.gay、Decohereproof、Solana Classic、Afterparty、DYLI、quantum-inscriptions",
+   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX、TAC、Vein、doge.gay、Decohereproof、Solana Classic、Afterparty、DYLI、quantum-inscriptions、Statics",
    "当前热度最高：Primus（指数 27，51 次提及）",
-   "雷达累计追踪 784 个项目、2638 次有效提及（快照 2026-12-21 16:38）"
+   "雷达累计追踪 785 个项目、2639 次有效提及（快照 2026-12-21 17:39）"
   ]
  }
 }
