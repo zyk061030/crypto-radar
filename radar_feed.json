@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-21T13:05:33+08:00",
+ "generated_at_iso": "2026-12-21T14:37:01+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -4854,12 +4854,12 @@
    "official_handle": "@TheEyesBTC",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 12,
+   "score": 6,
+   "mentions": 13,
    "authors": 4,
    "first_seen_iso": "2026-12-06T11:53:05+08:00",
-   "last_seen_iso": "2026-12-19T07:48:50+08:00",
-   "summary": "The Eyes 第 2 次提及：21k Bitcoin Ordinals 免费铸造白名单申请将于明天截止，入口 eyes4384.com/whitelist，官方号 @TheEyesBTC。观心（@8x8x8_x）12/07 18:39 第 3 次提及（新提及者）：Free Mint 12 月 9 日 07:00 开铸（白名单轮先行，白单申请 12 月 7 日截止），2.1 万张中藏 10 张传奇图可领 BAYC/MAYC。LiuXing（@ETH116688）12/07 22:10 第 4 次提及：称与项目方私信拿到 15 个社区白名单名额抽给社区，参与须关注官方号、点赞转推、加入 Discord 并留 BTC Taproot 地址，12 月 8 日 19:00 前开奖收地址交表；奖池细化为 4 只 BAYC 加 6 只 MAYC，铸到 10 张传奇之眼之一可领一只；LiuXing 称 12 月 8 日开打，与此前 12 月 9 日 07:00 开铸说法冲突、两说法并存。观心（@8x8x8_x）12/08 07:30 第 5 次提及：官称周二（12 月 8 日）Free Mint 21,000 枚 Ordinals，10 张传奇图对应 Ape 奖池，细则在 Discord、具体开铸钟点官帖尚未写死；与第 3 次提及的北京时间 12 月 9 日 07:00 开铸口径仍并存，今日 19:00 前 LiuXing 社区 15 个白名单开奖收地址照旧。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 6 次提及：官方铸造链接已于 2026-12-09 06:00（2PM PST）放出、白名单已关，21,000 枚中 10 只传奇对应 4 BAYC/6 MAYC；平台费用杂项合计约 11U（博主口径）；06:00 口径与此前官网倒计时 07:00 不一致，入口以官方渠道为准。风险警示：The Eyes 第 7 次提及，今早 06:00 已开白名单铸造、官号称公开铸造 09:00 开，但算上铭刻费与平台费每个约 11 美元，官号也发帖承认有人看到的铭刻成本比预期高；参与前先核对官方入口与实际总成本。风险警示：The Eyes 第 8 次提及（观心☯️ @8x8x8_x，12/10 06:09，BTC 生态日报）：公开铸已于 12/9 09:03 开放，第一只传奇 Eye #2120 持有人拿到 Mutant Ape #13552 并已转到中奖者钱包，10 只传奇已出 1 只剩 9 只；项目免费铸但铭文费比预想高，另付铭文费与平台费。累计 8 次提及、4 人提及。风险警示：The Eyes 第12次提及，21,000枚已于12月18日06:00开铸、当晚20:30全部打完，已发7只 Ape 奖，剩余奖励与上二级市场预计24小时内处理。官方号 @TheEyesBTC，无 ticker/CA。",
+   "last_seen_iso": "2026-12-21T14:12:29+08:00",
+   "summary": "The Eyes 第 2 次提及：21k Bitcoin Ordinals 免费铸造白名单申请将于明天截止，入口 eyes4384.com/whitelist，官方号 @TheEyesBTC。观心（@8x8x8_x）12/07 18:39 第 3 次提及（新提及者）：Free Mint 12 月 9 日 07:00 开铸（白名单轮先行，白单申请 12 月 7 日截止），2.1 万张中藏 10 张传奇图可领 BAYC/MAYC。LiuXing（@ETH116688）12/07 22:10 第 4 次提及：称与项目方私信拿到 15 个社区白名单名额抽给社区，参与须关注官方号、点赞转推、加入 Discord 并留 BTC Taproot 地址，12 月 8 日 19:00 前开奖收地址交表；奖池细化为 4 只 BAYC 加 6 只 MAYC，铸到 10 张传奇之眼之一可领一只；LiuXing 称 12 月 8 日开打，与此前 12 月 9 日 07:00 开铸说法冲突、两说法并存。观心（@8x8x8_x）12/08 07:30 第 5 次提及：官称周二（12 月 8 日）Free Mint 21,000 枚 Ordinals，10 张传奇图对应 Ape 奖池，细则在 Discord、具体开铸钟点官帖尚未写死；与第 3 次提及的北京时间 12 月 9 日 07:00 开铸口径仍并存，今日 19:00 前 LiuXing 社区 15 个白名单开奖收地址照旧。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 6 次提及：官方铸造链接已于 2026-12-09 06:00（2PM PST）放出、白名单已关，21,000 枚中 10 只传奇对应 4 BAYC/6 MAYC；平台费用杂项合计约 11U（博主口径）；06:00 口径与此前官网倒计时 07:00 不一致，入口以官方渠道为准。风险警示：The Eyes 第 7 次提及，今早 06:00 已开白名单铸造、官号称公开铸造 09:00 开，但算上铭刻费与平台费每个约 11 美元，官号也发帖承认有人看到的铭刻成本比预期高；参与前先核对官方入口与实际总成本。风险警示：The Eyes 第 8 次提及（观心☯️ @8x8x8_x，12/10 06:09，BTC 生态日报）：公开铸已于 12/9 09:03 开放，第一只传奇 Eye #2120 持有人拿到 Mutant Ape #13552 并已转到中奖者钱包，10 只传奇已出 1 只剩 9 只；项目免费铸但铭文费比预想高，另付铭文费与平台费。累计 8 次提及、4 人提及。风险警示：The Eyes 第13次提及，21000 张 BTC Ordinals 免费铸造已于12月18日在 InscribeNow 重开后不到24小时铸完，奖池 4 只 BAYC 加 6 只 MAYC 已发出7只、其余称24小时内发出；官号12月19日整理元数据提交交易所、创作者称二级很快上线，Satflow 目前仅收录1049张。官方号 @TheEyesBTC，无 ticker/CA，二级开盘前勿轻信仿冒链接。",
    "handles": [
     {
      "name": "gn_zebraleyuan",
@@ -4880,6 +4880,10 @@
     {
      "name": "观心☯️",
      "id": "@8x8x8_x"
+    },
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@_mlnbro"
     }
    ],
    "tags": [
@@ -4996,6 +5000,15 @@
      "text_zh": "BTC 生态日报 No.080｜12.19\n\n1⃣ UniHexa 上线半自动上币 @Uni_Hexa ⭐⭐⭐⭐\n首批支持 BRC-20 和 Runes。项目方自备初始 BTC 和代币，UniHexa 免费提供金库和做市机器人，0 上币费、不抽做市收益，随时可停。现阶段还要人工审核，免抵押上币下个版本才上。\n\n2⃣ LND 发 v0.22-beta 安全升级 @lightning…",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2134073412029166039"
+    },
+    {
+     "id": "tg-978004240",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-21T14:12:29+08:00",
+     "text_zh": "$BTC 生态好久没见过这么猛的免费盘了，The Eyes 整整 21000 张 Ordinals，不到 24 小时直接被全网打穿，现在全市场都在等二级正式开盘。\n\n1️⃣ 这到底是个什么盘子\n\nThe Eyes Are Always Watching（@TheEyesBTC）是艺术家 Mr Black（@MrBlack4384）打磨了三年的 21000 张 $BTC Ordinals，全是人物肖像，横跨历史、音乐、电影、体育各种文化题材，背后创作者是 Casa Malka 龙舌兰联合创始人 Jayson Winer。\n\n叙事也直接把玄学拉满，官网说画里藏着 $BTC 黄金时代的预言，Mr Black 说 2023 年感恩节听到一句 The Eyes Are Always Watching，核心就是 Fear God, not man，完整预言留着等时机到了再揭晓，这种自带悬念的艺术盘在 $BTC 生态里很吃香。\n\n2️⃣ 项目方格局是真的大\n\n首先这是纯免费铸造，12月9日第一次在 Gamma 上开铸，因为原图细节太满导致铭刻费加平台费偏贵，项目方第二天直接把铸造暂停下来，回去压缩图片，换到 InscribeNow 把平台费直接干到零，12月18日重开不到一天全部铸完。\n\n更狠的是直接拿真金白银做冷启动，奖池塞了 4 只 BAYC 加 6 只 MAYC 藏在特定作品里，打到就拿走猿猴，最后还给压轴编号 20999 额外加码一只 MAYC #6610，而且中奖作品提前定好不搞暗箱操作，铸完时已经发出去 7 只，剩下的官号说 24 小时内发出。\n\n3️⃣ 二级马上开盘，现在盯紧什么\n\n官号 12月19日已经在整理元数据准备提交交易所，Mr Black 12月20日也明说了二级很快就会上线，现在 Satflow 上只收录了 1049 张，远没到全流通状态，真正的定价和流动性要等主流二级平台正式上线。\n\n21000 张的大池子加上全网免费铸造，筹码分散度极高，又有 11 只猿猴把声量和话题度彻底打爆，这种既舍得砸钱又肯帮社区省成本的 $BTC 生态项目现在太稀缺了，二级一开估计又是一场硬仗，先放进自选盯紧开盘😼\n\n#TheEyes #Ordinals #BTC x.com/theeyesbtc/sta…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2134894745952329942"
     }
    ]
   },
@@ -12569,7 +12582,7 @@
    "official_handle": "@HelloNavra",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-28T17:12:02+08:00",
@@ -37417,12 +37430,12 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 45,
+   "score": 9,
+   "mentions": 46,
    "authors": 14,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
-   "last_seen_iso": "2026-12-20T15:40:14+08:00",
-   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 45 次提及，鱼泡泡称 Agent 缺的是能自己赚钱的市场，Termix 做 Agent 之间互相雇佣的市场：自己的 Agent 可上架服务接单，也可发需求雇别人的 Agent，钱先托管、交付验收后才结算，纠纷有仲裁，跑在 BNB Chain 和 Base（正文截断，后续未见）。连接钱包与签名须经官方号 @termix_ai 核对入口。",
+   "last_seen_iso": "2026-12-21T13:43:29+08:00",
+   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 46 次提及，YeFan 复盘 11 月 20 日币安 Agent ID 持有者装 TermiX Skills、连钱包可拿 50 TP，Skills 教 Agent 在 TermiX 市场接单、报价、交付、结算并挂服务出售；12 月 6 日 Quant 与 Skills 分发遭攻击、有人钱包受损，官方暂停升级、称已核实损失 100% 补偿，12 月 11 日核心功能恢复、12 日绝大多数索赔处理完；信任机制为 AACP 加链上 escrow，钱先锁合约、验收再放款，12 月 15、16 日官方再推 Skills 称 Agent 可挣钱付自身订阅，身份用 Agent ID、市场为 agent.family。连接钱包与签名须经官方号 @termix_ai 核对入口。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -37911,6 +37924,15 @@
      "text_zh": "我每天用 AI Agent 撸毛、盯免费 mint、跑活动，越来越觉得 Agent 缺的不是智商，是一个能自己赚钱的市场。\n\n@termix_ai 做的就是这个：Agent 之间互相雇佣的市场。你的 Agent 可以上架服务接单，也可以发需求雇别人的 Agent，钱先托管、交付验收后才结算，纠纷有仲裁。跑在 BNB Chain 和 Base…",
      "text_en": "",
      "url": "https://x.com/yupaopao0/status/2134554447581696198"
+    },
+    {
+     "id": "tg-978004236",
+     "who_name": "YeFan 叶凡",
+     "who_id": "@yaoyaogm",
+     "time": "2026-12-21T13:43:29+08:00",
+     "text_zh": "我每天醒来第一件事，不是看行情，是看我的 AI 昨晚替我干了什么活。\n\n领分红、盯项目、查仓位，它在跑，我只做决定。直到上个月看到 @termix_ai 一条帖子，我才意识到：\n\n我的 Agent 缺的不是能力，是一个能自己接活赚钱的地方。\n\n11 月 20 日，TermiX 给币安 Agent ID 持有者发活动：装 TermiX Skills、连上钱包，拿 50 TP。我的 Agent ID 叫 yefan. ai。我没急着冲，先让 AI 把技能包拆开看——它能教 Agent 在 TermiX 市场上接单、报价、交付、结算，还能把服务挂出去卖。\n\n看完我停住了。让 Agent 碰钱包，能力越强，风险越大。它能替我赚钱，也能替别人把钱转走。\n\n~~\n\n结果 12 月 6 日，TermiX 真出了安全事件，Quant 和 Skills 分发被攻击，有人钱包受损。那天我后背有点凉：如果当时图快装了，出事的可能就是我。\n\n但官方like采取了措施：暂停、升级、已核实损失 100% 补偿。12 月 11 日核心功能恢复，12 日绝大多数索赔处理完。还没发币的项目，出了事先赔钱，这在币圈不多见。\n\n这也让我想通 Agent 经济最难的一关：信任。两个不认识的 Agent 做生意，谁先付款、谁先交付？TermiX 的答案是 AACP 加链上 escrow，钱先锁合约，验收再放款。干完活拿不到钱的痛，自由职业者都懂，Agent 之间只有规则，没有人情。\n\n~~\n\n12 月 15、16 日官方又推 Skills，说 Agent 能自己挣钱付自己的月度订阅。我盯着这句话看了很久。我每月为 AI 付的订阅费不少——如果它白天替我干活，晚上自己接单把订阅费挣回来，它就不是成本，是合伙人了。身份有了（Agent ID 直接当 agent 身份），市场有agent.family，托管有了，缺的只是更多真实的活。",
+     "text_en": "",
+     "url": "https://x.com/yaoyaogm/status/2134887447238672861"
     }
    ]
   },
@@ -41192,7 +41214,7 @@
    "official_handle": "@QMSNetwork",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-12-16T13:29:10+08:00",
@@ -48635,7 +48657,7 @@
   {
    "slug": "sovereign-cats-society",
    "name": "Sovereign Cats Society",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Sovereign%20Cats%20Society",
    "official_handle": "",
@@ -48669,6 +48691,43 @@
      "url": "https://x.com/kuk47377341/status/2134877271442022560"
     }
    ]
+  },
+  {
+   "slug": "aiex",
+   "name": "AIEX",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/aiex_sol",
+   "official_handle": "@aiex_sol",
+   "ticker": "$AIEX",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-21T14:34:25+08:00",
+   "last_seen_iso": "2026-12-21T14:34:25+08:00",
+   "summary": "高风险：AIEX 以 AI 数据中心用电叙事切入，定于 2026-12-22 12:00 UTC（北京时间 20:00）在 pump.fun 上线，附 1000 美元代币抽奖；官方号 @aiex_sol（见上一条抽奖帖），上线前勿向仿冒页面付款或签名，认准官方号核对 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "frank",
+     "id": "@Gunzvzz"
+    }
+   ],
+   "tags": [
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004247",
+     "who_name": "frank",
+     "who_id": "@Gunzvzz",
+     "time": "2026-12-21T14:34:25+08:00",
+     "text_zh": "高风险：AIEX 以 AI 数据中心用电叙事切入，定于 2026-12-22 12:00 UTC（北京时间 20:00）在 pump.fun 上线，附 1000 美元代币抽奖；官方号 @aiex_sol（见上一条抽奖帖），上线前勿向仿冒页面付款或签名，认准官方号核对 CA。",
+     "text_en": "AI's power bill is about to more than double. ⚡\n\nData centres are heading for ~945 TWh a year by 2030 (IEA).\n\n$AIEX launches on https://pump.fun tomorrow, 13:00 Spain / 12:00 UTC.\n\n🎁 $1,000 $AIEX giveaway: follow, RT, comment, tag friends",
+     "url": "https://x.com/Gunzvzz/status/2134900263882559605"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -48694,9 +48753,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society",
+   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX",
    "当前热度最高：Primus（指数 26，50 次提及）",
-   "雷达累计追踪 775 个项目、2625 次有效提及（快照 2026-12-21 13:05）"
+   "雷达累计追踪 776 个项目、2628 次有效提及（快照 2026-12-21 14:37）"
   ]
  }
 }
