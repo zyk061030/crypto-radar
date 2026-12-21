@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-21T20:04:49+08:00",
+ "generated_at_iso": "2026-12-21T20:28:20+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -47063,7 +47063,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x6229cf24ee65af9e8503ba7c2d2803348036ffff",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-18T20:07:17+08:00",
@@ -49300,7 +49300,7 @@
   "overnight_changes": [
    "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX、TAC、Vein、doge.gay、Decohereproof、Solana Classic、Afterparty、DYLI、quantum-inscriptions、Statics、咕咕嘎嘎、奶蛙、ScrapCage",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 788 个项目、2649 次有效提及（快照 2026-12-21 20:04）"
+   "雷达累计追踪 788 个项目、2649 次有效提及（快照 2026-12-21 20:28）"
   ]
  }
 }
