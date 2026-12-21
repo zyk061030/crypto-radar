@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-21T14:37:01+08:00",
+ "generated_at_iso": "2026-12-21T14:55:04+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -48695,7 +48695,7 @@
   {
    "slug": "aiex",
    "name": "AIEX",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/aiex_sol",
    "official_handle": "@aiex_sol",
@@ -48728,6 +48728,43 @@
      "url": "https://x.com/Gunzvzz/status/2134900263882559605"
     }
    ]
+  },
+  {
+   "slug": "tac",
+   "name": "TAC",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/tacbuild",
+   "official_handle": "@tacbuild",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-21T14:47:50+08:00",
+   "last_seen_iso": "2026-12-21T14:47:50+08:00",
+   "summary": "高风险：SlowMist 警报称 TAC（官方号 @tacbuild）损失约 497 万美元，根源在 CrossChainLayer 的 receiveMessage 函数借 appLayerContext 把消息指定代币转往指定地址；跨链桥接与授权前先经官方号核对状态，勿向仿冒页面签名或充值。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Cos(余弦)😶‍🌫️",
+     "id": "@evilcos"
+    }
+   ],
+   "tags": [
+    "high-risk",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004250",
+     "who_name": "Cos(余弦)😶‍🌫️",
+     "who_id": "@evilcos",
+     "time": "2026-12-21T14:47:50+08:00",
+     "text_zh": "高风险：SlowMist 警报称 TAC（官方号 @tacbuild）损失约 497 万美元，根源在 CrossChainLayer 的 receiveMessage 函数借 appLayerContext 把消息指定代币转往指定地址；跨链桥接与授权前先经官方号核对状态，勿向仿冒页面签名或充值。",
+     "text_en": "🚨SlowMist TI Alert🚨 \n\n💸 @tacbuild Loss: ~$4.97M\n\n🔍 Root Cause: The `receiveMessage` (0xabe13ef7) function of the TAC CrossChainLayer uses `appLayerContext` (0x8421adc8) to transfer the tokens specified in the message to the address…",
+     "url": "https://x.com/evilcos/status/2134903643610796535"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -48753,9 +48790,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX",
+   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX、TAC",
    "当前热度最高：Primus（指数 26，50 次提及）",
-   "雷达累计追踪 776 个项目、2628 次有效提及（快照 2026-12-21 14:37）"
+   "雷达累计追踪 777 个项目、2629 次有效提及（快照 2026-12-21 14:55）"
   ]
  }
 }
