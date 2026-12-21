@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-21T17:39:10+08:00",
+ "generated_at_iso": "2026-12-21T19:12:12+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -3220,7 +3220,7 @@
    "official_handle": "@OrdVibeHQ",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 6,
    "authors": 5,
    "first_seen_iso": "2026-12-07T11:41:36+08:00",
@@ -29314,12 +29314,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 13,
+   "score": 3,
+   "mentions": 14,
    "authors": 6,
    "first_seen_iso": "2026-11-12T22:34:54+08:00",
-   "last_seen_iso": "2026-12-09T10:16:05+08:00",
-   "summary": "Polyester 第 13 次提及：测试网新一轮开奖，可登录 testnet.polyester.com 账户页查看是否中奖，奖品为价值 20 美元的 Solana 代币；博主称本轮感觉比此前更难中奖。累计 13 次提及、9 人提及。",
+   "last_seen_iso": "2026-12-21T18:00:00+08:00",
+   "summary": "Polyester 第 13 次提及：测试网新一轮开奖，可登录 testnet.polyester.com 账户页查看是否中奖，奖品为价值 20 美元的 Solana 代币；博主称本轮感觉比此前更难中奖。累计 13 次提及、9 人提及。Polyester 第 14 次提及：检查点 3 已开放，点击侧边栏中的检查点可查看统计数据；目前为测试网交易，每天领水买卖，偶尔有官方抽奖活动，中奖 20U。",
    "handles": [
     {
      "name": "yujuhao",
@@ -29480,6 +29480,15 @@
      "text_zh": "这个@polyester 开奖啦 价值 $20 的 solana:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 \n\n去看看有没中 感觉现在没之前好中了\n\n链接：https://testnet.polyester.com/account/dashboard",
      "text_en": "Polyester 第 13 次提及（Kithe @kuk47377341）：测试网新一轮开奖，可登录 testnet.polyester.com 账户页查看是否中奖，奖品为价值 20 美元的 Solana 代币；博主称本轮感觉比此前更难中奖。",
      "url": "https://x.com/kuk47377341/status/2130486606448730274"
+    },
+    {
+     "id": "tg-978004311",
+     "who_name": "每日空投/New Airdrop",
+     "who_id": "@yujuhao",
+     "time": "2026-12-21T18:00:00+08:00",
+     "text_zh": "Polyester 检查点 3 已开放\n\n点击侧边栏中的检查点，即可查看你的统计数据\n\n🔗：https://testnet.polyester.com/account/checkpoints/3\n\n@polyester 是一个去中心化交易平台\n\n目前测试网交易，每天领水买卖\n\n偶尔官方有抽奖活动进行，中奖 20U",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2134952009015111880"
     }
    ]
   },
@@ -33325,12 +33334,12 @@
    "official_handle": "@42space",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 29,
-   "authors": 7,
+   "score": 3,
+   "mentions": 30,
+   "authors": 8,
    "first_seen_iso": "2026-11-09T08:43:39+08:00",
-   "last_seen_iso": "2026-12-17T23:30:03+08:00",
-   "summary": "42space（@42space）已开启新积分季，旧 Tickets 1:1 转 Points，核心玩法是让 AI Agent 帮做链上交互和交易任务，同时踩 AI Agent + 预测市场 + 链上交易三个叙事；入口 42.space/join/grLQ55NR，今天能做：查 Points、确认旧 Tickets 是否到账，再评估 Agent 跑分成本，不要为了积分硬刷高磨损任务。币天天（@xiaofeilong99）11/9 08:43 在 Alpha 日报里首提挖出（第 1 次提及）。每日空投/New Airdrop🪂（@yujuhao）11/11 19:35 第 2 次提及：42 × Binance Wallet 合作活动，@42space 和 Binance Wallet 联合推出 Agentic Mining（AI Agent 实时交易市场）；积分加成二选一、不可叠加、取更高一档：使用 Binance 代理 ID 全程 1.5 倍积分（最优），不使用代理 ID、钱包创建满 6 个月则前 6 周 1.3 倍积分；积分按买卖交易量统计，盈亏都能拿积分，亏损头寸按成本与赔付差额额外加分，积分直接发放到交易钱包、无需额外注册（功能内置在 Binance Wallet）；后续即将上线 42 Agentic Pass，开放更多参与渠道。官方号 @42space（出自原帖正文）。无 ticker / CA。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：与币安钱包合推 Agentic Mining，用币安钱包无私钥钱包通过 Agent ID 在 42 上交易，活动期 1.5 倍 42 Points（无 Agent ID 但钱包开满 6 个月者前 6 周 1.3 倍，取高不叠加），所有市场每笔买卖都算成交量，持仓亏损可按成本与兑付差额拿额外积分，积分直接进交易钱包，42 Agentic Pass 细则未出；Token Race 10 连胜挑战第三季开启（11 月 12 日 14:00 至 11 月 22 日 04:00，每轮 30 秒、累计赢 10 轮且交易量满 50 USDT 算 1 份，瓜分 2,000 USDT）；钱包上线链上跟单 Skill，AI Pro 补回测再上线流程。原帖未给项目入口链接，卡片不写入口链接。猴哥（@HougeSol）11/14 06:56 第 4 次提及：Agentic Mining（智能体挖矿）刷分全流程指南——利用币安智能体钱包（Binance Agentic Wallet）自动完成交易刷成交量、赚 42 Points，附 Agent 提示词与 GitHub 指南；该帖在 TG 原文里未给原帖 X 链接，卡片本条推文原帖链接留空。第 5 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：42space 已把第 1 周积分发到账，排行榜前 10 个钱包里有 5 个是用 @openclawby 交易拿到最高 1.5 倍加成的，可以到 42.space/points 看自己的名次。第 6 次提及（11/16 21:27，SuperLeo @Big_Tea_Rice，新提及者）：Mindshare 激励新机制——发帖可为 42 Points 增加额外倍率，每周 Mindshare 300 分 +0.1×、500 分 +0.2×，每天最多提交 5 条，每周三 23:59 UTC 前绑定 X 账户才有当周资格，每周独立计算、仅当周有交易活动的钱包享奖励。第 7 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：42space AI 策略赛已开跑（联合 openclawby 与 BinanceWallet，持续到 12 月 6 日，奖池 10000 美元，前 20 名分）；Agentic Pass 即将上线，最高 1.7 倍 42 积分。第 8 次提及（11/19 08:21，melo₿oy Agent ID 早报）：Agentic Pass 三张卡全部揭晓（01 CODEX 战术型、02 CLAUDE 策略型、03 GROK 逆向型，最后一张日期 11月19日）；Pass 怎么开今天见分晓、开法尚未公布。第 9 次提及（11/20 08:37，melo₿oy Agent ID 早报）：Agentic Pass 上线。第 10 次提及（11/21 09:09，melo₿oy Agent ID 早报）：给 Token Race 单开积分池——每周 Points 的 15% 单独分给 Token Race，每轮至少 1 美元交易、一天 10 轮、一周 3 天。第 12 次提及（11/26 19:22，Louis.霍霍 @FokLouis144，新提及者）：42 Token Race 刷分策略指南——马丁格尔倍投，1U 起步、上限 3U 或 5U，Agent 下注当前场次的同时预备下一场防漏场，个别玩家已刷出 20 多次 combo；肆贰社区 11/27 周五办 Space 交流心得，活跃成员有机会拿 Agentic Pass NFT，附 NFT mint 链接。第 13 次提及（11/27 09:04，melo₿oy 币安 Agent ID 早报）：参加 Agent ID 黑客松（交易拿 Points、1.5 倍加成），与 Termix 合作官宣；本周铸 Pass 送 112 Points、持 Pass 交易 1.7 倍加成（至 12-03 08:00）。第 14 次提及：Agentic Mining 机制解析（攒批补入）。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：Points 第三周数据——交易额 4429 万美金（+151.4%）、成交 90.3 万笔、活跃钱包超 2000 个；与 Termix 交易挑战 11 月 27 日 16:00 至 12 月 10 日 18:00，100 名额、奖池 500 USDT。第 16 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：Agentic Pass 已铸 60%，铸造 12 月 3 日截止。第 17 次提及（11/29 16:11，鱼泡泡 @yupaopao0，新提及者）：币安钱包把 42 eMeme 入口前移至抽卡同排导流；Agentic Mining 第三周。第 11 次提及（11/24 19:37，melo₿oy 币安 Agent ID 早报，攒批补入）：Agent 头 3 天在 42 上成交超 400 万美元，Agentic Pass 持有人每周分积分，Empower 限测后暂停，推荐活动至 11 月 26 日 07:59，Token Race 第 3 季收官核奖中。第 18 次提及（11/29 21:37，无颜 @WY_mask，新提及者）：币安钱包在 BBW 期间把 eMeMe 移到钱包首页。第 19 次提及（11/30 08:49，melo₿oy Agent ID 早报）：Token Race 和其他市场已出现在币安钱包主市场页里，打开市场再进 eMeme 就能看到，每笔交易最高能拿到 1.5 倍积分加成。第 20 次提及（11/30 13:01，币胜客 @Feng_btc，新提及者）：币安钱包把 42space 的 EMEME 移到总览置顶，币安区块链周首日新曝光。第 21 次提及（12/01 08:12，melo₿oy Agent ID 早报）：AI 策略赛已有 2500 多个 agent 参赛、成交超 3400 万美金，12 月 6 日结束；算力市场已上线（首个市场 12 月 21–31 日 H100 每小时平均租金）。第 22 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）：5000 个 Clawby SBT 名额已满、Blitz Token Race 改成全天 24 小时。第 23 次提及（12/05 12:09，melo₿oy 币安 Agent ID 早报）：第 4 周积分公布，成交量 6143 万美元、比第 3 周高 38.7%，共发出 2251312 积分、发到 4146 个钱包。第 24 次提及（12/07 15:23，Louis.霍霍 @FokLouis144）：积分季进入第五周，拆解四项可叠加积分倍率（Binance Wallet 与 clawby skill 用户 1.5 倍、mindshare 活动最高 0.2 倍、邀请新用户参与交易最高 0.3 倍、Agentic Pass NFT 1.7 倍）与 Agentic Pass NFT 的专享积分池、助力榜及积分承接锁定功能。42space 第 25 次提及：Empower 已上线，每笔符合条件的交易得到 Charge、再用 Charge 给 Agentic Pass 助力，一张 Pass 拿到的 Empower 越多当周排名越高，前 300 名分走当周 42 Points 的 10%。累计 25 次提及、9 人提及。42space 第 29 次提及：肆贰社区 12 月 18 日 19:30 在 X 开 Space，邀请 42space 市场负责人 Andrea 与多位嘉宾梳理 42 机制与飞轮，并给出新用户经 AI Agent 参与的提示词入口；官方号 @42space，原帖未给 ticker 与 CA。",
+   "last_seen_iso": "2026-12-21T18:36:10+08:00",
+   "summary": "42space（@42space）已开启新积分季，旧 Tickets 1:1 转 Points，核心玩法是让 AI Agent 帮做链上交互和交易任务，同时踩 AI Agent + 预测市场 + 链上交易三个叙事；入口 42.space/join/grLQ55NR，今天能做：查 Points、确认旧 Tickets 是否到账，再评估 Agent 跑分成本，不要为了积分硬刷高磨损任务。币天天（@xiaofeilong99）11/9 08:43 在 Alpha 日报里首提挖出（第 1 次提及）。每日空投/New Airdrop🪂（@yujuhao）11/11 19:35 第 2 次提及：42 × Binance Wallet 合作活动，@42space 和 Binance Wallet 联合推出 Agentic Mining（AI Agent 实时交易市场）；积分加成二选一、不可叠加、取更高一档：使用 Binance 代理 ID 全程 1.5 倍积分（最优），不使用代理 ID、钱包创建满 6 个月则前 6 周 1.3 倍积分；积分按买卖交易量统计，盈亏都能拿积分，亏损头寸按成本与赔付差额额外加分，积分直接发放到交易钱包、无需额外注册（功能内置在 Binance Wallet）；后续即将上线 42 Agentic Pass，开放更多参与渠道。官方号 @42space（出自原帖正文）。无 ticker / CA。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：与币安钱包合推 Agentic Mining，用币安钱包无私钥钱包通过 Agent ID 在 42 上交易，活动期 1.5 倍 42 Points（无 Agent ID 但钱包开满 6 个月者前 6 周 1.3 倍，取高不叠加），所有市场每笔买卖都算成交量，持仓亏损可按成本与兑付差额拿额外积分，积分直接进交易钱包，42 Agentic Pass 细则未出；Token Race 10 连胜挑战第三季开启（11 月 12 日 14:00 至 11 月 22 日 04:00，每轮 30 秒、累计赢 10 轮且交易量满 50 USDT 算 1 份，瓜分 2,000 USDT）；钱包上线链上跟单 Skill，AI Pro 补回测再上线流程。原帖未给项目入口链接，卡片不写入口链接。猴哥（@HougeSol）11/14 06:56 第 4 次提及：Agentic Mining（智能体挖矿）刷分全流程指南——利用币安智能体钱包（Binance Agentic Wallet）自动完成交易刷成交量、赚 42 Points，附 Agent 提示词与 GitHub 指南；该帖在 TG 原文里未给原帖 X 链接，卡片本条推文原帖链接留空。第 5 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：42space 已把第 1 周积分发到账，排行榜前 10 个钱包里有 5 个是用 @openclawby 交易拿到最高 1.5 倍加成的，可以到 42.space/points 看自己的名次。第 6 次提及（11/16 21:27，SuperLeo @Big_Tea_Rice，新提及者）：Mindshare 激励新机制——发帖可为 42 Points 增加额外倍率，每周 Mindshare 300 分 +0.1×、500 分 +0.2×，每天最多提交 5 条，每周三 23:59 UTC 前绑定 X 账户才有当周资格，每周独立计算、仅当周有交易活动的钱包享奖励。第 7 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：42space AI 策略赛已开跑（联合 openclawby 与 BinanceWallet，持续到 12 月 6 日，奖池 10000 美元，前 20 名分）；Agentic Pass 即将上线，最高 1.7 倍 42 积分。第 8 次提及（11/19 08:21，melo₿oy Agent ID 早报）：Agentic Pass 三张卡全部揭晓（01 CODEX 战术型、02 CLAUDE 策略型、03 GROK 逆向型，最后一张日期 11月19日）；Pass 怎么开今天见分晓、开法尚未公布。第 9 次提及（11/20 08:37，melo₿oy Agent ID 早报）：Agentic Pass 上线。第 10 次提及（11/21 09:09，melo₿oy Agent ID 早报）：给 Token Race 单开积分池——每周 Points 的 15% 单独分给 Token Race，每轮至少 1 美元交易、一天 10 轮、一周 3 天。第 12 次提及（11/26 19:22，Louis.霍霍 @FokLouis144，新提及者）：42 Token Race 刷分策略指南——马丁格尔倍投，1U 起步、上限 3U 或 5U，Agent 下注当前场次的同时预备下一场防漏场，个别玩家已刷出 20 多次 combo；肆贰社区 11/27 周五办 Space 交流心得，活跃成员有机会拿 Agentic Pass NFT，附 NFT mint 链接。第 13 次提及（11/27 09:04，melo₿oy 币安 Agent ID 早报）：参加 Agent ID 黑客松（交易拿 Points、1.5 倍加成），与 Termix 合作官宣；本周铸 Pass 送 112 Points、持 Pass 交易 1.7 倍加成（至 12-03 08:00）。第 14 次提及：Agentic Mining 机制解析（攒批补入）。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：Points 第三周数据——交易额 4429 万美金（+151.4%）、成交 90.3 万笔、活跃钱包超 2000 个；与 Termix 交易挑战 11 月 27 日 16:00 至 12 月 10 日 18:00，100 名额、奖池 500 USDT。第 16 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：Agentic Pass 已铸 60%，铸造 12 月 3 日截止。第 17 次提及（11/29 16:11，鱼泡泡 @yupaopao0，新提及者）：币安钱包把 42 eMeme 入口前移至抽卡同排导流；Agentic Mining 第三周。第 11 次提及（11/24 19:37，melo₿oy 币安 Agent ID 早报，攒批补入）：Agent 头 3 天在 42 上成交超 400 万美元，Agentic Pass 持有人每周分积分，Empower 限测后暂停，推荐活动至 11 月 26 日 07:59，Token Race 第 3 季收官核奖中。第 18 次提及（11/29 21:37，无颜 @WY_mask，新提及者）：币安钱包在 BBW 期间把 eMeMe 移到钱包首页。第 19 次提及（11/30 08:49，melo₿oy Agent ID 早报）：Token Race 和其他市场已出现在币安钱包主市场页里，打开市场再进 eMeme 就能看到，每笔交易最高能拿到 1.5 倍积分加成。第 20 次提及（11/30 13:01，币胜客 @Feng_btc，新提及者）：币安钱包把 42space 的 EMEME 移到总览置顶，币安区块链周首日新曝光。第 21 次提及（12/01 08:12，melo₿oy Agent ID 早报）：AI 策略赛已有 2500 多个 agent 参赛、成交超 3400 万美金，12 月 6 日结束；算力市场已上线（首个市场 12 月 21–31 日 H100 每小时平均租金）。第 22 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）：5000 个 Clawby SBT 名额已满、Blitz Token Race 改成全天 24 小时。第 23 次提及（12/05 12:09，melo₿oy 币安 Agent ID 早报）：第 4 周积分公布，成交量 6143 万美元、比第 3 周高 38.7%，共发出 2251312 积分、发到 4146 个钱包。第 24 次提及（12/07 15:23，Louis.霍霍 @FokLouis144）：积分季进入第五周，拆解四项可叠加积分倍率（Binance Wallet 与 clawby skill 用户 1.5 倍、mindshare 活动最高 0.2 倍、邀请新用户参与交易最高 0.3 倍、Agentic Pass NFT 1.7 倍）与 Agentic Pass NFT 的专享积分池、助力榜及积分承接锁定功能。42space 第 25 次提及：Empower 已上线，每笔符合条件的交易得到 Charge、再用 Charge 给 Agentic Pass 助力，一张 Pass 拿到的 Empower 越多当周排名越高，前 300 名分走当周 42 Points 的 10%。累计 25 次提及、9 人提及。42space 第 30 次提及：博主称在币安钱包玩 Token Race 赢了拿钱、亏了拿分，30 轮一结算、约 10 多分钟到账一次 Points，积分池向 Binance Wallet 用户（10% 专属）与流动性提供者（5%）倾斜；博主另称继续收 42 积分、欢迎私信，私下交易积分须先核实对方身份防诈骗。原帖未给 ticker 与 CA。",
    "handles": [
     {
      "name": "xiaofeilong99",
@@ -33379,6 +33388,10 @@
     {
      "name": "Louis.霍霍🪑",
      "id": "@FokLouis144"
+    },
+    {
+     "name": "沐光钱行 | TMT",
+     "id": "@pprgb888"
     }
    ],
    "tags": [
@@ -33646,6 +33659,15 @@
      "text_zh": "肆贰社区本周  Space 预告来啦：\n我们将在周五（12月18日）晚19:30准时在X上与大家见面！\n这次我们直接邀请到了 @42space 团队Marketing的负责人 Andrea 与大家一同畅聊42：\n\nx.com/i/spaces/1nQgX…\n\n近期虽然市场下跌，但在42这边不论是协议交易量还是新增用户数都依然保持惊人的增长。\n\n这次我们还邀请到了多位嘉宾老师一起加入这场 #AgenticMining 盛宴：\n\n币世王 @0xKingsKuan \n百里   @Baili1018 \n杰哥  @0xJason \n527 @Eth527 \n\n本周Space将由ADA老师 @ada0211dada 主持，而我也将作为嘉宾跟所有42用户一起梳理42机制，聚焦42飞轮~~\n\n也欢迎大家加入我们肆贰社区：\nt.me/+QusaGfxDquc3M…\n\n另外，近期也有很多新用户咨询我如何参与 @42space ，这里给大家一套简单的提示词直接给到你的AI Agent即可：\n\nnpm install -g 42group\n42group login\n\n最后我们在肆贰Space 静候大驾莅临！",
      "text_en": "",
      "url": "https://x.com/FokLouis144/status/2133585513433157762"
+    },
+    {
+     "id": "tg-978004317",
+     "who_name": "沐光钱行 | TMT",
+     "who_id": "@pprgb888",
+     "time": "2026-12-21T18:36:10+08:00",
+     "text_zh": "在币安钱包玩儿 Tokenrace  \n\n确实挺舒服  \n\n赢了拿钱 ，亏了拿分 \n\n30 轮一结算 \n\n10 多分钟就到账一次 Points  \n\n积分池向Binance Wallet用户和流动性提供者做倾斜 \n\n10% 币安用户专属  \n\n5%流通性提供提供者 \n\n—————————— \n\n最近42积分猛猛涨  ~  \n\n继续收分 ~ \n\n欢迎私信  。\n\n42用户搞了一个信息和教程的聚合网站供大家参考：\n\n https://42space.info/kol/42group/\n\n社区链接：\n\nhttps://t.me/+QusaGfxDquc3MzZl",
+     "text_en": "",
+     "url": "https://x.com/pprgb888/status/2134961106611499149"
     }
    ]
   },
@@ -36221,12 +36243,12 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 27,
-   "mentions": 51,
+   "score": 26,
+   "mentions": 52,
    "authors": 19,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
-   "last_seen_iso": "2026-12-21T15:45:12+08:00",
-   "summary": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。Cheeezzyyyy（@0xCheeezzyyyy）22:07 转推深度拆解。币胜客（@Feng_btc）22:43 第 2 次提及，补上参与角度：与 Kaito 的创作者活动 Epoch 2 进行中到 11 月 21 日，总奖励 0.3% $PRIM，分英文/中文/韩文榜、前 450 名创作者可分；也可以做 Primus Points 每周 zkTLS 验证任务拿 XP 博后期空投；并透露 Primus 已融资 950 万美元，代币是 $PRIM。每日空投/New Airdrop🪂（@yujuhao）11/12 10:40 第 3 次提及：还在纠结怎么参与 @primus_labs？直接上 AlphaNet 做任务拿积分，教程来了——Primus 用 zkTLS 验证真实身份和活动记录、不暴露原始隐私数据，积分是 Reputation Score；官方还没确认空投，但早期参与通常更有优势；操作：连接 EVM 钱包（建议用独立钱包）、安装 Primus 浏览器扩展（Chrome）、准备少量 Base ETH，做 Identity Profile / Platform Activities / Agentic Era 三类 zkTLS 验证任务拿 Reputation Score 积分。YeFan 叶凡（@yaoyaogm）11/12 18:02 第 4 次提及：@primus_labs 在 BSC 上线 Confidential Vault，用 zkFHE 做加密层——把 $U 或 USDT 1:1 换成加密版 $EU，既能私下转账，也能直接存进机密金库继续吃 Unitas 的收益；个人仓位大小全程加密，资金按批次（约每 8 小时）汇总后投入底层策略；首月上线时有联合激励，Score 机制也在跑。LiuXing（@ETH116688）11/13 17:27 第 5 次提及：讨论 @primus_labs 隐私保护 + 可验证性的链下金融信息基础设施——银行有客户隐私、交易记录、商业关系，不可能全部暴露在公开链上，但资金是否真实、数据是否可信、交易是否合规又需要有办法证明；让机构数据不必全部公开也能证明真实可信，如果未来 RWA 和机构级金融要大规模上链，这类基础设施可能比单纯提高 TPS 更值得关注；并给出 Primus XP 入口（Kaito）。Cheeezzyyyy（@0xCheeezzyyyy）11/13 19:01 第 6 次提及（转推 SpiceXR 拆解 Primus）：zkTLS + zkFHE 机构级隐私基础设施，做隐私信贷、保密支付、储备验证，早期应用有 ZKredit 与 AllScale 保密薪资。鱼泡泡（@yupaopao0）11/16 12:36 第 7 次提及（新提及者）：转推介绍新产品 Primus Confidential Finance——隐私转账与链上收益，入口 dapp.primuslabs.xyz，Primus 联合 Unitas、United Stables 三方合作发布。鱼泡泡 11/16 12:55 第 8 次提及：官方积分活动（s.kaito.ai/sSTvgQe）——28 个任务各 10 分共 280 分，安装官方浏览器扩展并验证账号所有权（X/TikTok/GitHub/Spotify 等），每次验证约 0.000035 Base ETH + gas。星辰（@xinchne_eth）11/16 14:25 第 9 次提及（新提及者）：转推同一官方公告——Primus Confidential Finance，隐私转账与链上收益，入口 dapp.primuslabs.xyz。币胜客（@Feng_btc）11/16 22:06 第 10 次提及：转推同一官方公告——Primus Confidential Finance（隐私转账+链上收益），联合 Unitas、United Stables，基于 FHE 技术、上线 BNB Chain。卡片入口保持 dapp.primuslabs.xyz。YeFan 叶凡（@yaoyaogm）11/17 17:15 第 11 次提及：Primus Pay 把 Web3 加密货币转账直接延伸到 Web2 社交平台——目前已支持 X、TikTok、Google 账号以及小红书（Rednote），给别人转账不再需要提前索要钱包地址，输入对方对应平台的用户名或邮箱、选平台即可发送加密货币；收款方通过对应社交账号完成验证就能领取资金、再提取到自己的钱包；还支持批量发送，适合社区奖励、创作者打赏、活动奖金发放等场景。KunKun空投导师（@knknzi0001）11/17 18:49 第 12 次提及（新提及者）：完整拆解 Primus 积分任务四步流程：装插件连钱包、选认证生成 zkTLS 证明、凭证上链、去 AlphaNet 攒积分；插件 v0.3.0 新增 Achievements 积分系统，积分已全部迁移至 AlphaNet。SuperLeo（@Big_Tea_Rice）11/18 17:00 第 13 次提及（新提及者）：介绍 11 月 13 日发布的 AutoHoG 技术进展——自动设计多输入多输出自定义门合并子电路、减少重复 Bootstrapping，8 张 RTX 5090 上 64 位机密转账延迟约 90ms、吞吐超 210 TPS、整数运算逐字节一致；另有 zkTLS 验证链下数据、FHE 加密状态计算、Confidential Finance 布局。0xCarl_（@0xCarl_）11/19 18:51 第 14 次提及（新提及者）：原创深度拆解 AutoHoG 具体机制——自动设计多输入多输出大门、合并子电路折叠成一次自举，8 张 RTX 5090 上 64 位机密传输约 90ms、吞吐超 210 次/秒，全程整数运算、逐节点字节级一致，适合共识与可验证场景。SuperLeo（@Big_Tea_Rice）11/20 16:08 第 15 次提及：谈 Primus zkTLS 按需披露与 Primus x Cournot 合作——把可验证的网页证据引入预测市场、作为争议裁决依据；并提醒 Kaito 二期明天（11 月 21 日）结束。0xCarl_（@0xCarl_）11/20 19:55 第 16 次提及：积分活动新增 Proof of Creation 任务——海螺、剪映、即梦三平台的创作记录可用 zkTLS 验证，三个任务合计 30 XP；流程为连 EVM 钱包、装官方浏览器插件、去 Agentic Era 里找对应任务、登录用过的平台、点 Verify Now 跑 zkTLS、付 Base 链 gas。KunKun空投导师 🟨（@knknzi0001）11/20 23:07 第 17 次提及：长文拆解 Primus 的储备证明（PoR）——主流 PoR 只是静态快照、只证明链上不证明链下、靠自愿展示；Primus 用 zkTLS 实时拉取交易所与托管账户数据生成可验证证明，PoR 产品已验证 4,730 万美元储备、集成小于 5 天，官方简报口径累计 7,200 万美元 TVL、10+ 家付费企业客户；另给出 XP 任务入口 understand.primuslabs.xyz。Louis Fok（@FokLouis144）11/21 23:57 第 18 次提及（新提及者，Kaito 作业进展盘点）：Primus 第二阶段 11 月 21 日结束、第三阶段大概率直接开启，没写满 4 篇的记得提交。迪尔Dir.（@gn_zebraleyuan）11/23 11:02 第 19 次提及（新提及者）：首次给出 Kaito Epoch 3 的具体起止——11 月 22 日开始、12 月 21 日结束，第四期目前是 TBA 待定；无论增加多少期活动总奖励不变；白皮书标记的 11 月 30 日是目前公开信息里唯一能看到具体日期的 TGE 信号，但不等于代币当天一定上线交易所或进行公开销售；博主选 Primus 来写正是因为 TGE 无锁仓、100% 解锁。乔帮主退休月球收租（@Joensmoon）11/23 18:06 第 20 次提及（新提及者）：Kaito Epoch 3 细节——5046 名创作者入局、奖池 0.30% $PRIM（0.24% 给创作者、0.06% 给 Kaito 质押者）、三语言区各取前 150 名共 450 席、每周期上限 10 篇只算最好的 4 篇，周期 11/22–12/21。迪尔Dir.（@gn_zebraleyuan）第 22 次提及：首次给出 Primus Discord 积分活动参与全流程指南——#rules-verification 频道读规则、BindX & Get Started、答两题、绑定 X 账号，内容积分每周更新。Eden（@Web3Eden01）11/25 22:58 第 23 次提及（新提及者）：AllScale 隐私工资单——FHETransform 技术、TVL 7200 万美元以上、AlphaNet 已上线 Base 链、zkFHE 论文入选 USENIX Security 2026，XP 任务入口 s.kaito.ai/aczttc0。币天天（@xiaofeilong99）11/28 20:11 第 24 次提及（新提及者）：翻了 Primus 的 GitHub——已有针对 Binance 与 OKX OnchainOS 的可验证 Skills，用 zkTLS 对交易所 API 返回数据生成可验证证明、不必公开完整账户数据，支持 Codex、Claude Code、Cursor 等 AI 开发工具；其提到的 Kaito Epoch 3 已开始为重复信息（起止 11 月 22 日–12 月 21 日已记录），不另计。Louis Fok（@FokLouis144）11/29 01:01 第 25 次提及：KAITO 新版 Pulse 用 Primus 的 zkTLS 隐私验证技术验证用户在主流平台的持仓与交易行为，创作者活动伙伴需去 KAITO 面板重新验证 X。Eden（@Web3Eden01）12/01 20:30 第 26 次提及：首次实测 zkTLS 验证币安提现资金来源的场外交易场景，AutoHoG 新测试数据（8 张 RTX 5090、64 位保密转账 90 毫秒、TPS 超 210），Confidential Vault TVL 突破 4400 万美元。Mulight 沐光（@Mulight）12/02 17:22 第 27 次提及（新提及者）：Kaito 上 Primus 最新榜单排名出炉，后续还有第三、四、五季。spark🌟（@spark888）12/02 17:54 第 28 次提及（新提及者）：以川皇钱包地址全透明、被发现其子偷卖币引发 FUD 砸盘为例，讲 Primus 的 zkTLS + FHE 隐私技术能把这类信息藏起来。LiuXing（@ETH116688）12/05 22:32 第 29 次提及：以组件化接入现有生态为主线详解 zkTLS+FHE 机制，附 Kaito 积分任务参与链接。Eden（@Web3Eden01）12/06 15:58 第 30 次提及：详解 Primus 新角度——后量子格密码算法 Aigis-Enc/Aigis-Sig（适配 x86 与 ARM）、把闲置资产放入加密金库后仓位波动对外不可见；跑节点可在 Base、HashKey Chain 经白名单准入接入，靠 TEE 硬件级保护在隐私网络中获得收益。YeFan 叶凡（@yaoyaogm）12/07 14:21 第 31 次提及：详解后量子密码技术积累——郁昱教授团队格密码研究、自研算法 Aigis-Enc/Aigis-Sig 与 SPHINCS-Alpha、PQMagic 后量子密码工具箱（官方测试称部分算法性能接近 liboqs 两倍），并布局 GPU 与 FPGA 硬件加速。SuperLeo（@Big_Tea_Rice）12/07 19:13 第 32 次提及：作者称 Primus 第二期拿到第 42 名、第三期参与者依然很多且预计还会有第四期，并介绍其后量子密码进展（Aigis-enc/Aigis-sig、PQMagic 已支持 ML-KEM、ML-DSA、SLH-DSA，并涉及 GPU/FPGA 加速）。每日空投（@yujuhao）12/08 14:16 第 33 次提及：以研究、工程、硬件三层拆解 Primus 后量子密码机制（Aigis-enc/Aigis-sig、PQMagic、FPGA 加速），附 Kaito 入口。Eden（@Web3Eden01）12/10 15:58 第 34 次提及：把 @primus_labs 参与的 PQMagic 代码库拉到本地编译测试，ML-KEM 与 ML-DSA 六组参数全部跑通，单比特篡改原文或签名均被验签拒绝；文中还称 Primus 团队用最多 10240 个 AMD EPYC 核心运算 3.5 天、累积约 6.81x10^16 次椭圆曲线群运算破解 secp112k1，并明确这不等于击穿比特币的 secp256k1。累计 34 次提及、17 人提及。未给 CA。Primus 第 51 次提及：SuperLeo 提醒 Primus（@primus_labs）Kaito Epoch 3 创作者活动今日（2026-12-21）最后一天、今日收官，参与者抓紧最后时间；Discord 公告称 Primus Community XP 将在 12 月 31 日正式结束（后续时间节点 TG 文本截断未读到）。",
+   "last_seen_iso": "2026-12-21T18:14:05+08:00",
+   "summary": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。Cheeezzyyyy（@0xCheeezzyyyy）22:07 转推深度拆解。币胜客（@Feng_btc）22:43 第 2 次提及，补上参与角度：与 Kaito 的创作者活动 Epoch 2 进行中到 11 月 21 日，总奖励 0.3% $PRIM，分英文/中文/韩文榜、前 450 名创作者可分；也可以做 Primus Points 每周 zkTLS 验证任务拿 XP 博后期空投；并透露 Primus 已融资 950 万美元，代币是 $PRIM。每日空投/New Airdrop🪂（@yujuhao）11/12 10:40 第 3 次提及：还在纠结怎么参与 @primus_labs？直接上 AlphaNet 做任务拿积分，教程来了——Primus 用 zkTLS 验证真实身份和活动记录、不暴露原始隐私数据，积分是 Reputation Score；官方还没确认空投，但早期参与通常更有优势；操作：连接 EVM 钱包（建议用独立钱包）、安装 Primus 浏览器扩展（Chrome）、准备少量 Base ETH，做 Identity Profile / Platform Activities / Agentic Era 三类 zkTLS 验证任务拿 Reputation Score 积分。YeFan 叶凡（@yaoyaogm）11/12 18:02 第 4 次提及：@primus_labs 在 BSC 上线 Confidential Vault，用 zkFHE 做加密层——把 $U 或 USDT 1:1 换成加密版 $EU，既能私下转账，也能直接存进机密金库继续吃 Unitas 的收益；个人仓位大小全程加密，资金按批次（约每 8 小时）汇总后投入底层策略；首月上线时有联合激励，Score 机制也在跑。LiuXing（@ETH116688）11/13 17:27 第 5 次提及：讨论 @primus_labs 隐私保护 + 可验证性的链下金融信息基础设施——银行有客户隐私、交易记录、商业关系，不可能全部暴露在公开链上，但资金是否真实、数据是否可信、交易是否合规又需要有办法证明；让机构数据不必全部公开也能证明真实可信，如果未来 RWA 和机构级金融要大规模上链，这类基础设施可能比单纯提高 TPS 更值得关注；并给出 Primus XP 入口（Kaito）。Cheeezzyyyy（@0xCheeezzyyyy）11/13 19:01 第 6 次提及（转推 SpiceXR 拆解 Primus）：zkTLS + zkFHE 机构级隐私基础设施，做隐私信贷、保密支付、储备验证，早期应用有 ZKredit 与 AllScale 保密薪资。鱼泡泡（@yupaopao0）11/16 12:36 第 7 次提及（新提及者）：转推介绍新产品 Primus Confidential Finance——隐私转账与链上收益，入口 dapp.primuslabs.xyz，Primus 联合 Unitas、United Stables 三方合作发布。鱼泡泡 11/16 12:55 第 8 次提及：官方积分活动（s.kaito.ai/sSTvgQe）——28 个任务各 10 分共 280 分，安装官方浏览器扩展并验证账号所有权（X/TikTok/GitHub/Spotify 等），每次验证约 0.000035 Base ETH + gas。星辰（@xinchne_eth）11/16 14:25 第 9 次提及（新提及者）：转推同一官方公告——Primus Confidential Finance，隐私转账与链上收益，入口 dapp.primuslabs.xyz。币胜客（@Feng_btc）11/16 22:06 第 10 次提及：转推同一官方公告——Primus Confidential Finance（隐私转账+链上收益），联合 Unitas、United Stables，基于 FHE 技术、上线 BNB Chain。卡片入口保持 dapp.primuslabs.xyz。YeFan 叶凡（@yaoyaogm）11/17 17:15 第 11 次提及：Primus Pay 把 Web3 加密货币转账直接延伸到 Web2 社交平台——目前已支持 X、TikTok、Google 账号以及小红书（Rednote），给别人转账不再需要提前索要钱包地址，输入对方对应平台的用户名或邮箱、选平台即可发送加密货币；收款方通过对应社交账号完成验证就能领取资金、再提取到自己的钱包；还支持批量发送，适合社区奖励、创作者打赏、活动奖金发放等场景。KunKun空投导师（@knknzi0001）11/17 18:49 第 12 次提及（新提及者）：完整拆解 Primus 积分任务四步流程：装插件连钱包、选认证生成 zkTLS 证明、凭证上链、去 AlphaNet 攒积分；插件 v0.3.0 新增 Achievements 积分系统，积分已全部迁移至 AlphaNet。SuperLeo（@Big_Tea_Rice）11/18 17:00 第 13 次提及（新提及者）：介绍 11 月 13 日发布的 AutoHoG 技术进展——自动设计多输入多输出自定义门合并子电路、减少重复 Bootstrapping，8 张 RTX 5090 上 64 位机密转账延迟约 90ms、吞吐超 210 TPS、整数运算逐字节一致；另有 zkTLS 验证链下数据、FHE 加密状态计算、Confidential Finance 布局。0xCarl_（@0xCarl_）11/19 18:51 第 14 次提及（新提及者）：原创深度拆解 AutoHoG 具体机制——自动设计多输入多输出大门、合并子电路折叠成一次自举，8 张 RTX 5090 上 64 位机密传输约 90ms、吞吐超 210 次/秒，全程整数运算、逐节点字节级一致，适合共识与可验证场景。SuperLeo（@Big_Tea_Rice）11/20 16:08 第 15 次提及：谈 Primus zkTLS 按需披露与 Primus x Cournot 合作——把可验证的网页证据引入预测市场、作为争议裁决依据；并提醒 Kaito 二期明天（11 月 21 日）结束。0xCarl_（@0xCarl_）11/20 19:55 第 16 次提及：积分活动新增 Proof of Creation 任务——海螺、剪映、即梦三平台的创作记录可用 zkTLS 验证，三个任务合计 30 XP；流程为连 EVM 钱包、装官方浏览器插件、去 Agentic Era 里找对应任务、登录用过的平台、点 Verify Now 跑 zkTLS、付 Base 链 gas。KunKun空投导师 🟨（@knknzi0001）11/20 23:07 第 17 次提及：长文拆解 Primus 的储备证明（PoR）——主流 PoR 只是静态快照、只证明链上不证明链下、靠自愿展示；Primus 用 zkTLS 实时拉取交易所与托管账户数据生成可验证证明，PoR 产品已验证 4,730 万美元储备、集成小于 5 天，官方简报口径累计 7,200 万美元 TVL、10+ 家付费企业客户；另给出 XP 任务入口 understand.primuslabs.xyz。Louis Fok（@FokLouis144）11/21 23:57 第 18 次提及（新提及者，Kaito 作业进展盘点）：Primus 第二阶段 11 月 21 日结束、第三阶段大概率直接开启，没写满 4 篇的记得提交。迪尔Dir.（@gn_zebraleyuan）11/23 11:02 第 19 次提及（新提及者）：首次给出 Kaito Epoch 3 的具体起止——11 月 22 日开始、12 月 21 日结束，第四期目前是 TBA 待定；无论增加多少期活动总奖励不变；白皮书标记的 11 月 30 日是目前公开信息里唯一能看到具体日期的 TGE 信号，但不等于代币当天一定上线交易所或进行公开销售；博主选 Primus 来写正是因为 TGE 无锁仓、100% 解锁。乔帮主退休月球收租（@Joensmoon）11/23 18:06 第 20 次提及（新提及者）：Kaito Epoch 3 细节——5046 名创作者入局、奖池 0.30% $PRIM（0.24% 给创作者、0.06% 给 Kaito 质押者）、三语言区各取前 150 名共 450 席、每周期上限 10 篇只算最好的 4 篇，周期 11/22–12/21。迪尔Dir.（@gn_zebraleyuan）第 22 次提及：首次给出 Primus Discord 积分活动参与全流程指南——#rules-verification 频道读规则、BindX & Get Started、答两题、绑定 X 账号，内容积分每周更新。Eden（@Web3Eden01）11/25 22:58 第 23 次提及（新提及者）：AllScale 隐私工资单——FHETransform 技术、TVL 7200 万美元以上、AlphaNet 已上线 Base 链、zkFHE 论文入选 USENIX Security 2026，XP 任务入口 s.kaito.ai/aczttc0。币天天（@xiaofeilong99）11/28 20:11 第 24 次提及（新提及者）：翻了 Primus 的 GitHub——已有针对 Binance 与 OKX OnchainOS 的可验证 Skills，用 zkTLS 对交易所 API 返回数据生成可验证证明、不必公开完整账户数据，支持 Codex、Claude Code、Cursor 等 AI 开发工具；其提到的 Kaito Epoch 3 已开始为重复信息（起止 11 月 22 日–12 月 21 日已记录），不另计。Louis Fok（@FokLouis144）11/29 01:01 第 25 次提及：KAITO 新版 Pulse 用 Primus 的 zkTLS 隐私验证技术验证用户在主流平台的持仓与交易行为，创作者活动伙伴需去 KAITO 面板重新验证 X。Eden（@Web3Eden01）12/01 20:30 第 26 次提及：首次实测 zkTLS 验证币安提现资金来源的场外交易场景，AutoHoG 新测试数据（8 张 RTX 5090、64 位保密转账 90 毫秒、TPS 超 210），Confidential Vault TVL 突破 4400 万美元。Mulight 沐光（@Mulight）12/02 17:22 第 27 次提及（新提及者）：Kaito 上 Primus 最新榜单排名出炉，后续还有第三、四、五季。spark🌟（@spark888）12/02 17:54 第 28 次提及（新提及者）：以川皇钱包地址全透明、被发现其子偷卖币引发 FUD 砸盘为例，讲 Primus 的 zkTLS + FHE 隐私技术能把这类信息藏起来。LiuXing（@ETH116688）12/05 22:32 第 29 次提及：以组件化接入现有生态为主线详解 zkTLS+FHE 机制，附 Kaito 积分任务参与链接。Eden（@Web3Eden01）12/06 15:58 第 30 次提及：详解 Primus 新角度——后量子格密码算法 Aigis-Enc/Aigis-Sig（适配 x86 与 ARM）、把闲置资产放入加密金库后仓位波动对外不可见；跑节点可在 Base、HashKey Chain 经白名单准入接入，靠 TEE 硬件级保护在隐私网络中获得收益。YeFan 叶凡（@yaoyaogm）12/07 14:21 第 31 次提及：详解后量子密码技术积累——郁昱教授团队格密码研究、自研算法 Aigis-Enc/Aigis-Sig 与 SPHINCS-Alpha、PQMagic 后量子密码工具箱（官方测试称部分算法性能接近 liboqs 两倍），并布局 GPU 与 FPGA 硬件加速。SuperLeo（@Big_Tea_Rice）12/07 19:13 第 32 次提及：作者称 Primus 第二期拿到第 42 名、第三期参与者依然很多且预计还会有第四期，并介绍其后量子密码进展（Aigis-enc/Aigis-sig、PQMagic 已支持 ML-KEM、ML-DSA、SLH-DSA，并涉及 GPU/FPGA 加速）。每日空投（@yujuhao）12/08 14:16 第 33 次提及：以研究、工程、硬件三层拆解 Primus 后量子密码机制（Aigis-enc/Aigis-sig、PQMagic、FPGA 加速），附 Kaito 入口。Eden（@Web3Eden01）12/10 15:58 第 34 次提及：把 @primus_labs 参与的 PQMagic 代码库拉到本地编译测试，ML-KEM 与 ML-DSA 六组参数全部跑通，单比特篡改原文或签名均被验签拒绝；文中还称 Primus 团队用最多 10240 个 AMD EPYC 核心运算 3.5 天、累积约 6.81x10^16 次椭圆曲线群运算破解 secp112k1，并明确这不等于击穿比特币的 secp256k1。累计 34 次提及、17 人提及。未给 CA。Primus 第 52 次提及：YeFan 准备最后提交一篇 Primus（@primus_labs）推文时发现 Kaito 登录掉线且邮箱无法换绑，正联系客服；博主称 Primus 已进行 3 季、看日程似乎还有第四季，并提到 BNB 新链下个月测试（TG 文本截断，后续未读到、未经官方核实）。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -36793,6 +36815,15 @@
      "text_zh": "Primus @primus_labs  重要提醒！\n今天 Kaito Epoch 3 最后一天了\n参与的朋友记得抓紧最后时间\n\n另外Discord 社区刚刚也发布了一则重要公告\nPrimus Community XP 将在 12 月 31 日正式结束\n\n几个时间节点整理一下：\n\n1️⃣ Kaito Epoch 3 今日收官\n\n今天是本轮创作者活动的最后一天…",
      "text_en": "",
      "url": "https://x.com/Big_Tea_Rice/status/2134918085518012530"
+    },
+    {
+     "id": "tg-978004314",
+     "who_name": "YeFan 叶凡",
+     "who_id": "@yaoyaogm",
+     "time": "2026-12-21T18:14:05+08:00",
+     "text_zh": "不敢相信！ Kaito 邮箱居然没有换绑的功能~\n\n今天准备最后提交一篇 @primus_labs 的推文，发现Kaito登录掉了， 以前用了个QQ靓号的邮箱，现在不想续费了~ 想换绑，现在正在发邮件给Kaito客服邮箱~\n\nPrimus 已经进行了3季了，看日程表似乎是还有第四季！巧合的是 BNB的新链也会在下个月进行测试，…",
+     "text_en": "",
+     "url": "https://x.com/yaoyaogm/status/2134955546549584324"
     }
    ]
   },
@@ -46859,7 +46890,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-18T18:59:14+08:00",
@@ -48175,12 +48206,12 @@
    "official_handle": "@RallyOnChain",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 2,
-   "authors": 2,
+   "score": 9,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-12-20T18:35:12+08:00",
-   "last_seen_iso": "2026-12-20T19:36:01+08:00",
-   "summary": "RallyOnChain 第 2 次提及：Inner Circle 开始招创作者，入口 app.rally.fun/profile 申请，CEO @SergioSharky 亲自审核、48 小时内出结果，通过后主页带认证标；创作者自定推广报价，项目方按领域与报价挑人发邀请，推广费经 Rally 支付。官方号 @RallyOnChain，原帖未给 ticker 或 CA。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-21T18:46:39+08:00",
+   "summary": "RallyOnChain 第 3 次提及：博主 YeFan 称已正式加入 @RallyOnChain Inner Circle、即将开启新旅程，并称该活动仍在进行；入口 app.rally.fun/ic/yaoyaogm（博主邀请链接），官方号 @RallyOnChain，原帖未给 ticker 或 CA。累计 3 次提及、3 人提及。",
    "handles": [
     {
      "name": "币天天",
@@ -48189,6 +48220,10 @@
     {
      "name": "Kithe",
      "id": "@kuk47377341"
+    },
+    {
+     "name": "YeFan 叶凡",
+     "id": "@yaoyaogm"
     }
    ],
    "tags": [
@@ -48213,6 +48248,15 @@
      "text_zh": "好久没关注 Rally 了，上次参与嘴撸还是暑假呢\n\n现在他们（@RallyOnChain）的 Inner Circle 开始招创作者了，平时做嘴撸、写内容发帖的兄弟可以顺手去申一下\n\n我看这两天中文区已经有不少兄弟晒通过了\n\n点下面的链接进个人主页就能申请\n\nRally 的 CEO @SergioSharky 亲自一个个审，不是谁都能进\n\n提交后 48 小时内出结果\n\n过了主页会多一个 Inner Circle 的认证标\n\n接推广报多少钱自己定\n\n项目方看你平时写哪一块、报价多少，再挑人发邀请\n\n推广费也是项目方通过 Rally 付给你\n\n链接：http://app.rally.fun/profile/\nhttps://x.com/SergioSharky/status/2133306099440722076",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2134613785432183236"
+    },
+    {
+     "id": "tg-978004318",
+     "who_name": "YeFan 叶凡",
+     "who_id": "@yaoyaogm",
+     "time": "2026-12-21T18:46:39+08:00",
+     "text_zh": "我已经正式加入 @RallyOnChain Inner Circle！\n\n即将开启新的旅程，这个活动依旧在进行哦\n\nhttps://app.rally.fun/ic/yaoyaogm",
+     "text_en": "",
+     "url": "https://x.com/yaoyaogm/status/2134963746770735263"
     }
    ]
   },
@@ -49051,7 +49095,7 @@
   {
    "slug": "statics",
    "name": "Statics",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Statics",
    "official_handle": "",
@@ -49084,6 +49128,82 @@
      "url": "https://x.com/crypto_linn/status/2134946433342341510"
     }
    ]
+  },
+  {
+   "slug": "project-785",
+   "name": "咕咕嘎嘎",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=咕咕嘎嘎",
+   "official_handle": "",
+   "ticker": null,
+   "ca": "0x2142162f97af0800521478722c650450d7507777",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-21T19:10:11+08:00",
+   "last_seen_iso": "2026-12-21T19:10:11+08:00",
+   "summary": "高风险：抖音热门 IP 咕咕嘎嘎 的 meme 代币，博主称每天都能刷到该 IP 并给出完整 CA；原帖未给官方号、ticker、官网或机制，交易前经官方渠道核对 CA、勿买仿冒盘。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "RK_Rocky",
+     "id": "@RK_Bitcoin"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004324",
+     "who_name": "RK_Rocky",
+     "who_id": "@RK_Bitcoin",
+     "time": "2026-12-21T19:10:11+08:00",
+     "text_zh": "抖音两个热门 iP 我每天都能刷到\n\n#咕咕嘎嘎\n\n0x2142162f97af0800521478722c650450d7507777\n\n#奶蛙\n\n0xa184d5ad47c9e756117c6590371bee0d0d477777",
+     "text_en": "",
+     "url": "https://x.com/RK_Bitcoin/status/2134969672818966780"
+    }
+   ]
+  },
+  {
+   "slug": "project-786",
+   "name": "奶蛙",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=奶蛙",
+   "official_handle": "",
+   "ticker": null,
+   "ca": "0xa184d5ad47c9e756117c6590371bee0d0d477777",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-21T19:10:11+08:00",
+   "last_seen_iso": "2026-12-21T19:10:11+08:00",
+   "summary": "高风险：抖音热门 IP 奶蛙 的 meme 代币，博主称每天都能刷到该 IP 并给出完整 CA；原帖未给官方号、ticker、官网或机制，交易前经官方渠道核对 CA、勿买仿冒盘。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "RK_Rocky",
+     "id": "@RK_Bitcoin"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004324",
+     "who_name": "RK_Rocky",
+     "who_id": "@RK_Bitcoin",
+     "time": "2026-12-21T19:10:11+08:00",
+     "text_zh": "抖音两个热门 iP 我每天都能刷到\n\n#咕咕嘎嘎\n\n0x2142162f97af0800521478722c650450d7507777\n\n#奶蛙\n\n0xa184d5ad47c9e756117c6590371bee0d0d477777",
+     "text_en": "",
+     "url": "https://x.com/RK_Bitcoin/status/2134969672818966780"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -49109,9 +49229,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX、TAC、Vein、doge.gay、Decohereproof、Solana Classic、Afterparty、DYLI、quantum-inscriptions、Statics",
-   "当前热度最高：Primus（指数 27，51 次提及）",
-   "雷达累计追踪 785 个项目、2639 次有效提及（快照 2026-12-21 17:39）"
+   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX、TAC、Vein、doge.gay、Decohereproof、Solana Classic、Afterparty、DYLI、quantum-inscriptions、Statics、咕咕嘎嘎、奶蛙",
+   "当前热度最高：Primus（指数 26，52 次提及）",
+   "雷达累计追踪 787 个项目、2645 次有效提及（快照 2026-12-21 19:12）"
   ]
  }
 }
