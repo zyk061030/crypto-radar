@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-21T20:28:20+08:00",
+ "generated_at_iso": "2026-12-21T23:01:29+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -11652,12 +11652,12 @@
    "official_handle": "@openhypecom",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 6,
-   "authors": 4,
+   "score": 6,
+   "mentions": 7,
+   "authors": 5,
    "first_seen_iso": "2026-11-30T04:22:59+08:00",
-   "last_seen_iso": "2026-12-21T11:08:33+08:00",
-   "summary": "OpenHype 是新项目：Hyperliquid 上的 TCG 抽卡平台。Daaa（@0xDaaa）11/30 04:22 发帖挖出（第 1 次提及，雷达首次收录）：抽卡玩法外设对战环节、比赛抽卡赢家通吃，排行榜后续上线，邀请链接首充多 5%；@okx 官方此前亦有互动、可能下周有动作。官方账号 @openhypecom（原帖点名），卡片链接直链官方号。官网 openhype.com。无 ticker / CA。SuperLeo（@Big_Tea_Rice）11/30 13:15 第 2 次提及（新提及者）：X layer 卡牌项目零撸玩法（openhype.com 活动页任务+登记）。frank（@Gunzvzz）11/30 19:26 第 3 次提及（新提及者）：已在 X Layer 上线、首个原生 TCG 项目；每抽一张卡对应金库里一张真实卡片，可保留、出售或寄回家，附开包入口。SuperLeo（@Big_Tea_Rice）12/03 22:11 第 4 次提及：Super Nova Party 卡包活动，完成社交任务、注册、选卡分享、提交链接领卡包，另抽宝可梦卡与 50 盒补充包。白日梦想家（@timliu92）12/03 22:58 第 5 次提及（新提及者）：参与 Super Nova Party 卡包活动。累计 5 次提及、4 人提及。OpenHype Love Pack 圣诞活动 12 月 23 日 23:59 UTC 截止：关注 @openhypecom、点赞转发置顶视频、回复用户名并标记 2 位朋友、在 openhype.com/christmas-party 提交 X 主页参与，12 月 24 日抽 250 名获奖者。",
+   "last_seen_iso": "2026-12-21T20:29:11+08:00",
+   "summary": "OpenHype 是新项目：Hyperliquid 上的 TCG 抽卡平台。Daaa（@0xDaaa）11/30 04:22 发帖挖出（第 1 次提及，雷达首次收录）：抽卡玩法外设对战环节、比赛抽卡赢家通吃，排行榜后续上线，邀请链接首充多 5%；@okx 官方此前亦有互动、可能下周有动作。官方账号 @openhypecom（原帖点名），卡片链接直链官方号。官网 openhype.com。无 ticker / CA。SuperLeo（@Big_Tea_Rice）11/30 13:15 第 2 次提及（新提及者）：X layer 卡牌项目零撸玩法（openhype.com 活动页任务+登记）。frank（@Gunzvzz）11/30 19:26 第 3 次提及（新提及者）：已在 X Layer 上线、首个原生 TCG 项目；每抽一张卡对应金库里一张真实卡片，可保留、出售或寄回家，附开包入口。SuperLeo（@Big_Tea_Rice）12/03 22:11 第 4 次提及：Super Nova Party 卡包活动，完成社交任务、注册、选卡分享、提交链接领卡包，另抽宝可梦卡与 50 盒补充包。白日梦想家（@timliu92）12/03 22:58 第 5 次提及（新提及者）：参与 Super Nova Party 卡包活动。累计 5 次提及、4 人提及。OpenHype Christmas Party 已上线，总奖励 60,000 美元：12 月 21–23 日（UTC）抽 250 个价值 10 美元的 Love Pack，12 月 21–25 日开付费卡包可分 57,500 USDT，入口 openhype.com/christmas-party；付费开包有成本、分配规则未说明，参与前先核对官方号 @openhypecom。",
    "handles": [
     {
      "name": "0xDaaa",
@@ -11678,6 +11678,10 @@
     {
      "name": "frank",
      "id": "@Gunzvzz"
+    },
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
     }
    ],
    "tags": [
@@ -11738,6 +11742,15 @@
      "text_zh": "OpenHype Love Pack 圣诞活动 12 月 23 日 23:59 UTC 截止：关注 @openhypecom、点赞转发置顶视频、回复用户名并标记 2 位朋友、在 openhype.com/christmas-party 提交 X 主页参与，12 月 24 日抽 250 名获奖者。",
      "text_en": "🎁 Love Pack giveaway ends Dec 23, 23:59 UTC\n\n1. Follow @openhypecom\n2. Like & repost the pinned video\n3. Reply to it with your OpenHype username and tag 2 friends\n4. Submit your X profile at https://openhype.com/christmas-party\n\nOne entry per person. We'll draw 250 winners on Dec 24.",
      "url": "https://x.com/Gunzvzz/status/2134848458041557380"
+    },
+    {
+     "id": "tg-978004345",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-21T20:29:11+08:00",
+     "text_zh": "OpenHype Christmas Party 已上线，总奖励 60,000 美元：12 月 21–23 日（UTC）抽 250 个价值 10 美元的 Love Pack，12 月 21–25 日开付费卡包可分 57,500 USDT，入口 openhype.com/christmas-party；付费开包有成本、分配规则未说明，参与前先核对官方号 @openhypecom。",
+     "text_en": "🎁 We packed $60,000 in rewards into that little red box.\nOpenHype's Christmas Party is LIVE! 🎄\n\nDec 21–23 (UTC)\nEnter to win one of 250 Love Packs worth $10 each.\nDec 21–25 (UTC)\nOpen paid packs to earn a share of 57,500 USDT.\n\nJoin the party 👇\nhttps://openhype.com/christmas-party",
+     "url": "https://x.com/yujuhao/status/2134989540159029332"
     }
    ]
   },
@@ -40614,11 +40627,11 @@
    "ticker": "$predict",
    "ca": null,
    "score": 4,
-   "mentions": 44,
+   "mentions": 45,
    "authors": 8,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
-   "last_seen_iso": "2026-12-20T22:48:59+08:00",
-   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 44 次提及：博主预测多场 NBA 并号召来 predict 玩，周末有 1 万美元奖池。",
+   "last_seen_iso": "2026-12-21T21:18:44+08:00",
+   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 45 次提及：S2 第七周大使积分已公布，Asher 拿 5000 多分、排名由第六周第一掉到第四；第 7 周总发放 870 万积分，博主称 S2 拿分比 S1 难、$PREDICT 代币赋能后或更卷；平台个人设置新增猫猫头像、榜单未设头像者随机分配。",
    "handles": [
     {
      "name": "Asher_0210",
@@ -41065,6 +41078,15 @@
      "text_zh": "GPT 6.3 Astra 这么强，拿它预测下明儿热度比较高的几场 NBA，测测实力，记得来 predict 玩，周末还有 1 万美元将池呢。\n\n第一场：04:30｜火箭客场挑战猛龙\n\n猛龙上场赢勇士，整个下半场居然没用一个正牌中锋。明天巴恩斯、伦纳德继续缺阵，珀尔特尔出战成疑。火箭这边近 11 场赢了 9 场，刚刚又血洗灰熊 27 分。\n\n预测：火箭 胜 猛龙\n\n第二场：07:00｜国王客场挑战热火\n\n热火近 18 场赢了 15 场，国王整个赛季才赢了 4 场。小萨上场虽然拿到 22 分 19 篮板，但明天面对字母哥和阿德巴约，内线还能占到多少便宜？这场最没悬念，看好热火三节打卡。\n\n预测：热火 胜 国王  \n\n第三场：08:00｜马刺客场挑战鹈鹕\n\n马刺刚爆冷输给公牛，鹈鹕恐怕要成为出气筒了。福克斯伤缺确实影响马刺的进攻，但文班亚马本赛季场均 32 分、3.7 次盖帽。鹈鹕刚刚三连败，上一场打国王命中率都不到 40%。明天最想看锡安和文班在篮下的对决。\n\n预测：马刺 胜 鹈鹕\n\n08:00｜雷霆客场挑战老鹰\n\n这场想搏个冷门。上次交手，亚历山大在场 36 分钟，雷霆净胜 12 分；下场休息不到 12 分钟，雷霆净负 17 分。现在好了，霍姆格伦、杰威、卡鲁索打不了，场均 17.2 分的米切尔又赛季报销。老鹰虽然背靠背作战，自己也缺了不少主力，但雷霆这套残阵，亚历山大怕是连休息都不敢休息。\n\n预测：老鹰 胜 雷霆\n\n09:00｜活塞客场挑战凯尔特人\n\n塔图姆最近有点猛，连续 3 场 35+，绿军上场更是扔进了 28 记三分。反观活塞，康宁汉姆继续缺阵，杜伦也不一定能打。上次交手活塞半场领先 8 分，最终却输了 14 分。这场甚至可以看看绿军下半场的表现。\n\n预测：凯尔特人 胜 活塞\n\n09:00｜勇士客场挑战雄鹿\n\n勇士客场 4 胜 11 负，雄鹿主场 4 胜 11 负。勇士三连败，雄鹿六连败。好消息是，明天终于有一支球队能结束连败了。雄鹿近 10 场场均丢 121.4 分，勇士难得碰到这么好的机会。不过库里和追梦都出战成疑，库里打就看勇士，不打就看雄鹿。\n\n预测：勇士 胜 雄鹿（库里出战）",
      "text_en": "",
      "url": "https://x.com/Asher_0210/status/2134662346576703704"
+    },
+    {
+     "id": "tg-978004348",
+     "who_name": "Asher",
+     "who_id": "@Asher_0210",
+     "time": "2026-12-21T21:18:44+08:00",
+     "text_zh": "predict S2 赛季第七周大使积分已公布，拿了 5000 积分出头，前几名竞争有点子激烈，第六周还是第一名，第七周直接掉到第四名了。\n\n恭喜小 C @0xXIAOc 登顶；猴哥 @web3houzi 与女王 @love_doge123 依旧稳定前三名。哈哈，这周打算再多找角度超过你们！\n\n积分发放方面，第 7 周总发放 870 万，别看着周总积分奔着 900 万去了，但相比于 S1，S2 拿分是真的难，不想相信之后 $PREDICT 上了代币赋能之后会有多卷。 \n \n今晚看到 predict 上更新了一个小功能，个人设置里系统头像换成了很多可爱的猫猫头像，比之前默认头像舒服多了。看了下榜单上没有设置头像的会随机分配一个，哈哈哈，现在榜单看着好炫酷。\n\nPS：榜单前五名太猛了吧，100 多万积分了，并且还都是盈利的，继续优化 AI 策略去了。",
+     "text_en": "",
+     "url": "https://x.com/Asher_0210/status/2135002017135485140"
     }
    ]
   },
@@ -46148,7 +46170,7 @@
    "official_handle": "@PrimordiaInk",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 5,
    "first_seen_iso": "2026-12-17T12:36:01+08:00",
@@ -46763,7 +46785,7 @@
    "official_handle": "@try_quotai",
    "ticker": "$QUOTA",
    "ca": "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump",
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-18T10:41:55+08:00",
@@ -47385,12 +47407,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 19,
-   "mentions": 7,
+   "score": 20,
+   "mentions": 8,
    "authors": 6,
    "first_seen_iso": "2026-12-19T10:53:01+08:00",
-   "last_seen_iso": "2026-12-20T00:34:25+08:00",
-   "summary": "OneKey 第 7 次提及：圣诞空投已开始，玩小游戏通关后给官推点赞、评论、转发即可参加抽奖，官方号 @OneKeyHQ，入口 onekey.so/campaign/lore-drop（帖中链接带邀请参数），无 ticker、CA。累计 7 次提及、6 人提及。",
+   "last_seen_iso": "2026-12-21T21:58:49+08:00",
+   "summary": "OneKey 第 8 次提及：Lore Drop 圣诞活动上万份礼品含旗舰硬件钱包，约 3000 个白名单账号可直接领取、先到先得，每人可再送 3 位朋友；另可玩彩蛋游戏参加抽奖，每 48 小时从完成游戏奖励任务的玩家中抽奖并公布名单，无 ticker、CA。累计 8 次提及、6 人提及。",
    "handles": [
     {
      "name": "Kithe",
@@ -47484,6 +47506,15 @@
      "text_zh": "OneKey 圣诞空投开始了 🎄 用我的链接来玩小游戏，通关游戏，再给官推点赞、评论、转发，就能参加抽奖 👇 #OneKey #OneKeyLoreDrop @OneKeyHQ\nhttps://onekey.so/campaign/lore-drop/?r=6PRB35RM",
      "text_en": "",
      "url": "https://x.com/zx23884486/status/2134326487419605139"
+    },
+    {
+     "id": "tg-978004354",
+     "who_name": "SuperLeo",
+     "who_id": "@Big_Tea_Rice",
+     "time": "2026-12-21T21:58:49+08:00",
+     "text_zh": "OneKey Lore Drop 来了 🎄 致 Crypto 推特的靓仔靓妹\n\n市场虽冷，上万份圣诞好礼先暖场，包含旗舰硬件钱包等惊喜。\n\n约 3,000 个白名单账号可直接领取，先到先得，每人还能再送 3 位朋友！\n\n你也可以玩我们的彩蛋游戏，参加抽奖！节日期间，我们每 48 小时从完成游戏奖励任务的玩家中抽出中奖者，并公布名单。\n\n现在领取 👇",
+     "text_en": "",
+     "url": "https://x.com/Big_Tea_Rice/status/2135012110669369629"
     }
    ]
   },
@@ -49239,7 +49270,7 @@
   {
    "slug": "scrapcage",
    "name": "ScrapCage",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=ScrapCage",
    "official_handle": "",
@@ -49273,6 +49304,43 @@
      "url": "https://x.com/jonze100/status/2134982471687045163"
     }
    ]
+  },
+  {
+   "slug": "tori-finance",
+   "name": "Tori Finance",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Tori%20Finance",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-21T22:59:03+08:00",
+   "last_seen_iso": "2026-12-21T22:59:03+08:00",
+   "summary": "Tori Finance（官方号 @tori_finance）把机构级链下 carry 收益带到链上美元，帖中称其维持约 10-11% APY，并拆解稳定币收益来源的四类取舍；原帖未给 ticker、CA 或参与入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Cheeezzyyyy",
+     "id": "@0xCheeezzyyyy"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004373",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@0xCheeezzyyyy",
+     "time": "2026-12-21T22:59:03+08:00",
+     "text_zh": "Tori Finance（官方号 @tori_finance）把机构级链下 carry 收益带到链上美元，帖中称其维持约 10-11% APY，并拆解稳定币收益来源的四类取舍；原帖未给 ticker、CA 或参与入口。",
+     "text_en": "How @tori_finance Holds ~10–11% APY by Bringing Institutional Offchain Carry to Onchain Dollars\n\nMost of the $300B+ stablecoin market earns nothing. The protocols that do pay yield all pull from different sources, each with its own tradeoff.\n\n---\n\nThe four buckets:\n\n+ T-Bill…",
+     "url": "https://x.com/0xCheeezzyyyy/status/2135027262336700918"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -49288,7 +49356,7 @@
     "slug": "onekey",
     "name": "OneKey",
     "archetype": "whitelist · airdrop",
-    "focus_question": "OneKey 第 7 次提及：圣诞空投已开始，玩小游戏通关后给官推点赞、评论、转发即可参加抽奖，官方号 @OneKeyHQ，入口 onekey.so/campaign/lore-drop（帖中链接带邀请参数），无 ticker、CA。"
+    "focus_question": "OneKey 第 8 次提及：Lore Drop 圣诞活动上万份礼品含旗舰硬件钱包，约 3000 个白名单账号可直接领取、先到先得，每人可再送 3 位朋友；另可玩彩蛋游戏参加抽奖，每 48 小时从完成游戏奖励任务的玩家中抽奖并公布名单，无 ticker、CA。"
    },
    {
     "slug": "quantinks",
@@ -49298,9 +49366,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX、TAC、Vein、doge.gay、Decohereproof、Solana Classic、Afterparty、DYLI、quantum-inscriptions、Statics、咕咕嘎嘎、奶蛙、ScrapCage",
+   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX、TAC、Vein、doge.gay、Decohereproof、Solana Classic、Afterparty、DYLI、quantum-inscriptions、Statics、咕咕嘎嘎、奶蛙、ScrapCage、Tori Finance",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 788 个项目、2649 次有效提及（快照 2026-12-21 20:28）"
+   "雷达累计追踪 789 个项目、2653 次有效提及（快照 2026-12-21 23:01）"
   ]
  }
 }
