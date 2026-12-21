@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T02:06:32+08:00",
+ "generated_at_iso": "2026-12-22T03:43:56+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -49446,7 +49446,7 @@
   {
    "slug": "strange-tv",
    "name": "Strange TV",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Strange%20TV",
    "official_handle": "",
@@ -49479,6 +49479,43 @@
      "url": "https://x.com/0xdonchuks/status/2135073840657236375"
     }
    ]
+  },
+  {
+   "slug": "moat",
+   "name": "MOAT",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=MOAT",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T03:42:50+08:00",
+   "last_seen_iso": "2026-12-22T03:42:50+08:00",
+   "summary": "MOAT 是拍卖式代币发行项目，白皮书已公开（moat.tech/whitepaper），原帖未给官方号、ticker 或 CA，参与前先经官网核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Mojito",
+     "id": "@Mojito_cx"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004412",
+     "who_name": "Mojito",
+     "who_id": "@Mojito_cx",
+     "time": "2026-12-22T03:42:50+08:00",
+     "text_zh": "MOAT 是拍卖式代币发行项目，白皮书已公开（moat.tech/whitepaper），原帖未给官方号、ticker 或 CA，参与前先经官网核对。",
+     "text_en": "MOAT: an auction-based token launch\n\nhttps://moat.tech/whitepaper",
+     "url": "https://x.com/Mojito_cx/status/2135098684006371582"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -49504,9 +49541,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444、Nado、Strange TV",
+   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 792 个项目、2658 次有效提及（快照 2026-12-22 02:06）"
+   "雷达累计追踪 793 个项目、2659 次有效提及（快照 2026-12-22 03:43）"
   ]
  }
 }
