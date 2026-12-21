@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T00:06:29+08:00",
+ "generated_at_iso": "2026-12-22T00:58:44+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -3220,7 +3220,7 @@
    "official_handle": "@OrdVibeHQ",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 6,
    "authors": 5,
    "first_seen_iso": "2026-12-07T11:41:36+08:00",
@@ -47244,7 +47244,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-19T00:15:09+08:00",
@@ -49345,7 +49345,7 @@
   {
    "slug": "sector-444",
    "name": "Sector_444",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/Sector_444",
    "official_handle": "@Sector_444",
@@ -49380,6 +49380,42 @@
      "url": "https://x.com/jonze100/status/2135043973689356539"
     }
    ]
+  },
+  {
+   "slug": "nado",
+   "name": "Nado",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/nadoHQ",
+   "official_handle": "@nadoHQ",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T00:56:41+08:00",
+   "last_seen_iso": "2026-12-22T00:56:41+08:00",
+   "summary": "Nado（@nadoHQ，Kraken 团队在 Ink 链做的交易所，现货、永续与借贷共用保证金）开新活动：用提供的虚拟资金操作，奖金名额较少，须先做今年的永续回顾才能进；入口与截止未在原帖可见文本中给出。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "守拙",
+     "id": "@zenyield"
+    }
+   ],
+   "tags": [
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004396",
+     "who_name": "守拙",
+     "who_id": "@zenyield",
+     "time": "2026-12-22T00:56:41+08:00",
+     "text_zh": "这交易所的新活动 参与一下 @nadoHQ \n\n用提供的虚拟资金去操作\n若是闲着没事都可以去玩玩\n奖金还不错 但名额比较少\n难度还是挺大的感觉\n毕竟我几十秒就炸了 哈哈\n\nKraken 团队做的交易所\n在 @inkonchain\n现货 永续和借贷共用保证金\n活动使用的是虚拟资金\n先做今年的永续回顾才能进…",
+     "text_en": "",
+     "url": "https://x.com/zenyield/status/2135056871321203192"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -49405,9 +49441,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444",
+   "今日新上站项目：Sector_444、Nado",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 790 个项目、2654 次有效提及（快照 2026-12-22 00:06）"
+   "雷达累计追踪 791 个项目、2655 次有效提及（快照 2026-12-22 00:58）"
   ]
  }
 }
