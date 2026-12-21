@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-21T11:49:31+08:00",
+ "generated_at_iso": "2026-12-21T12:59:20+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -2170,12 +2170,12 @@
    "official_handle": "@ama_protocol",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 6,
+   "score": 4,
+   "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-12-08T12:15:57+08:00",
-   "last_seen_iso": "2026-12-19T12:14:28+08:00",
-   "summary": "Amadeus Protocol 新项目首提：AMA Hub 任务与推荐机制——被邀者质押 AMA 或支付费用时推荐人才有收益、仅注册不计；入口 amahub.ama.one/quests，第一步打开 Wolfie 做价格查询。K ∆F I（@kafisayz）12/08 12:15 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol，卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/10 12:09 第 2 次提及：披露 800 万美元 pre-seed 与 seed 融资及自报运营数据（月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、逾 200 万个 agent），AMA Hub 与 Amadeus Embed 已上线，底层为 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报。累计 2 次提及、1 人提及。Amadeus Protocol（官方号 @ama_protocol）Hub 已开放使用：无需邀请码、访问码或等候名单，连接钱包后可通过 Wolfie 对话发起跨链 swap，交易须由用户在自有钱包签名批准，未签名资金不动；Wolfie 也可用于查看持仓与比较 BTC 多空。",
+   "last_seen_iso": "2026-12-21T12:34:56+08:00",
+   "summary": "Amadeus Protocol 新项目首提：AMA Hub 任务与推荐机制——被邀者质押 AMA 或支付费用时推荐人才有收益、仅注册不计；入口 amahub.ama.one/quests，第一步打开 Wolfie 做价格查询。K ∆F I（@kafisayz）12/08 12:15 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol，卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/10 12:09 第 2 次提及：披露 800 万美元 pre-seed 与 seed 融资及自报运营数据（月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、逾 200 万个 agent），AMA Hub 与 Amadeus Embed 已上线，底层为 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报。累计 2 次提及、1 人提及。Amadeus Protocol（官方号 @ama_protocol）Hub 的 AI agent 交易量达 1.5 亿美元（博主 KAFI 称），agent 持续交易、交易量仍在攀升，博主以实际使用量而非路线图作为项目进展证明；原帖未给 ticker 与 CA。",
    "handles": [
     {
      "name": "K ∆F I",
@@ -2244,6 +2244,15 @@
      "text_zh": "Amadeus Protocol（官方号 @ama_protocol）Hub 已开放使用：无需邀请码、访问码或等候名单，连接钱包后可通过 Wolfie 对话发起跨链 swap，交易须由用户在自有钱包签名批准，未签名资金不动；Wolfie 也可用于查看持仓与比较 BTC 多空。",
      "text_en": "i've bounced off a lot of trading platforms before placing a single trade\n\n- sign up\n- verify\n- wait for an invite\n- wait some more\n\nso i tried @ama_protocol hub expecting the same\n\nit wasn't\n\nthere's no invite, no access code and no waitlist\nanyone can open it\n\nhere's what i did\n\n↳ connected a wallet\n↳ asked wolfie for a swap\n↳ approved it in 𝗺𝘆 𝗼𝘄𝗻 𝘄𝗮𝗹𝗹𝗲𝘁\n\nthat last part matters to me\nnothing moves unless i sign it\n\nwolfie is hub's chat, so short prompts work best\nlike \"review my positions\" or \"compare long / short bitcoin\"\n\nswaps work across chains too\n\nsetup used to be the part that killed my interest\nhere it's the part that's 𝗺𝗶𝘀𝘀𝗶𝗻𝗴\n\n https://x.com/ama_protocol/status/2132914622659223638/video/1",
      "url": "https://x.com/kafisayz/status/2134140244530446347"
+    },
+    {
+     "id": "tg-978004220",
+     "who_name": "K ∆F I",
+     "who_id": "@kafisayz",
+     "time": "2026-12-21T12:34:56+08:00",
+     "text_zh": "Amadeus Protocol（官方号 @ama_protocol）Hub 的 AI agent 交易量达 1.5 亿美元（博主 KAFI 称），agent 持续交易、交易量仍在攀升，博主以实际使用量而非路线图作为项目进展证明；原帖未给 ticker 与 CA。",
+     "text_en": "ai agents moving $150M isn't a demo anymore\n\nthat's the trading volume on @ama_protocol hub\n\nagents keep trading\nthe number keeps climbing\n\nmost ai agent projects sell you a roadmap\nthis one has 𝘂𝘀𝗮𝗴𝗲\n\nroadmaps are promises\nvolume is 𝗽𝗿𝗼𝗼𝗳\n\nanyone can announce a vision…",
+     "url": "https://x.com/kafisayz/status/2134870201724453317"
     }
    ]
   },
@@ -32006,12 +32015,12 @@
    "official_handle": "@1096361BTC",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 12,
+   "score": 3,
+   "mentions": 13,
    "authors": 9,
    "first_seen_iso": "2026-11-09T21:33:01+08:00",
-   "last_seen_iso": "2026-12-16T20:31:03+08:00",
-   "summary": "MemeBitcoin（@1096361BTC）社区角色更新：按要求参与首个论坛话题，已发放 MBTC #1 角色，获得角色的用户后续有专属奖励（1,096,361）。每日空投（@yujuhao）11/9 21:33 发帖首提挖出（第 1 次提及）。官方号 @1096361BTC（出自原帖）。注意：MBTC 只是社区角色名，不是代币 ticker。无 ticker / CA。第 2 次提及（11/20 21:10，Kithe @kuk47377341，新提及者）：免费抽卡活动——用 X 登录并关注官推、玩一次 MBTC Crack 可开第一包，分享到 X 并填钱包地址可开第二包，入口 raffle.memebitcoin.org。第 3 次提及（11/20 22:58，yae @0x0xyae，新提及者）：晒出已开 MemeBitcoin Alliance 第一个卡包，附个人抽卡链接。第 4 次提及（11/20 22:59，yae）：晒出已开第二个卡包，附新的个人抽卡链接，邀加入 Alliance 成为 Crypto Guardian。第 5 次提及（11/21 10:30，每日空投 @yujuhao）：MBTC 联盟活动上线，首份 ALLIANCE 卡包免费领、内含 MBTC，做 Abstract Chain 链上交互可拿第二包，入口 raffle.memebitcoin.org/alliance。第 6 次提及（11/21 16:20，SuperLeo @Big_Tea_Rice，新提及者）：免费开卡包，X 登录完成两个基础任务即可，开出 34 MBTC 卡，分享可多开一张。第 7 次提及（11/21 20:37，YeFan 叶凡 @yaoyaogm，新提及者）：免费开卡包——项目有 800 万融资、开出的代币要等 TGE 才能交易，加入联盟领第一个卡包、分享到 X 领第二包、邀好友拿更多卡包，入口 raffle.memebitcoin.org。第 8 次提及（11/22 17:11，Crypto 黑（定投BTC），新提及者）：介绍免费开盒——用 X 链接完成任务，一共可以开两次盒子，第一个是注册给的，第二个要发推提交推文链接，入口 raffle.memebitcoin.org/alliance。第 9 次提及（11/23 18:01，Mojito @Mojito_cx，新提及者）：1,096,361，1BTC = 1MBTC，注册入口 memebitcoin.org。第 10 次提及（11/23 23:46，frank @Gunzvzz，新提及者）：已开 MemeBitcoin Alliance 首个卡包，抽奖入口 raffle.memebitcoin.org。第 11 次提及（每日空投 @yujuhao）：开了几个 Alliance 卡包，拿了 25,223 个 MBTC，还给了抽奖入口 raffle.memebitcoin.org。累计 11 次提及、8 人提及。MemeBitcoin SEED RUN 活动：用已注册的 X 账号登录 raffle.memebitcoin.org/seedrun，放入联盟抽取的卡牌启动游戏，卡牌插入后不可取回、卡上 MBTC 计入储备金并在 TGE 一并核算；兑换 MBTC 须至少参与一次 SEED RUN 且持有社交徽章，12 月 21 日截止。",
+   "last_seen_iso": "2026-12-21T12:00:08+08:00",
+   "summary": "MemeBitcoin（@1096361BTC）社区角色更新：按要求参与首个论坛话题，已发放 MBTC #1 角色，获得角色的用户后续有专属奖励（1,096,361）。每日空投（@yujuhao）11/9 21:33 发帖首提挖出（第 1 次提及）。官方号 @1096361BTC（出自原帖）。注意：MBTC 只是社区角色名，不是代币 ticker。无 ticker / CA。第 2 次提及（11/20 21:10，Kithe @kuk47377341，新提及者）：免费抽卡活动——用 X 登录并关注官推、玩一次 MBTC Crack 可开第一包，分享到 X 并填钱包地址可开第二包，入口 raffle.memebitcoin.org。第 3 次提及（11/20 22:58，yae @0x0xyae，新提及者）：晒出已开 MemeBitcoin Alliance 第一个卡包，附个人抽卡链接。第 4 次提及（11/20 22:59，yae）：晒出已开第二个卡包，附新的个人抽卡链接，邀加入 Alliance 成为 Crypto Guardian。第 5 次提及（11/21 10:30，每日空投 @yujuhao）：MBTC 联盟活动上线，首份 ALLIANCE 卡包免费领、内含 MBTC，做 Abstract Chain 链上交互可拿第二包，入口 raffle.memebitcoin.org/alliance。第 6 次提及（11/21 16:20，SuperLeo @Big_Tea_Rice，新提及者）：免费开卡包，X 登录完成两个基础任务即可，开出 34 MBTC 卡，分享可多开一张。第 7 次提及（11/21 20:37，YeFan 叶凡 @yaoyaogm，新提及者）：免费开卡包——项目有 800 万融资、开出的代币要等 TGE 才能交易，加入联盟领第一个卡包、分享到 X 领第二包、邀好友拿更多卡包，入口 raffle.memebitcoin.org。第 8 次提及（11/22 17:11，Crypto 黑（定投BTC），新提及者）：介绍免费开盒——用 X 链接完成任务，一共可以开两次盒子，第一个是注册给的，第二个要发推提交推文链接，入口 raffle.memebitcoin.org/alliance。第 9 次提及（11/23 18:01，Mojito @Mojito_cx，新提及者）：1,096,361，1BTC = 1MBTC，注册入口 memebitcoin.org。第 10 次提及（11/23 23:46，frank @Gunzvzz，新提及者）：已开 MemeBitcoin Alliance 首个卡包，抽奖入口 raffle.memebitcoin.org。第 11 次提及（每日空投 @yujuhao）：开了几个 Alliance 卡包，拿了 25,223 个 MBTC，还给了抽奖入口 raffle.memebitcoin.org。累计 11 次提及、8 人提及。MemeBitcoin（@1096361BTC）已提交 CoinMarketCap 上架申请（工单 1487243），进入审核阶段，博主推测或临近 TGE，最终以上线结果为准。",
    "handles": [
     {
      "name": "yujuhao",
@@ -32158,6 +32167,15 @@
      "text_zh": "MemeBitcoin｜MBTC SEED RUN 活动\n\n活动链接：http://raffle.memebitcoin.org/seedrun\n\n登录：用已在 MemeBitcoin 注册好的 X 账号登录\n\n1. 放入联盟抽取的卡牌启动游戏\n\n2. 插入卡牌后不能取回，卡上 MBTC 计入你的储备金，TGE 会一并核算\n\n✅ 兑换 MBTC 代币门槛：\n\n- 至少参与一次 SEED RUN\n- 持有社交徽章\n\n✅ 截止时间：12 月 21 日\n\n提示：只有满足条件，联盟卡牌拿到的 MBTC 才可以兑换成实际代币",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2133178075441745983"
+    },
+    {
+     "id": "tg-978004215",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-21T12:00:08+08:00",
+     "text_zh": "这是快要 TGE 了吗？\n\n@1096361BTC 已提交 CoinMarketCap 上架申请\n\n工单编号：1487243\n\n申请进入审核阶段，最终以上线结果为准。DYOR",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2134861420173070817"
     }
    ]
   },
@@ -32644,7 +32662,7 @@
    "official_handle": "@Backpack_CN",
    "ticker": "$BP",
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 4,
    "authors": 3,
    "first_seen_iso": "2026-11-08T10:38:45+08:00",
@@ -48542,7 +48560,7 @@
   {
    "slug": "colony",
    "name": "Colony",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/antcolonyink",
    "official_handle": "@antcolonyink",
@@ -48575,6 +48593,44 @@
      "url": "https://x.com/0xliuxing/status/2134858377331408916"
     }
    ]
+  },
+  {
+   "slug": "c2",
+   "name": "C2",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=C2",
+   "official_handle": "",
+   "ticker": null,
+   "ca": "0xe03ef8e90b02f048b7091a706b65cb8f35717777",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-21T12:57:13+08:00",
+   "last_seen_iso": "2026-12-21T12:57:13+08:00",
+   "summary": "高风险：C2 新项目首提，就叫19 给出 CA 0xe03ef8e90b02f048b7091a706b65cb8f35717777，称其为 CZ 的直接模仿者、流量底池已在且视频将继续更新、已有外国用户参与；原帖未给 ticker、官方号或官网，博主自称高位接盘，交易前先经官方渠道核对 CA、勿向仿冒页面签名或付款。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "就叫19",
+     "id": "@nineteen_888"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004223",
+     "who_name": "就叫19",
+     "who_id": "@nineteen_888",
+     "time": "2026-12-21T12:57:13+08:00",
+     "text_zh": "0xe03ef8e90b02f048b7091a706b65cb8f35717777\n\n最近角度本来就少，C2 这个好的点在于\n\n1 CZ直接的模仿者，流量底池就在\n2 视频还会继续更，所以这不是个短期话题。\n3 看到不少老外都来了，老外也能理解的话题。\n\n最近行情不好，我很少高位接盘，这个我觉得值得我勇敢一次。",
+     "text_en": "",
+     "url": "https://x.com/nineteen_888/status/2134875812788924603"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -48600,9 +48656,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony",
+   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2",
    "当前热度最高：Primus（指数 26，50 次提及）",
-   "雷达累计追踪 773 个项目、2621 次有效提及（快照 2026-12-21 11:49）"
+   "雷达累计追踪 774 个项目、2624 次有效提及（快照 2026-12-21 12:59）"
   ]
  }
 }
