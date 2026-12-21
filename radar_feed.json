@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-21T16:01:38+08:00",
+ "generated_at_iso": "2026-12-21T16:08:51+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -48891,7 +48891,7 @@
   {
    "slug": "solana-classic",
    "name": "Solana Classic",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Solana%20Classic",
    "official_handle": "",
@@ -48929,7 +48929,7 @@
   {
    "slug": "afterparty",
    "name": "Afterparty",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=Afterparty",
    "official_handle": "",
@@ -48964,6 +48964,44 @@
      "url": "https://x.com/btc2ai/status/2134921473743872038"
     }
    ]
+  },
+  {
+   "slug": "dyli",
+   "name": "DYLI",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/dyli_io",
+   "official_handle": "@dyli_io",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-21T16:07:37+08:00",
+   "last_seen_iso": "2026-12-21T16:07:37+08:00",
+   "summary": "DYLI（官方号 @dyli_io）新项目首提：刚上线 200 个任务与徽章功能，免费参与，完成任务赚钻石、解锁不同难度徽章（含限时徽章），保持 Rip 连续记录，赏金板块奖励更丰厚；钻石可用于参与 Fair Drops 及平台其他活动，入口为博主邀请链接 dyli.io；原帖称代币或空投尚未确认，未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "vivimoney AI交易分析师 Bluebird🕊️",
+     "id": "@vivimoneya"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004276",
+     "who_name": "vivimoney AI交易分析师 Bluebird🕊️",
+     "who_id": "@vivimoneya",
+     "time": "2026-12-21T16:07:37+08:00",
+     "text_zh": "DYLI @dyli_io 刚刚推出了 200 个任务，包含徽章和钻石奖励，任务与徽章功能现已上线\n→ 费用：免费  \n→ 奖励：钻石 + 徽章  \n→ 状态：现已开启  \n\n现在，你可以在 @dyli_io 上赚取钻石、解锁徽章并完成各类任务。\n\n如何开始：🔗dyli.io/?ref=y1tr8b8d\n✅探索平台上的“平台（Platform）”与“系列（Sets）”板块\n✅完成任务，赚取钻石并获取徽章\n✅解锁不同难度等级的徽章\n✅保持“Rip”连续记录（Streak）\n✅查看“赏金（Bounties）”板块，获取更丰厚的奖励\n\n部分徽章为限时提供，千万别错过机会。\n钻石可用于参与公平投放（Fair Drops）及平台上的其他活动。\n\n目前尚未确认代币或空投相关消息，但非常值得尽早参与体验。来看看我们能收集到多少钻石和徽章吧！",
+     "text_en": "",
+     "url": "https://x.com/vivimoneya/status/2134923717532598783"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -48989,9 +49027,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX、TAC、Vein、doge.gay、Decohereproof、Solana Classic、Afterparty",
+   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX、TAC、Vein、doge.gay、Decohereproof、Solana Classic、Afterparty、DYLI",
    "当前热度最高：Primus（指数 27，51 次提及）",
-   "雷达累计追踪 782 个项目、2635 次有效提及（快照 2026-12-21 16:01）"
+   "雷达累计追踪 783 个项目、2636 次有效提及（快照 2026-12-21 16:08）"
   ]
  }
 }
