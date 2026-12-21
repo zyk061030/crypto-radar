@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-21T10:55:34+08:00",
+ "generated_at_iso": "2026-12-21T11:49:31+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -10821,7 +10821,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 12,
+   "score": 9,
    "mentions": 32,
    "authors": 19,
    "first_seen_iso": "2026-12-01T00:13:17+08:00",
@@ -11630,12 +11630,12 @@
    "official_handle": "@openhypecom",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 5,
+   "score": 3,
+   "mentions": 6,
    "authors": 4,
    "first_seen_iso": "2026-11-30T04:22:59+08:00",
-   "last_seen_iso": "2026-12-03T22:58:00+08:00",
-   "summary": "OpenHype 是新项目：Hyperliquid 上的 TCG 抽卡平台。Daaa（@0xDaaa）11/30 04:22 发帖挖出（第 1 次提及，雷达首次收录）：抽卡玩法外设对战环节、比赛抽卡赢家通吃，排行榜后续上线，邀请链接首充多 5%；@okx 官方此前亦有互动、可能下周有动作。官方账号 @openhypecom（原帖点名），卡片链接直链官方号。官网 openhype.com。无 ticker / CA。SuperLeo（@Big_Tea_Rice）11/30 13:15 第 2 次提及（新提及者）：X layer 卡牌项目零撸玩法（openhype.com 活动页任务+登记）。frank（@Gunzvzz）11/30 19:26 第 3 次提及（新提及者）：已在 X Layer 上线、首个原生 TCG 项目；每抽一张卡对应金库里一张真实卡片，可保留、出售或寄回家，附开包入口。SuperLeo（@Big_Tea_Rice）12/03 22:11 第 4 次提及：Super Nova Party 卡包活动，完成社交任务、注册、选卡分享、提交链接领卡包，另抽宝可梦卡与 50 盒补充包。白日梦想家（@timliu92）12/03 22:58 第 5 次提及（新提及者）：参与 Super Nova Party 卡包活动。累计 5 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-21T11:08:33+08:00",
+   "summary": "OpenHype 是新项目：Hyperliquid 上的 TCG 抽卡平台。Daaa（@0xDaaa）11/30 04:22 发帖挖出（第 1 次提及，雷达首次收录）：抽卡玩法外设对战环节、比赛抽卡赢家通吃，排行榜后续上线，邀请链接首充多 5%；@okx 官方此前亦有互动、可能下周有动作。官方账号 @openhypecom（原帖点名），卡片链接直链官方号。官网 openhype.com。无 ticker / CA。SuperLeo（@Big_Tea_Rice）11/30 13:15 第 2 次提及（新提及者）：X layer 卡牌项目零撸玩法（openhype.com 活动页任务+登记）。frank（@Gunzvzz）11/30 19:26 第 3 次提及（新提及者）：已在 X Layer 上线、首个原生 TCG 项目；每抽一张卡对应金库里一张真实卡片，可保留、出售或寄回家，附开包入口。SuperLeo（@Big_Tea_Rice）12/03 22:11 第 4 次提及：Super Nova Party 卡包活动，完成社交任务、注册、选卡分享、提交链接领卡包，另抽宝可梦卡与 50 盒补充包。白日梦想家（@timliu92）12/03 22:58 第 5 次提及（新提及者）：参与 Super Nova Party 卡包活动。累计 5 次提及、4 人提及。OpenHype Love Pack 圣诞活动 12 月 23 日 23:59 UTC 截止：关注 @openhypecom、点赞转发置顶视频、回复用户名并标记 2 位朋友、在 openhype.com/christmas-party 提交 X 主页参与，12 月 24 日抽 250 名获奖者。",
    "handles": [
     {
      "name": "0xDaaa",
@@ -11652,6 +11652,10 @@
     {
      "name": "timliu92",
      "id": ""
+    },
+    {
+     "name": "frank",
+     "id": "@Gunzvzz"
     }
    ],
    "tags": [
@@ -11703,6 +11707,15 @@
      "text_zh": "大家都在玩这个 XLayer 链上的卡牌项目 @openhypecom \n我也来参与一下，参与官方活动抽奖可以拿到卡包\n\n任务也比较简单：\n1️⃣ 注册 OpenHype 账号\n2️⃣ 完成社交任务  \n3️⃣ 选一张喜欢的卡牌在推特分享 \n4️⃣ 提交推文链接领取Super Nova Party 卡包\n\n我肯定选老喷的\n\nMy 30th CELEBRATION pick is Charizard (137/103).\n\n@openhypecom and @XLayerOfficial are giving away Pokémon cards and 50 booster boxes. Join the Super Nova Party and share your favorite!\n\nOH-Z29EFE #XLayer #OpenHype #TCG https://openhype.com/super-nova-party/cards/50714",
      "text_en": "OpenHype 第 5 次提及（白日梦想家 @timliu92）：参与 Super Nova Party 卡包活动 @openhypecom",
      "url": "https://x.com/timliu92/status/2128504000689660173"
+    },
+    {
+     "id": "tg-978004197",
+     "who_name": "frank",
+     "who_id": "@Gunzvzz",
+     "time": "2026-12-21T11:08:33+08:00",
+     "text_zh": "OpenHype Love Pack 圣诞活动 12 月 23 日 23:59 UTC 截止：关注 @openhypecom、点赞转发置顶视频、回复用户名并标记 2 位朋友、在 openhype.com/christmas-party 提交 X 主页参与，12 月 24 日抽 250 名获奖者。",
+     "text_en": "🎁 Love Pack giveaway ends Dec 23, 23:59 UTC\n\n1. Follow @openhypecom\n2. Like & repost the pinned video\n3. Reply to it with your OpenHype username and tag 2 friends\n4. Submit your X profile at https://openhype.com/christmas-party\n\nOne entry per person. We'll draw 250 winners on Dec 24.",
+     "url": "https://x.com/Gunzvzz/status/2134848458041557380"
     }
    ]
   },
@@ -12113,12 +12126,12 @@
    "official_handle": "@AlphioAI",
    "ticker": null,
    "ca": null,
-   "score": 4,
-   "mentions": 3,
-   "authors": 2,
+   "score": 7,
+   "mentions": 4,
+   "authors": 3,
    "first_seen_iso": "2026-11-29T09:23:07+08:00",
-   "last_seen_iso": "2026-12-20T18:38:26+08:00",
-   "summary": "Alphio 是新项目：永续合约排行榜跟单平台。melo₿oy（@_mlnbro）11/29 09:23 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录，早报第 8 条）：排行榜跟单已在平台上线——打开永续合约排行榜，挑一个在赚钱的交易员，点 Copy 就能跟单；前一天刚拿了 BNB Bangkok Demo Night 创业赛道第三。官方账号 @AlphioAI（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。Alphio 第 3 次提及：圣诞活动奖金 20,000 美元（含 USDC、Pro、定制键盘等），官方号 @alphioai，参与入口 app.alphio.ai/christmas（博主邀请链接）；原帖未给 ticker 或 CA。",
+   "last_seen_iso": "2026-12-21T11:15:02+08:00",
+   "summary": "Alphio 是新项目：永续合约排行榜跟单平台。melo₿oy（@_mlnbro）11/29 09:23 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录，早报第 8 条）：排行榜跟单已在平台上线——打开永续合约排行榜，挑一个在赚钱的交易员，点 Copy 就能跟单；前一天刚拿了 BNB Bangkok Demo Night 创业赛道第三。官方账号 @AlphioAI（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。Alphio 圣诞活动正式期 12 月 21 日至 1 月 4 日（UTC），总奖励 20,000 美元：完成任务、交易、邀请好友领宝箱（普通 10,000 个、非凡 800 个、稀有 100 个，稀有含周边或 19.99–48 USDC），合作任务提升空投中奖概率，入口 app.alphio.ai/christmas，官方号 @AlphioAI。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -12127,6 +12140,10 @@
     {
      "name": "Joeyyy",
      "id": "@0xLittlejoey"
+    },
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
     }
    ],
    "tags": [
@@ -12159,6 +12176,15 @@
      "text_zh": "Alphio 第 3 次提及：圣诞活动奖金 20,000 美元（含 USDC、Pro、定制键盘等），官方号 @alphioai，参与入口 app.alphio.ai/christmas（博主邀请链接）；原帖未给 ticker 或 CA。",
      "text_en": "Lumayan nih rewardnya buat natalan & tahun baruan🎄\n\n$20,000 in prizes — USDC, Pro, custom keyboard and more.\n\n@alphioai #AlphioChristmas\n\n https://app.alphio.ai/christmas?ref=EVJ3XFD8",
      "url": "https://x.com/0xLittlejoey/status/2134599291067093464"
+    },
+    {
+     "id": "tg-978004198",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-21T11:15:02+08:00",
+     "text_zh": "Alphio AI 圣诞活动开启\n\n总奖励 20000 美元\n\n🔗：https://app.alphio.ai/christmas\n\n玩法：完成任务、交易、邀请好友领取宝箱\n\n普通宝箱：10000 个\n非凡宝箱：800 个\n稀有宝箱：100 个（周边 / 19.99–48 USDC）\n\n完成合作任务提升空投中奖概率\n\n时间：正式活动 12.21–1.4（UTC）\n\n#AlphioChristmas @AlphioAI",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2134850093681455224"
     }
    ]
   },
@@ -46665,7 +46691,7 @@
    "official_handle": "@auric_network",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-18T11:40:54+08:00",
@@ -48477,7 +48503,7 @@
   {
    "slug": "instar",
    "name": "INSTAR",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=INSTAR",
    "official_handle": "",
@@ -48512,6 +48538,43 @@
      "url": "https://x.com/btc2ai/status/2134844508621967846"
     }
    ]
+  },
+  {
+   "slug": "colony",
+   "name": "Colony",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/antcolonyink",
+   "official_handle": "@antcolonyink",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-21T11:47:57+08:00",
+   "last_seen_iso": "2026-12-21T11:47:57+08:00",
+   "summary": "高风险：Ink 链 Colony（@antcolonyink）项目方被指自行撤池，博主称其冲冒充 Primordia 的假盘被割 1000 美元后撤自家池子，勿买入、先经官方渠道核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "流星",
+     "id": "@0xliuxing"
+    }
+   ],
+   "tags": [
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004213",
+     "who_name": "流星",
+     "who_id": "@0xliuxing",
+     "time": "2026-12-21T11:47:57+08:00",
+     "text_zh": "Ink 链上的 Colony @antcolonyink 项目方自己撤了池子\n\n挺戏剧的 项目方早上去冲冒充 Primordia 的假盘 被割了 1000 刀 用官推下场找对方讨钱没要回来 转头就把自己项目的池子撤了\n\n撤完池子他还在推特跟人吵了一个多小时 说要报警追回那 1000 刀 被自家持币者发现后 只回了张截图说明早再修…",
+     "text_en": "",
+     "url": "https://x.com/0xliuxing/status/2134858377331408916"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -48537,9 +48600,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR",
+   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony",
    "当前热度最高：Primus（指数 26，50 次提及）",
-   "雷达累计追踪 772 个项目、2618 次有效提及（快照 2026-12-21 10:55）"
+   "雷达累计追踪 773 个项目、2621 次有效提及（快照 2026-12-21 11:49）"
   ]
  }
 }
