@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T00:58:44+08:00",
+ "generated_at_iso": "2026-12-22T02:06:32+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -760,12 +760,12 @@
    "official_handle": "@Ordcraft_World",
    "ticker": null,
    "ca": null,
-   "score": 4,
-   "mentions": 5,
+   "score": 7,
+   "mentions": 6,
    "authors": 2,
    "first_seen_iso": "2026-12-10T00:22:55+08:00",
-   "last_seen_iso": "2026-12-21T06:32:05+08:00",
-   "summary": "Ordcraft 新项目首提：官方号 @Ordcraft_World 以泰坦 lore 预告其世界观并给出入口 ordcraft.world；供应量、mint 价格与日期等细节尚未公布。Chuk$（@0xdonchuks）12/10 00:23 第 2 次提及：已加入 The Fall of Vaelor 并领取 Frostcrown 席位，入口 ordcraft.world，席位总量、领取截止与后续 mint 细节未公布。累计 2 次提及、1 人提及。Ordcraft 第5次提及：总量 3,333 枚，今晚 2026-12-21 在 @ordinalgenesis 免费铸造，白名单查询器已上线、官网仍在收最后一批申请；一阶段北京时间 22:00-23:00、每钱包限 2 枚，二阶段 23:00 至 12-22 00:00、每钱包限 5 枚。官方号 @Ordcraft_World，无 ticker/CA。",
+   "last_seen_iso": "2026-12-22T02:04:09+08:00",
+   "summary": "Ordcraft 新项目首提：官方号 @Ordcraft_World 以泰坦 lore 预告其世界观并给出入口 ordcraft.world；供应量、mint 价格与日期等细节尚未公布。Chuk$（@0xdonchuks）12/10 00:23 第 2 次提及：已加入 The Fall of Vaelor 并领取 Frostcrown 席位，入口 ordcraft.world，席位总量、领取截止与后续 mint 细节未公布。累计 2 次提及、1 人提及。Ordcraft 第6次提及：Chuk$ 自述今日已铸造一些 @Ordcraft_World，观望后续表现；承接 12月21日免费铸造，官方号 @Ordcraft_World，无 ticker/CA。原帖 https://x.com/0xdonchuks/status/2135073840657236375",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -774,6 +774,10 @@
     {
      "name": "观心☯️",
      "id": "@8x8x8_x"
+    },
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
     }
    ],
    "tags": [
@@ -824,6 +828,15 @@
      "text_zh": "BTC 生态日报 No.082｜12.21\n\n1⃣ Etchy One 非托管上线，纯 BTC 钱包交易符文 @EtchydotFun ⭐⭐⭐⭐\n老账号之前由平台托管，现在改成非托管并全面开放。连 Xverse、UniSat 或 OKX 就能买卖 Runes，不用 Solana 钱包也不用买 SOL，手续费用聪付。资金锁在绑定你 BTC 地址的 Solana 合约里，还开源了 Exit Kit，平台挂了也能自己提出来。累计成交刚破 1.45 亿美元。\n\n2⃣ 比特币抗量子提案分成两派：Hashstone 和 Waystone @jamesob ⭐⭐⭐⭐\n开发者 James O'Beirne 在北京 12/20 凌晨发布抗量子软分叉提案 Hashstone，针对 12/17 Pieter Wuille（@pwuille）等人发的 Waystone。两套都加 bc1z 新地址。Hashstone 允许继续只用现有 secp256k1 签名，把抗量子当备用，让用户自己选。Wuille 说这在大规模下会带来系统性风险。两边都还在早期讨论，没有激活日期。\n\n3⃣ MASKED 钱包 v2.32.62 上线 Chrome @ratsonchain ⭐⭐⭐\n北京 12/21 凌晨更新。从 UTEXO 的 rgb-lib-wasm 163 条更新里挑了资产保护补丁：防止 RGB 代币被当普通 BTC 花掉，发送或广播失败也能保住记录。会强制迁移钱包的改动没合，老用户不用重导。\n\n4⃣ Ordcraft 今晚免费铸造，白名单查询已开 @Ordcraft_World ⭐⭐⭐\n总量 3,333 枚，今晚 12/21 在 @ordinalgenesis 发射。白名单查询器已上线，官网还在收最后一批申请。一阶段北京 22:00–23:00，每钱包限 2 枚；二阶段 23:00 到 12/22 00:00，每钱包限 5 枚。\n\n5⃣ TAP 钱包 iOS 版上线双设备共签 @tap_protocol ⭐⭐⭐\nApp Store 新版把私钥拆成两份，分别存在 iPhone 和另一台设备上。单台拿不到完整私钥，转出 BTC、铭文或 TAP 资产要两台一起签。\n\n📡 雷达\n· Shielded CSV（@idealgroup）：隐私加后量子的比特币支付在主网开了实验版，金额和收款人不上链。钱包页写明未审计、演示币没有 BTC 兑付，提现取决于运营方剩余资金。\n· OrdiNetwork（@ordinetwork）：在 Signet 开了治理测试。创建者提名代币，持有人用 wORDI 投票，达标后买入，一半销毁一半给投票者，没达标全额退回。\n· 私密转账实验（@RAF_BTC）：称已在本地 regtest 跑通比特币私密转账，只靠助记词和链上数据就能恢复钱包。代码已开源，未审计，也没发币。\n· 跟进：@ShieldedNaka 的 ORDOK 空投验证今天约 07:34 截止，有挂单就拿不到；$WIZ 在 MASKED 认购到 174.23 万枚，50 人，约占 41.5%；$RGB 水龙头已领 98.96%，13.34 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2134778884684124524"
+    },
+    {
+     "id": "tg-978004403",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-22T02:04:09+08:00",
+     "text_zh": "Ordcraft 第6次提及：Chuk$ 自述今日已铸造一些 @Ordcraft_World，观望后续表现；承接 12月21日免费铸造，官方号 @Ordcraft_World，无 ticker/CA。原帖 https://x.com/0xdonchuks/status/2135073840657236375",
+     "text_en": "Ordinals been cooking lately\n\n@ShieldedNaka airdropped holders today some ORDOK NFTs\n\nHuge respect to @Ob1_Wan_Satoshi  \n\nMeanwhile Strange TV by @strangersolemn is still overlooked\n\nAs the first Live Video on Ordinals... might be on the move soon\n\nIt all depends on community!\n\nI minted some @Ordcraft_World today\n\nLet`s see how it goes",
+     "url": "https://x.com/0xdonchuks/status/2135073840657236375"
     }
    ]
   },
@@ -41146,12 +41159,12 @@
    "official_handle": "@ShieldedNaka",
    "ticker": "$SHNAKAS",
    "ca": null,
-   "score": 3,
-   "mentions": 3,
-   "authors": 1,
+   "score": 6,
+   "mentions": 4,
+   "authors": 2,
    "first_seen_iso": "2026-11-07T12:00:00+08:00",
-   "last_seen_iso": "2026-12-21T06:32:05+08:00",
-   "summary": "Shielded Naka 第3次提及：ORDOK 空投验证今天 2026-12-21 约 07:34（北京时间）截止，有挂单就拿不到空投。官方号 @ShieldedNaka，ticker 按历史为 SHNAKAS、无 CA；验证前经官方号核对入口、勿点陌生链接。累计 3 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-22T02:04:09+08:00",
+   "summary": "Shielded Naka 第4次提及：官方号 @ShieldedNaka 今日已向持有人空投 ORDOK NFT，Chuk$ 称 Ordinals 近期活跃；ticker 按历史为 SHNAKAS、无 CA，空投资格与领取细节原帖未给出，核对认准官方号。原帖 https://x.com/0xdonchuks/status/2135073840657236375 累计 4 次提及、2 人提及。",
    "handles": [
     {
      "name": "zsygtbbbbot",
@@ -41160,6 +41173,10 @@
     {
      "name": "观心☯️",
      "id": "@8x8x8_x"
+    },
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
     }
    ],
    "tags": [
@@ -41195,6 +41212,15 @@
      "text_zh": "BTC 生态日报 No.082｜12.21\n\n1⃣ Etchy One 非托管上线，纯 BTC 钱包交易符文 @EtchydotFun ⭐⭐⭐⭐\n老账号之前由平台托管，现在改成非托管并全面开放。连 Xverse、UniSat 或 OKX 就能买卖 Runes，不用 Solana 钱包也不用买 SOL，手续费用聪付。资金锁在绑定你 BTC 地址的 Solana 合约里，还开源了 Exit Kit，平台挂了也能自己提出来。累计成交刚破 1.45 亿美元。\n\n2⃣ 比特币抗量子提案分成两派：Hashstone 和 Waystone @jamesob ⭐⭐⭐⭐\n开发者 James O'Beirne 在北京 12/20 凌晨发布抗量子软分叉提案 Hashstone，针对 12/17 Pieter Wuille（@pwuille）等人发的 Waystone。两套都加 bc1z 新地址。Hashstone 允许继续只用现有 secp256k1 签名，把抗量子当备用，让用户自己选。Wuille 说这在大规模下会带来系统性风险。两边都还在早期讨论，没有激活日期。\n\n3⃣ MASKED 钱包 v2.32.62 上线 Chrome @ratsonchain ⭐⭐⭐\n北京 12/21 凌晨更新。从 UTEXO 的 rgb-lib-wasm 163 条更新里挑了资产保护补丁：防止 RGB 代币被当普通 BTC 花掉，发送或广播失败也能保住记录。会强制迁移钱包的改动没合，老用户不用重导。\n\n4⃣ Ordcraft 今晚免费铸造，白名单查询已开 @Ordcraft_World ⭐⭐⭐\n总量 3,333 枚，今晚 12/21 在 @ordinalgenesis 发射。白名单查询器已上线，官网还在收最后一批申请。一阶段北京 22:00–23:00，每钱包限 2 枚；二阶段 23:00 到 12/22 00:00，每钱包限 5 枚。\n\n5⃣ TAP 钱包 iOS 版上线双设备共签 @tap_protocol ⭐⭐⭐\nApp Store 新版把私钥拆成两份，分别存在 iPhone 和另一台设备上。单台拿不到完整私钥，转出 BTC、铭文或 TAP 资产要两台一起签。\n\n📡 雷达\n· Shielded CSV（@idealgroup）：隐私加后量子的比特币支付在主网开了实验版，金额和收款人不上链。钱包页写明未审计、演示币没有 BTC 兑付，提现取决于运营方剩余资金。\n· OrdiNetwork（@ordinetwork）：在 Signet 开了治理测试。创建者提名代币，持有人用 wORDI 投票，达标后买入，一半销毁一半给投票者，没达标全额退回。\n· 私密转账实验（@RAF_BTC）：称已在本地 regtest 跑通比特币私密转账，只靠助记词和链上数据就能恢复钱包。代码已开源，未审计，也没发币。\n· 跟进：@ShieldedNaka 的 ORDOK 空投验证今天约 07:34 截止，有挂单就拿不到；$WIZ 在 MASKED 认购到 174.23 万枚，50 人，约占 41.5%；$RGB 水龙头已领 98.96%，13.34 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2134778884684124524"
+    },
+    {
+     "id": "tg-978004403",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-22T02:04:09+08:00",
+     "text_zh": "Shielded Naka 第4次提及：官方号 @ShieldedNaka 今日已向持有人空投 ORDOK NFT，Chuk$ 称 Ordinals 近期活跃；ticker 按历史为 SHNAKAS、无 CA，空投资格与领取细节原帖未给出，核对认准官方号。原帖 https://x.com/0xdonchuks/status/2135073840657236375",
+     "text_en": "Ordinals been cooking lately\n\n@ShieldedNaka airdropped holders today some ORDOK NFTs\n\nHuge respect to @Ob1_Wan_Satoshi  \n\nMeanwhile Strange TV by @strangersolemn is still overlooked\n\nAs the first Live Video on Ordinals... might be on the move soon\n\nIt all depends on community!\n\nI minted some @Ordcraft_World today\n\nLet`s see how it goes",
+     "url": "https://x.com/0xdonchuks/status/2135073840657236375"
     }
    ]
   },
@@ -44932,7 +44958,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-12-15T14:10:28+08:00",
@@ -49384,7 +49410,7 @@
   {
    "slug": "nado",
    "name": "Nado",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/nadoHQ",
    "official_handle": "@nadoHQ",
@@ -49416,6 +49442,43 @@
      "url": "https://x.com/zenyield/status/2135056871321203192"
     }
    ]
+  },
+  {
+   "slug": "strange-tv",
+   "name": "Strange TV",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Strange%20TV",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T02:04:09+08:00",
+   "last_seen_iso": "2026-12-22T02:04:09+08:00",
+   "summary": "Strange TV 新项目首提：Chuk$ 称其为 Ordinals 上首个 Live Video（实时视频），由 @strangersolemn 推出、目前仍被低估，可能即将有动静；原帖未给官方号（@strangersolemn 为创作者、未确认是官方号）、ticker、CA 或入口。原帖 https://x.com/0xdonchuks/status/2135073840657236375 累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004403",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-22T02:04:09+08:00",
+     "text_zh": "Strange TV 新项目首提：Chuk$ 称其为 Ordinals 上首个 Live Video（实时视频），由 @strangersolemn 推出、目前仍被低估，可能即将有动静；原帖未给官方号（@strangersolemn 为创作者、未确认是官方号）、ticker、CA 或入口。原帖 https://x.com/0xdonchuks/status/2135073840657236375",
+     "text_en": "Ordinals been cooking lately\n\n@ShieldedNaka airdropped holders today some ORDOK NFTs\n\nHuge respect to @Ob1_Wan_Satoshi  \n\nMeanwhile Strange TV by @strangersolemn is still overlooked\n\nAs the first Live Video on Ordinals... might be on the move soon\n\nIt all depends on community!\n\nI minted some @Ordcraft_World today\n\nLet`s see how it goes",
+     "url": "https://x.com/0xdonchuks/status/2135073840657236375"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -49441,9 +49504,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444、Nado",
+   "今日新上站项目：Sector_444、Nado、Strange TV",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 791 个项目、2655 次有效提及（快照 2026-12-22 00:58）"
+   "雷达累计追踪 792 个项目、2658 次有效提及（快照 2026-12-22 02:06）"
   ]
  }
 }
