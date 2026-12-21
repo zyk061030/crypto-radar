@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-21T06:37:47+08:00",
+ "generated_at_iso": "2026-12-21T08:25:36+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -6509,7 +6509,7 @@
    "official_handle": "@MossAI_Official",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 9,
    "authors": 7,
    "first_seen_iso": "2026-12-04T23:16:52+08:00",
@@ -7305,7 +7305,7 @@
    "official_handle": "@kujicrypto",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 6,
    "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-12-04T08:48:10+08:00",
@@ -33583,7 +33583,7 @@
    "official_handle": "@rarelistio",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 10,
    "authors": 4,
    "first_seen_iso": "2026-11-09T06:09:16+08:00",
@@ -34896,7 +34896,7 @@
    "official_handle": "@Agentic_coin",
    "ticker": "$AGC",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 34,
    "authors": 8,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -39618,12 +39618,12 @@
    "official_handle": "@kalosfun",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 13,
+   "score": 3,
+   "mentions": 14,
    "authors": 2,
    "first_seen_iso": "2026-11-07T06:02:50+08:00",
-   "last_seen_iso": "2026-12-17T05:41:24+08:00",
-   "summary": "Kalos（@kalosfun）测试网今日收官，最终季积分已更新：真实用户的测试网积分转为 Mainnet 积分，刷量 / 机器人积分被削减并重新分配，帖子还带了排名信息。sanyi.eth 11/8 16:15 第 2 次提及：前几天开了 NFT 的 MINT，主网开后 Season 1 就开始，过去测试网上的所有数据都会分别计积分算到 S1 里面，等 S1 结束之后就发币。Cloris牛输记（@CLORIS88888）11/9 20:30 第 3 次提及：在 Elysium 链 21 点上线值得盯的项目整理里称 Kalos 是生态内最主要的 NFT 平台，被选为官方孵化器第一个项目，是未上线台子里热度爬升最明显的一个。Chuk$（@0xdonchuks）11/15 12:18 第 4 次提及（转推）：Kalos（@kalosfun）在 Elysium（@Enter_Elysium）上推出新的 Uniswap V4 Hook——按需动态选费、单资产收手续费（$USDC / $HYPE / $KNTQ，均为手续费资产、不是 Kalos 的 ticker）、提供流动性更简单，Discord 随后公开。Chuk$（@0xdonchuks）11/16 20:37 第 5 次提及：NFT 质押新机制——只有质押者才能靠持有 NFT 赚积分，质押 3 张以上每小时分 Kalos NFT 收入，已有 200+ 质押、在售仅 100+。Chuk$（@0xdonchuks）12/01 06:30 第 6 次提及：Elysium 链 HYPE/USDC 池约 558% APR、做市赚空投积分。Chuk$（@0xdonchuks）12/01 18:23 第 7 次提及（转推）：Kalos NFT 供应小、已做碎片化，现可分数交易，附 Dexscreener 链接（Elysium 链）。Chuk$（@0xdonchuks）12/07 06:13 第 8 次提及（转推）：为 Kalos 打磨两周的新收入产品已就绪、本周上线，收入大头回流用户与持有人，可能加快积分季并让 $KALOS 更早推出，另抽一部分收入在 Elysium 上回购 $KNTQ。Chuk$（@0xdonchuks）12/10 04:45 第 9 次提及（转推）：全链发射台已上线，入口 kalos.fun/launch，可在多达 5 条链同步发射；称系赚 Season 1 积分最后机会，截止未公布。Chuk$（@0xdonchuks）12/10 17:21 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币，帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。累计 10 次提及、3 人提及。无 ticker / CA（$KALOS、$KNTQ 仅为推文提及的未来代币与回购对象，不是卡片 ticker）。Kalos 第 13 次提及：Chuk$ 称在 kalos.fun 发射的代币现已集成、可在 Pump.fun 交易，并给出 $KALOS 合约地址 0xe792555c82f3992d33311c6f81ac27d6f0b44384（博主所给、未经官方核对，交易前须经官方号 @kalosfun 核对）。",
+   "last_seen_iso": "2026-12-21T07:03:16+08:00",
+   "summary": "Kalos（@kalosfun）测试网今日收官，最终季积分已更新：真实用户的测试网积分转为 Mainnet 积分，刷量 / 机器人积分被削减并重新分配，帖子还带了排名信息。sanyi.eth 11/8 16:15 第 2 次提及：前几天开了 NFT 的 MINT，主网开后 Season 1 就开始，过去测试网上的所有数据都会分别计积分算到 S1 里面，等 S1 结束之后就发币。Cloris牛输记（@CLORIS88888）11/9 20:30 第 3 次提及：在 Elysium 链 21 点上线值得盯的项目整理里称 Kalos 是生态内最主要的 NFT 平台，被选为官方孵化器第一个项目，是未上线台子里热度爬升最明显的一个。Chuk$（@0xdonchuks）11/15 12:18 第 4 次提及（转推）：Kalos（@kalosfun）在 Elysium（@Enter_Elysium）上推出新的 Uniswap V4 Hook——按需动态选费、单资产收手续费（$USDC / $HYPE / $KNTQ，均为手续费资产、不是 Kalos 的 ticker）、提供流动性更简单，Discord 随后公开。Chuk$（@0xdonchuks）11/16 20:37 第 5 次提及：NFT 质押新机制——只有质押者才能靠持有 NFT 赚积分，质押 3 张以上每小时分 Kalos NFT 收入，已有 200+ 质押、在售仅 100+。Chuk$（@0xdonchuks）12/01 06:30 第 6 次提及：Elysium 链 HYPE/USDC 池约 558% APR、做市赚空投积分。Chuk$（@0xdonchuks）12/01 18:23 第 7 次提及（转推）：Kalos NFT 供应小、已做碎片化，现可分数交易，附 Dexscreener 链接（Elysium 链）。Chuk$（@0xdonchuks）12/07 06:13 第 8 次提及（转推）：为 Kalos 打磨两周的新收入产品已就绪、本周上线，收入大头回流用户与持有人，可能加快积分季并让 $KALOS 更早推出，另抽一部分收入在 Elysium 上回购 $KNTQ。Chuk$（@0xdonchuks）12/10 04:45 第 9 次提及（转推）：全链发射台已上线，入口 kalos.fun/launch，可在多达 5 条链同步发射；称系赚 Season 1 积分最后机会，截止未公布。Chuk$（@0xdonchuks）12/10 17:21 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币，帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。累计 10 次提及、3 人提及。无 ticker / CA（$KALOS、$KNTQ 仅为推文提及的未来代币与回购对象，不是卡片 ticker）。Kalos 第14次提及：Chuk$ 转推称距 KALOS 空投还有3天（约2026-12-24，具体钟点与领取入口未公布；官方号 @kalosfun）。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -39766,6 +39766,15 @@
      "text_zh": "Kalos 第 13 次提及：Chuk$ 称在 kalos.fun 发射的代币现已集成、可在 Pump.fun 交易，并给出 $KALOS 合约地址 0xe792555c82f3992d33311c6f81ac27d6f0b44384（博主所给、未经官方核对，交易前须经官方号 @kalosfun 核对）。",
      "text_en": "Tokens launched on https://kalos.fun are now integrated and tradable on @Pumpfun 💊\n\n$KALOS: 0xe792555c82f3992d33311c6f81ac27d6f0b44384",
      "url": "https://x.com/0xdonchuks/status/2133316579009990666"
+    },
+    {
+     "id": "tg-978004161",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-21T07:03:16+08:00",
+     "text_zh": "Kalos 第14次提及：Chuk$ 转推称距 KALOS 空投还有3天（约2026-12-24，具体钟点与领取入口未公布；官方号 @kalosfun）。",
+     "text_en": "3 days til $KALOS airdrop.",
+     "url": "https://x.com/0xdonchuks/status/2134786736270266833"
     }
    ]
   },
@@ -42779,7 +42788,7 @@
    "official_handle": "@symphonyopus",
    "ticker": "$OPUS",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 6,
    "authors": 1,
    "first_seen_iso": "2026-12-13T09:18:31+08:00",
@@ -43421,7 +43430,7 @@
    "official_handle": "@Ignis_bnb",
    "ticker": "$IGNIS",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 6,
    "authors": 2,
    "first_seen_iso": "2026-12-14T08:56:54+08:00",
@@ -43508,7 +43517,7 @@
    "official_handle": "@AntNestWars",
    "ticker": "$蚁巢",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-14T08:56:54+08:00",
@@ -48279,7 +48288,7 @@
   "overnight_changes": [
    "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork",
    "当前热度最高：Primus（指数 20，48 次提及）",
-   "雷达累计追踪 768 个项目、2603 次有效提及（快照 2026-12-21 06:37）"
+   "雷达累计追踪 768 个项目、2604 次有效提及（快照 2026-12-21 08:25）"
   ]
  }
 }
