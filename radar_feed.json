@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-21T15:09:42+08:00",
+ "generated_at_iso": "2026-12-21T15:14:10+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -48807,7 +48807,7 @@
   {
    "slug": "doge-gay",
    "name": "doge.gay",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=doge.gay",
    "official_handle": "",
@@ -48840,6 +48840,44 @@
      "url": "https://x.com/evilcos/status/2134908452329893951"
     }
    ]
+  },
+  {
+   "slug": "decohereproof",
+   "name": "Decohereproof",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Decohereproof",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-21T15:11:06+08:00",
+   "last_seen_iso": "2026-12-21T15:11:06+08:00",
+   "summary": "Decohereproof 为 Ink 链首个量子工作量证明 NFT，挖矿类型，前 1000 个免费；官方号 @Decohereproof，原帖未给 ticker、CA 或 mint 入口，博主同时提醒 Ink 上诈骗台子多，参与前先经官方号核对入口、勿连主钱包盲签。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Reboot.Btc 🪑",
+     "id": "@Reboottttttt"
+    }
+   ],
+   "tags": [
+    "mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004260",
+     "who_name": "Reboot.Btc 🪑",
+     "who_id": "@Reboottttttt",
+     "time": "2026-12-21T15:11:06+08:00",
+     "text_zh": "好无聊\n\n看好多人在 Ink链玩\n\n扫雷达扫了一些台子 \n\n至于玩不玩就看自己了 诈骗的台子也多 \n\n@BeamLaunch \n\n@octopiafun \n\n @inkdexpad \n\n@Decohereproof 这个 @aiqiang888 强哥发给我看的\n\nInk首个量子工作量证明 NFT 前1000免费\n\n挖矿类型\n\n还有 树懒 @Slerfsol 要在蝴蝶上发了 不知道还玩不玩\n\n没行情玩 每天基本都是屎里淘金 NFT也有一些很金的\n\n用MinGo看进度稍微快点的 打点防身也无妨\n\n不是广告 Dyor 注意风险",
+     "text_en": "",
+     "url": "https://x.com/Reboottttttt/status/2134909503405691335"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -48865,9 +48903,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX、TAC、Vein、doge.gay",
+   "今日新上站项目：TAP Protocol、Shielded CSV、OrdiNetwork、DOGEAI、Mindaiaxis、ONYX、INSTAR、Colony、C2、Sovereign Cats Society、AIEX、TAC、Vein、doge.gay、Decohereproof",
    "当前热度最高：Primus（指数 26，50 次提及）",
-   "雷达累计追踪 779 个项目、2631 次有效提及（快照 2026-12-21 15:09）"
+   "雷达累计追踪 780 个项目、2632 次有效提及（快照 2026-12-21 15:14）"
   ]
  }
 }
