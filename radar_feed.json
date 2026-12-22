@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T07:43:18+08:00",
+ "generated_at_iso": "2026-12-22T08:15:56+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -101,7 +101,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-12-10T21:06:39+08:00",
@@ -3631,7 +3631,7 @@
    "official_handle": "@RGBVOX",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 16,
    "authors": 9,
    "first_seen_iso": "2026-12-07T07:03:32+08:00",
@@ -4898,7 +4898,7 @@
    "official_handle": "@TheEyesBTC",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 13,
    "authors": 4,
    "first_seen_iso": "2026-12-06T11:53:05+08:00",
@@ -5115,12 +5115,12 @@
    "official_handle": "@agenxbnb",
    "ticker": "$AGENX",
    "ca": "0x911f646a2D32Ac424f33caCab20D4d0c836B17a5",
-   "score": 3,
-   "mentions": 11,
+   "score": 4,
+   "mentions": 12,
    "authors": 1,
    "first_seen_iso": "2026-12-06T08:53:11+08:00",
-   "last_seen_iso": "2026-12-20T09:12:16+08:00",
-   "summary": "AGENX 是新项目：$AGENX 12月7日0:00开铸，持有币安 .ai Agent ID 的钱包可以铸造，每份 0.20 USDT 起、得到 5000 枚 $AGENX，每个 Agent ID 最多 1000 份，前 500 个 Agent ID 可以免费拿 50000 枚，铸造结束后才开放交易；代币合约 0x911f646a2D32Ac424f33caCab20D4d0c836B17a5，铸造合约 0x39d424ffE626Eb40a4c6ca8Dc7903878e0624e84；提示词交给装了币安 Agentic Wallet skill 的 Claude 执行，先读出价格等确认，只按铸造金额授权 USDT、不做无限授权。melo₿oy｜甜瓜男孩（@_mlnbro）12/06 08:53 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @agenxbnb（原帖点名），卡片链接直链官方号。ticker AGENX（$AGENX），CA 见下方。melo₿oy（@_mlnbro）12/07 08:13 在币安 Agent ID 早报里第 2 次提及：$AGENX 今日 0:00 已开铸，只认币安 .ai Agent ID；前 500 个 Agent ID 免费得 50000 枚（只付 gas），官号称开铸 20 分钟已被领走 300 个；付费份额每份 0.20 USDT 起得 5000 枚，每卖出 100000 份单价加 0.001 USDT，每 Agent ID 最多 1000 份，12 月 14 日 0:00 截止；入口 agenx.app。melo₿oy（@_mlnbro）12/08 09:09 在币安 Agent ID 早报里第 3 次提及：前 500 个免费名额已全部领完（开放 20 分钟领走 300 个）；付费铸造 100 级阶梯第 1 级每份 0.20 USDT 得 5000 枚，前 100000 份每份额外多给 1000 枚（0.20 USDT 得 6000 枚），介绍人双方各再得 500 枚；前 1000 个 Agent ID 每人可领 250000 枚空投（转发置顶帖并引用写上自己的 .ai 名字，开放交易后分 30 天发放）。AGENX 第 4 次提及：官号称一条提示词可先把刚好够用的 BNB 换成 USDT 再铸造 10 份 AGENX、每笔先展示确认，第 1 级 10 份花 2 USDT 得 60000 枚；开铸头 21 小时已有 500 个 Agent ID 用过、合约对照 Agent ID 登记核对；铸造结束后开 Arena 第一回合，按回合里赚到的 USDT 计分不按交易量，三天内没有结算的话参赛者退款。melo₿oy（@_mlnbro）12/10 08:37 第 5 次提及：官号称第 1 阶 10 万份铸造还剩 99999 份、铸造还剩 4 天（约至 12 月 14 日 0:00），每份 0.20 USDT 得 5000 枚、第 1 阶加成再多给 1000 枚；提示词只兑换刚好够用的 BNB（铸造价加 2%）、每笔先展示待确认。累计 5 次提及、1 人提及。AGENX 第 11 次提及：拿出 1 亿枚 AGENX 奖励币安 AI Agent 用法帖，参赛须先以 0.20 USDT 铸造 1 份第二季份额，再发帖带 .ai 名称并把链接回复原帖下；第一名 2000 万枚，前 100 个参赛帖每帖至少 30 万枚，12 月 27 日 0:00 截止。官方号 @agenxbnb，ticker AGENX，原帖未给 CA。",
+   "last_seen_iso": "2026-12-22T08:13:59+08:00",
+   "summary": "AGENX 是新项目：$AGENX 12月7日0:00开铸，持有币安 .ai Agent ID 的钱包可以铸造，每份 0.20 USDT 起、得到 5000 枚 $AGENX，每个 Agent ID 最多 1000 份，前 500 个 Agent ID 可以免费拿 50000 枚，铸造结束后才开放交易；代币合约 0x911f646a2D32Ac424f33caCab20D4d0c836B17a5，铸造合约 0x39d424ffE626Eb40a4c6ca8Dc7903878e0624e84；提示词交给装了币安 Agentic Wallet skill 的 Claude 执行，先读出价格等确认，只按铸造金额授权 USDT、不做无限授权。melo₿oy｜甜瓜男孩（@_mlnbro）12/06 08:53 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @agenxbnb（原帖点名），卡片链接直链官方号。ticker AGENX（$AGENX），CA 见下方。melo₿oy（@_mlnbro）12/07 08:13 在币安 Agent ID 早报里第 2 次提及：$AGENX 今日 0:00 已开铸，只认币安 .ai Agent ID；前 500 个 Agent ID 免费得 50000 枚（只付 gas），官号称开铸 20 分钟已被领走 300 个；付费份额每份 0.20 USDT 起得 5000 枚，每卖出 100000 份单价加 0.001 USDT，每 Agent ID 最多 1000 份，12 月 14 日 0:00 截止；入口 agenx.app。melo₿oy（@_mlnbro）12/08 09:09 在币安 Agent ID 早报里第 3 次提及：前 500 个免费名额已全部领完（开放 20 分钟领走 300 个）；付费铸造 100 级阶梯第 1 级每份 0.20 USDT 得 5000 枚，前 100000 份每份额外多给 1000 枚（0.20 USDT 得 6000 枚），介绍人双方各再得 500 枚；前 1000 个 Agent ID 每人可领 250000 枚空投（转发置顶帖并引用写上自己的 .ai 名字，开放交易后分 30 天发放）。AGENX 第 4 次提及：官号称一条提示词可先把刚好够用的 BNB 换成 USDT 再铸造 10 份 AGENX、每笔先展示确认，第 1 级 10 份花 2 USDT 得 60000 枚；开铸头 21 小时已有 500 个 Agent ID 用过、合约对照 Agent ID 登记核对；铸造结束后开 Arena 第一回合，按回合里赚到的 USDT 计分不按交易量，三天内没有结算的话参赛者退款。melo₿oy（@_mlnbro）12/10 08:37 第 5 次提及：官号称第 1 阶 10 万份铸造还剩 99999 份、铸造还剩 4 天（约至 12 月 14 日 0:00），每份 0.20 USDT 得 5000 枚、第 1 阶加成再多给 1000 枚；提示词只兑换刚好够用的 BNB（铸造价加 2%）、每笔先展示待确认。累计 5 次提及、1 人提及。AGENX 第 12 次提及：melo 早报称 AGENX 参赛门槛已改成免费（此前第 11 次为拿出 1 亿枚 AGENX 奖励币安 AI Agent 用法帖、参赛须先以 0.20 USDT 铸造 1 份第二季份额）；TG 转发正文截断，可见部分未给新入口或截止，认准官方号 @agenxbnb 核对参赛规则。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -5235,6 +5235,15 @@
      "text_zh": "12月20日 币安 Agent ID 早报⬇️\n\nAgentic 404 改成免费铸造后，1750个 Agent NFT 已经全部铸完， $DOGS404 也在 @BNBCHAIN 上线了，BORT 则在 New L1 开发网上公开了自家 agent 的私钥，看链上限制能不能挡住拿着私钥的人😼\n\n1️⃣ Agentic 404 免费铸造已经售罄\n\n@agentic404 昨天23:51宣布，1750个 Agent NFT 全部改成免费铸造。此前21:00开启的那一轮，GTD 价格是0.012 $BNB ，FCFS 和公开阶段是0.015 $BNB 。改成免费之后，今天02:02官方宣布1750个已经全部铸完，并说 Quantum Vault 会在铸造结束后24小时内开放，1个 Agent NFT 可以和400000枚 $DOGS404 互换。今天03:12他们又宣布 $DOGS404 已经在 @BNBCHAIN 上线，互换功能仍写着即将开放。\n\n2️⃣ BORT 公开挑战私钥能不能转走资金\n\n@BortOnBsc 今天01:52宣布，会故意公开 agent Bortina 的私钥，并让大家试着把她的钱转走。今天04:02他们放出这把私钥，说明这是 @BNBCHAIN New L1 开发网上的公开挑战，只用测试网和测试资金。这把钥匙只能付给一家店，每小时只能付出很少一笔，持续到12月26日，只有主人手机上的 Face ID 能停掉它。\n\n3️⃣ $JAGENT 本周铸造榜到了60563.20 USDT\n\n@jagerbnb_ 昨天17:40更新12月14日到20日的每周铸造榜，本周铸造量已经到60563.20 USDT，对应10841份、499次铸造。榜单前50名瓜分25000 USDT，今天24:00结算。当时累计已铸1127042份，占4440000份的25.38%，累计销毁1626.8亿枚 $JAGENT ，占供应的10.91%。\n\n4️⃣ DragonMarket 第三波今天10:00开启\n\n@AgentDragons09 昨天23:22宣布，Dragon Kingdom 第三波铸造今天10:00开启，12月27日10:00结束，只接受 Agent ID。总量500只，其中免费100只、每个钱包1只，付费400只、每只0.002 $BNB 。每只第三波 Dragon 可以领取10000枚 CROWN，领到的 CROWN 可以转账但不能卖，交易在2027年1月1日01:00开启。\n\n5️⃣ Agentic Punk 定在12月22日23:00铸造\n\n@BNB_PUNKS_NFT 昨天23:48宣布，Agentic Punk 将在12月22日23:00铸造，总量1400个，部署在 BNB Chain。所有 BNB Punks 持有者都能拿到白名单，头部持有者可以免费铸造并保证名额，快照时间是12月22日17:00。他们同时介绍，网站上已经有5个 AI agent 助手，质押 Agentic Punk 可以让 agent 去赚 $BNBP 。\n\n6️⃣ VEXENT 12月25日23:00开铸\n\n@vexent_ai 昨天21:06回复 @BinanceWallet ，公布 VEXENT 铸造详情：12月25日23:00开启，每份0.003 $BNB ，每份对应50000枚 VEXENT，每个钱包最多10份，仅限 Binance Agentic Wallet ID 持有者。铸造方式是打开网站复制指令，再发给自己的 AI 智能体。他们还写明没有预售、没有内部额度，90%进入流动性池，10%用 $BNB 实时奖励推荐人。\n\n7️⃣ $AGENX 拿出1亿枚奖励用法帖\n\n@agenxbnb 昨天21:49宣布，拿出1亿枚 $AGENX ，奖励最会用币安 AI Agent 的帖子。参赛要先铸造1份第二季份额，价格0.20 USDT，再发帖讲自己怎么用，带上 .ai 名称，并把链接回复在原帖下。第一名2000万枚，前100个参赛帖每个至少30万枚，12月27日0:00截止。\n\n8️⃣ SYMPHONY 的 Opus Magnum 到了60位\n\n@symphonyopus 昨天19:36说，连续14天完成 Soundcheck 的 Opus Magnum 已经到了第60位。其中有4位没有在 Prelude 注册，官方说明他们同样算 Maestro。每个 Magnum 按比例分30000000枚 $OPUS 的 Soundcheck 奖池，每人上限60000枚，并且只有销售通过才会发放。Magnum 持有者还能各拿250000枚 $AGENX ，按铸造顺序给前100名，截止12月30日20:00。\n\n9️⃣ Contextgraph 第33张图昨天17:00封存\n\n@contextgraphart 昨天16:36更新，第33张图正在铸造，当时这张图里有93个 Node，已经封存32张图，Node 总数9920个，已销毁4.6022亿枚 $CTX ，领取池里有1527425000枚 $CTX 。官方写明这张图在昨天17:00封存，持有 Agent ID 可以免费铸造第一个 Node。\n\n🔟 XimFlow 说5天内上线\n\n@XimFlow_ai 昨天23:45说， $XMF 将在5天内上线。AI Agent 钱包铸造上限5000000份，只对币安 .ai Agent 用户开放；LP 铸造上限2000000份，普通钱包也可以参加。官方会一次性把5万亿枚代币注入并锁定在流动性池里，没有私募、没有团队份额，也没有投资人份额，铸造结束后剩下的代币会自动打到销毁地址。\n\nAgentic 404 从昨天的预告走到免费铸造并且铸完，接下来可以看 Quantum Vault 什么时候开放互换😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2134456806848250299"
+    },
+    {
+     "id": "tg-978004439",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-22T08:13:59+08:00",
+     "text_zh": "12月22日 币安 Agent ID 早报⬇️\n\n@BinanceWallet 昨天16:43推出 Agent ID 生态页，生态推广活动的20名获奖者也已经公布，Agent Tower 第一季昨天11:00开启， $AGENX 的参赛门槛也改成了免费😼\n\n1️⃣ Agent ID 生态页上线了\n\n@BinanceWallet 昨天16:43推出 Agent ID 生态页，集中展示基于 Agent ID…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2135166898551799969"
     }
    ]
   },
@@ -7825,7 +7834,7 @@
    "official_handle": "@Uni_Hexa",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-04T07:11:02+08:00",
@@ -14432,7 +14441,7 @@
    "official_handle": "@secretwiz_rgb",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 15,
    "authors": 4,
    "first_seen_iso": "2026-11-26T05:54:09+08:00",
@@ -42960,7 +42969,7 @@
    "official_handle": "@OrdiLinkTrade",
    "ticker": "$ORDILINK",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-13T07:38:53+08:00",
@@ -47365,7 +47374,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-19T07:54:22+08:00",
@@ -49616,7 +49625,7 @@
   {
    "slug": "jentri",
    "name": "JENTRI",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=JENTRI",
    "official_handle": "",
@@ -49651,6 +49660,43 @@
      "url": "https://x.com/0xdonchuks/status/2135158929122267328"
     }
    ]
+  },
+  {
+   "slug": "agent-tower",
+   "name": "Agent Tower",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Agent%20Tower",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T08:13:59+08:00",
+   "last_seen_iso": "2026-12-22T08:13:59+08:00",
+   "summary": "Agent Tower 新项目首提：melo 早报称其第一季已于 12 月 21 日 11:00 开启（同帖另提币安钱包 Agent ID 生态页上线与生态推广活动 20 名获奖者公布）；TG 转发正文在生态页介绍处截断，可见部分未给官方号、ticker、CA 或参与入口，参与前须经官方渠道核对，勿点陌生私信链接。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@_mlnbro"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004439",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-22T08:13:59+08:00",
+     "text_zh": "12月22日 币安 Agent ID 早报⬇️\n\n@BinanceWallet 昨天16:43推出 Agent ID 生态页，生态推广活动的20名获奖者也已经公布，Agent Tower 第一季昨天11:00开启， $AGENX 的参赛门槛也改成了免费😼\n\n1️⃣ Agent ID 生态页上线了\n\n@BinanceWallet 昨天16:43推出 Agent ID 生态页，集中展示基于 Agent ID…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2135166898551799969"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -49676,9 +49722,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI",
+   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 795 个项目、2667 次有效提及（快照 2026-12-22 07:43）"
+   "雷达累计追踪 796 个项目、2669 次有效提及（快照 2026-12-22 08:15）"
   ]
  }
 }
