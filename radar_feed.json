@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T13:45:38+08:00",
+ "generated_at_iso": "2026-12-22T14:06:33+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -49795,7 +49795,7 @@
   {
    "slug": "heyelsaai",
    "name": "HeyElsaAI",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/HeyElsaAI",
    "official_handle": "@HeyElsaAI",
@@ -49828,6 +49828,43 @@
      "url": "https://x.com/xiaofeilong99/status/2135249737192546305"
     }
    ]
+  },
+  {
+   "slug": "solarious",
+   "name": "Solarious",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Solarious_us",
+   "official_handle": "@Solarious_us",
+   "ticker": "$SOLAR",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T13:58:00+08:00",
+   "last_seen_iso": "2026-12-22T13:58:00+08:00",
+   "summary": "Solarious 代币销售帖：11月27至30日黑五与网络星期一销售，$SOLAR 奖励最高加20%，11月27日15:00 UTC起白名单专享加20%档；该销售窗口按帖内日期已过，正文截断未见入口、CA，官方号为同博主随后帖子点名的 @Solarious_us，付款前须经官方号核对当前状态。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "frank",
+     "id": "@Gunzvzz"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004516",
+     "who_name": "frank",
+     "who_id": "@Gunzvzz",
+     "time": "2026-12-22T13:58:00+08:00",
+     "text_zh": "Solarious 代币销售帖：11月27至30日黑五与网络星期一销售，$SOLAR 奖励最高加20%，11月27日15:00 UTC起白名单专享加20%档；该销售窗口按帖内日期已过，正文截断未见入口、CA，官方号为同博主随后帖子点名的 @Solarious_us，付款前须经官方号核对当前状态。",
+     "text_en": "☀️ Solarious Black Friday & Cyber Monday Token Sale\n\nNovember 27–30 | Up to +20% in $SOLAR token bonuses!\n\nThe sale starts on November 27 at 15:00 UTC (10 AM New York / 7 AM Los Angeles)\n\nOfficial bonus schedule:\n🔒 +20% | Exclusive Whitelist Access\nNov 27, 15:00 – Nov 28, 03:00…",
+     "url": "https://x.com/Gunzvzz/status/2135253485130055749"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -49853,9 +49890,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly、HeyElsaAI",
+   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly、HeyElsaAI、Solarious",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 799 个项目、2674 次有效提及（快照 2026-12-22 13:45）"
+   "雷达累计追踪 800 个项目、2675 次有效提及（快照 2026-12-22 14:06）"
   ]
  }
 }
