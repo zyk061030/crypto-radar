@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-23T01:27:57+08:00",
+ "generated_at_iso": "2026-12-23T03:12:33+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -41566,6 +41566,56 @@
    ]
   },
   {
+   "slug": "arc",
+   "name": "Arc",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Arc",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 2,
+   "authors": 1,
+   "first_seen_iso": "2026-12-23T01:49:38+08:00",
+   "last_seen_iso": "2026-12-23T01:49:38+08:00",
+   "summary": "Arc 第2次提及：Arc in Action 活动开启，Arc 生态登陆 Pulsar，总奖励 75000 美元、最高 8% 返现，可做任务竞逐奖品。累计 2 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": ""
+    },
+    {
+     "name": "K ∆F I",
+     "id": "@kafisayz"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-977991901",
+     "who_name": "zsygtbbbbot",
+     "who_id": "",
+     "time": "",
+     "text_zh": "拿 @arc 300 积分\n\n✅🔗：https://www.encodeclub.com/my-programmes/arc-101-bootcamp?completedCollapsed=true\n\n1. 使用 Arc House 相同邮箱账户进行登陆\n\n2. 找到 Arc 101训练营 点进去\n\n3. 观看视频，每个视频里面包含10个问题\n\n4. 10个选择题，进行答题，不懂就给 Ai\n\n5. 右下角视频播放速度可以设置为 2X",
+     "text_en": "",
+     "url": ""
+    },
+    {
+     "id": "tg-978004673",
+     "who_name": "K ∆F I",
+     "who_id": "@kafisayz",
+     "time": "2026-12-23T01:49:38+08:00",
+     "text_zh": "Arc 第2次提及：Arc in Action 活动开启，Arc 生态登陆 Pulsar，总奖励 75000 美元、最高 8% 返现，可做任务竞逐奖品。",
+     "text_en": "Arc in Action starts today! 🎉\n\nWe are bringing @Arc ecosystem to Pulsar for an event with:\n\n💰 $75,000 in total rewards,\n🏷️ Up to 8% cashback,\n\nWant to join the quests and compete for prizes? Here’s how 👇",
+     "url": "https://x.com/kafisayz/status/2135432580283662835"
+    }
+   ]
+  },
+  {
    "slug": "kaito",
    "name": "Kaito",
    "is_new": false,
@@ -41815,7 +41865,7 @@
    ]
   },
   {
-   "slug": "project-612",
+   "slug": "project-613",
    "name": "羊来",
    "is_new": false,
    "high_risk": false,
@@ -44408,7 +44458,7 @@
    ]
   },
   {
-   "slug": "project-665",
+   "slug": "project-666",
    "name": "羊墩墩",
    "is_new": false,
    "high_risk": false,
@@ -49509,7 +49559,7 @@
    ]
   },
   {
-   "slug": "project-785",
+   "slug": "project-786",
    "name": "咕咕嘎嘎",
    "is_new": false,
    "high_risk": true,
@@ -49547,7 +49597,7 @@
    ]
   },
   {
-   "slug": "project-786",
+   "slug": "project-787",
    "name": "奶蛙",
    "is_new": false,
    "high_risk": true,
@@ -50368,12 +50418,12 @@
    "official_handle": "",
    "ticker": "$airc",
    "ca": null,
-   "score": 50,
-   "mentions": 12,
-   "authors": 10,
+   "score": 63,
+   "mentions": 15,
+   "authors": 13,
    "first_seen_iso": "2026-12-22T23:44:04+08:00",
-   "last_seen_iso": "2026-12-23T01:15:57+08:00",
-   "summary": "airc 第12次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。累计 12 次提及、10 人提及。",
+   "last_seen_iso": "2026-12-23T01:42:31+08:00",
+   "summary": "airc 第15次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。累计 15 次提及、13 人提及。",
    "handles": [
     {
      "name": "0xTenson 美羊羊桑",
@@ -50414,6 +50464,18 @@
     {
      "name": "阿文Awen",
      "id": "@awenwenfeng"
+    },
+    {
+     "name": "zhiluo",
+     "id": "@zhiluo12138"
+    },
+    {
+     "name": "RK_Rocky",
+     "id": "@RK_Bitcoin"
+    },
+    {
+     "name": "AKAKAY.eth",
+     "id": "@AKAKAY04"
     }
    ],
    "tags": [
@@ -50529,33 +50591,73 @@
      "text_zh": "airc 第12次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。",
      "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://t.co/yVJjGQ6eTb\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
      "url": "https://x.com/awenwenfeng/status/2135424104643907929"
+    },
+    {
+     "id": "tg-978004667",
+     "who_name": "zhiluo",
+     "who_id": "@zhiluo12138",
+     "time": "2026-12-23T01:27:20+08:00",
+     "text_zh": "airc 第13次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。",
+     "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://t.co/yVJjGQ6eTb\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
+     "url": "https://x.com/zhiluo12138/status/2135426971240898687"
+    },
+    {
+     "id": "tg-978004670",
+     "who_name": "RK_Rocky",
+     "who_id": "@RK_Bitcoin",
+     "time": "2026-12-23T01:37:18+08:00",
+     "text_zh": "airc 第14次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。",
+     "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://airc20.com/mint\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
+     "url": "https://x.com/RK_Bitcoin/status/2135429475114570233"
+    },
+    {
+     "id": "tg-978004671",
+     "who_name": "AKAKAY.eth",
+     "who_id": "@AKAKAY04",
+     "time": "2026-12-23T01:42:31+08:00",
+     "text_zh": "airc 第15次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。",
+     "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://airc20.com/mint\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
+     "url": "https://x.com/AKAKAY04/status/2135430791182332319"
     }
    ]
   },
   {
    "slug": "idle-acres",
    "name": "Idle Acres",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Idle%20Acres",
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 17,
+   "mentions": 5,
+   "authors": 4,
    "first_seen_iso": "2026-12-23T01:26:50+08:00",
-   "last_seen_iso": "2026-12-23T01:26:50+08:00",
-   "summary": "Idle Acres 新项目首提：免费 mint 已开，入口 mint.idleacres.ink，已铸 138/3333，地板价约 2.5 美元；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-23T02:17:02+08:00",
+   "summary": "Idle Acres 第5次提及：可用 AI 免费铸造、市场约卖 6U，流程为 AI 配置 apps 后用游戏站 key 控制角色玩游戏、完成后得铸造代码。累计 5 次提及、4 人提及。",
    "handles": [
     {
      "name": "jonze.",
      "id": "@jonze100"
+    },
+    {
+     "name": "守拙",
+     "id": "@zenyield"
+    },
+    {
+     "name": "币胜客",
+     "id": "@Feng_btc"
+    },
+    {
+     "name": "RK_Rocky",
+     "id": "@RK_Bitcoin"
     }
    ],
    "tags": [
     "mint",
-    "early"
+    "early",
+    "agent-mint"
    ],
    "tweets": [
     {
@@ -50566,6 +50668,79 @@
      "text_zh": "Idle Acres 新项目首提：免费 mint 已开，入口 mint.idleacres.ink，已铸 138/3333，地板价约 2.5 美元；原帖未给官方号、ticker 或 CA。",
      "text_en": "mint this for free\n\ngoto: https://mint.idleacres.ink\n138/3333 minted\n\ni minted 1 already. floor price is currently $2.5\n\ndon’t sell for peanuts.",
      "url": "https://x.com/jonze100/status/2135426843675357353"
+    },
+    {
+     "id": "tg-978004668",
+     "who_name": "jonze.",
+     "who_id": "@jonze100",
+     "time": "2026-12-23T01:31:09+08:00",
+     "text_zh": "Idle Acres 第2次提及：免费 mint 需连接钱包并把链接粘贴给 Claude 或其他 Agent 获取 secret code 后输入 mint，已铸 138/3333，地板价约 2.5 美元。",
+     "text_en": "mint this for free\n\n138/3333 minted\n\nhow to mint:\n\n- goto: https://mint.idleacres.ink\n- connect your wallet \n- paste the link to your claude or any agent to get secret code for you\n- enter and mint for free\n\ni minted 1 already. floor price is currently $2.5\n\ndon’t sell for peanuts.",
+     "url": "https://x.com/jonze100/status/2135427932407710065"
+    },
+    {
+     "id": "tg-978004672",
+     "who_name": "守拙",
+     "who_id": "@zenyield",
+     "time": "2026-12-23T01:42:52+08:00",
+     "text_zh": "这个项目首个免费铸造 @PlayIdleAcres\n\n不过目前暂停状态 几分钟后恢复\n\n铸造需要通过Agent去操作\n\n地板价格4.2U 也有报价单 总量3333\n\n等会儿开 打了的可直接卖掉 也可以拿一拿\n\n网址 https://mint.idleacres.ink/\n市场 https://opensea.io/zh-CN/collection/idle-acres",
+     "text_en": "",
+     "url": "https://x.com/zenyield/status/2135430881016000855"
+    },
+    {
+     "id": "tg-978004674",
+     "who_name": "币胜客",
+     "who_id": "@Feng_btc",
+     "time": "2026-12-23T01:53:59+08:00",
+     "text_zh": "挖完铭文，准备挖这个 @PlayIdleAcres \n\n单钱包首个免费，Opensea低保9U，也有挂买单3U，看看能不能手快掏点猪脚饭\n\n铸造：https://mint.idleacres.ink/ \n\nopensea：https://opensea.io/collection/idle-acres",
+     "text_en": "",
+     "url": "https://x.com/Feng_btc/status/2135433678415376410"
+    },
+    {
+     "id": "tg-978004677",
+     "who_name": "RK_Rocky",
+     "who_id": "@RK_Bitcoin",
+     "time": "2026-12-23T02:17:02+08:00",
+     "text_zh": "这个也是用 ai 打 ，免费铸造，市场能卖 6U\n\nai指令：https://mint.idleacres.ink/#how\n\n游戏网站：https://play.idleacres.ink/\n\n市场链接：https://opensea.io/zh-CN/collection/idle-acres/activity\n\n大概意思就是让ai给你配置他的 AI apps \n\n然后去游戏网站，左下角头像里面获取key，把key发给ai，ai 通过key 去控制你的角色玩游戏，游戏完成后获得铸造nft得代码",
+     "text_en": "",
+     "url": "https://x.com/RK_Bitcoin/status/2135439476755476520"
+    }
+   ]
+  },
+  {
+   "slug": "moviton",
+   "name": "MovitOn",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/MovitOn_P2P",
+   "official_handle": "@MovitOn_P2P",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-23T03:11:05+08:00",
+   "last_seen_iso": "2026-12-23T03:11:05+08:00",
+   "summary": "MovitOn 新项目：加密包裹配送物流平台（官方号 @MovitOn_P2P，已上 Robinhood Crypto），旅客递送国际包裹可获链上奖励，预售已超额认购；原帖未给 ticker、CA 或参与入口，正文截断。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Stacy Muur",
+     "id": "@stacy_muur"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004680",
+     "who_name": "Stacy Muur",
+     "who_id": "@stacy_muur",
+     "time": "2026-12-23T03:11:05+08:00",
+     "text_zh": "MovitOn 新项目：加密包裹配送物流平台（官方号 @MovitOn_P2P，已上 Robinhood Crypto），旅客递送国际包裹可获链上奖励，预售已超额认购；原帖未给 ticker、CA 或参与入口，正文截断。",
+     "text_en": "Crypto-powered package delivery is now on @RobinhoodCrypto.\n\n@MovitOn_P2P is a logistics platform that offers onchain rewards to travelers who deliver international shipments.\n\nAnd judging by the oversubscribed presale, people seem to like the concept.\n\nAt the heart of the…",
+     "url": "https://x.com/stacy_muur/status/2135453073145565605"
     }
    ]
   }
@@ -50577,7 +50752,7 @@
     "slug": "airc",
     "name": "airc",
     "archetype": "mint · agent-mint",
-    "focus_question": "airc 第12次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。"
+    "focus_question": "airc 第15次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。"
    },
    {
     "slug": "primus",
@@ -50593,9 +50768,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Idle Acres",
-   "当前热度最高：airc（指数 50，12 次提及）",
-   "雷达累计追踪 807 个项目、2719 次有效提及（快照 2026-12-23 01:27）"
+   "今日新上站项目：Arc、Idle Acres、MovitOn",
+   "当前热度最高：airc（指数 63，15 次提及）",
+   "雷达累计追踪 809 个项目、2729 次有效提及（快照 2026-12-23 03:12）"
   ]
  }
 }
