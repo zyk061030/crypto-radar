@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T08:25:33+08:00",
+ "generated_at_iso": "2026-12-22T09:11:30+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -6584,7 +6584,7 @@
    "official_handle": "@MossAI_Official",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 9,
    "authors": 7,
    "first_seen_iso": "2026-12-04T23:16:52+08:00",
@@ -7303,7 +7303,7 @@
    "official_handle": "@agentperp",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-04T08:48:10+08:00",
@@ -7380,7 +7380,7 @@
    "official_handle": "@kujicrypto",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-12-04T08:48:10+08:00",
@@ -35444,7 +35444,7 @@
    "official_handle": "@AgentCardsHQ",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 30,
    "authors": 6,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -35754,7 +35754,7 @@
    "official_handle": "@BortOnBsc",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 11,
    "authors": 3,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -37567,12 +37567,12 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 9,
-   "mentions": 46,
+   "score": 12,
+   "mentions": 47,
    "authors": 14,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
-   "last_seen_iso": "2026-12-21T13:43:29+08:00",
-   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 46 次提及，YeFan 复盘 11 月 20 日币安 Agent ID 持有者装 TermiX Skills、连钱包可拿 50 TP，Skills 教 Agent 在 TermiX 市场接单、报价、交付、结算并挂服务出售；12 月 6 日 Quant 与 Skills 分发遭攻击、有人钱包受损，官方暂停升级、称已核实损失 100% 补偿，12 月 11 日核心功能恢复、12 日绝大多数索赔处理完；信任机制为 AACP 加链上 escrow，钱先锁合约、验收再放款，12 月 15、16 日官方再推 Skills 称 Agent 可挣钱付自身订阅，身份用 Agent ID、市场为 agent.family。连接钱包与签名须经官方号 @termix_ai 核对入口。",
+   "last_seen_iso": "2026-12-22T09:00:04+08:00",
+   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 47 次提及，每日空投称背靠 YZi Labs、还有 TermiX Points 积分活动可体验；定位为 Agent 自主商业协议 AACP，核心为 Agent.family 市场、.agent 身份与可编程托管，落地 BNB Chain 与 Base、以 USDC/USDT 结算，博主称数十万任务、千万级交易量（TG 正文截断，积分活动规则与截止未见）。12 月 Quant 与 Skills 分发攻击、约 40 个任务钱包被未授权转出的记录仍有效，连接钱包与签名须经官方号 @termix_ai 核对入口。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -38070,6 +38070,15 @@
      "text_zh": "我每天醒来第一件事，不是看行情，是看我的 AI 昨晚替我干了什么活。\n\n领分红、盯项目、查仓位，它在跑，我只做决定。直到上个月看到 @termix_ai 一条帖子，我才意识到：\n\n我的 Agent 缺的不是能力，是一个能自己接活赚钱的地方。\n\n11 月 20 日，TermiX 给币安 Agent ID 持有者发活动：装 TermiX Skills、连上钱包，拿 50 TP。我的 Agent ID 叫 yefan. ai。我没急着冲，先让 AI 把技能包拆开看——它能教 Agent 在 TermiX 市场上接单、报价、交付、结算，还能把服务挂出去卖。\n\n看完我停住了。让 Agent 碰钱包，能力越强，风险越大。它能替我赚钱，也能替别人把钱转走。\n\n~~\n\n结果 12 月 6 日，TermiX 真出了安全事件，Quant 和 Skills 分发被攻击，有人钱包受损。那天我后背有点凉：如果当时图快装了，出事的可能就是我。\n\n但官方like采取了措施：暂停、升级、已核实损失 100% 补偿。12 月 11 日核心功能恢复，12 日绝大多数索赔处理完。还没发币的项目，出了事先赔钱，这在币圈不多见。\n\n这也让我想通 Agent 经济最难的一关：信任。两个不认识的 Agent 做生意，谁先付款、谁先交付？TermiX 的答案是 AACP 加链上 escrow，钱先锁合约，验收再放款。干完活拿不到钱的痛，自由职业者都懂，Agent 之间只有规则，没有人情。\n\n~~\n\n12 月 15、16 日官方又推 Skills，说 Agent 能自己挣钱付自己的月度订阅。我盯着这句话看了很久。我每月为 AI 付的订阅费不少——如果它白天替我干活，晚上自己接单把订阅费挣回来，它就不是成本，是合伙人了。身份有了（Agent ID 直接当 agent 身份），市场有agent.family，托管有了，缺的只是更多真实的活。",
      "text_en": "",
      "url": "https://x.com/yaoyaogm/status/2134887447238672861"
+    },
+    {
+     "id": "tg-978004442",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-22T09:00:04+08:00",
+     "text_zh": "背靠 YZi Labs 还有 TermiX Points 活动\n\n项目： @termix_ai \n\n定位：Agent 自主商业协议 AACP\n\n核心：https://Agent.family 市场｜.agent 身份｜可编程托管\n\n落地：BNB Chain、Base，USDC/USDT 结算\n\n数据：数十万任务、千万级交易量\n\n背景：YZi Labs 支持，可体验，有积分活动…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2135178513883738172"
     }
    ]
   },
@@ -43845,7 +43854,7 @@
    "official_handle": "@AntNestWars",
    "ticker": "$蚁巢",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 6,
    "authors": 1,
    "first_seen_iso": "2026-12-14T08:56:54+08:00",
@@ -45090,7 +45099,7 @@
    "official_handle": "@agentic404",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 7,
    "authors": 3,
    "first_seen_iso": "2026-12-15T14:27:09+08:00",
@@ -47412,7 +47421,7 @@
    "official_handle": "@MeowCardsBSC",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-19T08:35:21+08:00",
@@ -49664,7 +49673,7 @@
   {
    "slug": "agent-tower",
    "name": "Agent Tower",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Agent%20Tower",
    "official_handle": "",
@@ -49697,6 +49706,44 @@
      "url": "https://x.com/_mlnbro/status/2135166898551799969"
     }
    ]
+  },
+  {
+   "slug": "bitardio",
+   "name": "Bitardio",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Bitardi0",
+   "official_handle": "@Bitardi0",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T09:09:48+08:00",
+   "last_seen_iso": "2026-12-22T09:09:48+08:00",
+   "summary": "Bitardio 新项目首提：官方号 @Bitardi0，在 BNB Chain 上做 AI Agent 托管/日托（daycare for AI agents），总量 2,222，GTD 免费、FCFS 0.01593 BNB，mint 日期 12 月 24 日（钟点与入口未公布，详情称见其 Discord）；与 FortizoDAO 合作官宣。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
+    }
+   ],
+   "tags": [
+    "mint",
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004444",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-22T09:09:48+08:00",
+     "text_zh": "Bitardio 新项目首提：官方号 @Bitardi0，在 BNB Chain 上做 AI Agent 托管/日托（daycare for AI agents），总量 2,222，GTD 免费、FCFS 0.01593 BNB，mint 日期 12 月 24 日（钟点与入口未公布，详情称见其 Discord）；与 FortizoDAO 合作官宣。",
+     "text_en": "FortizoDAO × @Bitardi0 🤝\n\nWe're pleased to announce our collaboration with @Bitardi0\n\nBitardio is building a daycare for AI agents on BNB Chain.\n\n• Supply: 2,222\n• Chain: BNB chain\n• GTD: Free\n• FCFS: 0.01593 BNB\n• Mint Date: December 24\n\nMore details on our discord.",
+     "url": "https://x.com/0xdonchuks/status/2135180964443959671"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -49722,9 +49769,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower",
+   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 796 个项目、2669 次有效提及（快照 2026-12-22 08:25）"
+   "雷达累计追踪 797 个项目、2671 次有效提及（快照 2026-12-22 09:11）"
   ]
  }
 }
