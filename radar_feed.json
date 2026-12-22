@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T11:24:00+08:00",
+ "generated_at_iso": "2026-12-22T13:45:38+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -169,7 +169,7 @@
    "official_handle": "@Cancore",
    "ticker": "$CNRX",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-10T19:46:11+08:00",
@@ -2201,7 +2201,7 @@
    "official_handle": "@ama_protocol",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-12-08T12:15:57+08:00",
@@ -16004,7 +16004,7 @@
    "official_handle": "@4Dlabs_Official",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-11-24T13:05:27+08:00",
@@ -22643,7 +22643,7 @@
    "official_handle": "@DowProtocol",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 8,
    "authors": 4,
    "first_seen_iso": "2026-11-16T16:29:02+08:00",
@@ -26464,7 +26464,7 @@
    "official_handle": "@Didotxyz_",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-11-14T14:12:01+08:00",
@@ -32781,7 +32781,7 @@
    "official_handle": "@Backpack_CN",
    "ticker": "$BP",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 3,
    "first_seen_iso": "2026-11-08T10:38:45+08:00",
@@ -32987,7 +32987,7 @@
    "official_handle": "@Bullshot911",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 23,
    "authors": 5,
    "first_seen_iso": "2026-11-09T13:16:30+08:00",
@@ -46372,7 +46372,7 @@
    "official_handle": "@Farooxyz",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-17T13:15:02+08:00",
@@ -47092,7 +47092,7 @@
    "official_handle": "@quantinks",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 7,
    "authors": 4,
    "first_seen_iso": "2026-12-18T20:01:25+08:00",
@@ -47308,7 +47308,7 @@
    "official_handle": "@GoBull_AI",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-18T23:58:45+08:00",
@@ -47518,7 +47518,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 14,
+   "score": 10,
    "mentions": 8,
    "authors": 6,
    "first_seen_iso": "2026-12-19T10:53:01+08:00",
@@ -49757,7 +49757,7 @@
   {
    "slug": "pilly",
    "name": "Pilly",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=Pilly",
    "official_handle": "",
@@ -49791,6 +49791,43 @@
      "url": "https://x.com/btc2ai/status/2135214213207560605"
     }
    ]
+  },
+  {
+   "slug": "heyelsaai",
+   "name": "HeyElsaAI",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/HeyElsaAI",
+   "official_handle": "@HeyElsaAI",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T13:43:08+08:00",
+   "last_seen_iso": "2026-12-22T13:43:08+08:00",
+   "summary": "HeyElsaAI（Elsa）是靠聊天完成链上交易的 AI Agent，官方号 @HeyElsaAI；博主称其累计交易量突破 5 亿美元、累计使用钱包超 94.5 万个、处理指令超 1890 万次、支持 15 条链，用户以自然语言下指令后由 Elsa 规划跨链兑换路径并由用户确认签名，开发者 API 可接入 Aegis 供其他 Agent 经 x402 用 USDC 按次付费调用。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "币天天",
+     "id": "@xiaofeilong99"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004507",
+     "who_name": "币天天",
+     "who_id": "@xiaofeilong99",
+     "time": "2026-12-22T13:43:08+08:00",
+     "text_zh": "一个靠聊天就能完成链上交易的AI Agent，累计交易量已经突破5亿美金了\n\n刚看了一下 @HeyElsaAI 的官方数据，累计使用钱包超过94.5万个，处理了1890万次以上的用户指令，目前支持15条链\n\n平时多链打狗的兄弟应该深有体会，机会出现在Base，资金却还在Solana，找跨链桥、切换钱包、兑换Gas，折腾完可能买点都过去了\n\n现在通过Elsa，直接用自然语言告诉它你想把哪条链上的资产换成什么币，它就能帮你规划跨链和兑换路径，最后由自己确认签名\n\n开发者可以把现有的API直接接入Aegis，让其他AI Agent通过x402协议，使用USDC按次付费调用\n\n一个负责帮人完成链上交易，一个让AI之间也能直接购买服务\n\n我一直觉得AI Agent在币圈最容易跑通的商业模式，就是交易和支付。毕竟这两个场景每天都有真实的资金需求，用户也愿意为效率付费\n\n接下来我比较想看看，Elsa这94万多个钱包里面，有多少能沉淀成长期使用的交易用户，哪怕留一半下来，都是非常恐怖的量级",
+     "text_en": "",
+     "url": "https://x.com/xiaofeilong99/status/2135249737192546305"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -49816,9 +49853,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly",
+   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly、HeyElsaAI",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 798 个项目、2673 次有效提及（快照 2026-12-22 11:24）"
+   "雷达累计追踪 799 个项目、2674 次有效提及（快照 2026-12-22 13:45）"
   ]
  }
 }
