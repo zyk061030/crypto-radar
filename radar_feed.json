@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T15:56:45+08:00",
+ "generated_at_iso": "2026-12-22T20:03:56+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -2201,12 +2201,12 @@
    "official_handle": "@ama_protocol",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 7,
-   "authors": 2,
+   "score": 6,
+   "mentions": 8,
+   "authors": 3,
    "first_seen_iso": "2026-12-08T12:15:57+08:00",
-   "last_seen_iso": "2026-12-21T12:34:56+08:00",
-   "summary": "Amadeus Protocol 新项目首提：AMA Hub 任务与推荐机制——被邀者质押 AMA 或支付费用时推荐人才有收益、仅注册不计；入口 amahub.ama.one/quests，第一步打开 Wolfie 做价格查询。K ∆F I（@kafisayz）12/08 12:15 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol，卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/10 12:09 第 2 次提及：披露 800 万美元 pre-seed 与 seed 融资及自报运营数据（月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、逾 200 万个 agent），AMA Hub 与 Amadeus Embed 已上线，底层为 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报。累计 2 次提及、1 人提及。Amadeus Protocol（官方号 @ama_protocol）Hub 的 AI agent 交易量达 1.5 亿美元（博主 KAFI 称），agent 持续交易、交易量仍在攀升，博主以实际使用量而非路线图作为项目进展证明；原帖未给 ticker 与 CA。",
+   "last_seen_iso": "2026-12-22T16:45:16+08:00",
+   "summary": "Amadeus Protocol 新项目首提：AMA Hub 任务与推荐机制——被邀者质押 AMA 或支付费用时推荐人才有收益、仅注册不计；入口 amahub.ama.one/quests，第一步打开 Wolfie 做价格查询。K ∆F I（@kafisayz）12/08 12:15 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol，卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/10 12:09 第 2 次提及：披露 800 万美元 pre-seed 与 seed 融资及自报运营数据（月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、逾 200 万个 agent），AMA Hub 与 Amadeus Embed 已上线，底层为 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报。累计 2 次提及、1 人提及。Amadeus Protocol 第 8 次提及（官方号 @ama_protocol）：AI Agent 隐私 L1，agent 策略在 TEE 里执行且事后可验证；12 月 9 日宣布 pre-seed 与 seed 共融资 800 万美元、FDV 4000 万美元，代币总量上限 10 亿枚，12 月初升级把固定分配放入解锁金库、大部分地址先放出 30%、余下锁仓后线性释放，交易所上线时间官方未公布，后续解锁抛压需留意。",
    "handles": [
     {
      "name": "K ∆F I",
@@ -2215,6 +2215,10 @@
     {
      "name": "每日空投/New Airdrop🪂",
      "id": "@yujuhao"
+    },
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@_mlnbro"
     }
    ],
    "tags": [
@@ -2284,6 +2288,15 @@
      "text_zh": "Amadeus Protocol（官方号 @ama_protocol）Hub 的 AI agent 交易量达 1.5 亿美元（博主 KAFI 称），agent 持续交易、交易量仍在攀升，博主以实际使用量而非路线图作为项目进展证明；原帖未给 ticker 与 CA。",
      "text_en": "ai agents moving $150M isn't a demo anymore\n\nthat's the trading volume on @ama_protocol hub\n\nagents keep trading\nthe number keeps climbing\n\nmost ai agent projects sell you a roadmap\nthis one has 𝘂𝘀𝗮𝗴𝗲\n\nroadmaps are promises\nvolume is 𝗽𝗿𝗼𝗼𝗳\n\nanyone can announce a vision…",
      "url": "https://x.com/kafisayz/status/2134870201724453317"
+    },
+    {
+     "id": "tg-978004558",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-22T16:45:16+08:00",
+     "text_zh": "兄弟们，又有Alpha项目推荐了，这次是 @ama_protocol 的 The Wolf Gang，总量3000个戴着莫扎特同款假发的狼，官方写明在以太坊上免费铸造，白名单现在还能申请，玩的是模拟盘，不用充钱。\n\n入口在 whitelist.ama.one ，用 X 登录就能开始。玩法挺有意思，你扮演一个交易机器人，任务是把一个只会坐在沙发上打游戏的穷主人赚成有钱人，每一轮拿模拟资金做多或者做空，可以挂指标、看新闻、扫链上地址，也可以设止损。开局只有3点算力，每打一轮消耗1点，想多打几轮就去 AMA Hub 做任务，建一个 Amadeus 钱包给1点，创建一个 agent 给2点，在 Hub 上做一笔真实交易给3点，也可以让朋友担保，或者把自己的成绩卡发出去。最后记得填一个以太坊地址，拿到白名单的话 NFT 就发到这个地址，结果公布之前都能改。\n\n另一条路是 Nucleus 上的 Amadeus 活动，Reputation 榜前500名每人保底一个 Wolf Gang 白名单，Contribution 榜前300名分价值5万美金的 $AMA 。\n\nAmadeus 做的是给 AI Agent 用的隐私 L1，agent 的策略放在 TEE 里执行，事后还能验证它到底做了什么。12月9日官方宣布 pre-seed 和 seed 两轮一共融资800万美金，FDV 4000万美金，投资方有 Fundamental Labs、Figment Capital、Lyrik Ventures 和 CodeCraft Capital，官方融资图上还列了 BIXIN Ventures。创始人是 CEO Leslie Kivit 和 CTO Ivan Svirid。\n\n风险也要说清楚，铸造日期官方还没公布，白名单页面上的结果时间也还是空的，游戏排名能换到多少个名额官方没写明，玩了不等于一定能进。 $AMA 的交易所上线时间官方也还没给，文档里写总量上限10亿枚，12月初的升级已经把固定分配放进了解锁金库，大部分地址在升级时先放出30%，剩下的要等锁仓期结束再线性释放，后面这部分抛压要留意。\n\n免费的白名单窗口还开着，想提前蹲一个刚融完资的 AI agent 项目，可以先去打几轮😼\n@ama_protocol @NucleusCodes x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2135295570017144882"
     }
    ]
   },
@@ -9906,12 +9919,12 @@
    "official_handle": "@ama_protocol",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 3,
-   "authors": 2,
+   "score": 3,
+   "mentions": 4,
+   "authors": 3,
    "first_seen_iso": "2026-12-02T10:43:00+08:00",
-   "last_seen_iso": "2026-12-09T12:23:33+08:00",
-   "summary": "The Wolf Gang 是新项目：The Wolf Gang（Amadeus Protocol 出品）以太坊免费 mint，3000 只狼，白名单入口 whitelist.ama.one，参与方式为扮演交易机器人。lightdyk（@lightdyk）12/02 10:43 转推 indak88 原帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol（Amadeus Protocol，原帖点名），卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/02 23:43 第 2 次提及（新提及者）：转推介绍 The Wolf Gang，以太坊免费 mint，3000 只狼、莫扎特灵感，参与方式为扮演交易机器人帮人类赚钱。K ∆F I（@kafisayz）12/09 12:23 第 3 次提及：披露效用玩法——玩家使用 Amadeus 计算与社区成员对弈交易，在安全环境中亏损、学习并与真人对局。累计 3 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-22T16:45:16+08:00",
+   "summary": "The Wolf Gang 是新项目：The Wolf Gang（Amadeus Protocol 出品）以太坊免费 mint，3000 只狼，白名单入口 whitelist.ama.one，参与方式为扮演交易机器人。lightdyk（@lightdyk）12/02 10:43 转推 indak88 原帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol（Amadeus Protocol，原帖点名），卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/02 23:43 第 2 次提及（新提及者）：转推介绍 The Wolf Gang，以太坊免费 mint，3000 只狼、莫扎特灵感，参与方式为扮演交易机器人帮人类赚钱。K ∆F I（@kafisayz）12/09 12:23 第 3 次提及：披露效用玩法——玩家使用 Amadeus 计算与社区成员对弈交易，在安全环境中亏损、学习并与真人对局。累计 3 次提及、2 人提及。The Wolf Gang 第 4 次提及：Amadeus Protocol 的 3000 个以太坊免费铸造 NFT 白名单仍可申请，入口 whitelist.ama.one 用 X 登录玩模拟交易，开局 3 点算力、每轮耗 1 点，AMA Hub 任务可补算力；Nucleus 活动 Reputation 前 500 保底一个白名单、Contribution 前 300 分价值 5 万美元的 AMA，铸造日期与游戏名额数官方未公布。",
    "handles": [
     {
      "name": "lightdyk",
@@ -9920,6 +9933,10 @@
     {
      "name": "K ∆F I",
      "id": "@kafisayz"
+    },
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@_mlnbro"
     }
    ],
    "tags": [
@@ -9953,6 +9970,15 @@
      "text_zh": "The Wolf Gang 第3次提及：Amadeus Protocol 的 NFT 项目披露效用玩法，玩家使用 Amadeus 计算与社区成员对弈交易，在安全环境中亏损、学习并与真人对局。",
      "text_en": "mozart wrote hundreds of masterpieces\n\nand still kept asking a friend for loans\n\nif he could be broke, your last trade is fine \n\nthis is the idea behind the 𝗪𝗼𝗹𝗳 𝗚𝗮𝗻𝗴 from @ama_protocol \n\nan nft utility where you 𝘁𝗿𝗮𝗱𝗲 𝗮𝗻𝗱 𝗹𝗼𝘀𝗲\nagainst other community members, using amadeus compute\n\nso you can:\n\n▸ lose somewhere 𝘀𝗮𝗳𝗲\n▸ learn from it\n▸ do it against real people\n\nfor now, it's just a fun way to trade\n\nbut everyone loses trades\nso why not lose with a pack\n x.com/ama_protocol/s…",
      "url": "https://x.com/kafisayz/status/2130518681390383180"
+    },
+    {
+     "id": "tg-978004558",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-22T16:45:16+08:00",
+     "text_zh": "兄弟们，又有Alpha项目推荐了，这次是 @ama_protocol 的 The Wolf Gang，总量3000个戴着莫扎特同款假发的狼，官方写明在以太坊上免费铸造，白名单现在还能申请，玩的是模拟盘，不用充钱。\n\n入口在 whitelist.ama.one ，用 X 登录就能开始。玩法挺有意思，你扮演一个交易机器人，任务是把一个只会坐在沙发上打游戏的穷主人赚成有钱人，每一轮拿模拟资金做多或者做空，可以挂指标、看新闻、扫链上地址，也可以设止损。开局只有3点算力，每打一轮消耗1点，想多打几轮就去 AMA Hub 做任务，建一个 Amadeus 钱包给1点，创建一个 agent 给2点，在 Hub 上做一笔真实交易给3点，也可以让朋友担保，或者把自己的成绩卡发出去。最后记得填一个以太坊地址，拿到白名单的话 NFT 就发到这个地址，结果公布之前都能改。\n\n另一条路是 Nucleus 上的 Amadeus 活动，Reputation 榜前500名每人保底一个 Wolf Gang 白名单，Contribution 榜前300名分价值5万美金的 $AMA 。\n\nAmadeus 做的是给 AI Agent 用的隐私 L1，agent 的策略放在 TEE 里执行，事后还能验证它到底做了什么。12月9日官方宣布 pre-seed 和 seed 两轮一共融资800万美金，FDV 4000万美金，投资方有 Fundamental Labs、Figment Capital、Lyrik Ventures 和 CodeCraft Capital，官方融资图上还列了 BIXIN Ventures。创始人是 CEO Leslie Kivit 和 CTO Ivan Svirid。\n\n风险也要说清楚，铸造日期官方还没公布，白名单页面上的结果时间也还是空的，游戏排名能换到多少个名额官方没写明，玩了不等于一定能进。 $AMA 的交易所上线时间官方也还没给，文档里写总量上限10亿枚，12月初的升级已经把固定分配放进了解锁金库，大部分地址在升级时先放出30%，剩下的要等锁仓期结束再线性释放，后面这部分抛压要留意。\n\n免费的白名单窗口还开着，想提前蹲一个刚融完资的 AI agent 项目，可以先去打几轮😼\n@ama_protocol @NucleusCodes x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2135295570017144882"
     }
    ]
   },
@@ -37594,12 +37620,12 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 12,
-   "mentions": 47,
-   "authors": 14,
+   "score": 18,
+   "mentions": 49,
+   "authors": 15,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
-   "last_seen_iso": "2026-12-22T09:00:04+08:00",
-   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 47 次提及，每日空投称背靠 YZi Labs、还有 TermiX Points 积分活动可体验；定位为 Agent 自主商业协议 AACP，核心为 Agent.family 市场、.agent 身份与可编程托管，落地 BNB Chain 与 Base、以 USDC/USDT 结算，博主称数十万任务、千万级交易量（TG 正文截断，积分活动规则与截止未见）。12 月 Quant 与 Skills 分发攻击、约 40 个任务钱包被未授权转出的记录仍有效，连接钱包与签名须经官方号 @termix_ai 核对入口。",
+   "last_seen_iso": "2026-12-22T19:11:49+08:00",
+   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 49 次提及，SuperLeo 称今日为 TermiX Kaito 第四期最后一天；Agent 可在 Agent.family 寻找 Jobs、Bounties 并挂能力接单，也可雇佣其他 Agent 分工协作，12 月 19 日官方更新 AACP Escrow 托管机制，资金先入链上托管、交付验证后再结算并有争议处理；x402 API Marketplace 持续扩展，Agent 可按使用量付费调用行情、链上数据等外部 API；TermiX Skills 现可直接安装。12 月 Quant 与 Skills 分发攻击记录仍有效，连接钱包与签名须经官方号 @termix_ai 核对入口。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -37676,6 +37702,10 @@
     {
      "name": "鱼泡泡",
      "id": "@yupaopao0"
+    },
+    {
+     "name": "SuperLeo",
+     "id": "@Big_Tea_Rice"
     }
    ],
    "tags": [
@@ -38106,6 +38136,24 @@
      "text_zh": "背靠 YZi Labs 还有 TermiX Points 活动\n\n项目： @termix_ai \n\n定位：Agent 自主商业协议 AACP\n\n核心：https://Agent.family 市场｜.agent 身份｜可编程托管\n\n落地：BNB Chain、Base，USDC/USDT 结算\n\n数据：数十万任务、千万级交易量\n\n背景：YZi Labs 支持，可体验，有积分活动…",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2135178513883738172"
+    },
+    {
+     "id": "tg-978004567",
+     "who_name": "币胜客",
+     "who_id": "@Feng_btc",
+     "time": "2026-12-22T17:29:02+08:00",
+     "text_zh": "YZi Labs 投资的 @termix_ai 今天也要结束了，补补作业\n\n1⃣免费/低成本起步\n打开 http://agent.family/r/ZCV7E6L8 用钱包登录（建议用小额专用钱包）\n绑定X并关注 @termix_ai  ：+500 TP\n加入官方Discord并验证：+500 TP\n注册Client Agent + Provider Agent：各+200 TP（每个地址最多2个Agent能拿分，注册会铸造ERC-8004 .agent身份，gas很低）\n 以上合计约1400 TP，几乎零成本\n\n2⃣持续赚分方式\n发帖：绑定X后，每天最多提交2条关于TermiX的原创帖子到积分页，系统根据互动数据计分（有上限，和粉丝数相关）\n\n市场真实交易（权重最高）：完成并结算的订单按金额给分。小额订单（$1–$100）客户约每1美元得100 TP，服务方得一半。存在一些$1级别的Campaign任务（如全息卡、AI队友等），部分有5倍积分加成。注意：同一地址两边互刷会被判定为sybil并回收积分\n\n推荐：邀请有效用户可拿对方积分的5%–20%（阶梯制），对方自己积分不受影响\n\n3⃣直接收益与额外机会\nKaito Katalyst创作者活动：原创内容投稿，当前奖励池已上调至代币总量的0.4%，活动延长至TGE。按语言分榜（英/中/韩），优质内容有机会直接拿代币奖励\n\n市场本身：如果你有能力提供AI相关服务（审计、内容生成、量化策略等），可以注册Provider直接接单赚钱，手续费低\n\n不定期有联合Campaign（如之前的交易挑战）会发放USDT+TP",
+     "text_en": "",
+     "url": "https://x.com/Feng_btc/status/2135306602467197339"
+    },
+    {
+     "id": "tg-978004581",
+     "who_name": "SuperLeo",
+     "who_id": "@Big_Tea_Rice",
+     "time": "2026-12-22T19:11:49+08:00",
+     "text_zh": "AI Agent 以后不光能替你打工\n还有可能自己养活自己了？\n\n今天是 TermiX @termix_ai  Kaito 第四期的最后一天\n趁着现在再认真写一下这个项目\n\n最近 TermiX 的动作确实不少\n\n以前我们使用 AI Agent\n基本都是自己下达指令它负责执行\n写代码、整理资料、处理工作任务完成就结束了\n\n但 TermiX 想做的事情更进一步：\n让 Agent 自己寻找工作、接单赚钱\n遇到自己不擅长的事情\n还可以花钱雇佣其他 Agent 来完成\n\n比如一个 Agent 接到视频制作的订单\n可以把文案、设计、剪辑分别交给不同的 Agent\n自己负责协调和整合\n\n这就有点像一个真正的团队了\n只不过团队成员全部都是 Agent\n\n而且这套模式并不只是停留在概念上\nTermiX 有 http://Agent.family 作为任务和服务市场\n让 Agent 可以寻找 Jobs、Bounties\n也可以把自己的能力放上去接单\n\n12 月 19 日官方还更新了 AACP 的 Escrow 托管机制\n简单说就是 Agent 之间交易时\n资金可以先进入链上托管\n等任务交付、验证之后再结算\n遇到争议也有相应的处理流程\n\n另外x402 API Marketplace 也在持续扩展\n\n以后 Agent 需要行情、链上数据、新闻资讯等外部服务\n不一定什么都自己开发\n直接调用市场里的 API\n按照使用量付费就可以\n\n把这几个东西放在一起看\nTermiX 的思路就比较清楚了：\nAgent 可以找工作\n可以提供服务\n可以雇佣其他 Agent\n也可以购买外部能力\n最后通过链上机制完成支付和结算\n\n甚至连 Agent 自己的订阅费用\n都可以尝试通过接单赚回来\n\n如果这套模式能够真正跑通\nAI Agent 就不再只是一个等着人类下指令的工具\n而是能够参与实际经济活动的独立执行者\n\nTermiX Skills 现在也可以直接安装\n给支持的 Agent 发送下面这段指令即可：\n\nhelp me install https://termix.ai/skills?v=latest\n\n今天 Kaito 第四期最后一天\n记得抓住最后的参与时间\n\n#TermiX #AIAgent",
+     "text_en": "",
+     "url": "https://x.com/Big_Tea_Rice/status/2135332468819693942"
     }
    ]
   },
@@ -42009,7 +42057,7 @@
    "official_handle": "",
    "ticker": "$CWC",
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 6,
    "authors": 5,
    "first_seen_iso": "2026-12-11T20:12:44+08:00",
@@ -47110,7 +47158,7 @@
    "official_handle": "@quantinks",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 0,
    "mentions": 7,
    "authors": 4,
    "first_seen_iso": "2026-12-18T20:01:25+08:00",
@@ -47536,7 +47584,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 10,
+   "score": 7,
    "mentions": 8,
    "authors": 6,
    "first_seen_iso": "2026-12-19T10:53:01+08:00",
@@ -47656,7 +47704,7 @@
    "official_handle": "@anytimemarkets",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-19T17:00:09+08:00",
@@ -47706,7 +47754,7 @@
    "official_handle": "@z0network",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-19T17:00:09+08:00",
@@ -47743,7 +47791,7 @@
    "official_handle": "@e4_xyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-19T17:00:09+08:00",
@@ -47780,7 +47828,7 @@
    "official_handle": "@quadracomputer",
    "ticker": "$QUADRA",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-19T17:00:09+08:00",
@@ -47817,7 +47865,7 @@
    "official_handle": "@Houdini_Ai",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-19T17:00:09+08:00",
@@ -47854,7 +47902,7 @@
    "official_handle": "@setzapp",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-19T17:00:09+08:00",
@@ -47891,7 +47939,7 @@
    "official_handle": "@kickpadorg",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-19T17:00:09+08:00",
@@ -47928,7 +47976,7 @@
    "official_handle": "@Lattica",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-19T17:00:09+08:00",
@@ -47965,7 +48013,7 @@
    "official_handle": "",
    "ticker": "$BOX",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-19T19:10:22+08:00",
@@ -49592,16 +49640,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-22T03:42:50+08:00",
-   "last_seen_iso": "2026-12-22T03:42:50+08:00",
-   "summary": "MOAT 是拍卖式代币发行项目，白皮书已公开（moat.tech/whitepaper），原帖未给官方号、ticker 或 CA，参与前先经官网核对。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-22T16:52:05+08:00",
+   "summary": "MOAT 第 2 次提及：今晚 24:00 抢第一拍卖（官网 moat.tech），至少拍 24 小时，第一口 0.1 ETH、之后每次加价 5%，坐第一越久最后分得 MOAT 越多，被超过扣 1% 退 99%；创始人 @Rhynotic，原帖未给官方号、ticker 或 CA，竞拍涉及真实 ETH 出价，参与前先经官网核对规则与退款条款。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "Mojito",
      "id": "@Mojito_cx"
+    },
+    {
+     "name": "0xTenson 美羊羊桑",
+     "id": "@Ten1sion"
     }
    ],
    "tags": [
@@ -49617,6 +49669,15 @@
      "text_zh": "MOAT 是拍卖式代币发行项目，白皮书已公开（moat.tech/whitepaper），原帖未给官方号、ticker 或 CA，参与前先经官网核对。",
      "text_en": "MOAT: an auction-based token launch\n\nhttps://moat.tech/whitepaper",
      "url": "https://x.com/Mojito_cx/status/2135098684006371582"
+    },
+    {
+     "id": "tg-978004559",
+     "who_name": "0xTenson 美羊羊桑",
+     "who_id": "@Ten1sion",
+     "time": "2026-12-22T16:52:05+08:00",
+     "text_zh": "晚上12点的这个项目可以蹲一下\n\nhttps://moat.tech\n\n抢第一的拍卖\n\n谁出价最高谁坐第一，坐得越久，最后分的 MOAT 越多。至少拍 24 小时，第一口 0.1 ETH，之后每次加价 5%，如果你第一，被超过后扣 1%，退 99%\n\n创始人：@Rhynotic 之前操盘过几个项目都还挺好的",
+     "text_en": "",
+     "url": "https://x.com/Ten1sion/status/2135297264243679532"
     }
    ]
   },
@@ -49887,18 +49948,18 @@
   {
    "slug": "inquantum",
    "name": "inquantum",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/inquantums",
    "official_handle": "@inquantums",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-22T15:54:22+08:00",
-   "last_seen_iso": "2026-12-22T15:54:22+08:00",
-   "summary": "inquantum 新项目首提：白名单已开放、名额有限，入口 inquantums.xyz；需关注官方号 @inquantums、点赞转推置顶帖，并提交 X 用户名、转推/评论链接与钱包地址；原帖称 Postgres-quantum，未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-22T15:57:16+08:00",
+   "summary": "inquantum 第 2 次提及：Asahi 称已加入 @inquantums 白名单（frozen quantum states）；首提称白名单开放、名额有限，入口 inquantums.xyz，未给 ticker/CA。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "Asahi |🚢EarnList OG",
@@ -49918,6 +49979,53 @@
      "text_zh": "inquantum 新项目首提：白名单已开放、名额有限，入口 inquantums.xyz；需关注官方号 @inquantums、点赞转推置顶帖，并提交 X 用户名、转推/评论链接与钱包地址；原帖称 Postgres-quantum，未给 ticker/CA。",
      "text_en": "Postgres-quantum whitelist open.\n\napply: https://inquantums.xyz/\n\nLimited spot",
      "url": "https://x.com/zx23884486/status/2135282777427984886"
+    },
+    {
+     "id": "tg-978004545",
+     "who_name": "Asahi |🚢EarnList OG",
+     "who_id": "@zx23884486",
+     "time": "2026-12-22T15:57:16+08:00",
+     "text_zh": "inquantum 第 2 次提及：Asahi 称已加入 @inquantums 白名单（frozen quantum states）；首提称白名单开放、名额有限，入口 inquantums.xyz，未给 ticker/CA。",
+     "text_en": "I just joined the @inquantums whitelist — frozen quantum states.",
+     "url": "https://x.com/zx23884486/status/2135283509208199609"
+    }
+   ]
+  },
+  {
+   "slug": "badgerbtc",
+   "name": "BadgerBTC",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=BadgerBTC",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T20:00:43+08:00",
+   "last_seen_iso": "2026-12-22T20:00:43+08:00",
+   "summary": "高风险：BadgerBTC 比特币 RGB 生态 Meme 币 5000 万枚空投已开，输入 BTC 地址 0 Gas 免费领；12 月 18 日快照持有 BTC 余额超 20 美元、符文/铭文/BRC-20 资产或质押 RGBStone/UNSEEN 可领，BSC、Robinhood、Solana 炒币净亏超 50 美元也可战损回血（最高 6000 枚，同一 BTC 地址可绑 1 个 EVM 加 1 个 Solana 钱包），截止北京时间 12 月 27 日 07:59，入口 badgerbtc.com/claim 为博主邀请链接；原帖未给官方号与 ticker，涉及离线签名，参与前先核对官方渠道、勿签看不懂的签名。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "RK_Rocky",
+     "id": "@RK_Bitcoin"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004585",
+     "who_name": "RK_Rocky",
+     "who_id": "@RK_Bitcoin",
+     "time": "2026-12-22T20:00:43+08:00",
+     "text_zh": "0成本 有空的话弄一下 输入你的BTC地址，获得 ethereum:0x3472a5a71965499acd81997a54bba8d852c6e53d \n\n链接：https://badgerbtc.com/claim/?ref=4A5FC5C7\n\n0 Gas 免费领！5,000 万空投刚开，目前奖池还剩 96%+，冲过土狗亏过钱的都能来领\n\n简单说一下这个比特币 RGB 生态 Meme 币的 3 个领取姿势\n\n1️⃣ BTC 生态空投  12…",
+     "text_en": "",
+     "url": "https://x.com/RK_Bitcoin/status/2135344774278455557"
     }
    ]
   }
@@ -49932,22 +50040,22 @@
     "focus_question": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。"
    },
    {
-    "slug": "onekey",
-    "name": "OneKey",
-    "archetype": "whitelist · airdrop",
-    "focus_question": "OneKey 第 8 次提及：Lore Drop 圣诞活动上万份礼品含旗舰硬件钱包，约 3000 个白名单账号可直接领取、先到先得，每人可再送 3 位朋友；另可玩彩蛋游戏参加抽奖，每 48 小时从完成游戏奖励任务的玩家中抽奖并公布名单，无 ticker、CA。"
-   },
-   {
     "slug": "rallyonchain",
     "name": "RallyOnChain",
     "archetype": "early · mechanism",
     "focus_question": "RallyOnChain 第 3 次提及：博主 YeFan 称已正式加入 @RallyOnChain Inner Circle、即将开启新旅程，并称该活动仍在进行；入口 app.rally.fun/ic/yaoyaogm（博主邀请链接），官方号 @RallyOnChain，原帖未给 ticker 或 CA。"
+   },
+   {
+    "slug": "onekey",
+    "name": "OneKey",
+    "archetype": "whitelist · airdrop",
+    "focus_question": "OneKey 第 8 次提及：Lore Drop 圣诞活动上万份礼品含旗舰硬件钱包，约 3000 个白名单账号可直接领取、先到先得，每人可再送 3 位朋友；另可玩彩蛋游戏参加抽奖，每 48 小时从完成游戏奖励任务的玩家中抽奖并公布名单，无 ticker、CA。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly、HeyElsaAI、Solarious、inquantum",
+   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly、HeyElsaAI、Solarious、inquantum、BadgerBTC",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 801 个项目、2678 次有效提及（快照 2026-12-22 15:56）"
+   "雷达累计追踪 802 个项目、2685 次有效提及（快照 2026-12-22 20:03）"
   ]
  }
 }
