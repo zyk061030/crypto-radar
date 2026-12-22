@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T09:11:30+08:00",
+ "generated_at_iso": "2026-12-22T11:24:00+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -31364,12 +31364,12 @@
    "official_handle": "@boros_fi",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 22,
+   "score": 3,
+   "mentions": 23,
    "authors": 3,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
-   "last_seen_iso": "2026-12-18T19:35:38+08:00",
-   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 22 次提及：Cheeezzyyyy 转推宣布 Boros 将推出 2 月份新的 BTC/ETH 价差市场，可在 2027 年开始前锁定收益。",
+   "last_seen_iso": "2026-12-22T10:28:39+08:00",
+   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 23 次提及：Linn 在 Boros 上做多 ETH 的 Hyperliquid 与 Gate 资金费率价差，付 3.25% 固定费率至 1 月 29 日，价差近 30 天均值 4.85%、近 7 天均值 5.91%。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -31590,6 +31590,15 @@
      "text_zh": "BOROS 第 22 次提及：Cheeezzyyyy 转推宣布 Boros 将推出 2 月份新的 BTC/ETH 价差市场，可在 2027 年开始前锁定收益。",
      "text_en": "We’re launching new BTC/ETH spread markets for February, so you can start locking in yield on Boros before 2027 begins!",
      "url": "https://x.com/0xCheeezzyyyy/status/2133888904499704273"
+    },
+    {
+     "id": "tg-978004464",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@0xCheeezzyyyy",
+     "time": "2026-12-22T10:28:39+08:00",
+     "text_zh": "BOROS 第 23 次提及：Linn 在 Boros 上做多 ETH 的 Hyperliquid 与 Gate 资金费率价差，付 3.25% 固定费率至 1 月 29 日，价差近 30 天均值 4.85%、近 7 天均值 5.91%。",
+     "text_en": "Linn keeps coming back to this trade on @boros_fi \n\nLonging the spread between Hyperliquid and Gate funding on ETH:\n- you pay 3.25% fixed until 29 Jan\n- the gap averaged 4.85% over the last 30 days\n- it averaged 5.91% over the last 7 days\n\nSo you pay 3.25% and collect whatever ze…",
+     "url": "https://x.com/0xCheeezzyyyy/status/2135200797306900670"
     }
    ]
   },
@@ -38947,7 +38956,7 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 34,
    "authors": 10,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
@@ -47083,7 +47092,7 @@
    "official_handle": "@quantinks",
    "ticker": null,
    "ca": null,
-   "score": 11,
+   "score": 7,
    "mentions": 7,
    "authors": 4,
    "first_seen_iso": "2026-12-18T20:01:25+08:00",
@@ -47458,7 +47467,7 @@
    "official_handle": "@PiSquared",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-19T10:30:03+08:00",
@@ -47509,7 +47518,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 20,
+   "score": 14,
    "mentions": 8,
    "authors": 6,
    "first_seen_iso": "2026-12-19T10:53:01+08:00",
@@ -49710,7 +49719,7 @@
   {
    "slug": "bitardio",
    "name": "Bitardio",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/Bitardi0",
    "official_handle": "@Bitardi0",
@@ -49744,6 +49753,44 @@
      "url": "https://x.com/0xdonchuks/status/2135180964443959671"
     }
    ]
+  },
+  {
+   "slug": "pilly",
+   "name": "Pilly",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=Pilly",
+   "official_handle": "",
+   "ticker": "$Pilly",
+   "ca": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T11:21:54+08:00",
+   "last_seen_iso": "2026-12-22T11:21:54+08:00",
+   "summary": "高风险：$Pilly 是押注 Pump.fun 母公司 Baton Corporation 英国注册卡通形象 Pilly 成为官方吉祥物/AI 交易助手的 meme，博主附注册设计证据链，官方身份未经确认，CA 5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump 交易前须核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "id": "@btc2ai"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004478",
+     "who_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "who_id": "@btc2ai",
+     "time": "2026-12-22T11:21:54+08:00",
+     "text_zh": "$Pilly |  http://Pump.fun吉祥物+AI Agent概念的一个Meme\n\n5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump\n\n叙事：\n有人在英国注册设计数据库中发现Baton Corporation（http://Pump.fun母公司）名下注册了一个卡通角色，所以这是押注http://Pump.fun官方吉祥物/AI交易助手的meme。核心线索是母公司Baton Corporation在英国注册的“Pilly”卡通形象，以及相关AI Agent工具的出现。\n\n风格与http://Pump.fun胶囊logo高度契合，所以这个后续的持续力还是可以再观察的。\n\n证据链：\n1) 在 http://GOV.UK 提供的注册设计链接中输入：BATON CORPORATION LTD\nhttp://registered-design.service.gov.uk/find/\n\n2) 在 BATON CORPORATION 名下找到一条结果，点击该链接，就能看到一项于 10 日注册的角色设计\nhttps://www.registered-design.service.gov.uk/find/mrichzxl/93392513/designsbyowner\n\n3) 输入：6575016 这个知识产权局编号“查找注册信息”，就可以看到这个角色\nhttp://registered-design.service.gov.uk/find/",
+     "text_en": "",
+     "url": "https://x.com/btc2ai/status/2135214213207560605"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -49762,16 +49809,16 @@
     "focus_question": "OneKey 第 8 次提及：Lore Drop 圣诞活动上万份礼品含旗舰硬件钱包，约 3000 个白名单账号可直接领取、先到先得，每人可再送 3 位朋友；另可玩彩蛋游戏参加抽奖，每 48 小时从完成游戏奖励任务的玩家中抽奖并公布名单，无 ticker、CA。"
    },
    {
-    "slug": "quantinks",
-    "name": "Quantinks",
-    "archetype": "whitelist · early",
-    "focus_question": "Quantinks 第 7 次提及：K ∆F I 称刚加入 @quantinks 白名单，4444 台以文本绘制、全部存储在 Ink 上的量子计算机，白名单入口 quantinks.xyz/?wl；无 ticker/CA，填写前先经官方号 @quantinks 核对入口、勿向仿冒页面签名或付款。"
+    "slug": "rallyonchain",
+    "name": "RallyOnChain",
+    "archetype": "early · mechanism",
+    "focus_question": "RallyOnChain 第 3 次提及：博主 YeFan 称已正式加入 @RallyOnChain Inner Circle、即将开启新旅程，并称该活动仍在进行；入口 app.rally.fun/ic/yaoyaogm（博主邀请链接），官方号 @RallyOnChain，原帖未给 ticker 或 CA。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio",
+   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 797 个项目、2671 次有效提及（快照 2026-12-22 09:11）"
+   "雷达累计追踪 798 个项目、2673 次有效提及（快照 2026-12-22 11:24）"
   ]
  }
 }
