@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T14:06:33+08:00",
+ "generated_at_iso": "2026-12-22T15:56:45+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -10686,7 +10686,7 @@
    "official_handle": "@HonestBullBSC",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-01T11:10:44+08:00",
@@ -32987,12 +32987,12 @@
    "official_handle": "@Bullshot911",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 23,
+   "score": 4,
+   "mentions": 25,
    "authors": 5,
    "first_seen_iso": "2026-11-09T13:16:30+08:00",
-   "last_seen_iso": "2026-12-19T12:15:02+08:00",
-   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 第 23 次提及：每日空投（yujuhao）任务清单列 @Bullshot911，每日挖矿，入口 gem.bullshot.io/r/0xdcd03703（博主邀请链接）。",
+   "last_seen_iso": "2026-12-22T15:08:57+08:00",
+   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 第 25 次提及：Joeyyy 在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io（博主邀请链接），官方号 @Bullshot911。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -33226,6 +33226,24 @@
      "text_zh": "这几个项目可以参与一下\n\n1.  @Didotxyz_ （做任务拿积分）\n🔗：di.xyz/check-in\n\n2. @Bullshot911 （每日挖矿）\n🔗：gem.bullshot.io/r/0xdcd03703\n\n3.  @4Dlabs_Official （签到）\n🔗：dapp.4dlabs.space/join/38B27NTM\n\n4. @DowProtocol (做任务拿积分）\n🔗：app.dowprotocol.com/points?invite_…\n\n5. @Farooxyz （做任务拿积分）\n🔗：app.faroo.xyz/points?ref=0x5…\n\n6. @Cancore （做任务拿积分）\n🔗：genesis.cancore.io/?ref=CG91F5EE31\n\n提示：仅为信息整理，不构成投资建议，DYOR",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2134140416098484486"
+    },
+    {
+     "id": "tg-978004534",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-22T15:08:40+08:00",
+     "text_zh": "Bullshot 第 24 次提及：Joeyyy 又一周在 Bull GEM 矿场堆叠 GEMS、升级矿工，称其为 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io（博主邀请链接），官方号 @Bullshot911。",
+     "text_en": "Another solid week stacking GEMS and upgrading miners on @Bullshot911! ⚒️🔥\n\nBull GEM on Base is easily the smoothest idle miner right now. Check it out: https://gem.bullshot.io/r/0xa5509bf9\n\n#Bullshot #BullGems #BaseChain",
+     "url": "https://x.com/0xLittlejoey/status/2135271276378042741"
+    },
+    {
+     "id": "tg-978004535",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-22T15:08:57+08:00",
+     "text_zh": "Bullshot 第 25 次提及：Joeyyy 在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io（博主邀请链接），官方号 @Bullshot911。",
+     "text_en": "Mining deep in the quarries with @Bullshot911! Don't sleep on Bull Gems on Base ⚒️💎 https://gem.bullshot.io/r/0xa5509bf9 #Bullshot https://x.com/Bullshot911",
+     "url": "https://x.com/0xLittlejoey/status/2135271348729725236"
     }
    ]
   },
@@ -49832,7 +49850,7 @@
   {
    "slug": "solarious",
    "name": "Solarious",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/Solarious_us",
    "official_handle": "@Solarious_us",
@@ -49865,6 +49883,43 @@
      "url": "https://x.com/Gunzvzz/status/2135253485130055749"
     }
    ]
+  },
+  {
+   "slug": "inquantum",
+   "name": "inquantum",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/inquantums",
+   "official_handle": "@inquantums",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T15:54:22+08:00",
+   "last_seen_iso": "2026-12-22T15:54:22+08:00",
+   "summary": "inquantum 新项目首提：白名单已开放、名额有限，入口 inquantums.xyz；需关注官方号 @inquantums、点赞转推置顶帖，并提交 X 用户名、转推/评论链接与钱包地址；原帖称 Postgres-quantum，未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Asahi |🚢EarnList OG",
+     "id": "@zx23884486"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004544",
+     "who_name": "Asahi |🚢EarnList OG",
+     "who_id": "@zx23884486",
+     "time": "2026-12-22T15:54:22+08:00",
+     "text_zh": "inquantum 新项目首提：白名单已开放、名额有限，入口 inquantums.xyz；需关注官方号 @inquantums、点赞转推置顶帖，并提交 X 用户名、转推/评论链接与钱包地址；原帖称 Postgres-quantum，未给 ticker/CA。",
+     "text_en": "Postgres-quantum whitelist open.\n\napply: https://inquantums.xyz/\n\nLimited spot",
+     "url": "https://x.com/zx23884486/status/2135282777427984886"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -49890,9 +49945,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly、HeyElsaAI、Solarious",
+   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly、HeyElsaAI、Solarious、inquantum",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 800 个项目、2675 次有效提及（快照 2026-12-22 14:06）"
+   "雷达累计追踪 801 个项目、2678 次有效提及（快照 2026-12-22 15:56）"
   ]
  }
 }
