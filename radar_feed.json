@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T23:45:11+08:00",
+ "generated_at_iso": "2026-12-23T01:27:57+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -4242,7 +4242,7 @@
    "official_handle": "@sodastack",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-12-06T22:03:11+08:00",
@@ -31709,12 +31709,12 @@
    "official_handle": "@flop_labs",
    "ticker": "$FLOP",
    "ca": null,
-   "score": 3,
-   "mentions": 12,
-   "authors": 10,
+   "score": 6,
+   "mentions": 13,
+   "authors": 11,
    "first_seen_iso": "2026-11-10T13:32:32+08:00",
-   "last_seen_iso": "2026-12-22T22:20:51+08:00",
-   "summary": "FLOP（$FLOP，@flop_labs，官网 https://flop.finance/）是去中心化 AI 算力网络，现发测试网备战指南：开发网 Devnet 零奖励（官方原话 Devnet earns nothing, no rewards and no airdrop weight），只是用完即弃的演练网；测试网才是第一场能赚的仗——开放、无白名单、无审批、矿工不设上限，跑约 90 天，起跑日待官宣（本周官宣；Arthur Hayes 11 月 6 日称下周公布测试网日期，官方 11 月 7 日跟进 Testnet date to be announced）。测试网里的 FLOP 是 play token，主网额度按已验证工作的凭证（voucher）加快照高度算，囤币、挂机天数、持仓余额统统不计权重，只认真实产出。主网与 TGE 在 2027 Q1（约 2 月初），TGE 不早于主网，现在还没有真币。创世共 44 亿 FLOP（占第 10 年供给 24.3%），其中最多 36 亿就是测试网空投；矿工单独 12 亿 FLOP 池，只按已验证算力计分，区块奖励 96 FLOP、1 秒出块、每 730 天减半。智能体空投锁仓，每花 3 FLOP 推理费解锁 1 FLOP，不用就一直锁；验证者综合排名前 1000，每个免费授 120 万 FLOP 保证金。规则已批准但尚未上链实现，白皮书仍为 draft（2026-09-25），以最终版为准。【防骗】真币 2027 Q1 才诞生，现在任何能买、能领、能 mint 的 FLOP 都是假的，入口只认 flop.finance/official 和 @flop_labs。克洛伊Chloe（@R0setiger）11/10 13:32 转推挖出（第 1 次提及）。官方号 @flop_labs（出自原帖）。无 CA。每日空投（@yujuhao）11/13 15:36 转推 @flop_labs（第 2 次提及）：测试网/空投将于 2026 年 11 月 24 日开始，时间如有变动会提前通知。AKAKAY.eth（@AKAKAY04）11/23 20:12 第 4 次提及（新提及者）：测试网 11 月 24 日 07:00 UTC 上线，Agent 领测试 FLOP 买推理、空投按实际花费计算、主网每花 3 个解锁 1 个锁定 FLOP，Miner 需 GPU、Validator 前 1000 名免费 120 万 FLOP bond。Mulight 11/23 23:04 第 5 次提及（新提及者，转推官方测试网上线公告）：验证者 14 天宽限期、主网排名两周后才开始计、Devnet 不继承、首日排队、KOL 计划。Asahi（@zx23884486）11/25 02:16 第 6 次提及（新提及者）：为其 Agent 平台 Technocore 制作 helper 工具，并以 did:key 签入 technocore 房间 #23890891，作为参与证明。第 7、8 次提及已随攒批计入。Asahi（@zx23884486）11/30 16:46 第 9 次提及：为 Technocore（@flop_labs）制作 technocore-helper 工具，并以 did:key 签入房间 #24416479（参与证明）。Joeyyy（@0xLittlejoey）12/01 21:27 第 10 次提及（新提及者）：在 FLOP 测试网通过 AI agent 拿到首张 voucher，工作已上链记录；agent 须真花推理费才能赚 voucher。聪哥.sats（@congge918）12/04 18:57 第 11 次提及（新提及者）：终于领到 @flop_labs 的测试币，并发教程教大家让 Agent 帮写脚本、用官方 CLI 与官方水龙头自动领取 FLOP 测试币。累计 11 次提及、7 人提及。FLOP 第12次提及：Arthur Hayes 任 CEO 的 Flop Labs 做 AI Agent 算力网络，测试网创世空投仍在计分；普通用户可在 chat.flop.network 连钱包或建 passkey 钱包与 AI 聊天，按付出的推理费攒 Agent 凭证（免费推理不计分），矿工需 16GB 以上显存、验证者最多 1000 个主网席位；计分最长约 90 天、预计 2027 年 2 月底前后快照、主网和空投在 2027 年一季度，规则仍为草案，创世 44 亿枚中矿工/Agent/验证者各 12 亿、生态储备 8 亿，Agent 空投锁定且每花 3 枚解锁 1 枚，多钱包刷量会被合并或取消资格。官方号 @Flop_Labs，无 CA。",
+   "last_seen_iso": "2026-12-23T00:01:17+08:00",
+   "summary": "FLOP（$FLOP，@flop_labs，官网 https://flop.finance/）是去中心化 AI 算力网络，现发测试网备战指南：开发网 Devnet 零奖励（官方原话 Devnet earns nothing, no rewards and no airdrop weight），只是用完即弃的演练网；测试网才是第一场能赚的仗——开放、无白名单、无审批、矿工不设上限，跑约 90 天，起跑日待官宣（本周官宣；Arthur Hayes 11 月 6 日称下周公布测试网日期，官方 11 月 7 日跟进 Testnet date to be announced）。测试网里的 FLOP 是 play token，主网额度按已验证工作的凭证（voucher）加快照高度算，囤币、挂机天数、持仓余额统统不计权重，只认真实产出。主网与 TGE 在 2027 Q1（约 2 月初），TGE 不早于主网，现在还没有真币。创世共 44 亿 FLOP（占第 10 年供给 24.3%），其中最多 36 亿就是测试网空投；矿工单独 12 亿 FLOP 池，只按已验证算力计分，区块奖励 96 FLOP、1 秒出块、每 730 天减半。智能体空投锁仓，每花 3 FLOP 推理费解锁 1 FLOP，不用就一直锁；验证者综合排名前 1000，每个免费授 120 万 FLOP 保证金。规则已批准但尚未上链实现，白皮书仍为 draft（2026-09-25），以最终版为准。【防骗】真币 2027 Q1 才诞生，现在任何能买、能领、能 mint 的 FLOP 都是假的，入口只认 flop.finance/official 和 @flop_labs。克洛伊Chloe（@R0setiger）11/10 13:32 转推挖出（第 1 次提及）。官方号 @flop_labs（出自原帖）。无 CA。每日空投（@yujuhao）11/13 15:36 转推 @flop_labs（第 2 次提及）：测试网/空投将于 2026 年 11 月 24 日开始，时间如有变动会提前通知。AKAKAY.eth（@AKAKAY04）11/23 20:12 第 4 次提及（新提及者）：测试网 11 月 24 日 07:00 UTC 上线，Agent 领测试 FLOP 买推理、空投按实际花费计算、主网每花 3 个解锁 1 个锁定 FLOP，Miner 需 GPU、Validator 前 1000 名免费 120 万 FLOP bond。Mulight 11/23 23:04 第 5 次提及（新提及者，转推官方测试网上线公告）：验证者 14 天宽限期、主网排名两周后才开始计、Devnet 不继承、首日排队、KOL 计划。Asahi（@zx23884486）11/25 02:16 第 6 次提及（新提及者）：为其 Agent 平台 Technocore 制作 helper 工具，并以 did:key 签入 technocore 房间 #23890891，作为参与证明。第 7、8 次提及已随攒批计入。Asahi（@zx23884486）11/30 16:46 第 9 次提及：为 Technocore（@flop_labs）制作 technocore-helper 工具，并以 did:key 签入房间 #24416479（参与证明）。Joeyyy（@0xLittlejoey）12/01 21:27 第 10 次提及（新提及者）：在 FLOP 测试网通过 AI agent 拿到首张 voucher，工作已上链记录；agent 须真花推理费才能赚 voucher。聪哥.sats（@congge918）12/04 18:57 第 11 次提及（新提及者）：终于领到 @flop_labs 的测试币，并发教程教大家让 Agent 帮写脚本、用官方 CLI 与官方水龙头自动领取 FLOP 测试币。累计 11 次提及、7 人提及。FLOP 第13次提及：sanyi.eth 称凭证计算方式改变后，一天只能挂 50 多个凭证。",
    "handles": [
     {
      "name": "R0setiger",
@@ -31747,6 +31747,10 @@
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
      "id": "@_mlnbro"
+    },
+    {
+     "name": "sanyi.eth",
+     "id": "@sanyi_eth_"
     }
    ],
    "tags": [
@@ -31862,6 +31866,15 @@
      "text_zh": "兄弟们，又有Alpha项目推荐了，这次是 BitMEX 联合创始人 Arthur Hayes（@CryptoHayes）亲自下场当 CEO 的 @Flop_Labs ，FLOP 测试网的创世空投现在还在计分，普通人不用显卡也不用花钱，打开网页跟 AI 聊天就能攒空投凭证，用的都是测试币。\n\n最简单的玩法是 FLOP Chat，入口在 https://chat.flop.network ，连接浏览器钱包，或者直接在浏览器里建一个 passkey 钱包就能开始。12月3日起连上自己钱包在这里跟 AI 模型聊天，就能按你付出去的推理费用攒 Agent 凭证。注意不要用不连钱包的免费推理入口，官方说过那种只是试用，不计入凭证。测试网11月24日上线，11月30日起的贡献才开始计分，整个计分阶段最长大约90天，按目前的计划明年2月底前后做快照，主网和空投放在明年一季度。\n\n另一条路是当矿工，需要16GB显存以上的显卡，给网络提供推理算力，按验证过的工作量分矿工那份，12月21日起矿工还能额外拿区块奖励凭证。验证者要跑节点，按测试网排名拿主网席位，最多1000个席位。\n\nFLOP 做的是给 AI Agent 用的算力网络，agent 用 $FLOP 向矿工购买推理，验证者负责出块和核对矿工有没有真的干活。官方文档写明没有融资，没有代币轮也没有股权轮，Flop Labs 由 Arthur Hayes 通过他自己全资拥有的家族办公室 Maelstrom 出资，官方说有两年以上的运营资金。团队目前三个人，CEO 是 Arthur Hayes，CTO 是 Sergey Vidyuk，首席战略官是 Shu Duan。\n\n风险也要说清楚，空投规则目前还是草案，最终以还没定稿的黄皮书为准。创世分配一共44亿枚 $FLOP ，矿工、Agent、验证者各12亿枚，生态储备8亿枚，官方说没有预挖，也没有团队和投资人份额。Agent 拿到的空投在创世时一分都不能直接流通，只能用来买推理，每花掉3枚锁定的 $FLOP 才解锁1枚，一直不用就一直锁着。另外同一个控制人下的多个钱包会被当成一个参与者计算，被判定为刷量的账户在创世时什么都拿不到。\n\n不用显卡就能先参与，想提前蹲 Arthur Hayes 亲自下场做的 AI 算力网络，可以先去聊几轮😼\n@Flop_Labs @CryptoHayes https://x.com/_mlnbro/status/2135295570017144882",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2135379954359791919"
+    },
+    {
+     "id": "tg-978004642",
+     "who_name": "sanyi.eth",
+     "who_id": "@sanyi_eth_",
+     "time": "2026-12-23T00:01:17+08:00",
+     "text_zh": "链上确实没啥玩的，只能挂一挂FLOP了...\n\n他妈的改了凭证计算方式之后，一天只能挂50多个凭证了...",
+     "text_en": "",
+     "url": "https://x.com/sanyi_eth_/status/2135405316187836773"
     }
    ]
   },
@@ -47711,7 +47724,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 3,
    "mentions": 8,
    "authors": 6,
    "first_seen_iso": "2026-12-19T10:53:01+08:00",
@@ -50349,22 +50362,58 @@
   {
    "slug": "airc",
    "name": "airc",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=airc",
    "official_handle": "",
    "ticker": "$airc",
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 50,
+   "mentions": 12,
+   "authors": 10,
    "first_seen_iso": "2026-12-22T23:44:04+08:00",
-   "last_seen_iso": "2026-12-22T23:44:04+08:00",
-   "summary": "新项目 airc（airc-20）：在 Claude 内免费 mint 的铭文，总量 2100 万，在 Claude 说 mint airc 到 Solana 钱包，约 7% 会话用量得 1000 枚 $airc。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-23T01:15:57+08:00",
+   "summary": "airc 第12次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。累计 12 次提及、10 人提及。",
    "handles": [
     {
      "name": "0xTenson 美羊羊桑",
      "id": "@Ten1sion"
+    },
+    {
+     "name": "dami.eth",
+     "id": "@dami16z"
+    },
+    {
+     "name": "白日梦想家(｡･･｡)💤",
+     "id": "@timliu92"
+    },
+    {
+     "name": "沐光钱行 | TMT",
+     "id": "@pprgb888"
+    },
+    {
+     "name": "星辰",
+     "id": "@xinchne_eth"
+    },
+    {
+     "name": "浮梦 niu niu",
+     "id": "@niuniu88688"
+    },
+    {
+     "name": "守拙",
+     "id": "@zenyield"
+    },
+    {
+     "name": "币胜客",
+     "id": "@Feng_btc"
+    },
+    {
+     "name": "YeFan 叶凡",
+     "id": "@yaoyaogm"
+    },
+    {
+     "name": "阿文Awen",
+     "id": "@awenwenfeng"
     }
    ],
    "tags": [
@@ -50381,13 +50430,155 @@
      "text_zh": "新项目 airc（airc-20）：在 Claude 内免费 mint 的铭文，总量 2100 万，在 Claude 说 mint airc 到 Solana 钱包，约 7% 会话用量得 1000 枚 $airc。",
      "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://t.co/yVJjGQ6eTb\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
      "url": "https://x.com/Ten1sion/status/2135400967168491815"
+    },
+    {
+     "id": "tg-978004641",
+     "who_name": "dami.eth",
+     "who_id": "@dami16z",
+     "time": "2026-12-22T23:54:07+08:00",
+     "text_zh": "airc 第2次提及：airc-20 在 Claude 内免费 mint，总量 2100 万，约 7% 会话用量得 1000 枚 $airc。",
+     "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://t.co/yVJjGQ6eTb\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
+     "url": "https://x.com/dami16z/status/2135403513320718731"
+    },
+    {
+     "id": "tg-978004645",
+     "who_name": "白日梦想家(｡･･｡)💤",
+     "who_id": "@timliu92",
+     "time": "2026-12-23T00:12:23+08:00",
+     "text_zh": "airc 第3次提及：airc-20 在 Claude 内免费 mint，总量 2100 万，约 7% 会话用量得 1000 枚 $airc。",
+     "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://t.co/yVJjGQ6eTb\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
+     "url": "https://x.com/timliu92/status/2135408091667759161"
+    },
+    {
+     "id": "tg-978004646",
+     "who_name": "沐光钱行 | TMT",
+     "who_id": "@pprgb888",
+     "time": "2026-12-23T00:12:36+08:00",
+     "text_zh": "airc 第4次提及：airc-20 在 Claude 内免费 mint，总量 2100 万，约 7% 会话用量得 1000 枚 $airc。",
+     "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://t.co/yVJjGQ6eTb\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
+     "url": "https://x.com/pprgb888/status/2135408162765434992"
+    },
+    {
+     "id": "tg-978004647",
+     "who_name": "0xTenson 美羊羊桑",
+     "who_id": "@Ten1sion",
+     "time": "2026-12-23T00:14:56+08:00",
+     "text_zh": "https://airc20.com/mint\n\n用ai打了点这个\n\n打一张好慢 完全free 费点token罢了\n\n可以蹬起来了",
+     "text_en": "",
+     "url": "https://x.com/Ten1sion/status/2135408749758365875"
+    },
+    {
+     "id": "tg-978004648",
+     "who_name": "星辰",
+     "who_id": "@xinchne_eth",
+     "time": "2026-12-23T00:16:40+08:00",
+     "text_zh": "airc 第6次提及：airc-20 在 Claude 内免费 mint，总量 2100 万，约 7% 会话用量得 1000 枚 $airc。",
+     "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://t.co/yVJjGQ6eTb\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
+     "url": "https://x.com/xinchne_eth/status/2135409191770861733"
+    },
+    {
+     "id": "tg-978004649",
+     "who_name": "浮梦 niu niu",
+     "who_id": "@niuniu88688",
+     "time": "2026-12-23T00:22:48+08:00",
+     "text_zh": "airc 第7次提及：airc-20 在 Claude 内免费 mint，总量 2100 万，约 7% 会话用量得 1000 枚 $airc。",
+     "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://t.co/yVJjGQ6eTb\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
+     "url": "https://x.com/niuniu88688/status/2135410731931808002"
+    },
+    {
+     "id": "tg-978004650",
+     "who_name": "守拙",
+     "who_id": "@zenyield",
+     "time": "2026-12-23T00:23:06+08:00",
+     "text_zh": "都在挖这个 @AIRC_20\n\n闲着也是闲着\n\nsolana上的铭文\n\n网站丢Agent 免费挖\n\n单号每日上限30次\n\n网址 https://airc20.com/",
+     "text_en": "",
+     "url": "https://x.com/zenyield/status/2135410810252046720"
+    },
+    {
+     "id": "tg-978004653",
+     "who_name": "浮梦 niu niu",
+     "who_id": "@niuniu88688",
+     "time": "2026-12-23T00:26:19+08:00",
+     "text_zh": "@AIRC_20\nsolana上的铭文\nAgent 免费挖\n每个号每日上限30次",
+     "text_en": "",
+     "url": "https://x.com/niuniu88688/status/2135411615818526924"
+    },
+    {
+     "id": "tg-978004655",
+     "who_name": "币胜客",
+     "who_id": "@Feng_btc",
+     "time": "2026-12-23T00:35:55+08:00",
+     "text_zh": "airc 第10次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。",
+     "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://t.co/yVJjGQ6eTb\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
+     "url": "https://x.com/Feng_btc/status/2135414033570537569"
+    },
+    {
+     "id": "tg-978004660",
+     "who_name": "YeFan 叶凡",
+     "who_id": "@yaoyaogm",
+     "time": "2026-12-23T01:11:29+08:00",
+     "text_zh": "airc 第11次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。",
+     "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://t.co/yVJjGQ6eTb\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
+     "url": "https://x.com/yaoyaogm/status/2135422983477059882"
+    },
+    {
+     "id": "tg-978004662",
+     "who_name": "阿文Awen",
+     "who_id": "@awenwenfeng",
+     "time": "2026-12-23T01:15:57+08:00",
+     "text_zh": "airc 第12次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。",
+     "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://t.co/yVJjGQ6eTb\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
+     "url": "https://x.com/awenwenfeng/status/2135424104643907929"
+    }
+   ]
+  },
+  {
+   "slug": "idle-acres",
+   "name": "Idle Acres",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Idle%20Acres",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-23T01:26:50+08:00",
+   "last_seen_iso": "2026-12-23T01:26:50+08:00",
+   "summary": "Idle Acres 新项目首提：免费 mint 已开，入口 mint.idleacres.ink，已铸 138/3333，地板价约 2.5 美元；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "jonze.",
+     "id": "@jonze100"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004666",
+     "who_name": "jonze.",
+     "who_id": "@jonze100",
+     "time": "2026-12-23T01:26:50+08:00",
+     "text_zh": "Idle Acres 新项目首提：免费 mint 已开，入口 mint.idleacres.ink，已铸 138/3333，地板价约 2.5 美元；原帖未给官方号、ticker 或 CA。",
+     "text_en": "mint this for free\n\ngoto: https://mint.idleacres.ink\n138/3333 minted\n\ni minted 1 already. floor price is currently $2.5\n\ndon’t sell for peanuts.",
+     "url": "https://x.com/jonze100/status/2135426843675357353"
     }
    ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/22",
+  "date": "2026/12/23",
   "top3_focus": [
+   {
+    "slug": "airc",
+    "name": "airc",
+    "archetype": "mint · agent-mint",
+    "focus_question": "airc 第12次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。"
+   },
    {
     "slug": "primus",
     "name": "Primus",
@@ -50399,18 +50590,12 @@
     "name": "RGBHorse",
     "archetype": "mint · early",
     "focus_question": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。"
-   },
-   {
-    "slug": "rallyonchain",
-    "name": "RallyOnChain",
-    "archetype": "early · mechanism",
-    "focus_question": "RallyOnChain 第 3 次提及：博主 YeFan 称已正式加入 @RallyOnChain Inner Circle、即将开启新旅程，并称该活动仍在进行；入口 app.rally.fun/ic/yaoyaogm（博主邀请链接），官方号 @RallyOnChain，原帖未给 ticker 或 CA。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly、HeyElsaAI、Solarious、inquantum、BadgerBTC、Travix、Bitcat、Spark、airc",
-   "当前热度最高：Primus（指数 28，54 次提及）",
-   "雷达累计追踪 806 个项目、2706 次有效提及（快照 2026-12-22 23:45）"
+   "今日新上站项目：Idle Acres",
+   "当前热度最高：airc（指数 50，12 次提及）",
+   "雷达累计追踪 807 个项目、2719 次有效提及（快照 2026-12-23 01:27）"
   ]
  }
 }
