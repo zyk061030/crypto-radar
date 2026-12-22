@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T23:19:47+08:00",
+ "generated_at_iso": "2026-12-22T23:45:11+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -50312,7 +50312,7 @@
   {
    "slug": "spark",
    "name": "Spark",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/tryspark_live",
    "official_handle": "@tryspark_live",
@@ -50345,6 +50345,44 @@
      "url": "https://x.com/fangkanyun/status/2135394560490811791"
     }
    ]
+  },
+  {
+   "slug": "airc",
+   "name": "airc",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=airc",
+   "official_handle": "",
+   "ticker": "$airc",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T23:44:04+08:00",
+   "last_seen_iso": "2026-12-22T23:44:04+08:00",
+   "summary": "新项目 airc（airc-20）：在 Claude 内免费 mint 的铭文，总量 2100 万，在 Claude 说 mint airc 到 Solana 钱包，约 7% 会话用量得 1000 枚 $airc。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "0xTenson 美羊羊桑",
+     "id": "@Ten1sion"
+    }
+   ],
+   "tags": [
+    "mint",
+    "agent-mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004639",
+     "who_name": "0xTenson 美羊羊桑",
+     "who_id": "@Ten1sion",
+     "time": "2026-12-22T23:44:04+08:00",
+     "text_zh": "新项目 airc（airc-20）：在 Claude 内免费 mint 的铭文，总量 2100 万，在 Claude 说 mint airc 到 Solana 钱包，约 7% 会话用量得 1000 枚 $airc。",
+     "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://t.co/yVJjGQ6eTb\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
+     "url": "https://x.com/Ten1sion/status/2135400967168491815"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -50370,9 +50408,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly、HeyElsaAI、Solarious、inquantum、BadgerBTC、Travix、Bitcat、Spark",
+   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly、HeyElsaAI、Solarious、inquantum、BadgerBTC、Travix、Bitcat、Spark、airc",
    "当前热度最高：Primus（指数 28，54 次提及）",
-   "雷达累计追踪 805 个项目、2705 次有效提及（快照 2026-12-22 23:19）"
+   "雷达累计追踪 806 个项目、2706 次有效提及（快照 2026-12-22 23:45）"
   ]
  }
 }
