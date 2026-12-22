@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-22",
+  "items": [
+    {
+      "id": "track-axis",
+      "name": "Axis",
+      "tier": "大项目",
+      "domain": "axis.to",
+      "x_url": "https://x.com/axis_to",
+      "entry_url": "https://axis.to",
+      "web_update": "已挂载 CT 监控：重点盯 app-candidate. / points. / claim. 新子域名",
+      "points_vault": "Origin Vault 预存款额度分批开放（USDx / sUSDx），盯下一次 Cap 提额",
+      "onchain_track": "Veda / Upshift 托管金库合约，追踪总锁仓增速与单地址硬顶变化",
+      "next_trigger": "Origin Vault 再次提额，或官方上线独立积分面板",
+      "status": "active"
+    },
+    {
+      "id": "track-paradex",
+      "name": "Paradex",
+      "tier": "大项目",
+      "domain": "paradex.trade",
+      "x_url": "https://x.com/tradeparadex",
+      "entry_url": "https://paradex.trade",
+      "web_update": "CT 已捕获 gigavault.paradex.trade 与 privy 免钱包登录页",
+      "points_vault": "GigaVault 超级金库已上线，处于 TGE 资格查询前夜",
+      "onchain_track": "追踪 GigaVault 资金净流入与 Starknet 跨链桥大额异动",
+      "next_trigger": "官方 Checker 资格查询页面上线或正式公告开盘时间",
+      "status": "active"
+    },
+    {
+      "id": "track-kinetiq",
+      "name": "Kinetiq / Elysium L2",
+      "tier": "大项目 · 生态衍生",
+      "domain": "kinetiq.xyz",
+      "x_url": "https://x.com/kinetiq_xyz",
+      "entry_url": "https://kinetiq.xyz",
+      "web_update": "CT 持续监控 elysium.kinetiq.xyz 测试网水龙头与区块浏览器",
+      "points_vault": "母协议 kHYPE 质押 + 子链 Elysium 早期测试网激励",
+      "onchain_track": "追踪 HyperEVM 上 kHYPE 质押量及 Elysium 跨链桥合约部署",
+      "next_trigger": "Elysium 主网/激励测试网正式开放，或公布 kHYPE 持有者快照规则",
+      "status": "active"
+    },
+    {
+      "id": "track-variational",
+      "name": "Variational",
+      "tier": "大项目",
+      "domain": "variational.io",
+      "x_url": "https://x.com/variational_io",
+      "entry_url": "https://variational.io",
+      "web_update": "CT 监控 variational.io 新页面（points. / claim. / vault.）",
+      "points_vault": "Omni 主网已取消邀请码，观察后续积分细则与 OLP 做市金库",
+      "onchain_track": "追踪 Arbitrum 主网 RFQ 结算合约日活与 OLP 资金池规模",
+      "next_trigger": "开放散户 OLP 流动性金库，或正式官宣积分赛季",
+      "status": "active"
+    },
+    {
+      "id": "track-42space",
+      "name": "42space",
+      "tier": "大项目",
+      "domain": "42.space",
+      "x_url": "https://x.com/42space",
+      "entry_url": "https://42.space",
+      "web_update": "CT 监控 42.space 新前端版本与活动页面",
+      "points_vault": "连续曲线事件预测盘口上线，盯热门宏观事件新盘开放",
+      "onchain_track": "追踪核心热门事件池子成交量与新上线曲线合约",
+      "next_trigger": "推出正式积分/返佣计划，或上线重磅加密事件盘口",
+      "status": "active"
+    }
+  ]
+}

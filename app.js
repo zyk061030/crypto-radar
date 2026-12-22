@@ -1,5 +1,7 @@
 (() => {
   const FEED_URL = "./radar_feed.json";
+  const DROP_URL = "./drophunting_feed.json";
+  const TRACK_URL = "./tracked_projects.json";
   const DISCOVERY_REMOTE_URL = "https://raw.githubusercontent.com/zyk061030/crypto-radar/discovery-data/discovery_feed.json";
   const DISCOVERY_LOCAL_URL = "./discovery_feed.json";
   const REFRESH_MS = 180_000; // 3 minutes auto-refresh
@@ -30,10 +32,7 @@
     globalShowEn: false,
     tweetShowEn: {},
     expandedSlugs: {},
-    deadlineFilter: "all",
-    deadlineSort: "soon",
-    watchFilter: "active_all",
-    hideHighRisk: !!saved.hideHighRisk,
+    dropFilter: "all",
     discChannel: "all",
     drawerSlug: null
   };
@@ -44,10 +43,9 @@
     all_x_tags: [],
     x_stream_items: [],
     x_top_index: [],
-    source_leaderboard: [],
-    open_windows: [],
+    drophunting_projects: [],
+    tracked_projects: [],
     morning_brief: { date: "--", top3_focus: [], overnight_changes: [] },
-    watchlist_projects: [],
     discovery_channels: []
   };
 
@@ -110,7 +108,7 @@
    * Auto-adapts BOTH our standard `radar_feed.json` and Muse's native `PROJECTS` schema,
    * and fuses `discovery_feed.json` (GitHub PR / CT Logs / DeFiLlama / Major-6 Spot Gate).
    */
-  function normalizeFeed(raw, discRaw) {
+  function normalizeFeed(raw, discRaw, dropRaw, trackRaw) {
     const rawList = Array.isArray(raw) ? raw : raw.projects || raw.PROJECTS || raw.x_stream_items || raw.items || [];
     const genIso = (!Array.isArray(raw) && (raw.generated_at_iso || raw.generated_at || raw.updated_at)) || new Date().toISOString();
     const snapTime = fmtShortDt(genIso);
@@ -267,104 +265,29 @@
       (!Array.isArray(raw) && Array.isArray(raw.discovery_channels) && raw.discovery_channels.length && raw.discovery_channels) ||
       defaultChannels;
 
-    // Extract high-priority CT subdomain alerts (★★★) into 持续追踪
+    // 2. Build CryptoRank-style DropHunting projects (checked against Major-6 Spot Gate)
+    const dropList = (dropRaw && Array.isArray(dropRaw.projects) ? dropRaw.projects : []).map((p) => {
+      const tk = p.ticker ? String(p.ticker).replace(/^\$/, "").toUpperCase() : null;
+      const listedEx = tk && spotSymbols[tk] ? spotSymbols[tk] : [];
+      return {
+        ...p,
+        ticker: tk,
+        archived: listedEx.length > 0,
+        listed_exchanges: listedEx
+      };
+    });
+
+    // 3. Build Curated Deep-Tracked Projects (auto-enriched with live CT Logs subdomain hits!)
     const ctCh = discChannels.find((c) => c.channel_id === "ct_subdomains");
-    const ctWindows = (ctCh && Array.isArray(ctCh.items) ? ctCh.items : [])
-      .filter((it) => String(it.tag || "").includes("★★★"))
-      .slice(0, 4)
-      .map((it, idx) => ({
-        id: `win_ct_${idx}`,
-        slug: "",
-        project_name: it.domain || it.host || "CT 子域名抢跑",
-        slot_label: it.tag.replace(/^★+\s*/, ""),
-        overview: it.detail,
-        tge_status: "未TGE",
-        trust: "green",
-        trust_text: "母域名官方 TLS 证书签发",
-        happened_at: it.time || "近期",
-        happened_sort: Number(it.ts_ms || 0),
-        action_now: `先只读访问 ${it.host || it.url}，核对官推是否已同步公告。`,
-        entry_url: it.url || "#",
-        evidence_url: it.url || "#",
-        reward_level: "早期抢跑信号（以官推公告为准）",
-        unverified: "证书刚签发，页面可能尚未正式对外开放",
-        deadline_at: null,
-        deadline_text: "官宣前抢跑窗口"
-      }));
-
-    // Open windows: Muse actionable slots + CT high-priority alerts
-    const actionTags = new Set(["whitelist", "waitlist", "testnet", "mint", "claim", "airdrop", "points", "launchpad"]);
-    const museWindows =
-      (!Array.isArray(raw) && Array.isArray(raw.open_windows) && raw.open_windows) ||
-      dedupItems
-        .filter((it) => !it.high_risk && it.tags.some((t) => actionTags.has(t.toLowerCase())))
-        .slice(0, 12)
-        .map((it) => ({
-          id: `win_${it.slug}`,
-          slug: it.slug,
-          project_name: it.name,
-          slot_label: it.tags.filter((t) => actionTags.has(t.toLowerCase())).join(" / ") || "早期可参与窗口",
-          overview: it.core_thesis,
-          tge_status: it.tags.includes("TGE") ? "TGE" : "未TGE",
-          trust: it.verified_x ? "green" : "yellow",
-          trust_text: it.verified_x ? "已关联官方入口" : "待核实官网 · 勿用主钱包签名",
-          happened_at: it.last_seen,
-          happened_sort: it.first_seen_sort,
-          action_now: "查看原帖脉络与官方入口，确认无误后再用隔离钱包体验。",
-          entry_url: it.url,
-          evidence_url: it.tweets[0] ? it.tweets[0].url : it.url,
-          reward_level: "待核实（以项目方公告为准）",
-          unverified: "具体额度、截止时间与规则请先核对官方说明",
-          deadline_at: null,
-          deadline_text: "按官方开放进度，无固定截止"
-        }));
-    const openWindows = [...ctWindows, ...museWindows];
-
-    // Watchlist: Muse top 30 (checked against Major-6 Spot Gate) + DeFiLlama untokenized new protocols
-    const museWatch =
-      (!Array.isArray(raw) && Array.isArray(raw.watchlist_projects) && raw.watchlist_projects) ||
-      sortedHot.slice(0, 30).map((it) => {
-        const cleanTicker = it.ticker ? it.ticker.replace(/^\$/, "").toUpperCase() : null;
-        const listedEx = cleanTicker && spotSymbols[cleanTicker] ? spotSymbols[cleanTicker] : [];
-        const isSpotListed = listedEx.length > 0;
-        return {
-          slug: it.slug,
-          name: it.name,
-          ticker: cleanTicker,
-          category: it.tags.some((t) => ["game", "nft", "meme", "CA"].includes(t)) ? "wild_mechanic" : "early_protocol",
-          high_risk: it.high_risk,
-          archived: isSpotListed,
-          official_x: it.official_handle,
-          entry_url: it.url,
-          tags: it.tags,
-          token_gate: isSpotListed
-            ? `已上现货 (${listedEx.slice(0, 2).join("/")})`
-            : it.ca
-              ? "仅链上 CA · 未上六大所"
-              : "未发币",
-          one_liner: it.core_thesis,
-          heat_72h: it.score,
-          mentions: it.mentions
-        };
-      });
-
-    const llamaCh = discChannels.find((c) => c.channel_id === "onchain_vaults");
-    const llamaWatch = (llamaCh && Array.isArray(llamaCh.items) ? llamaCh.items : []).slice(0, 12).map((it) => ({
-      slug: "",
-      name: it.name || it.title,
-      ticker: null,
-      category: "defillama_new",
-      high_risk: false,
-      archived: false,
-      official_x: it.chains || "DeFiLlama",
-      entry_url: it.url || "#",
-      tags: ["untokenized"],
-      token_gate: "DeFiLlama 无币新协议",
-      one_liner: it.detail,
-      heat_72h: it.tvl_usd >= 1e6 ? Math.round(it.tvl_usd / 1e5) : 0,
-      mentions: 1
-    }));
-    const watchlist = [...museWatch, ...llamaWatch];
+    const ctItems = ctCh && Array.isArray(ctCh.items) ? ctCh.items : [];
+    const trackedList = (trackRaw && Array.isArray(trackRaw.items) ? trackRaw.items : []).map((t) => {
+      const dom = String(t.domain || "").toLowerCase();
+      const matchedCt = dom ? ctItems.filter((c) => String(c.domain || "").toLowerCase() === dom || String(c.host || "").toLowerCase().endsWith(dom)) : [];
+      return {
+        ...t,
+        live_ct_hits: matchedCt.slice(0, 3)
+      };
+    });
 
     // Morning Brief: prefer Muse's generated brief if present, else auto-pick top 3
     const mbRaw = !Array.isArray(raw) && raw.morning_brief ? raw.morning_brief : null;
@@ -384,7 +307,7 @@
       overnight_changes:
         (mbRaw && Array.isArray(mbRaw.overnight_changes) && mbRaw.overnight_changes.length && mbRaw.overnight_changes) || [
           `云端 Muse 当前累计追踪 ${dedupItems.length} 个项目、${dedupItems.reduce((s, x) => s + x.mentions, 0)} 次有效提及`,
-          `六大所现货闸门在线：${spotExOk.length}/6 家交易所，已自动拦截已上现货标的`,
+          `六大所现货闸门在线：${spotExOk.length}/6 家交易所，已自动守护大项目空投盘`,
           `昨日最热前列：${yesterdayHot.map((y) => y.name).join("、") || "同步中"}`
         ]
     };
@@ -402,10 +325,9 @@
       all_x_tags: [...tagSet].sort(),
       x_stream_items: dedupItems,
       x_top_index: xTopIndex,
-      source_leaderboard: leaderboard,
-      open_windows: openWindows,
+      drophunting_projects: dropList,
+      tracked_projects: trackedList,
       morning_brief: morningBrief,
-      watchlist_projects: watchlist,
       discovery_channels: discChannels
     };
   }
@@ -425,8 +347,10 @@
   function updateBadges() {
     document.getElementById("rail-snap-time").textContent = `更新 ${DATA.meta.snapshot_at}`;
     document.getElementById("badge-x-count").textContent = DATA.meta.x_total_projects;
-    document.getElementById("badge-windows").textContent = DATA.open_windows.length;
-    document.getElementById("badge-watchlist").textContent = DATA.watchlist_projects.filter((p) => !state.hideHighRisk || !p.high_risk).length;
+    const dropEl = document.getElementById("badge-drop");
+    if (dropEl) dropEl.textContent = (DATA.drophunting_projects || []).filter((p) => !p.archived).length;
+    const trkEl = document.getElementById("badge-tracked");
+    if (trkEl) trkEl.textContent = (DATA.tracked_projects || []).length;
     document.getElementById("rail-health-text").textContent = DATA.meta.health_text;
     document.getElementById("rail-health-dot").style.background = DATA.meta.health_ok ? "var(--sig-safe)" : "var(--sig-warn)";
   }
@@ -606,45 +530,165 @@
       : `<li class="ledger-row" style="color:var(--ink-muted);font-size:12.5px;">暂无排行</li>`;
   }
 
-  function renderActionBrief() {
+  /* ---------------- Partition 2: 大项目空投盘 (CryptoRank DropHunting style) ---------------- */
+  function renderDropHunting() {
+    const all = DATA.drophunting_projects || [];
+    const active = all.filter((p) => !p.archived);
+    const newCnt = active.filter((p) => p.is_new).length;
+    const confCnt = active.filter((p) => p.status === "confirmed").length;
+    const chkCnt = active.filter((p) => p.status === "check_ready").length;
+    const zeroCnt = active.filter((p) => String(p.cost_text || "").includes("$0")).length;
+
+    const kpiEl = document.getElementById("drop-kpi-strip");
+    if (kpiEl) {
+      kpiEl.innerHTML = `
+        <div class="drop-kpi-card"><div class="drop-kpi-label">新任务 / 近期上新</div><div class="drop-kpi-val num">${newCnt}</div></div>
+        <div class="drop-kpi-card"><div class="drop-kpi-label">奖励已确认</div><div class="drop-kpi-val num" style="color:var(--sig-safe);">${confCnt}</div></div>
+        <div class="drop-kpi-card"><div class="drop-kpi-label">待查资格 / TGE 前夜</div><div class="drop-kpi-val num" style="color:var(--accent-ink);">${chkCnt}</div></div>
+        <div class="drop-kpi-card"><div class="drop-kpi-label">零成本可撸 ($0)</div><div class="drop-kpi-val num">${zeroCnt}</div></div>
+      `;
+    }
+
     const q = state.query.trim().toLowerCase();
-    const wins = DATA.open_windows.filter((w) => {
+    const rows = all.filter((p) => {
+      if (state.dropFilter === "archived") {
+        if (!p.archived) return false;
+      } else {
+        if (p.archived) return false;
+        if (state.dropFilter === "new" && !p.is_new) return false;
+        if (state.dropFilter === "confirmed" && p.status !== "confirmed") return false;
+        if (state.dropFilter === "potential" && p.status !== "potential") return false;
+        if (state.dropFilter === "check_ready" && p.status !== "check_ready") return false;
+        if (state.dropFilter === "zero_cost" && !String(p.cost_text || "").includes("$0")) return false;
+      }
       if (!q) return true;
-      return `${w.project_name} ${w.slot_label} ${w.overview || ""}`.toLowerCase().includes(q);
+      return `${p.name} ${p.ticker || ""} ${p.one_liner} ${(p.investors || []).join(" ")} ${p.task_summary}`.toLowerCase().includes(q);
     });
-    document.getElementById("windows-list").innerHTML = wins.length
-      ? wins
-          .map((w) => {
-            const isWarn = w.trust === "yellow";
-            const lampPill = isWarn
-              ? `<span class="pill pill-warn">${ICONS.warn} ${esc(w.trust_text)}</span>`
-              : `<span class="pill pill-safe">${ICONS.shield} ${esc(w.trust_text)}</span>`;
+
+    const stMap = {
+      confirmed: { cls: "pill-safe", label: "已确认" },
+      potential: { cls: "pill-warn", label: "潜力" },
+      check_ready: { cls: "pill-accent", label: "待查资格" }
+    };
+
+    const tbody = document.getElementById("drop-tbody");
+    if (!tbody) return;
+    tbody.innerHTML = rows.length
+      ? rows
+          .map((p) => {
+            const st = stMap[p.status] || { cls: "", label: p.status_label || "跟踪中" };
+            const pct = Math.min(100, Math.round(((p.social_score || 500) / 1600) * 100));
+            const invTags = (p.investors || [])
+              .slice(0, 3)
+              .map((inv) => `<span class="kol-chip" style="font-size:12px;">${esc(inv)}</span>`)
+              .join("");
+            const xBtn = p.x_url
+              ? `<a class="link-icon-btn" href="${esc(p.x_url)}" target="_blank" rel="noopener" title="官推" aria-label="官推">${ICONS.xLogo}</a>`
+              : "";
+            const webBtn = p.url
+              ? `<a class="link-icon-btn" href="${esc(p.url)}" target="_blank" rel="noopener" title="官网" aria-label="官网">${ICONS.globe}</a>`
+              : "";
             return `
-              <article class="ledger-row ${isWarn ? "tint-warn" : ""}">
-                <div class="window-top">
-                  <div class="window-name-group">
-                    <h4 class="window-title">${esc(w.project_name)}</h4>
-                    ${lampPill}
-                    <span class="pill pill-safe">${esc(w.tge_status || "未TGE")}</span>
+              <tr data-open-drop="${esc(p.id)}">
+                <td style="min-width:170px;">
+                  <div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap;">
+                    <strong style="font-size:14.5px;">${esc(p.name)}</strong>
+                    ${p.ticker ? `<span class="num" style="font-size:12px;color:var(--ink-muted);">$${esc(p.ticker)}</span>` : ""}
+                    ${p.is_new ? `<span class="pill pill-accent">新任务</span>` : ""}
+                    ${xBtn}${webBtn}
                   </div>
-                  <span class="num" style="font-size:12px;color:var(--ink-muted);">最近 ${esc(w.happened_at)}</span>
-                </div>
-                <p class="window-kicker">${esc(w.overview || w.slot_label)}</p>
-                <div class="window-field"><span class="field-lab">开放标签</span>${esc(w.slot_label)} · ${esc(w.deadline_text || "无固定截止")}</div>
-                <div class="window-field"><span class="field-lab">建议步骤</span>${esc(w.action_now)}</div>
-                <div class="window-meta-grid" style="margin-top:10px;">
-                  <div></div>
-                  <div style="display:flex;align-items:center;gap:8px;">
-                    <a class="btn btn-sm btn-primary" href="${esc(w.entry_url)}" target="_blank" rel="noopener">直达入口 ${ICONS.ext}</a>
-                    <a class="btn btn-sm btn-subtle" href="${esc(w.evidence_url)}" target="_blank" rel="noopener">原帖证据 ${ICONS.ext}</a>
-                    ${w.slug ? `<button class="btn btn-sm" type="button" data-open-drawer="${esc(w.slug)}">查看详情</button>` : ""}
+                  <div style="font-size:12px;color:var(--ink-muted);margin-top:4px;max-width:260px;">${esc(p.one_liner)}</div>
+                </td>
+                <td style="min-width:175px;">
+                  <div class="num" style="font-size:12.5px;color:var(--ink-secondary);">成本: <strong>${esc(p.cost_text || "待核实")}</strong> · 时间: ${esc(p.time_text || "--")}</div>
+                  <div style="font-weight:600;margin-top:3px;">${esc(p.task_summary || "交互体验")}</div>
+                  <div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:5px;">
+                    ${(p.task_tags || []).map((tg) => `<span class="pill">${esc(tg)}</span>`).join("")}
                   </div>
-                </div>
-              </article>
+                </td>
+                <td style="white-space:nowrap;">
+                  <div><span class="pill ${p.archived ? "" : st.cls}">${p.archived ? `已上现货 (${(p.listed_exchanges || []).slice(0, 2).join("/")})` : esc(p.status_label || st.label)}</span></div>
+                  <div class="num" style="font-size:12px;color:var(--ink-muted);margin-top:4px;">${esc(p.updated_date || "")}</div>
+                </td>
+                <td style="white-space:nowrap;">
+                  <span class="pill">${esc(p.reward_type || "空投")}</span>
+                </td>
+                <td style="min-width:170px;">
+                  <div class="num" style="font-weight:700;font-size:14px;">${esc(p.funding_display || "--")}</div>
+                  <div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:5px;">${invTags}</div>
+                </td>
+                <td class="hide-sm" style="white-space:nowrap;">
+                  <div class="num" style="font-weight:700;">${p.social_score || 0}</div>
+                  <div class="score-bar-wrap"><div class="score-bar-fill" style="width:${pct}%;"></div></div>
+                  <button class="btn btn-sm btn-subtle" type="button" data-open-drop="${esc(p.id)}" style="margin-top:8px;">看交互教程</button>
+                </td>
+              </tr>
             `;
           })
           .join("")
-      : `<div class="ledger-row" style="color:var(--ink-muted);">当前没有开放中的追踪窗口。</div>`;
+      : `<tr><td colspan="6" style="text-align:center;color:var(--ink-muted);padding:24px;">当前筛选条件下暂无大项目。</td></tr>`;
+  }
+
+  /* ---------------- Partition 3: 持续追踪 (深度动向监控档案) ---------------- */
+  function renderTracked() {
+    const q = state.query.trim().toLowerCase();
+    const list = (DATA.tracked_projects || []).filter((t) => {
+      if (!q) return true;
+      return `${t.name} ${t.domain || ""} ${t.web_update} ${t.points_vault} ${t.onchain_track} ${t.next_trigger}`.toLowerCase().includes(q);
+    });
+
+    const el = document.getElementById("tracked-list");
+    if (el) {
+      el.innerHTML = list.length
+        ? list
+            .map((t) => {
+              const liveCtHtml =
+                t.live_ct_hits && t.live_ct_hits.length
+                  ? `<div style="margin-top:6px;display:flex;flex-wrap:wrap;gap:6px;">` +
+                    t.live_ct_hits
+                      .map(
+                        (c) =>
+                          `<a class="pill pill-accent" href="${esc(c.url)}" target="_blank" rel="noopener">实时证书：${esc(c.host)} ${ICONS.ext}</a>`
+                      )
+                      .join("") +
+                    `</div>`
+                  : "";
+              return `
+                <article class="ledger-row">
+                  <div class="window-top">
+                    <div class="window-name-group">
+                      <h4 class="window-title">${esc(t.name)}</h4>
+                      <span class="pill pill-accent">${esc(t.tier || "重点追踪")}</span>
+                      <a class="link-icon-btn" href="${esc(t.x_url || "#")}" target="_blank" rel="noopener" title="官推">${ICONS.xLogo}</a>
+                      <a class="link-icon-btn" href="${esc(t.entry_url || "#")}" target="_blank" rel="noopener" title="官网 ${esc(t.domain || "")}">${ICONS.globe}</a>
+                    </div>
+                    <span class="num" style="font-size:12px;color:var(--ink-muted);">主域 ${esc(t.domain || "--")}</span>
+                  </div>
+                  <div class="track-4grid">
+                    <div class="track-dim">
+                      <div class="track-dim-label">网页版 / 子域名动向</div>
+                      <div>${esc(t.web_update)}</div>
+                      ${liveCtHtml}
+                    </div>
+                    <div class="track-dim">
+                      <div class="track-dim-label">积分与金库系统</div>
+                      <div>${esc(t.points_vault)}</div>
+                    </div>
+                    <div class="track-dim">
+                      <div class="track-dim-label">链上合约与资金追踪</div>
+                      <div>${esc(t.onchain_track)}</div>
+                    </div>
+                    <div class="track-dim" style="border-color:var(--accent-border);">
+                      <div class="track-dim-label" style="color:var(--accent-ink);">下次唤醒条件（什么时候动手）</div>
+                      <div>${esc(t.next_trigger)}</div>
+                    </div>
+                  </div>
+                </article>
+              `;
+            })
+            .join("")
+        : `<div class="ledger-row" style="color:var(--ink-muted);">暂无持续追踪项目。</div>`;
+    }
 
     const mb = DATA.morning_brief;
     document.getElementById("brief-date-pill").textContent = mb.date;
@@ -663,48 +707,6 @@
           .join("")
       : `<div class="ledger-row" style="color:var(--ink-muted);">等待云端生成推荐。</div>`;
     document.getElementById("overnight-list").innerHTML = mb.overnight_changes.map((l) => `<li>${esc(l)}</li>`).join("");
-  }
-
-  function renderWatchlist() {
-    const q = state.query.trim().toLowerCase();
-    const catMap = {
-      early_protocol: { text: "早期协议", cls: "pill-accent" },
-      wild_mechanic: { text: "野生新机制", cls: "pill-warn" },
-      defillama_new: { text: "DeFiLlama 无币", cls: "pill-safe" }
-    };
-    const rows = DATA.watchlist_projects.filter((p) => {
-      if (state.hideHighRisk && p.high_risk) return false;
-      if (state.watchFilter === "archived") {
-        if (!p.archived) return false;
-      } else {
-        if (p.archived) return false;
-        if (state.watchFilter !== "active_all" && p.category !== state.watchFilter) return false;
-      }
-      if (!q) return true;
-      return `${p.name} ${p.ticker || ""} ${p.one_liner}`.toLowerCase().includes(q);
-    });
-    document.getElementById("watchlist-tbody").innerHTML = rows.length
-      ? rows
-          .map((p) => {
-            const cm = catMap[p.category] || { text: "早期协议", cls: "pill-accent" };
-            const titleHtml = p.slug
-              ? esc(p.name)
-              : `<a href="${esc(p.entry_url || "#")}" target="_blank" rel="noopener">${esc(p.name)} ${ICONS.ext}</a>`;
-            return `
-              <tr ${p.slug ? `data-open-drawer="${esc(p.slug)}"` : ""}>
-                <td>
-                  <div style="font-weight:700;">${titleHtml} ${p.ticker ? `<span class="num" style="font-size:12px;color:var(--ink-muted);">$${esc(p.ticker)}</span>` : ""} ${p.high_risk ? `<span class="pill pill-danger">高风险</span>` : ""}</div>
-                  <div class="num" style="font-size:12px;color:var(--ink-muted);margin-top:2px;">${esc(p.official_x || "--")}</div>
-                </td>
-                <td><span class="pill ${cm.cls}">${esc(cm.text)}</span></td>
-                <td><span class="pill ${p.archived ? "" : "pill-safe"}">${esc(p.token_gate)}</span></td>
-                <td style="max-width:420px;">${esc(p.one_liner)}</td>
-                <td class="hide-sm num"><div>指数 ${p.heat_72h}</div><div style="color:var(--ink-muted);font-size:12px;">${p.mentions} 次提及</div></td>
-              </tr>
-            `;
-          })
-          .join("")
-      : `<tr><td colspan="5" style="text-align:center;color:var(--ink-muted);padding:24px;">当前分类下暂无项目。</td></tr>`;
   }
 
   function renderDiscoveryHub() {
@@ -830,6 +832,44 @@
     document.getElementById("evidence-drawer").classList.add("open");
   }
 
+  function openDropDrawer(dropId) {
+    const p = (DATA.drophunting_projects || []).find((x) => x.id === dropId);
+    if (!p) return;
+    document.getElementById("drawer-body").innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:12px;">
+        <div>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+            <h2 style="margin:0;font-size:19px;">${esc(p.name)}</h2>
+            ${p.ticker ? `<span class="pill num">$${esc(p.ticker)}</span>` : ""}
+            <span class="pill pill-safe">${esc(p.status_label || "跟踪中")}</span>
+            <span class="pill">${esc(p.reward_type || "空投")}</span>
+          </div>
+        </div>
+        <button class="btn btn-sm" type="button" id="btn-close-drawer">关闭</button>
+      </div>
+      <p style="margin:0 0 14px;color:var(--ink-primary);line-height:1.65;">${esc(p.one_liner)}</p>
+      <div class="evidence-matrix">
+        <div class="ev-box"><div class="ev-label">预估资金成本</div><div class="ev-val num"><strong>${esc(p.cost_text || "待核实")}</strong></div></div>
+        <div class="ev-box"><div class="ev-label">预计耗时</div><div class="ev-val num">${esc(p.time_text || "--")}</div></div>
+        <div class="ev-box"><div class="ev-label">融资规模</div><div class="ev-val num"><strong>${esc(p.funding_display || "--")}</strong></div></div>
+        <div class="ev-box"><div class="ev-label">投资机构 / 背书</div><div class="ev-val">${esc((p.investors || []).join(" · ") || "待核实")}</div></div>
+      </div>
+      <div style="display:flex;gap:8px;margin-bottom:18px;">
+        ${p.url ? `<a class="btn btn-sm btn-primary" href="${esc(p.url)}" target="_blank" rel="noopener">直达官网入口 ${ICONS.ext}</a>` : ""}
+        ${p.x_url ? `<a class="btn btn-sm btn-subtle" href="${esc(p.x_url)}" target="_blank" rel="noopener">查看官推 ${ICONS.ext}</a>` : ""}
+      </div>
+      <h3 class="sec-heading" style="margin-top:0;"><span>保姆级交互步骤</span></h3>
+      <div class="ledger-frame" style="margin-bottom:16px;">
+        <ol class="bullet-list" style="list-style:decimal;">
+          ${(p.tutorial_steps || []).map((st) => `<li>${esc(st)}</li>`).join("")}
+        </ol>
+      </div>
+      ${p.risk_note ? `<div class="ledger-frame" style="padding:12px 14px;border-color:var(--sig-warn-border);background:var(--sig-warn-bg);font-size:13px;"><strong>风险提示：</strong>${esc(p.risk_note)}</div>` : ""}
+    `;
+    document.getElementById("overlay-scrim").classList.add("open");
+    document.getElementById("evidence-drawer").classList.add("open");
+  }
+
   function closeOverlays() {
     state.drawerSlug = null;
     document.getElementById("overlay-scrim").classList.remove("open");
@@ -851,7 +891,7 @@
   function switchPartition(part) {
     state.partition = part;
     document.querySelectorAll("#partition-nav .nav-item").forEach((b) => b.classList.toggle("active", b.dataset.part === part));
-    ["x_radar", "action_brief", "watchlist", "discovery_hub"].forEach((id) => {
+    ["x_radar", "drophunting", "action_brief", "discovery_hub"].forEach((id) => {
       const sec = document.getElementById(`part-${id}`);
       if (sec) sec.style.display = id === part ? "block" : "none";
     });
@@ -861,8 +901,8 @@
   function renderAll() {
     updateBadges();
     renderXRadar();
-    renderActionBrief();
-    renderWatchlist();
+    renderDropHunting();
+    renderTracked();
     renderDiscoveryHub();
   }
 
@@ -871,16 +911,20 @@
     if (manual && lbl) lbl.textContent = "刷新中…";
     try {
       const ts = Date.now();
-      const [feedResp, discResp] = await Promise.all([
+      const [feedResp, discResp, dropResp, trackResp] = await Promise.all([
         fetch(`${FEED_URL}?t=${ts}`, { cache: "no-store" }),
         fetch(`${DISCOVERY_REMOTE_URL}?t=${ts}`, { cache: "no-store" })
           .then((r) => (r.ok ? r : fetch(`${DISCOVERY_LOCAL_URL}?t=${ts}`, { cache: "no-store" })))
-          .catch(() => fetch(`${DISCOVERY_LOCAL_URL}?t=${ts}`, { cache: "no-store" }).catch(() => null))
+          .catch(() => fetch(`${DISCOVERY_LOCAL_URL}?t=${ts}`, { cache: "no-store" }).catch(() => null)),
+        fetch(`${DROP_URL}?t=${ts}`, { cache: "no-store" }).catch(() => null),
+        fetch(`${TRACK_URL}?t=${ts}`, { cache: "no-store" }).catch(() => null)
       ]);
       if (!feedResp.ok) throw new Error(`HTTP ${feedResp.status}`);
       const raw = await feedResp.json();
       const discRaw = discResp && discResp.ok ? await discResp.json().catch(() => null) : null;
-      DATA = normalizeFeed(raw, discRaw);
+      const dropRaw = dropResp && dropResp.ok ? await dropResp.json().catch(() => null) : null;
+      const trackRaw = trackResp && trackResp.ok ? await trackResp.json().catch(() => null) : null;
+      DATA = normalizeFeed(raw, discRaw, dropRaw, trackRaw);
       renderAll();
       if (manual && lbl) lbl.textContent = "已更新";
     } catch (err) {
@@ -982,19 +1026,14 @@
       }
       return;
     }
-    const wfBtn = e.target.closest("[data-wf]");
-    if (wfBtn) {
-      state.watchFilter = wfBtn.dataset.wf;
-      document.querySelectorAll("[data-wf]").forEach((b) => b.classList.toggle("active", b === wfBtn));
-      return renderWatchlist();
+    const dfBtn = e.target.closest("[data-df]");
+    if (dfBtn) {
+      state.dropFilter = dfBtn.dataset.df;
+      document.querySelectorAll("[data-df]").forEach((b) => b.classList.toggle("active", b === dfBtn));
+      return renderDropHunting();
     }
-    if (e.target.closest("#btn-hide-high-risk")) {
-      state.hideHighRisk = !state.hideHighRisk;
-      savePrefs();
-      applyTheme();
-      renderWatchlist();
-      return updateBadges();
-    }
+    const openDrop = e.target.closest("[data-open-drop]");
+    if (openDrop && !e.target.closest("a")) return openDropDrawer(openDrop.dataset.openDrop);
     const discBtn = e.target.closest("[data-disc-ch]");
     if (discBtn) {
       state.discChannel = discBtn.dataset.discCh;
@@ -1053,8 +1092,8 @@
   document.getElementById("global-search").addEventListener("input", (e) => {
     state.query = e.target.value;
     renderXRadar();
-    renderActionBrief();
-    renderWatchlist();
+    renderDropHunting();
+    renderTracked();
   });
 
   applyTheme();

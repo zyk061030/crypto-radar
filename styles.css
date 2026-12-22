@@ -1393,3 +1393,78 @@ button, input, select, textarea {
     display: none;
   }
 }
+
+/* Partition 2: DropHunting KPI Strip & Score Meter */
+.drop-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.drop-kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 13px 16px;
+  box-shadow: var(--surface-sheen);
+}
+
+.drop-kpi-label {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+
+.drop-kpi-val {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.score-bar-wrap {
+  width: 82px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  overflow: hidden;
+  margin-top: 5px;
+}
+
+.score-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--sig-warn), var(--sig-safe));
+}
+
+/* Partition 3: Deep Tracked 4-Dimension Grid */
+.track-4grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.track-dim {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  font-size: 13px;
+}
+
+.track-dim-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  margin-bottom: 3px;
+}
+
+@media (max-width: 860px) {
+  .drop-kpi-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .track-4grid {
+    grid-template-columns: 1fr;
+  }
+}

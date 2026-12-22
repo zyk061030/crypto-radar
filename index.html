@@ -31,20 +31,20 @@
             <span class="nav-badge" id="badge-x-count">0</span>
           </button>
 
+          <button class="nav-item" data-part="drophunting">
+            <span class="nav-label-wrap">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+              <span>大项目空投盘</span>
+            </span>
+            <span class="nav-badge" id="badge-drop">0</span>
+          </button>
+
           <button class="nav-item" data-part="action_brief">
             <span class="nav-label-wrap">
               <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
               <span>持续追踪</span>
             </span>
-            <span class="nav-badge" id="badge-windows">0</span>
-          </button>
-
-          <button class="nav-item" data-part="watchlist">
-            <span class="nav-label-wrap">
-              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
-              <span>重点观察池</span>
-            </span>
-            <span class="nav-badge" id="badge-watchlist">0</span>
+            <span class="nav-badge" id="badge-tracked">0</span>
           </button>
 
           <button class="nav-item" data-part="discovery_hub">
@@ -75,7 +75,7 @@
           </button>
           <div class="search-wrap">
             <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-            <input type="search" id="global-search" class="search-box" placeholder="搜索项目名、$Ticker、@博主、机制或合约地址…" />
+            <input type="search" id="global-search" class="search-box" placeholder="搜索项目名、$Ticker、机构、机制或合约地址…" />
           </div>
         </div>
 
@@ -112,12 +112,12 @@
       </header>
 
       <main class="page-body">
-        <!-- PARTITION 1 (Default): alpha捕捉 -->
+        <!-- PARTITION 1: alpha捕捉 (早期小项目 / 野生机制发掘) -->
         <section id="part-x_radar">
           <div class="view-head">
             <div>
-              <h2 class="view-title">alpha捕捉（124 位 Alpha 博主实时聚合流）</h2>
-              <p class="view-sub">自动剔除行情段子与抽奖水帖，提炼一句话核心机制与原帖脉络；支持按标签、热度与博主首发贡献检索。</p>
+              <h2 class="view-title">alpha捕捉（早期小项目与野生机制发掘）</h2>
+              <p class="view-sub">盯 124 位 Alpha 博主第一时间抓刚冒头的小项目与新玩法；切到「精选榜」可滤掉一波流土狗。</p>
             </div>
             <div class="seg-group mobile-x-pane-switch">
               <button class="seg-btn active" type="button" data-x-pane="stream">项目主列表</button>
@@ -174,36 +174,56 @@
           </div>
         </section>
 
-        <!-- PARTITION 2: 持续追踪 -->
+        <!-- PARTITION 2: 大项目空投盘 (对标 CryptoRank DropHunting) -->
+        <section id="part-drophunting" style="display:none;">
+          <div class="view-head">
+            <div>
+              <h2 class="view-title">大项目空投盘（融资背书 · 成本耗时 · 交互教程）</h2>
+              <p class="view-sub">专盯有顶级 VC / 大人物 / 头部生态背书、尚未上六大所现货的大项目；点任意一行即可展开保姆级交互步骤。</p>
+            </div>
+          </div>
+
+          <div class="drop-kpi-strip" id="drop-kpi-strip"></div>
+
+          <div class="filter-strip" id="drop-filters">
+            <button class="tag-chip active" type="button" data-df="all">全部大项目</button>
+            <button class="tag-chip" type="button" data-df="new">新任务</button>
+            <button class="tag-chip" type="button" data-df="confirmed">奖励已确认</button>
+            <button class="tag-chip" type="button" data-df="potential">潜力空投</button>
+            <button class="tag-chip" type="button" data-df="check_ready">待查资格</button>
+            <button class="tag-chip" type="button" data-df="zero_cost">零成本 ($0)</button>
+            <button class="tag-chip" type="button" data-df="archived">已上六大所归档</button>
+          </div>
+
+          <div class="ledger-frame" style="overflow-x:auto;padding:8px 10px;">
+            <table class="watchlist-table">
+              <thead>
+                <tr>
+                  <th>项目名称</th>
+                  <th>任务类型（成本 / 耗时）</th>
+                  <th>奖励状态</th>
+                  <th>奖励类型</th>
+                  <th>融资 / 投资机构</th>
+                  <th class="hide-sm">热度 / 教程</th>
+                </tr>
+              </thead>
+              <tbody id="drop-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- PARTITION 3: 持续追踪 (认真做事的小项目 + 核心大项目深度动向) -->
         <section id="part-action_brief" style="display:none;">
           <div class="action-layout">
             <div class="action-main">
               <div class="view-head">
                 <div>
-                  <h2 class="view-title">持续追踪</h2>
-                  <p class="view-sub">高确定性开放窗口与重点跟踪项目；支持按截止时间排序，未核实外部域名默认黄灯提醒。</p>
+                  <h2 class="view-title">持续追踪（深度动向与链上监控档案）</h2>
+                  <p class="view-sub">专放经筛选、认真做事的小项目与核心大项目：持续盯网页版/子域名更新、积分与金库系统、链上合约资金与下次唤醒条件。</p>
                 </div>
               </div>
 
-              <div class="track-toolbar">
-                <div class="track-toolbar-left">
-                  <label for="deadline-filter">筛选时间
-                    <select id="deadline-filter" class="track-select">
-                      <option value="all">全部</option>
-                      <option value="48h">48 小时内截止</option>
-                      <option value="7d">7 天内截止</option>
-                      <option value="dated">仅看有截止时间</option>
-                      <option value="undated">无固定截止</option>
-                    </select>
-                  </label>
-                  <div class="seg-group" role="group" aria-label="截止时间排序">
-                    <button class="seg-btn active" type="button" data-deadline-sort="soon">快截止优先</button>
-                    <button class="seg-btn" type="button" data-deadline-sort="found">按发现时间</button>
-                  </div>
-                </div>
-              </div>
-
-              <div class="ledger-frame" id="windows-list"></div>
+              <div class="ledger-frame" id="tracked-list"></div>
             </div>
 
             <aside class="action-side" aria-label="AI 推荐与近期进展">
@@ -221,46 +241,12 @@
           </div>
         </section>
 
-        <!-- PARTITION 3: 重点观察池 -->
-        <section id="part-watchlist" style="display:none;">
-          <div class="view-head">
-            <div>
-              <h2 class="view-title">重点观察池</h2>
-              <p class="view-sub">精选高热度早期协议、生态衍生子项目与新机制玩法；已上六大所现货项目自动归档。</p>
-            </div>
-          </div>
-
-          <div class="filter-strip" id="watch-filters">
-            <button class="tag-chip active" type="button" data-wf="active_all">全部活跃观察</button>
-            <button class="tag-chip" type="button" data-wf="early_protocol">早期硬核协议</button>
-            <button class="tag-chip" type="button" data-wf="wild_mechanic">野生新机制 / 小玩法</button>
-            <button class="tag-chip" type="button" data-wf="defillama_new">DeFiLlama 无币新协议</button>
-            <button class="tag-chip" type="button" data-wf="archived">已上六大所现货归档</button>
-            <button class="tag-chip" type="button" id="btn-hide-high-risk" aria-pressed="false">不看高风险项目</button>
-          </div>
-
-          <div class="ledger-frame" style="overflow-x:auto;padding:8px 10px;">
-            <table class="watchlist-table">
-              <thead>
-                <tr>
-                  <th>项目 / 官方入口</th>
-                  <th>分类与标签</th>
-                  <th>状态</th>
-                  <th>核心机制定位</th>
-                  <th class="hide-sm">热度 / 提及</th>
-                </tr>
-              </thead>
-              <tbody id="watchlist-tbody"></tbody>
-            </table>
-          </div>
-        </section>
-
-        <!-- PARTITION 4: 多源主动补盲舱 -->
+        <!-- PARTITION 4: 多源主动补盲舱 (GitHub / 链上 / 域名证书 / 热点叙事) -->
         <section id="part-discovery_hub" style="display:none;">
           <div class="view-head">
             <div>
               <h2 class="view-title">多源主动补盲舱</h2>
-              <p class="view-sub">突破博主信息茧房：GitHub 上游 PR、CT 子域名证书、无币新协议与热点专题快反四路同屏。</p>
+              <p class="view-sub">跳出推特 124 位博主信息茧房：GitHub 上游 PR 抢跑、CT 子域名证书、DeFiLlama 无币新协议与热点专题快反四路同屏。</p>
             </div>
           </div>
           <div class="disc-tabs">
@@ -285,9 +271,9 @@
     </div>
   </div>
 
-  <!-- Slide-Over Detail Drawer -->
+  <!-- Slide-Over Detail / Tutorial Drawer -->
   <div class="scrim" id="overlay-scrim"></div>
-  <aside class="evidence-drawer" id="evidence-drawer" aria-label="项目详情档案">
+  <aside class="evidence-drawer" id="evidence-drawer" aria-label="项目详情与交互教程">
     <div id="drawer-body"></div>
   </aside>
 
