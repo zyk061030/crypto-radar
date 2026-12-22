@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T20:03:56+08:00",
+ "generated_at_iso": "2026-12-22T20:28:05+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -50000,16 +50000,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
-   "last_seen_iso": "2026-12-22T20:00:43+08:00",
-   "summary": "高风险：BadgerBTC 比特币 RGB 生态 Meme 币 5000 万枚空投已开，输入 BTC 地址 0 Gas 免费领；12 月 18 日快照持有 BTC 余额超 20 美元、符文/铭文/BRC-20 资产或质押 RGBStone/UNSEEN 可领，BSC、Robinhood、Solana 炒币净亏超 50 美元也可战损回血（最高 6000 枚，同一 BTC 地址可绑 1 个 EVM 加 1 个 Solana 钱包），截止北京时间 12 月 27 日 07:59，入口 badgerbtc.com/claim 为博主邀请链接；原帖未给官方号与 ticker，涉及离线签名，参与前先核对官方渠道、勿签看不懂的签名。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-22T20:18:21+08:00",
+   "summary": "高风险：BadgerBTC 空投领取已开，第二位博主贴出 badgerbtc.com/claim 领取入口；首提称5000万枚、输入BTC地址0 Gas免费领，截止北京时间12月27日07:59，原帖未给官方号与 ticker，涉及离线签名，参与前先核对官方渠道、勿签看不懂的签名。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "RK_Rocky",
      "id": "@RK_Bitcoin"
+    },
+    {
+     "name": "Reboot.Btc 🪑",
+     "id": "@Reboottttttt"
     }
    ],
    "tags": [
@@ -50026,6 +50030,15 @@
      "text_zh": "0成本 有空的话弄一下 输入你的BTC地址，获得 ethereum:0x3472a5a71965499acd81997a54bba8d852c6e53d \n\n链接：https://badgerbtc.com/claim/?ref=4A5FC5C7\n\n0 Gas 免费领！5,000 万空投刚开，目前奖池还剩 96%+，冲过土狗亏过钱的都能来领\n\n简单说一下这个比特币 RGB 生态 Meme 币的 3 个领取姿势\n\n1️⃣ BTC 生态空投  12…",
      "text_en": "",
      "url": "https://x.com/RK_Bitcoin/status/2135344774278455557"
+    },
+    {
+     "id": "tg-978004587",
+     "who_name": "Reboot.Btc 🪑",
+     "who_id": "@Reboottttttt",
+     "time": "2026-12-22T20:18:21+08:00",
+     "text_zh": "高风险：BadgerBTC 空投领取已开，第二位博主贴出 badgerbtc.com/claim 领取入口；首提称5000万枚、输入BTC地址0 Gas免费领，截止北京时间12月27日07:59，原帖未给官方号与 ticker，涉及离线签名，参与前先核对官方渠道、勿签看不懂的签名。",
+     "text_en": "开领开领\n\nhttps://badgerbtc.com/claim/",
+     "url": "https://x.com/Reboottttttt/status/2135349214309929125"
     }
    ]
   }
@@ -50055,7 +50068,7 @@
   "overnight_changes": [
    "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly、HeyElsaAI、Solarious、inquantum、BadgerBTC",
    "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 802 个项目、2685 次有效提及（快照 2026-12-22 20:03）"
+   "雷达累计追踪 802 个项目、2686 次有效提及（快照 2026-12-22 20:28）"
   ]
  }
 }
