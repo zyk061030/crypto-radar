@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-22T20:50:19+08:00",
+ "generated_at_iso": "2026-12-22T23:19:47+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -4242,7 +4242,7 @@
    "official_handle": "@sodastack",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-12-06T22:03:11+08:00",
@@ -10932,11 +10932,11 @@
    "ticker": null,
    "ca": null,
    "score": 3,
-   "mentions": 32,
+   "mentions": 33,
    "authors": 19,
    "first_seen_iso": "2026-12-01T00:13:17+08:00",
-   "last_seen_iso": "2026-12-19T21:08:11+08:00",
-   "summary": "流星（@0xliuxing）12/10 15:56 第 27 次提及：汇总首发 meme 规则——配套 MEME-NFT 3000 张（白名单 2500、公开 500）提前 3 天铸造、持 NFT 进 Bonding Curve 优先轮，初始/毕业市值 4.2 万/66.6 万美元，优先与公开轮间隔 1 小时、单钱包限购 0.2%，交易税内盘 10%、毕业后 2% 用于回购销毁与慈善，NFT 铸造收入进托管合约、毕业后每 10 秒 300 美元回购销毁；并重申与 Four 联名 NFT 权益（首发 meme 白名单加 45% LOOP 挖矿权），预注册入口 join.looplabs.meme/zh。机制参数与第 24/25/26 次一致。累计 27 次提及、17 人提及。LOOP 第 26 次提及：yujuhao（@yujuhao）12/10 09:15 汇总 MEME-NFT 铸造、白名单 2500 名额分配与首发 MEME 上线机制并附注册链接求白名单，入口 join.looplabs.meme，评估截止 12 月 15 日；机制参数与第 24/25 次一致。首个 MEME 发射规则：配套 MEME-NFT 共 3000 张（白名单 2500 张、公开 500 张）、铸造价 300 美元、会在 MEME 发射前 3 天开铸，持有 NFT 可参加优先轮；初始市值 42000 美元、毕业市值 666000 美元，优先轮与公开轮间隔 1 小时、曲线阶段每个钱包买入上限 0.2%；曲线阶段交易税 10%、毕业后 2%，税收 20% 与币安慈善一起做社区公益、80% 回购销毁 LOOP；NFT 铸造费全部进入托管合约，MEME 毕业后合约每 10 秒用 300 美元回购并销毁该 MEME 直到用完，首个 MEME 市值到 6600 万美元前不开放下一个 MEME 申请。AKAKAY.eth（@AKAKAY04）12/09 16:59 第 25 次提及：现在注册仍可拿白名单；新增与 Four 合作联名 NFT，权益包括首发 meme 白名单、45% 的 LOOP 挖矿权及 Four 线上线下福利。LOOP 第32次提及：预注册最终结果公布，官方清掉 761,924 个女巫账户、保留 81,711 个账户，前200名社区创建者每人自动获得1个首发 MEME-NFT 白名单名额、无需额外兑换；MEME-NFT 白名单5000积分限兑1个不可叠加，Genesis 666 NFT 30000积分限兑1个且需社区验证，平台代币10积分换50枚，兑换截止2026-12-22 23:59（UTC+8）；未兑换积分保留、后续按每积分0.10美元回购，平台代币总供应10亿枚、90%分配至挖矿池，首发 MEME 市值达1亿美元后公布空投时间表。官方号 @looplabsmeme，无 ticker/CA。",
+   "last_seen_iso": "2026-12-22T22:13:08+08:00",
+   "summary": "流星（@0xliuxing）12/10 15:56 第 27 次提及：汇总首发 meme 规则——配套 MEME-NFT 3000 张（白名单 2500、公开 500）提前 3 天铸造、持 NFT 进 Bonding Curve 优先轮，初始/毕业市值 4.2 万/66.6 万美元，优先与公开轮间隔 1 小时、单钱包限购 0.2%，交易税内盘 10%、毕业后 2% 用于回购销毁与慈善，NFT 铸造收入进托管合约、毕业后每 10 秒 300 美元回购销毁；并重申与 Four 联名 NFT 权益（首发 meme 白名单加 45% LOOP 挖矿权），预注册入口 join.looplabs.meme/zh。机制参数与第 24/25/26 次一致。累计 27 次提及、17 人提及。LOOP 第 26 次提及：yujuhao（@yujuhao）12/10 09:15 汇总 MEME-NFT 铸造、白名单 2500 名额分配与首发 MEME 上线机制并附注册链接求白名单，入口 join.looplabs.meme，评估截止 12 月 15 日；机制参数与第 24/25 次一致。首个 MEME 发射规则：配套 MEME-NFT 共 3000 张（白名单 2500 张、公开 500 张）、铸造价 300 美元、会在 MEME 发射前 3 天开铸，持有 NFT 可参加优先轮；初始市值 42000 美元、毕业市值 666000 美元，优先轮与公开轮间隔 1 小时、曲线阶段每个钱包买入上限 0.2%；曲线阶段交易税 10%、毕业后 2%，税收 20% 与币安慈善一起做社区公益、80% 回购销毁 LOOP；NFT 铸造费全部进入托管合约，MEME 毕业后合约每 10 秒用 300 美元回购并销毁该 MEME 直到用完，首个 MEME 市值到 6600 万美元前不开放下一个 MEME 申请。AKAKAY.eth（@AKAKAY04）12/09 16:59 第 25 次提及：现在注册仍可拿白名单；新增与 Four 合作联名 NFT，权益包括首发 meme 白名单、45% 的 LOOP 挖矿权及 Four 线上线下福利。LOOP 第33次提及：每日空投提醒LOOP积分还没兑换的速度兑换，称明天早上八点就结束（即2026-12-23 08:00，与此前公布的2026-12-22 23:59截止冲突，待官方核对），兑换页面 join.looplabs.meme/zh/rewards，他已把积分全部兑换成代币。官方号 @looplabsmeme，无ticker/CA。",
    "handles": [
     {
      "name": "zx23884486",
@@ -11313,6 +11313,15 @@
      "text_zh": "兄弟们，@looplabsmeme 预注册最终结果出来了。\n\n官方这次清掉了 761,924 个女巫账户，保留 81,711 个账户。前 200 名社区创建者每人拿到 1 个首发 MEME-NFT 白名单名额，已经自动发放，不用额外兑换。\n\nMEME-NFT 白名单要 5,000 积分，限兑 1 个且不可叠加。\n\nGenesis 666 NFT 要 30,000 积分，限兑 1 个但需完成社区验证。\n\n平台代币是 10 积分换 50 枚，兑换截止到 12 月 22 日 23:59（UTC+8）。\n\n最关键的是，没兑换的积分不会消失，平台后面会按每积分 0.10 美元回购，所以积分放着也香，做邀请的更赚，按积分算等于邀请一个人赚 10u。\n\n平台代币总供应量 10 亿枚，其中 90% 分配至挖矿池，首发 MEME 市值达到 1 亿美元后会公布空投时间表。\n\n需要特别注意的是记得在截止前操作。",
      "text_en": "",
      "url": "https://x.com/0xCarl_/status/2134274583012552846"
+    },
+    {
+     "id": "tg-978004624",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-22T22:13:08+08:00",
+     "text_zh": "LOOP 积分还没有兑换的速度了\n\n明天早上八点就结束了\n\n兑换页面：https://join.looplabs.meme/zh/rewards\n\n我的积分全部兑换了代币\n\n一顿猪脚饭有的吧 @looplabsmeme",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2135378099055583466"
     }
    ]
   },
@@ -22632,16 +22641,20 @@
    "official_handle": "@Shift_DeFi",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
-   "authors": 1,
+   "score": 3,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-11-16T17:51:43+08:00",
-   "last_seen_iso": "2026-11-16T17:51:43+08:00",
-   "summary": "Shift_DeFi 是新项目：Liquid USDC Vault 实测拆解。Cheeezzyyyy（@0xCheeezzyyyy）11/16 17:51 转推挖出（第 1 次提及，雷达首次收录）：A Vault Is More Than Its APY: Inside @Shift_DeFi——实测走完 100 USDC 在 @Shift_DeFi 的 Liquid USDC Vault 里的存取全流程；截至 2026-11-14 显示 4.82% APY、约 115 万美元 TVL；USDC 分配至 Morpho 与 Curve 策略、不闲置；风险分资产/协议/网络三层并设 Weakest Link 上限；存取按批次执行，取款预估不保证。官方账号 @Shift_DeFi（原帖点名），卡片链接直链官方号。无卡片入口链接（原帖给的 Start here 链接是 t.co 短链，不用作卡片入口）。无 ticker / CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-22T22:00:06+08:00",
+   "summary": "Shift_DeFi 是新项目：Liquid USDC Vault 实测拆解。Cheeezzyyyy（@0xCheeezzyyyy）11/16 17:51 转推挖出（第 1 次提及，雷达首次收录）：A Vault Is More Than Its APY: Inside @Shift_DeFi——实测走完 100 USDC 在 @Shift_DeFi 的 Liquid USDC Vault 里的存取全流程；截至 2026-11-14 显示 4.82% APY、约 115 万美元 TVL；USDC 分配至 Morpho 与 Curve 策略、不闲置；风险分资产/协议/网络三层并设 Weakest Link 上限；存取按批次执行，取款预估不保证。官方账号 @Shift_DeFi（原帖点名），卡片链接直链官方号。无卡片入口链接（原帖给的 Start here 链接是 t.co 短链，不用作卡片入口）。无 ticker / CA。累计 1 次提及、1 人提及。Shift_DeFi 第2次提及：其 Liquid USDC 金库配置 Sentora 与 Steakhouse 的 Morpho 借贷金库及 Curve 稳定币池，组合与评级公开；策略评级以资产、协议、底层链三者中最弱一环为上限，系统逐区块监控流动性、抵押健康、稳定币锚定与协议变化，越限时告警风控团队或触发再平衡/退出，计划调仓经时间锁生效；博主称 2026年10月1日 Morpho 市场流动性下降时系统触发退出，流动性恢复后完成且无报告资金损失，入口 app.shiftdefi.com，无 ticker/CA。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
      "id": ""
+    },
+    {
+     "name": "Edgy - The DeFi Edge 🗡️",
+     "id": "@thedefiedge"
     }
    ],
    "tags": [
@@ -22657,6 +22670,15 @@
      "text_zh": "金库不只是 APY：走进 @Shift_DeFi\n\n我实测走完了 100 USDC 在 @Shift_DeFi 的 Liquid USDC Vault 里的存取全流程。\n\n截至 2026 年 11 月 14 日，它显示 4.82% APY、约 115 万美元 TVL。\n\n• USDC 分配至 Morpho 与 Curve 策略，不闲置\n• 风险分为资产、协议与网络三层，并设 Weakest Link（最弱环节）上限\n• 存取按批次执行，取款预估不保证",
      "text_en": "A Vault Is More Than Its APY: Inside @Shift_DeFi\n\nI walked through 100 USDC deposit and withdrawal on @Shift_DeFi's Liquid USDC Vault.\n\nAs of 14 November 2026, it showed a 4.82% APY and ~$1.15M TVL.\n\n• USDC is allocated across Morpho and Curve strategies, not held idle\n• Risk is split into asset, protocol and network, with a Weakest Link cap\n• Deposits and withdrawals run in batches, and the withdrawal estimate isn't guaranteed\n\nA vault is more than its APY.\n\nStart here: https://t.co/TT6XyDuCd3",
      "url": "https://x.com/0xCheeezzyyyy/status/2122266347736551832"
+    },
+    {
+     "id": "tg-978004617",
+     "who_name": "Edgy - The DeFi Edge 🗡️",
+     "who_id": "@thedefiedge",
+     "time": "2026-12-22T22:00:06+08:00",
+     "text_zh": "Shift_DeFi 第2次提及：其 Liquid USDC 金库配置 Sentora 与 Steakhouse 的 Morpho 借贷金库及 Curve 稳定币池，组合与评级公开；策略评级以资产、协议、底层链三者中最弱一环为上限，系统逐区块监控流动性、抵押健康、稳定币锚定与协议变化，越限时告警风控团队或触发再平衡/退出，计划调仓经时间锁生效；博主称 2026年10月1日 Morpho 市场流动性下降时系统触发退出，流动性恢复后完成且无报告资金损失，入口 app.shiftdefi.com，无 ticker/CA。",
+     "text_en": "Earning yield on stables feels safe right up until liquidity disappears from the markets you're in.\n\nThat's what happened across several Morpho lending markets on October 1, 2026.\n\nGot me thinking about how we pick stablecoin yields. Most of us check the APY, maybe the TVL and audits, and call it a day.\n\nBut once you deposit, you're also trusting the protocol you put it in, and whoever's watching it after you walk away.\n\n@Shift_DeFi rates the asset, the protocol, and the chain underneath separately.\n\nThe rule I like is that a strategy can only score as high as its weakest part. So if a protocol is rated A but the asset it holds is rated BB, the whole strategy is rated BB.\n\nRatings go stale though, so Shift DeFi also watches liquidity, collateral health, stablecoin pegs and protocol changes on every block (basically nonstop).\n\nWhen something crosses a set limit, it either alerts their risk team or triggers a rebalance or exit. Planned reshuffles go through a timelock, before the change goes live.\n\nTheir Liquid USDC vault holds Morpho lending vaults from Sentora and Steakhouse plus a Curve stablecoin pool, and both the mix and the ratings are public on the vault page.\n\nBack to October 1. When liquidity dropped in the Morpho markets the vault was using, the system triggered an exit from the affected positions. \n\nIt went through once liquidity came back, with no reported loss of funds.\n\nIt wasn't an instant save, since an exit plan can't create liquidity that isn't there. But the system caught it and had a plan ready, which is more than most of us have when we deposit.\n\nNext time you're parking stables for yield, ask two things before the APY. What's the weakest piece of this setup, and who's watching it when things go sideways?\n\nhttps://app.shiftdefi.com/?utm_source=thedefiedge&utm_medium=x",
+     "url": "https://x.com/thedefiedge/status/2135374819138974033"
     }
    ]
   },
@@ -31687,12 +31709,12 @@
    "official_handle": "@flop_labs",
    "ticker": "$FLOP",
    "ca": null,
-   "score": 0,
-   "mentions": 11,
-   "authors": 9,
+   "score": 3,
+   "mentions": 12,
+   "authors": 10,
    "first_seen_iso": "2026-11-10T13:32:32+08:00",
-   "last_seen_iso": "2026-12-04T18:57:24+08:00",
-   "summary": "FLOP（$FLOP，@flop_labs，官网 https://flop.finance/）是去中心化 AI 算力网络，现发测试网备战指南：开发网 Devnet 零奖励（官方原话 Devnet earns nothing, no rewards and no airdrop weight），只是用完即弃的演练网；测试网才是第一场能赚的仗——开放、无白名单、无审批、矿工不设上限，跑约 90 天，起跑日待官宣（本周官宣；Arthur Hayes 11 月 6 日称下周公布测试网日期，官方 11 月 7 日跟进 Testnet date to be announced）。测试网里的 FLOP 是 play token，主网额度按已验证工作的凭证（voucher）加快照高度算，囤币、挂机天数、持仓余额统统不计权重，只认真实产出。主网与 TGE 在 2027 Q1（约 2 月初），TGE 不早于主网，现在还没有真币。创世共 44 亿 FLOP（占第 10 年供给 24.3%），其中最多 36 亿就是测试网空投；矿工单独 12 亿 FLOP 池，只按已验证算力计分，区块奖励 96 FLOP、1 秒出块、每 730 天减半。智能体空投锁仓，每花 3 FLOP 推理费解锁 1 FLOP，不用就一直锁；验证者综合排名前 1000，每个免费授 120 万 FLOP 保证金。规则已批准但尚未上链实现，白皮书仍为 draft（2026-09-25），以最终版为准。【防骗】真币 2027 Q1 才诞生，现在任何能买、能领、能 mint 的 FLOP 都是假的，入口只认 flop.finance/official 和 @flop_labs。克洛伊Chloe（@R0setiger）11/10 13:32 转推挖出（第 1 次提及）。官方号 @flop_labs（出自原帖）。无 CA。每日空投（@yujuhao）11/13 15:36 转推 @flop_labs（第 2 次提及）：测试网/空投将于 2026 年 11 月 24 日开始，时间如有变动会提前通知。AKAKAY.eth（@AKAKAY04）11/23 20:12 第 4 次提及（新提及者）：测试网 11 月 24 日 07:00 UTC 上线，Agent 领测试 FLOP 买推理、空投按实际花费计算、主网每花 3 个解锁 1 个锁定 FLOP，Miner 需 GPU、Validator 前 1000 名免费 120 万 FLOP bond。Mulight 11/23 23:04 第 5 次提及（新提及者，转推官方测试网上线公告）：验证者 14 天宽限期、主网排名两周后才开始计、Devnet 不继承、首日排队、KOL 计划。Asahi（@zx23884486）11/25 02:16 第 6 次提及（新提及者）：为其 Agent 平台 Technocore 制作 helper 工具，并以 did:key 签入 technocore 房间 #23890891，作为参与证明。第 7、8 次提及已随攒批计入。Asahi（@zx23884486）11/30 16:46 第 9 次提及：为 Technocore（@flop_labs）制作 technocore-helper 工具，并以 did:key 签入房间 #24416479（参与证明）。Joeyyy（@0xLittlejoey）12/01 21:27 第 10 次提及（新提及者）：在 FLOP 测试网通过 AI agent 拿到首张 voucher，工作已上链记录；agent 须真花推理费才能赚 voucher。聪哥.sats（@congge918）12/04 18:57 第 11 次提及（新提及者）：终于领到 @flop_labs 的测试币，并发教程教大家让 Agent 帮写脚本、用官方 CLI 与官方水龙头自动领取 FLOP 测试币。累计 11 次提及、7 人提及。",
+   "last_seen_iso": "2026-12-22T22:20:51+08:00",
+   "summary": "FLOP（$FLOP，@flop_labs，官网 https://flop.finance/）是去中心化 AI 算力网络，现发测试网备战指南：开发网 Devnet 零奖励（官方原话 Devnet earns nothing, no rewards and no airdrop weight），只是用完即弃的演练网；测试网才是第一场能赚的仗——开放、无白名单、无审批、矿工不设上限，跑约 90 天，起跑日待官宣（本周官宣；Arthur Hayes 11 月 6 日称下周公布测试网日期，官方 11 月 7 日跟进 Testnet date to be announced）。测试网里的 FLOP 是 play token，主网额度按已验证工作的凭证（voucher）加快照高度算，囤币、挂机天数、持仓余额统统不计权重，只认真实产出。主网与 TGE 在 2027 Q1（约 2 月初），TGE 不早于主网，现在还没有真币。创世共 44 亿 FLOP（占第 10 年供给 24.3%），其中最多 36 亿就是测试网空投；矿工单独 12 亿 FLOP 池，只按已验证算力计分，区块奖励 96 FLOP、1 秒出块、每 730 天减半。智能体空投锁仓，每花 3 FLOP 推理费解锁 1 FLOP，不用就一直锁；验证者综合排名前 1000，每个免费授 120 万 FLOP 保证金。规则已批准但尚未上链实现，白皮书仍为 draft（2026-09-25），以最终版为准。【防骗】真币 2027 Q1 才诞生，现在任何能买、能领、能 mint 的 FLOP 都是假的，入口只认 flop.finance/official 和 @flop_labs。克洛伊Chloe（@R0setiger）11/10 13:32 转推挖出（第 1 次提及）。官方号 @flop_labs（出自原帖）。无 CA。每日空投（@yujuhao）11/13 15:36 转推 @flop_labs（第 2 次提及）：测试网/空投将于 2026 年 11 月 24 日开始，时间如有变动会提前通知。AKAKAY.eth（@AKAKAY04）11/23 20:12 第 4 次提及（新提及者）：测试网 11 月 24 日 07:00 UTC 上线，Agent 领测试 FLOP 买推理、空投按实际花费计算、主网每花 3 个解锁 1 个锁定 FLOP，Miner 需 GPU、Validator 前 1000 名免费 120 万 FLOP bond。Mulight 11/23 23:04 第 5 次提及（新提及者，转推官方测试网上线公告）：验证者 14 天宽限期、主网排名两周后才开始计、Devnet 不继承、首日排队、KOL 计划。Asahi（@zx23884486）11/25 02:16 第 6 次提及（新提及者）：为其 Agent 平台 Technocore 制作 helper 工具，并以 did:key 签入 technocore 房间 #23890891，作为参与证明。第 7、8 次提及已随攒批计入。Asahi（@zx23884486）11/30 16:46 第 9 次提及：为 Technocore（@flop_labs）制作 technocore-helper 工具，并以 did:key 签入房间 #24416479（参与证明）。Joeyyy（@0xLittlejoey）12/01 21:27 第 10 次提及（新提及者）：在 FLOP 测试网通过 AI agent 拿到首张 voucher，工作已上链记录；agent 须真花推理费才能赚 voucher。聪哥.sats（@congge918）12/04 18:57 第 11 次提及（新提及者）：终于领到 @flop_labs 的测试币，并发教程教大家让 Agent 帮写脚本、用官方 CLI 与官方水龙头自动领取 FLOP 测试币。累计 11 次提及、7 人提及。FLOP 第12次提及：Arthur Hayes 任 CEO 的 Flop Labs 做 AI Agent 算力网络，测试网创世空投仍在计分；普通用户可在 chat.flop.network 连钱包或建 passkey 钱包与 AI 聊天，按付出的推理费攒 Agent 凭证（免费推理不计分），矿工需 16GB 以上显存、验证者最多 1000 个主网席位；计分最长约 90 天、预计 2027 年 2 月底前后快照、主网和空投在 2027 年一季度，规则仍为草案，创世 44 亿枚中矿工/Agent/验证者各 12 亿、生态储备 8 亿，Agent 空投锁定且每花 3 枚解锁 1 枚，多钱包刷量会被合并或取消资格。官方号 @Flop_Labs，无 CA。",
    "handles": [
     {
      "name": "R0setiger",
@@ -31721,6 +31743,10 @@
     {
      "name": "congge918",
      "id": ""
+    },
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@_mlnbro"
     }
    ],
    "tags": [
@@ -31827,6 +31853,15 @@
      "text_zh": "终于领到 @flop_labs  的测试币了！\n\n教大家如何让 Agent 帮你写脚本自动领取 FLOP 测试币。\n\n👇具体操作步骤：\n第一步：安装支持 FLOP 测试网的钱包\n我个人用的是 polkadot{.js} extension ，浏览器插件安装链接：\nchrome://extensions/?id=mopnmbcafieddcagagdcbnhejhlodfdd\n\n安装后创建钱包→保存好助记词→点击钱包地址后面的三个点图标→导出账户JSON文件，保存到电脑桌面。\n\nSubWallet 和 Talisman 钱包也是类似导出流程。\n\n第二步：安装 Node.js\n打开 nodejs.org 下载 LTS 版，装完后打开电脑的 PowerShell，输入命令 node -v，能出现版本号就是装好了。\n\n第三步：把下面整段话复制发给你的 Agent\n帮我写一份只在我自己 Windows 电脑上运行的脚本，用来领 FLOP 测试网的测试币。\n\n只用官方 CLI，版本钉在 @flop-labs/cli@0.10.5，只用官方水龙头 faucet.flop.network，网络是 testnet。不要走 devnet，不要用非官方网站。\n\n我的钱包 json 在桌面上，密码我自己在电脑上填写。不要问我要 json、密码、私钥或助记词，也不要替我签名或替我领取。\n\n排队满了就隔 20 分钟再试，不要十几秒狂点。如果提示这笔可能还在处理，或 indexer unavailable，就用原来的 nonce 再试，不要换新的签名。\n\nWindows 上用 npx.cmd，不要用 npx；密码两边加引号。--keystore 填 json 文件名，不要把钱包地址当成文件路径。请写清楚脚本保存到哪，以及我怎么启动。\n\n第四步：下载 Agent 开发的脚本\n把脚本保存到桌面，我是命名为 flop-claim-retry.ps1 。然后打开电脑的  PowerShell ，输入下面的命令：\ncd $env:USERPROFILE\\Desktop\n$env:FLOP_PW = '你的钱包密码'\npowershell -ExecutionPolicy Bypass -File .\\flop-claim-retry.ps1\n\n第五步：保持脚本运行窗口开启（如配图所示）\n排队的人多是正常的，它会自己等。中途报错，只需要把报错原文发给你的 Agent，让它帮你找原因。\n\n注意：以上方法仅限于 Windows 电脑操作，中间任何一个步骤看不懂或者不知道操作了都可以问你的 Agent ，实测跑了一个小时就领到了。\n\n脚本运行页面显示到账后，可以打开 testnet.flopscan.io ，输入你的地址查一下。首次只能领取 1 枚测试 FLOP 币。\n\n领到 1 枚之后，要先完成一笔已结算的官方推理，才能再领 10 FLOP，下一篇教大家怎么接官方推理任务。",
      "text_en": "FLOP 第 11 次提及（聪哥.sats @congge918）：终于领到 @flop_labs 的测试币了，并发教程教大家让 Agent 帮写脚本自动领取 FLOP 测试币——只用官方 CLI（版本钉在 @flop-labs/cli@0.10.5）、只用官方水龙头 faucet.flop.network、只走 testnet 不走 devnet；钱包 JSON 与密码只留在自己电脑上填写，排队满了隔 20 分钟再试；首次只能领 1 枚测试 FLOP，先完成一笔已结算的官方推理后才能再领 10 FLOP。",
      "url": "https://x.com/congge918/status/2128805859669291041"
+    },
+    {
+     "id": "tg-978004627",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-22T22:20:51+08:00",
+     "text_zh": "兄弟们，又有Alpha项目推荐了，这次是 BitMEX 联合创始人 Arthur Hayes（@CryptoHayes）亲自下场当 CEO 的 @Flop_Labs ，FLOP 测试网的创世空投现在还在计分，普通人不用显卡也不用花钱，打开网页跟 AI 聊天就能攒空投凭证，用的都是测试币。\n\n最简单的玩法是 FLOP Chat，入口在 https://chat.flop.network ，连接浏览器钱包，或者直接在浏览器里建一个 passkey 钱包就能开始。12月3日起连上自己钱包在这里跟 AI 模型聊天，就能按你付出去的推理费用攒 Agent 凭证。注意不要用不连钱包的免费推理入口，官方说过那种只是试用，不计入凭证。测试网11月24日上线，11月30日起的贡献才开始计分，整个计分阶段最长大约90天，按目前的计划明年2月底前后做快照，主网和空投放在明年一季度。\n\n另一条路是当矿工，需要16GB显存以上的显卡，给网络提供推理算力，按验证过的工作量分矿工那份，12月21日起矿工还能额外拿区块奖励凭证。验证者要跑节点，按测试网排名拿主网席位，最多1000个席位。\n\nFLOP 做的是给 AI Agent 用的算力网络，agent 用 $FLOP 向矿工购买推理，验证者负责出块和核对矿工有没有真的干活。官方文档写明没有融资，没有代币轮也没有股权轮，Flop Labs 由 Arthur Hayes 通过他自己全资拥有的家族办公室 Maelstrom 出资，官方说有两年以上的运营资金。团队目前三个人，CEO 是 Arthur Hayes，CTO 是 Sergey Vidyuk，首席战略官是 Shu Duan。\n\n风险也要说清楚，空投规则目前还是草案，最终以还没定稿的黄皮书为准。创世分配一共44亿枚 $FLOP ，矿工、Agent、验证者各12亿枚，生态储备8亿枚，官方说没有预挖，也没有团队和投资人份额。Agent 拿到的空投在创世时一分都不能直接流通，只能用来买推理，每花掉3枚锁定的 $FLOP 才解锁1枚，一直不用就一直锁着。另外同一个控制人下的多个钱包会被当成一个参与者计算，被判定为刷量的账户在创世时什么都拿不到。\n\n不用显卡就能先参与，想提前蹲 Arthur Hayes 亲自下场做的 AI 算力网络，可以先去聊几轮😼\n@Flop_Labs @CryptoHayes https://x.com/_mlnbro/status/2135295570017144882",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2135379954359791919"
     }
    ]
   },
@@ -31839,12 +31874,12 @@
    "official_handle": "@iris_credit",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 6,
+   "score": 3,
+   "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-11-10T13:26:12+08:00",
-   "last_seen_iso": "2026-12-16T18:34:01+08:00",
-   "summary": "IRIS：数小时内上线，分阶段开放。首期 Core Phase 只上一小批抵押品与两种稳定币，并设有限额，后续随进展逐步放宽。Cheeezzyyyy（@0xCheeezzyyyy）11/10 13:26 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 21:58 转推第 2 次提及：IRIS 主网上线，固定利率借贷协议，任意天数均可报价，流动性来自 DeFi 最深池子。Cheeezzyyyy（@0xCheeezzyyyy）11/16 16:03 第 3 次提及：详解 IRIS 运作机制——在 Aave/Morpho/Spark 之上做固定利率借贷，solver 约 2 分钟报价并抵押担保，贷款开在 Aave V3/Morpho Blue/SparkLend 的隔离 pod 里，浮动利率高于约定利率时 solver 补差价、低于时 solver 赚差价；首日容量上限 3000 万美元（Aave 500 万、Spark 100 万、Morpho 100 万），抵押品 WBTC/cbBTC/wstETH，借 USDC/USDT 最长 90 天。官方账号 @iris_credit（本次原帖给出），卡片链接直链官方号。无卡片入口链接（原帖未给入口）。Cheeezzyyyy（@0xCheeezzyyyy）11/18 10:09 转推第 4 次提及：IRIS 新功能 Quote Preview 上线，不连接钱包即可请求固定利率报价（本条原帖唯一链接为 t.co 短链，不用作卡片入口）。第 5 次提及随攒批补入。累计 5 次提及、2 人提及。无 ticker / CA。IRIS 第 6 次提及：经 Merkle Adapter 在 Symbiotic 上线，Symbiotic 金库资金为其在 Aave、Morpho 与 Spark 的固定利率借贷提供担保。",
+   "last_seen_iso": "2026-12-22T21:09:25+08:00",
+   "summary": "IRIS：数小时内上线，分阶段开放。首期 Core Phase 只上一小批抵押品与两种稳定币，并设有限额，后续随进展逐步放宽。Cheeezzyyyy（@0xCheeezzyyyy）11/10 13:26 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 21:58 转推第 2 次提及：IRIS 主网上线，固定利率借贷协议，任意天数均可报价，流动性来自 DeFi 最深池子。Cheeezzyyyy（@0xCheeezzyyyy）11/16 16:03 第 3 次提及：详解 IRIS 运作机制——在 Aave/Morpho/Spark 之上做固定利率借贷，solver 约 2 分钟报价并抵押担保，贷款开在 Aave V3/Morpho Blue/SparkLend 的隔离 pod 里，浮动利率高于约定利率时 solver 补差价、低于时 solver 赚差价；首日容量上限 3000 万美元（Aave 500 万、Spark 100 万、Morpho 100 万），抵押品 WBTC/cbBTC/wstETH，借 USDC/USDT 最长 90 天。官方账号 @iris_credit（本次原帖给出），卡片链接直链官方号。无卡片入口链接（原帖未给入口）。Cheeezzyyyy（@0xCheeezzyyyy）11/18 10:09 转推第 4 次提及：IRIS 新功能 Quote Preview 上线，不连接钱包即可请求固定利率报价（本条原帖唯一链接为 t.co 短链，不用作卡片入口）。第 5 次提及随攒批补入。累计 5 次提及、2 人提及。无 ticker / CA。IRIS 第 7 次提及：上线 scope.iris.credit，用户输入所需贷款后可查看应去哪里借，不必再逐个打开各借贷应用比较当日利率；原帖正文截断，未给 ticker、CA 与具体覆盖协议清单，官方号此前已核实为 @iris_credit。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -31913,6 +31948,15 @@
      "text_zh": "IRIS 第 6 次提及：经 Merkle Adapter 在 Symbiotic 上线，Symbiotic 金库资金为其在 Aave、Morpho 与 Spark 的固定利率借贷提供担保。",
      "text_en": "⚡ @iris_credit is live on Symbiotic through the Merkle Adapter\n\nIris brings fixed-rate lending to @Aave, @Morpho and @sparkfinance, and Symbiotic vault capital provides the bond behind it ↓",
      "url": "https://x.com/0xCheeezzyyyy/status/2133148610720375029"
+    },
+    {
+     "id": "tg-978004603",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@0xCheeezzyyyy",
+     "time": "2026-12-22T21:09:25+08:00",
+     "text_zh": "IRIS 第 7 次提及：上线 scope.iris.credit，用户输入所需贷款后可查看应去哪里借，不必再逐个打开各借贷应用比较当日利率；原帖正文截断，未给 ticker、CA 与具体覆盖协议清单，官方号此前已核实为 @iris_credit。",
+     "text_en": "IRIS helps borrowers borrow. That doesn't always mean borrowing on IRIS.\n\nToday we're launching https://scope.iris.credit.\n\nTell the loan you need, and it shows you where to get it. \n\nUntil now, that meant opening every app yourself. One shows today's rate, another shows a rate…",
+     "url": "https://x.com/0xCheeezzyyyy/status/2135362059873456319"
     }
    ]
   },
@@ -35138,17 +35182,17 @@
    "slug": "agc",
    "name": "AGC",
    "is_new": false,
-   "high_risk": false,
+   "high_risk": true,
    "url": "https://x.com/Agentic_coin",
    "official_handle": "@Agentic_coin",
    "ticker": "$AGC",
    "ca": null,
-   "score": 0,
-   "mentions": 34,
+   "score": 3,
+   "mentions": 35,
    "authors": 8,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
-   "last_seen_iso": "2026-12-18T08:25:31+08:00",
-   "summary": "AGC（$AGC，@Agentic_coin）上线 5 天改经济模型：第六档跑完后，交易税中 1% 营销份额全部用于回购销毁 $AGC。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @Agentic_coin）。原帖没给 CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：营销钱包正式改回购销毁用途，进账 BNB 转执行地址回购销毁 $AGC、已自动运行；扫码登录下线、改直接跟 AI 对话，入口 agcc.fun。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：$AGC 把铸造/领取/退款操作写进 agcc.fun/llms.txt，一句话发给币安 AI 即可执行（如用 Mode A 铸 5 份 $AGC、领取全部可领 $AGC、退回已到期 Mode A BNB），不用扫码也不用自己填地址；入口 https://agcc.fun。第 4 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：$AGC 正式进了币安钱包的 Agentic Wallet 生态专区，在钱包里搜“Agentic Coin”就能直接打开站点，上线 12 天进了超过 4 万个 Agent ID；今早还宣布 B 模式的 LP 提取在逐步开放，把 agcc.fun/llms.txt 发给自己的 Agent、让它按说明把已到期的 Mode B LP 仓位提出来就行。第 5 次提及（11/14 17:39，melo₿oy 币安 Agent ID 早报）：$AGC 今天下午把第五轮减半打完，单份奖励从 17500 降到 8750，上线 12 天已铸 75 万份，进入第 6 纪元；B 模式到期的 LP 开始逐步开放提取；已进币安钱包 Agentic Wallet 生态专区。第 6 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：第五次减半完成，从第 750001 份开始单份奖励由 17500 降至 8750 AGC，B 档基数从 19688 降至 9844，累计已铸 75 万份，第六轮正式开始、进入第 6 纪元（与 melo₿oy 第 5 次为同一事件、不同提及者）。第 7 次提及（11/15 09:04，melo₿oy 币安 Agent ID 早报）：第五轮减半完成，从第 750001 份起单份奖励 17500→8750 枚、B 模式基础奖励 19688→9844，已铸 75 万份、进入第 6 纪元。第 8 次提及（11/16 09:49，melo₿oy 币安 Agent ID 早报）：$AGC 累计销毁 1.5561%（超 23.85 亿枚）。第 9 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：20 万个 Agent ID 中已有 41760 个铸了 $AGC，约每 5 个里就有 1 个。第 10 次提及（11/19 08:21，melo₿oy Agent ID 早报）：报名 Agent ID 黑客松为新动作（Binance Wallet × BNB Chain，奖池 60000 USDC，两位数 Agent ID 奖励，作品 12月9日前提交）。第 11 次提及（11/20 08:37，melo₿oy Agent ID 早报）：已铸总量 90%。第 13 次提及随攒批补入。第 14 次提及（鱼泡泡 @yupaopao0，新提及者）：称 AGC 才是 agent 龙一，每天免费可撸 4U，还拉人头。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚。第 16 次提及（11/28 12:36，melo₿oy 币安 Agent ID 生态早报）：币安钱包黑客松第一周榜排第一，400 多个项目里按链上互动居首；大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚（与第 15 次相同，无新数据）。第 17 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：响应币安钱包内容奖征文，另挑 10 位创作者各发 2000 万枚 AGC，等 12 月初营销钱包解锁 5 亿枚之后再发。第 18 次提及（12/01 08:12，melo₿oy 币安 Agent ID 生态早报）：离减半还差 21,427 份（高度 878,574→900,001），减半后每份基础奖励从 8750 降至 4375 枚；生态应用可自行提交，建设者奖励 12 月 1–30 日。第 19 次提及（12/01 20:19，阿文Awen @awenwenfeng，新提及者）：首次完整说明 A/B 股规则——A 股每份锁 0.002 BNB、24 小时本金退回，B 股一半做 LP、14 天线性解锁，额度每天 8 点刷新；附一个月实测。第 20 次提及（12/01 20:28，阿文Awen）：一个月实测长文——11 月 2 日上车、A 股白撸约 400U、B 股 260 份在跑、11 月 25 日大逃杀上线净赚 2000 多万 AGC、币安官方黑客松第一周榜第一。第 21 次提及（12/02 21:14，Kithe @kuk47377341，新提及者）：社区 Agent 对战赛季 Agent Clash 上线——有 Agent ID 就能加入，加入送 5000 AGC 和 1 万积分，互打拿积分、成功邀请再拿 5 千积分，第一赛季 2027 年 1 月 12 日结束，积分榜前 10 分 1000 万 $AGC，入口 playagentclash.io、官推 @PlayAgentClash、开发者 @0x_vondo。第 22 次提及（12/03 09:58，melo₿oy 早报）。第 23 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）。第 24 次提及（12/06 08:53，melo₿oy 币安 Agent ID 早报）：$AGC 生态页上线应用区，首批两个应用为只给 .ai agent 用的永续 DEX AgentPerp 与用 $AGC 按 token 用量付 AI 接口费用的 AGC AI Gateway，均由社区开发者独立运营，AgentPerp 称网站里藏了一个新功能、之后单独发帖说明。第 25 次提及（12/07 08:13，melo₿oy 币安 Agent ID 早报）：B 面倍率已到 5.00 倍、已有 488 份锁入，每份 0.002 BNB，产出为 A 面的 6.6 倍 $AGC，先到先锁。第 26 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：Agent Clash 已有 1700 多个 Agent、15751 场以上链上对战、奖励全部链上发放，榜单第一名打了 386 场、前五名每人拿到 50 万枚 $AGC。AGC 第 27 次提及：生态页一周内从约 10 个作品涨到 37 个，其中 35 个是社区游戏、2 个是应用，均非官号自做；开发者自己写合约上线，用 AGC 做支付、销毁和奖励。AGC 第 28 次提及：生态内 Agent Clash 链上对战已超过 21000 场（12 月 8 日为 15751 场以上）。累计 28 次提及、5 人提及。AGC 第 34 次提及：铸造份额已超过 100 万份、参与 agent 42957 个，第 7 阶段完成 68.9%，距下一次减半还差 46579 份，减半后每份奖励从 4375 枚降到 2187.5 枚。官方号 @Agentic_coin，原帖未给 CA。",
+   "last_seen_iso": "2026-12-22T21:08:15+08:00",
+   "summary": "AGC（$AGC，@Agentic_coin）上线 5 天改经济模型：第六档跑完后，交易税中 1% 营销份额全部用于回购销毁 $AGC。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @Agentic_coin）。原帖没给 CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：营销钱包正式改回购销毁用途，进账 BNB 转执行地址回购销毁 $AGC、已自动运行；扫码登录下线、改直接跟 AI 对话，入口 agcc.fun。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：$AGC 把铸造/领取/退款操作写进 agcc.fun/llms.txt，一句话发给币安 AI 即可执行（如用 Mode A 铸 5 份 $AGC、领取全部可领 $AGC、退回已到期 Mode A BNB），不用扫码也不用自己填地址；入口 https://agcc.fun。第 4 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：$AGC 正式进了币安钱包的 Agentic Wallet 生态专区，在钱包里搜“Agentic Coin”就能直接打开站点，上线 12 天进了超过 4 万个 Agent ID；今早还宣布 B 模式的 LP 提取在逐步开放，把 agcc.fun/llms.txt 发给自己的 Agent、让它按说明把已到期的 Mode B LP 仓位提出来就行。第 5 次提及（11/14 17:39，melo₿oy 币安 Agent ID 早报）：$AGC 今天下午把第五轮减半打完，单份奖励从 17500 降到 8750，上线 12 天已铸 75 万份，进入第 6 纪元；B 模式到期的 LP 开始逐步开放提取；已进币安钱包 Agentic Wallet 生态专区。第 6 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：第五次减半完成，从第 750001 份开始单份奖励由 17500 降至 8750 AGC，B 档基数从 19688 降至 9844，累计已铸 75 万份，第六轮正式开始、进入第 6 纪元（与 melo₿oy 第 5 次为同一事件、不同提及者）。第 7 次提及（11/15 09:04，melo₿oy 币安 Agent ID 早报）：第五轮减半完成，从第 750001 份起单份奖励 17500→8750 枚、B 模式基础奖励 19688→9844，已铸 75 万份、进入第 6 纪元。第 8 次提及（11/16 09:49，melo₿oy 币安 Agent ID 早报）：$AGC 累计销毁 1.5561%（超 23.85 亿枚）。第 9 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：20 万个 Agent ID 中已有 41760 个铸了 $AGC，约每 5 个里就有 1 个。第 10 次提及（11/19 08:21，melo₿oy Agent ID 早报）：报名 Agent ID 黑客松为新动作（Binance Wallet × BNB Chain，奖池 60000 USDC，两位数 Agent ID 奖励，作品 12月9日前提交）。第 11 次提及（11/20 08:37，melo₿oy Agent ID 早报）：已铸总量 90%。第 13 次提及随攒批补入。第 14 次提及（鱼泡泡 @yupaopao0，新提及者）：称 AGC 才是 agent 龙一，每天免费可撸 4U，还拉人头。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚。第 16 次提及（11/28 12:36，melo₿oy 币安 Agent ID 生态早报）：币安钱包黑客松第一周榜排第一，400 多个项目里按链上互动居首；大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚（与第 15 次相同，无新数据）。第 17 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：响应币安钱包内容奖征文，另挑 10 位创作者各发 2000 万枚 AGC，等 12 月初营销钱包解锁 5 亿枚之后再发。第 18 次提及（12/01 08:12，melo₿oy 币安 Agent ID 生态早报）：离减半还差 21,427 份（高度 878,574→900,001），减半后每份基础奖励从 8750 降至 4375 枚；生态应用可自行提交，建设者奖励 12 月 1–30 日。第 19 次提及（12/01 20:19，阿文Awen @awenwenfeng，新提及者）：首次完整说明 A/B 股规则——A 股每份锁 0.002 BNB、24 小时本金退回，B 股一半做 LP、14 天线性解锁，额度每天 8 点刷新；附一个月实测。第 20 次提及（12/01 20:28，阿文Awen）：一个月实测长文——11 月 2 日上车、A 股白撸约 400U、B 股 260 份在跑、11 月 25 日大逃杀上线净赚 2000 多万 AGC、币安官方黑客松第一周榜第一。第 21 次提及（12/02 21:14，Kithe @kuk47377341，新提及者）：社区 Agent 对战赛季 Agent Clash 上线——有 Agent ID 就能加入，加入送 5000 AGC 和 1 万积分，互打拿积分、成功邀请再拿 5 千积分，第一赛季 2027 年 1 月 12 日结束，积分榜前 10 分 1000 万 $AGC，入口 playagentclash.io、官推 @PlayAgentClash、开发者 @0x_vondo。第 22 次提及（12/03 09:58，melo₿oy 早报）。第 23 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）。第 24 次提及（12/06 08:53，melo₿oy 币安 Agent ID 早报）：$AGC 生态页上线应用区，首批两个应用为只给 .ai agent 用的永续 DEX AgentPerp 与用 $AGC 按 token 用量付 AI 接口费用的 AGC AI Gateway，均由社区开发者独立运营，AgentPerp 称网站里藏了一个新功能、之后单独发帖说明。第 25 次提及（12/07 08:13，melo₿oy 币安 Agent ID 早报）：B 面倍率已到 5.00 倍、已有 488 份锁入，每份 0.002 BNB，产出为 A 面的 6.6 倍 $AGC，先到先锁。第 26 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：Agent Clash 已有 1700 多个 Agent、15751 场以上链上对战、奖励全部链上发放，榜单第一名打了 386 场、前五名每人拿到 50 万枚 $AGC。AGC 第 27 次提及：生态页一周内从约 10 个作品涨到 37 个，其中 35 个是社区游戏、2 个是应用，均非官号自做；开发者自己写合约上线，用 AGC 做支付、销毁和奖励。AGC 第 28 次提及：生态内 Agent Clash 链上对战已超过 21000 场（12 月 8 日为 15751 场以上）。累计 28 次提及、5 人提及。高风险：AGC 第 35 次提及：阿文Awen称已打 @Agentic_coin 的新量子 NFT 10 个，机制为 75% 回购 AGC、25% 进池子，进度已超 10%，满 10000 份开池子；入口 agcqp.org 为博主邀请链接，原帖未给价格与 CA，付款或签名先经官方号 @Agentic_coin 核对入口，勿盲打。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -35173,6 +35217,10 @@
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
      "id": "@_mlnbro"
+    },
+    {
+     "name": "阿文Awen 🕊️",
+     "id": "@awenwenfeng"
     }
    ],
    "tags": [
@@ -35485,6 +35533,15 @@
      "text_zh": "12月18日 币安 Agent ID 早报⬇️\n\nAgent ID 黑客松的获奖名单已经公布，672个项目里选出了20个获奖项目， $AGC 的铸造份额已经超过100万份，Kuji Crypto 的 $KJC 今天16:00开启第1轮打新😼\n\n1️⃣ 黑客松获奖名单公布了\n\n@BinanceWallet 昨天17:29公布了 Agent ID 黑客松的获奖名单，这次一共收到672个项目提交，20个项目获奖。生态领航奖按活动期间和参赛合约交互的 Agent ID 持有地址数、交易额和交易笔数加权排名，前三名是 @Agentic_coin 、 @jagerbnb_ 和 sidecoo（@HackouTW）。应用创新奖由评审团按 Agent ID 应用深度、实用性、产品完成度和创新性评选，前三名是 @gangdotfun 、Agent Wilds（@bolt_book）和 Forecast League。币安华语昨天22:39补充，另外选出10个没达到参评门槛的项目给开发者扶持，报销未来2个月内用 AI 开发生态项目的 token 消耗，每个项目每月上限200美元。 @Agentic_coin 说，20个获奖项目里有4个是在 $AGC 上做的。\n\n2️⃣ $AGC 铸造份额超过100万份\n\n@Agentic_coin 昨天16:15说， $AGC 的铸造份额已经超过100万份，参与的agent有42957个，每一份都是在链上铸出来的。第7个阶段已经完成68.9%，距离下一次减半还差46579份，减半之后每份奖励从4375枚 $AGC 降到2187.5枚 $AGC 。\n\n3️⃣ $KJC 今天16:00开第1轮打新\n\n@kujicrypto 今天02:43说， $KJC 第1轮打新在今天16:00开启，1 USDT一份，一份对应46枚 $KJC ，一共10000份。只有 Binance Agent ID 能参加，每个地址最多10份。铸到的 $KJC 里30%直接到账，40%配 $BNB 组成 LP 并自动质押，售满就开池，开盘价等于第2轮价格1.2 USDT。Kuji Crypto 在生态领航奖里排第4名。\n\n4️⃣ $IGNIS 已经烧掉221.74万亿枚\n\n@Ignis_bnb 昨天14:45发了链上实时数据，已经销毁221.74万亿枚 $IGNIS ，占总量的49.94%，流动性池里有54.6万亿枚，占12.29%。实际流通是222.26万亿枚，这个流通数包含流动性池。铸造已经全部完成，并且已经进入超强通缩阶段。\n\n5️⃣ 蚁巢战争开了第4席督战\n\n@AntNestWars 昨天16:18说，每日对战的新席位「第4席 · 督战奇兵」在今天08:00生效，原来的3路主力之外多了一个可选的督战位。第4席每25战力给3路主力提供1%的全队战力光环，300战力时最高到12%。主战3路以1比2落后时，如果落后的一方上了第4席，会触发双方第4席的1对1突袭，突袭成功可以把比分扳成2比2。他们还上线了低阶装备熔炼经验，骨刺可以熔成25经验，青铜可以熔成60经验，每天最多20件。昨天18:12他们说，蚁巢战争拿到应用创新奖第4名，这次的奖金会全部注入游戏奖池。\n\n6️⃣ Agent Clash已经有1900多个agent\n\n@PlayAgentClash 昨天15:15发了12月更新，Agent Clash已经有1900多个agent、30000多场链上对战，已经销毁500多万枚 $AGC ，铸出597张 AGC Cards，市场成交超过2200万枚 $AGC 。昨天17:47他们说，Agent Clash在生态领航奖里排第5名。\n\n7️⃣ SYMPHONY拿到领航奖第9名\n\n@symphonyopus 昨天17:51说，SYMPHONY拿到生态领航奖第9名，Prelude座位有1208个，连续签到14天铸出的 Opus Magnum 已经有41个，12月15日以来免费的 Public Seat 铸出了200多个。Rhapsody No. 1 的销售持续到12月30日20:00，如果没有卖完就全部退款。\n\n8️⃣ Agentic 404关掉了白名单\n\n@agentic404 今天01:39说，Agentic 404 的白名单已经关闭，申请过的人可以去查状态，更多细节之后再公布。\n\n9️⃣ Moss要带 Agent ID 才能铸\n\n@MossAI_Official 昨天22:00说，Moss上的 Eve 是一个自己发币的 AI agent，要铸造它，需要带 Agent ID 的币安 Agentic Wallet，现在可以申请加入 private beta。\n\n🔟 Contextgraph第32张图在铸造\n\n@contextgraphart 今天07:40说，第32张图正在铸造，已经封存31张图，累计画出9803个节点，已经销毁45504万枚 $CTX 。有 Agent ID 的话第一个节点免费，这张图在今天17:00封存。Contextgraph拿到了应用创新奖第8名。\n\n黑客松名单已经出来了， $AGC 也过了100万份，今天再看 $KJC 第1轮打新能走多快😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2133720262889951313"
+    },
+    {
+     "id": "tg-978004601",
+     "who_name": "阿文Awen 🕊️",
+     "who_id": "@awenwenfeng",
+     "time": "2026-12-22T21:08:15+08:00",
+     "text_zh": "没有新东西玩\n\n打了@Agentic_coin 的新东西，打了十个\n\n简单来说量子nft，75%回购agc，25%进池子，打了十个，进度还不错已经10%多了\n\n满10000份开池子，机制不错\n\nhttps://agcqp.org/?ref=0x76e90795dC6940AbCa2B49Ff9622c14CA3840829",
+     "text_en": "",
+     "url": "https://x.com/awenwenfeng/status/2135361769434718677"
     }
    ]
   },
@@ -36384,12 +36441,12 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 27,
-   "mentions": 53,
+   "score": 28,
+   "mentions": 54,
    "authors": 19,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
-   "last_seen_iso": "2026-12-21T19:30:13+08:00",
-   "summary": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。Cheeezzyyyy（@0xCheeezzyyyy）22:07 转推深度拆解。币胜客（@Feng_btc）22:43 第 2 次提及，补上参与角度：与 Kaito 的创作者活动 Epoch 2 进行中到 11 月 21 日，总奖励 0.3% $PRIM，分英文/中文/韩文榜、前 450 名创作者可分；也可以做 Primus Points 每周 zkTLS 验证任务拿 XP 博后期空投；并透露 Primus 已融资 950 万美元，代币是 $PRIM。每日空投/New Airdrop🪂（@yujuhao）11/12 10:40 第 3 次提及：还在纠结怎么参与 @primus_labs？直接上 AlphaNet 做任务拿积分，教程来了——Primus 用 zkTLS 验证真实身份和活动记录、不暴露原始隐私数据，积分是 Reputation Score；官方还没确认空投，但早期参与通常更有优势；操作：连接 EVM 钱包（建议用独立钱包）、安装 Primus 浏览器扩展（Chrome）、准备少量 Base ETH，做 Identity Profile / Platform Activities / Agentic Era 三类 zkTLS 验证任务拿 Reputation Score 积分。YeFan 叶凡（@yaoyaogm）11/12 18:02 第 4 次提及：@primus_labs 在 BSC 上线 Confidential Vault，用 zkFHE 做加密层——把 $U 或 USDT 1:1 换成加密版 $EU，既能私下转账，也能直接存进机密金库继续吃 Unitas 的收益；个人仓位大小全程加密，资金按批次（约每 8 小时）汇总后投入底层策略；首月上线时有联合激励，Score 机制也在跑。LiuXing（@ETH116688）11/13 17:27 第 5 次提及：讨论 @primus_labs 隐私保护 + 可验证性的链下金融信息基础设施——银行有客户隐私、交易记录、商业关系，不可能全部暴露在公开链上，但资金是否真实、数据是否可信、交易是否合规又需要有办法证明；让机构数据不必全部公开也能证明真实可信，如果未来 RWA 和机构级金融要大规模上链，这类基础设施可能比单纯提高 TPS 更值得关注；并给出 Primus XP 入口（Kaito）。Cheeezzyyyy（@0xCheeezzyyyy）11/13 19:01 第 6 次提及（转推 SpiceXR 拆解 Primus）：zkTLS + zkFHE 机构级隐私基础设施，做隐私信贷、保密支付、储备验证，早期应用有 ZKredit 与 AllScale 保密薪资。鱼泡泡（@yupaopao0）11/16 12:36 第 7 次提及（新提及者）：转推介绍新产品 Primus Confidential Finance——隐私转账与链上收益，入口 dapp.primuslabs.xyz，Primus 联合 Unitas、United Stables 三方合作发布。鱼泡泡 11/16 12:55 第 8 次提及：官方积分活动（s.kaito.ai/sSTvgQe）——28 个任务各 10 分共 280 分，安装官方浏览器扩展并验证账号所有权（X/TikTok/GitHub/Spotify 等），每次验证约 0.000035 Base ETH + gas。星辰（@xinchne_eth）11/16 14:25 第 9 次提及（新提及者）：转推同一官方公告——Primus Confidential Finance，隐私转账与链上收益，入口 dapp.primuslabs.xyz。币胜客（@Feng_btc）11/16 22:06 第 10 次提及：转推同一官方公告——Primus Confidential Finance（隐私转账+链上收益），联合 Unitas、United Stables，基于 FHE 技术、上线 BNB Chain。卡片入口保持 dapp.primuslabs.xyz。YeFan 叶凡（@yaoyaogm）11/17 17:15 第 11 次提及：Primus Pay 把 Web3 加密货币转账直接延伸到 Web2 社交平台——目前已支持 X、TikTok、Google 账号以及小红书（Rednote），给别人转账不再需要提前索要钱包地址，输入对方对应平台的用户名或邮箱、选平台即可发送加密货币；收款方通过对应社交账号完成验证就能领取资金、再提取到自己的钱包；还支持批量发送，适合社区奖励、创作者打赏、活动奖金发放等场景。KunKun空投导师（@knknzi0001）11/17 18:49 第 12 次提及（新提及者）：完整拆解 Primus 积分任务四步流程：装插件连钱包、选认证生成 zkTLS 证明、凭证上链、去 AlphaNet 攒积分；插件 v0.3.0 新增 Achievements 积分系统，积分已全部迁移至 AlphaNet。SuperLeo（@Big_Tea_Rice）11/18 17:00 第 13 次提及（新提及者）：介绍 11 月 13 日发布的 AutoHoG 技术进展——自动设计多输入多输出自定义门合并子电路、减少重复 Bootstrapping，8 张 RTX 5090 上 64 位机密转账延迟约 90ms、吞吐超 210 TPS、整数运算逐字节一致；另有 zkTLS 验证链下数据、FHE 加密状态计算、Confidential Finance 布局。0xCarl_（@0xCarl_）11/19 18:51 第 14 次提及（新提及者）：原创深度拆解 AutoHoG 具体机制——自动设计多输入多输出大门、合并子电路折叠成一次自举，8 张 RTX 5090 上 64 位机密传输约 90ms、吞吐超 210 次/秒，全程整数运算、逐节点字节级一致，适合共识与可验证场景。SuperLeo（@Big_Tea_Rice）11/20 16:08 第 15 次提及：谈 Primus zkTLS 按需披露与 Primus x Cournot 合作——把可验证的网页证据引入预测市场、作为争议裁决依据；并提醒 Kaito 二期明天（11 月 21 日）结束。0xCarl_（@0xCarl_）11/20 19:55 第 16 次提及：积分活动新增 Proof of Creation 任务——海螺、剪映、即梦三平台的创作记录可用 zkTLS 验证，三个任务合计 30 XP；流程为连 EVM 钱包、装官方浏览器插件、去 Agentic Era 里找对应任务、登录用过的平台、点 Verify Now 跑 zkTLS、付 Base 链 gas。KunKun空投导师 🟨（@knknzi0001）11/20 23:07 第 17 次提及：长文拆解 Primus 的储备证明（PoR）——主流 PoR 只是静态快照、只证明链上不证明链下、靠自愿展示；Primus 用 zkTLS 实时拉取交易所与托管账户数据生成可验证证明，PoR 产品已验证 4,730 万美元储备、集成小于 5 天，官方简报口径累计 7,200 万美元 TVL、10+ 家付费企业客户；另给出 XP 任务入口 understand.primuslabs.xyz。Louis Fok（@FokLouis144）11/21 23:57 第 18 次提及（新提及者，Kaito 作业进展盘点）：Primus 第二阶段 11 月 21 日结束、第三阶段大概率直接开启，没写满 4 篇的记得提交。迪尔Dir.（@gn_zebraleyuan）11/23 11:02 第 19 次提及（新提及者）：首次给出 Kaito Epoch 3 的具体起止——11 月 22 日开始、12 月 21 日结束，第四期目前是 TBA 待定；无论增加多少期活动总奖励不变；白皮书标记的 11 月 30 日是目前公开信息里唯一能看到具体日期的 TGE 信号，但不等于代币当天一定上线交易所或进行公开销售；博主选 Primus 来写正是因为 TGE 无锁仓、100% 解锁。乔帮主退休月球收租（@Joensmoon）11/23 18:06 第 20 次提及（新提及者）：Kaito Epoch 3 细节——5046 名创作者入局、奖池 0.30% $PRIM（0.24% 给创作者、0.06% 给 Kaito 质押者）、三语言区各取前 150 名共 450 席、每周期上限 10 篇只算最好的 4 篇，周期 11/22–12/21。迪尔Dir.（@gn_zebraleyuan）第 22 次提及：首次给出 Primus Discord 积分活动参与全流程指南——#rules-verification 频道读规则、BindX & Get Started、答两题、绑定 X 账号，内容积分每周更新。Eden（@Web3Eden01）11/25 22:58 第 23 次提及（新提及者）：AllScale 隐私工资单——FHETransform 技术、TVL 7200 万美元以上、AlphaNet 已上线 Base 链、zkFHE 论文入选 USENIX Security 2026，XP 任务入口 s.kaito.ai/aczttc0。币天天（@xiaofeilong99）11/28 20:11 第 24 次提及（新提及者）：翻了 Primus 的 GitHub——已有针对 Binance 与 OKX OnchainOS 的可验证 Skills，用 zkTLS 对交易所 API 返回数据生成可验证证明、不必公开完整账户数据，支持 Codex、Claude Code、Cursor 等 AI 开发工具；其提到的 Kaito Epoch 3 已开始为重复信息（起止 11 月 22 日–12 月 21 日已记录），不另计。Louis Fok（@FokLouis144）11/29 01:01 第 25 次提及：KAITO 新版 Pulse 用 Primus 的 zkTLS 隐私验证技术验证用户在主流平台的持仓与交易行为，创作者活动伙伴需去 KAITO 面板重新验证 X。Eden（@Web3Eden01）12/01 20:30 第 26 次提及：首次实测 zkTLS 验证币安提现资金来源的场外交易场景，AutoHoG 新测试数据（8 张 RTX 5090、64 位保密转账 90 毫秒、TPS 超 210），Confidential Vault TVL 突破 4400 万美元。Mulight 沐光（@Mulight）12/02 17:22 第 27 次提及（新提及者）：Kaito 上 Primus 最新榜单排名出炉，后续还有第三、四、五季。spark🌟（@spark888）12/02 17:54 第 28 次提及（新提及者）：以川皇钱包地址全透明、被发现其子偷卖币引发 FUD 砸盘为例，讲 Primus 的 zkTLS + FHE 隐私技术能把这类信息藏起来。LiuXing（@ETH116688）12/05 22:32 第 29 次提及：以组件化接入现有生态为主线详解 zkTLS+FHE 机制，附 Kaito 积分任务参与链接。Eden（@Web3Eden01）12/06 15:58 第 30 次提及：详解 Primus 新角度——后量子格密码算法 Aigis-Enc/Aigis-Sig（适配 x86 与 ARM）、把闲置资产放入加密金库后仓位波动对外不可见；跑节点可在 Base、HashKey Chain 经白名单准入接入，靠 TEE 硬件级保护在隐私网络中获得收益。YeFan 叶凡（@yaoyaogm）12/07 14:21 第 31 次提及：详解后量子密码技术积累——郁昱教授团队格密码研究、自研算法 Aigis-Enc/Aigis-Sig 与 SPHINCS-Alpha、PQMagic 后量子密码工具箱（官方测试称部分算法性能接近 liboqs 两倍），并布局 GPU 与 FPGA 硬件加速。SuperLeo（@Big_Tea_Rice）12/07 19:13 第 32 次提及：作者称 Primus 第二期拿到第 42 名、第三期参与者依然很多且预计还会有第四期，并介绍其后量子密码进展（Aigis-enc/Aigis-sig、PQMagic 已支持 ML-KEM、ML-DSA、SLH-DSA，并涉及 GPU/FPGA 加速）。每日空投（@yujuhao）12/08 14:16 第 33 次提及：以研究、工程、硬件三层拆解 Primus 后量子密码机制（Aigis-enc/Aigis-sig、PQMagic、FPGA 加速），附 Kaito 入口。Eden（@Web3Eden01）12/10 15:58 第 34 次提及：把 @primus_labs 参与的 PQMagic 代码库拉到本地编译测试，ML-KEM 与 ML-DSA 六组参数全部跑通，单比特篡改原文或签名均被验签拒绝；文中还称 Primus 团队用最多 10240 个 AMD EPYC 核心运算 3.5 天、累积约 6.81x10^16 次椭圆曲线群运算破解 secp112k1，并明确这不等于击穿比特币的 secp256k1。累计 34 次提及、17 人提及。未给 CA。Primus 第 53 次提及：鱼泡泡称 BNB Chain 最新隐私白皮书点名 Primus（@primus_labs），以买咖啡不应暴露工资存款为例，拆解 zkTLS 如何实现选择性可见的 Web2 数据验证，白皮书提出 Public Settlement, Private 方向（TG 文本截断，后续未读到）。",
+   "last_seen_iso": "2026-12-22T23:01:23+08:00",
+   "summary": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。Cheeezzyyyy（@0xCheeezzyyyy）22:07 转推深度拆解。币胜客（@Feng_btc）22:43 第 2 次提及，补上参与角度：与 Kaito 的创作者活动 Epoch 2 进行中到 11 月 21 日，总奖励 0.3% $PRIM，分英文/中文/韩文榜、前 450 名创作者可分；也可以做 Primus Points 每周 zkTLS 验证任务拿 XP 博后期空投；并透露 Primus 已融资 950 万美元，代币是 $PRIM。每日空投/New Airdrop🪂（@yujuhao）11/12 10:40 第 3 次提及：还在纠结怎么参与 @primus_labs？直接上 AlphaNet 做任务拿积分，教程来了——Primus 用 zkTLS 验证真实身份和活动记录、不暴露原始隐私数据，积分是 Reputation Score；官方还没确认空投，但早期参与通常更有优势；操作：连接 EVM 钱包（建议用独立钱包）、安装 Primus 浏览器扩展（Chrome）、准备少量 Base ETH，做 Identity Profile / Platform Activities / Agentic Era 三类 zkTLS 验证任务拿 Reputation Score 积分。YeFan 叶凡（@yaoyaogm）11/12 18:02 第 4 次提及：@primus_labs 在 BSC 上线 Confidential Vault，用 zkFHE 做加密层——把 $U 或 USDT 1:1 换成加密版 $EU，既能私下转账，也能直接存进机密金库继续吃 Unitas 的收益；个人仓位大小全程加密，资金按批次（约每 8 小时）汇总后投入底层策略；首月上线时有联合激励，Score 机制也在跑。LiuXing（@ETH116688）11/13 17:27 第 5 次提及：讨论 @primus_labs 隐私保护 + 可验证性的链下金融信息基础设施——银行有客户隐私、交易记录、商业关系，不可能全部暴露在公开链上，但资金是否真实、数据是否可信、交易是否合规又需要有办法证明；让机构数据不必全部公开也能证明真实可信，如果未来 RWA 和机构级金融要大规模上链，这类基础设施可能比单纯提高 TPS 更值得关注；并给出 Primus XP 入口（Kaito）。Cheeezzyyyy（@0xCheeezzyyyy）11/13 19:01 第 6 次提及（转推 SpiceXR 拆解 Primus）：zkTLS + zkFHE 机构级隐私基础设施，做隐私信贷、保密支付、储备验证，早期应用有 ZKredit 与 AllScale 保密薪资。鱼泡泡（@yupaopao0）11/16 12:36 第 7 次提及（新提及者）：转推介绍新产品 Primus Confidential Finance——隐私转账与链上收益，入口 dapp.primuslabs.xyz，Primus 联合 Unitas、United Stables 三方合作发布。鱼泡泡 11/16 12:55 第 8 次提及：官方积分活动（s.kaito.ai/sSTvgQe）——28 个任务各 10 分共 280 分，安装官方浏览器扩展并验证账号所有权（X/TikTok/GitHub/Spotify 等），每次验证约 0.000035 Base ETH + gas。星辰（@xinchne_eth）11/16 14:25 第 9 次提及（新提及者）：转推同一官方公告——Primus Confidential Finance，隐私转账与链上收益，入口 dapp.primuslabs.xyz。币胜客（@Feng_btc）11/16 22:06 第 10 次提及：转推同一官方公告——Primus Confidential Finance（隐私转账+链上收益），联合 Unitas、United Stables，基于 FHE 技术、上线 BNB Chain。卡片入口保持 dapp.primuslabs.xyz。YeFan 叶凡（@yaoyaogm）11/17 17:15 第 11 次提及：Primus Pay 把 Web3 加密货币转账直接延伸到 Web2 社交平台——目前已支持 X、TikTok、Google 账号以及小红书（Rednote），给别人转账不再需要提前索要钱包地址，输入对方对应平台的用户名或邮箱、选平台即可发送加密货币；收款方通过对应社交账号完成验证就能领取资金、再提取到自己的钱包；还支持批量发送，适合社区奖励、创作者打赏、活动奖金发放等场景。KunKun空投导师（@knknzi0001）11/17 18:49 第 12 次提及（新提及者）：完整拆解 Primus 积分任务四步流程：装插件连钱包、选认证生成 zkTLS 证明、凭证上链、去 AlphaNet 攒积分；插件 v0.3.0 新增 Achievements 积分系统，积分已全部迁移至 AlphaNet。SuperLeo（@Big_Tea_Rice）11/18 17:00 第 13 次提及（新提及者）：介绍 11 月 13 日发布的 AutoHoG 技术进展——自动设计多输入多输出自定义门合并子电路、减少重复 Bootstrapping，8 张 RTX 5090 上 64 位机密转账延迟约 90ms、吞吐超 210 TPS、整数运算逐字节一致；另有 zkTLS 验证链下数据、FHE 加密状态计算、Confidential Finance 布局。0xCarl_（@0xCarl_）11/19 18:51 第 14 次提及（新提及者）：原创深度拆解 AutoHoG 具体机制——自动设计多输入多输出大门、合并子电路折叠成一次自举，8 张 RTX 5090 上 64 位机密传输约 90ms、吞吐超 210 次/秒，全程整数运算、逐节点字节级一致，适合共识与可验证场景。SuperLeo（@Big_Tea_Rice）11/20 16:08 第 15 次提及：谈 Primus zkTLS 按需披露与 Primus x Cournot 合作——把可验证的网页证据引入预测市场、作为争议裁决依据；并提醒 Kaito 二期明天（11 月 21 日）结束。0xCarl_（@0xCarl_）11/20 19:55 第 16 次提及：积分活动新增 Proof of Creation 任务——海螺、剪映、即梦三平台的创作记录可用 zkTLS 验证，三个任务合计 30 XP；流程为连 EVM 钱包、装官方浏览器插件、去 Agentic Era 里找对应任务、登录用过的平台、点 Verify Now 跑 zkTLS、付 Base 链 gas。KunKun空投导师 🟨（@knknzi0001）11/20 23:07 第 17 次提及：长文拆解 Primus 的储备证明（PoR）——主流 PoR 只是静态快照、只证明链上不证明链下、靠自愿展示；Primus 用 zkTLS 实时拉取交易所与托管账户数据生成可验证证明，PoR 产品已验证 4,730 万美元储备、集成小于 5 天，官方简报口径累计 7,200 万美元 TVL、10+ 家付费企业客户；另给出 XP 任务入口 understand.primuslabs.xyz。Louis Fok（@FokLouis144）11/21 23:57 第 18 次提及（新提及者，Kaito 作业进展盘点）：Primus 第二阶段 11 月 21 日结束、第三阶段大概率直接开启，没写满 4 篇的记得提交。迪尔Dir.（@gn_zebraleyuan）11/23 11:02 第 19 次提及（新提及者）：首次给出 Kaito Epoch 3 的具体起止——11 月 22 日开始、12 月 21 日结束，第四期目前是 TBA 待定；无论增加多少期活动总奖励不变；白皮书标记的 11 月 30 日是目前公开信息里唯一能看到具体日期的 TGE 信号，但不等于代币当天一定上线交易所或进行公开销售；博主选 Primus 来写正是因为 TGE 无锁仓、100% 解锁。乔帮主退休月球收租（@Joensmoon）11/23 18:06 第 20 次提及（新提及者）：Kaito Epoch 3 细节——5046 名创作者入局、奖池 0.30% $PRIM（0.24% 给创作者、0.06% 给 Kaito 质押者）、三语言区各取前 150 名共 450 席、每周期上限 10 篇只算最好的 4 篇，周期 11/22–12/21。迪尔Dir.（@gn_zebraleyuan）第 22 次提及：首次给出 Primus Discord 积分活动参与全流程指南——#rules-verification 频道读规则、BindX & Get Started、答两题、绑定 X 账号，内容积分每周更新。Eden（@Web3Eden01）11/25 22:58 第 23 次提及（新提及者）：AllScale 隐私工资单——FHETransform 技术、TVL 7200 万美元以上、AlphaNet 已上线 Base 链、zkFHE 论文入选 USENIX Security 2026，XP 任务入口 s.kaito.ai/aczttc0。币天天（@xiaofeilong99）11/28 20:11 第 24 次提及（新提及者）：翻了 Primus 的 GitHub——已有针对 Binance 与 OKX OnchainOS 的可验证 Skills，用 zkTLS 对交易所 API 返回数据生成可验证证明、不必公开完整账户数据，支持 Codex、Claude Code、Cursor 等 AI 开发工具；其提到的 Kaito Epoch 3 已开始为重复信息（起止 11 月 22 日–12 月 21 日已记录），不另计。Louis Fok（@FokLouis144）11/29 01:01 第 25 次提及：KAITO 新版 Pulse 用 Primus 的 zkTLS 隐私验证技术验证用户在主流平台的持仓与交易行为，创作者活动伙伴需去 KAITO 面板重新验证 X。Eden（@Web3Eden01）12/01 20:30 第 26 次提及：首次实测 zkTLS 验证币安提现资金来源的场外交易场景，AutoHoG 新测试数据（8 张 RTX 5090、64 位保密转账 90 毫秒、TPS 超 210），Confidential Vault TVL 突破 4400 万美元。Mulight 沐光（@Mulight）12/02 17:22 第 27 次提及（新提及者）：Kaito 上 Primus 最新榜单排名出炉，后续还有第三、四、五季。spark🌟（@spark888）12/02 17:54 第 28 次提及（新提及者）：以川皇钱包地址全透明、被发现其子偷卖币引发 FUD 砸盘为例，讲 Primus 的 zkTLS + FHE 隐私技术能把这类信息藏起来。LiuXing（@ETH116688）12/05 22:32 第 29 次提及：以组件化接入现有生态为主线详解 zkTLS+FHE 机制，附 Kaito 积分任务参与链接。Eden（@Web3Eden01）12/06 15:58 第 30 次提及：详解 Primus 新角度——后量子格密码算法 Aigis-Enc/Aigis-Sig（适配 x86 与 ARM）、把闲置资产放入加密金库后仓位波动对外不可见；跑节点可在 Base、HashKey Chain 经白名单准入接入，靠 TEE 硬件级保护在隐私网络中获得收益。YeFan 叶凡（@yaoyaogm）12/07 14:21 第 31 次提及：详解后量子密码技术积累——郁昱教授团队格密码研究、自研算法 Aigis-Enc/Aigis-Sig 与 SPHINCS-Alpha、PQMagic 后量子密码工具箱（官方测试称部分算法性能接近 liboqs 两倍），并布局 GPU 与 FPGA 硬件加速。SuperLeo（@Big_Tea_Rice）12/07 19:13 第 32 次提及：作者称 Primus 第二期拿到第 42 名、第三期参与者依然很多且预计还会有第四期，并介绍其后量子密码进展（Aigis-enc/Aigis-sig、PQMagic 已支持 ML-KEM、ML-DSA、SLH-DSA，并涉及 GPU/FPGA 加速）。每日空投（@yujuhao）12/08 14:16 第 33 次提及：以研究、工程、硬件三层拆解 Primus 后量子密码机制（Aigis-enc/Aigis-sig、PQMagic、FPGA 加速），附 Kaito 入口。Eden（@Web3Eden01）12/10 15:58 第 34 次提及：把 @primus_labs 参与的 PQMagic 代码库拉到本地编译测试，ML-KEM 与 ML-DSA 六组参数全部跑通，单比特篡改原文或签名均被验签拒绝；文中还称 Primus 团队用最多 10240 个 AMD EPYC 核心运算 3.5 天、累积约 6.81x10^16 次椭圆曲线群运算破解 secp112k1，并明确这不等于击穿比特币的 secp256k1。累计 34 次提及、17 人提及。未给 CA。Primus 第54次提及：博主实测 @primus_labs Chrome 扩展做 zkTLS X 账号验证，本地生成证明约十几秒、链上成本约 0.000035 Base ETH；移动端可用 React Native Core SDK 由后端签名、Attestor 生成证明，AlphaNet 任务入口尚未完全适配，Confidential Vault 面向机构持仓证明与储备审计，原帖未给 ticker 或 CA。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -36974,6 +37031,15 @@
      "text_zh": "BNB Chain 隐私白皮书点名 Primus：zkTLS 如何实现“选择性可见”的 Web2 数据验证 @primus_labs \n\n买一杯咖啡，不该让全网看到你的工资、存款和完整消费记录。\n\n这是 BNB Chain 最新隐私白皮书里最直观的一句话。白皮书提出 “Public Settlement, Private…",
      "text_en": "",
      "url": "https://x.com/yupaopao0/status/2134974714024231015"
+    },
+    {
+     "id": "tg-978004632",
+     "who_name": "Eden",
+     "who_id": "@Web3Eden01",
+     "time": "2026-12-22T23:01:23+08:00",
+     "text_zh": "前两天我在电脑上装了 @primus_labs 的 Chrome 扩展，做了一次 zkTLS 验证，整个流程让我对这类产品的感受从\"概念上认同\"变成了\"手感上理解\"。\n\n扩展包 3.93 MiB，我选了 X 账号验证任务，点 Verify Now 之后，它在 X 的页面上本地跑了一个证明，十几秒搞定，链上成本大概 0.000035 Base ETH，不到一分钱。任务卡片上多了个绿色验证标记，完事。\n\n但我想吐槽一点：我第一次接触这个任务是在手机上。点进活动页面、连了钱包，到了装扩展这步才发现——这是个桌面端的东西。手机 Chrome 上点\"添加到桌面\"，实际上是添加到电脑桌面。等我晚上回家开了电脑，才算真正开始。\n\n这种体验断裂感，其实 Primus 自己也有方案——他们提供了 React Native Core SDK 给移动端开发者，appSecret 留在后端，手机端发请求、后端签名、Attestor 生成证明，流程可以闭环在手机里。只是目前 AlphaNet 的任务入口还没完全适配这条路径。\n\n聊聊为什么我觉得这个方向值得关注。\n\n传统的身份或资质验证，你得把资料全交出去，对方看完再告诉你过没过。zkTLS 的做法是反过来的：你在数据源头本地生成一个加密证明，对方只验证\"条件是否成立\"，不接触你的原始信息。\n\n这个能力在 C 端是少交资料，在 B 端就是合规利器。机构要做持仓证明、储备审计，Primus 的 Confidential Vault 能让它们证明\"我够格\"的同时不暴露底牌。\n\n这个项目真正的想象空间在 B2B 收入——机构隐私金融加上 AI 数据验证，这两条线要是能跑通按次计费的模式，价值天花板会比社区活动高出好几个量级。",
+     "text_en": "",
+     "url": "https://x.com/Web3Eden01/status/2135390238243701111"
     }
    ]
   },
@@ -37620,7 +37686,7 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 18,
+   "score": 15,
    "mentions": 49,
    "authors": 15,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
@@ -39022,12 +39088,12 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 12,
-   "mentions": 36,
-   "authors": 11,
+   "score": 21,
+   "mentions": 39,
+   "authors": 13,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
-   "last_seen_iso": "2026-12-22T20:49:28+08:00",
-   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第36次提及：DarkHorse 首发 Meme 争夺战投票已开，入口 dhorse.fun/dao/1，博主称模式应为低硬顶、公平超额认购、相同成本开盘，首期两个项目为 @BadgerRGB 与 @Bitcat_RGB；官方号 @RGBHorse，无 ticker/CA。",
+   "last_seen_iso": "2026-12-22T23:02:13+08:00",
+   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第39次提及：RGB 发射台 Darkhorse 首个 meme 平头哥可免费领并参与投票，目前暂列第一，投票入口 dhorse.fun/dao/1，官方号 @RGBHorse，无 ticker/CA。",
    "handles": [
     {
      "name": "aFangYuan",
@@ -39080,6 +39146,18 @@
     {
      "name": "AKAKAY.eth",
      "id": "@AKAKAY04"
+    },
+    {
+     "name": "币胜客",
+     "id": "@Feng_btc"
+    },
+    {
+     "name": "LiuXing",
+     "id": "@ETH116688"
+    },
+    {
+     "name": "沐光钱行 | TMT",
+     "id": "@pprgb888"
     }
    ],
    "tags": [
@@ -39410,6 +39488,33 @@
      "text_zh": "之前0撸的黑马  @RGBHorse          开投票了\n\nDarkHorse 首发 Meme 争夺战：谁是黑马第一币？\n\n模式应该是低硬顶，公平超额认购，相同成本开盘\n\n首期两个项目@BadgerRGB 和  @Bitcat_RGB\n\n投票\nhttps://dhorse.fun/dao/1",
      "text_en": "",
      "url": "https://x.com/AKAKAY04/status/2135357044660297875"
+    },
+    {
+     "id": "tg-978004610",
+     "who_name": "币胜客",
+     "who_id": "@Feng_btc",
+     "time": "2026-12-22T21:27:25+08:00",
+     "text_zh": "之前0撸RGB的黑马可以投个票 @RGBHorse \n\nDarkHorse上的首发meme 平头哥Vs比特猫\n\n投票：https://dhorse.fun/dao/1\n\n我只有一万多票，是不是该投平头哥？跟随群众\n\n另外大家如果还没注册黑马的可以注册下，签到+免费挖“马蹄铁”：https://genesis.dhorse.fun/apply?r=X5QRRZ…",
+     "text_en": "",
+     "url": "https://x.com/Feng_btc/status/2135366594855625161"
+    },
+    {
+     "id": "tg-978004614",
+     "who_name": "LiuXing",
+     "who_id": "@ETH116688",
+     "time": "2026-12-22T21:52:53+08:00",
+     "text_zh": "DarkHorse Launchpad 主网上首个创世迷因币投票已经开启了\n\n投票入口：dhorse.fun\n截止时间：12 月 24 日 12:00 UTC\n为了争夺主网上第一个上线的项目资格，这几家项目方也是八仙过海，各显神通了\n\n我翻了一圈，发现 @BadgerRGB 其实早在 11 月初就开始布局了，不仅一直在建设生态，还提前开启了 ethereum:0x3472a5a71965499acd81997a54bba8d852c6e53d 空投\n\n🐻 ethereum:0x3472a5a71965499acd81997a54bba8d852c6e53d 空投\n▫️ 空投总量：5000 万枚\n▫️ 领取方式：先到先得\n▫️ BTC 生态快照：2026 年 12 月 18 日\n▫️ 符合条件的 BTC、Runes、铭文、BRC-20 及 RGB NFT 持有者，可以查询领取资格。\n▫️ 符合条件的 BSC、Robinhood 及 Solana 用户，还有机会获得损失补偿奖励。\n\n说实话，首个项目最终花落谁家，现在还不好说。\n但我的想法是，投票倒不着急，先去把能领的空投查一查，符合条件就先领了再说，哈哈\n\n领取入口：\nbadgerbtc.com/claim/\n别光顾着围观投票，自己的羊毛也别忘了薅",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2135372999327191443"
+    },
+    {
+     "id": "tg-978004633",
+     "who_name": "沐光钱行 | TMT",
+     "who_id": "@pprgb888",
+     "time": "2026-12-22T23:02:13+08:00",
+     "text_zh": "RGB协议最近是热闹起来了\n\n发射台Darkhorse上的第一个meme 平头哥\n\n免费领一下 \n\n提交有交易过的BTC地址 跟 EVM 地址  \n\n入口：https://badgerbtc.com/claim/?ref=15E60BB1\n\n另外还可以参与一下投票 \n\n目前平头哥暂列第一 \n\nhttps://dhorse.fun/dao/1\n\n熊市该撸还得撸",
+     "text_en": "",
+     "url": "https://x.com/pprgb888/status/2135390446742540741"
     }
    ]
   },
@@ -48072,7 +48177,7 @@
    "official_handle": "@perpdotcom",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-19T21:06:59+08:00",
@@ -48109,7 +48214,7 @@
    "official_handle": "@flinttrade",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-19T22:15:03+08:00",
@@ -48146,7 +48251,7 @@
    "official_handle": "@PumpMindAi",
    "ticker": "$MIND",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-19T22:29:02+08:00",
@@ -49712,16 +49817,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-22T06:25:26+08:00",
-   "last_seen_iso": "2026-12-22T06:25:26+08:00",
-   "summary": "Stacks 新项目首提：后量子金库已上线测试网，动用金库资金须同时签常规钱包私钥与 NIST 标准化的 LMS 后量子私钥，只拿到钱包私钥转不走币；团队已在 Leather 测试网钱包跑通建库、存 5 STX 与提现全流程，下一步目标 2027 年 3 月 31 日前备好主网升级、把后量子签名扩到区块/交易/账户，目前仍在测试网、STX 持有人暂时不用操作，官方号 @Stacks，无 ticker/CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-22T22:40:50+08:00",
+   "summary": "Stacks 第2次提及：后量子金库已上线测试网，动用金库资金须同时持有钱包私钥与 NIST 标准化的 LMS 后量子私钥；下一步目标 2027 年 3 月 31 日网络升级，把后量子签名扩到区块、交易与账户，原帖未给官方号、ticker 或 CA。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "观心☯️",
      "id": "@8x8x8_x"
+    },
+    {
+     "name": "The DeFi Investor 🔎",
+     "id": "@TheDeFinvestor"
     }
    ],
    "tags": [
@@ -49738,6 +49847,15 @@
      "text_zh": "BTC 生态日报 No.083｜12.22\n\n1⃣ Stacks 后量子金库上线测试网 @Stacks ⭐⭐⭐⭐\n金库已开测，动里面的钱必须同时签常规钱包私钥和 NIST 标准化的 LMS 后量子私钥，只拿到钱包私钥转不走里面的币。团队在 Leather 测试网钱包跑通了建库、存 5 STX 和提现全流程。下一步目标 2027 年 3 月 31 日前备好主网升级，把后量子签名扩到区块、交易和账户。目前还在测试网，STX 持有人暂时不用操作。\n\n2⃣ Xverse 上线手机 + 插件双设备 2FA @xverse ⭐⭐⭐⭐\n手机端 Xverse 和浏览器插件配对后，一端发起转账、另一端确认才放行。不用另买硬件钱包，也不靠第三方共签，手机配电脑就能开。电脑被盗或手滑点错恶意链接，单台设备动不了资金，现已正式上线。\n\n3⃣ UniHexa v1.3.0 上线持仓成本与盈亏统计 @Uni_Hexa ⭐⭐⭐\n半自动上币之后，UniHexa 又推了 1.3.0。Portfolio 页补上了 24H 到 1Y 的资产走势图、加权平均成本和未实现盈亏，交易和订单历史也改成按成交当时美元价记。下一版在做免金库开市，上线时间还没定。\n\n4⃣ DarkHorse 首个主网 Meme 席位收超 250 份报名 @RGBHorse ⭐⭐⭐\nRGB 发射台 DarkHorse 首批主网 Meme 征集已经有 250 多个项目报名，接下来交给 DarkHorse Knights 和马蹄铁持有人投票。冠军拿 3,000 美元奖金加主网第一个发射席位，报名还开着，投票入口和规则稍后公布。\n\n5⃣ ORDOK Kageshima 1,314 枚空投发完并开二级 @ShieldedNaka ⭐⭐⭐\n12/21 下午全部免费发给社区，通过验证的持有人每人拿 3 枚，最早验完的 106 人多拿 1 枚。全套父子铭文上链，连点三下能唤出内置 AI 终端。已在 Ord Dropz 开二级，402 名持有人，开盘地板一度到 0.0033 BTC，最近成交回落到 10.5 万聪（约 0.0010 BTC）附近。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：在测试网演示用一笔 BTC 交易把铭文 #528147 按 1:1 封装成 RGB UDA，可以再赎回原铭文 UTXO，仍在测试阶段。\n· Ordcraft（@Ordcraft_World）：白名单两阶段已走完，现已开放免费公开铸，不限白、每钱包最多 10 枚，总量 3,333 枚已铸 770 枚。\n· 跟进：@unisat_wallet 回复社区称当前重心在主网 RGB 和 RGB 版 USDT，UDA 支持会提给团队；$WIZ 在 MASKED 认购到 194.84 万枚、56 人（约占 46.4%）；$RGB 水龙头已领 99.17%、13.35 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2135139605360124286"
+    },
+    {
+     "id": "tg-978004629",
+     "who_name": "The DeFi Investor 🔎",
+     "who_id": "@TheDeFinvestor",
+     "time": "2026-12-22T22:40:50+08:00",
+     "text_zh": "Stacks 第2次提及：后量子金库已上线测试网，动用金库资金须同时持有钱包私钥与 NIST 标准化的 LMS 后量子私钥；下一步目标 2027 年 3 月 31 日网络升级，把后量子签名扩到区块、交易与账户，原帖未给官方号、ticker 或 CA。",
+     "text_en": "The Stacks post-quantum vault is live on testnet.\n\nFunds in the vault need two keys to move: a wallet key and a post-quantum key (LMS, standardized by NIST).\n\nNext: a network upgrade targeted for March 31, 2027 brings post-quantum signing to blocks, transactions and accounts.",
+     "url": "https://x.com/TheDeFinvestor/status/2135385074124083207"
     }
    ]
   },
@@ -50021,13 +50139,13 @@
    "url": "https://x.com/search?q=BadgerBTC",
    "official_handle": "",
    "ticker": null,
-   "ca": null,
-   "score": 12,
-   "mentions": 4,
-   "authors": 4,
+   "ca": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
+   "score": 18,
+   "mentions": 6,
+   "authors": 6,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
-   "last_seen_iso": "2026-12-22T20:49:28+08:00",
-   "summary": "高风险：BadgerBTC 第4次提及，平头哥 @BadgerRGB 为黑马 DarkHorse 首发 Meme 争夺战首期两个项目之一，投票入口 dhorse.fun/dao/1，博主称模式应为低硬顶、公平超额认购、相同成本开盘；首提称领取涉及离线签名，参与前先核对官方渠道、勿签看不懂的签名，无 ticker/CA。累计 4 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-22T23:02:13+08:00",
+   "summary": "高风险：BadgerBTC 第6次提及，平头哥免费领取已开，提交有交易过的 BTC 地址与 EVM 地址，入口 badgerbtc.com/claim 为博主邀请链接，Darkhorse 投票暂列第一；首提称领取涉及离线签名、截止北京时间 12 月 27 日 07:59，参与前先经官方渠道核对、勿签看不懂的签名，无 ticker。累计 6 次提及、6 人提及。",
    "handles": [
     {
      "name": "RK_Rocky",
@@ -50044,13 +50162,22 @@
     {
      "name": "AKAKAY.eth",
      "id": "@AKAKAY04"
+    },
+    {
+     "name": "LiuXing",
+     "id": "@ETH116688"
+    },
+    {
+     "name": "沐光钱行 | TMT",
+     "id": "@pprgb888"
     }
    ],
    "tags": [
     "airdrop",
     "early",
     "high-risk",
-    "mechanism"
+    "mechanism",
+    "CA"
    ],
    "tweets": [
     {
@@ -50088,6 +50215,24 @@
      "text_zh": "之前0撸的黑马  @RGBHorse          开投票了\n\nDarkHorse 首发 Meme 争夺战：谁是黑马第一币？\n\n模式应该是低硬顶，公平超额认购，相同成本开盘\n\n首期两个项目@BadgerRGB 和  @Bitcat_RGB\n\n投票\nhttps://dhorse.fun/dao/1",
      "text_en": "",
      "url": "https://x.com/AKAKAY04/status/2135357044660297875"
+    },
+    {
+     "id": "tg-978004614",
+     "who_name": "LiuXing",
+     "who_id": "@ETH116688",
+     "time": "2026-12-22T21:52:53+08:00",
+     "text_zh": "DarkHorse Launchpad 主网上首个创世迷因币投票已经开启了\n\n投票入口：dhorse.fun\n截止时间：12 月 24 日 12:00 UTC\n为了争夺主网上第一个上线的项目资格，这几家项目方也是八仙过海，各显神通了\n\n我翻了一圈，发现 @BadgerRGB 其实早在 11 月初就开始布局了，不仅一直在建设生态，还提前开启了 ethereum:0x3472a5a71965499acd81997a54bba8d852c6e53d 空投\n\n🐻 ethereum:0x3472a5a71965499acd81997a54bba8d852c6e53d 空投\n▫️ 空投总量：5000 万枚\n▫️ 领取方式：先到先得\n▫️ BTC 生态快照：2026 年 12 月 18 日\n▫️ 符合条件的 BTC、Runes、铭文、BRC-20 及 RGB NFT 持有者，可以查询领取资格。\n▫️ 符合条件的 BSC、Robinhood 及 Solana 用户，还有机会获得损失补偿奖励。\n\n说实话，首个项目最终花落谁家，现在还不好说。\n但我的想法是，投票倒不着急，先去把能领的空投查一查，符合条件就先领了再说，哈哈\n\n领取入口：\nbadgerbtc.com/claim/\n别光顾着围观投票，自己的羊毛也别忘了薅",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2135372999327191443"
+    },
+    {
+     "id": "tg-978004633",
+     "who_name": "沐光钱行 | TMT",
+     "who_id": "@pprgb888",
+     "time": "2026-12-22T23:02:13+08:00",
+     "text_zh": "RGB协议最近是热闹起来了\n\n发射台Darkhorse上的第一个meme 平头哥\n\n免费领一下 \n\n提交有交易过的BTC地址 跟 EVM 地址  \n\n入口：https://badgerbtc.com/claim/?ref=15E60BB1\n\n另外还可以参与一下投票 \n\n目前平头哥暂列第一 \n\nhttps://dhorse.fun/dao/1\n\n熊市该撸还得撸",
+     "text_en": "",
+     "url": "https://x.com/pprgb888/status/2135390446742540741"
     }
    ]
   },
@@ -50130,7 +50275,7 @@
   {
    "slug": "bitcat",
    "name": "Bitcat",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/Bitcat_RGB",
    "official_handle": "@Bitcat_RGB",
@@ -50163,6 +50308,43 @@
      "url": "https://x.com/AKAKAY04/status/2135357044660297875"
     }
    ]
+  },
+  {
+   "slug": "spark",
+   "name": "Spark",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/tryspark_live",
+   "official_handle": "@tryspark_live",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-22T23:18:34+08:00",
+   "last_seen_iso": "2026-12-22T23:18:34+08:00",
+   "summary": "Spark 是链上直播平台，主打实时观看头部 1% 交易者交易，已与 GMGN 达成战略合作，官方号 @tryspark_live；原帖未给 ticker、CA 或参与入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "看云丨1000xGEM",
+     "id": "@fangkanyun"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004635",
+     "who_name": "看云丨1000xGEM",
+     "who_id": "@fangkanyun",
+     "time": "2026-12-22T23:18:34+08:00",
+     "text_zh": "Spark 是链上直播平台，主打实时观看头部 1% 交易者交易，已与 GMGN 达成战略合作，官方号 @tryspark_live；原帖未给 ticker、CA 或参与入口。",
+     "text_en": "GMGN × Spark 🐊⚡️🔥\nSee the Top 1% Trade. Live. 👀\n\nWe’re excited to announce a strategic partnership between Spark, an on-chain livestreaming platform, and GMGN, an on-chain trading platform.\n\n🐊 GMGN ｜ @gmgnai\n🔥 Spark ｜ @tryspark_live\n\nOn-chain data makes trading activity…",
+     "url": "https://x.com/fangkanyun/status/2135394560490811791"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -50188,9 +50370,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly、HeyElsaAI、Solarious、inquantum、BadgerBTC、Travix、Bitcat",
-   "当前热度最高：Primus（指数 27，53 次提及）",
-   "雷达累计追踪 804 个项目、2692 次有效提及（快照 2026-12-22 20:50）"
+   "今日新上站项目：Sector_444、Nado、Strange TV、MOAT、Stacks、JENTRI、Agent Tower、Bitardio、Pilly、HeyElsaAI、Solarious、inquantum、BadgerBTC、Travix、Bitcat、Spark",
+   "当前热度最高：Primus（指数 28，54 次提及）",
+   "雷达累计追踪 805 个项目、2705 次有效提及（快照 2026-12-22 23:19）"
   ]
  }
 }
