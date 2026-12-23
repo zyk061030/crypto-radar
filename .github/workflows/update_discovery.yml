@@ -22,6 +22,8 @@ jobs:
           python-version: "3.12"
 
       - name: Run zero-cost discovery & Major-6 spot collector
+        env:
+          OPEN_6551_TOKEN: ${{ secrets.OPEN_6551_TOKEN }}
         run: python cloud_collector.py /tmp/discovery_feed.json
 
       - name: Push discovery_feed.json to isolated discovery-data branch (zero conflict with Muse)

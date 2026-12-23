@@ -14,6 +14,7 @@ from __future__ import annotations
 import datetime as dt
 import gzip
 import json
+import os
 import re
 import sys
 import time
@@ -313,12 +314,147 @@ def fetch_major6_spot_gate() -> dict[str, Any]:
     }
 
 
+OPEN_6551_PROBES = [
+    {
+        "id": "ai_agent_onchain_mint",
+        "tag": "★★★ AI/Agent 链上野生铸造",
+        "query": '("ai agent" OR "aiagent" OR "agentic" OR "agent id" OR "agentid" OR "erc-8004" OR "x402" OR "llms.txt" OR "skill.md" OR "openclaw") ("mint" OR "fair mint" OR "fair launch" OR "mine" OR "inscription" OR "bonding curve") filter:links -filter:retweets -filter:replies -giveaway',
+        "group_a": ("ai agent", "aiagent", "agentic", "agent id", "agentid", "agent wallet", "erc-8004", "erc8004", "x402", "llms.txt", "skill.md", "skills.md", "openclaw", "mcp"),
+        "group_b": ("mint", "fair mint", "fair launch", "mine", "inscription", "bonding curve", "deploy", "open mint"),
+    },
+    {
+        "id": "zh_agent_fair_mint",
+        "tag": "★★★ 中推 Agent/BSC 公平铸造",
+        "query": '("agent id" OR "币安ai钱包" OR "agent钱包" OR "ai agent" OR "智能体") ("公平铸造" OR "铸造" OR "打新" OR "限购" OR "发射" OR "挖矿" OR "奖池" OR "仅限agent") -filter:retweets -filter:replies -抽奖',
+        "group_a": ("agent id", "agentid", "币安ai钱包", "agent钱包", "ai agent", "aiagent", "智能体"),
+        "group_b": ("公平铸造", "铸造", "打新", "限购", "发射", "挖矿", "奖池", "仅限agent", "只让agent"),
+    },
+    {
+        "id": "agent_only_arena",
+        "tag": "★★★ Agent 专属博弈/竞技场",
+        "query": '("agent-only" OR "agents only" OR "only agents" OR "no humans" OR "仅限agent" OR "只让agent") ("game" OR "arena" OR "battle" OR "tower" OR "pool" OR "prize" OR "season" OR "对战" OR "竞技场" OR "奖池") -filter:retweets -filter:replies -giveaway',
+        "group_a": ("agent-only", "agents only", "only agents", "no humans", "仅限agent", "只让agent"),
+        "group_b": ("game", "arena", "battle", "tower", "pool", "prize", "season", "leaderboard", "对战", "竞技场", "奖池"),
+    },
+    {
+        "id": "genesis_free_fair_mint",
+        "tag": "★★★ 创世/免费/公平 Mint",
+        "query": '("free mint" OR "fair mint" OR "genesis mint" OR "genesis nft" OR "genesis pass" OR "open mint") ("live" OR "open" OR "fcfs" OR "limited") filter:links -filter:retweets -filter:replies -giveaway',
+        "group_a": ("free mint", "fair mint", "genesis mint", "genesis nft", "genesis pass", "open mint"),
+        "group_b": ("live", "open", "fcfs", "limited"),
+    },
+    {
+        "id": "wl_apply_open",
+        "tag": "★★ 白名单/早鸟刚开放",
+        "query": '("whitelist" OR "allowlist" OR "waitlist" OR "early access") ("apply" OR "open" OR "live" OR "fcfs") filter:links -filter:retweets -filter:replies -giveaway',
+        "group_a": ("whitelist", "allowlist", "waitlist", "early access"),
+        "group_b": ("apply", "open", "live", "fcfs"),
+    },
+    {
+        "id": "genesis_vault_open",
+        "tag": "★★★ 创世金库/预存款开放",
+        "query": '("genesis vault" OR "pre-deposit" OR "deposit cap" OR "early deposit") ("open" OR "live" OR "raised" OR "points") filter:links -filter:retweets -filter:replies -giveaway',
+        "group_a": ("genesis vault", "pre-deposit", "deposit cap", "early deposit"),
+        "group_b": ("open", "live", "raised", "points"),
+    },
+]
+
+PROBE_SPAM_RE = re.compile(
+    r"(giveaway|rt\s*(&|and)\s*follow|like\s*(&|and)\s*rt|tag\s+\d+\s+friends|drop\s+your\s+(wallet|eth|sol)|dm\s+for\s+promo|worth\s+a\s+vote|vote\s+today\s+to\s+collect|holder\s+lookup|paper\s+money|turned\s+\$|进群|直播间|粘贴社群号|点赞.{0,4}转发.{0,6}抽)",
+    re.IGNORECASE,
+)
+
+LINK_OR_CA_RE = re.compile(r"(https?://|0x[a-fA-F0-9]{40})", re.IGNORECASE)
+
+
+def fetch_6551_wild_probes() -> list[dict[str, Any]]:
+    """Optional cloud probe using user's included 6551 Open API quota (via OPEN_6551_TOKEN env)."""
+    token = (os.environ.get("OPEN_6551_TOKEN") or "").strip()
+    if not token:
+        return []
+    endpoint = "https://ai.6551.io/open/twitter_search"
+    items: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
+    ts_now = int(time.time() * 1000)
+    for probe in OPEN_6551_PROBES:
+        body = json.dumps(
+            {"query": probe["query"], "maxResults": 12, "product": "Latest", "minLikes": 1},
+            ensure_ascii=False,
+        ).encode("utf-8")
+        req = urllib.request.Request(
+            endpoint,
+            data=body,
+            headers={"User-Agent": UA, "Content-Type": "application/json", "Authorization": f"Bearer {token}"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=15.0) as resp:
+                data = json.loads(resp.read().decode("utf-8", errors="replace"))
+        except Exception:
+            continue
+        tweets = data if isinstance(data, list) else (data.get("data") or data.get("tweets") or data.get("result") or [])
+        if not isinstance(tweets, list):
+            continue
+        for tw in tweets:
+            if not isinstance(tw, dict):
+                continue
+            text = str(tw.get("text") or tw.get("full_text") or tw.get("content") or "").strip()
+            low = text.lower()
+            if not text or PROBE_SPAM_RE.search(text):
+                continue
+            if not (any(k in low for k in probe["group_a"]) and any(k in low for k in probe["group_b"])):
+                continue
+            likes = int(tw.get("favoriteCount") or tw.get("likeCount") or tw.get("likes") or 0)
+            ts_ms = _parse_iso_to_ms(tw.get("createdAt") or tw.get("created_at")) or ts_now
+            age_min = max(0.0, (ts_now - ts_ms) / 60000.0)
+            if age_min <= 45.0:
+                if likes < 1 or not LINK_OR_CA_RE.search(text):
+                    continue
+            elif likes < 5:
+                continue
+            tid = str(tw.get("id") or tw.get("tweetId") or tw.get("tweet_id") or "")
+            if tid and tid in seen_ids:
+                continue
+            if tid:
+                seen_ids.add(tid)
+            screen_name = str(
+                tw.get("userScreenName")
+                or tw.get("screen_name")
+                or (tw.get("author") or {}).get("userName")
+                or "unknown"
+            ).lstrip("@")
+            t_url = str(tw.get("url") or (f"https://x.com/{screen_name}/status/{tid}" if tid else ""))
+            items.append({
+                "tag": probe["tag"],
+                "title": f"@{screen_name}（{likes} 赞）命中双词信号",
+                "source": "6551 OpenTwitter",
+                "time": _fmt_bj(ts_ms),
+                "ts_ms": ts_ms,
+                "detail": re.sub(r"\s+", " ", text)[:220],
+                "url": t_url,
+            })
+    items.sort(key=lambda x: x["ts_ms"], reverse=True)
+    return items[:20]
+
+
 def build_discovery_feed(out_path: Path) -> dict[str, Any]:
     now_iso = dt.datetime.now(TZ_BJ).isoformat(timespec="seconds")
     gh_items = fetch_github_prs()
     llama_items = fetch_defillama_untokenized()
     ct_items = fetch_ct_subdomains()
     spot_gate = fetch_major6_spot_gate()
+    probe_items = fetch_6551_wild_probes()
+
+    sprint_items = probe_items if probe_items else [
+        {
+            "tag": "★★★ 通用双词公式已就绪",
+            "title": "4 路野生新玩法双词探针（在 GitHub Secrets 配 OPEN_6551_TOKEN 即自动开扫）",
+            "source": "6551 OpenTwitter",
+            "time": "每 30 分钟",
+            "detail": '("ai agent" OR "mcp" OR "llms.txt") ("mint" OR "mine" OR "inscription") filter:links -filter:retweets -giveaway',
+            "url": "https://x.com/search?q=(%22ai%20agent%22%20OR%20%22mcp%22%20OR%20%22llms.txt%22)%20(%22mint%22%20OR%20%22mine%22%20OR%20%22inscription%22)%20filter%3Alinks%20-filter%3Aretweets%20-giveaway&f=live",
+        }
+    ]
 
     payload = {
         "schema_version": "1.0",
@@ -347,19 +483,10 @@ def build_discovery_feed(out_path: Path) -> dict[str, Any]:
             },
             {
                 "channel_id": "topic_sprints",
-                "name": "48–72h 热点专题快反追踪舱",
-                "status": "交互式公式就绪",
-                "lead_advantage": "突发大叙事出现时，定向搜捕全网带网址/合约的第一批冷门英文原帖",
-                "items": [
-                    {
-                        "tag": "★★★ 抗量子/新叙事模板",
-                        "title": "突发抗量子 / AI Agent 叙事快速搜捕公式",
-                        "source": "Topic Sprint",
-                        "time": "随时可用",
-                        "detail": '("post-quantum" OR "WOTS+" OR "qubit" OR "x402") ("mint" OR "llms.txt" OR "0x") filter:links -filter:retweets -"giveaway"',
-                        "url": "https://x.com/search?q=(%22post-quantum%22%20OR%20%22WOTS%2B%22%20OR%20%22qubit%22)%20(%22mint%22%20OR%20%22llms.txt%22%20OR%20%220x%22)%20filter%3Alinks%20-filter%3Aretweets%20-%22giveaway%22&f=live",
-                    }
-                ],
+                "name": "6551 全网野生新玩法双词探针",
+                "status": f"在线 · {len(probe_items)} 条" if probe_items else "待配置 6551 Token",
+                "lead_advantage": "每 30 分钟用 6551 自带额度扫 AI/Agent Mint、创世免费盘、白名单开放与创世金库（严格双词命中）",
+                "items": sprint_items,
             },
         ],
         "major6_spot_gate": spot_gate,
