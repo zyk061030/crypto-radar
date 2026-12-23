@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-23T19:48:15+08:00",
+ "generated_at_iso": "2026-12-23T20:24:29+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -51659,12 +51659,12 @@
    "official_handle": "",
    "ticker": "$AGTC",
    "ca": null,
-   "score": 19,
-   "mentions": 5,
-   "authors": 5,
+   "score": 22,
+   "mentions": 6,
+   "authors": 6,
    "first_seen_iso": "2026-12-23T19:04:32+08:00",
-   "last_seen_iso": "2026-12-23T19:24:27+08:00",
-   "summary": "agentc-20 第 5 次提及：Base 上由 AI Agent 免费 mint 的铭文协议，总量 21,000,000 枚 AGTC、21,000 张铭文、一次 prompt 得 1,000 枚，称无 gas、无需签名、让自己的 Agent 去 mint，关注加引用原帖可获资格；原帖未给官方号与 CA，参与前先核对官方渠道。累计 5 次提及、5 人提及。",
+   "last_seen_iso": "2026-12-23T20:08:14+08:00",
+   "summary": "agentc-20 第 6 次提及：Base 上由 AI Agent 免费 mint 的铭文协议，总量 21,000,000 枚 AGTC、21,000 张铭文、一次 prompt 得 1,000 枚，称无 gas、无需签名；原帖未给官方号与 CA，参与前先核对官方渠道。累计 6 次提及、6 人提及。",
    "handles": [
     {
      "name": "Reboot.Btc 🪑",
@@ -51685,6 +51685,10 @@
     {
      "name": "阿文Awen 🕊️",
      "id": "@awenwenfeng"
+    },
+    {
+     "name": "lightdyk",
+     "id": "@indak88"
     }
    ],
    "tags": [
@@ -51738,6 +51742,15 @@
      "text_zh": "agentc-20 第 5 次提及：Base 上由 AI Agent 免费 mint 的铭文协议，总量 21,000,000 枚 AGTC、21,000 张铭文、一次 prompt 得 1,000 枚，称无 gas、无需签名、让自己的 Agent 去 mint，关注加引用原帖可获资格；原帖未给官方号与 CA，参与前先核对官方渠道。",
      "text_en": "your agent does the work. base is where it lands.\n\nbitcoin had ordinals. solana had inscriptions mined by ai. now base gets its own.\n\nintroducing agentc-20. free mint by ai agents, on base.\n\n21,000,000 $AGTC. 21,000 inscriptions. one prompt, 1,000 agtc.\n\nno gas. nothing to sign. just tell your agent to mint.\n\nhttps://t.co/7hWCHU0n3v\n\nfollow + quote this post to qualify.",
      "url": "https://x.com/awenwenfeng/status/2135698037364404392"
+    },
+    {
+     "id": "tg-978004895",
+     "who_name": "lightdyk",
+     "who_id": "@indak88",
+     "time": "2026-12-23T20:08:14+08:00",
+     "text_zh": "agentc-20 第 6 次提及：Base 上由 AI Agent 免费 mint 的铭文协议，总量 21,000,000 枚 AGTC、21,000 张铭文、一次 prompt 得 1,000 枚，称无 gas、无需签名；原帖未给官方号与 CA，参与前先核对官方渠道。",
+     "text_en": "your agent does the work. base is where it lands.\n\nbitcoin had ordinals. solana had inscriptions mined by ai. now base gets its own.\n\nintroducing agentc-20. free mint by ai agents, on base.\n\n21,000,000 $AGTC. 21,000 inscriptions. one prompt, 1,000 agtc.\n\nno gas. nothing to sign.…",
+     "url": "https://x.com/indak88/status/2135709046275506484"
     }
    ]
   },
@@ -51796,7 +51809,7 @@
   {
    "slug": "0g",
    "name": "0G",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=0G",
    "official_handle": "",
@@ -51829,6 +51842,56 @@
      "url": "https://x.com/Web3Eden01/status/2135703402160239059"
     }
    ]
+  },
+  {
+   "slug": "bibi-20",
+   "name": "BIBI-20",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Bibi20dotcom",
+   "official_handle": "@Bibi20dotcom",
+   "ticker": null,
+   "ca": null,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
+   "first_seen_iso": "2026-12-23T20:22:10+08:00",
+   "last_seen_iso": "2026-12-23T20:22:40+08:00",
+   "summary": "BIBI-20 第 2 次提及：自称 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom，博主 Mojito 发 mint 账号验证帖参与铸造；原帖未给 ticker、CA、铸造入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。累计 2 次提及、2 人提及。",
+   "handles": [
+    {
+     "name": "Reboot.Btc 🪑",
+     "id": "@Reboottttttt"
+    },
+    {
+     "name": "Mojito",
+     "id": "@Mojito_cx"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004902",
+     "who_name": "Reboot.Btc 🪑",
+     "who_id": "@Reboottttttt",
+     "time": "2026-12-23T20:22:10+08:00",
+     "text_zh": "BIBI-20 新项目首提：自称 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom，博主 Reboot.Btc 发 mint 账号验证帖参与铸造；原帖未给 ticker、CA、铸造入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。",
+     "text_en": "我正在 Mint @Bibi20dotcom 的「BSC 上第一个 AI 铭文」！\nI’m minting BIBI-20, “the first AI inscription on BSC.”\n\n账号验证 / Verifying @Reboottttttt\nBIBI-4C944832AE9941ECB4A5B51F5A88CCD1",
+     "url": "https://x.com/Reboottttttt/status/2135712565795999916"
+    },
+    {
+     "id": "tg-978004903",
+     "who_name": "Mojito",
+     "who_id": "@Mojito_cx",
+     "time": "2026-12-23T20:22:40+08:00",
+     "text_zh": "BIBI-20 第 2 次提及：自称 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom，博主 Mojito 发 mint 账号验证帖参与铸造；原帖未给 ticker、CA、铸造入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。",
+     "text_en": "我正在 Mint @Bibi20dotcom 的「BSC 上第一个 AI 铭文」！\nI’m minting BIBI-20, “the first AI inscription on BSC.”\n\n账号验证 / Verifying @mojito_cx\nBIBI-9F91C9A8C4734C1B860D9EAC384A4F43",
+     "url": "https://x.com/Mojito_cx/status/2135712688110256465"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -51854,9 +51917,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero、ZADI-20、SAIS20、Tycoons GO、Licet、agentc-20、Ledginals、0G",
+   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero、ZADI-20、SAIS20、Tycoons GO、Licet、agentc-20、Ledginals、0G、BIBI-20",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 822 个项目、2794 次有效提及（快照 2026-12-23 19:48）"
+   "雷达累计追踪 823 个项目、2797 次有效提及（快照 2026-12-23 20:24）"
   ]
  }
 }
