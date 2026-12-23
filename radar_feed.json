@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-24T06:33:41+08:00",
+ "generated_at_iso": "2026-12-24T07:49:54+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -40309,11 +40309,11 @@
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 15,
+   "mentions": 16,
    "authors": 2,
    "first_seen_iso": "2026-11-07T06:02:50+08:00",
-   "last_seen_iso": "2026-12-23T16:38:18+08:00",
-   "summary": "Kalos（@kalosfun）测试网今日收官，最终季积分已更新：真实用户的测试网积分转为 Mainnet 积分，刷量 / 机器人积分被削减并重新分配，帖子还带了排名信息。sanyi.eth 11/8 16:15 第 2 次提及：前几天开了 NFT 的 MINT，主网开后 Season 1 就开始，过去测试网上的所有数据都会分别计积分算到 S1 里面，等 S1 结束之后就发币。Cloris牛输记（@CLORIS88888）11/9 20:30 第 3 次提及：在 Elysium 链 21 点上线值得盯的项目整理里称 Kalos 是生态内最主要的 NFT 平台，被选为官方孵化器第一个项目，是未上线台子里热度爬升最明显的一个。Chuk$（@0xdonchuks）11/15 12:18 第 4 次提及（转推）：Kalos（@kalosfun）在 Elysium（@Enter_Elysium）上推出新的 Uniswap V4 Hook——按需动态选费、单资产收手续费（$USDC / $HYPE / $KNTQ，均为手续费资产、不是 Kalos 的 ticker）、提供流动性更简单，Discord 随后公开。Chuk$（@0xdonchuks）11/16 20:37 第 5 次提及：NFT 质押新机制——只有质押者才能靠持有 NFT 赚积分，质押 3 张以上每小时分 Kalos NFT 收入，已有 200+ 质押、在售仅 100+。Chuk$（@0xdonchuks）12/01 06:30 第 6 次提及：Elysium 链 HYPE/USDC 池约 558% APR、做市赚空投积分。Chuk$（@0xdonchuks）12/01 18:23 第 7 次提及（转推）：Kalos NFT 供应小、已做碎片化，现可分数交易，附 Dexscreener 链接（Elysium 链）。Chuk$（@0xdonchuks）12/07 06:13 第 8 次提及（转推）：为 Kalos 打磨两周的新收入产品已就绪、本周上线，收入大头回流用户与持有人，可能加快积分季并让 $KALOS 更早推出，另抽一部分收入在 Elysium 上回购 $KNTQ。Chuk$（@0xdonchuks）12/10 04:45 第 9 次提及（转推）：全链发射台已上线，入口 kalos.fun/launch，可在多达 5 条链同步发射；称系赚 Season 1 积分最后机会，截止未公布。Chuk$（@0xdonchuks）12/10 17:21 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币，帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。累计 10 次提及、3 人提及。无 ticker / CA（$KALOS、$KNTQ 仅为推文提及的未来代币与回购对象，不是卡片 ticker）。Kalos 第 15 次提及：Chuk$ 转推称持有 $KALOS 可抵押借入 $kylUSDC，最高 40% LTV；$kylUSDC 为 USDC 背书的 Kalos 生息稳定币，功能即将推出，帖中未给入口、官方号或 CA（官方号 @kalosfun 见历史提及）。",
+   "last_seen_iso": "2026-12-24T07:05:27+08:00",
+   "summary": "Kalos（@kalosfun）测试网今日收官，最终季积分已更新：真实用户的测试网积分转为 Mainnet 积分，刷量 / 机器人积分被削减并重新分配，帖子还带了排名信息。sanyi.eth 11/8 16:15 第 2 次提及：前几天开了 NFT 的 MINT，主网开后 Season 1 就开始，过去测试网上的所有数据都会分别计积分算到 S1 里面，等 S1 结束之后就发币。Cloris牛输记（@CLORIS88888）11/9 20:30 第 3 次提及：在 Elysium 链 21 点上线值得盯的项目整理里称 Kalos 是生态内最主要的 NFT 平台，被选为官方孵化器第一个项目，是未上线台子里热度爬升最明显的一个。Chuk$（@0xdonchuks）11/15 12:18 第 4 次提及（转推）：Kalos（@kalosfun）在 Elysium（@Enter_Elysium）上推出新的 Uniswap V4 Hook——按需动态选费、单资产收手续费（$USDC / $HYPE / $KNTQ，均为手续费资产、不是 Kalos 的 ticker）、提供流动性更简单，Discord 随后公开。Chuk$（@0xdonchuks）11/16 20:37 第 5 次提及：NFT 质押新机制——只有质押者才能靠持有 NFT 赚积分，质押 3 张以上每小时分 Kalos NFT 收入，已有 200+ 质押、在售仅 100+。Chuk$（@0xdonchuks）12/01 06:30 第 6 次提及：Elysium 链 HYPE/USDC 池约 558% APR、做市赚空投积分。Chuk$（@0xdonchuks）12/01 18:23 第 7 次提及（转推）：Kalos NFT 供应小、已做碎片化，现可分数交易，附 Dexscreener 链接（Elysium 链）。Chuk$（@0xdonchuks）12/07 06:13 第 8 次提及（转推）：为 Kalos 打磨两周的新收入产品已就绪、本周上线，收入大头回流用户与持有人，可能加快积分季并让 $KALOS 更早推出，另抽一部分收入在 Elysium 上回购 $KNTQ。Chuk$（@0xdonchuks）12/10 04:45 第 9 次提及（转推）：全链发射台已上线，入口 kalos.fun/launch，可在多达 5 条链同步发射；称系赚 Season 1 积分最后机会，截止未公布。Chuk$（@0xdonchuks）12/10 17:21 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币，帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。累计 10 次提及、3 人提及。无 ticker / CA（$KALOS、$KNTQ 仅为推文提及的未来代币与回购对象，不是卡片 ticker）。Kalos 第 16 次提及：Chuk$ 转推称空投领取已开放，入口 kalos.fun/airdrop，帖子提醒领取时谨慎选择；未公布截止时间，领取前须经官方号 @kalosfun 核对入口、防仿冒页面。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -40474,6 +40474,15 @@
      "text_zh": "Kalos 第 15 次提及：Chuk$ 转推称持有 $KALOS 可抵押借入 $kylUSDC，最高 40% LTV；$kylUSDC 为 USDC 背书的 Kalos 生息稳定币，功能即将推出，帖中未给入口、官方号或 CA（官方号 @kalosfun 见历史提及）。",
      "text_en": "Hold $KALOS and need Liquidity?\n\nBorrow $kylUSDC at up to 40% LTV against your $KALOS.\n\n$kylUSDC is a yield-bearing Kalos stablecoin backed by USDC.\n\nComing soon.",
      "url": "https://x.com/0xdonchuks/status/2135656221050855726"
+    },
+    {
+     "id": "tg-978005036",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-24T07:05:27+08:00",
+     "text_zh": "Kalos 第 16 次提及：Chuk$ 转推称空投领取已开放，入口 kalos.fun/airdrop，帖子提醒领取时谨慎选择；未公布截止时间，领取前须经官方号 @kalosfun 核对入口、防仿冒页面。",
+     "text_en": "Claim is live.\n\nChoose wisely.\n\nhttps://www.kalos.fun/airdrop",
+     "url": "https://x.com/0xdonchuks/status/2135874451044512010"
     }
    ]
   },
@@ -52705,7 +52714,7 @@
   {
    "slug": "kaleidoswap",
    "name": "KaleidoSwap",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=KaleidoSwap",
    "official_handle": "",
@@ -52742,7 +52751,7 @@
   {
    "slug": "lorenzo",
    "name": "Lorenzo",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Lorenzo",
    "official_handle": "",
@@ -52775,6 +52784,44 @@
      "url": "https://x.com/8x8x8_x/status/2135865837106217311"
     }
    ]
+  },
+  {
+   "slug": "qa4337",
+   "name": "QA4337",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=QA4337",
+   "official_handle": "",
+   "ticker": "$QA4337",
+   "ca": "0x63b4285554e37c69bbf0e16e5cd6b53b26487777",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-24T07:47:15+08:00",
+   "last_seen_iso": "2026-12-24T07:47:15+08:00",
+   "summary": "高风险：QA4337 新项目首提，就叫19称 X Layer 已完成量子升级、有量子发射台和量子代币并给出 CA 0x63b4285554e37c69bbf0e16e5cd6b53b26487777，BSC 版还在路上、其 BSC 测试网量子代币测试币叫 QA4337（附 testnet.bscscan token 链接）；原帖未给官方号，CA 与 QA4337 对应关系未经官方核实，交易或参与前先经官方渠道核对、勿买仿冒盘。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "就叫19",
+     "id": "@nineteen_888"
+    }
+   ],
+   "tags": [
+    "testnet",
+    "CA",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005047",
+     "who_name": "就叫19",
+     "who_id": "@nineteen_888",
+     "time": "2026-12-24T07:47:15+08:00",
+     "text_zh": "现在一句话就是\n\nXlayer 完成了量子升级，有了量子发射台和量子代币。\n\nBSC 的还在路上，但是 BSC 测试网的量子代币测试币叫 QA4337。\n\n0x63b4285554e37c69bbf0e16e5cd6b53b26487777\n\nhttps://testnet.bscscan.com/token/0x6B519AbA72405604245703b67c4476426bAA10b9#transactions",
+     "text_en": "",
+     "url": "https://x.com/nineteen_888/status/2135884970745094358"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -52800,9 +52847,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo",
+   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 837 个项目、2844 次有效提及（快照 2026-12-24 06:33）"
+   "雷达累计追踪 838 个项目、2846 次有效提及（快照 2026-12-24 07:49）"
   ]
  }
 }
