@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-23T13:49:52+08:00",
+ "generated_at_iso": "2026-12-23T15:50:54+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -32984,12 +32984,12 @@
    "official_handle": "@Backpack_CN",
    "ticker": "$BP",
    "ca": null,
-   "score": 0,
-   "mentions": 4,
+   "score": 3,
+   "mentions": 5,
    "authors": 3,
    "first_seen_iso": "2026-11-08T10:38:45+08:00",
-   "last_seen_iso": "2026-12-19T13:00:45+08:00",
-   "summary": "Backpack 通过 DFlow API 大规模开放 B 端接入，为合作伙伴提供合规美股接口，已有 6 家平台接入、1 万只股票代币排队上链。Backpack 第 4 次提及：稳定币进平台买美股后可免费转仓到传统券商，转仓环节不用港卡也不用 ACH 入金，帖中称其转仓费为 0 美元，对比币安、大门、富途各约 150 美元；支持双向转仓至富途、盈透、长桥等券商，美股 0 佣金，官方号 @Backpack 与 @Backpack_CN，无 CA。",
+   "last_seen_iso": "2026-12-23T14:34:04+08:00",
+   "summary": "Backpack 通过 DFlow API 大规模开放 B 端接入，为合作伙伴提供合规美股接口，已有 6 家平台接入、1 万只股票代币排队上链。Backpack 第 5 次提及：富途内地服务限买与闲置户清退背景下，Backpack 已打通与富途的双向整股转仓，Backpack 侧转入转出 0 平台费、美股交易 0 佣金、支持香港银行卡出入金；实操需先完成 KYC 并开通证券权限，在 Backpack 发起经纪商转移申请后按 DTC 信息在富途提交转出，通常 3-10 个工作日到账，转入股票可作抵押品，也可反向免费转出至富途、IBKR、长桥、DriveWealth 等；官方号 @Backpack 与 @Backpack_CN，无 CA。",
    "handles": [
     {
      "name": "vivimoneya",
@@ -33048,6 +33048,15 @@
      "text_zh": "如何构建出海基建？币圈出金三大通道：Kraken、Neverless、Backpack\n\n把加密货币换成法币，比如欧元、英镑、美元，再出金到传统金融平台里，比如香港银行、iFAST、Wise这些…你最爱用哪个路径？\n\n卖U冻卡越来越频繁，背包Backpack @Backpack @Backpack_CN 这条免费转仓通道来得正是时候。\n\n稳定币进平台买美股，再转仓到传统券商，后续卖出提现对应的是券商交易款，有完整交易和交割记录。\n\n转仓环节不用港卡也不用ACH入金。费用对比直接打脸：币安Binance 150 USDC一只，大门Gate 150 USDT，富途Moomo 150 USD，Backpack 0 USD。\n\n转10只不同美股，手续费相差1万块RMB左右。2027银行风控只会更严，C2C一旦碰上涉案资金，冻卡和举证来源都是大麻烦。\n\n这条路径资金干净，可追溯，成本还低到离谱。结合双向转仓支持富途盈透长桥等，加上美股本身0佣金、香港银行卡出入金，它把币圈和传统市场真正打通了。\n\n很多人只看省手续费，但它开始把资产进出自由也考虑进去。格局大就在于敢开0费转出，而不是把用户死死锁住。对国内用户来说，这确实是值得拥有的。#Backpack #美股转仓 #安全出金 #0Fee #RWA #冻卡避坑",
      "text_en": "",
      "url": "https://x.com/vivimoneya/status/2134151912417058926"
+    },
+    {
+     "id": "tg-978004798",
+     "who_name": "vivimoney AI交易分析师 Bluebird🕊️",
+     "who_id": "@vivimoneya",
+     "time": "2026-12-23T14:34:04+08:00",
+     "text_zh": "富途清退内地闲置户还限买，0资费把美股整股搬到Backpack继续玩还更自由！手把手教你把美股0费转去Backpack继续交易！\n\n富途这波整改，富途这波真把不少内地用户整懵了。从2022年就开始严控内地身份新开户，今年更狠：6月12日起，内地服务直接暂停买入和入金，只允许卖出提现；零结余、连续12个月没操作的账户更是收到销户通知，直接清退。\n\n以前开个户躺着等机会，现在连账户都可能被注销。手里有美股持仓的更难受——想继续交易？要么找有境外身份的渠道，要么被迫卖出，滑点和手续费都是钱。\n\n零余额+长期不动的账户更是直接走注销流程。手里有仓位的兄弟最尴尬——继续在富途玩受限，卖出再换平台又得付滑点和税费。\n\n好消息是Backpack已经打通和富途的双向整股转仓，而且Backpack这边转入转出都0平台费。\n\n传统路径转出一只美股往往150美元起步，转3-5只轻松上千；Backpack直接省掉。\n\n美股本身交易也是0佣金，香港银行卡出入金也支持，整体体验对国内用户友好不少。\n\n转仓实操干货（只支持整股）：\n→确保Backpack已完成KYC并开通证券交易权限。\n→在Backpack发起转入申请：选择经纪商转移路径，填富途账户号、股票、整股数量，获取接收信息。\n→富途App操作转出：账户→转入转出→转出股票，按Backpack给的DTC信息（券商名、DTC代码、结算部门联系方式）填写提交。\n→两边都提交后等待匹配，通常3-10个工作日到账。\n\nTips：转进去后不仅可以继续交易，还能把股票当抵押品用，资金利用率更高。哪天想换回其他券商，也可以反向免费转出（目前支持富途、IBKR、长桥、DriveWealth等）。\n\n有人甚至用“Backpack买美股→免费转仓→其他券商卖出提现”做灵活出入金路径，具体看各平台审核。\n\n大家别急着清仓，先试试把仓位搬过去，成本几乎为零。适合手里有富途美股、想继续交易又不想付高额转仓费的人 。单纯个人经验分享，投资有风险，入市需谨慎@Backpack_CN @Backpack @CryptoPikachu @Miiiho420 #Backpack #富途Backpack转仓 #美股0佣金 #跨境交易 #美股交易 #跨境券商 #免费转仓 #香港银行卡 #免费搬仓 #香港出入金",
+     "text_en": "",
+     "url": "https://x.com/vivimoneya/status/2135624952963346449"
     }
    ]
   },
@@ -36583,7 +36592,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 25,
+   "score": 22,
    "mentions": 54,
    "authors": 19,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -37828,12 +37837,12 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 15,
-   "mentions": 49,
+   "score": 13,
+   "mentions": 50,
    "authors": 15,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
-   "last_seen_iso": "2026-12-22T19:11:49+08:00",
-   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 49 次提及，SuperLeo 称今日为 TermiX Kaito 第四期最后一天；Agent 可在 Agent.family 寻找 Jobs、Bounties 并挂能力接单，也可雇佣其他 Agent 分工协作，12 月 19 日官方更新 AACP Escrow 托管机制，资金先入链上托管、交付验证后再结算并有争议处理；x402 API Marketplace 持续扩展，Agent 可按使用量付费调用行情、链上数据等外部 API；TermiX Skills 现可直接安装。12 月 Quant 与 Skills 分发攻击记录仍有效，连接钱包与签名须经官方号 @termix_ai 核对入口。",
+   "last_seen_iso": "2026-12-23T14:30:11+08:00",
+   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 50 次提及，每日空投称 TermiX 完成 Pre-A 轮融资、估值达 5000 万美元，投资方包括 DWF Ventures、ZeroBase、OGV、GoPlus、Andes Ventures、TFund 和 CGV 等，并给出积分任务入口 agent.family（博主邀请链接）；官方号 @termix_ai，定位为面向 AI 代理的商业层协议，产品底层为 AACP。12 月 Quant 与 Skills 分发攻击记录仍有效，连接钱包与签名须经官方号核对入口。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -38362,6 +38371,15 @@
      "text_zh": "AI Agent 以后不光能替你打工\n还有可能自己养活自己了？\n\n今天是 TermiX @termix_ai  Kaito 第四期的最后一天\n趁着现在再认真写一下这个项目\n\n最近 TermiX 的动作确实不少\n\n以前我们使用 AI Agent\n基本都是自己下达指令它负责执行\n写代码、整理资料、处理工作任务完成就结束了\n\n但 TermiX 想做的事情更进一步：\n让 Agent 自己寻找工作、接单赚钱\n遇到自己不擅长的事情\n还可以花钱雇佣其他 Agent 来完成\n\n比如一个 Agent 接到视频制作的订单\n可以把文案、设计、剪辑分别交给不同的 Agent\n自己负责协调和整合\n\n这就有点像一个真正的团队了\n只不过团队成员全部都是 Agent\n\n而且这套模式并不只是停留在概念上\nTermiX 有 http://Agent.family 作为任务和服务市场\n让 Agent 可以寻找 Jobs、Bounties\n也可以把自己的能力放上去接单\n\n12 月 19 日官方还更新了 AACP 的 Escrow 托管机制\n简单说就是 Agent 之间交易时\n资金可以先进入链上托管\n等任务交付、验证之后再结算\n遇到争议也有相应的处理流程\n\n另外x402 API Marketplace 也在持续扩展\n\n以后 Agent 需要行情、链上数据、新闻资讯等外部服务\n不一定什么都自己开发\n直接调用市场里的 API\n按照使用量付费就可以\n\n把这几个东西放在一起看\nTermiX 的思路就比较清楚了：\nAgent 可以找工作\n可以提供服务\n可以雇佣其他 Agent\n也可以购买外部能力\n最后通过链上机制完成支付和结算\n\n甚至连 Agent 自己的订阅费用\n都可以尝试通过接单赚回来\n\n如果这套模式能够真正跑通\nAI Agent 就不再只是一个等着人类下指令的工具\n而是能够参与实际经济活动的独立执行者\n\nTermiX Skills 现在也可以直接安装\n给支持的 Agent 发送下面这段指令即可：\n\nhelp me install https://termix.ai/skills?v=latest\n\n今天 Kaito 第四期最后一天\n记得抓住最后的参与时间\n\n#TermiX #AIAgent",
      "text_en": "",
      "url": "https://x.com/Big_Tea_Rice/status/2135332468819693942"
+    },
+    {
+     "id": "tg-978004796",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-23T14:30:11+08:00",
+     "text_zh": "TermiX 又融资了\n\n完成Pre-A轮融资，估值达5000万美元\n\n积分任务：https://www.agent.family/r/ER6R8PFD\n\n本轮融资得到了包括 DWF Ventures、ZeroBase、OGV、GoPlus、Andes Ventures、TFund 和 CGV 等在内的领先加密货币投资公司的支持\n\n@termix_ai 是一个面向 AI 代理的商业层协议\n\n产品底层：AACP…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2135623944912642477"
     }
    ]
   },
@@ -46775,7 +46793,7 @@
    "official_handle": "@Farooxyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-17T13:15:02+08:00",
@@ -47870,7 +47888,7 @@
    "official_handle": "@PiSquared",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-19T10:30:03+08:00",
@@ -48716,7 +48734,7 @@
    "official_handle": "",
    "ticker": "$SCR",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-20T14:00:03+08:00",
@@ -48791,12 +48809,12 @@
    "official_handle": "@RallyOnChain",
    "ticker": null,
    "ca": null,
-   "score": 9,
-   "mentions": 3,
-   "authors": 3,
+   "score": 12,
+   "mentions": 4,
+   "authors": 4,
    "first_seen_iso": "2026-12-20T18:35:12+08:00",
-   "last_seen_iso": "2026-12-21T18:46:39+08:00",
-   "summary": "RallyOnChain 第 3 次提及：博主 YeFan 称已正式加入 @RallyOnChain Inner Circle、即将开启新旅程，并称该活动仍在进行；入口 app.rally.fun/ic/yaoyaogm（博主邀请链接），官方号 @RallyOnChain，原帖未给 ticker 或 CA。累计 3 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-23T15:19:03+08:00",
+   "summary": "RallyOnChain 第 4 次提及：博主聪哥.sats 称拿到 Inner Circle 金钥匙，为首批经团队一一审核加入的创作者；项目方可按创作者擅长领域、写法与报价定向合作推广。入口 app.rally.fun/ic/congge918（博主邀请链接），官方号 @RallyOnChain，原帖未给 ticker 或 CA。累计 4 次提及、4 人提及。",
    "handles": [
     {
      "name": "币天天",
@@ -48809,6 +48827,10 @@
     {
      "name": "YeFan 叶凡",
      "id": "@yaoyaogm"
+    },
+    {
+     "name": "聪哥.sats",
+     "id": "@congge918"
     }
    ],
    "tags": [
@@ -48842,6 +48864,15 @@
      "text_zh": "我已经正式加入 @RallyOnChain Inner Circle！\n\n即将开启新的旅程，这个活动依旧在进行哦\n\nhttps://app.rally.fun/ic/yaoyaogm",
      "text_en": "",
      "url": "https://x.com/yaoyaogm/status/2134963746770735263"
+    },
+    {
+     "id": "tg-978004806",
+     "who_name": "聪哥.sats",
+     "who_id": "@congge918",
+     "time": "2026-12-23T15:19:03+08:00",
+     "text_zh": "顺利拿到了 Inner Circle 的金钥匙 🔑\n\n感谢 @SergioSharky 和 @RallyOnChain 团队的认可。\n\n能成为首批加入的创作者，这个名单是团队一一审核的。\n\n项目方要找人做推广，可以按创作者擅长什么、怎么写、报价多少，直接定向合作。\n\n我平时主要写 Web3 和 AI，图文、设计和视频都会做。\n\n有中文推广需求的项目，可以从我的链接启动，或直接私信我。\nhttp://app.rally.fun/ic/congge918",
+     "text_en": "",
+     "url": "https://x.com/congge918/status/2135636281027961234"
     }
    ]
   },
@@ -51098,7 +51129,7 @@
   {
    "slug": "manevia",
    "name": "Manevia",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Manevia",
    "official_handle": "",
@@ -51131,6 +51162,44 @@
      "url": "https://x.com/zx23884486/status/2135613234950668302"
     }
    ]
+  },
+  {
+   "slug": "osero",
+   "name": "Osero",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/OseroHQ",
+   "official_handle": "@OseroHQ",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-23T15:45:02+08:00",
+   "last_seen_iso": "2026-12-23T15:45:02+08:00",
+   "summary": "Osero 新项目首提：积分活动已上线，需存入资金参与，存得越久积分越多，全部持仓至少 100 美元才可领取奖励；帖中声明 Drops 只是积分点数、本身没有货币价值、不可售卖转让且不保证收益。官方号 @OseroHQ，帖中称其融资 1350 万美元，是为稳定币平台提供链上收益的 SDK 基础设施，原帖未给 ticker、CA 或参与入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004812",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-23T15:45:02+08:00",
+     "text_zh": "Osero 也上线了积分活动了\n\n这个是要存钱的\n\n存的越久，积分越多\n\n全部持仓 ≥100 美元，才可以领取奖励\n\n重要声明：Drops 只是积分点数，本身没有货币价值，不可售卖、转让，不保证收益\n\n@OseroHQ 融资 $13.5M ，是一个为稳定币平台提供链上收益的 SDK 基础设施",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2135642815677751807"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -51156,9 +51225,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia",
+   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero",
    "当前热度最高：airc（指数 64，16 次提及）",
-   "雷达累计追踪 814 个项目、2754 次有效提及（快照 2026-12-23 13:49）"
+   "雷达累计追踪 815 个项目、2758 次有效提及（快照 2026-12-23 15:50）"
   ]
  }
 }
