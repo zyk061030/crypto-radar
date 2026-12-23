@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-23T13:46:27+08:00",
+ "generated_at_iso": "2026-12-23T13:49:52+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -36583,7 +36583,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 28,
+   "score": 25,
    "mentions": 54,
    "authors": 19,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -51060,7 +51060,7 @@
   {
    "slug": "formeme",
    "name": "Formeme",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=Formeme",
    "official_handle": "",
@@ -51094,6 +51094,43 @@
      "url": "https://x.com/nineteen_888/status/2135612321712226542"
     }
    ]
+  },
+  {
+   "slug": "manevia",
+   "name": "Manevia",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Manevia",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-23T13:47:31+08:00",
+   "last_seen_iso": "2026-12-23T13:47:31+08:00",
+   "summary": "Manevia 新项目首提，转推称 Gate 已开放，申请入口 manevia.xyz 并称即将结束；原帖未给官方号、ticker、CA 或机制细节，参与前须经官方渠道核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Asahi |🚢EarnList OG",
+     "id": "@zx23884486"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004793",
+     "who_name": "Asahi |🚢EarnList OG",
+     "who_id": "@zx23884486",
+     "time": "2026-12-23T13:47:31+08:00",
+     "text_zh": "Manevia 新项目首提，转推称 Gate 已开放，申请入口 manevia.xyz 并称即将结束；原帖未给官方号、ticker、CA 或机制细节，参与前须经官方渠道核对入口。",
+     "text_en": "Gate is opened\n\nApply: https://manevia.xyz\n\nEnding soon.",
+     "url": "https://x.com/zx23884486/status/2135613234950668302"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -51119,9 +51156,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme",
+   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia",
    "当前热度最高：airc（指数 64，16 次提及）",
-   "雷达累计追踪 813 个项目、2753 次有效提及（快照 2026-12-23 13:46）"
+   "雷达累计追踪 814 个项目、2754 次有效提及（快照 2026-12-23 13:49）"
   ]
  }
 }
