@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-24T01:45:21+08:00",
+ "generated_at_iso": "2026-12-24T04:53:45+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -39709,7 +39709,7 @@
    "official_handle": "@meetmotes",
    "ticker": "$MOTES",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 52,
    "authors": 8,
    "first_seen_iso": "2026-11-07T09:13:13+08:00",
@@ -50662,12 +50662,12 @@
    "official_handle": "@AIRC_20",
    "ticker": "$airc",
    "ca": null,
-   "score": 81,
-   "mentions": 25,
-   "authors": 16,
+   "score": 84,
+   "mentions": 26,
+   "authors": 17,
    "first_seen_iso": "2026-12-22T23:44:04+08:00",
-   "last_seen_iso": "2026-12-24T01:32:40+08:00",
-   "summary": "airc 第 25 次提及：airc-agent NFT 总量 2100、免费 mint，在 Claude 里下指令铸到 Solana 钱包，约耗 7% 会话额度得 1 个；入口 airc20.com/mint。累计 25 次提及、16 人提及。",
+   "last_seen_iso": "2026-12-24T02:30:31+08:00",
+   "summary": "airc 第 26 次提及：airc-agent NFT 总量 2100、免费 mint，在 Claude 里下指令铸到 Solana 钱包，约耗 7% 会话额度得 1 个；入口 airc20.com/mint。累计 26 次提及、17 人提及。",
    "handles": [
     {
      "name": "0xTenson 美羊羊桑",
@@ -50732,6 +50732,10 @@
     {
      "name": "BMWmeta",
      "id": "@Eth_qing"
+    },
+    {
+     "name": "Asahi |🚢EarnList OG",
+     "id": "@zx23884486"
     }
    ],
    "tags": [
@@ -50964,6 +50968,15 @@
      "text_zh": "airc 第 25 次提及：airc-agent NFT 总量 2100、免费 mint，在 Claude 里下指令铸到 Solana 钱包，约耗 7% 会话额度得 1 个；入口 airc20.com/mint。",
      "text_en": "the first NFTs mined inside AI. airc-agent.\n\n2,100 SUPPLY. FREE MINT\n\nhow to mint: https://airc20.com/mint\nsay \"mint airc-agent to <sol wallet>\" in Claude\n\npaid in your AI usage:\n7% session limits ~20 min = 1 AIRC Agent",
      "url": "https://x.com/Eth_qing/status/2135790695155937445"
+    },
+    {
+     "id": "tg-978005010",
+     "who_name": "Asahi |🚢EarnList OG",
+     "who_id": "@zx23884486",
+     "time": "2026-12-24T02:30:31+08:00",
+     "text_zh": "airc 第 26 次提及：airc-agent NFT 总量 2100、免费 mint，在 Claude 里下指令铸到 Solana 钱包，约耗 7% 会话额度得 1 个；入口 airc20.com/mint。",
+     "text_en": "the first NFTs mined inside AI. airc-agent.\n\n2,100 SUPPLY. FREE MINT\n\nhow to mint: https://airc20.com/mint\nsay \"mint airc-agent to <sol wallet>\" in Claude\n\npaid in your AI usage:\n7% session limits ~20 min = 1 AIRC Agent",
+     "url": "https://x.com/zx23884486/status/2135805258425381212"
     }
    ]
   },
@@ -52582,7 +52595,7 @@
   {
    "slug": "sntc",
    "name": "sntc",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=sntc",
    "official_handle": "",
@@ -52616,6 +52629,42 @@
      "url": "https://x.com/zx23884486/status/2135793421180891558"
     }
    ]
+  },
+  {
+   "slug": "inkdivers",
+   "name": "inkdivers",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/inkdivers",
+   "official_handle": "@inkdivers",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-24T04:51:56+08:00",
+   "last_seen_iso": "2026-12-24T04:51:56+08:00",
+   "summary": "inkdivers 新项目首提：官方号 @inkdivers，入口 sonar.divers.ink/c/3spbjr/20810，回答问题后填入自己的 X handle 参与；原帖未给 ticker、CA、奖励或截止，参与前先经官方号核对入口、勿向陌生页面签名或付款。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
+    }
+   ],
+   "tags": [
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005025",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2026-12-24T04:51:56+08:00",
+     "text_zh": "inkdivers 新项目首提：官方号 @inkdivers，入口 sonar.divers.ink/c/3spbjr/20810，回答问题后填入自己的 X handle 参与；原帖未给 ticker、CA、奖励或截止，参与前先经官方号核对入口、勿向陌生页面签名或付款。",
+     "text_en": "Answer the questions provided, then go ahead and enter your X handle \n\nhttps://sonar.divers.ink/c/3spbjr/20810 @inkdivers",
+     "url": "https://x.com/Big_Ohms_/status/2135840850353488015"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -52631,7 +52680,7 @@
     "slug": "airc",
     "name": "airc",
     "archetype": "mint · agent-mint",
-    "focus_question": "airc 第 25 次提及：airc-agent NFT 总量 2100、免费 mint，在 Claude 里下指令铸到 Solana 钱包，约耗 7% 会话额度得 1 个；入口 airc20.com/mint。"
+    "focus_question": "airc 第 26 次提及：airc-agent NFT 总量 2100、免费 mint，在 Claude 里下指令铸到 Solana 钱包，约耗 7% 会话额度得 1 个；入口 airc20.com/mint。"
    },
    {
     "slug": "bibi-20",
@@ -52641,9 +52690,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：sntc",
+   "今日新上站项目：sntc、inkdivers",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 834 个项目、2836 次有效提及（快照 2026-12-24 01:45）"
+   "雷达累计追踪 835 个项目、2838 次有效提及（快照 2026-12-24 04:53）"
   ]
  }
 }
