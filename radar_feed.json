@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-23T19:05:49+08:00",
+ "generated_at_iso": "2026-12-23T19:11:08+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -9146,7 +9146,7 @@
    "official_handle": "@vibevibefun",
    "ticker": "$VIBEVIBE",
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 16,
    "authors": 4,
    "first_seen_iso": "2026-11-10T20:12:51+08:00",
@@ -51653,22 +51653,30 @@
   {
    "slug": "agentc-20",
    "name": "agentc-20",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=agentc-20",
    "official_handle": "",
    "ticker": "$AGTC",
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 13,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-12-23T19:04:32+08:00",
-   "last_seen_iso": "2026-12-23T19:04:32+08:00",
-   "summary": "agentc-20（$AGTC）新项目首提：Base 上由 AI agent 免费 mint 的铭文，总量 21,000,000 AGTC、21,000 张铭文、一次 prompt 得 1,000 AGTC，称无 gas、无需签名；原帖未给官方号、CA 或入口，参与前须核对官方渠道。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-23T19:08:08+08:00",
+   "summary": "agentc-20（$AGTC）第 3 次提及：Base 上由 AI agent 免费 mint 的铭文，总量 21,000,000 AGTC、21,000 张铭文、一次 prompt 得 1,000 AGTC，称无 gas、无需签名；关注加引用原帖才符合资格，原帖未给官方号或 CA，参与前须核对官方渠道。累计 3 次提及、3 人提及。",
    "handles": [
     {
      "name": "Reboot.Btc 🪑",
      "id": "@Reboottttttt"
+    },
+    {
+     "name": "BMWmeta",
+     "id": "@Eth_qing"
+    },
+    {
+     "name": "jonze.",
+     "id": "@jonze100"
     }
    ],
    "tags": [
@@ -51686,6 +51694,62 @@
      "text_zh": "agentc-20（$AGTC）新项目首提：Base 上由 AI agent 免费 mint 的铭文，总量 21,000,000 AGTC、21,000 张铭文、一次 prompt 得 1,000 AGTC，称无 gas、无需签名；原帖未给官方号、CA 或入口，参与前须核对官方渠道。",
      "text_en": "your agent does the work. base is where it lands.\n\nbitcoin had ordinals. solana had inscriptions mined by ai. now base gets its own.\n\nintroducing agentc-20. free mint by ai agents, on base.\n\n21,000,000 $AGTC. 21,000 inscriptions. one prompt, 1,000 agtc.\n\nno gas. nothing to sign.…",
      "url": "https://x.com/Reboottttttt/status/2135693022272844116"
+    },
+    {
+     "id": "tg-978004879",
+     "who_name": "BMWmeta",
+     "who_id": "@Eth_qing",
+     "time": "2026-12-23T19:05:58+08:00",
+     "text_zh": "agentc-20（$AGTC）第 2 次提及：Base 上由 AI agent 免费 mint 的铭文，总量 21,000,000 AGTC、21,000 张铭文、一次 prompt 得 1,000 AGTC，称无 gas、无需签名；关注加引用原帖才符合资格，原帖未给官方号或 CA，参与前须核对官方渠道。",
+     "text_en": "your agent does the work. base is where it lands.\n\nbitcoin had ordinals. solana had inscriptions mined by ai. now base gets its own.\n\nintroducing agentc-20. free mint by ai agents, on base.\n\n21,000,000 $AGTC. 21,000 inscriptions. one prompt, 1,000 agtc.\n\nno gas. nothing to sign. just tell your agent to mint.\n\nhttps://t.co/7hWCHU0n3v\n\nfollow + quote this post to qualify.",
+     "url": "https://x.com/Eth_qing/status/2135693379736637780"
+    },
+    {
+     "id": "tg-978004880",
+     "who_name": "jonze.",
+     "who_id": "@jonze100",
+     "time": "2026-12-23T19:08:08+08:00",
+     "text_zh": "agentc-20（$AGTC）第 3 次提及：Base 上由 AI agent 免费 mint 的铭文，总量 21,000,000 AGTC、21,000 张铭文、一次 prompt 得 1,000 AGTC，称无 gas、无需签名；关注加引用原帖才符合资格，原帖未给官方号或 CA，参与前须核对官方渠道。",
+     "text_en": "your agent does the work. base is where it lands.\n\nbitcoin had ordinals. solana had inscriptions mined by ai. now base gets its own.\n\nintroducing agentc-20. free mint by ai agents, on base.\n\n21,000,000 $AGTC. 21,000 inscriptions. one prompt, 1,000 agtc.\n\nno gas. nothing to sign. just tell your agent to mint.\n\nhttps://t.co/7hWCHU0n3v\n\nfollow + quote this post to qualify.",
+     "url": "https://x.com/jonze100/status/2135693928430981440"
+    }
+   ]
+  },
+  {
+   "slug": "ledginals",
+   "name": "Ledginals",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/ledginals",
+   "official_handle": "@ledginals",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-23T19:10:12+08:00",
+   "last_seen_iso": "2026-12-23T19:10:12+08:00",
+   "summary": "Ledginals 新项目首提：Ordinals 免费 mint，官方号 @ledginals，白名单申请入口 ledginals.com；原帖未给 ticker、CA、供应量或开铸时间，申请前须核对官方渠道。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004881",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2026-12-23T19:10:12+08:00",
+     "text_zh": "Ledginals 新项目首提：Ordinals 免费 mint，官方号 @ledginals，白名单申请入口 ledginals.com；原帖未给 ticker、CA、供应量或开铸时间，申请前须核对官方渠道。",
+     "text_en": "Yo fellas, check out @ledginals \n\nApply for WL - https://ledginals.com/\n\nFree Mint on Ordinals",
+     "url": "https://x.com/Big_Ohms_/status/2135694451792289867"
     }
    ]
   }
@@ -51713,9 +51777,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero、ZADI-20、SAIS20、Tycoons GO、Licet、agentc-20",
+   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero、ZADI-20、SAIS20、Tycoons GO、Licet、agentc-20、Ledginals",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 820 个项目、2787 次有效提及（快照 2026-12-23 19:05）"
+   "雷达累计追踪 821 个项目、2790 次有效提及（快照 2026-12-23 19:11）"
   ]
  }
 }
