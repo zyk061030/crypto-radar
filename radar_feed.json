@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-23T20:57:29+08:00",
+ "generated_at_iso": "2026-12-23T21:28:44+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -36592,7 +36592,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 20,
+   "score": 19,
    "mentions": 54,
    "authors": 19,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -51874,12 +51874,12 @@
    "official_handle": "@Bibi20dotcom",
    "ticker": null,
    "ca": null,
-   "score": 23,
-   "mentions": 7,
-   "authors": 6,
+   "score": 35,
+   "mentions": 12,
+   "authors": 8,
    "first_seen_iso": "2026-12-23T20:22:10+08:00",
-   "last_seen_iso": "2026-12-23T20:43:46+08:00",
-   "summary": "BIBI-20 第 7 次提及：方源 @aFangYuan 正在 mint BIBI-20，称其为 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom；原帖为账号验证帖，未给 ticker、CA、入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。累计 7 次提及、6 人提及。",
+   "last_seen_iso": "2026-12-23T21:10:54+08:00",
+   "summary": "BIBI-20 第 12 次提及：阿文Awen @awenwenfeng 正在 mint BIBI-20，称其为 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom；原帖为账号验证帖，未给 ticker、CA、入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。累计 12 次提及、8 人提及。",
    "handles": [
     {
      "name": "Reboot.Btc 🪑",
@@ -51904,6 +51904,14 @@
     {
      "name": "方源",
      "id": "@aFangYuan"
+    },
+    {
+     "name": "白日梦想家(｡･･｡)💤",
+     "id": "@timliu92"
+    },
+    {
+     "name": "阿文Awen 🕊️",
+     "id": "@awenwenfeng"
     }
    ],
    "tags": [
@@ -51973,6 +51981,51 @@
      "text_zh": "BIBI-20 第 7 次提及：方源 @aFangYuan 正在 mint BIBI-20，称其为 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom；原帖为账号验证帖，未给 ticker、CA、入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。",
      "text_en": "我正在 Mint @Bibi20dotcom 的「BSC 上第一个 AI 铭文」！\nI’m minting BIBI-20, “the first AI inscription on BSC.”\n\n账号验证 / Verifying @aFangYuan\nBIBI-293949B4A26548F7A631B4503D41F8A0",
      "url": "https://x.com/aFangYuan/status/2135717992055107853"
+    },
+    {
+     "id": "tg-978004923",
+     "who_name": "白日梦想家(｡･･｡)💤",
+     "who_id": "@timliu92",
+     "time": "2026-12-23T21:00:06+08:00",
+     "text_zh": "BIBI-20 第 8 次提及：白日梦想家 @timliu92 正在 mint BIBI-20，称其为 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom；原帖为账号验证帖，未给 ticker、CA、入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。",
+     "text_en": "我正在 Mint @Bibi20dotcom 的「BSC 上第一个 AI 铭文」！\nI’m minting BIBI-20, “the first AI inscription on BSC.”\n\n账号验证 / Verifying @timliu92\nBIBI-157252B540E646B4BD3EA3CBA68B13BF",
+     "url": "https://x.com/timliu92/status/2135722106356957611"
+    },
+    {
+     "id": "tg-978004925",
+     "who_name": "Reboot.Btc 🪑",
+     "who_id": "@Reboottttttt",
+     "time": "2026-12-23T21:01:12+08:00",
+     "text_zh": "BIBI-20 第 9 次提及：Reboot.Btc @Reboottttttt 正在 mint BIBI-20，称其为 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom；原帖为账号验证帖，未给 ticker、CA、入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。",
+     "text_en": "我正在 Mint @Bibi20dotcom 的「BSC 上第一个 AI 铭文」！\nI’m minting BIBI-20, “the first AI inscription on BSC.”\n\n账号验证 / Verifying @Reboottttttt\nBIBI-F738FE6487F1420482A3DA1F32D5C483",
+     "url": "https://x.com/Reboottttttt/status/2135722386536460641"
+    },
+    {
+     "id": "tg-978004930",
+     "who_name": "0xTenson 美羊羊桑",
+     "who_id": "@Ten1sion",
+     "time": "2026-12-23T21:05:53+08:00",
+     "text_zh": "BIBI-20 第 10 次提及：0xTenson 美羊羊桑 @Ten1sion 正在 mint BIBI-20，称其为 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom；原帖为账号验证帖，未给 ticker、CA、入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。",
+     "text_en": "我正在 Mint @Bibi20dotcom 的「BSC 上第一个 AI 铭文」！\nI’m minting BIBI-20, “the first AI inscription on BSC.”\n\n账号验证 / Verifying @ten1sion\nBIBI-A5E84E50B800402480AB017CA1BA44F1",
+     "url": "https://x.com/Ten1sion/status/2135723515987075207"
+    },
+    {
+     "id": "tg-978004932",
+     "who_name": "jonze.",
+     "who_id": "@jonze100",
+     "time": "2026-12-23T21:07:24+08:00",
+     "text_zh": "BIBI-20 第 11 次提及：jonze. @jonze100 正在 mint BIBI-20，称其为 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom；原帖为账号验证帖，未给 ticker、CA、入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。",
+     "text_en": "我正在 Mint @Bibi20dotcom 的「BSC 上第一个 AI 铭文」！\nI’m minting BIBI-20, “the first AI inscription on BSC.”\n\n账号验证 / Verifying @jonze100\nBIBI-A0512D9A88D3428A976173234DBC4C93",
+     "url": "https://x.com/jonze100/status/2135723941440139603"
+    },
+    {
+     "id": "tg-978004934",
+     "who_name": "阿文Awen 🕊️",
+     "who_id": "@awenwenfeng",
+     "time": "2026-12-23T21:10:54+08:00",
+     "text_zh": "BIBI-20 第 12 次提及：阿文Awen @awenwenfeng 正在 mint BIBI-20，称其为 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom；原帖为账号验证帖，未给 ticker、CA、入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。",
+     "text_en": "我正在 Mint @Bibi20dotcom 的「BSC 上第一个 AI 铭文」！\nI’m minting BIBI-20, “the first AI inscription on BSC.”\n\n账号验证 / Verifying @awenwenfeng\nBIBI-A07BF3DE4D2C44F499EC3FC6E08E2D82\n```",
+     "url": "https://x.com/awenwenfeng/status/2135724825339633920"
     }
    ]
   },
@@ -52091,7 +52144,7 @@
   {
    "slug": "trumpcoin",
    "name": "TRUMPCOIN",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=TRUMPCOIN",
    "official_handle": "",
@@ -52125,6 +52178,44 @@
      "url": "https://x.com/RK_Bitcoin/status/2135721075086623074"
     }
    ]
+  },
+  {
+   "slug": "pqcx",
+   "name": "pqcx",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=pqcx",
+   "official_handle": "",
+   "ticker": null,
+   "ca": "0x6ba2c0d88a62587589cea845a085b8feb241842d",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-23T21:27:39+08:00",
+   "last_seen_iso": "2026-12-23T21:27:39+08:00",
+   "summary": "pqcx（pqcx.fun）新项目首提：就叫19 称其为 X Layer 链上首个通过平台买卖全经量子认证的发射台，并给出 token 页与 CA 0x6ba2c0d88a62587589cea845a085b8feb241842d；原帖未给官方号与 ticker，量子认证说法未经官方核实，交易前先经官方渠道核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "就叫19",
+     "id": "@nineteen_888"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004939",
+     "who_name": "就叫19",
+     "who_id": "@nineteen_888",
+     "time": "2026-12-23T21:27:39+08:00",
+     "text_zh": "通过平台买卖全是量子认证的发射台\n\nxlayer  链 真正意义上的第一个吧！！\n\nhttps://pqcx.fun/token/0x6ba2c0d88a62587589cea845a085b8feb241842d",
+     "text_en": "",
+     "url": "https://x.com/nineteen_888/status/2135729043177931206"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -52143,16 +52234,16 @@
     "focus_question": "airc 第16次提及：博主复盘零撸 mint，称单账号可打满 30 个、零铸造费且 gas 由项目方承担，最高约 0.2 SOL 一张，自己获利约 100U 后卖出；官方号 @AIRC_20。"
    },
    {
-    "slug": "agentc-20",
-    "name": "agentc-20",
-    "archetype": "mint · agent-mint",
-    "focus_question": "agentc-20 第 8 次提及：Base 上由 AI Agent 免费 mint 的铭文协议，总量 21,000,000 枚 AGTC、21,000 张铭文、一次 prompt 得 1,000 枚，称无 gas、无需签名；官方号 @agentc_20、入口 agentc20.com（第 7 次给出），原帖未给 CA，参与前先核对官方渠道。"
+    "slug": "bibi-20",
+    "name": "BIBI-20",
+    "archetype": "mint · early",
+    "focus_question": "BIBI-20 第 12 次提及：阿文Awen @awenwenfeng 正在 mint BIBI-20，称其为 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom；原帖为账号验证帖，未给 ticker、CA、入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero、ZADI-20、SAIS20、Tycoons GO、Licet、agentc-20、Ledginals、0G、BIBI-20、onfuzzy、ink20、dogfers、TRUMPCOIN",
+   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero、ZADI-20、SAIS20、Tycoons GO、Licet、agentc-20、Ledginals、0G、BIBI-20、onfuzzy、ink20、dogfers、TRUMPCOIN、pqcx",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 827 个项目、2808 次有效提及（快照 2026-12-23 20:57）"
+   "雷达累计追踪 828 个项目、2814 次有效提及（快照 2026-12-23 21:28）"
   ]
  }
 }
