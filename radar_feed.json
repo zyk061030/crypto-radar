@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-23T13:43:48+08:00",
+ "generated_at_iso": "2026-12-23T13:46:27+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -51021,7 +51021,7 @@
   {
    "slug": "vperp",
    "name": "VPERP",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/Vperp_io",
    "official_handle": "@Vperp_io",
@@ -51056,6 +51056,44 @@
      "url": "https://x.com/_mlnbro/status/2135611690851205147"
     }
    ]
+  },
+  {
+   "slug": "formeme",
+   "name": "Formeme",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=Formeme",
+   "official_handle": "",
+   "ticker": null,
+   "ca": "0x77c7d5aeb34937a5cb71e65674f79abd14824444",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-23T13:43:50+08:00",
+   "last_seen_iso": "2026-12-23T13:43:50+08:00",
+   "summary": "高风险：Formeme 新项目首提，博主称其新底池第一个代币为奥利给、属华语 Meme 币，并给出 CA 0x77c7d5aeb34937a5cb71e65674f79abd14824444；原帖未给官方号、ticker 或参与入口，机制与底池细节未核实，Meme 币波动与流动性风险高，交易前须经官方渠道核对 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "就叫19",
+     "id": "@nineteen_888"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004792",
+     "who_name": "就叫19",
+     "who_id": "@nineteen_888",
+     "time": "2026-12-23T13:43:50+08:00",
+     "text_zh": "Formeme 新底池  快手\n\n第一个代币  奥利给\n\n这不是华语的屎币吗？ 没人？？\n\n0x77c7d5aeb34937a5cb71e65674f79abd14824444",
+     "text_en": "",
+     "url": "https://x.com/nineteen_888/status/2135612321712226542"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -51081,9 +51119,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP",
+   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme",
    "当前热度最高：airc（指数 64，16 次提及）",
-   "雷达累计追踪 812 个项目、2752 次有效提及（快照 2026-12-23 13:43）"
+   "雷达累计追踪 813 个项目、2753 次有效提及（快照 2026-12-23 13:46）"
   ]
  }
 }
