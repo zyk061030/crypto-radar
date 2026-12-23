@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-23T18:01:36+08:00",
+ "generated_at_iso": "2026-12-23T19:05:49+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -12303,7 +12303,7 @@
    "official_handle": "@AlphioAI",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 3,
    "mentions": 4,
    "authors": 3,
    "first_seen_iso": "2026-11-29T09:23:07+08:00",
@@ -48488,7 +48488,7 @@
    "official_handle": "@PumpMindAi",
    "ticker": "$MIND",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-19T22:29:02+08:00",
@@ -48780,7 +48780,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-20T18:33:10+08:00",
@@ -48818,7 +48818,7 @@
    "official_handle": "@RallyOnChain",
    "ticker": null,
    "ca": null,
-   "score": 12,
+   "score": 9,
    "mentions": 4,
    "authors": 4,
    "first_seen_iso": "2026-12-20T18:35:12+08:00",
@@ -48894,7 +48894,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-20T18:59:07+08:00",
@@ -48931,7 +48931,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-20T19:00:06+08:00",
@@ -51219,12 +51219,12 @@
    "official_handle": "",
    "ticker": "$ZADI",
    "ca": null,
-   "score": 78,
-   "mentions": 22,
-   "authors": 19,
+   "score": 94,
+   "mentions": 24,
+   "authors": 21,
    "first_seen_iso": "2026-12-23T15:53:51+08:00",
-   "last_seen_iso": "2026-12-23T17:32:18+08:00",
-   "summary": "ZADI-20 第 22 次提及：Chuk$ 转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com，参与前须经官方渠道核对。累计 22 次提及、19 人提及。",
+   "last_seen_iso": "2026-12-23T18:07:03+08:00",
+   "summary": "ZADI-20 第 24 次提及：PigCanFly 转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石、无需矿机，帖中附 mint 模拟演示；原帖未给官方号或 CA，铸造入口见此前提及的 zadi-20.com 且此前称排队极长，参与前须经官方渠道核对。累计 24 次提及、21 人提及。",
    "handles": [
     {
      "name": "Mojito",
@@ -51301,6 +51301,14 @@
     {
      "name": "Chuk$",
      "id": "@0xdonchuks"
+    },
+    {
+     "name": "frank",
+     "id": "@Gunzvzz"
+    },
+    {
+     "name": "PigCanFly",
+     "id": "@pigcanfly1001"
     }
    ],
    "tags": [
@@ -51507,6 +51515,24 @@
      "text_zh": "ZADI-20 第 22 次提及：Chuk$ 转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com，参与前须经官方渠道核对。",
      "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
      "url": "https://x.com/0xdonchuks/status/2135669807940837613"
+    },
+    {
+     "id": "tg-978004865",
+     "who_name": "frank",
+     "who_id": "@Gunzvzz",
+     "time": "2026-12-23T18:04:06+08:00",
+     "text_zh": "ZADI-20 第 23 次提及：frank 转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石、无需矿机，帖中附 mint 模拟演示；原帖未给官方号或 CA，铸造入口见此前提及的 zadi-20.com 且此前称排队极长，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/Gunzvzz/status/2135677812413501884"
+    },
+    {
+     "id": "tg-978004866",
+     "who_name": "PigCanFly",
+     "who_id": "@pigcanfly1001",
+     "time": "2026-12-23T18:07:03+08:00",
+     "text_zh": "ZADI-20 第 24 次提及：PigCanFly 转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石、无需矿机，帖中附 mint 模拟演示；原帖未给官方号或 CA，铸造入口见此前提及的 zadi-20.com 且此前称排队极长，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/pigcanfly1001/status/2135678562309165227"
     }
    ]
   },
@@ -51588,7 +51614,7 @@
   {
    "slug": "licet",
    "name": "Licet",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=Licet",
    "official_handle": "",
@@ -51623,6 +51649,45 @@
      "url": "https://x.com/btc2ai/status/2135676749078049222"
     }
    ]
+  },
+  {
+   "slug": "agentc-20",
+   "name": "agentc-20",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=agentc-20",
+   "official_handle": "",
+   "ticker": "$AGTC",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-23T19:04:32+08:00",
+   "last_seen_iso": "2026-12-23T19:04:32+08:00",
+   "summary": "agentc-20（$AGTC）新项目首提：Base 上由 AI agent 免费 mint 的铭文，总量 21,000,000 AGTC、21,000 张铭文、一次 prompt 得 1,000 AGTC，称无 gas、无需签名；原帖未给官方号、CA 或入口，参与前须核对官方渠道。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Reboot.Btc 🪑",
+     "id": "@Reboottttttt"
+    }
+   ],
+   "tags": [
+    "mint",
+    "agent-mint",
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004878",
+     "who_name": "Reboot.Btc 🪑",
+     "who_id": "@Reboottttttt",
+     "time": "2026-12-23T19:04:32+08:00",
+     "text_zh": "agentc-20（$AGTC）新项目首提：Base 上由 AI agent 免费 mint 的铭文，总量 21,000,000 AGTC、21,000 张铭文、一次 prompt 得 1,000 AGTC，称无 gas、无需签名；原帖未给官方号、CA 或入口，参与前须核对官方渠道。",
+     "text_en": "your agent does the work. base is where it lands.\n\nbitcoin had ordinals. solana had inscriptions mined by ai. now base gets its own.\n\nintroducing agentc-20. free mint by ai agents, on base.\n\n21,000,000 $AGTC. 21,000 inscriptions. one prompt, 1,000 agtc.\n\nno gas. nothing to sign.…",
+     "url": "https://x.com/Reboottttttt/status/2135693022272844116"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -51632,7 +51697,7 @@
     "slug": "zadi-20",
     "name": "ZADI-20",
     "archetype": "mint · early",
-    "focus_question": "ZADI-20 第 22 次提及：Chuk$ 转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com，参与前须经官方渠道核对。"
+    "focus_question": "ZADI-20 第 24 次提及：PigCanFly 转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石、无需矿机，帖中附 mint 模拟演示；原帖未给官方号或 CA，铸造入口见此前提及的 zadi-20.com 且此前称排队极长，参与前须经官方渠道核对。"
    },
    {
     "slug": "airc",
@@ -51648,9 +51713,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero、ZADI-20、SAIS20、Tycoons GO、Licet",
-   "当前热度最高：ZADI-20（指数 78，22 次提及）",
-   "雷达累计追踪 819 个项目、2784 次有效提及（快照 2026-12-23 18:01）"
+   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero、ZADI-20、SAIS20、Tycoons GO、Licet、agentc-20",
+   "当前热度最高：ZADI-20（指数 94，24 次提及）",
+   "雷达累计追踪 820 个项目、2787 次有效提及（快照 2026-12-23 19:05）"
   ]
  }
 }
