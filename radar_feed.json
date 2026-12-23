@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-23T08:25:40+08:00",
+ "generated_at_iso": "2026-12-23T13:33:14+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -3286,12 +3286,12 @@
    "official_handle": "@OrdVibeHQ",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 6,
+   "score": 3,
+   "mentions": 7,
    "authors": 5,
    "first_seen_iso": "2026-12-07T11:41:36+08:00",
-   "last_seen_iso": "2026-12-19T00:15:28+08:00",
-   "summary": "Vibe Coders 新项目首提：比特币开源抗量子加锁工具（Dev @OrdVibeHQ / @ItsSmokeDev），第一波 150 张免费 mint 已打完、ord.net 地板 45000 sats（约 21U）；第二波 2850 张 12 月 16 日凌晨 1 点开打，持有第一波有白单；官网 ordvibehq.com。二姐（@erjie22）12/08 10:44 第 2 次提及（新提及者）：10 个 GTD 白单名额抽给粉丝（每钱包 2 个代币，关注 @OrdVibeHQ 与 @erjie22 并留言参与）；同一系列可在 BTC 与 Robinhood 两链二选一 mint、Robinhood 版可销毁换成 BTC 铭文（入口 ordvibehq.com/wl）；每枚盖父铭文 #126739508 印章防伪；Wave 01 持有人每枚送 1 个空投加 1 个 GTD 白单；团队在做格斗游戏 VIBE PRIME 3D。Vibe Coders 第 3 次提及：第二波共 2850 个免费铸造（比特币主链 ord.net 1850 个、Robinhood 链 OpenSea 1000 个，二选一），白名单 12 月 15 日 23:00 先打、公开铸造 12 月 16 日 00:00 开、每钱包最多 3 个；铸造价 0，比特币侧需付 ord.net 固定 2000 聪平台费加矿工费；多位博主在抽第二波 GTD 白名单。累计 3 次提及、3 人提及。Vibe Coders 第 6 次提及（官方号 @OrdVibeHQ）：免费 mint 已开，已铸 709/1000、地板价约 3 美元；入口 ordvibehq.com/mint#mint-console，先玩游戏过反机器人测试再输验证码铸造，二级在 OpenSea（vibe-coders-genesis）；原帖未给 ticker 与合约地址。",
+   "last_seen_iso": "2026-12-23T10:14:46+08:00",
+   "summary": "Vibe Coders 新项目首提：比特币开源抗量子加锁工具（Dev @OrdVibeHQ / @ItsSmokeDev），第一波 150 张免费 mint 已打完、ord.net 地板 45000 sats（约 21U）；第二波 2850 张 12 月 16 日凌晨 1 点开打，持有第一波有白单；官网 ordvibehq.com。二姐（@erjie22）12/08 10:44 第 2 次提及（新提及者）：10 个 GTD 白单名额抽给粉丝（每钱包 2 个代币，关注 @OrdVibeHQ 与 @erjie22 并留言参与）；同一系列可在 BTC 与 Robinhood 两链二选一 mint、Robinhood 版可销毁换成 BTC 铭文（入口 ordvibehq.com/wl）；每枚盖父铭文 #126739508 印章防伪；Wave 01 持有人每枚送 1 个空投加 1 个 GTD 白单；团队在做格斗游戏 VIBE PRIME 3D。Vibe Coders 第 3 次提及：第二波共 2850 个免费铸造（比特币主链 ord.net 1850 个、Robinhood 链 OpenSea 1000 个，二选一），白名单 12 月 15 日 23:00 先打、公开铸造 12 月 16 日 00:00 开、每钱包最多 3 个；铸造价 0，比特币侧需付 ord.net 固定 2000 聪平台费加矿工费；多位博主在抽第二波 GTD 白名单。累计 3 次提及、3 人提及。Vibe Coders 第 7 次提及（官方号 @OrdVibeHQ）：二姐称昨晚 BTC 上免费平头哥空投仅质押石头账户可得，自己今日又获得永久刻在比特币主网纪念荣誉墙上的身份；项目方此前称主网收尾后给 185 名玩家与合作社区留小惊喜，博主推测该纪念墙即惊喜本身，后续是否有实在福利未明。原帖 https://x.com/erjie22/status/2135559703753339382 。",
    "handles": [
     {
      "name": "xxlb_",
@@ -3378,6 +3378,15 @@
      "text_zh": "Vibe Coders 第 6 次提及（官方号 @OrdVibeHQ）：免费 mint 已开，已铸 709/1000、地板价约 3 美元；入口 ordvibehq.com/mint#mint-console，先玩游戏过反机器人测试再输验证码铸造，二级在 OpenSea（vibe-coders-genesis）；原帖未给 ticker 与合约地址。",
      "text_en": "time sensitive ‼️\n\nmint this for free, floor price is currently $3\n709/1000 minted\n\nhow to mint:\n\n- goto: https://ordvibehq.com/mint#mint-console\n- play the game to pass the anti-bot test\n- enter the captcha and mint.\n\nopensea: https://opensea.io/collection/vibe-coders-genesis",
      "url": "https://x.com/jonze100/status/2133959334933754302"
+    },
+    {
+     "id": "tg-978004752",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-23T10:14:46+08:00",
+     "text_zh": "昨天晚上那个 BTC 上免费拿平头哥的空投的，我发现只有质押石头的号有。\n\n看来是又来一波利好了。我的一部分石头一直拿着，是因为黑马还没上线，我不太着急，想着先吃几波利好。\n\n还真让人吃到了，今天又拿到了一个身份，永久刻在比特币主网上的纪念荣誉墙。\n\n我没记错的话，@OrdVibeHQ 项目方说过等比特币主网这边收尾后，会给参与的 185 名玩家和合作社区留一个“小惊喜”。\n\n如果是这样的话，这面链上纪念墙大概率就是那个惊喜本身了。\n\n唯一可惜的是它和石头他们不是一个系列的，它单打独斗，在这样的行情下，有点难。\n\n这个项目能不能破圈很重要。快点破吧，同样希望这个惊喜后续有点实在的福利。",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2135559703753339382"
     }
    ]
   },
@@ -5137,7 +5146,7 @@
    "official_handle": "@agenxbnb",
    "ticker": "$AGENX",
    "ca": "0x911f646a2D32Ac424f33caCab20D4d0c836B17a5",
-   "score": 4,
+   "score": 3,
    "mentions": 12,
    "authors": 1,
    "first_seen_iso": "2026-12-06T08:53:11+08:00",
@@ -9137,12 +9146,12 @@
    "official_handle": "@vibevibefun",
    "ticker": "$VIBEVIBE",
    "ca": null,
-   "score": 3,
-   "mentions": 15,
+   "score": 6,
+   "mentions": 16,
    "authors": 4,
    "first_seen_iso": "2026-11-10T20:12:51+08:00",
-   "last_seen_iso": "2026-12-20T19:06:06+08:00",
-   "summary": "vibevibefun（@vibevibefun）公售细节出来了：总共只募 $300k，其中 $200k 进流动性；发售 FDV $6M，上线 $7.5M；要 KYC，通过就能参加，周四 11-12 开卖。注册方式说今天公布，刚才查了还没出，今晚盯着，有链接第一时间告诉你，KYC 可以先备着。AKAKAY.eth（@AKAKAY04）11/10 20:12 发帖挖出（第 1 次提及）。流星 11/10 20:53 第 2 次提及：$VIBEVIBE 这周四（11 月 12 日）公售，需要 KYC，具体细节还没有公布；公售估值 600W，TGE 起始估值 750W；计划募 30W，拿 20W 去加池，公售份额发币时全解锁；这个项目内测已经几个月了，博主搞了一批号冲空投和 NFT。XXLB（@xxlb_）11/10 22:09 在「11.10 土狗节目单」第 3 次提及：11/12 vibe vibe 公售，前 Seedify 团队做的 Robinhood 链发射台，募 30 万 U（其中 20 万进池子），发售估值 600 万、上线 750 万 U，要 KYC。melo₿oy｜甜瓜男孩（@_mlnbro）11/11 07:49 第 4 次提及：公售页已上线，2026-11-12 21:00 开售，需 KYC。币天天（@xiaofeilong99）11/11 10:13 在 Alpha 日报第 5 次提及：公售登记已开放，分配为社区 47.5%、$SPARK 持有人 25%、公售 5%、测试网 5%，公售 600 万 FDV、TGE 750 万 FDV，公售份额 TGE 基本全解锁。spark🌟（@spark888）11/11 17:29 第 6 次提及：公售细节——明晚 2026-11-12 21:00 开售，公售价 $0.006（600 万 FDV），TGE 按 750 万 FDV 起；代币经济学：公售 5%、生态增长 1.8%（TGE 释放 20%）、SPARK 持有人 25%（TGE 100% 释放，快照尚未做）；参加需 KYC；NFT 待 TGE 后开启。星辰（@xinchne_eth）11/11 21:18 第 7 次提及（与 Squeekchain 第 15 次同一条推文）：$VIBEVIBE 公售 2026-11-12 21:00 开，总量 10 亿、发售按 600 万估值、开盘 750 万；可以先登记意向，不用先付钱也不用白名单；买完再 KYC，公售部分开盘全部解锁；TGE 还要等 Uniswap 过 hooks，具体日期未定；测网还开着，官方说测网用户能拿 5% 供给；入口 vibevibe.fun。Joeyyy（@0xLittlejoey）12/03 05:13 第 8 次提及：转推 $VIBEVIBE 公售白名单活动——质押 $1,000 以上并分享质押卡，可抢 250 个免费 WL，质押截止 13:00 UTC（北京时间 21:00）。zhiluo（@zhiluo12138）12/03 13:39 第 9 次提及（新提及者）：已认购 1000 美元，Rare 档暂列前 12%。每日空投（@yujuhao）12/03 18:48 第 10 次提及（新提及者）：第一季玩家可领取密封盒子。每日空投（@yujuhao）12/09 14:20 第 11 次提及：第 2 赛季开启，常规排行榜奖励为代币总量 1%、公会榜 0.5%（公会前 50 名重点奖励），本周上线钱包提交系统，可申领第 1、2 赛季奖励。累计 11 次提及、10 人提及。官方号 @vibevibefun（出自原帖）。ticker $VIBEVIBE，无 CA。vibevibefun 第 15 次提及：$VIBEVIBE 公售已结束，超募退款将于明日（2026-12-21）自动退回付款钱包、无需领取，TGE 准备工作即将公布；原帖正文被截断，未给 CA，退款与 TGE 以官方渠道为准、勿点仿冒领取页。",
+   "last_seen_iso": "2026-12-23T09:00:04+08:00",
+   "summary": "vibevibefun（@vibevibefun）公售细节出来了：总共只募 $300k，其中 $200k 进流动性；发售 FDV $6M，上线 $7.5M；要 KYC，通过就能参加，周四 11-12 开卖。注册方式说今天公布，刚才查了还没出，今晚盯着，有链接第一时间告诉你，KYC 可以先备着。AKAKAY.eth（@AKAKAY04）11/10 20:12 发帖挖出（第 1 次提及）。流星 11/10 20:53 第 2 次提及：$VIBEVIBE 这周四（11 月 12 日）公售，需要 KYC，具体细节还没有公布；公售估值 600W，TGE 起始估值 750W；计划募 30W，拿 20W 去加池，公售份额发币时全解锁；这个项目内测已经几个月了，博主搞了一批号冲空投和 NFT。XXLB（@xxlb_）11/10 22:09 在「11.10 土狗节目单」第 3 次提及：11/12 vibe vibe 公售，前 Seedify 团队做的 Robinhood 链发射台，募 30 万 U（其中 20 万进池子），发售估值 600 万、上线 750 万 U，要 KYC。melo₿oy｜甜瓜男孩（@_mlnbro）11/11 07:49 第 4 次提及：公售页已上线，2026-11-12 21:00 开售，需 KYC。币天天（@xiaofeilong99）11/11 10:13 在 Alpha 日报第 5 次提及：公售登记已开放，分配为社区 47.5%、$SPARK 持有人 25%、公售 5%、测试网 5%，公售 600 万 FDV、TGE 750 万 FDV，公售份额 TGE 基本全解锁。spark🌟（@spark888）11/11 17:29 第 6 次提及：公售细节——明晚 2026-11-12 21:00 开售，公售价 $0.006（600 万 FDV），TGE 按 750 万 FDV 起；代币经济学：公售 5%、生态增长 1.8%（TGE 释放 20%）、SPARK 持有人 25%（TGE 100% 释放，快照尚未做）；参加需 KYC；NFT 待 TGE 后开启。星辰（@xinchne_eth）11/11 21:18 第 7 次提及（与 Squeekchain 第 15 次同一条推文）：$VIBEVIBE 公售 2026-11-12 21:00 开，总量 10 亿、发售按 600 万估值、开盘 750 万；可以先登记意向，不用先付钱也不用白名单；买完再 KYC，公售部分开盘全部解锁；TGE 还要等 Uniswap 过 hooks，具体日期未定；测网还开着，官方说测网用户能拿 5% 供给；入口 vibevibe.fun。Joeyyy（@0xLittlejoey）12/03 05:13 第 8 次提及：转推 $VIBEVIBE 公售白名单活动——质押 $1,000 以上并分享质押卡，可抢 250 个免费 WL，质押截止 13:00 UTC（北京时间 21:00）。zhiluo（@zhiluo12138）12/03 13:39 第 9 次提及（新提及者）：已认购 1000 美元，Rare 档暂列前 12%。每日空投（@yujuhao）12/03 18:48 第 10 次提及（新提及者）：第一季玩家可领取密封盒子。每日空投（@yujuhao）12/09 14:20 第 11 次提及：第 2 赛季开启，常规排行榜奖励为代币总量 1%、公会榜 0.5%（公会前 50 名重点奖励），本周上线钱包提交系统，可申领第 1、2 赛季奖励。累计 11 次提及、10 人提及。官方号 @vibevibefun（出自原帖）。ticker $VIBEVIBE，无 CA。vibevibefun 第 16 次提及（官方号 @vibevibefun）：博主称快 TGE 了，TGE 时间定在新年第二周（未给确切日期），自己仍每天玩三把游戏、空投随缘；未给 CA，TGE 以官方渠道为准、勿点仿冒领取页。",
    "handles": [
     {
      "name": "AKAKAY04",
@@ -9328,6 +9337,15 @@
      "text_zh": "vibevibefun 第 15 次提及：$VIBEVIBE 公售已结束，超募退款将于明日（2026-12-21）自动退回付款钱包、无需领取，TGE 准备工作即将公布；原帖正文被截断，未给 CA，退款与 TGE 以官方渠道为准、勿点仿冒领取页。",
      "text_en": "$VIBEVIBE sale closed, vibe vibers 🫶\n\nthank you!! every one of you showed up!\n\nthis is just the beginning.\n\nwhat's next:\n\n→ overflow refunds go out next tomorrow, straight to the wallet you paid from. nothing to claim\n\n→ the TGE preparation gets announced very soon\n\n→ getting…",
      "url": "https://x.com/0xLittlejoey/status/2134606243327279315"
+    },
+    {
+     "id": "tg-978004735",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-23T09:00:04+08:00",
+     "text_zh": "vibe @vibevibefun 快 TGE 了\n\nTGE 时间：定在新年第二周\n\n这个项目，我还是每天三把游戏玩着\n\n现在有没有空投，都随缘了\n\n看来年后真的要去找份工作谋生了",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2135540904874398047"
     }
    ]
   },
@@ -12081,12 +12099,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
+   "score": 3,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-29T14:27:08+08:00",
-   "last_seen_iso": "2026-11-29T14:27:08+08:00",
-   "summary": "BULK 是新项目：交易平台 Traders S1 挑战赛提醒。每日空投（@yujuhao）11/29 14:27 发帖挖出（第 1 次提及，雷达首次收录）：新挑战者系列排名已更新，S1 赛季即将结束，冲刺前 100 名、抓紧最后时间，查询排名入口 https://app.bulk.trade/challenger，官网 app.bulk.trade。原帖未点名项目官方账号，卡片链接走 X 搜索、不编造。无 ticker / CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-23T12:15:01+08:00",
+   "summary": "BULK 是新项目：交易平台 Traders S1 挑战赛提醒。每日空投（@yujuhao）11/29 14:27 发帖挖出（第 1 次提及，雷达首次收录）：新挑战者系列排名已更新，S1 赛季即将结束，冲刺前 100 名、抓紧最后时间，查询排名入口 https://app.bulk.trade/challenger，官网 app.bulk.trade。原帖未点名项目官方账号，卡片链接走 X 搜索、不编造。无 ticker / CA。累计 1 次提及、1 人提及。BULK 第2次提及：圣诞奖励活动剩余2天多，总奖池10万美元，圣诞节当天以USDC发放，参与门槛为活动期间累计交易额至少10万美元；原帖未给官方号、ticker或CA，ticker按历史为null，补交易额前先经官方渠道核对活动规则。",
    "handles": [
     {
      "name": "yujuhao",
@@ -12105,6 +12123,15 @@
      "text_zh": "📢 BULK Traders S1 挑战赛提醒 \n\n新挑战者系列排名已更新\n\nS1 赛季即将结束\n\n👀 冲刺前 100 名，抓紧最后时间！ \n\n🔗 查询排名：https://app.bulk.trade/challenger \n\n快去查一下自己当前名次！",
      "text_en": "BULK｜交易平台 Traders S1 挑战赛提醒：新挑战者系列排名已更新，S1 赛季即将结束，冲刺前 100 名、抓紧最后时间，查询排名入口 https://app.bulk.trade/challenger",
      "url": "https://x.com/yujuhao/status/2126925877502001539"
+    },
+    {
+     "id": "tg-978004774",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-23T12:15:01+08:00",
+     "text_zh": "BULK 也有个圣诞奖励活动\n\n还剩下 2天多的时间可以参与\n\n总奖池有 10万美元，圣诞那天发放\n\n发放时间：圣诞节当天以 USDC 发放\n\n参与门槛：活动期间累计交易额 ≥10 万美元\n\n本来就有在刷的，可以看一下\n\n交易额不够的话，可以补一点",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2135589967514714328"
     }
    ]
   },
@@ -12167,7 +12194,7 @@
    "official_handle": "",
    "ticker": "$DG",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-11-29T11:59:17+08:00",
@@ -14494,12 +14521,12 @@
    "official_handle": "@secretwiz_rgb",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 16,
+   "score": 6,
+   "mentions": 17,
    "authors": 4,
    "first_seen_iso": "2026-11-26T05:54:09+08:00",
-   "last_seen_iso": "2026-12-23T06:31:18+08:00",
-   "summary": "【高风险】SecretWiz 是新项目：RGB 像素巫师 UDA NFT，白名单免费铸预告 11/28，官网 secretwiz.xyz 已开放白名单登记。观心☯️（@8x8x8_x）11/26 05:54 在 BTC 生态日报 No.057 里发帖挖出（第 1 次提及，雷达首次收录）。⚠️ 混淆警示：日报明确警告切勿与 Shielded Wizards（@ShieldedWizBTC）混淆，称其为山寨新盘；参与前务必核对官方账号 @secretwiz_rgb 与官网 secretwiz.xyz。官方账号 @secretwiz_rgb（日报点名），卡片链接直链官方号。无 ticker / CA。第 2、3 次提及已随攒批计入。二姐（@erjie22）12/02 20:01 第 4 次提及：打 SecretWiz 需用 MASKED 钱包把公开余额转入 RGB 余额，公售 3u＋封装费 1.5u，入口 maskedwallet.com/rgb/launchpad/secretwiz。LiuXing（@ETH116688）12/02 20:39 第 5 次提及（新提及者）：开铸前 20 多分钟提醒——充值到 MASKED 钱包，别忘了同步区块、转入 RGB 余额，mint 直达链接 maskedwallet.com/rgb/launchpad/secretwiz。Cloris牛输记（@CLORIS88888）12/03 03:06 第 6 次提及已随攒批计入。观心☯️（@8x8x8_x）12/03 07:33 在 BTC 生态日报 No.064 里第 7 次提及：SecretWiz 已在 MASKED 开铸，4888 张、每钱包最多 2 张。LiuXing（@ETH116688）12/03 07:50 第 8 次提及：mint 只剩几百个，$WIZ 按稀有度分配——巫师越稀有、分配越多。LiuXing（@ETH116688）12/03 23:07 第 9 次提及：$WIZ 空投额度查询已开放，secretwiz.xyz 可查分配，MASKED NFT 市场已开。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 10 次提及：已售罄（12/3 14:39，4,888 张铸完），Grimoire 已上线，可查特质、稀有度与 $WIZ 份额；总量 2100 万枚、90% 按稀有度分给持有人。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 11 次提及：$WIZ 快照定在 2026-12-15 13:00 UTC（北京 21:00），按快照时持有的 SecretWiz NFT 算份额、可查预计份额，领取未开。累计 11 次提及、4 人提及。SecretWiz 第16次提及：WIZ 领取窗口定档北京时间 12月29日 21:00 至 1月1日 09:00 共 60 小时，在 MASKED 领取，公募奖励自动合并进额度，逾期未领并入公募补 WIZ/USDT 流动性；开领前做最终快照，期间转移或卖掉巫师不计入原钱包额度；公募已认购约 200.26 万枚、57 人、约占 47.7%，官方号 @secretwiz_rgb，ticker 按历史为 null、无 CA。",
+   "last_seen_iso": "2026-12-23T11:39:32+08:00",
+   "summary": "【高风险】SecretWiz 是新项目：RGB 像素巫师 UDA NFT，白名单免费铸预告 11/28，官网 secretwiz.xyz 已开放白名单登记。观心☯️（@8x8x8_x）11/26 05:54 在 BTC 生态日报 No.057 里发帖挖出（第 1 次提及，雷达首次收录）。⚠️ 混淆警示：日报明确警告切勿与 Shielded Wizards（@ShieldedWizBTC）混淆，称其为山寨新盘；参与前务必核对官方账号 @secretwiz_rgb 与官网 secretwiz.xyz。官方账号 @secretwiz_rgb（日报点名），卡片链接直链官方号。无 ticker / CA。第 2、3 次提及已随攒批计入。二姐（@erjie22）12/02 20:01 第 4 次提及：打 SecretWiz 需用 MASKED 钱包把公开余额转入 RGB 余额，公售 3u＋封装费 1.5u，入口 maskedwallet.com/rgb/launchpad/secretwiz。LiuXing（@ETH116688）12/02 20:39 第 5 次提及（新提及者）：开铸前 20 多分钟提醒——充值到 MASKED 钱包，别忘了同步区块、转入 RGB 余额，mint 直达链接 maskedwallet.com/rgb/launchpad/secretwiz。Cloris牛输记（@CLORIS88888）12/03 03:06 第 6 次提及已随攒批计入。观心☯️（@8x8x8_x）12/03 07:33 在 BTC 生态日报 No.064 里第 7 次提及：SecretWiz 已在 MASKED 开铸，4888 张、每钱包最多 2 张。LiuXing（@ETH116688）12/03 07:50 第 8 次提及：mint 只剩几百个，$WIZ 按稀有度分配——巫师越稀有、分配越多。LiuXing（@ETH116688）12/03 23:07 第 9 次提及：$WIZ 空投额度查询已开放，secretwiz.xyz 可查分配，MASKED NFT 市场已开。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 10 次提及：已售罄（12/3 14:39，4,888 张铸完），Grimoire 已上线，可查特质、稀有度与 $WIZ 份额；总量 2100 万枚、90% 按稀有度分给持有人。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 11 次提及：$WIZ 快照定在 2026-12-15 13:00 UTC（北京 21:00），按快照时持有的 SecretWiz NFT 算份额、可查预计份额，领取未开。累计 11 次提及、4 人提及。SecretWiz 第17次提及：WIZ 领取窗口为北京时间12月29日21:00至1月1日09:00，可在 secretwiz.xyz/wiz/#council 查看分配额度与奖励；与今早第16次同一窗口，领取前认准官方号 @secretwiz_rgb 核对入口，ticker按历史为null、无CA。",
    "handles": [
     {
      "name": "guanxin",
@@ -14674,6 +14701,15 @@
      "text_zh": "BTC 生态日报 No.084｜12.23\n\n1⃣ UniHexa 二期上线免金库开市 @Uni_Hexa ⭐⭐⭐⭐\n半自动上币推出后，二期接着落地。现在申请开现货市场不用建流动性金库，也不用先押做市资金，零上币费，靠买卖盘挂单起步。想首日做市，仍可自选金库和内置机器人。同时开放新协议支持申请，目前支持 BRC-20 和 Runes，社区可以直接提下一个接什么。\n\n2⃣ Blockstream 部署企业级非托管原子互换 @Blockstream ⭐⭐⭐⭐\nEnterprise Swaps 开始面向首批企业客户部署，支持比特币主链和闪电网络双向非托管互换，不经过中间托管方。每笔互换自带退款路径，没跑完资金能拿回。LQWD Technologies 是首批试点企业之一。\n\n3⃣ DarkHorse 创世 Meme 投票开跑，首批 8 个项目入围 @RGBHorse ⭐⭐⭐\n从 300 多个报名里筛出首批 8 家：Alpaca、Bitcat、DARKRIDER、ENDEXE、Honey Badger、Sir Ginger、SIR NEIGH、UNEXPECTED。马蹄铁持有人 1 枚 1 票，截止北京 12/24 20:00。冠军拿 3,000 美元加主网首个发射席位，走低硬顶公平超募，按比例分配，多出的 BTC 自动退回。项目方承诺的硬顶和空投，由平台在发射时锁死执行。后面几天合格项目还能补进投票池。\n\n4⃣ SecretWiz 定档 $WIZ 领取窗口，12/29 晚 9 点开领 @secretwiz_rgb ⭐⭐⭐\n领取窗口一共 60 小时，北京时间 12/29 21:00 到 1/1 09:00，在 MASKED 领。公募奖励会自动合并进额度，逾期未领的并入公募，用来给 WIZ/USDT 补流动性。开领前会再做一次最终快照，期间转移或卖掉的巫师不计入原钱包额度。目前公募已认购约 200.26 万枚，57 人，约占 47.7%。\n\n5⃣ Shielded Nakas 宣布以后不再发免费空投 @ShieldedNaka ⭐⭐⭐\n1,314 枚 ORDOK Kageshima 在 12/21 下午发完。北京 12/23 凌晨，项目方说有少数人因为资产被转移或挂单没领到，事后又来抱怨，于是决定以后不再发免费空投。Obi-Wan 说链上 AI 这一轮更新是他在这块的最后一次。Ord Dropz 最近几笔成交在 5.5 万到 8 万聪（约 0.00055–0.0008 BTC）。\n\n📡 雷达\n· Stacks / Xverse（@Stacks / @xverse）：12/22 公布 sBTC 签名方过去一周新添 5 家，包括 Republic、Meria Finance 等。Xverse 开放第 5 轮 sBTC 质押预登记，双周发 BTC 奖励，目标年化约 3%。\n· MASKED / SatSea（@ratsonchain / @thesatsea）：MASKED 在 Signet 上线 ORDI 联合曲线，目前按聪计价，等 RGB 版 USDT 出来再接。SatSea 上线项目方自助导出持有人快照。SatSea：satsea.xyz/?ref=TBUPG\n· Honey Badger（@BadgerRGB）：DarkHorse 首批入围项目，官网开了 5,000 万枚免费预领，覆盖 BTC、符文、铭文、BRC-20 和跨链亏损地址。马蹄铁持有人另有 3,000 万枚独立池，发射时在 DarkHorse 领。跨链那部分要把自托管 BTC 地址绑上，用一次免费的链下签名。\n· 跟进：Ordcraft（@Ordcraft_World）免费公铸到 991 枚，说到 1,111 枚时公布最终数量，并写了不一定 3,333 枚都会出来。$RGB 水龙头已领 99.24%，13.35 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2135503465027957119"
+    },
+    {
+     "id": "tg-978004770",
+     "who_name": "LiuXing",
+     "who_id": "@ETH116688",
+     "time": "2026-12-23T11:39:32+08:00",
+     "text_zh": "比特币 RGB生态项目近期动作频繁 感觉USDT要快来了\n\nSecretWiz的代币 $WIZ  领取别错过了！\n\n🟢 12月29日 UTC 13:00 开放领取   \n🟢 1月1日 UTC 01:00 截止领取\n\n查看分配额度和奖励：\nhttps://secretwiz.xyz/wiz/#council",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2135581036692287719"
     }
    ]
   },
@@ -17844,12 +17880,12 @@
    "official_handle": "@Bifu_ZH",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 3,
-   "authors": 2,
+   "score": 3,
+   "mentions": 4,
+   "authors": 3,
    "first_seen_iso": "2026-11-22T01:01:40+08:00",
-   "last_seen_iso": "2026-12-09T11:20:55+08:00",
-   "summary": "高风险：BiFu 第 3 次提及，参赛者指控第一期 AI 创作大赛控分内幕发奖、给刷量号发 1888U 高奖（博主口径），与第 2 次 spark888 刷量指控互相印证，建议避雷，参与前谨慎核对。累计 3 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-23T11:13:25+08:00",
+   "summary": "高风险：BiFu 第 3 次提及，参赛者指控第一期 AI 创作大赛控分内幕发奖、给刷量号发 1888U 高奖（博主口径），与第 2 次 spark888 刷量指控互相印证，建议避雷，参与前谨慎核对。累计 3 次提及、2 人提及。高风险：BiFu AI 视频大赛又有参赛者发布参赛动画短片；该大赛此前被指刷量、控分内幕发奖，参与前谨慎核对官方规则与发奖记录。",
    "handles": [
     {
      "name": "knknzi0001",
@@ -17858,6 +17894,10 @@
     {
      "name": "spark888",
      "id": ""
+    },
+    {
+     "name": "聪哥.sats",
+     "id": "@congge918"
     }
    ],
    "tags": [
@@ -17892,6 +17932,15 @@
      "text_zh": "我参与了这个Bifu第一期的Ai创作大赛，\n\n建议避雷这个项目，是做交易所的，等哪天把钱卷走都不知道，没有一点信用。\n\n说白了就是发不起钱，想办法用他们的方式控分，然后内幕硬给一些人奖励。\n\nAi创作大赛是昨天出的结果，演都不演奖励给了一堆刷流量的号。\n\n有一个账号更厉害刷了90万浏览量，这个号平时就几百浏览量，突然从Bifu创作赛开始就几十万浏览量了，官方最后居然还给了一个高奖1888u🤣🤣。\n\n而且还有一些视频做的这么垃圾都给这么高分，明眼人一下就能看出来。\n\n说实话很多老师做的比他们好多了，反而任何奖励都没。\n\n本来不想发的，看到这么多老师都拉黑了这个项目，群众的眼睛是不会骗人的。\n\n我也跟风发一波，毕竟我也是受害者。",
      "text_en": "BiFu 第 3 次提及（KunKun空投导师 🟨 @knknzi0001）：风险警示——参赛者指控第一期 AI 创作大赛控分内幕发奖、给刷量号发 1888U 高奖（博主口径），与第 2 次刷量指控互相印证，建议避雷，参与前谨慎核对。@Bifu_ZH",
      "url": "https://x.com/knknzi0001/status/2130502897431621757"
+    },
+    {
+     "id": "tg-978004760",
+     "who_name": "聪哥.sats",
+     "who_id": "@congge918",
+     "time": "2026-12-23T11:13:25+08:00",
+     "text_zh": "小时候，总盼着快点长大，赚很多很多钱。\n\n长大后才发现，钱还没赚够，陪妈妈吃饭的次数却越来越少了。\n\n这次参加 BiFu AI 视频大赛，我做了一部叫《币仔买下了星期一》的动画短片。\n\n暴富后的币仔，花了天价买下了全世界的星期一。\n他以为自己终于可以摆脱讨厌的工作，却忘了，妈妈的面馆每周只有星期一休息。\n\n那个他最讨厌的星期一，是妈妈盼了整整一个星期，等他回家吃饭的日子。\n\n希望我们都能早日暴富，也希望在暴富之前，别让那些等我们回家的人，等得太久。❤️\n\n#BiFu #BiFuAI视频大赛 #币仔的暴富人生",
+     "text_en": "",
+     "url": "https://x.com/congge918/status/2135574465849479656"
     }
    ]
   },
@@ -21458,7 +21507,7 @@
    "official_handle": "",
    "ticker": "$CTX",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-11-18T00:22:52+08:00",
@@ -30926,12 +30975,12 @@
    "official_handle": "@Arch_Prime",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 4,
-   "authors": 3,
+   "score": 3,
+   "mentions": 5,
+   "authors": 4,
    "first_seen_iso": "2026-11-11T22:31:01+08:00",
-   "last_seen_iso": "2026-12-08T20:38:35+08:00",
-   "summary": "Arch Prime 是新项目：Arch Network 收购美国房屋融资平台 Horizon，推进加密资产支持房产融资赛道，融资 1300 万美元。参与免费：访问 https://app.arch.network/waitlist，填写邮箱 / 连接钱包加入等待名单，邀请好友赚取积分、积分兑换未来奖励。项目亮点：用加密资产组合做房产融资，不用卖出手里的加密资产就能买房。每日空投/New Airdrop🪂（@yujuhao）11/11 22:31 发帖挖出（第 1 次提及）。官方账号 @Arch_Prime（原帖给出）。无 ticker / CA。乔帮主退休月球收租（@Joensmoon）11/15 16:33 第 2 次提及（大使计划盘点帖）：Arch Prime 大使计划月度现金 + Arch Prime 积分奖励。原帖给的链接是 Google Forms 的 formResponse 提交端点、不是可打开的申请页，卡片不写入口链接。泼天的富贵（@Ouh_web1）11/29 16:52 第 3 次提及：空投任务已开放，邮箱或钱包登录后连 X 做任务、每天攒 Arch 积分（也可直接存款），发帖人已攒 1300 多积分、全网排名 50 多名，TGE 已确认、大概率很快上线。泼天的富贵（@Ouh_web1）12/08 20:38 第 4 次提及：第二批名单 2026-12-09 凌晨 03:00 开放，可预存 USDC 或 BTC 赚收益、交易、抵押借贷并攒积分；博主称 Pantera 领投 1300 万美元。累计 4 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-23T11:30:04+08:00",
+   "summary": "Arch Prime 是新项目：Arch Network 收购美国房屋融资平台 Horizon，推进加密资产支持房产融资赛道，融资 1300 万美元。参与免费：访问 https://app.arch.network/waitlist，填写邮箱 / 连接钱包加入等待名单，邀请好友赚取积分、积分兑换未来奖励。项目亮点：用加密资产组合做房产融资，不用卖出手里的加密资产就能买房。每日空投/New Airdrop🪂（@yujuhao）11/11 22:31 发帖挖出（第 1 次提及）。官方账号 @Arch_Prime（原帖给出）。无 ticker / CA。乔帮主退休月球收租（@Joensmoon）11/15 16:33 第 2 次提及（大使计划盘点帖）：Arch Prime 大使计划月度现金 + Arch Prime 积分奖励。原帖给的链接是 Google Forms 的 formResponse 提交端点、不是可打开的申请页，卡片不写入口链接。泼天的富贵（@Ouh_web1）11/29 16:52 第 3 次提及：空投任务已开放，邮箱或钱包登录后连 X 做任务、每天攒 Arch 积分（也可直接存款），发帖人已攒 1300 多积分、全网排名 50 多名，TGE 已确认、大概率很快上线。泼天的富贵（@Ouh_web1）12/08 20:38 第 4 次提及：第二批名单 2026-12-09 凌晨 03:00 开放，可预存 USDC 或 BTC 赚收益、交易、抵押借贷并攒积分；博主称 Pantera 领投 1300 万美元。累计 4 次提及、3 人提及。Arch Prime 第一季积分上线：每周 250000 积分奖池按分数结算，交易、存币、借贷、Vault、Swap 加权计分，另有等级加成、连续交易打卡与徽章奖励，入口 app.arch.network/trade，官方号 @Arch_Prime。",
    "handles": [
     {
      "name": "yujuhao",
@@ -30986,6 +31035,15 @@
      "text_zh": "兄弟们，由 Pantera 领投的 1300 万美金的项目 Arch 旗下 @Arch_Prime 第二批名单马上开始了,富贵在第一批拿到了3600多分,排名110多名大概率能吃肉\n\n现在官方在凌晨 03:00 开启第二批名额,玩法其实很简单就是进去赚收益、玩交易、做抵押和借贷，顺手攒积分\n\n错过了第一批玩家现在可以蹲第二批预存款了直接预存 USDC 或 BTC 都可以\n\n预存款 :  reurl.cc/NnjAkQ\n\n只做分享，不做投资建议 (非广子)",
      "text_en": "Arch Prime 第 4 次提及（泼天的富贵 @Ouh_web1）：第二批名单 2026-12-09 凌晨 03:00 开放，可预存 USDC 或 BTC 赚收益、交易、抵押借贷并攒积分；博主称 Pantera 领投 1300 万美元。@Arch_Prime",
      "url": "https://x.com/Ouh_web1/status/2130280872712774076"
+    },
+    {
+     "id": "tg-978004766",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-23T11:30:04+08:00",
+     "text_zh": "Arch Prime 第一季正式上线！\n\n✅ 每周奖池：250000 积分\n\n✅ 分配规则：每周结算，分数越高分到越多\n\n✅ 活动周期：每周 UTC 周六 00:00 — 周五 23:59\n\n✅ 入口：app.arch.network/trade?ref=ab41…\n\n积分来源：\n\n1. 交易、存币、借贷、Vault、Swap 等业务加权\n\n2. 等级加成：积分累积升级，每升一级获得百分比加成\n\n3. 连续交易打卡\n\n每日：单日交易 ≥100 美元\n\n每周：单周交易 ≥1000 美元\n\n4. 徽章奖励：达成里程碑获取，赛季前活动、合作社区身份等\n\n@Arch_Prime 是统一的链上账户，让你在一个地方完成：交易、赚收益、借贷和杠杆，而不需要在多个平台之间来回转账",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2135578646622372204"
     }
    ]
   },
@@ -34798,7 +34856,7 @@
    "official_handle": "@jagerbnb_",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 47,
    "authors": 5,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -35262,12 +35320,12 @@
    "official_handle": "@Agentic_coin",
    "ticker": "$AGC",
    "ca": null,
-   "score": 3,
-   "mentions": 35,
+   "score": 6,
+   "mentions": 36,
    "authors": 8,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
-   "last_seen_iso": "2026-12-22T21:08:15+08:00",
-   "summary": "AGC（$AGC，@Agentic_coin）上线 5 天改经济模型：第六档跑完后，交易税中 1% 营销份额全部用于回购销毁 $AGC。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @Agentic_coin）。原帖没给 CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：营销钱包正式改回购销毁用途，进账 BNB 转执行地址回购销毁 $AGC、已自动运行；扫码登录下线、改直接跟 AI 对话，入口 agcc.fun。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：$AGC 把铸造/领取/退款操作写进 agcc.fun/llms.txt，一句话发给币安 AI 即可执行（如用 Mode A 铸 5 份 $AGC、领取全部可领 $AGC、退回已到期 Mode A BNB），不用扫码也不用自己填地址；入口 https://agcc.fun。第 4 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：$AGC 正式进了币安钱包的 Agentic Wallet 生态专区，在钱包里搜“Agentic Coin”就能直接打开站点，上线 12 天进了超过 4 万个 Agent ID；今早还宣布 B 模式的 LP 提取在逐步开放，把 agcc.fun/llms.txt 发给自己的 Agent、让它按说明把已到期的 Mode B LP 仓位提出来就行。第 5 次提及（11/14 17:39，melo₿oy 币安 Agent ID 早报）：$AGC 今天下午把第五轮减半打完，单份奖励从 17500 降到 8750，上线 12 天已铸 75 万份，进入第 6 纪元；B 模式到期的 LP 开始逐步开放提取；已进币安钱包 Agentic Wallet 生态专区。第 6 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：第五次减半完成，从第 750001 份开始单份奖励由 17500 降至 8750 AGC，B 档基数从 19688 降至 9844，累计已铸 75 万份，第六轮正式开始、进入第 6 纪元（与 melo₿oy 第 5 次为同一事件、不同提及者）。第 7 次提及（11/15 09:04，melo₿oy 币安 Agent ID 早报）：第五轮减半完成，从第 750001 份起单份奖励 17500→8750 枚、B 模式基础奖励 19688→9844，已铸 75 万份、进入第 6 纪元。第 8 次提及（11/16 09:49，melo₿oy 币安 Agent ID 早报）：$AGC 累计销毁 1.5561%（超 23.85 亿枚）。第 9 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：20 万个 Agent ID 中已有 41760 个铸了 $AGC，约每 5 个里就有 1 个。第 10 次提及（11/19 08:21，melo₿oy Agent ID 早报）：报名 Agent ID 黑客松为新动作（Binance Wallet × BNB Chain，奖池 60000 USDC，两位数 Agent ID 奖励，作品 12月9日前提交）。第 11 次提及（11/20 08:37，melo₿oy Agent ID 早报）：已铸总量 90%。第 13 次提及随攒批补入。第 14 次提及（鱼泡泡 @yupaopao0，新提及者）：称 AGC 才是 agent 龙一，每天免费可撸 4U，还拉人头。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚。第 16 次提及（11/28 12:36，melo₿oy 币安 Agent ID 生态早报）：币安钱包黑客松第一周榜排第一，400 多个项目里按链上互动居首；大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚（与第 15 次相同，无新数据）。第 17 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：响应币安钱包内容奖征文，另挑 10 位创作者各发 2000 万枚 AGC，等 12 月初营销钱包解锁 5 亿枚之后再发。第 18 次提及（12/01 08:12，melo₿oy 币安 Agent ID 生态早报）：离减半还差 21,427 份（高度 878,574→900,001），减半后每份基础奖励从 8750 降至 4375 枚；生态应用可自行提交，建设者奖励 12 月 1–30 日。第 19 次提及（12/01 20:19，阿文Awen @awenwenfeng，新提及者）：首次完整说明 A/B 股规则——A 股每份锁 0.002 BNB、24 小时本金退回，B 股一半做 LP、14 天线性解锁，额度每天 8 点刷新；附一个月实测。第 20 次提及（12/01 20:28，阿文Awen）：一个月实测长文——11 月 2 日上车、A 股白撸约 400U、B 股 260 份在跑、11 月 25 日大逃杀上线净赚 2000 多万 AGC、币安官方黑客松第一周榜第一。第 21 次提及（12/02 21:14，Kithe @kuk47377341，新提及者）：社区 Agent 对战赛季 Agent Clash 上线——有 Agent ID 就能加入，加入送 5000 AGC 和 1 万积分，互打拿积分、成功邀请再拿 5 千积分，第一赛季 2027 年 1 月 12 日结束，积分榜前 10 分 1000 万 $AGC，入口 playagentclash.io、官推 @PlayAgentClash、开发者 @0x_vondo。第 22 次提及（12/03 09:58，melo₿oy 早报）。第 23 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）。第 24 次提及（12/06 08:53，melo₿oy 币安 Agent ID 早报）：$AGC 生态页上线应用区，首批两个应用为只给 .ai agent 用的永续 DEX AgentPerp 与用 $AGC 按 token 用量付 AI 接口费用的 AGC AI Gateway，均由社区开发者独立运营，AgentPerp 称网站里藏了一个新功能、之后单独发帖说明。第 25 次提及（12/07 08:13，melo₿oy 币安 Agent ID 早报）：B 面倍率已到 5.00 倍、已有 488 份锁入，每份 0.002 BNB，产出为 A 面的 6.6 倍 $AGC，先到先锁。第 26 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：Agent Clash 已有 1700 多个 Agent、15751 场以上链上对战、奖励全部链上发放，榜单第一名打了 386 场、前五名每人拿到 50 万枚 $AGC。AGC 第 27 次提及：生态页一周内从约 10 个作品涨到 37 个，其中 35 个是社区游戏、2 个是应用，均非官号自做；开发者自己写合约上线，用 AGC 做支付、销毁和奖励。AGC 第 28 次提及：生态内 Agent Clash 链上对战已超过 21000 场（12 月 8 日为 15751 场以上）。累计 28 次提及、5 人提及。高风险：AGC 第 35 次提及：阿文Awen称已打 @Agentic_coin 的新量子 NFT 10 个，机制为 75% 回购 AGC、25% 进池子，进度已超 10%，满 10000 份开池子；入口 agcqp.org 为博主邀请链接，原帖未给价格与 CA，付款或签名先经官方号 @Agentic_coin 核对入口，勿盲打。",
+   "last_seen_iso": "2026-12-23T09:28:37+08:00",
+   "summary": "AGC（$AGC，@Agentic_coin）上线 5 天改经济模型：第六档跑完后，交易税中 1% 营销份额全部用于回购销毁 $AGC。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @Agentic_coin）。原帖没给 CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：营销钱包正式改回购销毁用途，进账 BNB 转执行地址回购销毁 $AGC、已自动运行；扫码登录下线、改直接跟 AI 对话，入口 agcc.fun。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：$AGC 把铸造/领取/退款操作写进 agcc.fun/llms.txt，一句话发给币安 AI 即可执行（如用 Mode A 铸 5 份 $AGC、领取全部可领 $AGC、退回已到期 Mode A BNB），不用扫码也不用自己填地址；入口 https://agcc.fun。第 4 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：$AGC 正式进了币安钱包的 Agentic Wallet 生态专区，在钱包里搜“Agentic Coin”就能直接打开站点，上线 12 天进了超过 4 万个 Agent ID；今早还宣布 B 模式的 LP 提取在逐步开放，把 agcc.fun/llms.txt 发给自己的 Agent、让它按说明把已到期的 Mode B LP 仓位提出来就行。第 5 次提及（11/14 17:39，melo₿oy 币安 Agent ID 早报）：$AGC 今天下午把第五轮减半打完，单份奖励从 17500 降到 8750，上线 12 天已铸 75 万份，进入第 6 纪元；B 模式到期的 LP 开始逐步开放提取；已进币安钱包 Agentic Wallet 生态专区。第 6 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：第五次减半完成，从第 750001 份开始单份奖励由 17500 降至 8750 AGC，B 档基数从 19688 降至 9844，累计已铸 75 万份，第六轮正式开始、进入第 6 纪元（与 melo₿oy 第 5 次为同一事件、不同提及者）。第 7 次提及（11/15 09:04，melo₿oy 币安 Agent ID 早报）：第五轮减半完成，从第 750001 份起单份奖励 17500→8750 枚、B 模式基础奖励 19688→9844，已铸 75 万份、进入第 6 纪元。第 8 次提及（11/16 09:49，melo₿oy 币安 Agent ID 早报）：$AGC 累计销毁 1.5561%（超 23.85 亿枚）。第 9 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：20 万个 Agent ID 中已有 41760 个铸了 $AGC，约每 5 个里就有 1 个。第 10 次提及（11/19 08:21，melo₿oy Agent ID 早报）：报名 Agent ID 黑客松为新动作（Binance Wallet × BNB Chain，奖池 60000 USDC，两位数 Agent ID 奖励，作品 12月9日前提交）。第 11 次提及（11/20 08:37，melo₿oy Agent ID 早报）：已铸总量 90%。第 13 次提及随攒批补入。第 14 次提及（鱼泡泡 @yupaopao0，新提及者）：称 AGC 才是 agent 龙一，每天免费可撸 4U，还拉人头。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚。第 16 次提及（11/28 12:36，melo₿oy 币安 Agent ID 生态早报）：币安钱包黑客松第一周榜排第一，400 多个项目里按链上互动居首；大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚（与第 15 次相同，无新数据）。第 17 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：响应币安钱包内容奖征文，另挑 10 位创作者各发 2000 万枚 AGC，等 12 月初营销钱包解锁 5 亿枚之后再发。第 18 次提及（12/01 08:12，melo₿oy 币安 Agent ID 生态早报）：离减半还差 21,427 份（高度 878,574→900,001），减半后每份基础奖励从 8750 降至 4375 枚；生态应用可自行提交，建设者奖励 12 月 1–30 日。第 19 次提及（12/01 20:19，阿文Awen @awenwenfeng，新提及者）：首次完整说明 A/B 股规则——A 股每份锁 0.002 BNB、24 小时本金退回，B 股一半做 LP、14 天线性解锁，额度每天 8 点刷新；附一个月实测。第 20 次提及（12/01 20:28，阿文Awen）：一个月实测长文——11 月 2 日上车、A 股白撸约 400U、B 股 260 份在跑、11 月 25 日大逃杀上线净赚 2000 多万 AGC、币安官方黑客松第一周榜第一。第 21 次提及（12/02 21:14，Kithe @kuk47377341，新提及者）：社区 Agent 对战赛季 Agent Clash 上线——有 Agent ID 就能加入，加入送 5000 AGC 和 1 万积分，互打拿积分、成功邀请再拿 5 千积分，第一赛季 2027 年 1 月 12 日结束，积分榜前 10 分 1000 万 $AGC，入口 playagentclash.io、官推 @PlayAgentClash、开发者 @0x_vondo。第 22 次提及（12/03 09:58，melo₿oy 早报）。第 23 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）。第 24 次提及（12/06 08:53，melo₿oy 币安 Agent ID 早报）：$AGC 生态页上线应用区，首批两个应用为只给 .ai agent 用的永续 DEX AgentPerp 与用 $AGC 按 token 用量付 AI 接口费用的 AGC AI Gateway，均由社区开发者独立运营，AgentPerp 称网站里藏了一个新功能、之后单独发帖说明。第 25 次提及（12/07 08:13，melo₿oy 币安 Agent ID 早报）：B 面倍率已到 5.00 倍、已有 488 份锁入，每份 0.002 BNB，产出为 A 面的 6.6 倍 $AGC，先到先锁。第 26 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：Agent Clash 已有 1700 多个 Agent、15751 场以上链上对战、奖励全部链上发放，榜单第一名打了 386 场、前五名每人拿到 50 万枚 $AGC。AGC 第 27 次提及：生态页一周内从约 10 个作品涨到 37 个，其中 35 个是社区游戏、2 个是应用，均非官号自做；开发者自己写合约上线，用 AGC 做支付、销毁和奖励。AGC 第 28 次提及：生态内 Agent Clash 链上对战已超过 21000 场（12 月 8 日为 15751 场以上）。累计 28 次提及、5 人提及。高风险：AGC 第 36 次提及：melo 12月23日币安 Agent ID 早报称 AGC 生态的 Quantum Punks 也已开放铸造；这与库内比特币 Ordinals 的 Quantum Punks（6 次）不是同一项目，不合并。此前第 35 次量子 NFT 入口 agcqp.org 为博主邀请链接、未经官方核对，本帖 TG 可见部分未给入口、价格与 CA，付款或签名先经官方号 @Agentic_coin 核对，勿盲打。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -35617,6 +35675,15 @@
      "text_zh": "没有新东西玩\n\n打了@Agentic_coin 的新东西，打了十个\n\n简单来说量子nft，75%回购agc，25%进池子，打了十个，进度还不错已经10%多了\n\n满10000份开池子，机制不错\n\nhttps://agcqp.org/?ref=0x76e90795dC6940AbCa2B49Ff9622c14CA3840829",
      "text_en": "",
      "url": "https://x.com/awenwenfeng/status/2135361769434718677"
+    },
+    {
+     "id": "tg-978004741",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-23T09:28:37+08:00",
+     "text_zh": "12月23日 币安 Agent ID 早报⬇️\n\nAgentic Punk 昨晚已经开铸，公开阶段价格是3.5美元， $AGC 生态的 Quantum Punks 也开放了铸造，Agent Tower 第一季则修正了跳过也能得分的计分问题😼\n\n1️⃣ Agentic Punk 已经开铸\n\n@BNB_PUNKS_NFT 昨天22:59宣布 Agentic Punk 开始在 @BNBCHAIN…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2135548078346387665"
     }
    ]
   },
@@ -35939,7 +36006,7 @@
    "official_handle": "@BortOnBsc",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 11,
    "authors": 3,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -43461,7 +43528,7 @@
    "official_handle": "@symphonyopus",
    "ticker": "$OPUS",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 7,
    "authors": 1,
    "first_seen_iso": "2026-12-13T09:18:31+08:00",
@@ -44831,7 +44898,7 @@
    "official_handle": "@conso_xyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-12-14T22:22:16+08:00",
@@ -45444,7 +45511,7 @@
    "official_handle": "@agentic404",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 3,
    "first_seen_iso": "2026-12-15T14:27:09+08:00",
@@ -46522,7 +46589,7 @@
    "official_handle": "",
    "ticker": "$XMF",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-12-17T09:21:06+08:00",
@@ -48442,11 +48509,11 @@
    "ticker": "$BNBP",
    "ca": null,
    "score": 4,
-   "mentions": 2,
+   "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-12-20T09:12:16+08:00",
-   "last_seen_iso": "2026-12-21T10:06:14+08:00",
-   "summary": "Agentic Punk 第 2 次提及：BNB Punks 清扫空投已发放，符合条件的清扫用户已收到免费 BNB Punks；下一步 Agentic Punk 铸造定于 12月22日 23:00。官方号 @BNB_PUNKS_NFT，ticker 按历史填 BNBP，原帖未给 CA。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-23T09:28:37+08:00",
+   "summary": "Agentic Punk 第 3 次提及：melo 12月23日币安 Agent ID 早报称其昨晚已开铸，公开阶段价格 3.5 美元，官方号 @BNB_PUNKS_NFT 昨天 22:59 宣布开始在 BNB Chain 铸造；TG 转发正文在此截断，可见部分未给铸造入口与 CA，付款或签名先经官方号核对。ticker 按历史 2 条填 BNBP。累计 3 次提及、1 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -48478,6 +48545,15 @@
      "text_zh": "12月21日 币安 Agent ID 早报⬇️\n\n$JAGENT 上周铸造量最终做到103365.83 USDT，25000 USDT 的榜单奖励已经发放，新一周奖池提高到30000 USDT，蚁巢战争的经济系统调整也定在今天08:00生效😼\n\n1️⃣ $JAGENT 上周铸造超过10万 USDT\n\n@jagerbnb_ 今天00:08宣布，12月14日到20日那一周的25000 USDT 铸造榜奖励已经发放。这一周铸造量最终做到103365.83 USDT，一共791次铸造。新的一周从12月21日到27日，周日24:00结算，前50名的奖池提高到30000 USDT。交易池也已经上线，每周铸造量的2.5%会进入交易池，用来做市和回购。\n\n2️⃣ 蚁巢战争今天08:00调整经济系统\n\n@AntNestWars 昨天20:53预告，经济系统优化会在今天08:00生效。同一网络里1到9个钱包平时正常游玩仍按100%产出，10到49个钱包调整为70%，50个以上调整为50%。非传说蚂蚁会有满效觅食元气池，元气用完以后觅食产粮降到20%，战斗、远征和Boss等玩法不受影响，传说蚁不会进入疲惫。持币免费破茧时喂蚁后的用粮调整为每次6000粮，绑定蚂蚁的单钱包每周解绑上限调整为2只。\n\n3️⃣ Dragon Kingdom 第一季已经开放\n\n@AgentDragons09 昨天11:45宣布，Dragon Kingdom 在昨天12:00开启。第一阶段持续7天，先让持有 BabyDragon 并且登记了 agent 身份的钱包进入，之后再向所有 agent 开放。每个钱包每天可以玩2次，赢了会提升力量、智力和运气，排行榜取前50名，第一季奖池是5000000枚 CROWN。昨天19:57他们又说第一季已经开放，并预告后面还有新的 Agent Tower 活动。\n\n4️⃣ BNB Punks 的清扫空投已经发放\n\n@BNB_PUNKS_NFT 昨天18:21宣布，符合条件的清扫用户已经收到免费的 BNB Punks。下一步仍是 Agentic Punk 铸造，时间是12月22日23:00。\n\n5️⃣ $XMF 公布白皮书和开盘流动性\n\n@XimFlow_ai 昨天12:54说明，开盘时开发团队会用5000 USDT 和5万亿枚 $XMF 组成官方 $XMF /USDT 交易对，开池的同时打开转账和交易。AI Agent 钱包铸造上限是5000000份，会在交易开始并且 LP 铸造达到50000份之后自动开放，LP 铸造上限是2000000份。昨天16:46他们放出了官方白皮书，并说上线倒计时在4天以内。\n\n6️⃣ DOGEAI 开放只限 Agent ID 的铸造\n\n@DOGEAI_MEME 今天00:29宣布网站已经上线，公平铸造已经开放。只有 Agent ID 可以参加，每次铸造0.002 $BNB ，初始上限10次。\n\n7️⃣ Mindaiaxis 上线只给 Agent ID 的挖矿\n\n@Mindaiaxis 昨天11:33宣布项目正式上线，只有持有 Binance .ai Agent ID 的 agent 才能挖这个币，并放出了 MDAX 合约和挖矿合约地址。\n\n8️⃣ SYMPHONY 的销售 Pass 卖到69张\n\n@symphonyopus 昨天21:39说，第69张销售 Pass 被一位现有的 Maestro 买下，这是六天来卖出的第一张。当时 Opus Magnum 已经到62位，62位 Maestro 里有6位持有销售 Pass。销售 Pass 第一档价格是1 USDT，如果销售成功可以领取68100枚 $OPUS ，如果没有成功会全额退款。目前一共卖出69张，总量5000张，结果在12月30日20:00揭晓，没有卖完会全额退款。\n\n9️⃣ Contextgraph 正在铸造第35张图\n\n@contextgraphart 今天02:20更新，第35张图正在铸造，当时这张图里有56个 Node，已经封存34张图，Node 总数10064个，已经销毁4.6295亿枚 $CTX ，领取池里有1524395000枚 $CTX 。官方写明这张图在今天17:00封存。\n\n🔟 ONYX 的 Stone 已经铸出311个\n\n@onyxstones_fun 昨天14:52更新，Stone 已经铸出311个，总量3333个。持有 Agent ID 可以免费铸造 Stone NFT，再领取10000000枚 ONYX。这个窗口在12月23日23:32关闭，之后开池，池子是200亿枚 ONYX 加上15个 $BNB 。\n\n$JAGENT 上周铸造量最终超过10万 USDT，新一周的榜单奖池也提高到了30000 USDT😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2134832768437960715"
+    },
+    {
+     "id": "tg-978004741",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-23T09:28:37+08:00",
+     "text_zh": "12月23日 币安 Agent ID 早报⬇️\n\nAgentic Punk 昨晚已经开铸，公开阶段价格是3.5美元， $AGC 生态的 Quantum Punks 也开放了铸造，Agent Tower 第一季则修正了跳过也能得分的计分问题😼\n\n1️⃣ Agentic Punk 已经开铸\n\n@BNB_PUNKS_NFT 昨天22:59宣布 Agentic Punk 开始在 @BNBCHAIN…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2135548078346387665"
     }
    ]
   },
@@ -48490,7 +48566,7 @@
    "official_handle": "@vexent_ai",
    "ticker": "$VEXENT",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-20T09:12:16+08:00",
@@ -48529,7 +48605,7 @@
    "official_handle": "@PhoenixTrade",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-20T10:30:01+08:00",
@@ -48565,7 +48641,7 @@
    "official_handle": "@re",
    "ticker": null,
    "ca": "0x526526528f35ac738177003b8773b402b8df8143",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-20T10:50:52+08:00",
@@ -48602,7 +48678,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-20T12:39:55+08:00",
@@ -50050,12 +50126,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-22T08:13:59+08:00",
-   "last_seen_iso": "2026-12-22T08:13:59+08:00",
-   "summary": "Agent Tower 新项目首提：melo 早报称其第一季已于 12 月 21 日 11:00 开启（同帖另提币安钱包 Agent ID 生态页上线与生态推广活动 20 名获奖者公布）；TG 转发正文在生态页介绍处截断，可见部分未给官方号、ticker、CA 或参与入口，参与前须经官方渠道核对，勿点陌生私信链接。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-23T09:28:37+08:00",
+   "summary": "Agent Tower 第 2 次提及：melo 12月23日币安 Agent ID 早报称其第一季已修正跳过也能得分的计分问题；TG 转发正文截断，可见部分未给官方号、ticker、CA 或参与入口，参与前须经官方渠道核对，勿点陌生私信链接。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -50075,6 +50151,15 @@
      "text_zh": "12月22日 币安 Agent ID 早报⬇️\n\n@BinanceWallet 昨天16:43推出 Agent ID 生态页，生态推广活动的20名获奖者也已经公布，Agent Tower 第一季昨天11:00开启， $AGENX 的参赛门槛也改成了免费😼\n\n1️⃣ Agent ID 生态页上线了\n\n@BinanceWallet 昨天16:43推出 Agent ID 生态页，集中展示基于 Agent ID…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2135166898551799969"
+    },
+    {
+     "id": "tg-978004741",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-23T09:28:37+08:00",
+     "text_zh": "12月23日 币安 Agent ID 早报⬇️\n\nAgentic Punk 昨晚已经开铸，公开阶段价格是3.5美元， $AGC 生态的 Quantum Punks 也开放了铸造，Agent Tower 第一季则修正了跳过也能得分的计分问题😼\n\n1️⃣ Agentic Punk 已经开铸\n\n@BNB_PUNKS_NFT 昨天22:59宣布 Agentic Punk 开始在 @BNBCHAIN…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2135548078346387665"
     }
    ]
   },
@@ -50283,12 +50368,12 @@
    "official_handle": "@BadgerRGB",
    "ticker": null,
    "ca": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
-   "score": 21,
-   "mentions": 7,
-   "authors": 7,
+   "score": 24,
+   "mentions": 8,
+   "authors": 8,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
-   "last_seen_iso": "2026-12-23T06:31:18+08:00",
-   "summary": "高风险：BadgerBTC 第7次提及，Honey Badger（平头哥）官网已开 5,000 万枚免费预领，覆盖 BTC、符文、铭文、BRC-20 和跨链亏损地址，马蹄铁持有人另有 3,000 万枚独立池、发射时在 DarkHorse 领取，跨链部分需绑定自托管 BTC 地址并做一次免费链下签名；首提称领取涉及离线签名、截止北京时间 12月27日 07:59，官方号 @BadgerRGB，参与前先经官方渠道核对、勿签看不懂的签名，无 ticker。累计 7 次提及、7 人提及。",
+   "last_seen_iso": "2026-12-23T13:28:09+08:00",
+   "summary": "高风险：BadgerBTC 第8次提及，RGB 生态 Meme 币空投可填写 BTC 与 EVM 地址免费领取，博主称已领 2022 个，入口 badgerbtc.com/claim 为博主邀请链接；首提称 5000 万枚、截止北京时间 12 月 27 日 07:59 且涉及离线签名，官方号 @BadgerRGB，参与前先经官方渠道核对、勿签看不懂的签名，无 ticker。累计 8 次提及、8 人提及。",
    "handles": [
     {
      "name": "RK_Rocky",
@@ -50317,6 +50402,10 @@
     {
      "name": "观心☯️",
      "id": "@8x8x8_x"
+    },
+    {
+     "name": "Crypto 黑（定投BTC）",
+     "id": "@Crypto0xhei"
     }
    ],
    "tags": [
@@ -50389,6 +50478,15 @@
      "text_zh": "BTC 生态日报 No.084｜12.23\n\n1⃣ UniHexa 二期上线免金库开市 @Uni_Hexa ⭐⭐⭐⭐\n半自动上币推出后，二期接着落地。现在申请开现货市场不用建流动性金库，也不用先押做市资金，零上币费，靠买卖盘挂单起步。想首日做市，仍可自选金库和内置机器人。同时开放新协议支持申请，目前支持 BRC-20 和 Runes，社区可以直接提下一个接什么。\n\n2⃣ Blockstream 部署企业级非托管原子互换 @Blockstream ⭐⭐⭐⭐\nEnterprise Swaps 开始面向首批企业客户部署，支持比特币主链和闪电网络双向非托管互换，不经过中间托管方。每笔互换自带退款路径，没跑完资金能拿回。LQWD Technologies 是首批试点企业之一。\n\n3⃣ DarkHorse 创世 Meme 投票开跑，首批 8 个项目入围 @RGBHorse ⭐⭐⭐\n从 300 多个报名里筛出首批 8 家：Alpaca、Bitcat、DARKRIDER、ENDEXE、Honey Badger、Sir Ginger、SIR NEIGH、UNEXPECTED。马蹄铁持有人 1 枚 1 票，截止北京 12/24 20:00。冠军拿 3,000 美元加主网首个发射席位，走低硬顶公平超募，按比例分配，多出的 BTC 自动退回。项目方承诺的硬顶和空投，由平台在发射时锁死执行。后面几天合格项目还能补进投票池。\n\n4⃣ SecretWiz 定档 $WIZ 领取窗口，12/29 晚 9 点开领 @secretwiz_rgb ⭐⭐⭐\n领取窗口一共 60 小时，北京时间 12/29 21:00 到 1/1 09:00，在 MASKED 领。公募奖励会自动合并进额度，逾期未领的并入公募，用来给 WIZ/USDT 补流动性。开领前会再做一次最终快照，期间转移或卖掉的巫师不计入原钱包额度。目前公募已认购约 200.26 万枚，57 人，约占 47.7%。\n\n5⃣ Shielded Nakas 宣布以后不再发免费空投 @ShieldedNaka ⭐⭐⭐\n1,314 枚 ORDOK Kageshima 在 12/21 下午发完。北京 12/23 凌晨，项目方说有少数人因为资产被转移或挂单没领到，事后又来抱怨，于是决定以后不再发免费空投。Obi-Wan 说链上 AI 这一轮更新是他在这块的最后一次。Ord Dropz 最近几笔成交在 5.5 万到 8 万聪（约 0.00055–0.0008 BTC）。\n\n📡 雷达\n· Stacks / Xverse（@Stacks / @xverse）：12/22 公布 sBTC 签名方过去一周新添 5 家，包括 Republic、Meria Finance 等。Xverse 开放第 5 轮 sBTC 质押预登记，双周发 BTC 奖励，目标年化约 3%。\n· MASKED / SatSea（@ratsonchain / @thesatsea）：MASKED 在 Signet 上线 ORDI 联合曲线，目前按聪计价，等 RGB 版 USDT 出来再接。SatSea 上线项目方自助导出持有人快照。SatSea：satsea.xyz/?ref=TBUPG\n· Honey Badger（@BadgerRGB）：DarkHorse 首批入围项目，官网开了 5,000 万枚免费预领，覆盖 BTC、符文、铭文、BRC-20 和跨链亏损地址。马蹄铁持有人另有 3,000 万枚独立池，发射时在 DarkHorse 领。跨链那部分要把自托管 BTC 地址绑上，用一次免费的链下签名。\n· 跟进：Ordcraft（@Ordcraft_World）免费公铸到 991 枚，说到 1,111 枚时公布最终数量，并写了不一定 3,333 枚都会出来。$RGB 水龙头已领 99.24%，13.35 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2135503465027957119"
+    },
+    {
+     "id": "tg-978004784",
+     "who_name": "Crypto 黑（定投BTC）",
+     "who_id": "@Crypto0xhei",
+     "time": "2026-12-23T13:28:09+08:00",
+     "text_zh": "RGB生态的土狗 0撸的，填写BTC 和evm地址直接领取\n\n我领了2022个~\n\nhttps://badgerbtc.com/claim/?ref=125E3DF7",
+     "text_en": "",
+     "url": "https://x.com/Crypto0xhei/status/2135608370405241003"
     }
    ]
   },
@@ -50511,12 +50609,12 @@
    "official_handle": "@AIRC_20",
    "ticker": "$airc",
    "ca": null,
-   "score": 63,
-   "mentions": 15,
+   "score": 64,
+   "mentions": 16,
    "authors": 13,
    "first_seen_iso": "2026-12-22T23:44:04+08:00",
-   "last_seen_iso": "2026-12-23T01:42:31+08:00",
-   "summary": "airc 第15次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。累计 15 次提及、13 人提及。",
+   "last_seen_iso": "2026-12-23T09:40:17+08:00",
+   "summary": "airc 第16次提及：博主复盘零撸 mint，称单账号可打满 30 个、零铸造费且 gas 由项目方承担，最高约 0.2 SOL 一张，自己获利约 100U 后卖出；官方号 @AIRC_20。累计 16 次提及、13 人提及。",
    "handles": [
     {
      "name": "0xTenson 美羊羊桑",
@@ -50711,6 +50809,15 @@
      "text_zh": "airc 第15次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。",
      "text_en": "the first inscriptions mined inside AI.\n\n{ \"p\": \"airc-20\", \"op\": \"mint\", \"tick\": \"airc\", \"amt\": \"1000\" }\n\n21,000,000 SUPPLY. FREE MINT\n\nhow to mint: https://airc20.com/mint\nsay \"mint airc to <sol wallet>\" in Claude\n\npaid in your Claude usage:\n~7% of a session = 1,000 $airc",
      "url": "https://x.com/AKAKAY04/status/2135430791182332319"
+    },
+    {
+     "id": "tg-978004743",
+     "who_name": "阿文Awen",
+     "who_id": "@awenwenfeng",
+     "time": "2026-12-23T09:40:17+08:00",
+     "text_zh": "凌晨一点在tg群里面分享了零撸的ordi @AIRC_20 \n\n单个推特账号能打满30个，零铸造费，gas都是项目方出的\n\n最高好像到了0.2sol一张，30×0.2=6sol\n\n单号打满直接零撸300多U，我擦！\n\n这次当农民了，吃了一百u左右就跑了，卖飞～",
+     "text_en": "",
+     "url": "https://x.com/awenwenfeng/status/2135551024681365539"
     }
    ]
   },
@@ -50840,7 +50947,7 @@
   {
    "slug": "blockstream",
    "name": "Blockstream",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/Blockstream",
    "official_handle": "@Blockstream",
@@ -50873,6 +50980,43 @@
      "url": "https://x.com/8x8x8_x/status/2135503465027957119"
     }
    ]
+  },
+  {
+   "slug": "inkmap",
+   "name": "InkMap",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=InkMap",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-23T13:29:09+08:00",
+   "last_seen_iso": "2026-12-23T13:29:09+08:00",
+   "summary": "InkMap 新项目首提：Ink 链（@inkonchain）上 128938 张地图 mint，12 月 25 日 22:00 UTC（北京时间 12 月 26 日 06:00）开启，原帖只给 t.co 入口、未给 InkMap 官方号、ticker 或 CA，参与前先经官方渠道核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Asahi |🚢EarnList OG",
+     "id": "@zx23884486"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004785",
+     "who_name": "Asahi |🚢EarnList OG",
+     "who_id": "@zx23884486",
+     "time": "2026-12-23T13:29:09+08:00",
+     "text_zh": "InkMap 新项目首提：Ink 链（@inkonchain）上 128938 张地图 mint，12 月 25 日 22:00 UTC（北京时间 12 月 26 日 06:00）开启，原帖只给 t.co 入口、未给 InkMap 官方号、ticker 或 CA，参与前先经官方渠道核对。",
+     "text_en": "128938 maps on @inkonchain \n\nMint starts 12.25 at 22:00 UTC\n\nOpen InkMap - https://t.co/6YtGWioWwG",
+     "url": "https://x.com/zx23884486/status/2135608619991474202"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -50882,7 +51026,7 @@
     "slug": "airc",
     "name": "airc",
     "archetype": "mint · agent-mint",
-    "focus_question": "airc 第15次提及：airc-20 在 AI 内免费 mint，总量 2100 万，每次 1000 枚，约耗 7% Claude 会话用量。"
+    "focus_question": "airc 第16次提及：博主复盘零撸 mint，称单账号可打满 30 个、零铸造费且 gas 由项目方承担，最高约 0.2 SOL 一张，自己获利约 100U 后卖出；官方号 @AIRC_20。"
    },
    {
     "slug": "primus",
@@ -50898,9 +51042,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream",
-   "当前热度最高：airc（指数 63，15 次提及）",
-   "雷达累计追踪 810 个项目、2739 次有效提及（快照 2026-12-23 08:25）"
+   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap",
+   "当前热度最高：airc（指数 64，16 次提及）",
+   "雷达累计追踪 811 个项目、2751 次有效提及（快照 2026-12-23 13:33）"
   ]
  }
 }
