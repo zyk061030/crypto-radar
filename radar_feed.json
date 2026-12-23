@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-23T15:56:20+08:00",
+ "generated_at_iso": "2026-12-23T16:36:29+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -51204,22 +51204,82 @@
   {
    "slug": "zadi-20",
    "name": "ZADI-20",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=ZADI-20",
    "official_handle": "",
    "ticker": "$ZADI",
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 67,
+   "mentions": 17,
+   "authors": 16,
    "first_seen_iso": "2026-12-23T15:53:51+08:00",
-   "last_seen_iso": "2026-12-23T15:53:51+08:00",
-   "summary": "ZADI-20 新项目首提：Zcash 上的 AI 铭文实验，类比比特币 Ordinals，用 AI 提示词铸造铭文石；总量 11,111 块石、11,111,111 枚 $ZADI，一条提示词对应一块石，无需矿机，帖中附 mint 模拟演示。原帖未给官方号、CA、铸造入口或时间，参与前须经官方渠道核对。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-23T16:33:32+08:00",
+   "summary": "ZADI-20 第 17 次提及：Ohms 转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com 且第 16 次称已卡死，参与前须经官方渠道核对。累计 17 次提及、16 人提及。",
    "handles": [
     {
      "name": "Mojito",
      "id": "@Mojito_cx"
+    },
+    {
+     "name": "RK_Rocky",
+     "id": "@RK_Bitcoin"
+    },
+    {
+     "name": "0xTenson 美羊羊桑",
+     "id": "@Ten1sion"
+    },
+    {
+     "name": "Reboot.Btc 🪑",
+     "id": "@Reboottttttt"
+    },
+    {
+     "name": "守拙",
+     "id": "@zenyield"
+    },
+    {
+     "name": "dami.eth",
+     "id": "@dami16z"
+    },
+    {
+     "name": "zhiluo",
+     "id": "@zhiluo12138"
+    },
+    {
+     "name": "白日梦想家(｡･･｡)💤",
+     "id": "@timliu92"
+    },
+    {
+     "name": "人在币圈（Lovecity） (小爱)./",
+     "id": "@lovecity0088"
+    },
+    {
+     "name": "沐光钱行 | TMT",
+     "id": "@pprgb888"
+    },
+    {
+     "name": "鱼泡泡",
+     "id": "@yupaopao0"
+    },
+    {
+     "name": "jonze.",
+     "id": "@jonze100"
+    },
+    {
+     "name": "阿文Awen 🕊️",
+     "id": "@awenwenfeng"
+    },
+    {
+     "name": "YeFan 叶凡",
+     "id": "@yaoyaogm"
+    },
+    {
+     "name": "小李飞刀 | 0xVeil",
+     "id": "@0xVeil"
+    },
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
     }
    ],
    "tags": [
@@ -51236,6 +51296,188 @@
      "text_zh": "ZADI-20 新项目首提：Zcash 上的 AI 铭文实验，类比比特币 Ordinals，用 AI 提示词铸造铭文石；总量 11,111 块石、11,111,111 枚 $ZADI，一条提示词对应一块石，无需矿机，帖中附 mint 模拟演示。原帖未给官方号、CA、铸造入口或时间，参与前须经官方渠道核对。",
      "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
      "url": "https://x.com/Mojito_cx/status/2135645037820252590"
+    },
+    {
+     "id": "tg-978004815",
+     "who_name": "RK_Rocky",
+     "who_id": "@RK_Bitcoin",
+     "time": "2026-12-23T16:01:43+08:00",
+     "text_zh": "ZADI-20 第 2 次提及：RK_Rocky 转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA、铸造入口或时间，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/RK_Bitcoin/status/2135647019251470671"
+    },
+    {
+     "id": "tg-978004818",
+     "who_name": "0xTenson 美羊羊桑",
+     "who_id": "@Ten1sion",
+     "time": "2026-12-23T16:04:48+08:00",
+     "text_zh": "ZADI-20 第 3 次提及：0xTenson 美羊羊桑转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA、铸造入口或时间，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/Ten1sion/status/2135647788117701074"
+    },
+    {
+     "id": "tg-978004819",
+     "who_name": "Reboot.Btc 🪑",
+     "who_id": "@Reboottttttt",
+     "time": "2026-12-23T16:06:54+08:00",
+     "text_zh": "ZEC的仿盘\n\n也是免费的\n\n单号30张 推特号要求30粉丝\n\nhttps://zadi-20.com/\n\n给U1地址 ai打 \n\n陶泥宝宝真快啊 比我雷达还快  @Taoniovo \n\n打着玩 防身",
+     "text_en": "",
+     "url": "https://x.com/Reboottttttt/status/2135648320932757535"
+    },
+    {
+     "id": "tg-978004821",
+     "who_name": "守拙",
+     "who_id": "@zenyield",
+     "time": "2026-12-23T16:11:31+08:00",
+     "text_zh": "ZADI-20 第 5 次提及：守拙转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/zenyield/status/2135649484470423738"
+    },
+    {
+     "id": "tg-978004822",
+     "who_name": "dami.eth",
+     "who_id": "@dami16z",
+     "time": "2026-12-23T16:12:29+08:00",
+     "text_zh": "ZADI-20 第 6 次提及：dami.eth转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/dami16z/status/2135649729199612328"
+    },
+    {
+     "id": "tg-978004824",
+     "who_name": "zhiluo",
+     "who_id": "@zhiluo12138",
+     "time": "2026-12-23T16:12:54+08:00",
+     "text_zh": "ZADI-20 第 7 次提及：zhiluo转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/zhiluo12138/status/2135649834090795023"
+    },
+    {
+     "id": "tg-978004825",
+     "who_name": "白日梦想家(｡･･｡)💤",
+     "who_id": "@timliu92",
+     "time": "2026-12-23T16:13:25+08:00",
+     "text_zh": "ZADI-20 第 8 次提及：白日梦想家转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/timliu92/status/2135649956069589419"
+    },
+    {
+     "id": "tg-978004826",
+     "who_name": "人在币圈（Lovecity） (小爱)./",
+     "who_id": "@lovecity0088",
+     "time": "2026-12-23T16:15:06+08:00",
+     "text_zh": "ZADI-20 第 9 次提及：人在币圈（Lovecity）转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/lovecity0088/status/2135650387181085120"
+    },
+    {
+     "id": "tg-978004827",
+     "who_name": "沐光钱行 | TMT",
+     "who_id": "@pprgb888",
+     "time": "2026-12-23T16:15:19+08:00",
+     "text_zh": "ZADI-20 第 10 次提及：沐光钱行 | TMT转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/pprgb888/status/2135650436309016649"
+    },
+    {
+     "id": "tg-978004828",
+     "who_name": "鱼泡泡",
+     "who_id": "@yupaopao0",
+     "time": "2026-12-23T16:15:48+08:00",
+     "text_zh": "ZADI-20 第 11 次提及：鱼泡泡转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/yupaopao0/status/2135650563719340442"
+    },
+    {
+     "id": "tg-978004831",
+     "who_name": "jonze.",
+     "who_id": "@jonze100",
+     "time": "2026-12-23T16:22:08+08:00",
+     "text_zh": "ZADI-20 第 12 次提及：jonze.转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/jonze100/status/2135652152429400479"
+    },
+    {
+     "id": "tg-978004835",
+     "who_name": "阿文Awen 🕊️",
+     "who_id": "@awenwenfeng",
+     "time": "2026-12-23T16:26:52+08:00",
+     "text_zh": "ZADI-20 第 13 次提及：阿文Awen转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/awenwenfeng/status/2135653340843524328"
+    },
+    {
+     "id": "tg-978004836",
+     "who_name": "YeFan 叶凡",
+     "who_id": "@yaoyaogm",
+     "time": "2026-12-23T16:27:41+08:00",
+     "text_zh": "ZADI-20 第 14 次提及：YeFan 叶凡转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/yaoyaogm/status/2135653530967105690"
+    },
+    {
+     "id": "tg-978004837",
+     "who_name": "小李飞刀 | 0xVeil",
+     "who_id": "@0xVeil",
+     "time": "2026-12-23T16:28:16+08:00",
+     "text_zh": "ZADI-20 第 15 次提及：小李飞刀转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/0xVeil/status/2135653701855690926"
+    },
+    {
+     "id": "tg-978004839",
+     "who_name": "鱼泡泡",
+     "who_id": "@yupaopao0",
+     "time": "2026-12-23T16:32:46+08:00",
+     "text_zh": "现在出来两个防盘\n一个zec链，现在已经卡死\n🔗https://zadi-20.com/\n钱包下载\n🔗https://chromewebstore.google.com/detail/noir-wallet-zcash-multich/mfoghjbpfanobmnoemoepenjjcmfpmdn\n\n一个sol链防盘，领取需要gas，没有蓝v\n🔗https://sais20.pro/",
+     "text_en": "",
+     "url": "https://x.com/yupaopao0/status/2135654835102085283"
+    },
+    {
+     "id": "tg-978004840",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2026-12-23T16:33:32+08:00",
+     "text_zh": "ZADI-20 第 17 次提及：Ohms 转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com 且第 16 次称已卡死，参与前须经官方渠道核对。",
+     "text_en": "AI is the chisel. Zcash is the stone.\n\nBitcoin had Ordinals. Now imagine inscriptions mined through AI.\n\nIntroducing ZADI-20 — a new experiment in AI-powered inscriptions for Zcash.\n\n11,111 stones. 11,111,111 $ZADI. One prompt. One stone.\n\nNo mining rigs. Just your AI.\n\nWatch the mint simulation below. ↓\n\nhttps://t.co/l6CCXP25j9\n\n$ZADI $ZEC #Zcash #AIInscriptions",
+     "url": "https://x.com/Big_Ohms_/status/2135655028337565923"
+    }
+   ]
+  },
+  {
+   "slug": "sais20",
+   "name": "SAIS20",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=SAIS20",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-23T16:32:46+08:00",
+   "last_seen_iso": "2026-12-23T16:32:46+08:00",
+   "summary": "高风险：SAIS20 新项目首提，博主称其为 SOL 链仿盘，入口 sais20.pro，领取需要 gas 且没有蓝 V 认证；原帖未给官方号、ticker 或 CA，项目名按域名记录，参与前须经官方渠道核对，谨防仿冒领取页，勿签看不懂的交易、勿付款。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "鱼泡泡",
+     "id": "@yupaopao0"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004839",
+     "who_name": "鱼泡泡",
+     "who_id": "@yupaopao0",
+     "time": "2026-12-23T16:32:46+08:00",
+     "text_zh": "现在出来两个防盘\n一个zec链，现在已经卡死\n🔗https://zadi-20.com/\n钱包下载\n🔗https://chromewebstore.google.com/detail/noir-wallet-zcash-multich/mfoghjbpfanobmnoemoepenjjcmfpmdn\n\n一个sol链防盘，领取需要gas，没有蓝v\n🔗https://sais20.pro/",
+     "text_en": "",
+     "url": "https://x.com/yupaopao0/status/2135654835102085283"
     }
    ]
   }
@@ -51243,6 +51485,12 @@
  "morning_brief": {
   "date": "2026/12/23",
   "top3_focus": [
+   {
+    "slug": "zadi-20",
+    "name": "ZADI-20",
+    "archetype": "mint · early",
+    "focus_question": "ZADI-20 第 17 次提及：Ohms 转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石，无需矿机，帖中附 mint 模拟演示；原帖仍未给官方号、CA 或时间，铸造入口见第 4 次提及的 zadi-20.com 且第 16 次称已卡死，参与前须经官方渠道核对。"
+   },
    {
     "slug": "airc",
     "name": "airc",
@@ -51254,18 +51502,12 @@
     "name": "Primus",
     "archetype": "mechanism · early",
     "focus_question": "Primus（@primus_labs）是链上金融的验证与保密计算层：zkTLS 验证链下数据（银行余额、信用记录、机构储备、交易头寸）的真实性，zkFHE 在加密数据上直接做计算；已经在给 Perena 的 USD 和 Unitas 的 USDu 做储备证明，还在探索 ZKredit 链下信用借贷。"
-   },
-   {
-    "slug": "rgbhorse",
-    "name": "RGBHorse",
-    "archetype": "mint · early",
-    "focus_question": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero、ZADI-20",
-   "当前热度最高：airc（指数 64，16 次提及）",
-   "雷达累计追踪 816 个项目、2759 次有效提及（快照 2026-12-23 15:56）"
+   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero、ZADI-20、SAIS20",
+   "当前热度最高：ZADI-20（指数 67，17 次提及）",
+   "雷达累计追踪 817 个项目、2776 次有效提及（快照 2026-12-23 16:36）"
   ]
  }
 }
