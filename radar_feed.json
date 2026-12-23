@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-23T20:32:30+08:00",
+ "generated_at_iso": "2026-12-23T20:34:41+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -51852,12 +51852,12 @@
    "official_handle": "@Bibi20dotcom",
    "ticker": null,
    "ca": null,
-   "score": 16,
-   "mentions": 4,
-   "authors": 4,
+   "score": 19,
+   "mentions": 5,
+   "authors": 5,
    "first_seen_iso": "2026-12-23T20:22:10+08:00",
-   "last_seen_iso": "2026-12-23T20:27:01+08:00",
-   "summary": "BIBI-20 第 4 次提及：自称 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom，博主 jonze100 发 mint 账号验证帖参与铸造；原帖未给 ticker、CA、铸造入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。累计 4 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-23T20:29:02+08:00",
+   "summary": "BIBI-20 第 5 次提及：自称 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom，博主鱼泡泡发 mint 账号验证帖参与铸造；原帖未给 ticker、CA、铸造入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。累计 5 次提及、5 人提及。",
    "handles": [
     {
      "name": "Reboot.Btc 🪑",
@@ -51874,6 +51874,10 @@
     {
      "name": "jonze.",
      "id": "@jonze100"
+    },
+    {
+     "name": "鱼泡泡",
+     "id": "@yupaopao0"
     }
    ],
    "tags": [
@@ -51916,6 +51920,15 @@
      "text_zh": "BIBI-20 第 4 次提及：自称 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom，博主 jonze100 发 mint 账号验证帖参与铸造；原帖未给 ticker、CA、铸造入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。",
      "text_en": "我正在 Mint @Bibi20dotcom 的「BSC 上第一个 AI 铭文」！\nI’m minting BIBI-20, “the first AI inscription on BSC.”\n\n账号验证 / Verifying @jonze100\nBIBI-4F0A973BC7064B8A906A9B185A6AD691",
      "url": "https://x.com/jonze100/status/2135713773289865464"
+    },
+    {
+     "id": "tg-978004907",
+     "who_name": "鱼泡泡",
+     "who_id": "@yupaopao0",
+     "time": "2026-12-23T20:29:02+08:00",
+     "text_zh": "BIBI-20 第 5 次提及：自称 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom，博主鱼泡泡发 mint 账号验证帖参与铸造；原帖未给 ticker、CA、铸造入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。",
+     "text_en": "我正在 Mint @Bibi20dotcom 的「BSC 上第一个 AI 铭文」！\nI’m minting BIBI-20, “the first AI inscription on BSC.”\n\n账号验证 / Verifying @yupaopao0\nBIBI-B7F7CD02EF2F49F7B1CB0132DFC41D7F",
+     "url": "https://x.com/yupaopao0/status/2135714294264484034"
     }
    ]
   },
@@ -51956,6 +51969,43 @@
      "url": "https://x.com/Big_Ohms_/status/2135714187095531614"
     }
    ]
+  },
+  {
+   "slug": "ink20",
+   "name": "ink20",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=ink20",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-23T20:30:31+08:00",
+   "last_seen_iso": "2026-12-23T20:30:31+08:00",
+   "summary": "ink20 新项目首提：frank 转推一条 ink20 铭文式 JSON 指令，内容为发送地址、打开通知以接收地址投放；原帖未给官方号、ticker、CA、链、总量或入口，发送地址前须核对来源，勿向陌生页面签名或付款。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "frank",
+     "id": "@Gunzvzz"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004908",
+     "who_name": "frank",
+     "who_id": "@Gunzvzz",
+     "time": "2026-12-23T20:30:31+08:00",
+     "text_zh": "ink20 新项目首提：frank 转推一条 ink20 铭文式 JSON 指令，内容为发送地址、打开通知以接收地址投放；原帖未给官方号、ticker、CA、链、总量或入口，发送地址前须核对来源，勿向陌生页面签名或付款。",
+     "text_en": "{\n  \"op\": \"ink20\",\n  \"tick\": \"ink20\",\n  \"status\": \"Send Address\",\n  \"action\": \"Open Notifications\",\n  \"drop\": \"Address\"\n}",
+     "url": "https://x.com/Gunzvzz/status/2135714659483386144"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -51981,9 +52031,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero、ZADI-20、SAIS20、Tycoons GO、Licet、agentc-20、Ledginals、0G、BIBI-20、onfuzzy",
+   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero、ZADI-20、SAIS20、Tycoons GO、Licet、agentc-20、Ledginals、0G、BIBI-20、onfuzzy、ink20",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 824 个项目、2800 次有效提及（快照 2026-12-23 20:32）"
+   "雷达累计追踪 825 个项目、2802 次有效提及（快照 2026-12-23 20:34）"
   ]
  }
 }
