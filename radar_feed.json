@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-23T13:33:14+08:00",
+ "generated_at_iso": "2026-12-23T13:43:48+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -50984,7 +50984,7 @@
   {
    "slug": "inkmap",
    "name": "InkMap",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=InkMap",
    "official_handle": "",
@@ -51017,6 +51017,45 @@
      "url": "https://x.com/zx23884486/status/2135608619991474202"
     }
    ]
+  },
+  {
+   "slug": "vperp",
+   "name": "VPERP",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/Vperp_io",
+   "official_handle": "@Vperp_io",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-23T13:41:35+08:00",
+   "last_seen_iso": "2026-12-23T13:41:35+08:00",
+   "summary": "VPERP 新项目首提：专做永续合约的 L1、订单簿与结算全上链并主打抗量子签名，12 月 22 日宣布完成 1500 万美元融资（投资方未披露），公开测试网 vperp-testnet.io/trade 已开、领 1000 测试 USDC 交易，5 个以上 UTC 自然日有开平仓及限价/止盈止损成交者主网白名单优先审核，主网封闭 Alpha 瞄准 2027 年 1 月；官方未公布代币、积分或空投计划，测试不等于确定空投，验证者集中与早期测试链重置质疑待核。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@_mlnbro"
+    }
+   ],
+   "tags": [
+    "testnet",
+    "whitelist",
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004790",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-23T13:41:35+08:00",
+     "text_zh": "兄弟们，又有Alpha项目推荐了，这次是12月22日刚宣布完成1500万美元融资的 @Vperp_io ，公开测试网12月18日上线，现在就能免费用测试币去交易永续合约，官方还说在测试网认真交易过的人，审核主网白名单时会优先考虑。\n\n测试网入口在 vperp-testnet.io/trade ，右上角 Connect Wallet 连钱包，或者用邮箱验证码登录都行。连上以后点旁边的水龙头，免费领1000个测试 $USDC ，在 Account 里把测试 $USDC 从 Spot 划转到 Perp，就能开始下单了。\n\n想拿白名单优先，门槛页面写得很清楚，要在5个以上的 UTC 自然日里交易过，开过仓也平过仓，并且至少成交过1笔限价单或者止盈止损单。UTC 的一天换成我们这边是早上8点刷新，所以最好连着几天每天上去做几笔，别想着一天刷完。排行榜里的 Activity 页能看到自己的活跃天数和进度，认真提交 bug 反馈也有机会被认定达标。\n\nVPERP 做的是一条专门跑永续合约的 L1，订单簿、撮合和结算全部放在链上，主打从主网第一个区块就启用抗量子签名，还被收进了 CertiK 的抗量子密码追踪名单。官方说测试网开放4天模拟成交就超过1.6亿美元，主网封闭 Alpha 瞄准2027年1月。\n\n融资方面，官方只说这1500万美元来自私人投资者和战略投资者，投资方名单和估值都没有披露。团队方面，融资新闻稿里以联合创始人身份出面的是 Marcus Wu，其他核心成员没有完整公开。\n\n风险也要说清楚，官方到现在都没有公布代币、积分或者空投计划，测试网能换来的只是主网白名单的优先审核，不等于确定有空投。还有开发者公开质疑过早期测试链被重置、验证者只有项目方自己在跑，官网写的是创世上线时4个等权验证者，之后再通过治理扩展。\n\n不用花一分钱就能先把测试网记录做出来，想提前占一个新永续 L1 主网白名单的优先位置，可以从今天开始每天上去交易几笔😼 x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2135611690851205147"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -51042,9 +51081,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap",
+   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP",
    "当前热度最高：airc（指数 64，16 次提及）",
-   "雷达累计追踪 811 个项目、2751 次有效提及（快照 2026-12-23 13:33）"
+   "雷达累计追踪 812 个项目、2752 次有效提及（快照 2026-12-23 13:43）"
   ]
  }
 }
