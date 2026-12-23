@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-23T22:41:22+08:00",
+ "generated_at_iso": "2026-12-23T23:18:39+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -41099,7 +41099,7 @@
    "official_handle": "@predictdotfun",
    "ticker": "$predict",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 45,
    "authors": 8,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
@@ -52306,7 +52306,7 @@
   {
    "slug": "xpqc",
    "name": "XPQC",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=XPQC",
    "official_handle": "",
@@ -52344,7 +52344,7 @@
   {
    "slug": "vect",
    "name": "VECT",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=VECT",
    "official_handle": "",
@@ -52378,6 +52378,44 @@
      "url": "https://x.com/RK_Bitcoin/status/2135747145198391501"
     }
    ]
+  },
+  {
+   "slug": "pq-20",
+   "name": "PQ-20",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=PQ-20",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-23T23:16:47+08:00",
+   "last_seen_iso": "2026-12-23T23:16:47+08:00",
+   "summary": "PQ-20 新项目首提：Reboot.Btc 转推称其为基于 X Layer 刚上线的可验证抗量子签名铭文协议，链上校验 ML-DSA-65、拦截非抗量子签名交易，现已开铸，21,000 张免费 mint、每钱包限 10 张，入口 pq20.org；原帖未给官方号、ticker 或 CA，参与前先经官方渠道核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Reboot.Btc 🪑",
+     "id": "@Reboottttttt"
+    }
+   ],
+   "tags": [
+    "mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978004966",
+     "who_name": "Reboot.Btc 🪑",
+     "who_id": "@Reboottttttt",
+     "time": "2026-12-23T23:16:47+08:00",
+     "text_zh": "PQ-20 MINT IS LIVE\n\n基于 @okxchinese @XLayerOfficial 刚上线的全网首个可验证抗量子签名——全网首个可验证的抗量子签名铭文协议开铸！\n\n链上校验 ML-DSA-65，拦截一切非抗量子签名 tx\n    · 21,000 张 | Free Mint\n    · 限 10 张/钱包 \n    · https://pq20.org",
+     "text_en": "",
+     "url": "https://x.com/Reboottttttt/status/2135756504292794640"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -52403,9 +52441,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero、ZADI-20、SAIS20、Tycoons GO、Licet、agentc-20、Ledginals、0G、BIBI-20、onfuzzy、ink20、dogfers、TRUMPCOIN、pqcx、Axil、XPQC、VECT",
+   "今日新上站项目：Arc、Idle Acres、MovitOn、Blockstream、InkMap、VPERP、Formeme、Manevia、Osero、ZADI-20、SAIS20、Tycoons GO、Licet、agentc-20、Ledginals、0G、BIBI-20、onfuzzy、ink20、dogfers、TRUMPCOIN、pqcx、Axil、XPQC、VECT、PQ-20",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 831 个项目、2821 次有效提及（快照 2026-12-23 22:41）"
+   "雷达累计追踪 832 个项目、2822 次有效提及（快照 2026-12-23 23:18）"
   ]
  }
 }
