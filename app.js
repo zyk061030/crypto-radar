@@ -265,6 +265,56 @@
       (!Array.isArray(raw) && Array.isArray(raw.discovery_channels) && raw.discovery_channels.length && raw.discovery_channels) ||
       defaultChannels;
 
+    // Also merge real 6551 OpenTwitter wild-probe hits directly into alpha捕捉 -> 新项目时间线
+    const probeCh = discChannels.find((c) => c.channel_id === "topic_sprints");
+    const probeHits = (probeCh && Array.isArray(probeCh.items) ? probeCh.items : []).filter(
+      (it) => it && it.source === "6551 OpenTwitter" && it.ts_ms
+    );
+    probeHits.forEach((it, idx) => {
+      const mHandle = String(it.title || "").match(/@([A-Za-z0-9_]+)/);
+      const handle = mHandle ? `@${mHandle[1]}` : "@6551_probe";
+      const slug = `probe-${it.ts_ms}-${idx}`;
+      const dtObj = new Date(Number(it.ts_ms) + 8 * 3600 * 1000);
+      const isoStr = dtObj.toISOString().slice(0, 19);
+      const tagClean = String(it.tag || "6551全网扫雷").replace(/^★+\s*/, "");
+      tagSet.add("6551全网扫雷");
+      dedupItems.push({
+        slug,
+        name: `${handle} · ${tagClean}`,
+        is_new: true,
+        is_6551_probe: true,
+        high_risk: false,
+        verified_x: true,
+        official_handle: handle,
+        url: it.url || `https://x.com/${handle.replace(/^@/, "")}`,
+        ticker: null,
+        ca: null,
+        score: 8,
+        mentions: 1,
+        authors: 1,
+        first_seen: it.time || fmtShortDt(isoStr),
+        first_seen_sort: isoSortNum(isoStr),
+        last_seen: it.time || fmtShortDt(isoStr),
+        core_thesis: it.detail || "",
+        timeline_logs: [`由 6551 全网双词探针直接捕获（124 博主未提及前抢跑）`],
+        handles: [{ name: "6551全网探针", id: handle }],
+        tags: ["6551全网扫雷", "early"],
+        tweets: [
+          {
+            id: slug,
+            who_name: handle,
+            who_id: handle,
+            time: it.time || fmtShortDt(isoStr),
+            text_zh: it.detail || "",
+            text_en: it.detail || "",
+            url: it.url || "#"
+          }
+        ],
+        curated: false,
+        curated_reason: ""
+      });
+    });
+
     // 2. Build CryptoRank-style DropHunting projects (checked against Major-6 Spot Gate)
     const dropList = (dropRaw && Array.isArray(dropRaw.projects) ? dropRaw.projects : []).map((p) => {
       const tk = p.ticker ? String(p.ticker).replace(/^\$/, "").toUpperCase() : null;
@@ -388,6 +438,7 @@
     const QUALITY_TAGS = new Set(["early", "mechanism", "testnet", "points", "tge", "airdrop", "whitelist", "waitlist", "launchpad"]);
 
     const isCuratedItem = (item) => {
+      if (item.is_6551_probe) return false;
       if (item.curated) return true;
       if (item.high_risk) return false;
       const lowerTags = (item.tags || []).map((t) => t.toLowerCase());
