@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-24T17:26:17+08:00",
+ "generated_at_iso": "2026-12-24T18:31:48+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -29592,7 +29592,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 14,
    "authors": 6,
    "first_seen_iso": "2026-11-12T22:34:54+08:00",
@@ -36654,7 +36654,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 54,
    "authors": 19,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -49931,7 +49931,7 @@
    "official_handle": "",
    "ticker": "$STATICS",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-21T17:37:52+08:00",
@@ -50053,16 +50053,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-21T20:01:08+08:00",
-   "last_seen_iso": "2026-12-21T20:01:08+08:00",
-   "summary": "ScrapCage 新项目首提：Ink Sepolia 测试网上的 BattleBots 风格收藏机器人对战游戏（官方号 @ScrapCage），连接钱包并绑定 X 后领水龙头、抽取或购买机器人进竞技场，每日前 10 场有资金对战给全额奖励、输了也有分；含 BP、scrapINK 与 merits 三套积分，尚无代币，博主称仅约 40 名活跃玩家。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-24T17:58:43+08:00",
+   "summary": "ScrapCage 第 2 次提及：Ohms 提醒关注 Ink 链上的 BattleBot 交易卡牌游戏 @ScrapCage，属早期测试网项目的新提及者信号；本条未给入口、ticker 或 CA，参与步骤见首提。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "jonze.",
      "id": "@jonze100"
+    },
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
     }
    ],
    "tags": [
@@ -50079,6 +50083,15 @@
      "text_zh": "ScrapCage 新项目首提：Ink Sepolia 测试网上的 BattleBots 风格收藏机器人对战游戏（官方号 @ScrapCage），连接钱包并绑定 X 后领水龙头、抽取或购买机器人进竞技场，每日前 10 场有资金对战给全额奖励、输了也有分；含 BP、scrapINK 与 merits 三套积分，尚无代币，博主称仅约 40 名活跃玩家。",
      "text_en": "found this $0 gaming project on Ink that's still early and undervalued.\n\n@ScrapCage \n\nit’s a live BattleBots-style collectible bot game on the Ink sepolia testnet.\n\nthere are 3 point systems:\n- battle points (BP)\n- scrapINK\n- merits (for future leagues)\nscrapINK is their own points program.\n\nhow to play:\n- goto: https://scrapcage.com/?ref=jonze100\n- connect your wallet + link your X\n- claim the in-game faucet or bridge sepolia eth through superbridge. app\n- pull or buy a bot and enter the arena\n- claim your daily rewards.\nthe first 10 funded battles each day give full rewards. even losses earn you points.\n\nyou can also let your bot explore the game for you.\n\nnote: there's no token yet, but i’ve noticed the Ink team interacting with the project.\n\njust 40 active players. be early.",
      "url": "https://x.com/jonze100/status/2134982471687045163"
+    },
+    {
+     "id": "tg-978005184",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2026-12-24T17:58:43+08:00",
+     "text_zh": "ScrapCage 第 2 次提及：Ohms 提醒关注 Ink 链上的 BattleBot 交易卡牌游戏 @ScrapCage，属早期测试网项目的新提及者信号；本条未给入口、ticker 或 CA，参与步骤见首提。",
+     "text_en": "Another day to remind y’all to hop on @ScrapCage ( a battlebot trading card game on @inkonchain ) \n\nFade not fellas",
+     "url": "https://x.com/Big_Ohms_/status/2136038849545658497"
     }
    ]
   },
@@ -53331,7 +53344,7 @@
   {
    "slug": "crown-protocol",
    "name": "crown-protocol",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=crown-protocol",
    "official_handle": "",
@@ -53365,6 +53378,42 @@
      "url": "https://x.com/zhiluo12138/status/2136030012541411676"
     }
    ]
+  },
+  {
+   "slug": "fishpad",
+   "name": "FishPad",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=FishPad",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-24T18:29:37+08:00",
+   "last_seen_iso": "2026-12-24T18:29:37+08:00",
+   "summary": "FishPad 是 TON 生态 Meme 项目 Ton Fish 推出的全新 Meme 发射台，2026-12-24 20:00 北京时间首次上线，经 TG 小程序提供首发新盘发射与早期参与入口；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "流星",
+     "id": "@0xliuxing"
+    }
+   ],
+   "tags": [
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005191",
+     "who_name": "流星",
+     "who_id": "@0xliuxing",
+     "time": "2026-12-24T18:29:37+08:00",
+     "text_zh": "FishPad 是由 TON 生态知名社区 Meme 项目 Ton Fish（@tonfish_tg）推出的全新 Meme 发射台\n\n将于北京时间 12 月 24 日 20:00 首次上线开启，提供生态内首发 Meme 新盘发射与早期参与入口\n\n直接tg小程序交易的\nhttps://t.me/FEEDonTONbot?startapp",
+     "text_en": "",
+     "url": "https://x.com/0xliuxing/status/2136046628436070742"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -53390,9 +53439,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah、cheese、RXPUNKS、LOOTIQ、Pizza.fun、degenphone、Hookit、crown-protocol",
+   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah、cheese、RXPUNKS、LOOTIQ、Pizza.fun、degenphone、Hookit、crown-protocol、FishPad",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 847 个项目、2873 次有效提及（快照 2026-12-24 17:26）"
+   "雷达累计追踪 848 个项目、2875 次有效提及（快照 2026-12-24 18:31）"
   ]
  }
 }
