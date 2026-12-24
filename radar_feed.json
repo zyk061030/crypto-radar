@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-24T15:51:17+08:00",
+ "generated_at_iso": "2026-12-24T16:48:00+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -39319,7 +39319,7 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 22,
+   "score": 19,
    "mentions": 41,
    "authors": 13,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
@@ -47004,12 +47004,12 @@
    "official_handle": "@inkonchain",
    "ticker": "$INK",
    "ca": null,
-   "score": 6,
-   "mentions": 4,
-   "authors": 4,
+   "score": 9,
+   "mentions": 5,
+   "authors": 5,
    "first_seen_iso": "2026-12-17T16:45:02+08:00",
-   "last_seen_iso": "2026-12-24T13:58:03+08:00",
-   "summary": "INK 第4次提及：Crypto北斗拆解 Kraken 孵化的以太坊 L2 Ink 生态，$INK 明年一季度发币、总量10亿枚，生态占50%、网络37%、团队10%、公售3%，公售与空投细则未公布；Kraken 联席 CEO 拟捐100万美元给生态最佳项目，借贷 Tydro 与永续 Nado 均在基金会生态分配名单上，具体规则未出，参与前经官方号 @inkonchain 核对。累计 4 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-24T16:45:38+08:00",
+   "summary": "INK 第5次提及：YeFan 拆解 Kraken 孵化的以太坊 L2 Ink，$INK 总量10亿枚、50%留给生态、计划2027年Q1发行，空投与公售细则未公布；Pumpfun 已支持 Ink，OpenSea 与 fomo 刚接入，链上发射台增至28个，Kraken 联席 CEO 拟捐100万美元给生态最佳项目，借贷 Tydro 与永续 Nado 在生态分配名单内、规则未出，参与前经官方号 @inkonchain 核对。累计 5 次提及、5 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -47026,6 +47026,10 @@
     {
      "name": "Crypto北斗 · ᵃˡᵖʰᵃ",
      "id": "@btc2ai"
+    },
+    {
+     "name": "YeFan 叶凡",
+     "id": "@yaoyaogm"
     }
    ],
    "tags": [
@@ -47071,6 +47075,15 @@
      "text_zh": "$INK 明年一季度就要来了，现在进 Ink 生态还早吗？\n\n我的答案是，时间刚刚好\n\n发币时间已经给了，细则还没公布，生态里的项目大多还在百万刀级别，这种窗口期通常不会太长\n\n一、先看清楚这条链的底牌\n\nInk 是 Kraken 孵化的以太坊 L2，2024 年 12 月上线主网，刚满两周岁\n\n12 月 17 日，Ink 基金会公布了 $INK 的分配方案，总量 10 亿枚\n\n- 生态 50%\n- 网络长期发展 37%\n- 团队 10%\n- 公开销售 3%\n\n一半的筹码给生态，这个方向给得很明确\n\nKraken 联席 CEO Arjun Sethi 也公开表态，要捐 100 万美金给 Ink 上最好的项目\n\n二、热度已经写在数据里了\n\nDefiLlama 上，Ink 的 DEX 日成交从 12 月 17 日的 1209 万刀，涨到 23 日的 2344 万刀，六天接近翻倍\n\n同期 TVL 从 1.31 亿刀涨到 1.51 亿刀\n\n三、三种玩法，按自己的性格选\n\n第一种，喜欢弹性的，看龙头和小盘\n\n发射台 HKT 约 570 万刀，SENTRY 约 533 万刀，24 小时分别涨了 72% 和 59%\n\n再小一点的有 INKAT，53 万刀左右，24 小时涨了 83%，是从 Hookit 上跑出来的小猫\n\n第二种，喜欢讲故事的，看文化类\n\nANITA 是 Ink 的吉祥物，约 248 万刀，BEAST 是 Kraken 的吉祥物，约 227 万刀\n\nWIRED 走 NFT 加代币的路线，约 695 万刀，是目前这批热门币里市值最高的\n\n第三种，喜欢稳扎稳打的，去用产品\n\nTydro 做借贷，底层基于 Aave，Nado 做现货和永续\n\n基金会公布的生态分配对象里，这两个都在名单上，具体规则还没出，但趁现在把产品用熟，等细则落地就不用临时抱佛脚\n\n四、接下来盯住三个时间点\n\n$INK 公售和空投细则公布的时候，Arjun 那 100 万美金花落谁家的时候，还有一季度正式发币的时候\n\n每一个都可能把新的注意力带进来\n\n五、进场最快的路\n\n我建议先把钱挪过去一小部分，机会来的时候手边有子弹，比什么都强\n\n用 Bitget Wallet 站内跨链就行，七条主流链直达 Ink，体感 3 秒左右到账，跨完直接看行情、直接买，不用在几个网站之间来回倒腾\n\nETH 记得多留一点，Ink 的 Gas 用它付\n\n早到的人有时间慢慢挑，晚到的人只能看着涨幅榜做决定\n\n这三种玩法里你会选哪一种？",
      "text_en": "",
      "url": "https://x.com/btc2ai/status/2135978282336272888"
+    },
+    {
+     "id": "tg-978005169",
+     "who_name": "YeFan 叶凡",
+     "who_id": "@yaoyaogm",
+     "time": "2026-12-24T16:45:38+08:00",
+     "text_zh": "这两天刷推，满屏都是 $INK\n\n有人晒 $HKT 8 天 23 倍，有人在整理埋伏清单，还有人在问 Ink 到底是哪条链\n\n一般聊到这个阶段，我都会认真翻一遍生态\n\n❚ 为什么是 Ink，为什么是现在\n\n简单讲，Ink 是 Kraken 孵化的以太坊 L2，背后站着一家正经的老牌交易所\n\n在我看来，它像一个刚通地铁的开发区，地早就圈好了，最近才开始真正进人\n\n三件事凑到了一起 ⬇️\n\n1/ 发币时间有了\n- 12 月 17 日 Ink 基金会预告 $INK，总量 10 亿枚，计划 2027 年 Q1 发行\n- 其中 50% 留给生态\n\n2/ 入口打开了\n- Pumpfun 12 月 20 日宣布支持 Ink，OpenSea 和 fomo 在 24 日凌晨前后脚接入\n- 以前想买都找不到门，现在门一扇接一扇地开\n\n3/ 老板亲自下场\n- Kraken 联席 CEO Arjun Sethi 公开说，会捐 100 万美金给 Ink 上最好的项目\n\n反映到数据上，一周里 DEX 日成交从 12m 涨到 23m，TVL 从 131m 涨到 151m（DefiLlama）\n\n链上发射台也从 9 月的 5 个左右，变成现在的 28 个\n\n❚ 生态里有哪些值得盯的\n\n市值都是 DexScreener 12 月 24 日中午的数\n\n1/ 发射台，最先热起来的一批\n- HKT 约 5.7m，Hookit(@hookitfun) 的平台币，也是这一波的龙头\n- 平台每笔交易都会拿出一部分回购销毁 HKT，10 亿枚已经烧到 9.12 亿\n- 另外还有一部分手续费会买成平台新币，按比例发给 HKT 持有人，等于拿着一个币，顺带收平台上的新币\n- SENTRY 约 5.3m，12 月 23 日刚在 Ink 开始交易，24 小时涨了 59%，两家贴身追，有竞争才有热闹看\n\n2/ 吉祥物，最容易被记住的一批\n- ANITA 约 2.5m，Ink 的吉祥物\n- BEAST 约 2.3m，Kraken 的吉祥物\n- 新链起来的时候，吉祥物天然自带传播，不用解释\n\n3/ 小猫，盘子最小的一批\n- INKU 约 1.7m，从 Inkubator 跑出来的\n- INKAT 约 0.53m，从 Hookit 跑出来的，24 小时涨了 83%\n- 发射台已经热了，接下来就看平台上能不能跑出第一只真正破圈的 meme，这是我个人最期待的位置\n\n4/ NFT 方向\n- WIRED 约 7m，NFT + 代币的玩法，目前市值比两家发射台都高\n- THINK 约 0.94m，和 NFTX 相关\n\n5/ 不想追币的，可以看基建\n- Tydro，基于 Aave 的借贷\n- Nado，做现货和永续\n- 这两个都在基金会公布的 $INK 生态分配对象里，具体规则还没出，但提前熟悉一下产品总归不亏\n\n❚ 接下来看什么\n\n- $INK 的空投和公售细则，什么时候公布\n- Arjun 那 100 万美金，最后落到哪几个项目头上\n- Hookit 和 Sentry，谁先跑出生态里第一只大金狗\n\n任何一件落地，都可能是下一波热度的起点\n\n❚ 想上车，钱怎么过去\n\n以前玩新链最劝退的就是这一步，找桥、换币、等到账，折腾完兴致都没了\n\n这次用 Bitget Wallet 站内跨链，说实话有点舒服\n\nETH、Base、Arbitrum、Polygon、Robinhood、BNB、Morph 七条链都能直接跨到 Ink，体感 3 秒左右到账\n\n泡面盖子还没压好，钱已经到了\n\n跨完也不用换 App，K 线、持币地址、买入都在同一个页面，图里就是 HKT 的行情页\n\n两个实用小技巧 ⬇️\n\n- 跨的时候留一点 ETH，Ink 的 Gas 用的就是它\n- 同名代币不少，从 Hookit 官网点进去复制合约再搜，一步到位\n\n链最好玩的阶段，就是大家还在问「这是哪条链」的时候\n\n你们觉得 Ink 上第一只破圈的金狗，会从哪家发射台跑出来？\n\nCA：0xcf010BA185Fd6ee6027b141e2C32614D673f8258\n\n如果你喜欢使用钱包打狗，可以试试 Bitget wallet @BitgetWalletCN，跨链功能很方便，具体操作看我附上的视频，注册链接：web3.bitget.com/share/1qq0dR?i…",
+     "text_en": "",
+     "url": "https://x.com/yaoyaogm/status/2136020447645094322"
     }
    ]
   },
@@ -49753,7 +49766,7 @@
    "official_handle": "",
    "ticker": "$SOLC",
    "ca": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-21T15:58:40+08:00",
@@ -49791,7 +49804,7 @@
    "official_handle": "",
    "ticker": "$PARTY",
    "ca": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-21T15:58:40+08:00",
@@ -49830,7 +49843,7 @@
    "official_handle": "@dyli_io",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-21T16:07:37+08:00",
@@ -49868,7 +49881,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-21T16:36:42+08:00",
@@ -53202,7 +53215,7 @@
   {
    "slug": "degenphone",
    "name": "degenphone",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=degenphone",
    "official_handle": "",
@@ -53236,6 +53249,44 @@
      "url": "https://x.com/0xLittlejoey/status/2136006320210018784"
     }
    ]
+  },
+  {
+   "slug": "hookit",
+   "name": "Hookit",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=Hookit",
+   "official_handle": "",
+   "ticker": "$HKT",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-24T16:45:38+08:00",
+   "last_seen_iso": "2026-12-24T16:45:38+08:00",
+   "summary": "高风险：Hookit（@hookitfun）是 Ink 上的发射台，平台币 $HKT 约570万美元市值；平台每笔交易拿出一部分回购销毁 HKT（10亿枚已烧至9.12亿），另一部分手续费买成平台新币、按比例发给 HKT 持有人。帖末 CA 未明确标注归属，交易前经官方号核对、勿买同名仿冒币。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "YeFan 叶凡",
+     "id": "@yaoyaogm"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005169",
+     "who_name": "YeFan 叶凡",
+     "who_id": "@yaoyaogm",
+     "time": "2026-12-24T16:45:38+08:00",
+     "text_zh": "这两天刷推，满屏都是 $INK\n\n有人晒 $HKT 8 天 23 倍，有人在整理埋伏清单，还有人在问 Ink 到底是哪条链\n\n一般聊到这个阶段，我都会认真翻一遍生态\n\n❚ 为什么是 Ink，为什么是现在\n\n简单讲，Ink 是 Kraken 孵化的以太坊 L2，背后站着一家正经的老牌交易所\n\n在我看来，它像一个刚通地铁的开发区，地早就圈好了，最近才开始真正进人\n\n三件事凑到了一起 ⬇️\n\n1/ 发币时间有了\n- 12 月 17 日 Ink 基金会预告 $INK，总量 10 亿枚，计划 2027 年 Q1 发行\n- 其中 50% 留给生态\n\n2/ 入口打开了\n- Pumpfun 12 月 20 日宣布支持 Ink，OpenSea 和 fomo 在 24 日凌晨前后脚接入\n- 以前想买都找不到门，现在门一扇接一扇地开\n\n3/ 老板亲自下场\n- Kraken 联席 CEO Arjun Sethi 公开说，会捐 100 万美金给 Ink 上最好的项目\n\n反映到数据上，一周里 DEX 日成交从 12m 涨到 23m，TVL 从 131m 涨到 151m（DefiLlama）\n\n链上发射台也从 9 月的 5 个左右，变成现在的 28 个\n\n❚ 生态里有哪些值得盯的\n\n市值都是 DexScreener 12 月 24 日中午的数\n\n1/ 发射台，最先热起来的一批\n- HKT 约 5.7m，Hookit(@hookitfun) 的平台币，也是这一波的龙头\n- 平台每笔交易都会拿出一部分回购销毁 HKT，10 亿枚已经烧到 9.12 亿\n- 另外还有一部分手续费会买成平台新币，按比例发给 HKT 持有人，等于拿着一个币，顺带收平台上的新币\n- SENTRY 约 5.3m，12 月 23 日刚在 Ink 开始交易，24 小时涨了 59%，两家贴身追，有竞争才有热闹看\n\n2/ 吉祥物，最容易被记住的一批\n- ANITA 约 2.5m，Ink 的吉祥物\n- BEAST 约 2.3m，Kraken 的吉祥物\n- 新链起来的时候，吉祥物天然自带传播，不用解释\n\n3/ 小猫，盘子最小的一批\n- INKU 约 1.7m，从 Inkubator 跑出来的\n- INKAT 约 0.53m，从 Hookit 跑出来的，24 小时涨了 83%\n- 发射台已经热了，接下来就看平台上能不能跑出第一只真正破圈的 meme，这是我个人最期待的位置\n\n4/ NFT 方向\n- WIRED 约 7m，NFT + 代币的玩法，目前市值比两家发射台都高\n- THINK 约 0.94m，和 NFTX 相关\n\n5/ 不想追币的，可以看基建\n- Tydro，基于 Aave 的借贷\n- Nado，做现货和永续\n- 这两个都在基金会公布的 $INK 生态分配对象里，具体规则还没出，但提前熟悉一下产品总归不亏\n\n❚ 接下来看什么\n\n- $INK 的空投和公售细则，什么时候公布\n- Arjun 那 100 万美金，最后落到哪几个项目头上\n- Hookit 和 Sentry，谁先跑出生态里第一只大金狗\n\n任何一件落地，都可能是下一波热度的起点\n\n❚ 想上车，钱怎么过去\n\n以前玩新链最劝退的就是这一步，找桥、换币、等到账，折腾完兴致都没了\n\n这次用 Bitget Wallet 站内跨链，说实话有点舒服\n\nETH、Base、Arbitrum、Polygon、Robinhood、BNB、Morph 七条链都能直接跨到 Ink，体感 3 秒左右到账\n\n泡面盖子还没压好，钱已经到了\n\n跨完也不用换 App，K 线、持币地址、买入都在同一个页面，图里就是 HKT 的行情页\n\n两个实用小技巧 ⬇️\n\n- 跨的时候留一点 ETH，Ink 的 Gas 用的就是它\n- 同名代币不少，从 Hookit 官网点进去复制合约再搜，一步到位\n\n链最好玩的阶段，就是大家还在问「这是哪条链」的时候\n\n你们觉得 Ink 上第一只破圈的金狗，会从哪家发射台跑出来？\n\nCA：0xcf010BA185Fd6ee6027b141e2C32614D673f8258\n\n如果你喜欢使用钱包打狗，可以试试 Bitget wallet @BitgetWalletCN，跨链功能很方便，具体操作看我附上的视频，注册链接：web3.bitget.com/share/1qq0dR?i…",
+     "text_en": "",
+     "url": "https://x.com/yaoyaogm/status/2136020447645094322"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -53261,9 +53312,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah、cheese、RXPUNKS、LOOTIQ、Pizza.fun、degenphone",
+   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah、cheese、RXPUNKS、LOOTIQ、Pizza.fun、degenphone、Hookit",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 845 个项目、2867 次有效提及（快照 2026-12-24 15:51）"
+   "雷达累计追踪 846 个项目、2869 次有效提及（快照 2026-12-24 16:48）"
   ]
  }
 }
