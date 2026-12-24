@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-24T15:17:47+08:00",
+ "generated_at_iso": "2026-12-24T15:51:17+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -30639,12 +30639,12 @@
    "official_handle": "@zkunnamed",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 8,
-   "authors": 4,
+   "score": 3,
+   "mentions": 9,
+   "authors": 5,
    "first_seen_iso": "2026-11-12T10:44:04+08:00",
-   "last_seen_iso": "2026-11-29T20:12:39+08:00",
-   "summary": "THE UNNAMED 是艺术新项目：艺术家 @heyitsnady 的作品 @zkunnamed，现已开放上榜资格查询，已上榜者可以提名另一位候选人。LiuXing（@ETH116688）11/12 10:44 发帖挖出（第 1 次提及）：THE UNNAMED 可以查询上榜资格了，已上榜您可以提名另一位候选人。官方账号 @zkunnamed（原帖给出）。原帖未给项目入口链接。无 ticker / CA。lightdyk（@lightdyk）11/13 10:25 第 2 次提及：已向 THE UNNAMED（@zkunnamed）提交申请，正等待评审结果。jonze100（@jonze100）11/18 04:13 第 3 次提及（新提及者）：已申请 THE UNNAMED（@zkunnamed）第二波白名单，称其为热门项目，申请入口 zkunnamed.xyz/apply。卡片入口为 https://zkunnamed.xyz/apply。lightdyk（@lightdyk）11/18 09:47 第 4 次提及：转推 indak88 原帖——indak88 已申请 THE UNNAMED（@zkunnamed）第二波白名单、正等待评审。Chuk$（@0xdonchuks）11/18 15:02 第 5 次提及（新提及者）：转推官方 @zkunnamed 公告——第二波申请已开放、窗口短暂，入口 zkunnamed.xyz/apply。Chuk$ 11/18 15:06 第 6 次提及：本人已申请 @zkunnamed 白名单（参与证明）；项目为即将登陆以太坊的像素艺术，由 @heyitsnady 创作。卡片入口保持 https://zkunnamed.xyz/apply。lightdyk（@lightdyk）11/29 20:12 两度提及：第二波白名单申请 48 小时后截止（约 2026-12-01 20:12）；社区合作开放招募，入口 zkunnamed.xyz/collabs。累计 8 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-24T15:49:28+08:00",
+   "summary": "THE UNNAMED 是艺术新项目：艺术家 @heyitsnady 的作品 @zkunnamed，现已开放上榜资格查询，已上榜者可以提名另一位候选人。LiuXing（@ETH116688）11/12 10:44 发帖挖出（第 1 次提及）：THE UNNAMED 可以查询上榜资格了，已上榜您可以提名另一位候选人。官方账号 @zkunnamed（原帖给出）。原帖未给项目入口链接。无 ticker / CA。lightdyk（@lightdyk）11/13 10:25 第 2 次提及：已向 THE UNNAMED（@zkunnamed）提交申请，正等待评审结果。jonze100（@jonze100）11/18 04:13 第 3 次提及（新提及者）：已申请 THE UNNAMED（@zkunnamed）第二波白名单，称其为热门项目，申请入口 zkunnamed.xyz/apply。卡片入口为 https://zkunnamed.xyz/apply。lightdyk（@lightdyk）11/18 09:47 第 4 次提及：转推 indak88 原帖——indak88 已申请 THE UNNAMED（@zkunnamed）第二波白名单、正等待评审。Chuk$（@0xdonchuks）11/18 15:02 第 5 次提及（新提及者）：转推官方 @zkunnamed 公告——第二波申请已开放、窗口短暂，入口 zkunnamed.xyz/apply。Chuk$ 11/18 15:06 第 6 次提及：本人已申请 @zkunnamed 白名单（参与证明）；项目为即将登陆以太坊的像素艺术，由 @heyitsnady 创作。卡片入口保持 https://zkunnamed.xyz/apply。lightdyk（@lightdyk）11/29 20:12 两度提及：第二波白名单申请 48 小时后截止（约 2026-12-01 20:12）；社区合作开放招募，入口 zkunnamed.xyz/collabs。累计 8 次提及、4 人提及。THE UNNAMED 第 9 次：创作者活动 GTD 名额扩至 60 个（Top 40 + 抽选 20），引用帖提交参与，2026-12-28 截止，官方号 @zkunnamed。",
    "handles": [
     {
      "name": "ETH116688",
@@ -30661,6 +30661,10 @@
     {
      "name": "0xdonchuks",
      "id": ""
+    },
+    {
+     "name": "Joeyyy",
+     "id": "@0xLittlejoey"
     }
    ],
    "tags": [
@@ -30739,6 +30743,15 @@
      "text_zh": "THE UNNAMED（@zkunnamed）社区合作开放招募，入口 zkunnamed.xyz/collabs。",
      "text_en": "The order is recruiting armies.\n\nCollaborations are open.\n\nBring your community:\nhttps://zkunnamed.xyz/collabs",
      "url": "https://x.com/indak88/status/2127012853794402761"
+    },
+    {
+     "id": "tg-978005160",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-24T15:49:28+08:00",
+     "text_zh": "THE UNNAMED 第 9 次：创作者活动 GTD 名额扩至 60 个（Top 40 + 抽选 20），引用帖提交参与，2026-12-28 截止，官方号 @zkunnamed。",
+     "text_en": "Christmas present for The Republic\n\n20 FREE @degenphone Solana NFTs \n\n1.5 $SOL each \n\n- Real +372 eSIM-backed phone numbers\n- 2 years prepaid, no KYC\n- SMS/OTP for X, Telegram, exchanges, and AI agents\n\nEnter by Dec 26, 2 PM UTC:\n\n- Creators: \nQuote this post, talk about Sparkling in your own words, tag @SparklingAI & @degenphone, and submit here:\nhttps://t.co/Safml0au67\n\n- Traders: Do $100+ in volume on Sparkling:\nhttps://t.co/kKyySvChlU\n\n- Everyone: Follow @degenphone (required to win)\n\n20 winners drawn on Dec 26th.\n\nTHE UNNAMED now has 60 GTD spots on the creator campaign\n\n- Top 25 is now the Top 40\n- 10 raffled spots is now 20 raffled spots\n\nQuote this post, talk about the extra spots in your own words, tag @zkunnamed, add \"Art by @heyitsnady\", and submit here:\nhttps://t.co/GkmFdOEEEe\n\nEnds Dec 28th.",
+     "url": "https://x.com/0xLittlejoey/status/2136006320210018784"
     }
    ]
   },
@@ -36641,7 +36654,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 12,
+   "score": 9,
    "mentions": 54,
    "authors": 19,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -53152,7 +53165,7 @@
   {
    "slug": "pizza-fun",
    "name": "Pizza.fun",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Pizza.fun",
    "official_handle": "",
@@ -53185,6 +53198,44 @@
      "url": "https://x.com/AKAKAY04/status/2135997772730187801"
     }
    ]
+  },
+  {
+   "slug": "degenphone",
+   "name": "degenphone",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=degenphone",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-24T15:49:28+08:00",
+   "last_seen_iso": "2026-12-24T15:49:28+08:00",
+   "summary": "degenphone 首提：Solana NFT 单价 1.5 SOL，附真实 +372 eSIM 号码、2 年预付无 KYC 可收 OTP；12-26 14:00 UTC 前经 Sparkling 创作者/交易任务参与抽 20 个免费名额，官方号 @degenphone，原帖未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Joeyyy",
+     "id": "@0xLittlejoey"
+    }
+   ],
+   "tags": [
+    "mint",
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005160",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-24T15:49:28+08:00",
+     "text_zh": "degenphone 首提：Solana NFT 单价 1.5 SOL，附真实 +372 eSIM 号码、2 年预付无 KYC 可收 OTP；12-26 14:00 UTC 前经 Sparkling 创作者/交易任务参与抽 20 个免费名额，官方号 @degenphone，原帖未给 ticker/CA。",
+     "text_en": "Christmas present for The Republic\n\n20 FREE @degenphone Solana NFTs \n\n1.5 $SOL each \n\n- Real +372 eSIM-backed phone numbers\n- 2 years prepaid, no KYC\n- SMS/OTP for X, Telegram, exchanges, and AI agents\n\nEnter by Dec 26, 2 PM UTC:\n\n- Creators: \nQuote this post, talk about Sparkling in your own words, tag @SparklingAI & @degenphone, and submit here:\nhttps://t.co/Safml0au67\n\n- Traders: Do $100+ in volume on Sparkling:\nhttps://t.co/kKyySvChlU\n\n- Everyone: Follow @degenphone (required to win)\n\n20 winners drawn on Dec 26th.\n\nTHE UNNAMED now has 60 GTD spots on the creator campaign\n\n- Top 25 is now the Top 40\n- 10 raffled spots is now 20 raffled spots\n\nQuote this post, talk about the extra spots in your own words, tag @zkunnamed, add \"Art by @heyitsnady\", and submit here:\nhttps://t.co/GkmFdOEEEe\n\nEnds Dec 28th.",
+     "url": "https://x.com/0xLittlejoey/status/2136006320210018784"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -53210,9 +53261,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah、cheese、RXPUNKS、LOOTIQ、Pizza.fun",
+   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah、cheese、RXPUNKS、LOOTIQ、Pizza.fun、degenphone",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 844 个项目、2865 次有效提及（快照 2026-12-24 15:17）"
+   "雷达累计追踪 845 个项目、2867 次有效提及（快照 2026-12-24 15:51）"
   ]
  }
 }
