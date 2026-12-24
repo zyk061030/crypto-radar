@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-24T21:32:05+08:00",
+ "generated_at_iso": "2026-12-25T03:39:04+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -769,7 +769,7 @@
    "official_handle": "@Ordcraft_World",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-12-10T00:22:55+08:00",
@@ -22811,12 +22811,12 @@
    "official_handle": "@DowProtocol",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 8,
+   "score": 3,
+   "mentions": 9,
    "authors": 4,
    "first_seen_iso": "2026-11-16T16:29:02+08:00",
-   "last_seen_iso": "2026-12-19T12:15:02+08:00",
-   "summary": "DowProtocol 是新项目：基于区块链的电商融资 RWA 平台，专注于为跨境电商商家提供短期营运资金。每日空投（@yujuhao）11/16 16:29 发帖挖出（第 1 次提及，雷达首次收录）：Dow AI 任务｜BNB Chain 上线，做 RWA&DeFi AI 测验，赚 Dow XP；新项目互动额外奖励，任务持续更新；后续 XP 开放权益，零存款也能体验 RWAFi 质押；入口 https://app.dowprotocol.com/points；每日签到任务、AI 测验任务、社交任务；先绑定 X（+50XP）→ 发 DOW 推文提交审核（+50XP）；审核通过才解锁邀请好友、绑定 TG 任务，各 +50XP。机制：BNB Chain 上线的 RWA&DeFi AI 测验赚 Dow XP，每日签到/AI 测验/社交任务赚 XP，后续 XP 开放权益、零存款可体验 RWAFi 质押。官方账号 @DowProtocol（原帖给出），卡片链接直链官方号。无 ticker / CA（Dow XP 是积分，不是代币代码）。P A N D A（@0xpandasol）11/17 20:52 第 2 次提及（新提及者）：Dow Protocol 积分计划已上线，做任务攒 DOW Points 与 XP，连 EVM 钱包、绑 X 与 Telegram、填邀请码 9Z8Q4、完成任务赚 XP，入口 https://app.dowprotocol.com/points，官方 @DowProtocol。卡片入口保持 https://app.dowprotocol.com/points。每日空投（@yujuhao）11/17 21:31 第 3 次提及：融资 1050 万美元的 RWA 电商融资平台，做每日签到 / AI 测验 / 社交任务赚 Dow XP，入口 https://app.dowprotocol.com/points。第 4 次提及随攒批补入。RK_Rocky（@RK_Bitcoin）第 5 次提及（新提及者）：做 AI Quest 任务赚 Dow XP，入口 app.dowprotocol.com/points。聪哥.sats（@congge918）12/04 13:18 第 6 次提及（新提及者）：融资 1050 万美元的 RWA 电商融资平台，积分系统已上线，做 AI 问答、社交任务与每日签到赚 Dow XP、潜在空投、零成本参与，入口 app.dowprotocol.com/points。每日空投（@yujuhao）12/08 12:22 第 7 次提及：每日 2 次 AI 测试选择题与每日签到攒积分，博主已累计 2745 积分并完成全部测试题，入口 app.dowprotocol.com/points。累计 7 次提及、4 人提及。DowProtocol 第 8 次提及：每日空投（yujuhao）任务清单列 @DowProtocol，做任务拿积分，入口 app.dowprotocol.com/points（帖中邀请链接截断）。",
+   "last_seen_iso": "2026-12-25T01:43:48+08:00",
+   "summary": "DowProtocol 是新项目：基于区块链的电商融资 RWA 平台，专注于为跨境电商商家提供短期营运资金。每日空投（@yujuhao）11/16 16:29 发帖挖出（第 1 次提及，雷达首次收录）：Dow AI 任务｜BNB Chain 上线，做 RWA&DeFi AI 测验，赚 Dow XP；新项目互动额外奖励，任务持续更新；后续 XP 开放权益，零存款也能体验 RWAFi 质押；入口 https://app.dowprotocol.com/points；每日签到任务、AI 测验任务、社交任务；先绑定 X（+50XP）→ 发 DOW 推文提交审核（+50XP）；审核通过才解锁邀请好友、绑定 TG 任务，各 +50XP。机制：BNB Chain 上线的 RWA&DeFi AI 测验赚 Dow XP，每日签到/AI 测验/社交任务赚 XP，后续 XP 开放权益、零存款可体验 RWAFi 质押。官方账号 @DowProtocol（原帖给出），卡片链接直链官方号。无 ticker / CA（Dow XP 是积分，不是代币代码）。P A N D A（@0xpandasol）11/17 20:52 第 2 次提及（新提及者）：Dow Protocol 积分计划已上线，做任务攒 DOW Points 与 XP，连 EVM 钱包、绑 X 与 Telegram、填邀请码 9Z8Q4、完成任务赚 XP，入口 https://app.dowprotocol.com/points，官方 @DowProtocol。卡片入口保持 https://app.dowprotocol.com/points。每日空投（@yujuhao）11/17 21:31 第 3 次提及：融资 1050 万美元的 RWA 电商融资平台，做每日签到 / AI 测验 / 社交任务赚 Dow XP，入口 https://app.dowprotocol.com/points。第 4 次提及随攒批补入。RK_Rocky（@RK_Bitcoin）第 5 次提及（新提及者）：做 AI Quest 任务赚 Dow XP，入口 app.dowprotocol.com/points。聪哥.sats（@congge918）12/04 13:18 第 6 次提及（新提及者）：融资 1050 万美元的 RWA 电商融资平台，积分系统已上线，做 AI 问答、社交任务与每日签到赚 Dow XP、潜在空投、零成本参与，入口 app.dowprotocol.com/points。每日空投（@yujuhao）12/08 12:22 第 7 次提及：每日 2 次 AI 测试选择题与每日签到攒积分，博主已累计 2745 积分并完成全部测试题，入口 app.dowprotocol.com/points。累计 7 次提及、4 人提及。DowProtocol 第 9 次提及：RK_Rocky 以圣诞后卖家备货为例说明其电商应收款融资机制，针对已完成销售的应收款先接上周转，官网 dowprotocol.com，官方 @DowProtocol。",
    "handles": [
     {
      "name": "yujuhao",
@@ -22833,6 +22833,10 @@
     {
      "name": "congge918",
      "id": ""
+    },
+    {
+     "name": "RK_Rocky",
+     "id": "@RK_Bitcoin"
     }
    ],
    "tags": [
@@ -22911,6 +22915,15 @@
      "text_zh": "这几个项目可以参与一下\n\n1.  @Didotxyz_ （做任务拿积分）\n🔗：di.xyz/check-in\n\n2. @Bullshot911 （每日挖矿）\n🔗：gem.bullshot.io/r/0xdcd03703\n\n3.  @4Dlabs_Official （签到）\n🔗：dapp.4dlabs.space/join/38B27NTM\n\n4. @DowProtocol (做任务拿积分）\n🔗：app.dowprotocol.com/points?invite_…\n\n5. @Farooxyz （做任务拿积分）\n🔗：app.faroo.xyz/points?ref=0x5…\n\n6. @Cancore （做任务拿积分）\n🔗：genesis.cancore.io/?ref=CG91F5EE31\n\n提示：仅为信息整理，不构成投资建议，DYOR",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2134140416098484486"
+    },
+    {
+     "id": "tg-978005290",
+     "who_name": "RK_Rocky",
+     "who_id": "@RK_Bitcoin",
+     "time": "2026-12-25T01:43:48+08:00",
+     "text_zh": "🌳圣诞礼物买完了，我们差不多就开始等放假了\n\n卖家那边，账还得接着算\n\nNRF 12 月 14 日的调查里，72% 的受访消费者打算圣诞后一周继续买东西，节后促销、礼品卡这些需求还在\n\n问题是上一批货卖出去了，钱可能还在等平台结算\n下一轮备货、广告、物流又要花钱\n\n中间这段空档，才是周转真正卡住的地方\n\n之前聊过 @DowProtocol 做的电商应收款融资\n\n放到这个场景里更好懂：针对符合条件、已经完成销售的应收款，先把周转接上\n\n不是节日一到就多了一笔生意，是卖家本来就会卡在“货卖了，钱还没到，下一轮又要花”这里\n\n官网：dowprotocol.com",
+     "text_en": "",
+     "url": "https://x.com/RK_Bitcoin/status/2136155891753959747"
     }
    ]
   },
@@ -31315,12 +31328,12 @@
    "official_handle": "@flapdotsh",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 5,
+   "score": 3,
+   "mentions": 6,
    "authors": 5,
    "first_seen_iso": "2026-11-11T15:29:45+08:00",
-   "last_seen_iso": "2026-12-15T22:43:08+08:00",
-   "summary": "Flap（@flapdotsh）是刚出来不到一个月的 Agent 发射台，随币安钱包本批一起接入获官方入口，钱包内可直接打新；此前雷达未收录。melo₿oy（@_mlnbro）11/11 15:29 发帖挖出（第 1 次提及）：币安钱包这次上新的 6 个 dApp 里，真正该盯的不是 Four.meme 这种老牌，是刚出来不到一个月的 Agent 发射台已经被官方收编了；这次一口气接了 Four.meme、@flapdotsh、@gangdotfun、@jagerbnb_、@Corla_5555 五个 launchpad，币安钱包里直接就能点进去打新，以后 BSC 上发币、冲土狗基本不用出钱包了；GANG 和 JAGER 都是 Agent ID 这波起来的，号才开了二十来天就进了币安钱包。官方号 @flapdotsh（出自原帖）。无 ticker / CA。Asher（@Asher_0210）12/01 11:23 第 2 次提及（新提及者）：推出宝可梦卡牌分红新机制——Meme 币交易税进入卡牌金库，每累计 128 USDT 生成抽卡凭证并按持币比例分红，回购比例 90%/85%/50% 递减，约 65% 概率分红缩水，引发社区争议。累计 2 次提及、2 人提及。高风险：Flap 推出红包抽奖新模式，入口 flap.sh/apps/hongbao，博主称马上过年一定火爆并给出代币地址 0xE60DbD0a5f03391e22eBd6e49D017FAB27327777；抽奖规则、代币名与官方号原帖未说明，参与前须经官方渠道核对入口与合约，谨防仿冒。",
+   "last_seen_iso": "2026-12-24T22:32:23+08:00",
+   "summary": "Flap（@flapdotsh）是刚出来不到一个月的 Agent 发射台，随币安钱包本批一起接入获官方入口，钱包内可直接打新；此前雷达未收录。melo₿oy（@_mlnbro）11/11 15:29 发帖挖出（第 1 次提及）：币安钱包这次上新的 6 个 dApp 里，真正该盯的不是 Four.meme 这种老牌，是刚出来不到一个月的 Agent 发射台已经被官方收编了；这次一口气接了 Four.meme、@flapdotsh、@gangdotfun、@jagerbnb_、@Corla_5555 五个 launchpad，币安钱包里直接就能点进去打新，以后 BSC 上发币、冲土狗基本不用出钱包了；GANG 和 JAGER 都是 Agent ID 这波起来的，号才开了二十来天就进了币安钱包。官方号 @flapdotsh（出自原帖）。无 ticker / CA。Asher（@Asher_0210）12/01 11:23 第 2 次提及（新提及者）：推出宝可梦卡牌分红新机制——Meme 币交易税进入卡牌金库，每累计 128 USDT 生成抽卡凭证并按持币比例分红，回购比例 90%/85%/50% 递减，约 65% 概率分红缩水，引发社区争议。累计 2 次提及、2 人提及。高风险：Flap 第6次提及，就叫19称有人调用 KOL 地址在 Flap/GMGN 造假显示买入未具名税币，跟单买入后税收全进 dev 地址、dev 已吃约 12 BNB；跟单前须核对真实买入与税币去向，勿盲跟 KOL 买入信号。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -31392,6 +31405,15 @@
      "text_zh": "高风险：Flap 推出红包抽奖新模式，入口 flap.sh/apps/hongbao，博主称马上过年一定火爆并给出代币地址 0xE60DbD0a5f03391e22eBd6e49D017FAB27327777；抽奖规则、代币名与官方号原帖未说明，参与前须经官方渠道核对入口与合约，谨防仿冒。",
      "text_en": "新模式  红包抽奖\n\n马上过年了，一定火爆。\n0xE60DbD0a5f03391e22eBd6e49D017FAB27327777\n\nhttps://flap.sh/apps/hongbao?lang=zh",
      "url": "https://x.com/nineteen_888/status/2132848935500918884"
+    },
+    {
+     "id": "tg-978005250",
+     "who_name": "就叫19",
+     "who_id": "@nineteen_888",
+     "time": "2026-12-24T22:32:23+08:00",
+     "text_zh": "我操，重大 bug 呀！\n\n@flap @webhogwatrs  @gmgnai  @haze0x \n\n怎么能给 KOL 地址显示买入呢？\n被别人调用了。。。。\n\n具体情况⬇️\n刚才有人分别调用小黄人大地址和小地\n0x0a6ebed0155edb4b21d92ad02897a626cd90119e\n\n 显示买入代币\n0xb895d2c9db2a4d9e7c5b6b5ecc1f6db6de567777\n后边一堆跟单全上了，结果税全进的 dev地址\n\nDEV 目前都吃了 12 个 BNB 了，我操。",
+     "text_en": "",
+     "url": "https://x.com/nineteen_888/status/2136107719262457869"
     }
    ]
   },
@@ -37287,12 +37309,12 @@
    "official_handle": "@SmartXTerminal",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 32,
-   "authors": 20,
+   "score": 3,
+   "mentions": 33,
+   "authors": 21,
    "first_seen_iso": "2026-11-07T21:38:47+08:00",
-   "last_seen_iso": "2026-12-01T20:45:34+08:00",
-   "summary": "SmartX（@SmartXTerminal）是 BSC 上瞄准 fomo 的交易终端：创始人 @David_MetaWorld 开着上千万美元的合约，项目拿了 YZi Labs（@yzilabs）的投资，已经第一时间接入最新的 Elysium（@Enter_Elysium），测试即将开放。甜瓜男孩（@_mlnbro）21:38 发帖，体验后觉得相当不错，劝大家测试一开就尽快加入、坐等产品正式上线。XXLB（@xxlb_）11/10 22:09 在「11.10 土狗节目单」第 2 次提及：11/11 SmartX 开内测，YZi Labs 投的多链交易 App，能看别人真实仓位、一键跟单；现在免费排队，排上的先拿内测。melo₿oy｜甜瓜男孩🕊️（@_mlnbro）11/10 22:27 第 3 次提及，长文详解：明天（11/11）就开内测，社交交易 App，Meme、链上美股、BTC、ETH、SOL 都能在里面交易，核心卖点是每个交易员的观点后面都挂着他真实的链上仓位，看到的不再是截图喊单，而是人家到底拿了什么、赚没赚钱，还会按你自己的交易习惯给你匹配风格对得上的交易员，看到信号直接一键跟，不用自己去准备 Gas 和跨链；今年 8 月入选了 YZi Labs 的 EASY Residency 第四季，拿了 YZi Labs 的早期投资，创始人 @David_MetaWorld 剑桥出来的、自己就是交易员出身，前阵子还被币安选进了 The Blockchain 100 的交易员名单；接了 @GoPlusSecurity 做代币安全检测，买之前就能看到貔貅盘、隐藏税这些风险提示，还宣布要上 @Enter_Elysium（Hyperliquid 第一条 L2）；内测期间交易零手续费，名额有限，优先给 waitlist 里的人，还没排上的可以先去 smartx.io 把 waitlist 占上；目前没发币，也没看到任何官方代币信息，外面谁跟你说有 SmartX 预售的别信。每日空投/New Airdrop🪂（@yujuhao）11/11 21:38 第 4 次提及：SmartX 封闭测试正式开启，邀请分批发放、优先从候补等待名单发放，第一波为候补名单前 500 名；登录 App 可领取 USDC 奖励；加入 @SmartXTerminal 社区可获取优先测试资格。frank（@Gunzvzz）11/12 01:40 第 5 次提及：做了交易员类型测试，结果是 “The Alpha Caller”；加入等待名单最高可享 50% 手续费折扣，还能瓜分 10,000 USDT 奖励，入口 smartx.io/waitlist。melo₿oy｜甜瓜男孩🕊️（@_mlnbro）11/13 12:52 第 6 次提及：之前提的 @SmartXTerminal 推出更新了，内测真的开了，候补前 500 的邀请已经发到邮箱，赶紧翻一下，别被丢进垃圾箱了；内测期间交易 0 手续费，用候补邮箱登录就能领 USDC，下一单、提 bug 还有赏金；YZi Labs 投的项目，创始人以前是币安合约前 10 的选手，做的就是跟单，直接看别人真实仓位一键跟；没收到的也别急，Wave 2 马上开，入口在 http://smartx.io，链上交易勤的可以去官方社群冲一下优先资格，币还没发，现在就是最早的那一批。意思是 SmartX 内测正式开启，候补前 500 名邀请已发邮箱（提醒查垃圾箱），Wave 2 马上开，内测 0 手续费、登录领 USDC、提 bug 有赏金，入口 https://smartx.io。frank（@Gunzvzz）11/16 21:58 第 7 次提及（转推）：Wave 2 封闭内测即将开启，候补名单接下来的 1,000 名今晚收到封闭内测邀请，封闭内测期间 0 交易费。Kithe（@kuk47377341）11/16 22:03 第 8 次提及（新提及者）：SmartX Cards（Early Owl Pack）可申请，四个任务（净入金 ≥ 20 USD、交易量 ≥ 100 USD、在 app 发一条观点加一条反馈），目前还有 180 多张，入口 https://owlcards.smartx.io。frank（@Gunzvzz）11/16 22:07 第 9 次提及（转推官方 SmartX Cards 公告）：首发 Early Owl Pack，前 200 名达标者得限量版 Early Owl Card、优先体验新功能与下一批卡片，分享卡片可分 $5,000。卡片入口补上 https://owlcards.smartx.io。Mojito（@Mojito_cx）11/16 22:24 第 10 次提及（新提及者，参与证明）：我是 SmartX 封测前 200 名的早鸟猫头鹰，一只猫头鹰塞给我一张限定版卡牌 #0018（0 / ∞，交易、收集卡牌）。SuperLeo（@Big_Tea_Rice）11/16 22:24 第 11 次提及（新提及者，参与证明，与第 10 次同款不同人、各计一次）：SmartX 内测用户来搞一张早鸟猫头鹰，我是 SmartX 封测前 200 名的早鸟猫头鹰，限定版卡牌 #0022。卡片入口保持 https://owlcards.smartx.io（两条原帖里的分享链接均为个人分享链接，只留在推文原文里）。每日空投（@yujuhao）11/16 22:44 第 12 次提及（参与证明）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0051（0 / ∞，交易、收集卡牌）。泼天的富贵（@Ouh_web1）11/16 22:51 第 13 次提及（新提及者，参与证明，与第 12 次同款不同人、各计一次）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0060。卡片入口保持 https://owlcards.smartx.io（两条原帖里的分享链接均为个人分享链接，只留在推文原文里）。星辰（@xinchne_eth）11/16 23:57 第 14 次提及（新提及者，参与证明）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0118。卡片入口保持 https://owlcards.smartx.io。sanyi.eth 11/17 00:43 第 15 次提及（新提及者）：早鸟卡牌 Early Owl Pack 可领，博主称刚做完、排第 145 名；任务为注册、充 20U 以上、交易量达 100U、写反馈。卡片入口保持 https://owlcards.smartx.io（原帖里的 owlcards.smartx.io/share 是博主个人分享链接，只留在推文原文里，不用作卡片入口）。AKAKAY.eth（@AKAKAY04）11/17 01:44 第 16 次提及（新提及者，参与证明）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0175。卡片入口保持 https://owlcards.smartx.io（原帖里的分享链接是个人分享链接，只留在推文原文里）。二姐（@erjie22）11/17 07:38 第 17 次提及（新提及者）：刚申请 Early Owl Pack（提交中），分享卡片有机会获 5000u，入口 https://owlcards.smartx.io。二姐 11/17 07:45 第 18 次提及：补 Early Owl Pack 细则——分享卡片须带 #SmartXOwlCards & @SmartXTerminal、帖子链接交回活动页参加 5000u 抽奖；前 200 限定卡已领完、之后拿普通卡；反馈被采纳首位另得 50 美元；活动 2026-11-23 16:00 结束。卡片入口保持 https://owlcards.smartx.io（原帖里的分享链接只留在推文原文里）。melo₿oy（@_mlnbro）11/17 09:52 第 19 次提及（参与证明）：晒出封测第 #0249 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io（原帖里的 share 链接是博主个人分享链接，只留在推文原文里，不用作卡片入口）。方源（@aFangYuan）11/17 11:06 第 20 次提及（新提及者，参与证明）：晒出封测第 #0261 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io。克洛伊Chloe（@R0setiger）11/17 11:19 第 21 次提及（新提及者，参与证明）：晒出封测第 #0267 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io（原帖里的 share 链接为博主个人分享链接，只留在推文原文里，不用作卡片入口）。余烬（@EmberCN）11/17 15:37 第 22 次提及（新提及者）：个性化社交交易应用 SmartX 的封闭测试终于开放申请，经常在链上交易的可以去注册个号先；博主已上手交易体验，称 App 交易功能做得挺完善、体验还不错；交易后提交体验反馈会给一张猫头鹰早鸟卡，卡是限量的、发完活动就下线。卡片入口保持 https://owlcards.smartx.io（原帖里的 share 链接为博主个人分享链接，只留在推文原文里，不用作卡片入口）。YeFan 叶凡（@yaoyaogm）11/18 21:00 第 23 次提及（新提及者，参与证明）：晒出 SmartX 封测第 #0555 位早鸟猫头鹰卡牌；完成基础任务还可以参与抽奖。卡片入口保持 https://owlcards.smartx.io（本条原帖里的 share 链接为博主个人分享链接，只留在推文原文里，不用作卡片入口）。鱼泡泡（@yupaopao0）11/20 19:51 第 24 次提及（新提及者，参与证明）：晒出封测第 #0615 位早鸟猫头鹰卡牌，候补 500 名以内，任务清单为下载 app、充值 20 USDT、100U 交易量、发表观点，分享抽 200 位平分 5000 USD，入口 owlcards.smartx.io（个人分享链接只留在推文原文里）。melo₿oy（@_mlnbro）11/20 22:45 第 25 次提及：拆解 SmartX 把 0x 定为首选兑换与跨链通道——0x 是链上成交路由，聚合 370 多个流动性来源，现货路由与跨链同一套接口，SmartX 把下单直接嵌进社交信息流；0x 自 2017 年运营、累计结算超 2000 亿美元。卡片入口保持 https://owlcards.smartx.io。Eli5DeFi（@Eli5defi）11/21 17:00 第 26 次提及（新提及者）：Week 47 盘点再提 SmartX——社交帖子与链上交易合一，交易员资料展示真实持仓与盈亏、可从帖子一键交易、支持法币入金，封闭测试中、测试期零交易费，称获 YZi Labs 支持。Yuyue（@yuyue_chris）第 27 次提及（新提及者，参与证明）：晒出 SmartX 封测第 #0655 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io。第 29 次提及随攒批补入。Mulight 沐光（@Mulight）11/28 20:49 第 30 次提及（新提及者）：宣布已加入 SmartX 成为项目大使，App 即将公开上线。K ∆F I（@kafisayz）11/29 00:45 第 31 次提及（新提及者，参与证明）：宣布已加入 SmartX 成为项目大使。melo₿oy（@_mlnbro）12/01 20:45 第 32 次提及：公测今晚已对所有人开放；交易费对折（meme 1%→0.5%、BTC/ETH 0.1%→0.05%）、SOL gas 与优先费由平台承担，App Store 与 Google Play 均可下载。累计 32 次提及、21 人提及。无 ticker / CA。",
+   "last_seen_iso": "2026-12-24T21:39:35+08:00",
+   "summary": "SmartX（@SmartXTerminal）是 BSC 上瞄准 fomo 的交易终端：创始人 @David_MetaWorld 开着上千万美元的合约，项目拿了 YZi Labs（@yzilabs）的投资，已经第一时间接入最新的 Elysium（@Enter_Elysium），测试即将开放。甜瓜男孩（@_mlnbro）21:38 发帖，体验后觉得相当不错，劝大家测试一开就尽快加入、坐等产品正式上线。XXLB（@xxlb_）11/10 22:09 在「11.10 土狗节目单」第 2 次提及：11/11 SmartX 开内测，YZi Labs 投的多链交易 App，能看别人真实仓位、一键跟单；现在免费排队，排上的先拿内测。melo₿oy｜甜瓜男孩🕊️（@_mlnbro）11/10 22:27 第 3 次提及，长文详解：明天（11/11）就开内测，社交交易 App，Meme、链上美股、BTC、ETH、SOL 都能在里面交易，核心卖点是每个交易员的观点后面都挂着他真实的链上仓位，看到的不再是截图喊单，而是人家到底拿了什么、赚没赚钱，还会按你自己的交易习惯给你匹配风格对得上的交易员，看到信号直接一键跟，不用自己去准备 Gas 和跨链；今年 8 月入选了 YZi Labs 的 EASY Residency 第四季，拿了 YZi Labs 的早期投资，创始人 @David_MetaWorld 剑桥出来的、自己就是交易员出身，前阵子还被币安选进了 The Blockchain 100 的交易员名单；接了 @GoPlusSecurity 做代币安全检测，买之前就能看到貔貅盘、隐藏税这些风险提示，还宣布要上 @Enter_Elysium（Hyperliquid 第一条 L2）；内测期间交易零手续费，名额有限，优先给 waitlist 里的人，还没排上的可以先去 smartx.io 把 waitlist 占上；目前没发币，也没看到任何官方代币信息，外面谁跟你说有 SmartX 预售的别信。每日空投/New Airdrop🪂（@yujuhao）11/11 21:38 第 4 次提及：SmartX 封闭测试正式开启，邀请分批发放、优先从候补等待名单发放，第一波为候补名单前 500 名；登录 App 可领取 USDC 奖励；加入 @SmartXTerminal 社区可获取优先测试资格。frank（@Gunzvzz）11/12 01:40 第 5 次提及：做了交易员类型测试，结果是 “The Alpha Caller”；加入等待名单最高可享 50% 手续费折扣，还能瓜分 10,000 USDT 奖励，入口 smartx.io/waitlist。melo₿oy｜甜瓜男孩🕊️（@_mlnbro）11/13 12:52 第 6 次提及：之前提的 @SmartXTerminal 推出更新了，内测真的开了，候补前 500 的邀请已经发到邮箱，赶紧翻一下，别被丢进垃圾箱了；内测期间交易 0 手续费，用候补邮箱登录就能领 USDC，下一单、提 bug 还有赏金；YZi Labs 投的项目，创始人以前是币安合约前 10 的选手，做的就是跟单，直接看别人真实仓位一键跟；没收到的也别急，Wave 2 马上开，入口在 http://smartx.io，链上交易勤的可以去官方社群冲一下优先资格，币还没发，现在就是最早的那一批。意思是 SmartX 内测正式开启，候补前 500 名邀请已发邮箱（提醒查垃圾箱），Wave 2 马上开，内测 0 手续费、登录领 USDC、提 bug 有赏金，入口 https://smartx.io。frank（@Gunzvzz）11/16 21:58 第 7 次提及（转推）：Wave 2 封闭内测即将开启，候补名单接下来的 1,000 名今晚收到封闭内测邀请，封闭内测期间 0 交易费。Kithe（@kuk47377341）11/16 22:03 第 8 次提及（新提及者）：SmartX Cards（Early Owl Pack）可申请，四个任务（净入金 ≥ 20 USD、交易量 ≥ 100 USD、在 app 发一条观点加一条反馈），目前还有 180 多张，入口 https://owlcards.smartx.io。frank（@Gunzvzz）11/16 22:07 第 9 次提及（转推官方 SmartX Cards 公告）：首发 Early Owl Pack，前 200 名达标者得限量版 Early Owl Card、优先体验新功能与下一批卡片，分享卡片可分 $5,000。卡片入口补上 https://owlcards.smartx.io。Mojito（@Mojito_cx）11/16 22:24 第 10 次提及（新提及者，参与证明）：我是 SmartX 封测前 200 名的早鸟猫头鹰，一只猫头鹰塞给我一张限定版卡牌 #0018（0 / ∞，交易、收集卡牌）。SuperLeo（@Big_Tea_Rice）11/16 22:24 第 11 次提及（新提及者，参与证明，与第 10 次同款不同人、各计一次）：SmartX 内测用户来搞一张早鸟猫头鹰，我是 SmartX 封测前 200 名的早鸟猫头鹰，限定版卡牌 #0022。卡片入口保持 https://owlcards.smartx.io（两条原帖里的分享链接均为个人分享链接，只留在推文原文里）。每日空投（@yujuhao）11/16 22:44 第 12 次提及（参与证明）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0051（0 / ∞，交易、收集卡牌）。泼天的富贵（@Ouh_web1）11/16 22:51 第 13 次提及（新提及者，参与证明，与第 12 次同款不同人、各计一次）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0060。卡片入口保持 https://owlcards.smartx.io（两条原帖里的分享链接均为个人分享链接，只留在推文原文里）。星辰（@xinchne_eth）11/16 23:57 第 14 次提及（新提及者，参与证明）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0118。卡片入口保持 https://owlcards.smartx.io。sanyi.eth 11/17 00:43 第 15 次提及（新提及者）：早鸟卡牌 Early Owl Pack 可领，博主称刚做完、排第 145 名；任务为注册、充 20U 以上、交易量达 100U、写反馈。卡片入口保持 https://owlcards.smartx.io（原帖里的 owlcards.smartx.io/share 是博主个人分享链接，只留在推文原文里，不用作卡片入口）。AKAKAY.eth（@AKAKAY04）11/17 01:44 第 16 次提及（新提及者，参与证明）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0175。卡片入口保持 https://owlcards.smartx.io（原帖里的分享链接是个人分享链接，只留在推文原文里）。二姐（@erjie22）11/17 07:38 第 17 次提及（新提及者）：刚申请 Early Owl Pack（提交中），分享卡片有机会获 5000u，入口 https://owlcards.smartx.io。二姐 11/17 07:45 第 18 次提及：补 Early Owl Pack 细则——分享卡片须带 #SmartXOwlCards & @SmartXTerminal、帖子链接交回活动页参加 5000u 抽奖；前 200 限定卡已领完、之后拿普通卡；反馈被采纳首位另得 50 美元；活动 2026-11-23 16:00 结束。卡片入口保持 https://owlcards.smartx.io（原帖里的分享链接只留在推文原文里）。melo₿oy（@_mlnbro）11/17 09:52 第 19 次提及（参与证明）：晒出封测第 #0249 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io（原帖里的 share 链接是博主个人分享链接，只留在推文原文里，不用作卡片入口）。方源（@aFangYuan）11/17 11:06 第 20 次提及（新提及者，参与证明）：晒出封测第 #0261 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io。克洛伊Chloe（@R0setiger）11/17 11:19 第 21 次提及（新提及者，参与证明）：晒出封测第 #0267 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io（原帖里的 share 链接为博主个人分享链接，只留在推文原文里，不用作卡片入口）。余烬（@EmberCN）11/17 15:37 第 22 次提及（新提及者）：个性化社交交易应用 SmartX 的封闭测试终于开放申请，经常在链上交易的可以去注册个号先；博主已上手交易体验，称 App 交易功能做得挺完善、体验还不错；交易后提交体验反馈会给一张猫头鹰早鸟卡，卡是限量的、发完活动就下线。卡片入口保持 https://owlcards.smartx.io（原帖里的 share 链接为博主个人分享链接，只留在推文原文里，不用作卡片入口）。YeFan 叶凡（@yaoyaogm）11/18 21:00 第 23 次提及（新提及者，参与证明）：晒出 SmartX 封测第 #0555 位早鸟猫头鹰卡牌；完成基础任务还可以参与抽奖。卡片入口保持 https://owlcards.smartx.io（本条原帖里的 share 链接为博主个人分享链接，只留在推文原文里，不用作卡片入口）。鱼泡泡（@yupaopao0）11/20 19:51 第 24 次提及（新提及者，参与证明）：晒出封测第 #0615 位早鸟猫头鹰卡牌，候补 500 名以内，任务清单为下载 app、充值 20 USDT、100U 交易量、发表观点，分享抽 200 位平分 5000 USD，入口 owlcards.smartx.io（个人分享链接只留在推文原文里）。melo₿oy（@_mlnbro）11/20 22:45 第 25 次提及：拆解 SmartX 把 0x 定为首选兑换与跨链通道——0x 是链上成交路由，聚合 370 多个流动性来源，现货路由与跨链同一套接口，SmartX 把下单直接嵌进社交信息流；0x 自 2017 年运营、累计结算超 2000 亿美元。卡片入口保持 https://owlcards.smartx.io。Eli5DeFi（@Eli5defi）11/21 17:00 第 26 次提及（新提及者）：Week 47 盘点再提 SmartX——社交帖子与链上交易合一，交易员资料展示真实持仓与盈亏、可从帖子一键交易、支持法币入金，封闭测试中、测试期零交易费，称获 YZi Labs 支持。Yuyue（@yuyue_chris）第 27 次提及（新提及者，参与证明）：晒出 SmartX 封测第 #0655 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io。第 29 次提及随攒批补入。Mulight 沐光（@Mulight）11/28 20:49 第 30 次提及（新提及者）：宣布已加入 SmartX 成为项目大使，App 即将公开上线。K ∆F I（@kafisayz）11/29 00:45 第 31 次提及（新提及者，参与证明）：宣布已加入 SmartX 成为项目大使。melo₿oy（@_mlnbro）12/01 20:45 第 32 次提及：公测今晚已对所有人开放；交易费对折（meme 1%→0.5%、BTC/ETH 0.1%→0.05%）、SOL gas 与优先费由平台承担，App Store 与 Google Play 均可下载。累计 32 次提及、21 人提及。无 ticker / CA。SmartX 圣诞盲盒活动 12 月 24 日至 1 月 5 日：买币每满 100 美元开一个盲盒、收官夜单抽最高 200 USDC，经博主链接注册的新用户充值买入再多拿 2 个盲盒。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -37377,6 +37399,10 @@
     {
      "name": "K ∆F I",
      "id": "@kafisayz"
+    },
+    {
+     "name": "方源",
+     "id": "@aFangYuan"
     }
    ],
    "tags": [
@@ -37670,6 +37696,15 @@
      "text_zh": "兄弟们，@SmartXTerminal 公测今晚已经对所有人开放了，让我们看看这个新的交易平台到底好在哪里！\n\n1️⃣ 平台费用\nSmartX 公测把平台交易费打了对折，meme 这类从1%收到0.5%，像 $BTC 和 $ETH 从0.1%收到0.05%，每笔最低还是0.10美元。\nGMGN 网页、App、Bot 和跟单都是1%，优先费和贿赂费要另付；\nOKX 钱包用类别1或类别2去买其他代币也是0.5%。\n\n而且， $SOL 上的 gas、优先费和代币账户租金，SmartX 这会儿是自己承担的😼\n\n2️⃣ 公测全面开启\nSmartX信息流里可以把 memecoin、 $BTC 、 $ETH ，还有 $BNB 放到一起看，也能对着别人的真实仓位再动手。内测也已经结束了，App Store 和 Google Play 都能下，下载页⬇️\n smartx.io/download。\n\n3️⃣ 内测体验很好\n还是要谢谢 @Miacrypta ，那段时间帮了不少忙。我参与得比较早，用的时候哪里不顺手就提给团队，一共14条建议，后来有7条都得了解决。\n\n现在，David 带着团队把公开版推出来了，我接下来会继续用，也想看看公开以后，参与的人更多，聪明钱信号也更多，打狗起来是什么手感。\n\nSmartX的一切才刚刚开始😼\n#SmartX\n@SmartXTerminal @SmartX_Chinese @David_MetaWorld @Miacrypta",
      "text_en": "兄弟们，@SmartXTerminal 公测今晚已经对所有人开放了，让我们看看这个新的交易平台到底好在哪里！\n\n1️⃣ 平台费用\nSmartX 公测把平台交易费打了对折，meme 这类从1%收到0.5%，像 $BTC 和 $ETH 从0.1%收到0.05%，每笔最低还是0.10美元。\nGMGN 网页、App、Bot 和跟单都是1%，优先费和贿赂费要另付；\nOKX 钱包用类别1或类别2去买其他代币也是0.5%。\n\n而且， $SOL 上的 gas、优先费和代币账户租金，SmartX 这会儿是自己承担的😼\n\n2️⃣ 公测全面开启\nSmartX信息流里可以把 memecoin、 $BTC 、 $ETH ，还有 $BNB 放到一起看，也能对着别人的真实仓位再动手。内测也已经结束了，App Store 和 Google Play 都能下，下载页⬇️\n smartx.io/download。\n\n3️⃣ 内测体验很好\n还是要谢谢 @Miacrypta ，那段时间帮了不少忙。我参与得比较早，用的时候哪里不顺手就提给团队，一共14条建议，后来有7条都得了解决。\n\n现在，David 带着团队把公开版推出来了，我接下来会继续用，也想看看公开以后，参与的人更多，聪明钱信号也更多，打狗起来是什么手感。\n\nSmartX的一切才刚刚开始😼\n#SmartX\n@SmartXTerminal @SmartX_Chinese @David_MetaWorld @Miacrypta",
      "url": "https://x.com/_mlnbro/status/2127745917147357681"
+    },
+    {
+     "id": "tg-978005237",
+     "who_name": "方源",
+     "who_id": "@aFangYuan",
+     "time": "2026-12-24T21:39:35+08:00",
+     "text_zh": "圣诞节我在 SmartX 开盲盒。12 月 24 日到 1 月 5 日，买币每满 100 美金开一个，当场出结果，收官夜单抽最高 200 USDC。用我的链接注册的新朋友，完成充值和买入再多拿 2 个盲盒：\n\nhttps://www.smartx.io/app?i=afangyuan\n\n#CopySantaSmartX",
+     "text_en": "",
+     "url": "https://x.com/aFangYuan/status/2136094432399147408"
     }
    ]
   },
@@ -41739,7 +41774,7 @@
    "official_handle": "@ShieldedNaka",
    "ticker": "$SHNAKAS",
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-11-07T12:00:00+08:00",
@@ -48175,7 +48210,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 8,
    "authors": 6,
    "first_seen_iso": "2026-12-19T10:53:01+08:00",
@@ -49010,7 +49045,7 @@
   {
    "slug": "nulora",
    "name": "Nulora",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/nuloraio",
    "official_handle": "@nuloraio",
@@ -50172,7 +50207,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-21T22:59:03+08:00",
@@ -50209,7 +50244,7 @@
    "official_handle": "@Sector_444",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-22T00:05:30+08:00",
@@ -50248,7 +50283,7 @@
    "official_handle": "@nadoHQ",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-22T00:56:41+08:00",
@@ -50284,7 +50319,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-22T02:04:09+08:00",
@@ -52521,12 +52556,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 12,
-   "mentions": 4,
-   "authors": 4,
+   "score": 15,
+   "mentions": 5,
+   "authors": 5,
    "first_seen_iso": "2026-12-23T20:30:31+08:00",
-   "last_seen_iso": "2026-12-24T19:06:36+08:00",
-   "summary": "ink20 第4次提及：lightdyk @indak88 称 ink-20 早期访问已开放，并给出带其推荐参数的 ink20.app 入口；原帖未给官方号、ticker 或 CA，邀请链接为博主个人链接，参与前须核对来源、勿向陌生页面签名或付款。累计 4 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-25T01:12:45+08:00",
+   "summary": "ink20 第5次提及：Joeyyy 转推称 ink-20 处于早期访问、12月25日上线，INK 链、入口 ink20.app、总量 2100 万；原帖未给官方号、ticker 或 CA，上线钟点未公布，参与前须核对来源、勿向陌生页面签名或付款。累计 5 次提及、5 人提及。",
    "handles": [
     {
      "name": "frank",
@@ -52543,6 +52578,10 @@
     {
      "name": "lightdyk",
      "id": "@indak88"
+    },
+    {
+     "name": "Joeyyy",
+     "id": "@0xLittlejoey"
     }
    ],
    "tags": [
@@ -52586,6 +52625,15 @@
      "text_zh": "ink20 第4次提及：lightdyk @indak88 称 ink-20 早期访问已开放，并给出带其推荐参数的 ink20.app 入口；原帖未给官方号、ticker 或 CA，邀请链接为博主个人链接，参与前须核对来源、勿向陌生页面签名或付款。",
      "text_en": "Early access to ink-20 is open https://ink20.app/?ref=indak88",
      "url": "https://x.com/indak88/status/2136055934153871510"
+    },
+    {
+     "id": "tg-978005284",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-25T01:12:45+08:00",
+     "text_zh": "ink20 第5次提及：Joeyyy 转推称 ink-20 处于早期访问、12月25日上线，INK 链、入口 ink20.app、总量 2100 万；原帖未给官方号、ticker 或 CA，上线钟点未公布，参与前须核对来源、勿向陌生页面签名或付款。",
+     "text_en": "{\n\"op\": \"ink-20\",\n\"tick\": \"INK20\",\n\"status\" : \"Early Access\",\n\"launch\" : \"25 DEC\",\n\"chain\" : \"INK\",\n\"site\" : \"https://ink20.app\",\n\"supply\" : 21M\n}",
+     "url": "https://x.com/0xLittlejoey/status/2136148074020130991"
     }
    ]
   },
@@ -53220,12 +53268,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 2,
+   "score": 7,
+   "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-24T10:44:38+08:00",
-   "last_seen_iso": "2026-12-24T16:53:45+08:00",
-   "summary": "RXPUNKS 艺术图已完成，项目方称接下来组装 mint 并征集白名单锁定者，参与方式为点赞转发评论，原帖未给官方号、ticker、CA 或 mint 入口。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-24T22:30:44+08:00",
+   "summary": "RXPUNKS 第3次提及：项目方称已做出完整世界，含像素艺术、动画、街机游戏与原声音乐，并带 RXSLIME 标签；此前已预热 mint 与白名单征集，原帖未给官方号、ticker、CA 或 mint 入口。累计 3 次提及、2 人提及。",
    "handles": [
     {
      "name": "Ohms",
@@ -53239,7 +53287,8 @@
    "tags": [
     "whitelist",
     "mint",
-    "early"
+    "early",
+    "mechanism"
    ],
    "tweets": [
     {
@@ -53259,6 +53308,15 @@
      "text_zh": "RXPUNKS 艺术图已完成，项目方称接下来组装 mint 并征集白名单锁定者，参与方式为点赞转发评论，原帖未给官方号、ticker、CA 或 mint 入口。",
      "text_en": "Art for #RXPUNKS is officially DONE 🧪💀\n\nNow it's time to put the mint together.\n\nLet me see who's locked in for this WL 👀🔥\n\nlike , repost , comment ! \n\nlets get this trending !! its going to be a blast \n\n#RXPUNKS #RXSLIME",
      "url": "https://x.com/jonze100/status/2136022493085540736"
+    },
+    {
+     "id": "tg-978005249",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2026-12-24T22:30:44+08:00",
+     "text_zh": "RXPUNKS 第3次提及：项目方称已做出完整世界，含像素艺术、动画、街机游戏与原声音乐，并带 RXSLIME 标签；此前已预热 mint 与白名单征集，原帖未给官方号、ticker、CA 或 mint 入口。",
+     "text_en": "All I did was have fun cooking up and somehow built a whole world 🧪🔥\nPixel art. Animations. Arcade game. Soundtrack.\nAll from the same brain. #RXPUNKS #RXSLIME",
+     "url": "https://x.com/Big_Ohms_/status/2136107303980147099"
     }
    ]
   },
@@ -53531,10 +53589,47 @@
      "url": "https://x.com/0xdonchuks/status/2136051165888438747"
     }
    ]
+  },
+  {
+   "slug": "crimepad",
+   "name": "CrimePad",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=CrimePad",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-25T03:35:50+08:00",
+   "last_seen_iso": "2026-12-25T03:35:50+08:00",
+   "summary": "CrimePad 新项目首提：AKAKAY.eth 转推仅给出口号与 crimepad.wtf/waitlist 等待名单入口，未披露官方号、ticker、CA 或具体机制。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "AKAKAY.eth",
+     "id": "@AKAKAY04"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005302",
+     "who_name": "AKAKAY.eth",
+     "who_id": "@AKAKAY04",
+     "time": "2026-12-25T03:35:50+08:00",
+     "text_zh": "CrimePad 新项目首提：AKAKAY.eth 转推仅给出口号与 crimepad.wtf/waitlist 等待名单入口，未披露官方号、ticker、CA 或具体机制。",
+     "text_en": "Enough crime on tl right now, silent night\n\nhttps://crimepad.wtf/waitlist",
+     "url": "https://x.com/AKAKAY04/status/2136184087878795731"
+    }
+   ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/24",
+  "date": "2026/12/25",
   "top3_focus": [
    {
     "slug": "zadi-20",
@@ -53556,9 +53651,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah、cheese、RXPUNKS、LOOTIQ、Pizza.fun、degenphone、Hookit、crown-protocol、FishPad、myridima",
+   "今日新上站项目：CrimePad",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 850 个项目、2881 次有效提及（快照 2026-12-24 21:32）"
+   "雷达累计追踪 851 个项目、2887 次有效提及（快照 2026-12-25 03:39）"
   ]
  }
 }
