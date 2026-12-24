@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-25T03:39:04+08:00",
+ "generated_at_iso": "2026-12-25T06:11:56+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -50356,7 +50356,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-22T03:42:50+08:00",
@@ -53593,22 +53593,34 @@
   {
    "slug": "crimepad",
    "name": "CrimePad",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=CrimePad",
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 12,
+   "mentions": 4,
+   "authors": 4,
    "first_seen_iso": "2026-12-25T03:35:50+08:00",
-   "last_seen_iso": "2026-12-25T03:35:50+08:00",
-   "summary": "CrimePad 新项目首提：AKAKAY.eth 转推仅给出口号与 crimepad.wtf/waitlist 等待名单入口，未披露官方号、ticker、CA 或具体机制。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-25T04:52:40+08:00",
+   "summary": "CrimePad 第4次提及：0xTenson 美羊羊桑转推称这不是又一个发射台并给出 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。累计 4 次提及、4 人提及。",
    "handles": [
     {
      "name": "AKAKAY.eth",
      "id": "@AKAKAY04"
+    },
+    {
+     "name": "Reboot.Btc 🪑",
+     "id": "@Reboottttttt"
+    },
+    {
+     "name": "RK_Rocky",
+     "id": "@RK_Bitcoin"
+    },
+    {
+     "name": "0xTenson 美羊羊桑",
+     "id": "@Ten1sion"
     }
    ],
    "tags": [
@@ -53624,6 +53636,70 @@
      "text_zh": "CrimePad 新项目首提：AKAKAY.eth 转推仅给出口号与 crimepad.wtf/waitlist 等待名单入口，未披露官方号、ticker、CA 或具体机制。",
      "text_en": "Enough crime on tl right now, silent night\n\nhttps://crimepad.wtf/waitlist",
      "url": "https://x.com/AKAKAY04/status/2136184087878795731"
+    },
+    {
+     "id": "tg-978005303",
+     "who_name": "Reboot.Btc 🪑",
+     "who_id": "@Reboottttttt",
+     "time": "2026-12-25T03:37:15+08:00",
+     "text_zh": "CrimePad 第2次提及：Reboot.Btc 转推同一口号与 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。",
+     "text_en": "Enough crime on tl right now, silent night\n\nhttps://crimepad.wtf/waitlist",
+     "url": "https://x.com/Reboottttttt/status/2136184441882186190"
+    },
+    {
+     "id": "tg-978005305",
+     "who_name": "RK_Rocky",
+     "who_id": "@RK_Bitcoin",
+     "time": "2026-12-25T04:12:14+08:00",
+     "text_zh": "CrimePad 第3次提及：RK_Rocky 转推称这不是又一个发射台并给出 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。",
+     "text_en": "This is not another launchpad, we can explain\n\nhttps://crimepad.wtf/waitlist",
+     "url": "https://x.com/RK_Bitcoin/status/2136193248590975110"
+    },
+    {
+     "id": "tg-978005310",
+     "who_name": "0xTenson 美羊羊桑",
+     "who_id": "@Ten1sion",
+     "time": "2026-12-25T04:52:40+08:00",
+     "text_zh": "CrimePad 第4次提及：0xTenson 美羊羊桑转推称这不是又一个发射台并给出 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。",
+     "text_en": "This is not another launchpad, we can explain\n\nhttps://crimepad.wtf/waitlist",
+     "url": "https://x.com/Ten1sion/status/2136203418519879697"
+    }
+   ]
+  },
+  {
+   "slug": "bunker",
+   "name": "Bunker",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Bunker",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-25T06:09:23+08:00",
+   "last_seen_iso": "2026-12-25T06:09:23+08:00",
+   "summary": "Bunker 新项目首提：预售即将开放，现送出 5 个预售白名单名额，需关注官方号 @BunkerPQC 与 @SolRocketPad 并完成点赞转推、原创推文与评论留言；原帖未给 ticker、CA 或预售时间。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005316",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-25T06:09:23+08:00",
+     "text_zh": "Bunker 新项目首提：预售即将开放，现送出 5 个预售白名单名额，需关注官方号 @BunkerPQC 与 @SolRocketPad 并完成点赞转推、原创推文与评论留言；原帖未给 ticker、CA 或预售时间。",
+     "text_en": "BUNKER PRESALE — 5 WL GIVEAWAY 🎁\n\nWe're giving away 5 whitelist spots for the upcoming @BunkerPQC presale.\n\nTo enter:\n• Follow @BunkerPQC and @SolRocketPad\n• Like and repost this announcement\n• Write an original tweet about Bunker\n• Comment \"Done\" with a link to your tweet…",
+     "url": "https://x.com/yujuhao/status/2136222698116411438"
     }
    ]
   }
@@ -53651,9 +53727,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：CrimePad",
+   "今日新上站项目：CrimePad、Bunker",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 851 个项目、2887 次有效提及（快照 2026-12-25 03:39）"
+   "雷达累计追踪 852 个项目、2891 次有效提及（快照 2026-12-25 06:11）"
   ]
  }
 }
