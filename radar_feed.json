@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-25T06:11:56+08:00",
+ "generated_at_iso": "2026-12-25T07:24:03+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -769,7 +769,7 @@
    "official_handle": "@Ordcraft_World",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-12-10T00:22:55+08:00",
@@ -1605,7 +1605,7 @@
    "official_handle": "@MaskOff_BTC",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 8,
    "authors": 4,
    "first_seen_iso": "2026-12-09T00:35:10+08:00",
@@ -2526,7 +2526,7 @@
    "official_handle": "@xverse",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-12-08T07:30:03+08:00",
@@ -7896,7 +7896,7 @@
    "official_handle": "@Uni_Hexa",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 6,
    "authors": 1,
    "first_seen_iso": "2026-12-04T07:11:02+08:00",
@@ -32380,16 +32380,20 @@
    "official_handle": "@utexocom",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 3,
+   "score": 3,
+   "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-11-10T06:35:34+08:00",
-   "last_seen_iso": "2026-12-03T07:33:02+08:00",
-   "summary": "Utexo（@utexocom）官号称距公开上线不到 20 天，可申请 Mint 接入（Signet 测试桥接 USDT）。观心☯️ 06:35 在 BTC 生态日报 No.041 里首提挖出（第 1 次提及）。官方号 @utexocom（出自原帖）。无 ticker / CA。第 2 次提及已随攒批计入。观心☯️ 12/03 07:33 在 BTC 生态日报 No.064 里第 3 次提及：Utexo 与 Aave、Upshift 合作，比特币上的 USDT 进 Aave 借贷市场赚收益。累计 3 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-25T07:20:33+08:00",
+   "summary": "Utexo（@utexocom）官号称距公开上线不到 20 天，可申请 Mint 接入（Signet 测试桥接 USDT）。观心☯️ 06:35 在 BTC 生态日报 No.041 里首提挖出（第 1 次提及）。官方号 @utexocom（出自原帖）。无 ticker / CA。第 2 次提及已随攒批计入。观心☯️ 12/03 07:33 在 BTC 生态日报 No.064 里第 3 次提及：Utexo 与 Aave、Upshift 合作，比特币上的 USDT 进 Aave 借贷市场赚收益。累计 3 次提及、1 人提及。Utexo 第4次提及：文档放出比特币主网 RGB 版 USDT 创世资产 ID（代号 USDTBitcoin），由 Arbitrum One 锁定 USDT0 按 1:1 铸造、销毁释放，12月23日发行时供应为零，主网铸造未开、仍在 Signet 测试环境；属桥接版非 Tether 原生发行，RGB 同名代号可仿冒须认资产 ID。官方号 @utexocom，无 ticker/CA。",
    "handles": [
     {
      "name": "guanxin",
      "id": ""
+    },
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
     }
    ],
    "tags": [
@@ -32422,6 +32426,15 @@
      "text_zh": "BTC 生态日报 No.064｜12.3\n\n🧵 今日速览\n📌 UNSEEN：售罄，BTC 空投已开领\n📌 SecretWiz：已在 MASKED 开铸\n📌 Utexo：官称与 Aave、Upshift 合作\n👇\n\n今天最大的事：UNSEEN 已经售罄，等额 BTC 空投第一期已经能领。SecretWiz 也在 MASKED 开铸了👇\n\n1⃣ UNSEEN 售罄，BTC 空投已开领 @UnseenOrdo ⭐⭐⭐\nsatsea.xyz/?ref=TBUPG\n后续。铸造比原定截止更早售罄，额度 6,102 已经全部铸完。官方随后宣布，把铸造募集的超 10.4 万美元，按铸造金额 100% 用 BTC 空投还给参与铸造的人（不含链上封装费和网络费）；SatSea 收的发行费，官称由项目方自己补上。奖励金已提前锁在 SatSea 托管池。\n\n领取分四期，须用铸造钱包登录 SatSea，且当期持有的未挂单 UNSEEN 数量不少于当初铸造的数量：\n· 第一期 40%：12/2 16:30 UTC（北京时间 12/3 00:30）已开领，官称零矿工费\n· 第二期 30%：12/5 02:00 UTC（北京时间 12/5 10:00）\n· 第三期 20%：12/9 02:00 UTC（北京时间 12/9 10:00）\n· 第四期 10%：12/17 02:00 UTC（北京时间 12/17 10:00）\n四期都要在 12/19 02:00 UTC（北京时间 12/19 10:00）前领完。\n\nSatSea、Diamond Hands 封存、提到站外钱包的，官方说都能自动识别；挂单上架的不计，下架就恢复。我核对了接口：已经售罄，二级锁已打开，现约地板 43,400 sats，挂单约 140，持有人约 3,543。\nsatsea.xyz/?ref=TBUPG\n⚠️ 领奖励要维持 1:1 未挂单持仓，卖掉或挂着就可能领不了当期。\n\n2⃣ SecretWiz 已在 MASKED 开铸 @secretwiz_rgb ⭐⭐\n后续。@secretwiz_rgb 北京时间 12/2 21:00 在 MASKED 开铸，共 4,888 张。官称每个钱包最多铸 2 张：第一张免费，第二张 3 美元，每张另付封装费 1,800 sats；GTD 的免费额度在公售阶段仍能用。官号在北京时间 12/3 00:22 称已经铸过一半。官方还说铸完后会上 Wiz Explorer 和 $WIZ，稀有度跟未来代币份额挂钩，交易很快会开。\n铸造：maskedwallet.com/rgb/launchpad/…\n官帖：x.com/secretwiz_rgb/…\n⚠️ 这不是 Shielded Wizards。官网 secretwiz.xyz/mint 仍是 404，入口在 MASKED。有人反馈充值确认慢、页面报错过；$WIZ 和上架时间都还没有最终规则。交稿时未能从公开接口核到比官称「已过半」更新的进度。\n\n3⃣ Utexo 官称与 Aave、Upshift 合作 @utexocom ⭐⭐\n后续。@utexocom 宣布和 @Aave、@upshift_fi 合作：第一阶段，让比特币上的 USDT 走 Aave 借贷市场赚收益；第二阶段，用放在 @babylonlabs_io Trustless Bitcoin Vaults 里的原生 BTC，借出比特币上的 USDT。官帖没有给出上线日期或入口。\n官帖：x.com/utexocom/statu…\n\n📡 雷达\n\n· RGBStone Diamond Hands：后续。现约已封 4,143 枚、2,461 人（昨天 2,204 枚、1,016 人），地板约 45,000 sats。入口：satsea.xyz/collection/1?t…\n· $RGB 水龙头：现约已领 198.19M／210M（约 94.4%），约 12.98 万人。倒计时仍到东八 12/7 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n· DOG CITY：铸造页现约 890 块（昨天 863），公开铸仍开。入口：mint.dogcity.space\n· Shielded Wizards：公开铸仍开，现约 182／3,333（和昨天一样），每账户上限仍是 5；方向票仍开，约到北京时间 12/5 02:00，加权赞成约 38%，还没通过。这跟已开铸的 SecretWiz 不是同一个项目。铸造：brimhollow.app/mint\n\n───\n今天就到这~\nUNSEEN 第一期空投已经能领，但要盯着持仓和挂单；SecretWiz 在 MASKED 铸，别走错入口。\n保护好助记词~\n\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
      "text_en": "BTC 生态日报 No.064｜12.3：Utexo（@utexocom）与 Aave、Upshift 合作，比特币上的 USDT 进 Aave 借贷市场赚收益。",
      "url": "https://x.com/8x8x8_x/status/2128271243153711472"
+    },
+    {
+     "id": "tg-978005327",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-25T07:20:33+08:00",
+     "text_zh": "BTC 生态日报 No.086｜12.25\n\n1⃣ Utexo 完成主网桥接版 USDT 创世发行，铸造暂未开放 @utexocom ⭐⭐⭐⭐⭐\nUtexo 文档放出比特币主网 RGB 版 USDT 的创世资产 ID，代号 USDTBitcoin。它由 Arbitrum One 上锁定的 USDT0 按 1:1 铸造，销毁后释放。12/23 发行时供应为零，主网铸造还没开，铸造目前仍在 Signet 测试环境。这是桥接版，不是 Tether 原生发行。RGB 上谁都能发同名代号，认资产 ID。\n\n2⃣ DarkHorse 创世 Meme 投票结束，$BADGER 夺冠 @RGBHorse @BadgerRGB ⭐⭐⭐⭐\n7,578 人投出超过 4,200 万票，Honey Badger 拿第一，得到 3,000 美元和 DarkHorse 主网首个创世发射席位。预售可能在 48 小时内开，硬顶 0.15 BTC，超募部分自动退回，开盘价等于预售价。总量 10 亿枚，50% 预售，40% 做初始流动性并永久销毁 LP，8% 社区空投，2% 团队和营销。X 上的 $BADGER 标签会跳到一个老的以太坊同名币。\n\n3⃣ Fractal Bitcoin 预告重置公共测试网，并上线 Fractal Signet @fractal_bitcoin ⭐⭐⭐⭐\n旧测试网历史很长，不少区块没有用户交易，新节点同步慢。官方准备重置公共测试网，换成 Fractal Signet，出块由授权节点生产，确认时间更好预期。UniSat 钱包、UniScan 水龙头、Open API，以及 Ordinals 和 BRC-20 索引都会支持。只动测试网，主网资产不受影响。旧测试网数据不迁移，切换日期还没定，正式切换前至少提前两周通知。\n\n4⃣ UniSat 钱包更新到 v1.9.2，可按美元金额转账，也能重置密码 @unisat_wallet ⭐⭐⭐\n发 BTC 和 FB 时可以直接填美元金额。地址簿能同时搜已存联系人和自己的账户，转完可以一键保存收款地址。忘了钱包密码，可以重置后用助记词恢复。重置会清空本地钱包数据，没备好助记词就恢复不了。\n\n5⃣ Nunchuk 更新：找出复用地址上的币，并支持加密备份 @nunchuk_io ⭐⭐⭐\n新版会在本地扫出复用地址上的 UTXO，按紧急程度排出来，再帮你迁到新地址，广播时间可以打散。同一版支持 Satochip，这是一张开源硬件卡，手机用 NFC 碰一下签名。还支持 BIP-138，用钱包自己的密钥加密描述符备份，备份泄露也不会露出公钥和余额。\n\n📡 雷达\n· Stacks / BOB（@Stacks / @build_on_bob）：Stacks 的 2026 年度总结写，四期债券累计质押 2,780 BTC，stBTC 对应超过 710 BTC。2027 年计划通过 PoX-6 向所有 BTC 持有人开放质押。BOB Gateway 单笔最高 3 BTC。\n· MASK/OFF（@MaskOff_BTC）：针对桥安全的提问，公布上主网前的三条原则：封装铭文或符文与 RGB 资产 1:1 对应、不增发；封装和赎回落到单笔比特币交易确认；赎回时先在客户端验证 RGB 证明。仍在 Signet 压测。\n· Alpen（@AlpenLabs）：推出 Camus（@CamusResearch），让互不信任的 Agent 在 Alpen 上协作做开放问题，并按贡献分奖励。准备先对一小批人开放。\n· 跟进：$RGB 水龙头已领 99.25%，13.36 万人，北京 12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW… $WIZ 公募已售 200.65 万枚，58 人，约占 47.8%，北京 12/29 21:00 开领。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2136240637007782086"
     }
    ]
   },
@@ -39377,11 +39390,11 @@
    "ticker": null,
    "ca": null,
    "score": 19,
-   "mentions": 41,
+   "mentions": 42,
    "authors": 13,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
-   "last_seen_iso": "2026-12-24T06:31:14+08:00",
-   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第41次提及：DarkHorse 创世 Meme 投票最后一天，累计超 2,200 万票、近 5,000 人参与，北京时间 12月24日 20:00 截票，马蹄铁持有人 1 枚 1 票只选 1 家，胜出拿 3,000 美元奖金和主网首个创世 Meme 发射席位；官方号 @RGBHorse，无 ticker/CA。",
+   "last_seen_iso": "2026-12-25T07:20:33+08:00",
+   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第42次提及：DarkHorse 创世 Meme 投票结束，7,578 人投出超 4,200 万票，Honey Badger 夺冠得 3,000 美元与主网首个创世发射席位；预售可能 48 小时内开、硬顶 0.15 BTC、超募自动退、开盘价等于预售价。官方号 @RGBHorse，无 ticker/CA。",
    "handles": [
     {
      "name": "aFangYuan",
@@ -39821,6 +39834,15 @@
      "text_zh": "BTC 生态日报 No.085｜12.24\n\n1⃣ UniSat 钱包在比特币主网上线 RGB，下一步接 UniHexa @unisat_wallet @Uni_Hexa @utexocom ⭐⭐⭐⭐⭐\nUniSat Wallet v1.9.1 已能在比特币主网收发 RGB 资产，UniSat Inscribe 也开放了主网 RGB 代币发行。RGB NFT（UDA）还在路线图上。RGB 链下数据默认自动备份到云端，重装后用原助记词登录，再一键恢复就能找回。UniSat 说已经开始给 UniHexa 做 RGB 原生支持，Utexo 补充下一步先开比特币原生资产的 USDT 交易对。\n\n2⃣ KaleidoSwap 浏览器插件 1.0 开源上架 Chrome @kaleidoswap ⭐⭐⭐⭐\nKaleidoSwap Extension 1.0 已开源并上架 Chrome 商店，用一个 Passkey 自托管。能在主链、闪电网络、Spark 和 Arkade 收款，也能从 Spark 付闪电发票，或从 Arkade 走意图互换付款。RGB 证明在浏览器本地验证。官方说可以准备接收 Utexo 桥过来的 USDT，另外接了 Flashnet，能换稳定币，也能从其他链桥 USDT 或 USDC。\n\n3⃣ Lorenzo 公布 BRC-20 单步转账修订提案 B20IP-0001 @lorenzonical ⭐⭐⭐⭐\n12 月初的投票里，398 人中有 75% 赞成在主网 UniSat 索引器启用单步转账（SST），Lorenzo 宣布按承诺推进。方案借 Fractal 上的经验做了简化，并新建 brc20-dev，把修订提案编为 B20IP-0001。和其他索引器团队的协作还在进行，主网激活日期没定。\n\n4⃣ Stacks 后量子升级目标定在 2027 年 3 月 31 日 @Stacks ⭐⭐⭐\n后量子金库已经在 Stacks 测试网上线。官方说开发比预期快，这次给出的全网升级目标是 2027 年 3 月 31 日，一次给区块、交易和账户加上后量子防护。\n\n5⃣ DarkHorse 创世 Meme 投票超 2,200 万票，北京 12/24 20:00 截票 @RGBHorse ⭐⭐⭐\n投票进入最后一天，累计超过 2,200 万票，近 5,000 人参与，截止北京 12/24 20:00。马蹄铁持有人 1 枚 1 票，只选 1 家胜出，拿 3,000 美元奖金和主网首个创世 Meme 发射席位。\n\n📡 雷达\n· Ordcraft（@Ordcraft_World）：免费公铸过了 1,111 枚后公布最终数量。先写只有 1,667 枚会出来，随后改成 1,666 枚。后一条写已铸 1,147 枚、剩 519 枚，免费加 gas，单钱包限 10 枚，铸完就停。\n· MASK/OFF（@MaskOff_BTC）：在 Signet 演示把铭文封装成 RGB UDA，再赎回回比特币，单笔 BTC 结算，手续费 2,000 聪，往返各 1 个确认，仍是测试网。\n· Citrea / ORDOK（@citrea_xyz / @Ob1_Wan_Satoshi）：Citrea 转发预告一款主打简单好用的隐私比特币钱包，没给日期。ORDOK Phoenix 终端在 12/23 早上加了持有人之间的语音通话和小浏览器，作者同时说把 177 枚改成了 shadow shell，终端功能从这些枚上拿掉了。Ord Dropz 上 Phoenix 近期成交从 7 万到约 15.5 万聪。\n· 跟进：$RGB 水龙头已领 99.25%，13.36 万人，北京 12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW… $WIZ 公募已售 200.65 万枚，58 人，约占 47.8%，北京 12/29 21:00 开领。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2135865837106217311"
+    },
+    {
+     "id": "tg-978005327",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-25T07:20:33+08:00",
+     "text_zh": "BTC 生态日报 No.086｜12.25\n\n1⃣ Utexo 完成主网桥接版 USDT 创世发行，铸造暂未开放 @utexocom ⭐⭐⭐⭐⭐\nUtexo 文档放出比特币主网 RGB 版 USDT 的创世资产 ID，代号 USDTBitcoin。它由 Arbitrum One 上锁定的 USDT0 按 1:1 铸造，销毁后释放。12/23 发行时供应为零，主网铸造还没开，铸造目前仍在 Signet 测试环境。这是桥接版，不是 Tether 原生发行。RGB 上谁都能发同名代号，认资产 ID。\n\n2⃣ DarkHorse 创世 Meme 投票结束，$BADGER 夺冠 @RGBHorse @BadgerRGB ⭐⭐⭐⭐\n7,578 人投出超过 4,200 万票，Honey Badger 拿第一，得到 3,000 美元和 DarkHorse 主网首个创世发射席位。预售可能在 48 小时内开，硬顶 0.15 BTC，超募部分自动退回，开盘价等于预售价。总量 10 亿枚，50% 预售，40% 做初始流动性并永久销毁 LP，8% 社区空投，2% 团队和营销。X 上的 $BADGER 标签会跳到一个老的以太坊同名币。\n\n3⃣ Fractal Bitcoin 预告重置公共测试网，并上线 Fractal Signet @fractal_bitcoin ⭐⭐⭐⭐\n旧测试网历史很长，不少区块没有用户交易，新节点同步慢。官方准备重置公共测试网，换成 Fractal Signet，出块由授权节点生产，确认时间更好预期。UniSat 钱包、UniScan 水龙头、Open API，以及 Ordinals 和 BRC-20 索引都会支持。只动测试网，主网资产不受影响。旧测试网数据不迁移，切换日期还没定，正式切换前至少提前两周通知。\n\n4⃣ UniSat 钱包更新到 v1.9.2，可按美元金额转账，也能重置密码 @unisat_wallet ⭐⭐⭐\n发 BTC 和 FB 时可以直接填美元金额。地址簿能同时搜已存联系人和自己的账户，转完可以一键保存收款地址。忘了钱包密码，可以重置后用助记词恢复。重置会清空本地钱包数据，没备好助记词就恢复不了。\n\n5⃣ Nunchuk 更新：找出复用地址上的币，并支持加密备份 @nunchuk_io ⭐⭐⭐\n新版会在本地扫出复用地址上的 UTXO，按紧急程度排出来，再帮你迁到新地址，广播时间可以打散。同一版支持 Satochip，这是一张开源硬件卡，手机用 NFC 碰一下签名。还支持 BIP-138，用钱包自己的密钥加密描述符备份，备份泄露也不会露出公钥和余额。\n\n📡 雷达\n· Stacks / BOB（@Stacks / @build_on_bob）：Stacks 的 2026 年度总结写，四期债券累计质押 2,780 BTC，stBTC 对应超过 710 BTC。2027 年计划通过 PoX-6 向所有 BTC 持有人开放质押。BOB Gateway 单笔最高 3 BTC。\n· MASK/OFF（@MaskOff_BTC）：针对桥安全的提问，公布上主网前的三条原则：封装铭文或符文与 RGB 资产 1:1 对应、不增发；封装和赎回落到单笔比特币交易确认；赎回时先在客户端验证 RGB 证明。仍在 Signet 压测。\n· Alpen（@AlpenLabs）：推出 Camus（@CamusResearch），让互不信任的 Agent 在 Alpen 上协作做开放问题，并按贡献分奖励。准备先对一小批人开放。\n· 跟进：$RGB 水龙头已领 99.25%，13.36 万人，北京 12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW… $WIZ 公募已售 200.65 万枚，58 人，约占 47.8%，北京 12/29 21:00 开领。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2136240637007782086"
     }
    ]
   },
@@ -50406,7 +50428,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-22T06:25:26+08:00",
@@ -50738,12 +50760,12 @@
    "official_handle": "@BadgerRGB",
    "ticker": null,
    "ca": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
-   "score": 24,
-   "mentions": 8,
+   "score": 25,
+   "mentions": 9,
    "authors": 8,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
-   "last_seen_iso": "2026-12-23T13:28:09+08:00",
-   "summary": "高风险：BadgerBTC 第8次提及，RGB 生态 Meme 币空投可填写 BTC 与 EVM 地址免费领取，博主称已领 2022 个，入口 badgerbtc.com/claim 为博主邀请链接；首提称 5000 万枚、截止北京时间 12 月 27 日 07:59 且涉及离线签名，官方号 @BadgerRGB，参与前先经官方渠道核对、勿签看不懂的签名，无 ticker。累计 8 次提及、8 人提及。",
+   "last_seen_iso": "2026-12-25T07:20:33+08:00",
+   "summary": "高风险：BadgerBTC 第9次提及，Honey Badger 拿下 DarkHorse 主网首个创世发射席位，代币总量 10 亿枚，50% 预售、40% 初始流动性并永久销毁 LP、8% 社区空投、2% 团队营销，预售可能 48 小时内开、硬顶 0.15 BTC；X 上同名标签会跳到老的以太坊同名币，参与前认准官方号 @BadgerRGB、勿买错同名币，ticker 按历史为 null、CA 沿用历史记录。累计 9 次提及、8 人提及。",
    "handles": [
     {
      "name": "RK_Rocky",
@@ -50857,6 +50879,15 @@
      "text_zh": "RGB生态的土狗 0撸的，填写BTC 和evm地址直接领取\n\n我领了2022个~\n\nhttps://badgerbtc.com/claim/?ref=125E3DF7",
      "text_en": "",
      "url": "https://x.com/Crypto0xhei/status/2135608370405241003"
+    },
+    {
+     "id": "tg-978005327",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-25T07:20:33+08:00",
+     "text_zh": "BTC 生态日报 No.086｜12.25\n\n1⃣ Utexo 完成主网桥接版 USDT 创世发行，铸造暂未开放 @utexocom ⭐⭐⭐⭐⭐\nUtexo 文档放出比特币主网 RGB 版 USDT 的创世资产 ID，代号 USDTBitcoin。它由 Arbitrum One 上锁定的 USDT0 按 1:1 铸造，销毁后释放。12/23 发行时供应为零，主网铸造还没开，铸造目前仍在 Signet 测试环境。这是桥接版，不是 Tether 原生发行。RGB 上谁都能发同名代号，认资产 ID。\n\n2⃣ DarkHorse 创世 Meme 投票结束，$BADGER 夺冠 @RGBHorse @BadgerRGB ⭐⭐⭐⭐\n7,578 人投出超过 4,200 万票，Honey Badger 拿第一，得到 3,000 美元和 DarkHorse 主网首个创世发射席位。预售可能在 48 小时内开，硬顶 0.15 BTC，超募部分自动退回，开盘价等于预售价。总量 10 亿枚，50% 预售，40% 做初始流动性并永久销毁 LP，8% 社区空投，2% 团队和营销。X 上的 $BADGER 标签会跳到一个老的以太坊同名币。\n\n3⃣ Fractal Bitcoin 预告重置公共测试网，并上线 Fractal Signet @fractal_bitcoin ⭐⭐⭐⭐\n旧测试网历史很长，不少区块没有用户交易，新节点同步慢。官方准备重置公共测试网，换成 Fractal Signet，出块由授权节点生产，确认时间更好预期。UniSat 钱包、UniScan 水龙头、Open API，以及 Ordinals 和 BRC-20 索引都会支持。只动测试网，主网资产不受影响。旧测试网数据不迁移，切换日期还没定，正式切换前至少提前两周通知。\n\n4⃣ UniSat 钱包更新到 v1.9.2，可按美元金额转账，也能重置密码 @unisat_wallet ⭐⭐⭐\n发 BTC 和 FB 时可以直接填美元金额。地址簿能同时搜已存联系人和自己的账户，转完可以一键保存收款地址。忘了钱包密码，可以重置后用助记词恢复。重置会清空本地钱包数据，没备好助记词就恢复不了。\n\n5⃣ Nunchuk 更新：找出复用地址上的币，并支持加密备份 @nunchuk_io ⭐⭐⭐\n新版会在本地扫出复用地址上的 UTXO，按紧急程度排出来，再帮你迁到新地址，广播时间可以打散。同一版支持 Satochip，这是一张开源硬件卡，手机用 NFC 碰一下签名。还支持 BIP-138，用钱包自己的密钥加密描述符备份，备份泄露也不会露出公钥和余额。\n\n📡 雷达\n· Stacks / BOB（@Stacks / @build_on_bob）：Stacks 的 2026 年度总结写，四期债券累计质押 2,780 BTC，stBTC 对应超过 710 BTC。2027 年计划通过 PoX-6 向所有 BTC 持有人开放质押。BOB Gateway 单笔最高 3 BTC。\n· MASK/OFF（@MaskOff_BTC）：针对桥安全的提问，公布上主网前的三条原则：封装铭文或符文与 RGB 资产 1:1 对应、不增发；封装和赎回落到单笔比特币交易确认；赎回时先在客户端验证 RGB 证明。仍在 Signet 压测。\n· Alpen（@AlpenLabs）：推出 Camus（@CamusResearch），让互不信任的 Agent 在 Alpen 上协作做开放问题，并按贡献分奖励。准备先对一小批人开放。\n· 跟进：$RGB 水龙头已领 99.25%，13.36 万人，北京 12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW… $WIZ 公募已售 200.65 万枚，58 人，约占 47.8%，北京 12/29 21:00 开领。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2136240637007782086"
     }
    ]
   },
@@ -53599,12 +53630,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 12,
-   "mentions": 4,
-   "authors": 4,
+   "score": 15,
+   "mentions": 5,
+   "authors": 5,
    "first_seen_iso": "2026-12-25T03:35:50+08:00",
-   "last_seen_iso": "2026-12-25T04:52:40+08:00",
-   "summary": "CrimePad 第4次提及：0xTenson 美羊羊桑转推称这不是又一个发射台并给出 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。累计 4 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-25T07:04:23+08:00",
+   "summary": "CrimePad 第5次提及：每日空投转推同一口号与 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。累计 5 次提及、5 人提及。",
    "handles": [
     {
      "name": "AKAKAY.eth",
@@ -53621,6 +53652,10 @@
     {
      "name": "0xTenson 美羊羊桑",
      "id": "@Ten1sion"
+    },
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
     }
    ],
    "tags": [
@@ -53663,13 +53698,22 @@
      "text_zh": "CrimePad 第4次提及：0xTenson 美羊羊桑转推称这不是又一个发射台并给出 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。",
      "text_en": "This is not another launchpad, we can explain\n\nhttps://crimepad.wtf/waitlist",
      "url": "https://x.com/Ten1sion/status/2136203418519879697"
+    },
+    {
+     "id": "tg-978005324",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-25T07:04:23+08:00",
+     "text_zh": "CrimePad 第5次提及：每日空投转推同一口号与 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。",
+     "text_en": "Enough crime on tl right now, silent night\n\nhttps://crimepad.wtf/waitlist",
+     "url": "https://x.com/yujuhao/status/2136236570449707180"
     }
    ]
   },
   {
    "slug": "bunker",
    "name": "Bunker",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Bunker",
    "official_handle": "",
@@ -53702,6 +53746,117 @@
      "url": "https://x.com/yujuhao/status/2136222698116411438"
     }
    ]
+  },
+  {
+   "slug": "fractal-bitcoin",
+   "name": "Fractal Bitcoin",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/fractal_bitcoin",
+   "official_handle": "@fractal_bitcoin",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-25T07:20:33+08:00",
+   "last_seen_iso": "2026-12-25T07:20:33+08:00",
+   "summary": "Fractal Bitcoin 新项目首提：预告重置公共测试网并上线 Fractal Signet，出块改由授权节点生产、确认时间更可预期，UniSat 钱包、UniScan 水龙头、Open API 与 Ordinals/BRC-20 索引都会支持；只动测试网、主网资产不受影响，旧测试网数据不迁移，切换日期未定、正式切换前至少提前两周通知。官方号 @fractal_bitcoin，无 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
+    }
+   ],
+   "tags": [
+    "testnet",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005327",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-25T07:20:33+08:00",
+     "text_zh": "BTC 生态日报 No.086｜12.25\n\n1⃣ Utexo 完成主网桥接版 USDT 创世发行，铸造暂未开放 @utexocom ⭐⭐⭐⭐⭐\nUtexo 文档放出比特币主网 RGB 版 USDT 的创世资产 ID，代号 USDTBitcoin。它由 Arbitrum One 上锁定的 USDT0 按 1:1 铸造，销毁后释放。12/23 发行时供应为零，主网铸造还没开，铸造目前仍在 Signet 测试环境。这是桥接版，不是 Tether 原生发行。RGB 上谁都能发同名代号，认资产 ID。\n\n2⃣ DarkHorse 创世 Meme 投票结束，$BADGER 夺冠 @RGBHorse @BadgerRGB ⭐⭐⭐⭐\n7,578 人投出超过 4,200 万票，Honey Badger 拿第一，得到 3,000 美元和 DarkHorse 主网首个创世发射席位。预售可能在 48 小时内开，硬顶 0.15 BTC，超募部分自动退回，开盘价等于预售价。总量 10 亿枚，50% 预售，40% 做初始流动性并永久销毁 LP，8% 社区空投，2% 团队和营销。X 上的 $BADGER 标签会跳到一个老的以太坊同名币。\n\n3⃣ Fractal Bitcoin 预告重置公共测试网，并上线 Fractal Signet @fractal_bitcoin ⭐⭐⭐⭐\n旧测试网历史很长，不少区块没有用户交易，新节点同步慢。官方准备重置公共测试网，换成 Fractal Signet，出块由授权节点生产，确认时间更好预期。UniSat 钱包、UniScan 水龙头、Open API，以及 Ordinals 和 BRC-20 索引都会支持。只动测试网，主网资产不受影响。旧测试网数据不迁移，切换日期还没定，正式切换前至少提前两周通知。\n\n4⃣ UniSat 钱包更新到 v1.9.2，可按美元金额转账，也能重置密码 @unisat_wallet ⭐⭐⭐\n发 BTC 和 FB 时可以直接填美元金额。地址簿能同时搜已存联系人和自己的账户，转完可以一键保存收款地址。忘了钱包密码，可以重置后用助记词恢复。重置会清空本地钱包数据，没备好助记词就恢复不了。\n\n5⃣ Nunchuk 更新：找出复用地址上的币，并支持加密备份 @nunchuk_io ⭐⭐⭐\n新版会在本地扫出复用地址上的 UTXO，按紧急程度排出来，再帮你迁到新地址，广播时间可以打散。同一版支持 Satochip，这是一张开源硬件卡，手机用 NFC 碰一下签名。还支持 BIP-138，用钱包自己的密钥加密描述符备份，备份泄露也不会露出公钥和余额。\n\n📡 雷达\n· Stacks / BOB（@Stacks / @build_on_bob）：Stacks 的 2026 年度总结写，四期债券累计质押 2,780 BTC，stBTC 对应超过 710 BTC。2027 年计划通过 PoX-6 向所有 BTC 持有人开放质押。BOB Gateway 单笔最高 3 BTC。\n· MASK/OFF（@MaskOff_BTC）：针对桥安全的提问，公布上主网前的三条原则：封装铭文或符文与 RGB 资产 1:1 对应、不增发；封装和赎回落到单笔比特币交易确认；赎回时先在客户端验证 RGB 证明。仍在 Signet 压测。\n· Alpen（@AlpenLabs）：推出 Camus（@CamusResearch），让互不信任的 Agent 在 Alpen 上协作做开放问题，并按贡献分奖励。准备先对一小批人开放。\n· 跟进：$RGB 水龙头已领 99.25%，13.36 万人，北京 12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW… $WIZ 公募已售 200.65 万枚，58 人，约占 47.8%，北京 12/29 21:00 开领。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2136240637007782086"
+    }
+   ]
+  },
+  {
+   "slug": "nunchuk",
+   "name": "Nunchuk",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/nunchuk_io",
+   "official_handle": "@nunchuk_io",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-25T07:20:33+08:00",
+   "last_seen_iso": "2026-12-25T07:20:33+08:00",
+   "summary": "Nunchuk 新项目首提：新版在本地扫出复用地址上的 UTXO 按紧急程度排序并迁移到新地址、广播时间可打散，支持开源硬件卡 Satochip 以 NFC 碰手机签名，并支持 BIP-138 用钱包密钥加密描述符备份、备份泄露不露公钥与余额。官方号 @nunchuk_io，无 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005327",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-25T07:20:33+08:00",
+     "text_zh": "BTC 生态日报 No.086｜12.25\n\n1⃣ Utexo 完成主网桥接版 USDT 创世发行，铸造暂未开放 @utexocom ⭐⭐⭐⭐⭐\nUtexo 文档放出比特币主网 RGB 版 USDT 的创世资产 ID，代号 USDTBitcoin。它由 Arbitrum One 上锁定的 USDT0 按 1:1 铸造，销毁后释放。12/23 发行时供应为零，主网铸造还没开，铸造目前仍在 Signet 测试环境。这是桥接版，不是 Tether 原生发行。RGB 上谁都能发同名代号，认资产 ID。\n\n2⃣ DarkHorse 创世 Meme 投票结束，$BADGER 夺冠 @RGBHorse @BadgerRGB ⭐⭐⭐⭐\n7,578 人投出超过 4,200 万票，Honey Badger 拿第一，得到 3,000 美元和 DarkHorse 主网首个创世发射席位。预售可能在 48 小时内开，硬顶 0.15 BTC，超募部分自动退回，开盘价等于预售价。总量 10 亿枚，50% 预售，40% 做初始流动性并永久销毁 LP，8% 社区空投，2% 团队和营销。X 上的 $BADGER 标签会跳到一个老的以太坊同名币。\n\n3⃣ Fractal Bitcoin 预告重置公共测试网，并上线 Fractal Signet @fractal_bitcoin ⭐⭐⭐⭐\n旧测试网历史很长，不少区块没有用户交易，新节点同步慢。官方准备重置公共测试网，换成 Fractal Signet，出块由授权节点生产，确认时间更好预期。UniSat 钱包、UniScan 水龙头、Open API，以及 Ordinals 和 BRC-20 索引都会支持。只动测试网，主网资产不受影响。旧测试网数据不迁移，切换日期还没定，正式切换前至少提前两周通知。\n\n4⃣ UniSat 钱包更新到 v1.9.2，可按美元金额转账，也能重置密码 @unisat_wallet ⭐⭐⭐\n发 BTC 和 FB 时可以直接填美元金额。地址簿能同时搜已存联系人和自己的账户，转完可以一键保存收款地址。忘了钱包密码，可以重置后用助记词恢复。重置会清空本地钱包数据，没备好助记词就恢复不了。\n\n5⃣ Nunchuk 更新：找出复用地址上的币，并支持加密备份 @nunchuk_io ⭐⭐⭐\n新版会在本地扫出复用地址上的 UTXO，按紧急程度排出来，再帮你迁到新地址，广播时间可以打散。同一版支持 Satochip，这是一张开源硬件卡，手机用 NFC 碰一下签名。还支持 BIP-138，用钱包自己的密钥加密描述符备份，备份泄露也不会露出公钥和余额。\n\n📡 雷达\n· Stacks / BOB（@Stacks / @build_on_bob）：Stacks 的 2026 年度总结写，四期债券累计质押 2,780 BTC，stBTC 对应超过 710 BTC。2027 年计划通过 PoX-6 向所有 BTC 持有人开放质押。BOB Gateway 单笔最高 3 BTC。\n· MASK/OFF（@MaskOff_BTC）：针对桥安全的提问，公布上主网前的三条原则：封装铭文或符文与 RGB 资产 1:1 对应、不增发；封装和赎回落到单笔比特币交易确认；赎回时先在客户端验证 RGB 证明。仍在 Signet 压测。\n· Alpen（@AlpenLabs）：推出 Camus（@CamusResearch），让互不信任的 Agent 在 Alpen 上协作做开放问题，并按贡献分奖励。准备先对一小批人开放。\n· 跟进：$RGB 水龙头已领 99.25%，13.36 万人，北京 12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW… $WIZ 公募已售 200.65 万枚，58 人，约占 47.8%，北京 12/29 21:00 开领。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2136240637007782086"
+    }
+   ]
+  },
+  {
+   "slug": "alpen",
+   "name": "Alpen",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/AlpenLabs",
+   "official_handle": "@AlpenLabs",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-25T07:20:33+08:00",
+   "last_seen_iso": "2026-12-25T07:20:33+08:00",
+   "summary": "Alpen 新项目首提：推出 Camus，让互不信任的 Agent 在 Alpen 上协作解决开放问题并按贡献分奖励，准备先对一小批人开放。官方号 @AlpenLabs，Camus 号 @CamusResearch，无 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005327",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-25T07:20:33+08:00",
+     "text_zh": "BTC 生态日报 No.086｜12.25\n\n1⃣ Utexo 完成主网桥接版 USDT 创世发行，铸造暂未开放 @utexocom ⭐⭐⭐⭐⭐\nUtexo 文档放出比特币主网 RGB 版 USDT 的创世资产 ID，代号 USDTBitcoin。它由 Arbitrum One 上锁定的 USDT0 按 1:1 铸造，销毁后释放。12/23 发行时供应为零，主网铸造还没开，铸造目前仍在 Signet 测试环境。这是桥接版，不是 Tether 原生发行。RGB 上谁都能发同名代号，认资产 ID。\n\n2⃣ DarkHorse 创世 Meme 投票结束，$BADGER 夺冠 @RGBHorse @BadgerRGB ⭐⭐⭐⭐\n7,578 人投出超过 4,200 万票，Honey Badger 拿第一，得到 3,000 美元和 DarkHorse 主网首个创世发射席位。预售可能在 48 小时内开，硬顶 0.15 BTC，超募部分自动退回，开盘价等于预售价。总量 10 亿枚，50% 预售，40% 做初始流动性并永久销毁 LP，8% 社区空投，2% 团队和营销。X 上的 $BADGER 标签会跳到一个老的以太坊同名币。\n\n3⃣ Fractal Bitcoin 预告重置公共测试网，并上线 Fractal Signet @fractal_bitcoin ⭐⭐⭐⭐\n旧测试网历史很长，不少区块没有用户交易，新节点同步慢。官方准备重置公共测试网，换成 Fractal Signet，出块由授权节点生产，确认时间更好预期。UniSat 钱包、UniScan 水龙头、Open API，以及 Ordinals 和 BRC-20 索引都会支持。只动测试网，主网资产不受影响。旧测试网数据不迁移，切换日期还没定，正式切换前至少提前两周通知。\n\n4⃣ UniSat 钱包更新到 v1.9.2，可按美元金额转账，也能重置密码 @unisat_wallet ⭐⭐⭐\n发 BTC 和 FB 时可以直接填美元金额。地址簿能同时搜已存联系人和自己的账户，转完可以一键保存收款地址。忘了钱包密码，可以重置后用助记词恢复。重置会清空本地钱包数据，没备好助记词就恢复不了。\n\n5⃣ Nunchuk 更新：找出复用地址上的币，并支持加密备份 @nunchuk_io ⭐⭐⭐\n新版会在本地扫出复用地址上的 UTXO，按紧急程度排出来，再帮你迁到新地址，广播时间可以打散。同一版支持 Satochip，这是一张开源硬件卡，手机用 NFC 碰一下签名。还支持 BIP-138，用钱包自己的密钥加密描述符备份，备份泄露也不会露出公钥和余额。\n\n📡 雷达\n· Stacks / BOB（@Stacks / @build_on_bob）：Stacks 的 2026 年度总结写，四期债券累计质押 2,780 BTC，stBTC 对应超过 710 BTC。2027 年计划通过 PoX-6 向所有 BTC 持有人开放质押。BOB Gateway 单笔最高 3 BTC。\n· MASK/OFF（@MaskOff_BTC）：针对桥安全的提问，公布上主网前的三条原则：封装铭文或符文与 RGB 资产 1:1 对应、不增发；封装和赎回落到单笔比特币交易确认；赎回时先在客户端验证 RGB 证明。仍在 Signet 压测。\n· Alpen（@AlpenLabs）：推出 Camus（@CamusResearch），让互不信任的 Agent 在 Alpen 上协作做开放问题，并按贡献分奖励。准备先对一小批人开放。\n· 跟进：$RGB 水龙头已领 99.25%，13.36 万人，北京 12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW… $WIZ 公募已售 200.65 万枚，58 人，约占 47.8%，北京 12/29 21:00 开领。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2136240637007782086"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -53727,9 +53882,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：CrimePad、Bunker",
+   "今日新上站项目：CrimePad、Bunker、Fractal Bitcoin、Nunchuk、Alpen",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 852 个项目、2891 次有效提及（快照 2026-12-25 06:11）"
+   "雷达累计追踪 855 个项目、2898 次有效提及（快照 2026-12-25 07:24）"
   ]
  }
 }
