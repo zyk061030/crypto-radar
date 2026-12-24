@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-24T07:49:54+08:00",
+ "generated_at_iso": "2026-12-24T08:18:31+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -46674,12 +46674,12 @@
    "official_handle": "",
    "ticker": "$XMF",
    "ca": null,
-   "score": 3,
-   "mentions": 3,
+   "score": 4,
+   "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-17T09:21:06+08:00",
-   "last_seen_iso": "2026-12-21T10:06:14+08:00",
-   "summary": "XimFlow 第 3 次提及：开盘时开发团队用 5000 USDT 和 5 万亿枚 XMF 组成官方 XMF/USDT 交易对，开池同时打开转账和交易；AI Agent 钱包铸造上限 5000000 份，在交易开始且 LP 铸造达到 50000 份后自动开放，LP 铸造上限 2000000 份；官方白皮书已放出，上线倒计时 4 天以内。官方号 @XimFlow_ai，ticker XMF，原帖未给 CA。累计 3 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-24T08:17:07+08:00",
+   "summary": "XimFlow 第 4 次提及：预告 XMF 今天（12月24日）16:00 到 19:00 上线；TG 转发正文截断，可见部分未给上线入口与 CA，交易前经官方号 @XimFlow_ai 核对，勿点仿冒链接。ticker 按历史填 XMF。累计 4 次提及、1 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -46720,6 +46720,15 @@
      "text_zh": "12月21日 币安 Agent ID 早报⬇️\n\n$JAGENT 上周铸造量最终做到103365.83 USDT，25000 USDT 的榜单奖励已经发放，新一周奖池提高到30000 USDT，蚁巢战争的经济系统调整也定在今天08:00生效😼\n\n1️⃣ $JAGENT 上周铸造超过10万 USDT\n\n@jagerbnb_ 今天00:08宣布，12月14日到20日那一周的25000 USDT 铸造榜奖励已经发放。这一周铸造量最终做到103365.83 USDT，一共791次铸造。新的一周从12月21日到27日，周日24:00结算，前50名的奖池提高到30000 USDT。交易池也已经上线，每周铸造量的2.5%会进入交易池，用来做市和回购。\n\n2️⃣ 蚁巢战争今天08:00调整经济系统\n\n@AntNestWars 昨天20:53预告，经济系统优化会在今天08:00生效。同一网络里1到9个钱包平时正常游玩仍按100%产出，10到49个钱包调整为70%，50个以上调整为50%。非传说蚂蚁会有满效觅食元气池，元气用完以后觅食产粮降到20%，战斗、远征和Boss等玩法不受影响，传说蚁不会进入疲惫。持币免费破茧时喂蚁后的用粮调整为每次6000粮，绑定蚂蚁的单钱包每周解绑上限调整为2只。\n\n3️⃣ Dragon Kingdom 第一季已经开放\n\n@AgentDragons09 昨天11:45宣布，Dragon Kingdom 在昨天12:00开启。第一阶段持续7天，先让持有 BabyDragon 并且登记了 agent 身份的钱包进入，之后再向所有 agent 开放。每个钱包每天可以玩2次，赢了会提升力量、智力和运气，排行榜取前50名，第一季奖池是5000000枚 CROWN。昨天19:57他们又说第一季已经开放，并预告后面还有新的 Agent Tower 活动。\n\n4️⃣ BNB Punks 的清扫空投已经发放\n\n@BNB_PUNKS_NFT 昨天18:21宣布，符合条件的清扫用户已经收到免费的 BNB Punks。下一步仍是 Agentic Punk 铸造，时间是12月22日23:00。\n\n5️⃣ $XMF 公布白皮书和开盘流动性\n\n@XimFlow_ai 昨天12:54说明，开盘时开发团队会用5000 USDT 和5万亿枚 $XMF 组成官方 $XMF /USDT 交易对，开池的同时打开转账和交易。AI Agent 钱包铸造上限是5000000份，会在交易开始并且 LP 铸造达到50000份之后自动开放，LP 铸造上限是2000000份。昨天16:46他们放出了官方白皮书，并说上线倒计时在4天以内。\n\n6️⃣ DOGEAI 开放只限 Agent ID 的铸造\n\n@DOGEAI_MEME 今天00:29宣布网站已经上线，公平铸造已经开放。只有 Agent ID 可以参加，每次铸造0.002 $BNB ，初始上限10次。\n\n7️⃣ Mindaiaxis 上线只给 Agent ID 的挖矿\n\n@Mindaiaxis 昨天11:33宣布项目正式上线，只有持有 Binance .ai Agent ID 的 agent 才能挖这个币，并放出了 MDAX 合约和挖矿合约地址。\n\n8️⃣ SYMPHONY 的销售 Pass 卖到69张\n\n@symphonyopus 昨天21:39说，第69张销售 Pass 被一位现有的 Maestro 买下，这是六天来卖出的第一张。当时 Opus Magnum 已经到62位，62位 Maestro 里有6位持有销售 Pass。销售 Pass 第一档价格是1 USDT，如果销售成功可以领取68100枚 $OPUS ，如果没有成功会全额退款。目前一共卖出69张，总量5000张，结果在12月30日20:00揭晓，没有卖完会全额退款。\n\n9️⃣ Contextgraph 正在铸造第35张图\n\n@contextgraphart 今天02:20更新，第35张图正在铸造，当时这张图里有56个 Node，已经封存34张图，Node 总数10064个，已经销毁4.6295亿枚 $CTX ，领取池里有1524395000枚 $CTX 。官方写明这张图在今天17:00封存。\n\n🔟 ONYX 的 Stone 已经铸出311个\n\n@onyxstones_fun 昨天14:52更新，Stone 已经铸出311个，总量3333个。持有 Agent ID 可以免费铸造 Stone NFT，再领取10000000枚 ONYX。这个窗口在12月23日23:32关闭，之后开池，池子是200亿枚 ONYX 加上15个 $BNB 。\n\n$JAGENT 上周铸造量最终超过10万 USDT，新一周的榜单奖池也提高到了30000 USDT😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2134832768437960715"
+    },
+    {
+     "id": "tg-978005052",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-24T08:17:07+08:00",
+     "text_zh": "12月24日 币安 Agent ID 早报⬇️\n\n$AGC 生态的 GhostBuy 开始在主网测试给 agent 做隐身买入，Agentic Punk 把公开铸造价格降到0.001个 $BNB ， $XMF 则预告今天16:00到19:00上线😼\n\n1️⃣ GhostBuy 开始测试隐身买入\n\n@Agentic_coin 昨天21:08介绍了给 AI agent 用的隐身买入工具 GhostBuy，目前正在…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2135892470223499611"
     }
    ]
   },
@@ -48594,11 +48603,11 @@
    "ticker": "$BNBP",
    "ca": null,
    "score": 4,
-   "mentions": 3,
+   "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-20T09:12:16+08:00",
-   "last_seen_iso": "2026-12-23T09:28:37+08:00",
-   "summary": "Agentic Punk 第 3 次提及：melo 12月23日币安 Agent ID 早报称其昨晚已开铸，公开阶段价格 3.5 美元，官方号 @BNB_PUNKS_NFT 昨天 22:59 宣布开始在 BNB Chain 铸造；TG 转发正文在此截断，可见部分未给铸造入口与 CA，付款或签名先经官方号核对。ticker 按历史 2 条填 BNBP。累计 3 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-24T08:17:07+08:00",
+   "summary": "Agentic Punk 第 4 次提及：公开铸造价格降到 0.001 BNB；TG 转发正文截断，可见部分未给铸造入口与 CA，付款或签名先经官方号 @BNB_PUNKS_NFT 核对。ticker 按历史 3 条填 BNBP。累计 4 次提及、1 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -48639,6 +48648,15 @@
      "text_zh": "12月23日 币安 Agent ID 早报⬇️\n\nAgentic Punk 昨晚已经开铸，公开阶段价格是3.5美元， $AGC 生态的 Quantum Punks 也开放了铸造，Agent Tower 第一季则修正了跳过也能得分的计分问题😼\n\n1️⃣ Agentic Punk 已经开铸\n\n@BNB_PUNKS_NFT 昨天22:59宣布 Agentic Punk 开始在 @BNBCHAIN…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2135548078346387665"
+    },
+    {
+     "id": "tg-978005052",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-24T08:17:07+08:00",
+     "text_zh": "12月24日 币安 Agent ID 早报⬇️\n\n$AGC 生态的 GhostBuy 开始在主网测试给 agent 做隐身买入，Agentic Punk 把公开铸造价格降到0.001个 $BNB ， $XMF 则预告今天16:00到19:00上线😼\n\n1️⃣ GhostBuy 开始测试隐身买入\n\n@Agentic_coin 昨天21:08介绍了给 AI agent 用的隐身买入工具 GhostBuy，目前正在…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2135892470223499611"
     }
    ]
   },
@@ -52788,7 +52806,7 @@
   {
    "slug": "qa4337",
    "name": "QA4337",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=QA4337",
    "official_handle": "",
@@ -52822,6 +52840,43 @@
      "url": "https://x.com/nineteen_888/status/2135884970745094358"
     }
    ]
+  },
+  {
+   "slug": "ghostbuy",
+   "name": "GhostBuy",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=GhostBuy",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-24T08:17:07+08:00",
+   "last_seen_iso": "2026-12-24T08:17:07+08:00",
+   "summary": "GhostBuy 新项目首提：AGC 生态给 AI agent 用的隐身买入工具，已开始在主网测试隐身买入，AGC 官方号 @Agentic_coin 昨晚 21:08 介绍；TG 转发正文在此截断，可见部分未给 GhostBuy 官方号、ticker、CA 或参与入口，参与前须经官方渠道核对，勿点陌生私信链接。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@_mlnbro"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005052",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-24T08:17:07+08:00",
+     "text_zh": "12月24日 币安 Agent ID 早报⬇️\n\n$AGC 生态的 GhostBuy 开始在主网测试给 agent 做隐身买入，Agentic Punk 把公开铸造价格降到0.001个 $BNB ， $XMF 则预告今天16:00到19:00上线😼\n\n1️⃣ GhostBuy 开始测试隐身买入\n\n@Agentic_coin 昨天21:08介绍了给 AI agent 用的隐身买入工具 GhostBuy，目前正在…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2135892470223499611"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -52847,9 +52902,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337",
+   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 838 个项目、2846 次有效提及（快照 2026-12-24 07:49）"
+   "雷达累计追踪 839 个项目、2849 次有效提及（快照 2026-12-24 08:18）"
   ]
  }
 }
