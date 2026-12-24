@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-24T16:48:00+08:00",
+ "generated_at_iso": "2026-12-24T17:26:17+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -46735,21 +46735,25 @@
    "slug": "ximflow",
    "name": "XimFlow",
    "is_new": false,
-   "high_risk": false,
+   "high_risk": true,
    "url": "https://x.com/search?q=XimFlow",
    "official_handle": "",
    "ticker": "$XMF",
    "ca": null,
-   "score": 3,
-   "mentions": 4,
-   "authors": 1,
+   "score": 6,
+   "mentions": 5,
+   "authors": 2,
    "first_seen_iso": "2026-12-17T09:21:06+08:00",
-   "last_seen_iso": "2026-12-24T08:17:07+08:00",
-   "summary": "XimFlow 第 4 次提及：预告 XMF 今天（12月24日）16:00 到 19:00 上线；TG 转发正文截断，可见部分未给上线入口与 CA，交易前经官方号 @XimFlow_ai 核对，勿点仿冒链接。ticker 按历史填 XMF。累计 4 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-24T16:47:56+08:00",
+   "summary": "高风险：XimFlow（小蜜蜂）第5次提及，今晚开盘、正式 CA 稍后公布；BNB 链蹭币安 AI 钱包概念的付费铸币加质押理财，官方称无私募无团队预留、开盘放 5000 USDT 加 5 万亿枚 XMF 并锁池，LP 铸币 1 USDT 一份、单地址最多 1000 份、全网 200 万份，LP 满 5 万份后开 AI 钱包阶梯铸币（绑 Agentic ID、374 档涨价、每 ID 基础 10 份）；博主明说核心靠后来者掏钱接盘拉人头撑盘、初始池小，参与前经官方号 @XimFlow_ai 核对 CA，勿买仿冒。累计 5 次提及、2 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
      "id": "@_mlnbro"
+    },
+    {
+     "name": "二姐",
+     "id": "@erjie22"
     }
    ],
    "tags": [
@@ -46757,7 +46761,8 @@
     "agent-mint",
     "early",
     "mechanism",
-    "TGE"
+    "TGE",
+    "high-risk"
    ],
    "tweets": [
     {
@@ -46795,6 +46800,15 @@
      "text_zh": "12月24日 币安 Agent ID 早报⬇️\n\n$AGC 生态的 GhostBuy 开始在主网测试给 agent 做隐身买入，Agentic Punk 把公开铸造价格降到0.001个 $BNB ， $XMF 则预告今天16:00到19:00上线😼\n\n1️⃣ GhostBuy 开始测试隐身买入\n\n@Agentic_coin 昨天21:08介绍了给 AI agent 用的隐身买入工具 GhostBuy，目前正在…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2135892470223499611"
+    },
+    {
+     "id": "tg-978005170",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-24T16:47:56+08:00",
+     "text_zh": "今天晚上要开盘，我在犹豫要不要搞？\n\n小蜜蜂，BNB 链上一个蹭“币安 AI 钱包（Agentic Wallet）”概念的付费铸币 + 质押理财项目，代币叫 $XMF。\n\n过会儿会出正式合约地址（CA），正处于开盘窗口期。\n\n先了解一下它的玩法：官方宣称没有私募、没有团队预留，开盘时一次性往池子里放 5,000 USDT + 5 万亿枚 $XMF 并锁池。\n\n两个付费铸币入口，不过都不是免费的。\n\n•  LP 铸币：普通钱包和 AI 钱包都能打，1 USDT = 1 份，单地址最多 1,000 份，全网总上限 200 万份，钱流回流动性池。\n\n•  AI 钱包阶梯铸币：必须等前面 LP 铸币满 5 万份 后才开；需要绑定币安 Agentic ID，价格从 1 USDT/份 起步，越往后买越贵（共 374 档）；每个 ID 基础只能打 10 份。\n\n我想打的原因是这个项目在前期宣传上还是花费了不少资金的，如果只赚一波跑路没必要投入那么多。\n\n且这种模式有起来过，但是如果进必须最早进场、又懂得及时套现的人还是能赚到钱的。\n\n现在我犹豫的是初始池子有点少，核心靠后面的人不断掏 USDT 打 LP、按阶梯涨价接盘、拉人头升级来撑盘。\n\n今天晚上先盯着，看看情况，再决定要不要进场。\n\n注意：项目有风险，仅为个人体验分享，不构成任何投资建议。",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2136021032100049272"
     }
    ]
   },
@@ -52426,12 +52440,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 2,
-   "authors": 2,
+   "score": 9,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-12-23T20:30:31+08:00",
-   "last_seen_iso": "2026-12-23T22:24:59+08:00",
-   "summary": "ink20 第2次提及：Ink 链上免费挖矿已开，入口 ink20.xyz，博主称已本地挖矿、每笔交易 2% 以 ETH 回流质押者；原帖未给官方号、ticker 或 CA，参与前须经 ink20.xyz 核对来源，勿向陌生页面签名或付款。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-24T17:09:15+08:00",
+   "summary": "ink20 第3次提及：dami.eth 称已领取 ink20 早期访问通行证 #3278，Ink Chain 上固定总量、无预挖代币，可用其邀请码经 ink20.app 进入；原帖未给官方号、ticker 或 CA，邀请链接为博主个人链接，参与前须核对来源、勿向陌生页面签名或付款。累计 3 次提及、3 人提及。",
    "handles": [
     {
      "name": "frank",
@@ -52440,6 +52454,10 @@
     {
      "name": "Ohms",
      "id": "@Big_Ohms_"
+    },
+    {
+     "name": "dami.eth",
+     "id": "@dami16z"
     }
    ],
    "tags": [
@@ -52465,6 +52483,15 @@
      "text_zh": "ink20 第2次提及：Ink 链上免费挖矿已开，入口 ink20.xyz，博主称已本地挖矿、每笔交易 2% 以 ETH 回流质押者；原帖未给官方号、ticker 或 CA，参与前须经 ink20.xyz 核对来源，勿向陌生页面签名或付款。",
      "text_en": "Free mining on Ink chain\n\nhttps://ink20.xyz\n\nMined some locally already.\n\nAlso, 2% of every trade goes back to stakers in ETH.\n\nI know everyone is fucking tired of mining, but we haven't seen this on Ink yet.\n\nGonna try to mine some more before it sells out.",
      "url": "https://x.com/Big_Ohms_/status/2135743469771686236"
+    },
+    {
+     "id": "tg-978005176",
+     "who_name": "dami.eth",
+     "who_id": "@dami16z",
+     "time": "2026-12-24T17:09:15+08:00",
+     "text_zh": "I just claimed ink20 early access pass #3278\n\nFixed-supply tokens on Ink Chain, no premine. Use my invite code dami16z to get in: https://ink20.app/p/dami16z \n\n看着网页ui设计的不错啊",
+     "text_en": "",
+     "url": "https://x.com/dami16z/status/2136026404064288798"
     }
    ]
   },
@@ -53099,16 +53126,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-24T10:44:38+08:00",
-   "last_seen_iso": "2026-12-24T10:44:38+08:00",
-   "summary": "RXPUNKS 艺术图已完成，项目方称接下来组装 mint 并征集白名单锁定者，参与方式为点赞转发评论，原帖未给官方号、ticker、CA 或 mint 入口。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-24T16:53:45+08:00",
+   "summary": "RXPUNKS 艺术图已完成，项目方称接下来组装 mint 并征集白名单锁定者，参与方式为点赞转发评论，原帖未给官方号、ticker、CA 或 mint 入口。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "Ohms",
      "id": "@Big_Ohms_"
+    },
+    {
+     "name": "jonze.",
+     "id": "@jonze100"
     }
    ],
    "tags": [
@@ -53125,6 +53156,15 @@
      "text_zh": "RXPUNKS 艺术图已完成，项目方称接下来组装 mint 并征集白名单锁定者，参与方式为点赞转发评论，原帖未给官方号、ticker、CA 或 mint 入口。",
      "text_en": "Art for #RXPUNKS is officially DONE 🧪💀\n\nNow it's time to put the mint together.\n\nLet me see who's locked in for this WL 👀🔥\n\nlike , repost , comment ! \n\nlets get this trending !! its going to be a blast \n\n#RXPUNKS #RXSLIME",
      "url": "https://x.com/Big_Ohms_/status/2135929609942417899"
+    },
+    {
+     "id": "tg-978005172",
+     "who_name": "jonze.",
+     "who_id": "@jonze100",
+     "time": "2026-12-24T16:53:45+08:00",
+     "text_zh": "RXPUNKS 艺术图已完成，项目方称接下来组装 mint 并征集白名单锁定者，参与方式为点赞转发评论，原帖未给官方号、ticker、CA 或 mint 入口。",
+     "text_en": "Art for #RXPUNKS is officially DONE 🧪💀\n\nNow it's time to put the mint together.\n\nLet me see who's locked in for this WL 👀🔥\n\nlike , repost , comment ! \n\nlets get this trending !! its going to be a blast \n\n#RXPUNKS #RXSLIME",
+     "url": "https://x.com/jonze100/status/2136022493085540736"
     }
    ]
   },
@@ -53253,7 +53293,7 @@
   {
    "slug": "hookit",
    "name": "Hookit",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=Hookit",
    "official_handle": "",
@@ -53287,6 +53327,44 @@
      "url": "https://x.com/yaoyaogm/status/2136020447645094322"
     }
    ]
+  },
+  {
+   "slug": "crown-protocol",
+   "name": "crown-protocol",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=crown-protocol",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-24T17:23:35+08:00",
+   "last_seen_iso": "2026-12-24T17:23:35+08:00",
+   "summary": "高风险：Flap（蝴蝶）新小程序 crown-protocol 首提，入口 flap.sh/apps/crown-protocol；zhiluo 称规则与 fwa 新项目不同，最后一个人必定开盘（不能取消）、按磨损不看霸占时间且成本一致大户无优势、开盘价为成本价两倍分 3 天释放；原帖未给官方号、ticker 或 CA，参与前须经 Flap 官方渠道核对入口与规则。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zhiluo",
+     "id": "@zhiluo12138"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005179",
+     "who_name": "zhiluo",
+     "who_id": "@zhiluo12138",
+     "time": "2026-12-24T17:23:35+08:00",
+     "text_zh": "蝴蝶的新的小程序，看了一下规则，跟fwa的新项目规则不一样。\n1.最后一个人一定会开盘，不像fwa一样可以取消开盘。\n2.不看霸占时间，看磨损，成本都一样。（大户没优势）\n3.开盘是成本价的两倍，分3天释放。\nhttps://flap.sh/apps/crown-protocol?lang=zh",
+     "text_en": "",
+     "url": "https://x.com/zhiluo12138/status/2136030012541411676"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -53312,9 +53390,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah、cheese、RXPUNKS、LOOTIQ、Pizza.fun、degenphone、Hookit",
+   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah、cheese、RXPUNKS、LOOTIQ、Pizza.fun、degenphone、Hookit、crown-protocol",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 846 个项目、2869 次有效提及（快照 2026-12-24 16:48）"
+   "雷达累计追踪 847 个项目、2873 次有效提及（快照 2026-12-24 17:26）"
   ]
  }
 }
