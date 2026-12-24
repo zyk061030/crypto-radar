@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-24T18:31:48+08:00",
+ "generated_at_iso": "2026-12-24T18:49:16+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -33723,7 +33723,7 @@
    "official_handle": "@42space",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 30,
    "authors": 8,
    "first_seen_iso": "2026-11-09T08:43:39+08:00",
@@ -41188,12 +41188,12 @@
    "official_handle": "@predictdotfun",
    "ticker": "$predict",
    "ca": null,
-   "score": 3,
-   "mentions": 45,
+   "score": 4,
+   "mentions": 46,
    "authors": 8,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
-   "last_seen_iso": "2026-12-21T21:18:44+08:00",
-   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 45 次提及：S2 第七周大使积分已公布，Asher 拿 5000 多分、排名由第六周第一掉到第四；第 7 周总发放 870 万积分，博主称 S2 拿分比 S1 难、$PREDICT 代币赋能后或更卷；平台个人设置新增猫猫头像、榜单未设头像者随机分配。",
+   "last_seen_iso": "2026-12-24T18:35:06+08:00",
+   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 46 次提及：S2 第八周大使积分已公布，Asher 拿到 9000 积分、排名第二；第八周总发放 860 万积分，博主猜测 V2 版本及组合投注已准备就绪，计划用 AI 交易策略主攻 BTC 5 分钟涨跌以多拿 S2 积分。",
    "handles": [
     {
      "name": "Asher_0210",
@@ -41649,6 +41649,15 @@
      "text_zh": "predict S2 赛季第七周大使积分已公布，拿了 5000 积分出头，前几名竞争有点子激烈，第六周还是第一名，第七周直接掉到第四名了。\n\n恭喜小 C @0xXIAOc 登顶；猴哥 @web3houzi 与女王 @love_doge123 依旧稳定前三名。哈哈，这周打算再多找角度超过你们！\n\n积分发放方面，第 7 周总发放 870 万，别看着周总积分奔着 900 万去了，但相比于 S1，S2 拿分是真的难，不想相信之后 $PREDICT 上了代币赋能之后会有多卷。 \n \n今晚看到 predict 上更新了一个小功能，个人设置里系统头像换成了很多可爱的猫猫头像，比之前默认头像舒服多了。看了下榜单上没有设置头像的会随机分配一个，哈哈哈，现在榜单看着好炫酷。\n\nPS：榜单前五名太猛了吧，100 多万积分了，并且还都是盈利的，继续优化 AI 策略去了。",
      "text_en": "",
      "url": "https://x.com/Asher_0210/status/2135002017135485140"
+    },
+    {
+     "id": "tg-978005192",
+     "who_name": "Asher",
+     "who_id": "@Asher_0210",
+     "time": "2026-12-24T18:35:06+08:00",
+     "text_zh": "舒服了，predict S2 赛季第八周大使积分公布了，重回前三了。\n\n第八周积分出的好快（盲猜 V2 版本的准备工作，以及 V2 版本上线后的组合投注应该也准备好了），周四就公布了大使积分，拿到了 9000 积分，排名第二，下一个目标就是猴子哥 @web3houzi 了，哈哈哈，我不会手下留情的。\n\n第八周总发放积分为 860 万，与前两周差不多，目前每周发放积分稳定在 850 万上下。\n\n最近精力放在通过 GPT 6.3 Astra 疯狂学习做 AI 视频，目前已入门，简单的视频轻轻松松搞定。准备开始转移重心到预测市场的 AI 交易策略，主攻 BTC 5 分钟猜涨跌，不打算换 Claude，继续拿 GPT 6.3 Astra 干。\n\n我要求不高，只要不亏钱就行，让我多撸点积分，S2 积分实在太难拿了，手刷已不太可能，必须要上策略了！\n\n#预测市场",
+     "text_en": "",
+     "url": "https://x.com/Asher_0210/status/2136047985876197714"
     }
    ]
   },
@@ -49023,7 +49032,7 @@
    "official_handle": "@RallyOnChain",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 4,
    "authors": 4,
    "first_seen_iso": "2026-12-20T18:35:12+08:00",
@@ -53382,7 +53391,7 @@
   {
    "slug": "fishpad",
    "name": "FishPad",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=FishPad",
    "official_handle": "",
@@ -53414,6 +53423,42 @@
      "url": "https://x.com/0xliuxing/status/2136046628436070742"
     }
    ]
+  },
+  {
+   "slug": "myridima",
+   "name": "myridima",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/myridima",
+   "official_handle": "@myridima",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-24T18:47:42+08:00",
+   "last_seen_iso": "2026-12-24T18:47:42+08:00",
+   "summary": "myridima 是加密支付与礼品卡买卖应用，下载后可用推荐码注册开户处理日常支付；官方号 @myridima，入口 linktr.ee/myridima，原帖未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
+    }
+   ],
+   "tags": [
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005195",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-24T18:47:42+08:00",
+     "text_zh": "myridima 是加密支付与礼品卡买卖应用，下载后可用推荐码注册开户处理日常支付；官方号 @myridima，入口 linktr.ee/myridima，原帖未给 ticker/CA。",
+     "text_en": "if you’re looking for a place to handle your crypto, buy and sell gift cards, and take care of everyday payments, download @myridima create an account and sign up using my referral code. [ https://linktr.ee/myridima ]\n\nLet’s get you started!!",
+     "url": "https://x.com/0xdonchuks/status/2136051165888438747"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -53439,9 +53484,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah、cheese、RXPUNKS、LOOTIQ、Pizza.fun、degenphone、Hookit、crown-protocol、FishPad",
+   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah、cheese、RXPUNKS、LOOTIQ、Pizza.fun、degenphone、Hookit、crown-protocol、FishPad、myridima",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 848 个项目、2875 次有效提及（快照 2026-12-24 18:31）"
+   "雷达累计追踪 849 个项目、2877 次有效提及（快照 2026-12-24 18:49）"
   ]
  }
 }
