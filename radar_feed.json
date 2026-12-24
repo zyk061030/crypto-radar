@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-24T09:26:51+08:00",
+ "generated_at_iso": "2026-12-24T09:35:38+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -52904,7 +52904,7 @@
   {
    "slug": "fermah",
    "name": "Fermah",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Fermah",
    "official_handle": "",
@@ -52937,6 +52937,44 @@
      "url": "https://x.com/lovecity0088/status/2135909399021682828"
     }
    ]
+  },
+  {
+   "slug": "cheese",
+   "name": "cheese",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=cheese",
+   "official_handle": "",
+   "ticker": "$cheese",
+   "ca": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-24T09:33:03+08:00",
+   "last_seen_iso": "2026-12-24T09:33:03+08:00",
+   "summary": "高风险：cheese 新项目首提，源自 Instagram 爆火梗图的 Solana 梗币，海外 KOL 组团抛售后交易量尚可、市值在 500k 附近；原帖未给官方号，交易前经官方渠道核对 CA，勿追高。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "id": "@btc2ai"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005073",
+     "who_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "who_id": "@btc2ai",
+     "time": "2026-12-24T09:33:03+08:00",
+     "text_zh": "$cheese 海外KOL组团为主 抛了一波，后续的交易量还行 | 500k附近\n\n5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump\n\n源自一条在 Instagram 上爆火的梗图，该帖已获得 150 万个",
+     "text_en": "",
+     "url": "https://x.com/btc2ai/status/2135911597164110184"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -52962,9 +53000,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah",
+   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah、cheese",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 840 个项目、2852 次有效提及（快照 2026-12-24 09:26）"
+   "雷达累计追踪 841 个项目、2853 次有效提及（快照 2026-12-24 09:35）"
   ]
  }
 }
