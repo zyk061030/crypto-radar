@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-24T08:26:41+08:00",
+ "generated_at_iso": "2026-12-24T09:26:51+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -36623,7 +36623,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 18,
+   "score": 15,
    "mentions": 54,
    "authors": 19,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -37629,12 +37629,12 @@
    "official_handle": "@mezzanine_fi",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 9,
+   "score": 3,
+   "mentions": 10,
    "authors": 4,
    "first_seen_iso": "2026-11-07T06:58:54+08:00",
-   "last_seen_iso": "2026-12-16T12:41:34+08:00",
-   "summary": "Mezzanine 公开上线不到 24 小时，首个金库 TVL 已达 481 万美元，Senior 利率约 18.3%、Junior 约 38.4%（浮动），计划每月新增 2–3 个金库。上线次日更新：高级档 msHASTRA 约为 AUTO 基础收益的 1.7 倍，初级档 mjHASTRA 约 4 倍，底层策略链上 100% 可验证（accountable.mezz.finance）。第 3 次提及（11/10 09:36，Eli5DeFi 转推）：首个金库 TVL 突破 500 万美元，PRIME 与 AUTO 机会已部署超 1,400 万美元；高级档 Senior Hastra 年化 15%、初级档 Junior Hastra 年化 37%；更多金库即将上线。rektdiomedes 11/10 13:41 第 4 次提及：深度拆解——创始人 @phtevenstrong 是 DeFi 老手；分层金库机制（自选风险档）叠加 RWA 收益，首个金库 Hastra Optimizer，TVL 约 500 万美元、单金库，积分按投入资本计，计划每月新增 2–3 个金库；博主自掏 1 万美元以上参与（已声明与项目方有合作推广并带注册返佣链接）。第 5 次提及（12/01 03:57，rektdiomedes）：第二个官方市场 The Onre Optimizer 将于 12 月 7 日上线。第 6 次提及（12/02 00:39，Crypto北斗 @btc2ai 转推，新提及者）：首次讲清代币经济机制——Builder 手续费用于 $M9 回购，把平台活动与代币需求挂钩；持有人可投票决定未来 Floors 纳入的公司，并解锁 Doorman 提醒与完整 Floor 权限。第 7 次提及（12/10 05:57，Crypto Linn @crypto_linn）：第二个金库 OnRe Optimizer 已上线，基于 OnRe 的 ONyc，可选 Senior/Junior 分档，首月激励至少 2.25 万美元、开放上限 500 万美元，可用以太坊上的 USDG 存款。累计 7 次提及、4 人提及。Mezzanine 第 9 次提及：协议 TVL 达到 1000 万美元，用户参与其分档金库（tranches）；官方号 @mezzanine_fi，原帖未给 ticker 或 CA。",
+   "last_seen_iso": "2026-12-24T09:04:19+08:00",
+   "summary": "Mezzanine 公开上线不到 24 小时，首个金库 TVL 已达 481 万美元，Senior 利率约 18.3%、Junior 约 38.4%（浮动），计划每月新增 2–3 个金库。上线次日更新：高级档 msHASTRA 约为 AUTO 基础收益的 1.7 倍，初级档 mjHASTRA 约 4 倍，底层策略链上 100% 可验证（accountable.mezz.finance）。第 3 次提及（11/10 09:36，Eli5DeFi 转推）：首个金库 TVL 突破 500 万美元，PRIME 与 AUTO 机会已部署超 1,400 万美元；高级档 Senior Hastra 年化 15%、初级档 Junior Hastra 年化 37%；更多金库即将上线。rektdiomedes 11/10 13:41 第 4 次提及：深度拆解——创始人 @phtevenstrong 是 DeFi 老手；分层金库机制（自选风险档）叠加 RWA 收益，首个金库 Hastra Optimizer，TVL 约 500 万美元、单金库，积分按投入资本计，计划每月新增 2–3 个金库；博主自掏 1 万美元以上参与（已声明与项目方有合作推广并带注册返佣链接）。第 5 次提及（12/01 03:57，rektdiomedes）：第二个官方市场 The Onre Optimizer 将于 12 月 7 日上线。第 6 次提及（12/02 00:39，Crypto北斗 @btc2ai 转推，新提及者）：首次讲清代币经济机制——Builder 手续费用于 $M9 回购，把平台活动与代币需求挂钩；持有人可投票决定未来 Floors 纳入的公司，并解锁 Doorman 提醒与完整 Floor 权限。第 7 次提及（12/10 05:57，Crypto Linn @crypto_linn）：第二个金库 OnRe Optimizer 已上线，基于 OnRe 的 ONyc，可选 Senior/Junior 分档，首月激励至少 2.25 万美元、开放上限 500 万美元，可用以太坊上的 USDG 存款。累计 7 次提及、4 人提及。Mezzanine 第 10 次提及：其资金约占 OnRe 总 TVL 的 8%（2100 万/2.6 亿美元）与 HastraFi 总 TVL 的 8%（3100 万/3.98 亿美元），合计约 5200 万美元；官方号 @mezzanine_fi，入口 app.mezz.finance，原帖未给 ticker 或 CA。",
    "handles": [
     {
      "name": "crypto_linn",
@@ -37738,6 +37738,15 @@
      "text_zh": "Mezzanine 第 9 次提及：协议 TVL 达到 1000 万美元，用户参与其分档金库（tranches）；官方号 @mezzanine_fi，原帖未给 ticker 或 CA。",
      "text_en": "Despite the rather adversarial market conditions, today we hit $10,000,000 TVL!\n\nI can't thank you fine folk enough for trusting in the protocol and participating in our tranches.\n\nI'm humbled by the support we'vereceived.\n\nOnwards and upwards!\n\n@mezzanine_fi",
      "url": "https://x.com/rektdiomedes/status/2133059926922575959"
+    },
+    {
+     "id": "tg-978005063",
+     "who_name": "rektdiomedes",
+     "who_id": "@rektdiomedes",
+     "time": "2026-12-24T09:04:19+08:00",
+     "text_zh": "Mezzanine 第 10 次提及：其资金约占 OnRe 总 TVL 的 8%（2100 万/2.6 亿美元）与 HastraFi 总 TVL 的 8%（3100 万/3.98 亿美元），合计约 5200 万美元；官方号 @mezzanine_fi，入口 app.mezz.finance，原帖未给 ticker 或 CA。",
+     "text_en": "I know that we're still fairly small.\n\nHOWEVER, currently @mezzanine_fi accounts for:\n► ~8% of total @onrefinance TVL (21/260M)\n► ~8% of total @HastraFi TVL (31/398M)\n\nOnwards and upwards!\nhttps://app.mezz.finance",
+     "url": "https://x.com/rektdiomedes/status/2135904343924654519"
     }
    ]
   },
@@ -46929,12 +46938,12 @@
    "official_handle": "@inkonchain",
    "ticker": "$INK",
    "ca": null,
-   "score": 0,
-   "mentions": 2,
-   "authors": 2,
+   "score": 3,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-12-17T16:45:02+08:00",
-   "last_seen_iso": "2026-12-18T16:17:00+08:00",
-   "summary": "INK 第 2 次提及：Kithe 转述海妖 INK 2027 Preview，$INK 总量 10 亿枚、生态占 50%（Community 也在生态份额内）、公售仅 3%，计划 2027 年一季度 TGE；空投给多少、此前积分有何用均未写明，入口 inkonchain.com/2027preview，官方号 @inkonchain。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-24T08:40:07+08:00",
+   "summary": "INK 第 3 次提及：博主称 Kraken 扶持的 $INK 计划 2027 年 Q1 TGE、还剩不到 3 个月，每天签到可领；总量 10 亿枚，50% 分给包含空投的生态系统，无 VC、Kraken 自己大部分持有。TG 正文截断，可见部分未给签到入口与 CA，参与前经官方号 @inkonchain 核对，勿点仿冒链接。累计 3 次提及、3 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -46943,13 +46952,18 @@
     {
      "name": "Kithe",
      "id": "@kuk47377341"
+    },
+    {
+     "name": "乔帮主退休月球收租و",
+     "id": "@Joensmoon"
     }
    ],
    "tags": [
     "TGE",
     "mechanism",
     "early",
-    "allocation"
+    "allocation",
+    "airdrop"
    ],
    "tweets": [
     {
@@ -46969,6 +46983,15 @@
      "text_zh": "看来海妖也快要TGE了😁\n\n海妖的 INK 2027 Preview \n\n$INK 总量10亿，生态占50%，公售只有3%\n\n计划明年一季度TGE\n\n我特意看了下，Community 也在生态这50%里面\n\n至于空投给多少，之前刷的积分有啥用，都没写\n\n链接：https://inkonchain.com/2027preview",
      "text_en": "",
      "url": "https://x.com/kuk47377341/status/2133838929275089255"
+    },
+    {
+     "id": "tg-978005055",
+     "who_name": "乔帮主退休月球收租و",
+     "who_id": "@Joensmoon",
+     "time": "2026-12-24T08:40:07+08:00",
+     "text_zh": "交易所第一梯队的Kraken亲儿子INK要发币了，还剩不到3个月，每天签到就能领，所有人速冲 ！ ！ ！ \n\n海妖 @krakenfx 扶持的 $INK 代币正式公布了\n2027年Q1 TGE\n\n代币分配:\n▪️ 总量10亿枚\n▪️ 50%分给生态系统,包含空投\n▪️ INK没有VC,Kraken自己大部分持有\n▪️ Kraken要上市,INK是账面资产估值的一部分\n▪️…",
+     "text_en": "",
+     "url": "https://x.com/Joensmoon/status/2135898248888143888"
     }
    ]
   },
@@ -52844,7 +52867,7 @@
   {
    "slug": "ghostbuy",
    "name": "GhostBuy",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=GhostBuy",
    "official_handle": "",
@@ -52877,6 +52900,43 @@
      "url": "https://x.com/_mlnbro/status/2135892470223499611"
     }
    ]
+  },
+  {
+   "slug": "fermah",
+   "name": "Fermah",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Fermah",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-24T09:24:20+08:00",
+   "last_seen_iso": "2026-12-24T09:24:20+08:00",
+   "summary": "Fermah 新项目首提：Season 0 已开启，在 Base 上的 @ultramint_xyz 参与、交易与创建市场，可抢先获得 Fermah Points 早期访问；原帖未给 ticker、CA 与 Fermah 官方号，参与前经官方渠道核对入口，勿点仿冒链接。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "人在币圈（Lovecity） (小爱)./",
+     "id": "@lovecity0088"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005070",
+     "who_name": "人在币圈（Lovecity） (小爱)./",
+     "who_id": "@lovecity0088",
+     "time": "2026-12-24T09:24:20+08:00",
+     "text_zh": "Fermah 新项目首提：Season 0 已开启，在 Base 上的 @ultramint_xyz 参与、交易与创建市场，可抢先获得 Fermah Points 早期访问；原帖未给 ticker、CA 与 Fermah 官方号，参与前经官方渠道核对入口，勿点仿冒链接。",
+     "text_en": "We're thrilled to share Fermah Season 0 starts now. \n\nJoin @ultramint_xyz, only on @base. \nParticipate, Trade & Create markets to get ahead. \n\nEarly access to Fermah Points are finally here. 👇",
+     "url": "https://x.com/lovecity0088/status/2135909399021682828"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -52902,9 +52962,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy",
+   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 839 个项目、2849 次有效提及（快照 2026-12-24 08:26）"
+   "雷达累计追踪 840 个项目、2852 次有效提及（快照 2026-12-24 09:26）"
   ]
  }
 }
