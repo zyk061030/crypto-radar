@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-24T09:35:38+08:00",
+ "generated_at_iso": "2026-12-24T10:47:19+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -12225,7 +12225,7 @@
    "official_handle": "",
    "ticker": "$DG",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-11-29T11:59:17+08:00",
@@ -21538,7 +21538,7 @@
    "official_handle": "",
    "ticker": "$CTX",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-11-18T00:22:52+08:00",
@@ -34896,7 +34896,7 @@
    "official_handle": "@jagerbnb_",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 47,
    "authors": 5,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -36623,7 +36623,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 15,
+   "score": 12,
    "mentions": 54,
    "authors": 19,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -40317,12 +40317,12 @@
    "official_handle": "@kalosfun",
    "ticker": null,
    "ca": null,
-   "score": 4,
-   "mentions": 16,
-   "authors": 2,
+   "score": 7,
+   "mentions": 17,
+   "authors": 3,
    "first_seen_iso": "2026-11-07T06:02:50+08:00",
-   "last_seen_iso": "2026-12-24T07:05:27+08:00",
-   "summary": "Kalos（@kalosfun）测试网今日收官，最终季积分已更新：真实用户的测试网积分转为 Mainnet 积分，刷量 / 机器人积分被削减并重新分配，帖子还带了排名信息。sanyi.eth 11/8 16:15 第 2 次提及：前几天开了 NFT 的 MINT，主网开后 Season 1 就开始，过去测试网上的所有数据都会分别计积分算到 S1 里面，等 S1 结束之后就发币。Cloris牛输记（@CLORIS88888）11/9 20:30 第 3 次提及：在 Elysium 链 21 点上线值得盯的项目整理里称 Kalos 是生态内最主要的 NFT 平台，被选为官方孵化器第一个项目，是未上线台子里热度爬升最明显的一个。Chuk$（@0xdonchuks）11/15 12:18 第 4 次提及（转推）：Kalos（@kalosfun）在 Elysium（@Enter_Elysium）上推出新的 Uniswap V4 Hook——按需动态选费、单资产收手续费（$USDC / $HYPE / $KNTQ，均为手续费资产、不是 Kalos 的 ticker）、提供流动性更简单，Discord 随后公开。Chuk$（@0xdonchuks）11/16 20:37 第 5 次提及：NFT 质押新机制——只有质押者才能靠持有 NFT 赚积分，质押 3 张以上每小时分 Kalos NFT 收入，已有 200+ 质押、在售仅 100+。Chuk$（@0xdonchuks）12/01 06:30 第 6 次提及：Elysium 链 HYPE/USDC 池约 558% APR、做市赚空投积分。Chuk$（@0xdonchuks）12/01 18:23 第 7 次提及（转推）：Kalos NFT 供应小、已做碎片化，现可分数交易，附 Dexscreener 链接（Elysium 链）。Chuk$（@0xdonchuks）12/07 06:13 第 8 次提及（转推）：为 Kalos 打磨两周的新收入产品已就绪、本周上线，收入大头回流用户与持有人，可能加快积分季并让 $KALOS 更早推出，另抽一部分收入在 Elysium 上回购 $KNTQ。Chuk$（@0xdonchuks）12/10 04:45 第 9 次提及（转推）：全链发射台已上线，入口 kalos.fun/launch，可在多达 5 条链同步发射；称系赚 Season 1 积分最后机会，截止未公布。Chuk$（@0xdonchuks）12/10 17:21 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币，帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。累计 10 次提及、3 人提及。无 ticker / CA（$KALOS、$KNTQ 仅为推文提及的未来代币与回购对象，不是卡片 ticker）。Kalos 第 16 次提及：Chuk$ 转推称空投领取已开放，入口 kalos.fun/airdrop，帖子提醒领取时谨慎选择；未公布截止时间，领取前须经官方号 @kalosfun 核对入口、防仿冒页面。",
+   "last_seen_iso": "2026-12-24T10:29:01+08:00",
+   "summary": "Kalos（@kalosfun）测试网今日收官，最终季积分已更新：真实用户的测试网积分转为 Mainnet 积分，刷量 / 机器人积分被削减并重新分配，帖子还带了排名信息。sanyi.eth 11/8 16:15 第 2 次提及：前几天开了 NFT 的 MINT，主网开后 Season 1 就开始，过去测试网上的所有数据都会分别计积分算到 S1 里面，等 S1 结束之后就发币。Cloris牛输记（@CLORIS88888）11/9 20:30 第 3 次提及：在 Elysium 链 21 点上线值得盯的项目整理里称 Kalos 是生态内最主要的 NFT 平台，被选为官方孵化器第一个项目，是未上线台子里热度爬升最明显的一个。Chuk$（@0xdonchuks）11/15 12:18 第 4 次提及（转推）：Kalos（@kalosfun）在 Elysium（@Enter_Elysium）上推出新的 Uniswap V4 Hook——按需动态选费、单资产收手续费（$USDC / $HYPE / $KNTQ，均为手续费资产、不是 Kalos 的 ticker）、提供流动性更简单，Discord 随后公开。Chuk$（@0xdonchuks）11/16 20:37 第 5 次提及：NFT 质押新机制——只有质押者才能靠持有 NFT 赚积分，质押 3 张以上每小时分 Kalos NFT 收入，已有 200+ 质押、在售仅 100+。Chuk$（@0xdonchuks）12/01 06:30 第 6 次提及：Elysium 链 HYPE/USDC 池约 558% APR、做市赚空投积分。Chuk$（@0xdonchuks）12/01 18:23 第 7 次提及（转推）：Kalos NFT 供应小、已做碎片化，现可分数交易，附 Dexscreener 链接（Elysium 链）。Chuk$（@0xdonchuks）12/07 06:13 第 8 次提及（转推）：为 Kalos 打磨两周的新收入产品已就绪、本周上线，收入大头回流用户与持有人，可能加快积分季并让 $KALOS 更早推出，另抽一部分收入在 Elysium 上回购 $KNTQ。Chuk$（@0xdonchuks）12/10 04:45 第 9 次提及（转推）：全链发射台已上线，入口 kalos.fun/launch，可在多达 5 条链同步发射；称系赚 Season 1 积分最后机会，截止未公布。Chuk$（@0xdonchuks）12/10 17:21 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币，帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。累计 10 次提及、3 人提及。无 ticker / CA（$KALOS、$KNTQ 仅为推文提及的未来代币与回购对象，不是卡片 ticker）。Kalos 空投检查领取已开，入口 kalos.fun/rewards，只有 48 小时领取窗口，官方号 @kalosfun。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -40339,6 +40339,10 @@
     {
      "name": "Chuk$",
      "id": "@0xdonchuks"
+    },
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
     }
    ],
    "tags": [
@@ -40492,6 +40496,15 @@
      "text_zh": "Kalos 第 16 次提及：Chuk$ 转推称空投领取已开放，入口 kalos.fun/airdrop，帖子提醒领取时谨慎选择；未公布截止时间，领取前须经官方号 @kalosfun 核对入口、防仿冒页面。",
      "text_en": "Claim is live.\n\nChoose wisely.\n\nhttps://www.kalos.fun/airdrop",
      "url": "https://x.com/0xdonchuks/status/2135874451044512010"
+    },
+    {
+     "id": "tg-978005082",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-24T10:29:01+08:00",
+     "text_zh": ". @kalosfun 空投检查领取\n\n🔗：https://kalos.fun/rewards\n\n只有 48 小时的领取时间",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2135925679321497969"
     }
    ]
   },
@@ -40504,7 +40517,7 @@
    "official_handle": "@CashmereLabs",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 46,
    "authors": 7,
    "first_seen_iso": "2026-11-07T05:04:38+08:00",
@@ -43622,7 +43635,7 @@
    "official_handle": "@symphonyopus",
    "ticker": "$OPUS",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 1,
    "first_seen_iso": "2026-12-13T09:18:31+08:00",
@@ -44360,7 +44373,7 @@
    "official_handle": "@AntNestWars",
    "ticker": "$蚁巢",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 6,
    "authors": 1,
    "first_seen_iso": "2026-12-14T08:56:54+08:00",
@@ -46683,7 +46696,7 @@
    "official_handle": "",
    "ticker": "$XMF",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-17T09:21:06+08:00",
@@ -49218,7 +49231,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-21T10:06:14+08:00",
@@ -49257,7 +49270,7 @@
    "official_handle": "",
    "ticker": "$MDAX",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-21T10:06:14+08:00",
@@ -49296,7 +49309,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-21T10:06:14+08:00",
@@ -49825,12 +49838,12 @@
    "official_handle": "",
    "ticker": "$STATICS",
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-21T17:37:52+08:00",
-   "last_seen_iso": "2026-12-21T17:37:52+08:00",
-   "summary": "Statics Phase 3 推出 USDstx：基于期权序列、由以太坊背书的稳定币，代码以 LEAN 配合 verity 编译器完全重写并内置形式化验证，目前正在测试。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-24T09:48:26+08:00",
+   "summary": "Statics Phase 3 的 USDstx 正在测试：以太坊背书、基于期权序列的稳定币，带 Pegged Stability Module 且无清算，代码以 LEAN 重写并内置形式化验证。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "🉐 Crypto Linn",
@@ -49850,6 +49863,15 @@
      "text_zh": "Statics Phase 3 推出 USDstx：基于期权序列、由以太坊背书的稳定币，代码以 LEAN 配合 verity 编译器完全重写并内置形式化验证，目前正在测试。",
      "text_en": "$STATICS Phase 3 introduces USDstx, an Ethereum backed stablecoin built on Options series.\n\nCompletely rewritten in LEAN using the verity compiler with formal verification built into the development process.\n\nTesting is now underway.\n\nMore soon.",
      "url": "https://x.com/crypto_linn/status/2134946433342341510"
+    },
+    {
+     "id": "tg-978005077",
+     "who_name": "🉐 Crypto Linn",
+     "who_id": "@crypto_linn",
+     "time": "2026-12-24T09:48:26+08:00",
+     "text_zh": "Statics Phase 3 的 USDstx 正在测试：以太坊背书、基于期权序列的稳定币，带 Pegged Stability Module 且无清算，代码以 LEAN 重写并内置形式化验证。",
+     "text_en": "$STATICS Phase 3 is now in testing.\n\nUSDstx, coming:\n✓ Ethereum-backed stablecoin\n✓ built on options series\n✓ Pegged Stability Module, no liquidations\n✓ rewritten in LEAN, formal verification built in\n\nStacking sTats. What do you check first in a new stable?\n\nhttps://t.co/9MC0tgvxjS",
+     "url": "https://x.com/crypto_linn/status/2135915461791588709"
     }
    ]
   },
@@ -52941,7 +52963,7 @@
   {
    "slug": "cheese",
    "name": "cheese",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=cheese",
    "official_handle": "",
@@ -52975,6 +52997,44 @@
      "url": "https://x.com/btc2ai/status/2135911597164110184"
     }
    ]
+  },
+  {
+   "slug": "rxpunks",
+   "name": "RXPUNKS",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=RXPUNKS",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-24T10:44:38+08:00",
+   "last_seen_iso": "2026-12-24T10:44:38+08:00",
+   "summary": "RXPUNKS 艺术图已完成，项目方称接下来组装 mint 并征集白名单锁定者，参与方式为点赞转发评论，原帖未给官方号、ticker、CA 或 mint 入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005085",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2026-12-24T10:44:38+08:00",
+     "text_zh": "RXPUNKS 艺术图已完成，项目方称接下来组装 mint 并征集白名单锁定者，参与方式为点赞转发评论，原帖未给官方号、ticker、CA 或 mint 入口。",
+     "text_en": "Art for #RXPUNKS is officially DONE 🧪💀\n\nNow it's time to put the mint together.\n\nLet me see who's locked in for this WL 👀🔥\n\nlike , repost , comment ! \n\nlets get this trending !! its going to be a blast \n\n#RXPUNKS #RXSLIME",
+     "url": "https://x.com/Big_Ohms_/status/2135929609942417899"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -53000,9 +53060,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah、cheese",
+   "今日新上站项目：sntc、inkdivers、KaleidoSwap、Lorenzo、QA4337、GhostBuy、Fermah、cheese、RXPUNKS",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 841 个项目、2853 次有效提及（快照 2026-12-24 09:35）"
+   "雷达累计追踪 842 个项目、2856 次有效提及（快照 2026-12-24 10:47）"
   ]
  }
 }
