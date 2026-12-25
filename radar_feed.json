@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-25T20:58:41+08:00",
+ "generated_at_iso": "2026-12-25T21:21:21+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -32152,7 +32152,7 @@
    "official_handle": "@iris_credit",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-11-10T13:26:12+08:00",
@@ -35505,7 +35505,7 @@
    "official_handle": "@Agentic_coin",
    "ticker": "$AGC",
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 37,
    "authors": 8,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -54244,7 +54244,7 @@
   {
    "slug": "wiredonink",
    "name": "WiredonInk",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=WiredonInk",
    "official_handle": "",
@@ -54277,6 +54277,43 @@
      "url": "https://x.com/Eli5defi/status/2136446135187452253"
     }
    ]
+  },
+  {
+   "slug": "project-861",
+   "name": "量子猫",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=量子猫",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-25T21:18:01+08:00",
+   "last_seen_iso": "2026-12-25T21:18:01+08:00",
+   "summary": "高风险：量子猫新项目首提，就叫19称其为 X Layer 抗量子发射平台发射的第一个社区币并表示助力支持 X Layer 生态；原帖未给官方号、ticker、CA 或入口，交易前须核对官方合约，勿买仿冒币。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "就叫19",
+     "id": "@nineteen_888"
+    }
+   ],
+   "tags": [
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005516",
+     "who_name": "就叫19",
+     "who_id": "@nineteen_888",
+     "time": "2026-12-25T21:18:01+08:00",
+     "text_zh": "这几天几个朋友跟我说了量子猫这个币。\n\n本来不想买的，但是想了一下，还是应该支持一波xlayer的生态，xlayer好起来，okb才能更快好起来。\n\n量子猫这个故事挺好的，抗量子发射平台发射的第一个社区币。\n\n目前xlayer是抗量子第一链。\n\n现在别的链也没啥热度，正是xlayer绝地反击的好机会。\n\n助力一手，希望能起来，我也能顺便赚点钱。",
+     "text_en": "",
+     "url": "https://x.com/nineteen_888/status/2136451391602463038"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -54302,9 +54339,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：CrimePad、Bunker、Fractal Bitcoin、Nunchuk、Alpen、Yellow Agents、PanLuma、Genera、GREYCIRCC、Pixel Bonds、WiredonInk",
+   "今日新上站项目：CrimePad、Bunker、Fractal Bitcoin、Nunchuk、Alpen、Yellow Agents、PanLuma、Genera、GREYCIRCC、Pixel Bonds、WiredonInk、量子猫",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 861 个项目、2922 次有效提及（快照 2026-12-25 20:58）"
+   "雷达累计追踪 862 个项目、2923 次有效提及（快照 2026-12-25 21:21）"
   ]
  }
 }
