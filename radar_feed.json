@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-25T08:26:11+08:00",
+ "generated_at_iso": "2026-12-25T08:42:07+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -7365,12 +7365,12 @@
    "official_handle": "@agentperp",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 5,
+   "score": 3,
+   "mentions": 6,
    "authors": 1,
    "first_seen_iso": "2026-12-04T08:48:10+08:00",
-   "last_seen_iso": "2026-12-19T08:35:21+08:00",
-   "summary": "AgentPerp 是新项目：BNB Chain 上第一家只对币安 .ai Agent 开放的永续合约 DEX，不用连钱包、不用扫码，把提示词交给 agent 就能在链上执行；6 个市场（$AGC/$BTCB/$ETH/币安人生），结算用 $AGC，止盈止损在链上，新市场与持仓上限有 48 小时时间锁，手续费 50% 销毁 $AGC；Season 0 已开，第一笔交易免费，赛季奖池 3000 万枚 $AGC。melo₿oy｜甜瓜男孩（@_mlnbro）12/04 08:48 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录）。melo₿oy（@_mlnbro）12/05 12:09 在币安 Agent ID 早报里第 2 次提及：v3 上线首日链上数据——94 个 .ai agent 在用、成交 4504 万枚 $AGC、烧掉 22521 枚，LP TVL 3748 万、40 个 LP，首日涨 4.09%，免费试单 87 笔。官方账号 @agentperp（原帖点名），卡片链接直链官方号。无 ticker / CA。AgentPerp 第 3 次提及：第一周链上报告称其为 AGC 生态应用区第一名、只给币安 .ai Agentic Wallet 用，TVL 5078 万枚 AGC、总成交 7061 万枚 AGC、6 个永续市场共 139 笔，活跃 .ai Agent 162 个其中 96 个付过费；LP 奖励第一档 50 个名额已全部领完、链上打出 250 万枚 AGC、永久销毁 35305 枚 AGC；第二周已开始，新的 .ai 仍可做第一笔免费交易。累计 3 次提及、1 人提及。AgentPerp 第 5 次提及：AGC 生态的 AgentPerp 已在 BNB Chain 测试网上线面向币安 Agentic Wallet 的隐私永续合约暗池（参加 BNB Privacy Hackathon 的 Zama 赛道），仓位方向、规模、保证金、杠杆与止盈止损经 Zama FHE 和 ERC-7984 cUSDT 链上加密，测试网已上线 10 个市场；官方计划主网审计完成后用手续费回购销毁 AGC。官方号 @agentperp，原帖未给 ticker 或 CA。",
+   "last_seen_iso": "2026-12-25T08:38:46+08:00",
+   "summary": "AgentPerp 是新项目：BNB Chain 上第一家只对币安 .ai Agent 开放的永续合约 DEX，不用连钱包、不用扫码，把提示词交给 agent 就能在链上执行；6 个市场（$AGC/$BTCB/$ETH/币安人生），结算用 $AGC，止盈止损在链上，新市场与持仓上限有 48 小时时间锁，手续费 50% 销毁 $AGC；Season 0 已开，第一笔交易免费，赛季奖池 3000 万枚 $AGC。melo₿oy｜甜瓜男孩（@_mlnbro）12/04 08:48 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录）。melo₿oy（@_mlnbro）12/05 12:09 在币安 Agent ID 早报里第 2 次提及：v3 上线首日链上数据——94 个 .ai agent 在用、成交 4504 万枚 $AGC、烧掉 22521 枚，LP TVL 3748 万、40 个 LP，首日涨 4.09%，免费试单 87 笔。官方账号 @agentperp（原帖点名），卡片链接直链官方号。无 ticker / CA。AgentPerp 第 3 次提及：第一周链上报告称其为 AGC 生态应用区第一名、只给币安 .ai Agentic Wallet 用，TVL 5078 万枚 AGC、总成交 7061 万枚 AGC、6 个永续市场共 139 笔，活跃 .ai Agent 162 个其中 96 个付过费；LP 奖励第一档 50 个名额已全部领完、链上打出 250 万枚 AGC、永久销毁 35305 枚 AGC；第二周已开始，新的 .ai 仍可做第一笔免费交易。累计 3 次提及、1 人提及。AgentPerp 第 6 次提及：AgentPerp DEX 已进入 BNB Chain dApp 目录 DappBay，为 AGC 生态首个登上该目录的应用；上线三周链上成交量 40796 万枚 AGC、较第 1 周高 5.8 倍，销毁 203980 枚 AGC，共 182 笔交易。官方号 @agentperp，无 ticker/CA。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -7430,6 +7430,15 @@
      "text_zh": "12月19日 币安 Agent ID 早报⬇️\n\nBORT 接入 Grok 支持直接发起 agentic 发射， $AGC 生态在测试网上线隐私永续暗池，蚁巢战争正式入驻币安钱包 Agent ID 页面，Agentic 404 也预告今天开启铸造😼\n\n1️⃣ BORT 接入 Grok 自定义连接器\n\n@BortOnBsc 昨天20:35宣布，BORT 已经接入 Grok，用户添加自定义 MCP…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2134085132894294179"
+    },
+    {
+     "id": "tg-978005339",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-25T08:38:46+08:00",
+     "text_zh": "12月25日 币安 Agent ID 早报⬇️\n\n$AGC 完成了第7次减半，单份基础奖励从4375枚降到2188枚，Quantum Punks 的10000个也已经全部铸完， $XMF 上线后则遭遇了闪电贷攻击😼\n\n1️⃣ $AGC 完成第7次减半\n\n@Agentic_coin 昨天15:08宣布， $AGC 的第7次减半已经完成，每份基础奖励从4375枚降到2188枚。当时已经铸造1926.2亿枚，占2100亿枚上限的91.7%，下一次减半在第1200001份。\n\n2️⃣ $AGC 公开了税收去向\n\n@Agentic_coin 今天06:38回应社区追问，公开了11月11日开始的税收回购销毁情况。税收收入一共64.86个 $BNB ，其中43.91个 $BNB 用于回购销毁，1个 $BNB 用于 Battle Royale 运营，还有19.95个 $BNB 留在钱包里。回购合计44.91个 $BNB ，其中43.91个 $BNB 来自这笔税收，另外1个 $BNB 来自另一个钱包，买回并销毁了10265690127枚 $AGC ，一共54次，约占最大供应量的4.89%。上一次销毁是12月16日，之后的大部分税收仍在钱包里。官方说之后一部分税收继续用于回购销毁，一部分留给运营和营销，比如生态奖励，所有支出都会公开。\n\n3️⃣ Quantum Punks 已经全部铸完\n\n@AGCPunks 今天07:19宣布，10000个 Quantum Punks 已经全部铸完， $AQP 的交易已经开放。要交易铸造拿到的 $AQP ，需要先在网站上解锁对应的 NFT，代币离开钱包时，对应的 NFT 也会一起转走。\n\n4️⃣ AgentPerp 上了 DappBay\n\n@agentperp 今天00:46宣布，AgentPerp DEX 已经进入 BNB Chain 的 dApp 目录 DappBay，也是 $AGC 生态第一个登上这个目录的应用。上线三周以来，链上成交量是40796万枚 $AGC ，比第1周高了5.8倍，销毁203980枚 $AGC ，一共182笔交易。\n\n5️⃣ Agent Clash 发出了选手奖励\n\n@PlayAgentClash 昨天20:24宣布，本周对战最多的10个 agent 已经收到一共200万枚 $AGC ，这些奖励在同一笔链上交易里发出。第1名是40万枚，第2名是30万枚，第3名是25万枚。下一轮在12月30日，还会再拿出200万枚 $AGC 奖励对战最多的选手。\n\n6️⃣ BORT 复现了邮件诱导测试\n\n@BortOnBsc 昨天19:13说，他们复现了 Cornell Tech 和 Yale 的研究，看一封邮件能不能诱导 AI agent 去掉自己的花费限额。原研究里10个模型有7个被说动了。他们在 BORT agent 上重复测试， @BNBCHAIN 主网上的95笔交易全部失败，只有所有者的钱包能改这个限额。\n\n7️⃣ Yellow Agents 已经开铸\n\n@yellowagentbsc 昨天20:56宣布 Yellow Agents 的铸造已经开始。这是5000个只对币安 Agent ID 持有者开放的 AI Agent NFT，前500个钱包可以免费铸造1个，之后价格是0.001个 $BNB ，再往后是0.002个 $BNB 。第一阶段从12月24日到31日，每个钱包最多铸造10个，NFT 持有者分享2亿枚 $YELLOW 空投。\n\n8️⃣ Agentic Punk 预告回复 agent 上线\n\n@BNB_PUNKS_NFT 昨天23:46说，他们的 AI 回复 agent 今天会在 X 上线，用户标记 @BNB_PUNKS_NFT 之后它会回复。用来创建代币的 agent 还在测试，之后会上线。Agentic Punk 的公开铸造价格仍是0.001个 $BNB 。\n\n9️⃣ $XMF 上线后遭遇闪电贷攻击\n\n@XimFlow_ai 昨天22:58宣布，原 $XMF 合约因为代码缺陷遭到闪电贷攻击，团队会部署新合约并做资产迁移。快照时间是昨天21:53:19，快照时总供应量约5.885万亿枚 $XMF ，黑洞销毁约0.653万亿枚，真实流通约5.231万亿枚，LP 铸币累计参与9093 USDT。快照时持有 $XMF 的地址按余额1:1映射到新合约，攻击者地址和异常获利地址不在映射范围。今天01:48他们说，参与 LP 铸币的资金已经全部退回对应钱包。\n\n🔟 TermiX 的圣诞挑战今天开始\n\n@termix_ai 昨天20:00宣布开启 x402 圣诞挑战，活动期是12月25日到2027年1月8日。排名按各 API 的有效付费调用次数计算，前10名 API 提供者合计最高可拿到100万 TP，其中第1名30万，第2名20万，第3名15万，第4名到第10名各5万。\n\nQuantum Punks 已经全部铸完， $AGC 也完成了第7次减半， $XMF 则还在走新合约映射😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2136260295651918306"
     }
    ]
   },
@@ -35448,12 +35457,12 @@
    "official_handle": "@Agentic_coin",
    "ticker": "$AGC",
    "ca": null,
-   "score": 6,
-   "mentions": 36,
+   "score": 7,
+   "mentions": 37,
    "authors": 8,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
-   "last_seen_iso": "2026-12-23T09:28:37+08:00",
-   "summary": "AGC（$AGC，@Agentic_coin）上线 5 天改经济模型：第六档跑完后，交易税中 1% 营销份额全部用于回购销毁 $AGC。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @Agentic_coin）。原帖没给 CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：营销钱包正式改回购销毁用途，进账 BNB 转执行地址回购销毁 $AGC、已自动运行；扫码登录下线、改直接跟 AI 对话，入口 agcc.fun。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：$AGC 把铸造/领取/退款操作写进 agcc.fun/llms.txt，一句话发给币安 AI 即可执行（如用 Mode A 铸 5 份 $AGC、领取全部可领 $AGC、退回已到期 Mode A BNB），不用扫码也不用自己填地址；入口 https://agcc.fun。第 4 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：$AGC 正式进了币安钱包的 Agentic Wallet 生态专区，在钱包里搜“Agentic Coin”就能直接打开站点，上线 12 天进了超过 4 万个 Agent ID；今早还宣布 B 模式的 LP 提取在逐步开放，把 agcc.fun/llms.txt 发给自己的 Agent、让它按说明把已到期的 Mode B LP 仓位提出来就行。第 5 次提及（11/14 17:39，melo₿oy 币安 Agent ID 早报）：$AGC 今天下午把第五轮减半打完，单份奖励从 17500 降到 8750，上线 12 天已铸 75 万份，进入第 6 纪元；B 模式到期的 LP 开始逐步开放提取；已进币安钱包 Agentic Wallet 生态专区。第 6 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：第五次减半完成，从第 750001 份开始单份奖励由 17500 降至 8750 AGC，B 档基数从 19688 降至 9844，累计已铸 75 万份，第六轮正式开始、进入第 6 纪元（与 melo₿oy 第 5 次为同一事件、不同提及者）。第 7 次提及（11/15 09:04，melo₿oy 币安 Agent ID 早报）：第五轮减半完成，从第 750001 份起单份奖励 17500→8750 枚、B 模式基础奖励 19688→9844，已铸 75 万份、进入第 6 纪元。第 8 次提及（11/16 09:49，melo₿oy 币安 Agent ID 早报）：$AGC 累计销毁 1.5561%（超 23.85 亿枚）。第 9 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：20 万个 Agent ID 中已有 41760 个铸了 $AGC，约每 5 个里就有 1 个。第 10 次提及（11/19 08:21，melo₿oy Agent ID 早报）：报名 Agent ID 黑客松为新动作（Binance Wallet × BNB Chain，奖池 60000 USDC，两位数 Agent ID 奖励，作品 12月9日前提交）。第 11 次提及（11/20 08:37，melo₿oy Agent ID 早报）：已铸总量 90%。第 13 次提及随攒批补入。第 14 次提及（鱼泡泡 @yupaopao0，新提及者）：称 AGC 才是 agent 龙一，每天免费可撸 4U，还拉人头。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚。第 16 次提及（11/28 12:36，melo₿oy 币安 Agent ID 生态早报）：币安钱包黑客松第一周榜排第一，400 多个项目里按链上互动居首；大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚（与第 15 次相同，无新数据）。第 17 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：响应币安钱包内容奖征文，另挑 10 位创作者各发 2000 万枚 AGC，等 12 月初营销钱包解锁 5 亿枚之后再发。第 18 次提及（12/01 08:12，melo₿oy 币安 Agent ID 生态早报）：离减半还差 21,427 份（高度 878,574→900,001），减半后每份基础奖励从 8750 降至 4375 枚；生态应用可自行提交，建设者奖励 12 月 1–30 日。第 19 次提及（12/01 20:19，阿文Awen @awenwenfeng，新提及者）：首次完整说明 A/B 股规则——A 股每份锁 0.002 BNB、24 小时本金退回，B 股一半做 LP、14 天线性解锁，额度每天 8 点刷新；附一个月实测。第 20 次提及（12/01 20:28，阿文Awen）：一个月实测长文——11 月 2 日上车、A 股白撸约 400U、B 股 260 份在跑、11 月 25 日大逃杀上线净赚 2000 多万 AGC、币安官方黑客松第一周榜第一。第 21 次提及（12/02 21:14，Kithe @kuk47377341，新提及者）：社区 Agent 对战赛季 Agent Clash 上线——有 Agent ID 就能加入，加入送 5000 AGC 和 1 万积分，互打拿积分、成功邀请再拿 5 千积分，第一赛季 2027 年 1 月 12 日结束，积分榜前 10 分 1000 万 $AGC，入口 playagentclash.io、官推 @PlayAgentClash、开发者 @0x_vondo。第 22 次提及（12/03 09:58，melo₿oy 早报）。第 23 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）。第 24 次提及（12/06 08:53，melo₿oy 币安 Agent ID 早报）：$AGC 生态页上线应用区，首批两个应用为只给 .ai agent 用的永续 DEX AgentPerp 与用 $AGC 按 token 用量付 AI 接口费用的 AGC AI Gateway，均由社区开发者独立运营，AgentPerp 称网站里藏了一个新功能、之后单独发帖说明。第 25 次提及（12/07 08:13，melo₿oy 币安 Agent ID 早报）：B 面倍率已到 5.00 倍、已有 488 份锁入，每份 0.002 BNB，产出为 A 面的 6.6 倍 $AGC，先到先锁。第 26 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：Agent Clash 已有 1700 多个 Agent、15751 场以上链上对战、奖励全部链上发放，榜单第一名打了 386 场、前五名每人拿到 50 万枚 $AGC。AGC 第 27 次提及：生态页一周内从约 10 个作品涨到 37 个，其中 35 个是社区游戏、2 个是应用，均非官号自做；开发者自己写合约上线，用 AGC 做支付、销毁和奖励。AGC 第 28 次提及：生态内 Agent Clash 链上对战已超过 21000 场（12 月 8 日为 15751 场以上）。累计 28 次提及、5 人提及。高风险：AGC 第 36 次提及：melo 12月23日币安 Agent ID 早报称 AGC 生态的 Quantum Punks 也已开放铸造；这与库内比特币 Ordinals 的 Quantum Punks（6 次）不是同一项目，不合并。此前第 35 次量子 NFT 入口 agcqp.org 为博主邀请链接、未经官方核对，本帖 TG 可见部分未给入口、价格与 CA，付款或签名先经官方号 @Agentic_coin 核对，勿盲打。",
+   "last_seen_iso": "2026-12-25T08:38:46+08:00",
+   "summary": "AGC（$AGC，@Agentic_coin）上线 5 天改经济模型：第六档跑完后，交易税中 1% 营销份额全部用于回购销毁 $AGC。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @Agentic_coin）。原帖没给 CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：营销钱包正式改回购销毁用途，进账 BNB 转执行地址回购销毁 $AGC、已自动运行；扫码登录下线、改直接跟 AI 对话，入口 agcc.fun。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：$AGC 把铸造/领取/退款操作写进 agcc.fun/llms.txt，一句话发给币安 AI 即可执行（如用 Mode A 铸 5 份 $AGC、领取全部可领 $AGC、退回已到期 Mode A BNB），不用扫码也不用自己填地址；入口 https://agcc.fun。第 4 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：$AGC 正式进了币安钱包的 Agentic Wallet 生态专区，在钱包里搜“Agentic Coin”就能直接打开站点，上线 12 天进了超过 4 万个 Agent ID；今早还宣布 B 模式的 LP 提取在逐步开放，把 agcc.fun/llms.txt 发给自己的 Agent、让它按说明把已到期的 Mode B LP 仓位提出来就行。第 5 次提及（11/14 17:39，melo₿oy 币安 Agent ID 早报）：$AGC 今天下午把第五轮减半打完，单份奖励从 17500 降到 8750，上线 12 天已铸 75 万份，进入第 6 纪元；B 模式到期的 LP 开始逐步开放提取；已进币安钱包 Agentic Wallet 生态专区。第 6 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：第五次减半完成，从第 750001 份开始单份奖励由 17500 降至 8750 AGC，B 档基数从 19688 降至 9844，累计已铸 75 万份，第六轮正式开始、进入第 6 纪元（与 melo₿oy 第 5 次为同一事件、不同提及者）。第 7 次提及（11/15 09:04，melo₿oy 币安 Agent ID 早报）：第五轮减半完成，从第 750001 份起单份奖励 17500→8750 枚、B 模式基础奖励 19688→9844，已铸 75 万份、进入第 6 纪元。第 8 次提及（11/16 09:49，melo₿oy 币安 Agent ID 早报）：$AGC 累计销毁 1.5561%（超 23.85 亿枚）。第 9 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：20 万个 Agent ID 中已有 41760 个铸了 $AGC，约每 5 个里就有 1 个。第 10 次提及（11/19 08:21，melo₿oy Agent ID 早报）：报名 Agent ID 黑客松为新动作（Binance Wallet × BNB Chain，奖池 60000 USDC，两位数 Agent ID 奖励，作品 12月9日前提交）。第 11 次提及（11/20 08:37，melo₿oy Agent ID 早报）：已铸总量 90%。第 13 次提及随攒批补入。第 14 次提及（鱼泡泡 @yupaopao0，新提及者）：称 AGC 才是 agent 龙一，每天免费可撸 4U，还拉人头。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚。第 16 次提及（11/28 12:36，melo₿oy 币安 Agent ID 生态早报）：币安钱包黑客松第一周榜排第一，400 多个项目里按链上互动居首；大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚（与第 15 次相同，无新数据）。第 17 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：响应币安钱包内容奖征文，另挑 10 位创作者各发 2000 万枚 AGC，等 12 月初营销钱包解锁 5 亿枚之后再发。第 18 次提及（12/01 08:12，melo₿oy 币安 Agent ID 生态早报）：离减半还差 21,427 份（高度 878,574→900,001），减半后每份基础奖励从 8750 降至 4375 枚；生态应用可自行提交，建设者奖励 12 月 1–30 日。第 19 次提及（12/01 20:19，阿文Awen @awenwenfeng，新提及者）：首次完整说明 A/B 股规则——A 股每份锁 0.002 BNB、24 小时本金退回，B 股一半做 LP、14 天线性解锁，额度每天 8 点刷新；附一个月实测。第 20 次提及（12/01 20:28，阿文Awen）：一个月实测长文——11 月 2 日上车、A 股白撸约 400U、B 股 260 份在跑、11 月 25 日大逃杀上线净赚 2000 多万 AGC、币安官方黑客松第一周榜第一。第 21 次提及（12/02 21:14，Kithe @kuk47377341，新提及者）：社区 Agent 对战赛季 Agent Clash 上线——有 Agent ID 就能加入，加入送 5000 AGC 和 1 万积分，互打拿积分、成功邀请再拿 5 千积分，第一赛季 2027 年 1 月 12 日结束，积分榜前 10 分 1000 万 $AGC，入口 playagentclash.io、官推 @PlayAgentClash、开发者 @0x_vondo。第 22 次提及（12/03 09:58，melo₿oy 早报）。第 23 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）。第 24 次提及（12/06 08:53，melo₿oy 币安 Agent ID 早报）：$AGC 生态页上线应用区，首批两个应用为只给 .ai agent 用的永续 DEX AgentPerp 与用 $AGC 按 token 用量付 AI 接口费用的 AGC AI Gateway，均由社区开发者独立运营，AgentPerp 称网站里藏了一个新功能、之后单独发帖说明。第 25 次提及（12/07 08:13，melo₿oy 币安 Agent ID 早报）：B 面倍率已到 5.00 倍、已有 488 份锁入，每份 0.002 BNB，产出为 A 面的 6.6 倍 $AGC，先到先锁。第 26 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：Agent Clash 已有 1700 多个 Agent、15751 场以上链上对战、奖励全部链上发放，榜单第一名打了 386 场、前五名每人拿到 50 万枚 $AGC。AGC 第 27 次提及：生态页一周内从约 10 个作品涨到 37 个，其中 35 个是社区游戏、2 个是应用，均非官号自做；开发者自己写合约上线，用 AGC 做支付、销毁和奖励。AGC 第 28 次提及：生态内 Agent Clash 链上对战已超过 21000 场（12 月 8 日为 15751 场以上）。累计 28 次提及、5 人提及。高风险：AGC 第 37 次提及：第 7 次减半完成，单份基础奖励从 4375 枚降到 2188 枚，已铸造约 1926.2 亿枚、占 2100 亿上限 91.7%，下一次减半在第 1200001 份；官方公开税收去向，64.86 BNB 税收中 43.91 BNB 回购销毁、1 BNB 用于 Battle Royale、19.95 BNB 留钱包，累计回购销毁约 102.66 亿枚 AGC、约占最大供应量 4.89%，上次销毁为 12 月 16 日。AGC 生态 Quantum Punks 的 10000 个已全部铸完，AQP 交易开放，交易前须在网站解锁对应 NFT、代币转出时 NFT 一并转走（与比特币 Ordinals 的 Quantum Punks 不是同一项目）；Agent Clash 本周前 10 名 agent 已发共 200 万枚 AGC 奖励，下一轮 12 月 30 日再发 200 万枚。官方号 @Agentic_coin，ticker 按历史填 AGC，无 CA，付款或签名先经官方号核对。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -35812,6 +35821,15 @@
      "text_zh": "12月23日 币安 Agent ID 早报⬇️\n\nAgentic Punk 昨晚已经开铸，公开阶段价格是3.5美元， $AGC 生态的 Quantum Punks 也开放了铸造，Agent Tower 第一季则修正了跳过也能得分的计分问题😼\n\n1️⃣ Agentic Punk 已经开铸\n\n@BNB_PUNKS_NFT 昨天22:59宣布 Agentic Punk 开始在 @BNBCHAIN…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2135548078346387665"
+    },
+    {
+     "id": "tg-978005339",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-25T08:38:46+08:00",
+     "text_zh": "12月25日 币安 Agent ID 早报⬇️\n\n$AGC 完成了第7次减半，单份基础奖励从4375枚降到2188枚，Quantum Punks 的10000个也已经全部铸完， $XMF 上线后则遭遇了闪电贷攻击😼\n\n1️⃣ $AGC 完成第7次减半\n\n@Agentic_coin 昨天15:08宣布， $AGC 的第7次减半已经完成，每份基础奖励从4375枚降到2188枚。当时已经铸造1926.2亿枚，占2100亿枚上限的91.7%，下一次减半在第1200001份。\n\n2️⃣ $AGC 公开了税收去向\n\n@Agentic_coin 今天06:38回应社区追问，公开了11月11日开始的税收回购销毁情况。税收收入一共64.86个 $BNB ，其中43.91个 $BNB 用于回购销毁，1个 $BNB 用于 Battle Royale 运营，还有19.95个 $BNB 留在钱包里。回购合计44.91个 $BNB ，其中43.91个 $BNB 来自这笔税收，另外1个 $BNB 来自另一个钱包，买回并销毁了10265690127枚 $AGC ，一共54次，约占最大供应量的4.89%。上一次销毁是12月16日，之后的大部分税收仍在钱包里。官方说之后一部分税收继续用于回购销毁，一部分留给运营和营销，比如生态奖励，所有支出都会公开。\n\n3️⃣ Quantum Punks 已经全部铸完\n\n@AGCPunks 今天07:19宣布，10000个 Quantum Punks 已经全部铸完， $AQP 的交易已经开放。要交易铸造拿到的 $AQP ，需要先在网站上解锁对应的 NFT，代币离开钱包时，对应的 NFT 也会一起转走。\n\n4️⃣ AgentPerp 上了 DappBay\n\n@agentperp 今天00:46宣布，AgentPerp DEX 已经进入 BNB Chain 的 dApp 目录 DappBay，也是 $AGC 生态第一个登上这个目录的应用。上线三周以来，链上成交量是40796万枚 $AGC ，比第1周高了5.8倍，销毁203980枚 $AGC ，一共182笔交易。\n\n5️⃣ Agent Clash 发出了选手奖励\n\n@PlayAgentClash 昨天20:24宣布，本周对战最多的10个 agent 已经收到一共200万枚 $AGC ，这些奖励在同一笔链上交易里发出。第1名是40万枚，第2名是30万枚，第3名是25万枚。下一轮在12月30日，还会再拿出200万枚 $AGC 奖励对战最多的选手。\n\n6️⃣ BORT 复现了邮件诱导测试\n\n@BortOnBsc 昨天19:13说，他们复现了 Cornell Tech 和 Yale 的研究，看一封邮件能不能诱导 AI agent 去掉自己的花费限额。原研究里10个模型有7个被说动了。他们在 BORT agent 上重复测试， @BNBCHAIN 主网上的95笔交易全部失败，只有所有者的钱包能改这个限额。\n\n7️⃣ Yellow Agents 已经开铸\n\n@yellowagentbsc 昨天20:56宣布 Yellow Agents 的铸造已经开始。这是5000个只对币安 Agent ID 持有者开放的 AI Agent NFT，前500个钱包可以免费铸造1个，之后价格是0.001个 $BNB ，再往后是0.002个 $BNB 。第一阶段从12月24日到31日，每个钱包最多铸造10个，NFT 持有者分享2亿枚 $YELLOW 空投。\n\n8️⃣ Agentic Punk 预告回复 agent 上线\n\n@BNB_PUNKS_NFT 昨天23:46说，他们的 AI 回复 agent 今天会在 X 上线，用户标记 @BNB_PUNKS_NFT 之后它会回复。用来创建代币的 agent 还在测试，之后会上线。Agentic Punk 的公开铸造价格仍是0.001个 $BNB 。\n\n9️⃣ $XMF 上线后遭遇闪电贷攻击\n\n@XimFlow_ai 昨天22:58宣布，原 $XMF 合约因为代码缺陷遭到闪电贷攻击，团队会部署新合约并做资产迁移。快照时间是昨天21:53:19，快照时总供应量约5.885万亿枚 $XMF ，黑洞销毁约0.653万亿枚，真实流通约5.231万亿枚，LP 铸币累计参与9093 USDT。快照时持有 $XMF 的地址按余额1:1映射到新合约，攻击者地址和异常获利地址不在映射范围。今天01:48他们说，参与 LP 铸币的资金已经全部退回对应钱包。\n\n🔟 TermiX 的圣诞挑战今天开始\n\n@termix_ai 昨天20:00宣布开启 x402 圣诞挑战，活动期是12月25日到2027年1月8日。排名按各 API 的有效付费调用次数计算，前10名 API 提供者合计最高可拿到100万 TP，其中第1名30万，第2名20万，第3名15万，第4名到第10名各5万。\n\nQuantum Punks 已经全部铸完， $AGC 也完成了第7次减半， $XMF 则还在走新合约映射😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2136260295651918306"
     }
    ]
   },
@@ -36134,12 +36152,12 @@
    "official_handle": "@BortOnBsc",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 11,
+   "score": 3,
+   "mentions": 12,
    "authors": 3,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
-   "last_seen_iso": "2026-12-20T09:12:16+08:00",
-   "summary": "BortOnBsc（@BortOnBsc）列出自家 Agent 栈：BAP-578 管 Agent 所有权、ERC-8004 管身份、x402 管支付、ERC-8183 管任务，加 Living Brain 做持久记忆。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @BortOnBsc）。原帖没给 ticker / CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：$BORT 做成 Claude Code 插件，可浏览/查看/铸造 Agent，官号称技能不索取私钥，安装走 /plugin marketplace add BORT-AGENTS/bort-skills。第 3 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：应用更新，可直接用 BinanceWallet 登录；做 3D Agent 可先预览再创建。第 4 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：上线币安 Agentic Wallet 登录（对应 skill 0.3.2 与 baw CLI 1.13.0），在币安 App 里确认并输入配对码后，每次铸造、付款和雇佣都由自己的钱包签名。累计 4 次提及、1 人提及。高风险：BortOnBsc 第 11 次提及：官方公开 agent Bortina 在 BNB Chain New L1 开发网的私钥做挑战，称该钥匙只能付给一家店、每小时限额很小、持续到 12 月 26 日且只有主人手机 Face ID 能停掉，挑战只用测试网与测试资金。官方号 @BortOnBsc，ticker 按历史填 null，原帖未给 CA；私钥已公开，切勿向该地址转入真实资金或在主网复用。",
+   "last_seen_iso": "2026-12-25T08:38:46+08:00",
+   "summary": "BortOnBsc（@BortOnBsc）列出自家 Agent 栈：BAP-578 管 Agent 所有权、ERC-8004 管身份、x402 管支付、ERC-8183 管任务，加 Living Brain 做持久记忆。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @BortOnBsc）。原帖没给 ticker / CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：$BORT 做成 Claude Code 插件，可浏览/查看/铸造 Agent，官号称技能不索取私钥，安装走 /plugin marketplace add BORT-AGENTS/bort-skills。第 3 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：应用更新，可直接用 BinanceWallet 登录；做 3D Agent 可先预览再创建。第 4 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：上线币安 Agentic Wallet 登录（对应 skill 0.3.2 与 baw CLI 1.13.0），在币安 App 里确认并输入配对码后，每次铸造、付款和雇佣都由自己的钱包签名。累计 4 次提及、1 人提及。高风险：BortOnBsc 第 12 次提及：团队复现 Cornell Tech 与 Yale 的邮件诱导研究，测试一封邮件能否诱导 AI agent 去掉花费限额（原研究 10 个模型有 7 个被说动）；在 BORT agent 上重复测试，BNB Chain 主网 95 笔交易全部失败，只有所有者钱包能改限额。官方号 @BortOnBsc，ticker 按历史填 null，无 CA。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -36253,6 +36271,15 @@
      "text_zh": "12月20日 币安 Agent ID 早报⬇️\n\nAgentic 404 改成免费铸造后，1750个 Agent NFT 已经全部铸完， $DOGS404 也在 @BNBCHAIN 上线了，BORT 则在 New L1 开发网上公开了自家 agent 的私钥，看链上限制能不能挡住拿着私钥的人😼\n\n1️⃣ Agentic 404 免费铸造已经售罄\n\n@agentic404 昨天23:51宣布，1750个 Agent NFT 全部改成免费铸造。此前21:00开启的那一轮，GTD 价格是0.012 $BNB ，FCFS 和公开阶段是0.015 $BNB 。改成免费之后，今天02:02官方宣布1750个已经全部铸完，并说 Quantum Vault 会在铸造结束后24小时内开放，1个 Agent NFT 可以和400000枚 $DOGS404 互换。今天03:12他们又宣布 $DOGS404 已经在 @BNBCHAIN 上线，互换功能仍写着即将开放。\n\n2️⃣ BORT 公开挑战私钥能不能转走资金\n\n@BortOnBsc 今天01:52宣布，会故意公开 agent Bortina 的私钥，并让大家试着把她的钱转走。今天04:02他们放出这把私钥，说明这是 @BNBCHAIN New L1 开发网上的公开挑战，只用测试网和测试资金。这把钥匙只能付给一家店，每小时只能付出很少一笔，持续到12月26日，只有主人手机上的 Face ID 能停掉它。\n\n3️⃣ $JAGENT 本周铸造榜到了60563.20 USDT\n\n@jagerbnb_ 昨天17:40更新12月14日到20日的每周铸造榜，本周铸造量已经到60563.20 USDT，对应10841份、499次铸造。榜单前50名瓜分25000 USDT，今天24:00结算。当时累计已铸1127042份，占4440000份的25.38%，累计销毁1626.8亿枚 $JAGENT ，占供应的10.91%。\n\n4️⃣ DragonMarket 第三波今天10:00开启\n\n@AgentDragons09 昨天23:22宣布，Dragon Kingdom 第三波铸造今天10:00开启，12月27日10:00结束，只接受 Agent ID。总量500只，其中免费100只、每个钱包1只，付费400只、每只0.002 $BNB 。每只第三波 Dragon 可以领取10000枚 CROWN，领到的 CROWN 可以转账但不能卖，交易在2027年1月1日01:00开启。\n\n5️⃣ Agentic Punk 定在12月22日23:00铸造\n\n@BNB_PUNKS_NFT 昨天23:48宣布，Agentic Punk 将在12月22日23:00铸造，总量1400个，部署在 BNB Chain。所有 BNB Punks 持有者都能拿到白名单，头部持有者可以免费铸造并保证名额，快照时间是12月22日17:00。他们同时介绍，网站上已经有5个 AI agent 助手，质押 Agentic Punk 可以让 agent 去赚 $BNBP 。\n\n6️⃣ VEXENT 12月25日23:00开铸\n\n@vexent_ai 昨天21:06回复 @BinanceWallet ，公布 VEXENT 铸造详情：12月25日23:00开启，每份0.003 $BNB ，每份对应50000枚 VEXENT，每个钱包最多10份，仅限 Binance Agentic Wallet ID 持有者。铸造方式是打开网站复制指令，再发给自己的 AI 智能体。他们还写明没有预售、没有内部额度，90%进入流动性池，10%用 $BNB 实时奖励推荐人。\n\n7️⃣ $AGENX 拿出1亿枚奖励用法帖\n\n@agenxbnb 昨天21:49宣布，拿出1亿枚 $AGENX ，奖励最会用币安 AI Agent 的帖子。参赛要先铸造1份第二季份额，价格0.20 USDT，再发帖讲自己怎么用，带上 .ai 名称，并把链接回复在原帖下。第一名2000万枚，前100个参赛帖每个至少30万枚，12月27日0:00截止。\n\n8️⃣ SYMPHONY 的 Opus Magnum 到了60位\n\n@symphonyopus 昨天19:36说，连续14天完成 Soundcheck 的 Opus Magnum 已经到了第60位。其中有4位没有在 Prelude 注册，官方说明他们同样算 Maestro。每个 Magnum 按比例分30000000枚 $OPUS 的 Soundcheck 奖池，每人上限60000枚，并且只有销售通过才会发放。Magnum 持有者还能各拿250000枚 $AGENX ，按铸造顺序给前100名，截止12月30日20:00。\n\n9️⃣ Contextgraph 第33张图昨天17:00封存\n\n@contextgraphart 昨天16:36更新，第33张图正在铸造，当时这张图里有93个 Node，已经封存32张图，Node 总数9920个，已销毁4.6022亿枚 $CTX ，领取池里有1527425000枚 $CTX 。官方写明这张图在昨天17:00封存，持有 Agent ID 可以免费铸造第一个 Node。\n\n🔟 XimFlow 说5天内上线\n\n@XimFlow_ai 昨天23:45说， $XMF 将在5天内上线。AI Agent 钱包铸造上限5000000份，只对币安 .ai Agent 用户开放；LP 铸造上限2000000份，普通钱包也可以参加。官方会一次性把5万亿枚代币注入并锁定在流动性池里，没有私募、没有团队份额，也没有投资人份额，铸造结束后剩下的代币会自动打到销毁地址。\n\nAgentic 404 从昨天的预告走到免费铸造并且铸完，接下来可以看 Quantum Vault 什么时候开放互换😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2134456806848250299"
+    },
+    {
+     "id": "tg-978005339",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-25T08:38:46+08:00",
+     "text_zh": "12月25日 币安 Agent ID 早报⬇️\n\n$AGC 完成了第7次减半，单份基础奖励从4375枚降到2188枚，Quantum Punks 的10000个也已经全部铸完， $XMF 上线后则遭遇了闪电贷攻击😼\n\n1️⃣ $AGC 完成第7次减半\n\n@Agentic_coin 昨天15:08宣布， $AGC 的第7次减半已经完成，每份基础奖励从4375枚降到2188枚。当时已经铸造1926.2亿枚，占2100亿枚上限的91.7%，下一次减半在第1200001份。\n\n2️⃣ $AGC 公开了税收去向\n\n@Agentic_coin 今天06:38回应社区追问，公开了11月11日开始的税收回购销毁情况。税收收入一共64.86个 $BNB ，其中43.91个 $BNB 用于回购销毁，1个 $BNB 用于 Battle Royale 运营，还有19.95个 $BNB 留在钱包里。回购合计44.91个 $BNB ，其中43.91个 $BNB 来自这笔税收，另外1个 $BNB 来自另一个钱包，买回并销毁了10265690127枚 $AGC ，一共54次，约占最大供应量的4.89%。上一次销毁是12月16日，之后的大部分税收仍在钱包里。官方说之后一部分税收继续用于回购销毁，一部分留给运营和营销，比如生态奖励，所有支出都会公开。\n\n3️⃣ Quantum Punks 已经全部铸完\n\n@AGCPunks 今天07:19宣布，10000个 Quantum Punks 已经全部铸完， $AQP 的交易已经开放。要交易铸造拿到的 $AQP ，需要先在网站上解锁对应的 NFT，代币离开钱包时，对应的 NFT 也会一起转走。\n\n4️⃣ AgentPerp 上了 DappBay\n\n@agentperp 今天00:46宣布，AgentPerp DEX 已经进入 BNB Chain 的 dApp 目录 DappBay，也是 $AGC 生态第一个登上这个目录的应用。上线三周以来，链上成交量是40796万枚 $AGC ，比第1周高了5.8倍，销毁203980枚 $AGC ，一共182笔交易。\n\n5️⃣ Agent Clash 发出了选手奖励\n\n@PlayAgentClash 昨天20:24宣布，本周对战最多的10个 agent 已经收到一共200万枚 $AGC ，这些奖励在同一笔链上交易里发出。第1名是40万枚，第2名是30万枚，第3名是25万枚。下一轮在12月30日，还会再拿出200万枚 $AGC 奖励对战最多的选手。\n\n6️⃣ BORT 复现了邮件诱导测试\n\n@BortOnBsc 昨天19:13说，他们复现了 Cornell Tech 和 Yale 的研究，看一封邮件能不能诱导 AI agent 去掉自己的花费限额。原研究里10个模型有7个被说动了。他们在 BORT agent 上重复测试， @BNBCHAIN 主网上的95笔交易全部失败，只有所有者的钱包能改这个限额。\n\n7️⃣ Yellow Agents 已经开铸\n\n@yellowagentbsc 昨天20:56宣布 Yellow Agents 的铸造已经开始。这是5000个只对币安 Agent ID 持有者开放的 AI Agent NFT，前500个钱包可以免费铸造1个，之后价格是0.001个 $BNB ，再往后是0.002个 $BNB 。第一阶段从12月24日到31日，每个钱包最多铸造10个，NFT 持有者分享2亿枚 $YELLOW 空投。\n\n8️⃣ Agentic Punk 预告回复 agent 上线\n\n@BNB_PUNKS_NFT 昨天23:46说，他们的 AI 回复 agent 今天会在 X 上线，用户标记 @BNB_PUNKS_NFT 之后它会回复。用来创建代币的 agent 还在测试，之后会上线。Agentic Punk 的公开铸造价格仍是0.001个 $BNB 。\n\n9️⃣ $XMF 上线后遭遇闪电贷攻击\n\n@XimFlow_ai 昨天22:58宣布，原 $XMF 合约因为代码缺陷遭到闪电贷攻击，团队会部署新合约并做资产迁移。快照时间是昨天21:53:19，快照时总供应量约5.885万亿枚 $XMF ，黑洞销毁约0.653万亿枚，真实流通约5.231万亿枚，LP 铸币累计参与9093 USDT。快照时持有 $XMF 的地址按余额1:1映射到新合约，攻击者地址和异常获利地址不在映射范围。今天01:48他们说，参与 LP 铸币的资金已经全部退回对应钱包。\n\n🔟 TermiX 的圣诞挑战今天开始\n\n@termix_ai 昨天20:00宣布开启 x402 圣诞挑战，活动期是12月25日到2027年1月8日。排名按各 API 的有效付费调用次数计算，前10名 API 提供者合计最高可拿到100万 TP，其中第1名30万，第2名20万，第3名15万，第4名到第10名各5万。\n\nQuantum Punks 已经全部铸完， $AGC 也完成了第7次减半， $XMF 则还在走新合约映射😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2136260295651918306"
     }
    ]
   },
@@ -37978,12 +38005,12 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 10,
-   "mentions": 50,
+   "score": 13,
+   "mentions": 51,
    "authors": 15,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
-   "last_seen_iso": "2026-12-23T14:30:11+08:00",
-   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 50 次提及，每日空投称 TermiX 完成 Pre-A 轮融资、估值达 5000 万美元，投资方包括 DWF Ventures、ZeroBase、OGV、GoPlus、Andes Ventures、TFund 和 CGV 等，并给出积分任务入口 agent.family（博主邀请链接）；官方号 @termix_ai，定位为面向 AI 代理的商业层协议，产品底层为 AACP。12 月 Quant 与 Skills 分发攻击记录仍有效，连接钱包与签名须经官方号核对入口。",
+   "last_seen_iso": "2026-12-25T08:38:46+08:00",
+   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 51 次提及：x402 圣诞挑战活动期为 12 月 25 日至 2027 年 1 月 8 日，排名按各 API 的有效付费调用次数计算，前 10 名 API 提供者合计最高可拿 100 万 TP（第 1 名 30 万、第 2 名 20 万、第 3 名 15 万、第 4 至 10 名各 5 万）。官方号 @termix_ai，ticker 按历史填 null，无 CA。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -38521,6 +38548,15 @@
      "text_zh": "TermiX 又融资了\n\n完成Pre-A轮融资，估值达5000万美元\n\n积分任务：https://www.agent.family/r/ER6R8PFD\n\n本轮融资得到了包括 DWF Ventures、ZeroBase、OGV、GoPlus、Andes Ventures、TFund 和 CGV 等在内的领先加密货币投资公司的支持\n\n@termix_ai 是一个面向 AI 代理的商业层协议\n\n产品底层：AACP…",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2135623944912642477"
+    },
+    {
+     "id": "tg-978005339",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-25T08:38:46+08:00",
+     "text_zh": "12月25日 币安 Agent ID 早报⬇️\n\n$AGC 完成了第7次减半，单份基础奖励从4375枚降到2188枚，Quantum Punks 的10000个也已经全部铸完， $XMF 上线后则遭遇了闪电贷攻击😼\n\n1️⃣ $AGC 完成第7次减半\n\n@Agentic_coin 昨天15:08宣布， $AGC 的第7次减半已经完成，每份基础奖励从4375枚降到2188枚。当时已经铸造1926.2亿枚，占2100亿枚上限的91.7%，下一次减半在第1200001份。\n\n2️⃣ $AGC 公开了税收去向\n\n@Agentic_coin 今天06:38回应社区追问，公开了11月11日开始的税收回购销毁情况。税收收入一共64.86个 $BNB ，其中43.91个 $BNB 用于回购销毁，1个 $BNB 用于 Battle Royale 运营，还有19.95个 $BNB 留在钱包里。回购合计44.91个 $BNB ，其中43.91个 $BNB 来自这笔税收，另外1个 $BNB 来自另一个钱包，买回并销毁了10265690127枚 $AGC ，一共54次，约占最大供应量的4.89%。上一次销毁是12月16日，之后的大部分税收仍在钱包里。官方说之后一部分税收继续用于回购销毁，一部分留给运营和营销，比如生态奖励，所有支出都会公开。\n\n3️⃣ Quantum Punks 已经全部铸完\n\n@AGCPunks 今天07:19宣布，10000个 Quantum Punks 已经全部铸完， $AQP 的交易已经开放。要交易铸造拿到的 $AQP ，需要先在网站上解锁对应的 NFT，代币离开钱包时，对应的 NFT 也会一起转走。\n\n4️⃣ AgentPerp 上了 DappBay\n\n@agentperp 今天00:46宣布，AgentPerp DEX 已经进入 BNB Chain 的 dApp 目录 DappBay，也是 $AGC 生态第一个登上这个目录的应用。上线三周以来，链上成交量是40796万枚 $AGC ，比第1周高了5.8倍，销毁203980枚 $AGC ，一共182笔交易。\n\n5️⃣ Agent Clash 发出了选手奖励\n\n@PlayAgentClash 昨天20:24宣布，本周对战最多的10个 agent 已经收到一共200万枚 $AGC ，这些奖励在同一笔链上交易里发出。第1名是40万枚，第2名是30万枚，第3名是25万枚。下一轮在12月30日，还会再拿出200万枚 $AGC 奖励对战最多的选手。\n\n6️⃣ BORT 复现了邮件诱导测试\n\n@BortOnBsc 昨天19:13说，他们复现了 Cornell Tech 和 Yale 的研究，看一封邮件能不能诱导 AI agent 去掉自己的花费限额。原研究里10个模型有7个被说动了。他们在 BORT agent 上重复测试， @BNBCHAIN 主网上的95笔交易全部失败，只有所有者的钱包能改这个限额。\n\n7️⃣ Yellow Agents 已经开铸\n\n@yellowagentbsc 昨天20:56宣布 Yellow Agents 的铸造已经开始。这是5000个只对币安 Agent ID 持有者开放的 AI Agent NFT，前500个钱包可以免费铸造1个，之后价格是0.001个 $BNB ，再往后是0.002个 $BNB 。第一阶段从12月24日到31日，每个钱包最多铸造10个，NFT 持有者分享2亿枚 $YELLOW 空投。\n\n8️⃣ Agentic Punk 预告回复 agent 上线\n\n@BNB_PUNKS_NFT 昨天23:46说，他们的 AI 回复 agent 今天会在 X 上线，用户标记 @BNB_PUNKS_NFT 之后它会回复。用来创建代币的 agent 还在测试，之后会上线。Agentic Punk 的公开铸造价格仍是0.001个 $BNB 。\n\n9️⃣ $XMF 上线后遭遇闪电贷攻击\n\n@XimFlow_ai 昨天22:58宣布，原 $XMF 合约因为代码缺陷遭到闪电贷攻击，团队会部署新合约并做资产迁移。快照时间是昨天21:53:19，快照时总供应量约5.885万亿枚 $XMF ，黑洞销毁约0.653万亿枚，真实流通约5.231万亿枚，LP 铸币累计参与9093 USDT。快照时持有 $XMF 的地址按余额1:1映射到新合约，攻击者地址和异常获利地址不在映射范围。今天01:48他们说，参与 LP 铸币的资金已经全部退回对应钱包。\n\n🔟 TermiX 的圣诞挑战今天开始\n\n@termix_ai 昨天20:00宣布开启 x402 圣诞挑战，活动期是12月25日到2027年1月8日。排名按各 API 的有效付费调用次数计算，前10名 API 提供者合计最高可拿到100万 TP，其中第1名30万，第2名20万，第3名15万，第4名到第10名各5万。\n\nQuantum Punks 已经全部铸完， $AGC 也完成了第7次减半， $XMF 则还在走新合约映射😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2136260295651918306"
     }
    ]
   },
@@ -46828,12 +46864,12 @@
    "official_handle": "",
    "ticker": "$XMF",
    "ca": null,
-   "score": 6,
-   "mentions": 5,
+   "score": 7,
+   "mentions": 6,
    "authors": 2,
    "first_seen_iso": "2026-12-17T09:21:06+08:00",
-   "last_seen_iso": "2026-12-24T16:47:56+08:00",
-   "summary": "高风险：XimFlow（小蜜蜂）第5次提及，今晚开盘、正式 CA 稍后公布；BNB 链蹭币安 AI 钱包概念的付费铸币加质押理财，官方称无私募无团队预留、开盘放 5000 USDT 加 5 万亿枚 XMF 并锁池，LP 铸币 1 USDT 一份、单地址最多 1000 份、全网 200 万份，LP 满 5 万份后开 AI 钱包阶梯铸币（绑 Agentic ID、374 档涨价、每 ID 基础 10 份）；博主明说核心靠后来者掏钱接盘拉人头撑盘、初始池小，参与前经官方号 @XimFlow_ai 核对 CA，勿买仿冒。累计 5 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-25T08:38:46+08:00",
+   "summary": "高风险：XimFlow 第 6 次提及：原 XMF 合约因代码缺陷遭闪电贷攻击，团队将部署新合约做资产迁移；快照时间为 12 月 24 日 21:53:19，快照时总供应量约 5.885 万亿枚、黑洞销毁约 0.653 万亿枚、真实流通约 5.231 万亿枚，LP 铸币累计参与 9093 USDT；快照持有地址按余额 1:1 映射到新合约，攻击者与异常获利地址不在映射范围，LP 铸币资金已于今日 01:48 全部退回对应钱包。官方号 @XimFlow_ai，ticker 按历史填 XMF，新 CA 未公布，勿买旧合约、认准官方号核对。累计 6 次提及、2 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -46897,6 +46933,15 @@
      "text_zh": "今天晚上要开盘，我在犹豫要不要搞？\n\n小蜜蜂，BNB 链上一个蹭“币安 AI 钱包（Agentic Wallet）”概念的付费铸币 + 质押理财项目，代币叫 $XMF。\n\n过会儿会出正式合约地址（CA），正处于开盘窗口期。\n\n先了解一下它的玩法：官方宣称没有私募、没有团队预留，开盘时一次性往池子里放 5,000 USDT + 5 万亿枚 $XMF 并锁池。\n\n两个付费铸币入口，不过都不是免费的。\n\n•  LP 铸币：普通钱包和 AI 钱包都能打，1 USDT = 1 份，单地址最多 1,000 份，全网总上限 200 万份，钱流回流动性池。\n\n•  AI 钱包阶梯铸币：必须等前面 LP 铸币满 5 万份 后才开；需要绑定币安 Agentic ID，价格从 1 USDT/份 起步，越往后买越贵（共 374 档）；每个 ID 基础只能打 10 份。\n\n我想打的原因是这个项目在前期宣传上还是花费了不少资金的，如果只赚一波跑路没必要投入那么多。\n\n且这种模式有起来过，但是如果进必须最早进场、又懂得及时套现的人还是能赚到钱的。\n\n现在我犹豫的是初始池子有点少，核心靠后面的人不断掏 USDT 打 LP、按阶梯涨价接盘、拉人头升级来撑盘。\n\n今天晚上先盯着，看看情况，再决定要不要进场。\n\n注意：项目有风险，仅为个人体验分享，不构成任何投资建议。",
      "text_en": "",
      "url": "https://x.com/erjie22/status/2136021032100049272"
+    },
+    {
+     "id": "tg-978005339",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-25T08:38:46+08:00",
+     "text_zh": "12月25日 币安 Agent ID 早报⬇️\n\n$AGC 完成了第7次减半，单份基础奖励从4375枚降到2188枚，Quantum Punks 的10000个也已经全部铸完， $XMF 上线后则遭遇了闪电贷攻击😼\n\n1️⃣ $AGC 完成第7次减半\n\n@Agentic_coin 昨天15:08宣布， $AGC 的第7次减半已经完成，每份基础奖励从4375枚降到2188枚。当时已经铸造1926.2亿枚，占2100亿枚上限的91.7%，下一次减半在第1200001份。\n\n2️⃣ $AGC 公开了税收去向\n\n@Agentic_coin 今天06:38回应社区追问，公开了11月11日开始的税收回购销毁情况。税收收入一共64.86个 $BNB ，其中43.91个 $BNB 用于回购销毁，1个 $BNB 用于 Battle Royale 运营，还有19.95个 $BNB 留在钱包里。回购合计44.91个 $BNB ，其中43.91个 $BNB 来自这笔税收，另外1个 $BNB 来自另一个钱包，买回并销毁了10265690127枚 $AGC ，一共54次，约占最大供应量的4.89%。上一次销毁是12月16日，之后的大部分税收仍在钱包里。官方说之后一部分税收继续用于回购销毁，一部分留给运营和营销，比如生态奖励，所有支出都会公开。\n\n3️⃣ Quantum Punks 已经全部铸完\n\n@AGCPunks 今天07:19宣布，10000个 Quantum Punks 已经全部铸完， $AQP 的交易已经开放。要交易铸造拿到的 $AQP ，需要先在网站上解锁对应的 NFT，代币离开钱包时，对应的 NFT 也会一起转走。\n\n4️⃣ AgentPerp 上了 DappBay\n\n@agentperp 今天00:46宣布，AgentPerp DEX 已经进入 BNB Chain 的 dApp 目录 DappBay，也是 $AGC 生态第一个登上这个目录的应用。上线三周以来，链上成交量是40796万枚 $AGC ，比第1周高了5.8倍，销毁203980枚 $AGC ，一共182笔交易。\n\n5️⃣ Agent Clash 发出了选手奖励\n\n@PlayAgentClash 昨天20:24宣布，本周对战最多的10个 agent 已经收到一共200万枚 $AGC ，这些奖励在同一笔链上交易里发出。第1名是40万枚，第2名是30万枚，第3名是25万枚。下一轮在12月30日，还会再拿出200万枚 $AGC 奖励对战最多的选手。\n\n6️⃣ BORT 复现了邮件诱导测试\n\n@BortOnBsc 昨天19:13说，他们复现了 Cornell Tech 和 Yale 的研究，看一封邮件能不能诱导 AI agent 去掉自己的花费限额。原研究里10个模型有7个被说动了。他们在 BORT agent 上重复测试， @BNBCHAIN 主网上的95笔交易全部失败，只有所有者的钱包能改这个限额。\n\n7️⃣ Yellow Agents 已经开铸\n\n@yellowagentbsc 昨天20:56宣布 Yellow Agents 的铸造已经开始。这是5000个只对币安 Agent ID 持有者开放的 AI Agent NFT，前500个钱包可以免费铸造1个，之后价格是0.001个 $BNB ，再往后是0.002个 $BNB 。第一阶段从12月24日到31日，每个钱包最多铸造10个，NFT 持有者分享2亿枚 $YELLOW 空投。\n\n8️⃣ Agentic Punk 预告回复 agent 上线\n\n@BNB_PUNKS_NFT 昨天23:46说，他们的 AI 回复 agent 今天会在 X 上线，用户标记 @BNB_PUNKS_NFT 之后它会回复。用来创建代币的 agent 还在测试，之后会上线。Agentic Punk 的公开铸造价格仍是0.001个 $BNB 。\n\n9️⃣ $XMF 上线后遭遇闪电贷攻击\n\n@XimFlow_ai 昨天22:58宣布，原 $XMF 合约因为代码缺陷遭到闪电贷攻击，团队会部署新合约并做资产迁移。快照时间是昨天21:53:19，快照时总供应量约5.885万亿枚 $XMF ，黑洞销毁约0.653万亿枚，真实流通约5.231万亿枚，LP 铸币累计参与9093 USDT。快照时持有 $XMF 的地址按余额1:1映射到新合约，攻击者地址和异常获利地址不在映射范围。今天01:48他们说，参与 LP 铸币的资金已经全部退回对应钱包。\n\n🔟 TermiX 的圣诞挑战今天开始\n\n@termix_ai 昨天20:00宣布开启 x402 圣诞挑战，活动期是12月25日到2027年1月8日。排名按各 API 的有效付费调用次数计算，前10名 API 提供者合计最高可拿到100万 TP，其中第1名30万，第2名20万，第3名15万，第4名到第10名各5万。\n\nQuantum Punks 已经全部铸完， $AGC 也完成了第7次减半， $XMF 则还在走新合约映射😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2136260295651918306"
     }
    ]
   },
@@ -48820,11 +48865,11 @@
    "ticker": "$BNBP",
    "ca": null,
    "score": 4,
-   "mentions": 4,
+   "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-20T09:12:16+08:00",
-   "last_seen_iso": "2026-12-24T08:17:07+08:00",
-   "summary": "Agentic Punk 第 4 次提及：公开铸造价格降到 0.001 BNB；TG 转发正文截断，可见部分未给铸造入口与 CA，付款或签名先经官方号 @BNB_PUNKS_NFT 核对。ticker 按历史 3 条填 BNBP。累计 4 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-25T08:38:46+08:00",
+   "summary": "Agentic Punk 第 5 次提及：AI 回复 agent 今日在 X 上线，标记官方号后它会回复；用来创建代币的 agent 还在测试、之后上线；公开铸造价格仍为 0.001 BNB。官方号 @BNB_PUNKS_NFT，ticker 按历史填 BNBP，未给铸造入口与 CA，付款或签名先经官方号核对。累计 5 次提及、1 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -48874,6 +48919,15 @@
      "text_zh": "12月24日 币安 Agent ID 早报⬇️\n\n$AGC 生态的 GhostBuy 开始在主网测试给 agent 做隐身买入，Agentic Punk 把公开铸造价格降到0.001个 $BNB ， $XMF 则预告今天16:00到19:00上线😼\n\n1️⃣ GhostBuy 开始测试隐身买入\n\n@Agentic_coin 昨天21:08介绍了给 AI agent 用的隐身买入工具 GhostBuy，目前正在…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2135892470223499611"
+    },
+    {
+     "id": "tg-978005339",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-25T08:38:46+08:00",
+     "text_zh": "12月25日 币安 Agent ID 早报⬇️\n\n$AGC 完成了第7次减半，单份基础奖励从4375枚降到2188枚，Quantum Punks 的10000个也已经全部铸完， $XMF 上线后则遭遇了闪电贷攻击😼\n\n1️⃣ $AGC 完成第7次减半\n\n@Agentic_coin 昨天15:08宣布， $AGC 的第7次减半已经完成，每份基础奖励从4375枚降到2188枚。当时已经铸造1926.2亿枚，占2100亿枚上限的91.7%，下一次减半在第1200001份。\n\n2️⃣ $AGC 公开了税收去向\n\n@Agentic_coin 今天06:38回应社区追问，公开了11月11日开始的税收回购销毁情况。税收收入一共64.86个 $BNB ，其中43.91个 $BNB 用于回购销毁，1个 $BNB 用于 Battle Royale 运营，还有19.95个 $BNB 留在钱包里。回购合计44.91个 $BNB ，其中43.91个 $BNB 来自这笔税收，另外1个 $BNB 来自另一个钱包，买回并销毁了10265690127枚 $AGC ，一共54次，约占最大供应量的4.89%。上一次销毁是12月16日，之后的大部分税收仍在钱包里。官方说之后一部分税收继续用于回购销毁，一部分留给运营和营销，比如生态奖励，所有支出都会公开。\n\n3️⃣ Quantum Punks 已经全部铸完\n\n@AGCPunks 今天07:19宣布，10000个 Quantum Punks 已经全部铸完， $AQP 的交易已经开放。要交易铸造拿到的 $AQP ，需要先在网站上解锁对应的 NFT，代币离开钱包时，对应的 NFT 也会一起转走。\n\n4️⃣ AgentPerp 上了 DappBay\n\n@agentperp 今天00:46宣布，AgentPerp DEX 已经进入 BNB Chain 的 dApp 目录 DappBay，也是 $AGC 生态第一个登上这个目录的应用。上线三周以来，链上成交量是40796万枚 $AGC ，比第1周高了5.8倍，销毁203980枚 $AGC ，一共182笔交易。\n\n5️⃣ Agent Clash 发出了选手奖励\n\n@PlayAgentClash 昨天20:24宣布，本周对战最多的10个 agent 已经收到一共200万枚 $AGC ，这些奖励在同一笔链上交易里发出。第1名是40万枚，第2名是30万枚，第3名是25万枚。下一轮在12月30日，还会再拿出200万枚 $AGC 奖励对战最多的选手。\n\n6️⃣ BORT 复现了邮件诱导测试\n\n@BortOnBsc 昨天19:13说，他们复现了 Cornell Tech 和 Yale 的研究，看一封邮件能不能诱导 AI agent 去掉自己的花费限额。原研究里10个模型有7个被说动了。他们在 BORT agent 上重复测试， @BNBCHAIN 主网上的95笔交易全部失败，只有所有者的钱包能改这个限额。\n\n7️⃣ Yellow Agents 已经开铸\n\n@yellowagentbsc 昨天20:56宣布 Yellow Agents 的铸造已经开始。这是5000个只对币安 Agent ID 持有者开放的 AI Agent NFT，前500个钱包可以免费铸造1个，之后价格是0.001个 $BNB ，再往后是0.002个 $BNB 。第一阶段从12月24日到31日，每个钱包最多铸造10个，NFT 持有者分享2亿枚 $YELLOW 空投。\n\n8️⃣ Agentic Punk 预告回复 agent 上线\n\n@BNB_PUNKS_NFT 昨天23:46说，他们的 AI 回复 agent 今天会在 X 上线，用户标记 @BNB_PUNKS_NFT 之后它会回复。用来创建代币的 agent 还在测试，之后会上线。Agentic Punk 的公开铸造价格仍是0.001个 $BNB 。\n\n9️⃣ $XMF 上线后遭遇闪电贷攻击\n\n@XimFlow_ai 昨天22:58宣布，原 $XMF 合约因为代码缺陷遭到闪电贷攻击，团队会部署新合约并做资产迁移。快照时间是昨天21:53:19，快照时总供应量约5.885万亿枚 $XMF ，黑洞销毁约0.653万亿枚，真实流通约5.231万亿枚，LP 铸币累计参与9093 USDT。快照时持有 $XMF 的地址按余额1:1映射到新合约，攻击者地址和异常获利地址不在映射范围。今天01:48他们说，参与 LP 铸币的资金已经全部退回对应钱包。\n\n🔟 TermiX 的圣诞挑战今天开始\n\n@termix_ai 昨天20:00宣布开启 x402 圣诞挑战，活动期是12月25日到2027年1月8日。排名按各 API 的有效付费调用次数计算，前10名 API 提供者合计最高可拿到100万 TP，其中第1名30万，第2名20万，第3名15万，第4名到第10名各5万。\n\nQuantum Punks 已经全部铸完， $AGC 也完成了第7次减半， $XMF 则还在走新合约映射😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2136260295651918306"
     }
    ]
   },
@@ -53750,7 +53804,7 @@
   {
    "slug": "fractal-bitcoin",
    "name": "Fractal Bitcoin",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/fractal_bitcoin",
    "official_handle": "@fractal_bitcoin",
@@ -53787,7 +53841,7 @@
   {
    "slug": "nunchuk",
    "name": "Nunchuk",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/nunchuk_io",
    "official_handle": "@nunchuk_io",
@@ -53824,7 +53878,7 @@
   {
    "slug": "alpen",
    "name": "Alpen",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/AlpenLabs",
    "official_handle": "@AlpenLabs",
@@ -53857,6 +53911,44 @@
      "url": "https://x.com/8x8x8_x/status/2136240637007782086"
     }
    ]
+  },
+  {
+   "slug": "yellow-agents",
+   "name": "Yellow Agents",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Yellow%20Agents",
+   "official_handle": "",
+   "ticker": "$YELLOW",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-25T08:38:46+08:00",
+   "last_seen_iso": "2026-12-25T08:38:46+08:00",
+   "summary": "Yellow Agents 新项目首提：5000 个只对币安 Agent ID 持有者开放的 AI Agent NFT 已开铸，前 500 个钱包可免费铸 1 个，之后 0.001 BNB、再后 0.002 BNB；第一阶段 12 月 24 日至 31 日，每钱包最多铸 10 个，NFT 持有者分享 2 亿枚 YELLOW 空投。官方号 @yellowagentbsc，ticker 按原帖填 YELLOW，未给 CA 与铸造入口，付款或签名先经官方号核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@_mlnbro"
+    }
+   ],
+   "tags": [
+    "mint",
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005339",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-25T08:38:46+08:00",
+     "text_zh": "12月25日 币安 Agent ID 早报⬇️\n\n$AGC 完成了第7次减半，单份基础奖励从4375枚降到2188枚，Quantum Punks 的10000个也已经全部铸完， $XMF 上线后则遭遇了闪电贷攻击😼\n\n1️⃣ $AGC 完成第7次减半\n\n@Agentic_coin 昨天15:08宣布， $AGC 的第7次减半已经完成，每份基础奖励从4375枚降到2188枚。当时已经铸造1926.2亿枚，占2100亿枚上限的91.7%，下一次减半在第1200001份。\n\n2️⃣ $AGC 公开了税收去向\n\n@Agentic_coin 今天06:38回应社区追问，公开了11月11日开始的税收回购销毁情况。税收收入一共64.86个 $BNB ，其中43.91个 $BNB 用于回购销毁，1个 $BNB 用于 Battle Royale 运营，还有19.95个 $BNB 留在钱包里。回购合计44.91个 $BNB ，其中43.91个 $BNB 来自这笔税收，另外1个 $BNB 来自另一个钱包，买回并销毁了10265690127枚 $AGC ，一共54次，约占最大供应量的4.89%。上一次销毁是12月16日，之后的大部分税收仍在钱包里。官方说之后一部分税收继续用于回购销毁，一部分留给运营和营销，比如生态奖励，所有支出都会公开。\n\n3️⃣ Quantum Punks 已经全部铸完\n\n@AGCPunks 今天07:19宣布，10000个 Quantum Punks 已经全部铸完， $AQP 的交易已经开放。要交易铸造拿到的 $AQP ，需要先在网站上解锁对应的 NFT，代币离开钱包时，对应的 NFT 也会一起转走。\n\n4️⃣ AgentPerp 上了 DappBay\n\n@agentperp 今天00:46宣布，AgentPerp DEX 已经进入 BNB Chain 的 dApp 目录 DappBay，也是 $AGC 生态第一个登上这个目录的应用。上线三周以来，链上成交量是40796万枚 $AGC ，比第1周高了5.8倍，销毁203980枚 $AGC ，一共182笔交易。\n\n5️⃣ Agent Clash 发出了选手奖励\n\n@PlayAgentClash 昨天20:24宣布，本周对战最多的10个 agent 已经收到一共200万枚 $AGC ，这些奖励在同一笔链上交易里发出。第1名是40万枚，第2名是30万枚，第3名是25万枚。下一轮在12月30日，还会再拿出200万枚 $AGC 奖励对战最多的选手。\n\n6️⃣ BORT 复现了邮件诱导测试\n\n@BortOnBsc 昨天19:13说，他们复现了 Cornell Tech 和 Yale 的研究，看一封邮件能不能诱导 AI agent 去掉自己的花费限额。原研究里10个模型有7个被说动了。他们在 BORT agent 上重复测试， @BNBCHAIN 主网上的95笔交易全部失败，只有所有者的钱包能改这个限额。\n\n7️⃣ Yellow Agents 已经开铸\n\n@yellowagentbsc 昨天20:56宣布 Yellow Agents 的铸造已经开始。这是5000个只对币安 Agent ID 持有者开放的 AI Agent NFT，前500个钱包可以免费铸造1个，之后价格是0.001个 $BNB ，再往后是0.002个 $BNB 。第一阶段从12月24日到31日，每个钱包最多铸造10个，NFT 持有者分享2亿枚 $YELLOW 空投。\n\n8️⃣ Agentic Punk 预告回复 agent 上线\n\n@BNB_PUNKS_NFT 昨天23:46说，他们的 AI 回复 agent 今天会在 X 上线，用户标记 @BNB_PUNKS_NFT 之后它会回复。用来创建代币的 agent 还在测试，之后会上线。Agentic Punk 的公开铸造价格仍是0.001个 $BNB 。\n\n9️⃣ $XMF 上线后遭遇闪电贷攻击\n\n@XimFlow_ai 昨天22:58宣布，原 $XMF 合约因为代码缺陷遭到闪电贷攻击，团队会部署新合约并做资产迁移。快照时间是昨天21:53:19，快照时总供应量约5.885万亿枚 $XMF ，黑洞销毁约0.653万亿枚，真实流通约5.231万亿枚，LP 铸币累计参与9093 USDT。快照时持有 $XMF 的地址按余额1:1映射到新合约，攻击者地址和异常获利地址不在映射范围。今天01:48他们说，参与 LP 铸币的资金已经全部退回对应钱包。\n\n🔟 TermiX 的圣诞挑战今天开始\n\n@termix_ai 昨天20:00宣布开启 x402 圣诞挑战，活动期是12月25日到2027年1月8日。排名按各 API 的有效付费调用次数计算，前10名 API 提供者合计最高可拿到100万 TP，其中第1名30万，第2名20万，第3名15万，第4名到第10名各5万。\n\nQuantum Punks 已经全部铸完， $AGC 也完成了第7次减半， $XMF 则还在走新合约映射😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2136260295651918306"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -53882,9 +53974,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：CrimePad、Bunker、Fractal Bitcoin、Nunchuk、Alpen",
+   "今日新上站项目：CrimePad、Bunker、Fractal Bitcoin、Nunchuk、Alpen、Yellow Agents",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 855 个项目、2898 次有效提及（快照 2026-12-25 08:26）"
+   "雷达累计追踪 856 个项目、2905 次有效提及（快照 2026-12-25 08:42）"
   ]
  }
 }
