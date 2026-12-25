@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-25T07:24:03+08:00",
+ "generated_at_iso": "2026-12-25T08:26:11+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -5177,7 +5177,7 @@
    "official_handle": "@agenxbnb",
    "ticker": "$AGENX",
    "ca": "0x911f646a2D32Ac424f33caCab20D4d0c836B17a5",
-   "score": 3,
+   "score": 0,
    "mentions": 12,
    "authors": 1,
    "first_seen_iso": "2026-12-06T08:53:11+08:00",
@@ -50479,7 +50479,7 @@
    "official_handle": "",
    "ticker": "$JENTRI",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-22T07:42:15+08:00",
@@ -50518,7 +50518,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-22T08:13:59+08:00",
@@ -53884,7 +53884,7 @@
   "overnight_changes": [
    "今日新上站项目：CrimePad、Bunker、Fractal Bitcoin、Nunchuk、Alpen",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 855 个项目、2898 次有效提及（快照 2026-12-25 07:24）"
+   "雷达累计追踪 855 个项目、2898 次有效提及（快照 2026-12-25 08:26）"
   ]
  }
 }
