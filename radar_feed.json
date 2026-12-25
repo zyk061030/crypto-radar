@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-25T16:46:34+08:00",
+ "generated_at_iso": "2026-12-25T20:11:04+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -22958,12 +22958,12 @@
    "official_handle": "@EthenaPay",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 2,
-   "authors": 2,
+   "score": 3,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-11-16T13:28:03+08:00",
-   "last_seen_iso": "2026-11-20T06:30:04+08:00",
-   "summary": "Ethena Pay 是新项目：Ethena 推出的支付产品 Ethena Pay，分批开放候补名单，加入 Waitlist 可抢先获得邀请码，未来推荐奖励约 30 美元 AVAX。星辰（@xinchne_eth）11/16 13:28 转推发帖挖出（第 1 次提及，雷达首次收录）：最近有不少朋友在问如何使用 @EthenaPay，这里统一给大家简单介绍一下！目前 @EthenaPay 仅对已正式上线的国家和地区的用户开放，未来支持的国家和地区也将逐步增加；Ethena Pay 目前采用分批开放的方式，已加入 Waitlist（候补名单）的用户将陆续获得邀请码（Invite Code），并逐步完成注册和开通；如果你未来想使用 Ethena Pay，强烈建议现在就提前加入 Waitlist；推荐奖励（Referral Rewards）也非常值得期待，目前推荐奖励计划尚未正式开放，但未来该功能上线后，用户通过邀请好友并满足相关条件，有机会获得价值约 30 美元的 AVAX 奖励。官方账号 @EthenaPay（原帖给出），卡片链接直链官方号。无卡片入口链接（原帖给的 Waitlist 注册入口是 t.co 短链，不用作卡片入口）。无 ticker / CA。Ignas（@DefiIgnas）11/20 06:30 转推第 2 次提及（新提及者）：推荐链接已上线，用链接注册并成为活跃用户后双方各得 30 美元；最高 5% AVAX 返现、Earn+ 最高 12% APY，非美元消费约 1% 换汇费、Ethena 不加价。卡片入口 https://pay.ethena.fi。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-25T19:17:56+08:00",
+   "summary": "Ethena Pay 是新项目：Ethena 推出的支付产品 Ethena Pay，分批开放候补名单，加入 Waitlist 可抢先获得邀请码，未来推荐奖励约 30 美元 AVAX。星辰（@xinchne_eth）11/16 13:28 转推发帖挖出（第 1 次提及，雷达首次收录）：最近有不少朋友在问如何使用 @EthenaPay，这里统一给大家简单介绍一下！目前 @EthenaPay 仅对已正式上线的国家和地区的用户开放，未来支持的国家和地区也将逐步增加；Ethena Pay 目前采用分批开放的方式，已加入 Waitlist（候补名单）的用户将陆续获得邀请码（Invite Code），并逐步完成注册和开通；如果你未来想使用 Ethena Pay，强烈建议现在就提前加入 Waitlist；推荐奖励（Referral Rewards）也非常值得期待，目前推荐奖励计划尚未正式开放，但未来该功能上线后，用户通过邀请好友并满足相关条件，有机会获得价值约 30 美元的 AVAX 奖励。官方账号 @EthenaPay（原帖给出），卡片链接直链官方号。无卡片入口链接（原帖给的 Waitlist 注册入口是 t.co 短链，不用作卡片入口）。无 ticker / CA。Ignas（@DefiIgnas）11/20 06:30 转推第 2 次提及（新提及者）：推荐链接已上线，用链接注册并成为活跃用户后双方各得 30 美元；最高 5% AVAX 返现、Earn+ 最高 12% APY，非美元消费约 1% 换汇费、Ethena 不加价。卡片入口 https://pay.ethena.fi。累计 2 次提及、2 人提及。Ethena Pay 第 3 次提及：博主分享加密卡返现打法，称 EthenaPay 卡用到 12 月 31 日、每日首笔 50 美元消费享 20% 返现，面向符合条件的新用户、VIP/Elite 会员或现有用户（原文截断，完整资格以官方 @EthenaPay 为准）；原帖未给 ticker 或 CA。",
    "handles": [
     {
      "name": "xinchne_eth",
@@ -22972,6 +22972,10 @@
     {
      "name": "DefiIgnas",
      "id": ""
+    },
+    {
+     "name": "Tindorr 🌯",
+     "id": "@0xTindorr"
     }
    ],
    "tags": [
@@ -22996,6 +23000,15 @@
      "text_zh": "Ethena Pay 终于有推荐链接了。不用再私信问我要邀请码了 :)\n\n用我的链接注册，成为活跃用户后我们双方各得 30 美元。\n\npay.ethena.fi/EDAZGS\n\n提醒一下，你可以得到：\n- 最高 5% 的 AVAX 返现\n- Earn+ 最高 12% APY\n- 适合非美元消费：约 1% 换汇费，Ethena 不加价，返现可以抵掉它",
      "text_en": "Ethena Pay finally has referral links. No more DMing me for a code :)\n\nUse mine and we both get $30 once you qualify as an active user.\n\npay.ethena.fi/EDAZGS\n\nAs reminder you get\n- Up to 5% cashback in AVAX\n- Earn+  up to 12% APY\n- Good for non-usd spends: ~1% fx fee, no ethena markup, and cashback can offset it",
      "url": "https://x.com/DefiIgnas/status/2123544359207641272"
+    },
+    {
+     "id": "tg-978005494",
+     "who_name": "Tindorr 🌯",
+     "who_id": "@0xTindorr",
+     "time": "2026-12-25T19:17:56+08:00",
+     "text_zh": "Ethena Pay 第 3 次提及：博主分享加密卡返现打法，称 EthenaPay 卡用到 12 月 31 日、每日首笔 50 美元消费享 20% 返现，面向符合条件的新用户、VIP/Elite 会员或现有用户（原文截断，完整资格以官方 @EthenaPay 为准）；原帖未给 ticker 或 CA。",
+     "text_en": "Merry Christmas\n\nSharing my holiday recipe for maximizing cashback with crypto cards.\n\n🎅 @EthenaPay\n\nMy go-to card for everyday spending until Dec 31.\n\n• 20% cashback on the first $50 spent daily\n• Available to eligible new users, VIP/Elite members or existing users with 3…",
+     "url": "https://x.com/0xTindorr/status/2136421166072098943"
     }
    ]
   },
@@ -23820,12 +23833,12 @@
    "official_handle": "@popdex_",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 2,
-   "authors": 2,
+   "score": 3,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-11-15T16:33:57+08:00",
-   "last_seen_iso": "2026-11-19T17:46:50+08:00",
-   "summary": "Popdex 是新项目：Morph 链上的 Perp DEX（Tachyon 孵化，融资 3000 万美元）。乔帮主退休月球收租（@Joensmoon）11/15 16:33 在大使计划盘点帖里发帖挖出（第 1 次提及，雷达首次收录）：大使计划月度 USDC 现金池 + 每周 MegaPop Tickets + 推荐返佣加成，交易者、创作者、社区都可以。官方账号 @popdex_（原帖给出），卡片链接直链官方号。入口 https://popdex.org/ambassador。无 ticker / CA。第 2 次提及（11/19 17:46，Mojito @Mojito_cx 转推 PopDEX 公测一个月回顾）：总交易量超 110 亿美元、未平仓量（OI）超 1 亿美元（DeFiLlama Perp DEX 排名第 11）、MegaPop 已分发超 21 万美元、Vault 实时 APR 23.5%，新增 Bitget Wallet 等 4 个交易终端集成，大使激励下周启动，后续上新资产、隔离保证金与现货交易。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-25T19:14:01+08:00",
+   "summary": "Popdex 是新项目：Morph 链上的 Perp DEX（Tachyon 孵化，融资 3000 万美元）。乔帮主退休月球收租（@Joensmoon）11/15 16:33 在大使计划盘点帖里发帖挖出（第 1 次提及，雷达首次收录）：大使计划月度 USDC 现金池 + 每周 MegaPop Tickets + 推荐返佣加成，交易者、创作者、社区都可以。官方账号 @popdex_（原帖给出），卡片链接直链官方号。入口 https://popdex.org/ambassador。无 ticker / CA。第 2 次提及（11/19 17:46，Mojito @Mojito_cx 转推 PopDEX 公测一个月回顾）：总交易量超 110 亿美元、未平仓量（OI）超 1 亿美元（DeFiLlama Perp DEX 排名第 11）、MegaPop 已分发超 21 万美元、Vault 实时 APR 23.5%，新增 Bitget Wallet 等 4 个交易终端集成，大使激励下周启动，后续上新资产、隔离保证金与现货交易。累计 2 次提及、2 人提及。Popdex 第 3 次提及：Morph Tachyon 上全链上永续合约 DEX 联合 Bitget Wallet、Morph、TraderChamber、Vesper、ARC Terminal 发起后量子安全倡议并公布 2027 年路线图，Q1 完成账户层抗量子安全框架设计并上线测试网，Q2 推进共识层抗量子升级研究，后续开展订单簿性能测试、钱包集成、安全审计和生态迁移；原帖未给 ticker 或 CA。",
    "handles": [
     {
      "name": "Joensmoon",
@@ -23834,6 +23847,10 @@
     {
      "name": "Mojito_cx",
      "id": ""
+    },
+    {
+     "name": "YeFan 叶凡",
+     "id": "@yaoyaogm"
     }
    ],
    "tags": [
@@ -23858,6 +23875,15 @@
      "text_zh": "公测满一个月……PopDEX 总交易量已超过 110 亿美元……未平仓量超过 1 亿美元，在 DeFiLlama 的 Perp DEX 中排名第 11……已分发超过 21 万美元的 MegaPop 奖励……Vault 实时年化 23.5%……新增交易终端集成，包括 @BitgetWallet、@get_truenorth、@traderchamber 和 @vesper_mm。我们的大使计划现已正式启动……",
      "text_en": "💥PopDEX Open Beta: First Month Recap\n\nOne month into Open Beta, and the momentum keeps building.\n\nFrom Closed Beta to today, PopDEX has surpassed $11B in total trading volume. Here’s what we’ve achieved:\n\n• $100M+ OI, ranking #11 among Perp DEXs on DeFiLlama\n• +192% OI growth since Open Beta launch, making PopDEX the only Perp DEX with positive OI growth during this period\n• $210K+ MegaPop rewards distributed, with the prize pool reaching nearly $300K and still growing\n• Weekly Big Winners: every week since launch has featured 2nd-prize winners. Last week, one lucky winner received 8X his weekly trading fees back.\n• 23.5% live Vault APR\n\nBeyond the numbers, we’re expanding our ecosystem with new trading terminal integrations, including @BitgetWallet, @get_truenorth, @traderchamber and @vesper_mm.\n\nOur Ambassador Program is now actively reviewing applications, with ambassador incentives kicking off next week.\n\nAnd there’s more ahead: new assets, isolated margin, spot trading, and more ecosystem partnerships in the coming months.\n\nOne month in. More to build. More to pop. 💜",
      "url": "https://x.com/Mojito_cx/status/2123352281060147647"
+    },
+    {
+     "id": "tg-978005493",
+     "who_name": "YeFan 叶凡",
+     "who_id": "@yaoyaogm",
+     "time": "2026-12-25T19:14:01+08:00",
+     "text_zh": "BTC 今天突破5万，群里牛回的声音已经振聋发聩了！\n\n量子恐惧正在被消化，迎来了一波拉升，不过我认为 BTC 没站上 53000 依旧不能认为是开启上升阶段。\n\n市场情绪回暖，不少人觉得量子威胁已经被市场消化，但真正的抗量子升级其实才刚刚开始~\n\n~\n\n近期，PopDEX 联合 Bitget Wallet、Morph、TraderChamber、Vesper、ARC Terminal 等生态伙伴，正式发起后量子安全倡议，并公布了 2027 年路线图。\n\n简单介绍一下，PopDEX 是一个运行在 Morph Tachyon 上的全链上永续合约 DEX，采用链上订单簿，订单提交、撤销、撮合和结算都可以在链上验证。\n\n量子计算未来可能威胁现有的钱包签名、账户授权和交易验证机制。\n\n~~\n~\n\n目前公布的计划分为几个阶段：\n\n- 2027 年 Q1：完成账户层抗量子安全框架设计，并上线测试网。\n\n- Q2：推进共识层抗量子升级研究。\n\n- 后续：开展订单簿性能测试、钱包集成、安全审计和生态迁移。\n\n我觉得，量子威胁或许还没真正到来，但基础设施提前做准备是有必要的。尤其是高性能链上交易平台，安全升级不能以牺牲交易体验为代价。",
+     "text_en": "",
+     "url": "https://x.com/yaoyaogm/status/2136420184479146050"
     }
    ]
   },
@@ -38027,7 +38053,7 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 12,
+   "score": 6,
    "mentions": 51,
    "authors": 15,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
@@ -50463,7 +50489,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-22T03:42:50+08:00",
@@ -50845,7 +50871,7 @@
    "official_handle": "@BadgerRGB",
    "ticker": null,
    "ca": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
-   "score": 25,
+   "score": 22,
    "mentions": 9,
    "authors": 8,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
@@ -54120,7 +54146,7 @@
   {
    "slug": "greycircc",
    "name": "GREYCIRCC",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=GREYCIRCC",
    "official_handle": "",
@@ -54154,6 +54180,44 @@
      "url": "https://x.com/Gunzvzz/status/2136382169920790954"
     }
    ]
+  },
+  {
+   "slug": "pixel-bonds",
+   "name": "Pixel Bonds",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Pixel%20Bonds",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-25T20:09:14+08:00",
+   "last_seen_iso": "2026-12-25T20:09:14+08:00",
+   "summary": "Pixel Bonds 新项目：10,000 个像素债券在以太坊上绘制，1 月 1 日免费 mint，白名单已开放，发布卡片可保证名额；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "lightdyk",
+     "id": "@indak88"
+    }
+   ],
+   "tags": [
+    "mint",
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005502",
+     "who_name": "lightdyk",
+     "who_id": "@indak88",
+     "time": "2026-12-25T20:09:14+08:00",
+     "text_zh": "Pixel Bonds 新项目：10,000 个像素债券在以太坊上绘制，1 月 1 日免费 mint，白名单已开放，发布卡片可保证名额；原帖未给官方号、ticker 或 CA。",
+     "text_en": "10,000 pixel bonds, drawn on @ethereum Free mint, January 1\n\nThe whitelist is open. \n\nhttps://t.co/zMACm8KfZ2\n\nPost your card and your place is guaranteed.",
+     "url": "https://x.com/indak88/status/2136434078081843653"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -54179,9 +54243,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：CrimePad、Bunker、Fractal Bitcoin、Nunchuk、Alpen、Yellow Agents、PanLuma、Genera、GREYCIRCC",
+   "今日新上站项目：CrimePad、Bunker、Fractal Bitcoin、Nunchuk、Alpen、Yellow Agents、PanLuma、Genera、GREYCIRCC、Pixel Bonds",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 859 个项目、2916 次有效提及（快照 2026-12-25 16:46）"
+   "雷达累计追踪 860 个项目、2919 次有效提及（快照 2026-12-25 20:11）"
   ]
  }
 }
