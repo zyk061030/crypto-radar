@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-25T20:28:40+08:00",
+ "generated_at_iso": "2026-12-25T20:58:41+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -39486,7 +39486,7 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 19,
+   "score": 13,
    "mentions": 42,
    "authors": 13,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
@@ -50884,7 +50884,7 @@
    "official_handle": "@BadgerRGB",
    "ticker": null,
    "ca": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
-   "score": 19,
+   "score": 13,
    "mentions": 9,
    "authors": 8,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
@@ -51024,7 +51024,7 @@
    "official_handle": "@Travix_fi",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-22T20:39:51+08:00",
@@ -51060,7 +51060,7 @@
    "official_handle": "@Bitcat_RGB",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-22T20:49:28+08:00",
@@ -54197,7 +54197,7 @@
   {
    "slug": "pixel-bonds",
    "name": "Pixel Bonds",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Pixel%20Bonds",
    "official_handle": "",
@@ -54240,6 +54240,43 @@
      "url": "https://x.com/indak88/status/2136434298312130818"
     }
    ]
+  },
+  {
+   "slug": "wiredonink",
+   "name": "WiredonInk",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=WiredonInk",
+   "official_handle": "",
+   "ticker": "$WIRED",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-25T20:57:08+08:00",
+   "last_seen_iso": "2026-12-25T20:57:08+08:00",
+   "summary": "WiredonInk 猫 NFT 与 $WIRED 机制：$WIRED 总量 999，激活一只猫需销毁其背后的 1 $WIRED 开始赚 WETH，销毁 NFT 可赎回 1 $WIRED；12 月 25 日已有 798 只猫激活、仅 201 $WIRED 流通，官方号 @WiredonInk。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@Eli5defi"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005514",
+     "who_name": "Eli5DeFi",
+     "who_id": "@Eli5defi",
+     "time": "2026-12-25T20:57:08+08:00",
+     "text_zh": "WiredonInk 猫 NFT 与 $WIRED 机制：$WIRED 总量 999，激活一只猫需销毁其背后的 1 $WIRED 开始赚 WETH，销毁 NFT 可赎回 1 $WIRED；12 月 25 日已有 798 只猫激活、仅 201 $WIRED 流通，官方号 @WiredonInk。",
+     "text_en": "Would you pay 33 ETH for one cat if two cats could earn the same WETH for 16.85 ETH?\n\nI reviewed the Dec 25 listings for @WiredonInk:\n\n- A Hypurrdrive + a Feverdream matched an Apparition’s 5× reward weight.\n- Over 30 days, both setups earned the same: 0.1726 WETH.\n\nToken mechanics:\n\n- $WIRED max supply: 999\n- On Dec 25, 798 cats were active → only 201 $WIRED liquid\n\nHow activation/redemption works:\n\n- Activate a cat: burn the 1 $WIRED backing it to start earning WETH\n- Redeem: burn the NFT to get 1 $WIRED back (rewards stop, but you can still claim what you already earned)",
+     "url": "https://x.com/Eli5defi/status/2136446135187452253"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -54265,9 +54302,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：CrimePad、Bunker、Fractal Bitcoin、Nunchuk、Alpen、Yellow Agents、PanLuma、Genera、GREYCIRCC、Pixel Bonds",
+   "今日新上站项目：CrimePad、Bunker、Fractal Bitcoin、Nunchuk、Alpen、Yellow Agents、PanLuma、Genera、GREYCIRCC、Pixel Bonds、WiredonInk",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 860 个项目、2921 次有效提及（快照 2026-12-25 20:28）"
+   "雷达累计追踪 861 个项目、2922 次有效提及（快照 2026-12-25 20:58）"
   ]
  }
 }
