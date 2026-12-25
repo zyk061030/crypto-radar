@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-25T11:31:29+08:00",
+ "generated_at_iso": "2026-12-25T13:13:01+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -53808,12 +53808,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 7,
-   "mentions": 3,
-   "authors": 2,
+   "score": 10,
+   "mentions": 4,
+   "authors": 3,
    "first_seen_iso": "2026-12-25T06:09:23+08:00",
-   "last_seen_iso": "2026-12-25T10:59:00+08:00",
-   "summary": "Bunker 第3次提及：Solana 后量子发射台，发行方管理密钥可选 Falcon-512、ML-DSA-44 或 XMSS，币可发至 Meteora、Raydium LaunchLab 或 pump.fun，发行后不能增发或冻结他人代币，但持币人仍用普通钱包、官方代币尚未上线；预售经 @SolRocketPad 于北京时间2026-12-27 23:00开始，最多募1000 SOL、500 SOL达标，每钱包1至5 SOL，每1 SOL得总供应量0.017%。官方号 @BunkerPQC，原帖未给 ticker 或 CA。累计 3 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-25T12:03:59+08:00",
+   "summary": "Bunker 第4次提及：博主称昨日看到官方号 @BunkerPQC 有白名单形式可参与预售，并提到上一期表现不错；原帖未给 ticker、CA、预售时间或入口。累计 4 次提及、3 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -53822,6 +53822,10 @@
     {
      "name": "dami.eth",
      "id": "@dami16z"
+    },
+    {
+     "name": "迪尔Dir.",
+     "id": "@gn_zebraleyuan"
     }
    ],
    "tags": [
@@ -53856,6 +53860,15 @@
      "text_zh": "Bunker @BunkerPQC  是 Solana 上的后量子发射台。\n\n它主打的是：发币的人用来管项目的那把“钥匙”，换成了更能扛未来量子计算机的那种，而不是现在大家常用的普通私钥。\n\n发币的人可以在三种这类新钥匙里选一种，分别叫 Falcon-512、ML-DSA-44 和 XMSS。生成这把钥匙用的随机数，可以免费在浏览器里产生；也可以花 50 美元，掺进真实量子计算机产生的随机数，来源是 IBM Kingston 或 Rigetti Cepheus-1-108Q，并且会给一份带签名的证明。\n\n币可以发到 Meteora、Raydium LaunchLab 或 pump.fun 这几个平台上。发完之后，项目方不能再偷偷多印币，也不能把别人手里的币冻住。\n\n有一点要分清楚：买币、持币的人用的还是普通钱包。所以它保护的是发币方的控制权，不能说从发币到持币整条路都已经不怕量子计算机。官网现在也写着，Bunker 自己的官方代币还没上线。\n\n预售通过 @SolRocketPad  进行，\n北京时间12 月 27 日 23:00 开始。\n最多募 1,000 SOL，募到 500 SOL 就算达标。\n\n每个钱包最少投 1 SOL、最多 5 SOL。\n\n每投 1 SOL，拿到总供应量的 0.017%。\n按这个价格算，项目一开始的总估值大约是 30 万美元。\n\nPS：有个活动可以参与抽奖，发推试试看~",
      "text_en": "",
      "url": "https://x.com/dami16z/status/2136295613855867025"
+    },
+    {
+     "id": "tg-978005396",
+     "who_name": "迪尔Dir.",
+     "who_id": "@gn_zebraleyuan",
+     "time": "2026-12-25T12:03:59+08:00",
+     "text_zh": "真的很久没玩过SOL链的项目了\n\n昨天刚看到的 @BunkerPQC \n有白名单的形式 可以参与预售\n\n另外看到好多介绍的帖子说 上一期的表现还不错 看看这个到时候咋样吧\n\n不是广告哈 DYOR",
+     "text_en": "",
+     "url": "https://x.com/gn_zebraleyuan/status/2136311963118653729"
     }
    ]
   },
@@ -54011,7 +54024,7 @@
   {
    "slug": "panluma",
    "name": "PanLuma",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=PanLuma",
    "official_handle": "",
@@ -54043,6 +54056,44 @@
      "url": "https://x.com/indak88/status/2136303081767727475"
     }
    ]
+  },
+  {
+   "slug": "genera",
+   "name": "Genera",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Genera",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-25T13:11:01+08:00",
+   "last_seen_iso": "2026-12-25T13:11:01+08:00",
+   "summary": "Genera 是自主 AI Agent 生活、互动并构建经济的虚拟世界，jonze100 已拿到其测试网 waitlist 名额，入口 genera.network（原帖链接带个人邀请码）。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "jonze.",
+     "id": "@jonze100"
+    }
+   ],
+   "tags": [
+    "testnet",
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005410",
+     "who_name": "jonze.",
+     "who_id": "@jonze100",
+     "time": "2026-12-25T13:11:01+08:00",
+     "text_zh": "Genera 是自主 AI Agent 生活、互动并构建经济的虚拟世界，jonze100 已拿到其测试网 waitlist 名额，入口 genera.network（原帖链接带个人邀请码）。",
+     "text_en": "i've just secured my spot on the @GeneraNetwork testnet waitlist.\n\na living world where autonomous ai agents work, interact and build an economy that humans can participate in.\n\ncome find me in the village\n\nhttps://genera.network/c/fyt4tzqm44?v=hucom",
+     "url": "https://x.com/jonze100/status/2136328834681319667"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -54068,9 +54119,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：CrimePad、Bunker、Fractal Bitcoin、Nunchuk、Alpen、Yellow Agents、PanLuma",
+   "今日新上站项目：CrimePad、Bunker、Fractal Bitcoin、Nunchuk、Alpen、Yellow Agents、PanLuma、Genera",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 857 个项目、2911 次有效提及（快照 2026-12-25 11:31）"
+   "雷达累计追踪 858 个项目、2913 次有效提及（快照 2026-12-25 13:13）"
   ]
  }
 }
