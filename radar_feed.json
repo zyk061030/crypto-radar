@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-25T08:42:07+08:00",
+ "generated_at_iso": "2026-12-25T11:31:29+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -17209,12 +17209,12 @@
    "official_handle": "@RGB_Stone",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 39,
+   "score": 3,
+   "mentions": 40,
    "authors": 8,
    "first_seen_iso": "2026-11-23T06:04:57+08:00",
-   "last_seen_iso": "2026-12-12T07:22:12+08:00",
-   "summary": "RGBStone 是新项目：SatSea 上的首个 RGB NFT 合集，9,000 份全部免费铸造。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里发帖挖出（第 1 次提及，雷达首次收录）：SatSea 首个 RGB NFT 合集，9,000 份全部免费铸、无预售、无团队份额、每地址限 1 个，主打 Ordinals 与 Runes 时期入场的老玩家。官方账号 @RGB_Stone（原帖点名），卡片链接直链官方号。铸造日期与入口尚未公布（官站 satsea.xyz 上暂无铸造页），无卡片入口链接、不编造。无 ticker / CA。流星（@0xliuxing）11/23 22:51 第 2 次提及（新提及者，转推）：补充白名单快照覆盖范围——Ordinals 头部收藏、Runes 活跃地址、BRC-20、LNFi 社区、主网活跃钱包；首发在 @thesatsea，免费铸造资格可查。Kithe（@kuk47377341）第 4 次提及（新提及者）：白名单可查、老 BTC 钱包或有白名单、免费铸 gas 约 2u、铸后可卖约 6u；入口 rgbstone.com。二姐（@erjie22）第 5 次提及（新提及者）：地板价 10 多 u、已回本。Kithe（@kuk47377341）第 6 次提及：地板价约 9u、gas 约 1u。鱼泡泡（@yupaopao0）第 7 次提及（新提及者）：地板价 8u、需要白名单，集合页 satsea.xyz/collection/1。AKAKAY.eth（@AKAKAY04）第 8 次提及（新提及者）：几乎所有玩过铭文的 BTC 钱包都有白名单，查白入口 rgbstone.com，mint 链接 satsea.xyz/mint/1，成本约 1u、可卖约 10u。观心☯️ 11/25 06:53 在 BTC 生态日报 No.056 里第 10 次提及：9,000 份 24 小时内售罄、平台显示已铸完，地板 32,900 sats、持有人约 7,416 个；SatSea 充提修复进行中，预计 24 小时内修完，二级入口 satsea.xyz/mint/1。观心☯️ 11/25 09:46 第 11 次提及：在 RGB 生态重点埋伏清单里复盘——开打前就提醒参与，mint 成本仅约 2U、地板已冲到约 19U，约 10 倍收益；11 月 28 日 USDT 上线 RGB 是核心催化。第 12、13 次提及随攒批补入：第 13 次为迪尔复盘 mint 战绩——成本约 1U 多（含 gas），地板已涨到约 40U。第 14 次提及（观心☯️）：报了新地板价，约 32.8U，成交量 0.6 BTC。观心☯️ 11/26 在 BTC 生态日报 No.057 里第 15 次提及：新地板约 $26.93（上次约 $32.8）、累计成交 0.7103 BTC、持有人 6,963；官方称空投与优先参与机会两周内公布、持有人权益即将推出。观心☯️ 11/27 在 BTC 生态日报里第 16 次提及：昨晚官宣首个合作项目 UNSEEN 隐私 NFT、官网开放合作申请；24 小时内会介绍一种前所未有的效用机制；今早 01:30 完成第一次持有人快照（挂单者与 SatSea 持有者均计入）；新地板 0.00064501 BTC（约 $39.23），持有人 6,658。观心☯️ 11/27 在 BTC 生态日报 No.058 里第 17 次提及：盲盒已开，首个合作方是 UNSEEN，600 个免费铸造名额经盲盒送出，快照计入的每颗石头可开 10 个盲盒，开盒窗口 72 小时、到约 11/30 05:35。二姐（@erjie22）11/27 09:04 第 18 次提及：Unseen 给 RGBStone 社区 600 个 Free Mint 白单，快照持有 1 枚石头可开 10 个盲盒。LiuXing（@ETH116688）11/27 09:27 第 19 次提及：参加 Unseen 抽奖、一个钱包抽 10 次，本人抽中 Free Mint。RK_Rocky（@RK_Bitcoin）11/27 09:35 第 20 次提及（新提及者）：提醒持有石头去开盒子，入口 rgbstone.com/campaigns/s1-unseen#rewards；开盒窗口 72 小时至约 11/30 05:35，逾期作废。第 21 次提及：S1 UNSEEN 开盒新细节——1 石头换 10 盒子、仅流光盒可开 free mint 资格。观心☯️ 11/28 在 BTC 生态日报里第 22 次提及：首个合作项目 UnseenOrdo，600 个免费铸名额、1 石头开 10 盲盒、72 小时窗口。第 23 次提及随攒批补入。观心☯️ 11/30 在 BTC 生态日报里第 24 次提及。观心☯️ 12/01 在 BTC 生态日报里第 25 次提及：合作方 UNSEEN 已开铸 + UniSat 支持信号。第 26 次提及随攒批补入。观心☯️ 12/03 06:28 在 BTC 生态日报里第 27 次提及：Diamond Hands 已封存 4134 枚、2458 人参与。二姐（@erjie22）12/03 11:58 第 28 次提及。观心☯️（@8x8x8_x）12/04 06:00 在 BTC 生态日报 No.065 里第 29 次提及：Diamond Hands 封存首次过半（53.0%，4,773 枚、2,951 人），Paper-Hands 奖池已积累 9,281 Stone Honor。观心☯️ 12/05 07:09 第 30 次提及：日报 12/5——Diamond Hands 封存增至 5,296 枚、3,258 人（占总量 58.8%），官方称过去 24 小时地板涨约 20% 到约 30 美元。观心☯️ 12/06 07:39 第 31 次提及：日报 12/6——封存增至 5,441 枚、3,300 人（占总量 60.5%），地板 0.000509 BTC（约 $22.15），已铸完 9,000/9,000，持有人 6,090。观心 12/07 07:02 第 32 次提及：日报 12/7——Diamond Hands 已封存 5,433 枚、3,344 人参与；Satlings 向 Diamond Hands 快照抽出的 150 个免费铸造名额已公布结果（S/A/B 各 40、C 档 30），satlings.xyz/check 核对钱包。观心 12/08 07:30 第 33 次提及：日报 12/8——Diamond Hands 已封存约 5,495 枚、3,355 人参与（较第 32 次的 5,433 枚、3,344 人继续增长），地板约 37,000 sats（昨约 45,000）。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 34 次提及：Diamond Hands 封存约 5,594 枚、3,387 人，地板约 33,300 sats。二姐（@erjie22）12/09 17:29 第 35 次提及：持有 Stone NFT 需尽快质押，项目方将在 48 小时内某个时间点快照（约至 2026-12-11 17:29 前），快照后发放神秘盒子。观心☯️（@8x8x8_x）12/10 06:09 在 BTC 生态日报里第 36 次提及：官号称接下来 48 小时内拍一次快照，只有质押的进画面、还带盲盒；Diamond Hands 封存约 6,002 枚、3,676 人，持有 Stone 未质押的需尽快质押赶快照。累计 36 次提及、7 人提及。RGBStone 第 39 次提及：与 MASK/OFF 的盲盒仍开着，官号补了资格顺序，质押快照看积分档，没质押的持有人 3 个 Iron 盒，创世白名单 1 个 Iron 盒，V1（4,000 分以上）起 Iron 盒直接升成 Flare 盒；活动接口没给截止时间。地板约 33,000 sats（昨约 36,600）。",
+   "last_seen_iso": "2026-12-25T10:44:11+08:00",
+   "summary": "RGBStone 是新项目：SatSea 上的首个 RGB NFT 合集，9,000 份全部免费铸造。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里发帖挖出（第 1 次提及，雷达首次收录）：SatSea 首个 RGB NFT 合集，9,000 份全部免费铸、无预售、无团队份额、每地址限 1 个，主打 Ordinals 与 Runes 时期入场的老玩家。官方账号 @RGB_Stone（原帖点名），卡片链接直链官方号。铸造日期与入口尚未公布（官站 satsea.xyz 上暂无铸造页），无卡片入口链接、不编造。无 ticker / CA。流星（@0xliuxing）11/23 22:51 第 2 次提及（新提及者，转推）：补充白名单快照覆盖范围——Ordinals 头部收藏、Runes 活跃地址、BRC-20、LNFi 社区、主网活跃钱包；首发在 @thesatsea，免费铸造资格可查。Kithe（@kuk47377341）第 4 次提及（新提及者）：白名单可查、老 BTC 钱包或有白名单、免费铸 gas 约 2u、铸后可卖约 6u；入口 rgbstone.com。二姐（@erjie22）第 5 次提及（新提及者）：地板价 10 多 u、已回本。Kithe（@kuk47377341）第 6 次提及：地板价约 9u、gas 约 1u。鱼泡泡（@yupaopao0）第 7 次提及（新提及者）：地板价 8u、需要白名单，集合页 satsea.xyz/collection/1。AKAKAY.eth（@AKAKAY04）第 8 次提及（新提及者）：几乎所有玩过铭文的 BTC 钱包都有白名单，查白入口 rgbstone.com，mint 链接 satsea.xyz/mint/1，成本约 1u、可卖约 10u。观心☯️ 11/25 06:53 在 BTC 生态日报 No.056 里第 10 次提及：9,000 份 24 小时内售罄、平台显示已铸完，地板 32,900 sats、持有人约 7,416 个；SatSea 充提修复进行中，预计 24 小时内修完，二级入口 satsea.xyz/mint/1。观心☯️ 11/25 09:46 第 11 次提及：在 RGB 生态重点埋伏清单里复盘——开打前就提醒参与，mint 成本仅约 2U、地板已冲到约 19U，约 10 倍收益；11 月 28 日 USDT 上线 RGB 是核心催化。第 12、13 次提及随攒批补入：第 13 次为迪尔复盘 mint 战绩——成本约 1U 多（含 gas），地板已涨到约 40U。第 14 次提及（观心☯️）：报了新地板价，约 32.8U，成交量 0.6 BTC。观心☯️ 11/26 在 BTC 生态日报 No.057 里第 15 次提及：新地板约 $26.93（上次约 $32.8）、累计成交 0.7103 BTC、持有人 6,963；官方称空投与优先参与机会两周内公布、持有人权益即将推出。观心☯️ 11/27 在 BTC 生态日报里第 16 次提及：昨晚官宣首个合作项目 UNSEEN 隐私 NFT、官网开放合作申请；24 小时内会介绍一种前所未有的效用机制；今早 01:30 完成第一次持有人快照（挂单者与 SatSea 持有者均计入）；新地板 0.00064501 BTC（约 $39.23），持有人 6,658。观心☯️ 11/27 在 BTC 生态日报 No.058 里第 17 次提及：盲盒已开，首个合作方是 UNSEEN，600 个免费铸造名额经盲盒送出，快照计入的每颗石头可开 10 个盲盒，开盒窗口 72 小时、到约 11/30 05:35。二姐（@erjie22）11/27 09:04 第 18 次提及：Unseen 给 RGBStone 社区 600 个 Free Mint 白单，快照持有 1 枚石头可开 10 个盲盒。LiuXing（@ETH116688）11/27 09:27 第 19 次提及：参加 Unseen 抽奖、一个钱包抽 10 次，本人抽中 Free Mint。RK_Rocky（@RK_Bitcoin）11/27 09:35 第 20 次提及（新提及者）：提醒持有石头去开盒子，入口 rgbstone.com/campaigns/s1-unseen#rewards；开盒窗口 72 小时至约 11/30 05:35，逾期作废。第 21 次提及：S1 UNSEEN 开盒新细节——1 石头换 10 盒子、仅流光盒可开 free mint 资格。观心☯️ 11/28 在 BTC 生态日报里第 22 次提及：首个合作项目 UnseenOrdo，600 个免费铸名额、1 石头开 10 盲盒、72 小时窗口。第 23 次提及随攒批补入。观心☯️ 11/30 在 BTC 生态日报里第 24 次提及。观心☯️ 12/01 在 BTC 生态日报里第 25 次提及：合作方 UNSEEN 已开铸 + UniSat 支持信号。第 26 次提及随攒批补入。观心☯️ 12/03 06:28 在 BTC 生态日报里第 27 次提及：Diamond Hands 已封存 4134 枚、2458 人参与。二姐（@erjie22）12/03 11:58 第 28 次提及。观心☯️（@8x8x8_x）12/04 06:00 在 BTC 生态日报 No.065 里第 29 次提及：Diamond Hands 封存首次过半（53.0%，4,773 枚、2,951 人），Paper-Hands 奖池已积累 9,281 Stone Honor。观心☯️ 12/05 07:09 第 30 次提及：日报 12/5——Diamond Hands 封存增至 5,296 枚、3,258 人（占总量 58.8%），官方称过去 24 小时地板涨约 20% 到约 30 美元。观心☯️ 12/06 07:39 第 31 次提及：日报 12/6——封存增至 5,441 枚、3,300 人（占总量 60.5%），地板 0.000509 BTC（约 $22.15），已铸完 9,000/9,000，持有人 6,090。观心 12/07 07:02 第 32 次提及：日报 12/7——Diamond Hands 已封存 5,433 枚、3,344 人参与；Satlings 向 Diamond Hands 快照抽出的 150 个免费铸造名额已公布结果（S/A/B 各 40、C 档 30），satlings.xyz/check 核对钱包。观心 12/08 07:30 第 33 次提及：日报 12/8——Diamond Hands 已封存约 5,495 枚、3,355 人参与（较第 32 次的 5,433 枚、3,344 人继续增长），地板约 37,000 sats（昨约 45,000）。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 34 次提及：Diamond Hands 封存约 5,594 枚、3,387 人，地板约 33,300 sats。二姐（@erjie22）12/09 17:29 第 35 次提及：持有 Stone NFT 需尽快质押，项目方将在 48 小时内某个时间点快照（约至 2026-12-11 17:29 前），快照后发放神秘盒子。观心☯️（@8x8x8_x）12/10 06:09 在 BTC 生态日报里第 36 次提及：官号称接下来 48 小时内拍一次快照，只有质押的进画面、还带盲盒；Diamond Hands 封存约 6,002 枚、3,676 人，持有 Stone 未质押的需尽快质押赶快照。累计 36 次提及、7 人提及。RGBStone 第40次提及：石头持有人可去官网绑定 Solana 与 EVM 地址，后续方便直接领取合作项目的跨链空投和白名单；二姐举例平头哥曾给质押石头者发1000枚空投，并称后续玩法扩到 Solana/EVM 新项目属个人猜测。官方号 @RGB_Stone，原帖未给官网链接、截止时间、ticker 或 CA。",
    "handles": [
     {
      "name": "guanxin",
@@ -17251,6 +17251,10 @@
     {
      "name": "观心☯️",
      "id": "@8x8x8_x"
+    },
+    {
+     "name": "二姐",
+     "id": "@erjie22"
     }
    ],
    "tags": [
@@ -17609,6 +17613,15 @@
      "text_zh": "BTC 生态日报 No.073｜12.12\n\n今天最大的事：Ledger 承认旧版 Bitcoin app 有签名随机数问题，用低于 2.6.0 的版本从 Taproot（bc1p）地址发过币的，整个账户都可能有风险，Xverse 和 Stacks 都发了提醒。MASKED 发射台上的新 RGB 合集 RGBVOX 昨晚开铸，6,666 张。\n\n1⃣ Ledger：旧版 Bitcoin app 的 Taproot 签名有问题 @Ledger ⭐⭐⭐⭐\n\n北京 12/11 11:02，@xverse 发帖说在查一个可能影响 Ledger 设备配比特币 Taproot（bc1p）地址的问题，让用 Ledger 的人马上更新 Ledger OS，Bitcoin app 升到 v2.6.0 以上，并把 Taproot 地址上的资产转到新生成的账户。3 分钟后 @Stacks 也提醒了用 Ledger 的人。\n\nLedger 自己的说法：用低于 2.6.0 的 Ledger Bitcoin app 从 Taproot 地址发过币的，就算之后更新了，也把整个账户当有风险。先把 Bitcoin app 升到 2.6.0，再转到别的账户或 bc1q 地址，同一个 Taproot 账户里的下一个地址不算数。助记词不受影响。\n\n北京 12/12 00:55，Ledger 说调查结束，根子在 Ledger SDK 的一个随机数接口，签名用的一次性秘密不够均匀，同一把钥匙签得多了，就可能被反推出私钥。另外还有 Kaspa、Qtum、Acre、Babylon Vault、Core、Hashi、Solar 这些设备应用受影响，修复已经放出。完整技术报告还没出。\n\nUniSat 创始人 @lorenzonical 回复说，查过 UniSat 钱包的 Taproot 签名，随机数按 BIP340 生成，没发现 UniSat 受这个问题影响。\n\n（铭文和 RGB 资产大多放在 Taproot 地址上。用 Ledger 的先看 Bitcoin app 版本；更新只在 Ledger Wallet 里装，别点别人发来的更新链接）\n\n2⃣ RGBVOX：MASKED 发射台开铸，已铸 1,108／6,666 @RGBVOX ⭐⭐\n\n新项目。RGBVOX 是 6,666 张的体素风 PFP，在 MASKED 发射台上铸，直接进自己的 MASKED 钱包。北京 12/11 22:00 GTD／白名单阶段开，23:00 转公售。入口：maskedwallet.com/rgb/launchpad/…\n\n官帖写 GTD 白名单免费，另付 1,800 sats 封装费；公售 7,500 sats 加封装费。发射台接口显示每个钱包最多 4 张，GTD 名单 6,792 个地址。至交稿时已铸 1,108 张、1,017 个买家，还剩 5,558，公售还开着。铸造那阵有社区帖说服务器挂了、内存池也堵。\n\nMASKED 开发者 @ratsonchain 说，RGBVOX 选 MASKED 是冲着链上点对点换币来的：钱包对钱包，一笔原子交易，不托管，0% 手续费。凌晨他又讲了做法：RGB21 的图和 RGB20 的资产放在同一个一次性封印上，卖家先签，买家补完，两边要么都换成功要么都不换。VOX ⇄ USDT 的交换现在能不能用、入口在哪，官帖没说。（先当宣传看）\n\n发射台页面自己写着 Experimental: start small。官号在开铸前还让恢复钱包遇到问题的人私信 MASKED 地址，这种事先问清楚再说。\n\n3⃣ Satlings：预售开了，1 个 $SATLINGS 卖 1 sat @SatlingsRGB ⭐⭐\n\n后续。昨天写的是买单墙开了。北京 12/11 21:01（13:00 UTC），@SatlingsRGB 发帖说预售开了：从流动性份额里拿出 1,000,000 个 $SATLINGS，每个 1 sat，认证持有人先买 24 小时，之后公开。官号强调这不是募资，整批最多收 0.01 BTC，目的是在领取开放前先定个开盘价。买到的币马上进市场余额，卖出要等 12 月 16 日跟领取一起开。\n\n北京 12/12 03:14，官号说 1 sat 价位已卖出 83,500 个，订单簿还剩 916,500 个。入口：trade.satlings.xyz\n\n快照仍是区块 980,000。至交稿时比特币高度 979,723，还差约 277 块（昨约 398）。\n\nSatSea 接口：地板约 8,000 sats（昨约 9,000），封存约 1,952 枚、847 人（昨约 1,919／829）。\n\n4⃣ Bitlight：RGB 闪电节点 v0.0.10.1，加上 RFQ 换币 @BitlightLabs ⭐⭐\n\n北京 12/11 22:22，@BitlightLabs 发了 RGB Lightning Node v0.0.10.1 的更新说明。LSP 那边加了取消未付款订单、防止重复下单；开 RGB 通道时可以把 RGB 资产推给对方。\n\n新加的是 RFQ（询价）：用户付一张 BTC 闪电发票就能买 RGB 资产，外面付钱的人不用支持 RGB；反过来也能用 RGB 资产去付外面商家开的 BTC 闪电发票。成交前能先看报价和手续费。这是给节点跑的软件更新，普通用户暂时用不上。（RGB 在闪电上的买卖，先在节点这层打通）\n\n📡 雷达\n· DarkHorse（@RGBHorse）：发了「12 / ██ / 26」，让大家猜上线日期，猜中并写理由的随机抽 5 人，每人 500 马蹄铁。具体哪天没公布\n· Utexo：官号发「Coming (very) soon to all your favorite wallets. $ on ₿」，还是没给日期，主网 USDT 不能当成已经上了\n· RGBStone × MASK/OFF：盲盒还开着。官号补了资格顺序：质押快照看积分档；没质押的持有人 3 个 Iron 盒；创世白名单 1 个 Iron 盒；V1（4,000+ 分）起 Iron 盒直接升成 Flare 盒。活动接口没给截止时间。地板约 33,000 sats（昨约 36,600）\n· Quantum（@OrdPqsb）：北京 12/11 16:00 发帖道歉，说想做点东西但市场死了；接口 status 为 paused，已铸仍 14\n· UniScan：加了 Satoshi Addresses 页，官称跟踪 21,900+ 个地址、超过 1.09 million BTC，地址和交易页也支持解析 P2PK\n· $RGB 水龙头：现约已领 203.73M／210M（约 97.0%），结束仍东八 12/25 12:00。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\nLedger 这件事跟 Taproot 地址直接相关，用硬件钱包的今天先查一下版本。RGBVOX 一晚上铸了一千多张，后面的交换能不能用还得看。护好助记词~\n非投资建议，DYOR\n#比特币 #BTCFi #RGB #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2131530010796478577"
+    },
+    {
+     "id": "tg-978005374",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-25T10:44:11+08:00",
+     "text_zh": "让石头持有人去官网绑定 Solana 和 EVM 地址，后面方便直接领合作项目发的跨链空投和福利。\n\n看来这是要发空投了，难道这套玩法是要扩到 Solana 和以EVM链上的新项目吗？\n\n类似前两天平头哥 $BADGER 给质押石头的人发 1,000 枚空投，后面跨链项目想借石头社区的 5,700 多个真实持有人引流，会直接按快照往你绑的地址空投或给白名单。\n\n先都去绑定了，说不定有福利。以上只是我的个人猜测，这中间肯定是有出入的。\n\n@RGB_Stone",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2136291874101190870"
     }
    ]
   },
@@ -31620,7 +31633,7 @@
    "official_handle": "@boros_fi",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 6,
    "mentions": 25,
    "authors": 3,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
@@ -38005,7 +38018,7 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 13,
+   "score": 12,
    "mentions": 51,
    "authors": 15,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
@@ -41303,12 +41316,12 @@
    "official_handle": "@predictdotfun",
    "ticker": "$predict",
    "ca": null,
-   "score": 3,
-   "mentions": 46,
+   "score": 4,
+   "mentions": 47,
    "authors": 8,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
-   "last_seen_iso": "2026-12-24T18:35:06+08:00",
-   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 46 次提及：S2 第八周大使积分已公布，Asher 拿到 9000 积分、排名第二；第八周总发放 860 万积分，博主猜测 V2 版本及组合投注已准备就绪，计划用 AI 交易策略主攻 BTC 5 分钟涨跌以多拿 S2 积分。",
+   "last_seen_iso": "2026-12-25T10:14:03+08:00",
+   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 47 次提及：Asher 借 LCK 新赛季阵容话题号召来 predict 下单，称 V2 版本会给用户更好的体验。",
    "handles": [
     {
      "name": "Asher_0210",
@@ -41773,6 +41786,15 @@
      "text_zh": "舒服了，predict S2 赛季第八周大使积分公布了，重回前三了。\n\n第八周积分出的好快（盲猜 V2 版本的准备工作，以及 V2 版本上线后的组合投注应该也准备好了），周四就公布了大使积分，拿到了 9000 积分，排名第二，下一个目标就是猴子哥 @web3houzi 了，哈哈哈，我不会手下留情的。\n\n第八周总发放积分为 860 万，与前两周差不多，目前每周发放积分稳定在 850 万上下。\n\n最近精力放在通过 GPT 6.3 Astra 疯狂学习做 AI 视频，目前已入门，简单的视频轻轻松松搞定。准备开始转移重心到预测市场的 AI 交易策略，主攻 BTC 5 分钟猜涨跌，不打算换 Claude，继续拿 GPT 6.3 Astra 干。\n\n我要求不高，只要不亏钱就行，让我多撸点积分，S2 积分实在太难拿了，手刷已不太可能，必须要上策略了！\n\n#预测市场",
      "text_en": "",
      "url": "https://x.com/Asher_0210/status/2136047985876197714"
+    },
+    {
+     "id": "tg-978005363",
+     "who_name": "Asher",
+     "who_id": "@Asher_0210",
+     "time": "2026-12-25T10:14:03+08:00",
+     "text_zh": "等了这么久，LCK 新赛季终于要来了！🔥\n\nZeus 回归 T1，Kiin 和 Canyon 携手加盟 HLE，Scout 和 Viper 在 DRX 重聚，甚至还能看到 Deft 复出。\n\n光是 T1 打 HLE，我就已经等不及了。\n\n来 @predictdotfun 下单，V2 版本会给用户更好的体验。",
+     "text_en": "",
+     "url": "https://x.com/Asher_0210/status/2136284296226988144"
     }
    ]
   },
@@ -50618,7 +50640,7 @@
    "official_handle": "@Bitardi0",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-22T09:09:48+08:00",
@@ -50656,7 +50678,7 @@
    "official_handle": "",
    "ticker": "$Pilly",
    "ca": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-22T11:21:54+08:00",
@@ -53684,12 +53706,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 15,
-   "mentions": 5,
-   "authors": 5,
+   "score": 18,
+   "mentions": 6,
+   "authors": 6,
    "first_seen_iso": "2026-12-25T03:35:50+08:00",
-   "last_seen_iso": "2026-12-25T07:04:23+08:00",
-   "summary": "CrimePad 第5次提及：每日空投转推同一口号与 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。累计 5 次提及、5 人提及。",
+   "last_seen_iso": "2026-12-25T09:09:45+08:00",
+   "summary": "CrimePad 第6次提及：流星转推同一口号与 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。累计 6 次提及、6 人提及。",
    "handles": [
     {
      "name": "AKAKAY.eth",
@@ -53710,6 +53732,10 @@
     {
      "name": "每日空投/New Airdrop🪂",
      "id": "@yujuhao"
+    },
+    {
+     "name": "流星",
+     "id": "@0xliuxing"
     }
    ],
    "tags": [
@@ -53761,6 +53787,15 @@
      "text_zh": "CrimePad 第5次提及：每日空投转推同一口号与 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。",
      "text_en": "Enough crime on tl right now, silent night\n\nhttps://crimepad.wtf/waitlist",
      "url": "https://x.com/yujuhao/status/2136236570449707180"
+    },
+    {
+     "id": "tg-978005343",
+     "who_name": "流星",
+     "who_id": "@0xliuxing",
+     "time": "2026-12-25T09:09:45+08:00",
+     "text_zh": "CrimePad 第6次提及：流星转推同一口号与 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。",
+     "text_en": "This is not another launchpad, we can explain\n\nhttps://crimepad.wtf/waitlist",
+     "url": "https://x.com/0xliuxing/status/2136268121845678479"
     }
    ]
   },
@@ -53773,21 +53808,26 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 7,
+   "mentions": 3,
+   "authors": 2,
    "first_seen_iso": "2026-12-25T06:09:23+08:00",
-   "last_seen_iso": "2026-12-25T06:09:23+08:00",
-   "summary": "Bunker 新项目首提：预售即将开放，现送出 5 个预售白名单名额，需关注官方号 @BunkerPQC 与 @SolRocketPad 并完成点赞转推、原创推文与评论留言；原帖未给 ticker、CA 或预售时间。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-25T10:59:00+08:00",
+   "summary": "Bunker 第3次提及：Solana 后量子发射台，发行方管理密钥可选 Falcon-512、ML-DSA-44 或 XMSS，币可发至 Meteora、Raydium LaunchLab 或 pump.fun，发行后不能增发或冻结他人代币，但持币人仍用普通钱包、官方代币尚未上线；预售经 @SolRocketPad 于北京时间2026-12-27 23:00开始，最多募1000 SOL、500 SOL达标，每钱包1至5 SOL，每1 SOL得总供应量0.017%。官方号 @BunkerPQC，原帖未给 ticker 或 CA。累计 3 次提及、2 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
      "id": "@yujuhao"
+    },
+    {
+     "name": "dami.eth",
+     "id": "@dami16z"
     }
    ],
    "tags": [
     "whitelist",
-    "early"
+    "early",
+    "mechanism"
    ],
    "tweets": [
     {
@@ -53798,6 +53838,24 @@
      "text_zh": "Bunker 新项目首提：预售即将开放，现送出 5 个预售白名单名额，需关注官方号 @BunkerPQC 与 @SolRocketPad 并完成点赞转推、原创推文与评论留言；原帖未给 ticker、CA 或预售时间。",
      "text_en": "BUNKER PRESALE — 5 WL GIVEAWAY 🎁\n\nWe're giving away 5 whitelist spots for the upcoming @BunkerPQC presale.\n\nTo enter:\n• Follow @BunkerPQC and @SolRocketPad\n• Like and repost this announcement\n• Write an original tweet about Bunker\n• Comment \"Done\" with a link to your tweet…",
      "url": "https://x.com/yujuhao/status/2136222698116411438"
+    },
+    {
+     "id": "tg-978005373",
+     "who_name": "dami.eth",
+     "who_id": "@dami16z",
+     "time": "2026-12-25T10:43:05+08:00",
+     "text_zh": "Bunker 第2次提及：预售即将开放，现送出5个预售白名单名额，需关注官方号 @BunkerPQC 与 @SolRocketPad 并完成点赞转推、原创推文与评论留言；原帖未给 ticker、CA 或预售时间。",
+     "text_en": "BUNKER PRESALE — 5 WL GIVEAWAY 🎁\n\nWe're giving away 5 whitelist spots for the upcoming @BunkerPQC presale.\n\nTo enter:\n• Follow @BunkerPQC and @SolRocketPad\n• Like and repost this announcement\n• Write an original tweet about Bunker\n• Comment \"Done\" with a link to your tweet…",
+     "url": "https://x.com/dami16z/status/2136291605627998258"
+    },
+    {
+     "id": "tg-978005375",
+     "who_name": "dami.eth",
+     "who_id": "@dami16z",
+     "time": "2026-12-25T10:59:00+08:00",
+     "text_zh": "Bunker @BunkerPQC  是 Solana 上的后量子发射台。\n\n它主打的是：发币的人用来管项目的那把“钥匙”，换成了更能扛未来量子计算机的那种，而不是现在大家常用的普通私钥。\n\n发币的人可以在三种这类新钥匙里选一种，分别叫 Falcon-512、ML-DSA-44 和 XMSS。生成这把钥匙用的随机数，可以免费在浏览器里产生；也可以花 50 美元，掺进真实量子计算机产生的随机数，来源是 IBM Kingston 或 Rigetti Cepheus-1-108Q，并且会给一份带签名的证明。\n\n币可以发到 Meteora、Raydium LaunchLab 或 pump.fun 这几个平台上。发完之后，项目方不能再偷偷多印币，也不能把别人手里的币冻住。\n\n有一点要分清楚：买币、持币的人用的还是普通钱包。所以它保护的是发币方的控制权，不能说从发币到持币整条路都已经不怕量子计算机。官网现在也写着，Bunker 自己的官方代币还没上线。\n\n预售通过 @SolRocketPad  进行，\n北京时间12 月 27 日 23:00 开始。\n最多募 1,000 SOL，募到 500 SOL 就算达标。\n\n每个钱包最少投 1 SOL、最多 5 SOL。\n\n每投 1 SOL，拿到总供应量的 0.017%。\n按这个价格算，项目一开始的总估值大约是 30 万美元。\n\nPS：有个活动可以参与抽奖，发推试试看~",
+     "text_en": "",
+     "url": "https://x.com/dami16z/status/2136295613855867025"
     }
    ]
   },
@@ -53915,7 +53973,7 @@
   {
    "slug": "yellow-agents",
    "name": "Yellow Agents",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Yellow%20Agents",
    "official_handle": "",
@@ -53949,6 +54007,42 @@
      "url": "https://x.com/_mlnbro/status/2136260295651918306"
     }
    ]
+  },
+  {
+   "slug": "panluma",
+   "name": "PanLuma",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=PanLuma",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-25T11:28:43+08:00",
+   "last_seen_iso": "2026-12-25T11:28:43+08:00",
+   "summary": "PanLuma 开安全赏金：中危100-300美元、高危500-1000美元、严重1000-3000美元，测租户隔离/RBAC/OAuth/MCP/API，报告发 security@panluma.ai，电汇或 PayPal 付款，已收约1500份报告。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "lightdyk",
+     "id": "@indak88"
+    }
+   ],
+   "tags": [
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005383",
+     "who_name": "lightdyk",
+     "who_id": "@indak88",
+     "time": "2026-12-25T11:28:43+08:00",
+     "text_zh": "PanLuma 开安全赏金：中危100-300美元、高危500-1000美元、严重1000-3000美元，测租户隔离/RBAC/OAuth/MCP/API，报告发 security@panluma.ai，电汇或 PayPal 付款，已收约1500份报告。",
+     "text_en": "PanLuma ini enak buat digarap bro\n\nReward Medium $100-300, High $500-1.000, Critical $1.000-3.000.\nScope tenant isolation, RBAC, OAuth, MCP, API.\nAkun test A/B boleh, submit gratis ke security@panluma.ai.\nReward cair via wire/PayPal.\nCatatan: report yang masuk udah 1.500-an, jadi dev bakal milih-milih mana yang dibaca/dicek dulu.\n\nSave dulu buat garapan berikutnya.",
+     "url": "https://x.com/indak88/status/2136303081767727475"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -53974,9 +54068,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：CrimePad、Bunker、Fractal Bitcoin、Nunchuk、Alpen、Yellow Agents",
+   "今日新上站项目：CrimePad、Bunker、Fractal Bitcoin、Nunchuk、Alpen、Yellow Agents、PanLuma",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 856 个项目、2905 次有效提及（快照 2026-12-25 08:42）"
+   "雷达累计追踪 857 个项目、2911 次有效提及（快照 2026-12-25 11:31）"
   ]
  }
 }
