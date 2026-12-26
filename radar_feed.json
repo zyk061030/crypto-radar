@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-26T20:28:53+08:00",
+ "generated_at_iso": "2026-12-27T00:11:32+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -769,12 +769,12 @@
    "official_handle": "@Ordcraft_World",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 8,
+   "score": 6,
+   "mentions": 9,
    "authors": 2,
    "first_seen_iso": "2026-12-10T00:22:55+08:00",
-   "last_seen_iso": "2026-12-24T06:31:14+08:00",
-   "summary": "Ordcraft 新项目首提：官方号 @Ordcraft_World 以泰坦 lore 预告其世界观并给出入口 ordcraft.world；供应量、mint 价格与日期等细节尚未公布。Chuk$（@0xdonchuks）12/10 00:23 第 2 次提及：已加入 The Fall of Vaelor 并领取 Frostcrown 席位，入口 ordcraft.world，席位总量、领取截止与后续 mint 细节未公布。累计 2 次提及、1 人提及。Ordcraft 第8次提及：免费公铸最终总量定为 1,666 枚，已铸 1,147 枚、剩 519 枚，免费加 gas、单钱包限 10 枚，铸完就停；官方号 @Ordcraft_World，无 ticker/CA。",
+   "last_seen_iso": "2026-12-26T20:48:35+08:00",
+   "summary": "Ordcraft 新项目首提：官方号 @Ordcraft_World 以泰坦 lore 预告其世界观并给出入口 ordcraft.world；供应量、mint 价格与日期等细节尚未公布。Chuk$（@0xdonchuks）12/10 00:23 第 2 次提及：已加入 The Fall of Vaelor 并领取 Frostcrown 席位，入口 ordcraft.world，席位总量、领取截止与后续 mint 细节未公布。累计 2 次提及、1 人提及。Ordcraft 第9次提及：1,666 枚 Souls 已全部铸完售罄，分属四个阵营，免费公铸正式收官；官方号 @Ordcraft_World，无 ticker/CA。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -864,6 +864,15 @@
      "text_zh": "BTC 生态日报 No.085｜12.24\n\n1⃣ UniSat 钱包在比特币主网上线 RGB，下一步接 UniHexa @unisat_wallet @Uni_Hexa @utexocom ⭐⭐⭐⭐⭐\nUniSat Wallet v1.9.1 已能在比特币主网收发 RGB 资产，UniSat Inscribe 也开放了主网 RGB 代币发行。RGB NFT（UDA）还在路线图上。RGB 链下数据默认自动备份到云端，重装后用原助记词登录，再一键恢复就能找回。UniSat 说已经开始给 UniHexa 做 RGB 原生支持，Utexo 补充下一步先开比特币原生资产的 USDT 交易对。\n\n2⃣ KaleidoSwap 浏览器插件 1.0 开源上架 Chrome @kaleidoswap ⭐⭐⭐⭐\nKaleidoSwap Extension 1.0 已开源并上架 Chrome 商店，用一个 Passkey 自托管。能在主链、闪电网络、Spark 和 Arkade 收款，也能从 Spark 付闪电发票，或从 Arkade 走意图互换付款。RGB 证明在浏览器本地验证。官方说可以准备接收 Utexo 桥过来的 USDT，另外接了 Flashnet，能换稳定币，也能从其他链桥 USDT 或 USDC。\n\n3⃣ Lorenzo 公布 BRC-20 单步转账修订提案 B20IP-0001 @lorenzonical ⭐⭐⭐⭐\n12 月初的投票里，398 人中有 75% 赞成在主网 UniSat 索引器启用单步转账（SST），Lorenzo 宣布按承诺推进。方案借 Fractal 上的经验做了简化，并新建 brc20-dev，把修订提案编为 B20IP-0001。和其他索引器团队的协作还在进行，主网激活日期没定。\n\n4⃣ Stacks 后量子升级目标定在 2027 年 3 月 31 日 @Stacks ⭐⭐⭐\n后量子金库已经在 Stacks 测试网上线。官方说开发比预期快，这次给出的全网升级目标是 2027 年 3 月 31 日，一次给区块、交易和账户加上后量子防护。\n\n5⃣ DarkHorse 创世 Meme 投票超 2,200 万票，北京 12/24 20:00 截票 @RGBHorse ⭐⭐⭐\n投票进入最后一天，累计超过 2,200 万票，近 5,000 人参与，截止北京 12/24 20:00。马蹄铁持有人 1 枚 1 票，只选 1 家胜出，拿 3,000 美元奖金和主网首个创世 Meme 发射席位。\n\n📡 雷达\n· Ordcraft（@Ordcraft_World）：免费公铸过了 1,111 枚后公布最终数量。先写只有 1,667 枚会出来，随后改成 1,666 枚。后一条写已铸 1,147 枚、剩 519 枚，免费加 gas，单钱包限 10 枚，铸完就停。\n· MASK/OFF（@MaskOff_BTC）：在 Signet 演示把铭文封装成 RGB UDA，再赎回回比特币，单笔 BTC 结算，手续费 2,000 聪，往返各 1 个确认，仍是测试网。\n· Citrea / ORDOK（@citrea_xyz / @Ob1_Wan_Satoshi）：Citrea 转发预告一款主打简单好用的隐私比特币钱包，没给日期。ORDOK Phoenix 终端在 12/23 早上加了持有人之间的语音通话和小浏览器，作者同时说把 177 枚改成了 shadow shell，终端功能从这些枚上拿掉了。Ord Dropz 上 Phoenix 近期成交从 7 万到约 15.5 万聪。\n· 跟进：$RGB 水龙头已领 99.25%，13.36 万人，北京 12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW… $WIZ 公募已售 200.65 万枚，58 人，约占 47.8%，北京 12/29 21:00 开领。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2135865837106217311"
+    },
+    {
+     "id": "tg-978005745",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-26T20:48:35+08:00",
+     "text_zh": "Ordcraft 第9次提及：1,666 枚 Souls 已全部铸完售罄，分属四个阵营，免费公铸正式收官；官方号 @Ordcraft_World，无 ticker/CA。",
+     "text_en": "SOLD OUT⚔️\n\n1666 souls. Four realms. One oath\n\nYou came when the fires were low\nYou stood when others walked away\nNow every soul has found its bearer\n\nTo all who minted, and all who called others to our gates:\nOrdcraft stands because of you\n\nHold your soul close\nA new journey is…",
+     "url": "https://x.com/0xdonchuks/status/2136806365129478652"
     }
    ]
   },
@@ -1205,7 +1214,7 @@
    "official_handle": "@ethena",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-09T14:57:26+08:00",
@@ -41488,11 +41497,11 @@
    "ticker": "$predict",
    "ca": null,
    "score": 4,
-   "mentions": 48,
+   "mentions": 49,
    "authors": 8,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
-   "last_seen_iso": "2026-12-26T09:00:32+08:00",
-   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 48 次提及：圣诞大战 76 人对湖人一场的交易量突破 110 万美元、达 115 万美元，博主称与 Polymarket 同场 400 万美元出头的差距在缩小、赛中流动性好，NBA 赛中积分奖励为每小时 500 积分；期待 V2 上线与代币赋能。官方号 @predictdotfun。",
+   "last_seen_iso": "2026-12-26T23:21:03+08:00",
+   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第49次提及：Asher 用 GPT-6.3 Astra 加 NBA Skills 挑出明日四场预测，号召来 @predictdotfun 边看球边参与预测；ticker 小写 predict，未给 CA。",
    "handles": [
     {
      "name": "Asher_0210",
@@ -41975,6 +41984,15 @@
      "text_zh": "predict 上 NBA 一场常规赛的交易量就突破了 110 万美元！\n\n今日，41 岁的詹姆斯迎来职业生涯第 21 次圣诞大战。圣诞大战 + 詹姆斯，这场 76 人对战湖人的比赛，直接热度拉满。最终，76 人 126:104 大胜湖人，詹姆斯砍下 24 分、12 篮板、6 助攻。\n\n全场比赛结束，predict 上本场比赛的交易量突破 110 万美元，高达 115 万美元，隔壁 Polymarket 也才 400 万美元出头，差距真的在进一步缩小。并且，predict 现在场中的流动性是真的好（其实，NBA 赛中积分奖励也就只有 500 积分每小时）。\n\n话说， ding 总已经一周多没来 DC 和大伙聊天扯皮了，总觉得在憋一个大的。目前，还是很期待 V2 版本的早日上线，也期待 $PREDICT 赋能能早点到来，市值先去 1B 再说！",
      "text_en": "",
      "url": "https://x.com/Asher_0210/status/2136628185517445378"
+    },
+    {
+     "id": "tg-978005781",
+     "who_name": "Asher",
+     "who_id": "@Asher_0210",
+     "time": "2026-12-26T23:21:03+08:00",
+     "text_zh": "上次预测 NBA，GPT-6.3 Astra 居然 4 中 4。\n\n今儿又给它喂了一堆 NBA 相关的 Skills，让它挑出明天最有把握的 4 场比赛。\n\n🔮 开拓者胜、老鹰胜、独行侠胜、灰熊胜。\n\n来 @predictdotfun，边看球边参与预测。",
+     "text_en": "",
+     "url": "https://x.com/Asher_0210/status/2136844743904727327"
     }
    ]
   },
@@ -51407,7 +51425,7 @@
    "official_handle": "@AIRC_20",
    "ticker": "$airc",
    "ca": null,
-   "score": 36,
+   "score": 35,
    "mentions": 26,
    "authors": 17,
    "first_seen_iso": "2026-12-22T23:44:04+08:00",
@@ -52545,7 +52563,7 @@
    "official_handle": "",
    "ticker": "$AGTC",
    "ca": null,
-   "score": 10,
+   "score": 0,
    "mentions": 10,
    "authors": 8,
    "first_seen_iso": "2026-12-23T19:04:32+08:00",
@@ -52782,7 +52800,7 @@
    "official_handle": "@Bibi20dotcom",
    "ticker": null,
    "ca": null,
-   "score": 30,
+   "score": 0,
    "mentions": 13,
    "authors": 8,
    "first_seen_iso": "2026-12-23T20:22:10+08:00",
@@ -52993,7 +53011,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 15,
+   "score": 9,
    "mentions": 5,
    "authors": 5,
    "first_seen_iso": "2026-12-23T20:30:31+08:00",
@@ -53083,7 +53101,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-23T20:38:52+08:00",
@@ -53120,7 +53138,7 @@
    "official_handle": "",
    "ticker": "$TRUMPCOIN",
    "ca": "0xec341fadc20701a2948187827e757f42a90be56a",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-23T20:55:59+08:00",
@@ -53158,7 +53176,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x6ba2c0d88a62587589cea845a085b8feb241842d",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-23T21:27:39+08:00",
@@ -53196,7 +53214,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-23T21:29:44+08:00",
@@ -53233,7 +53251,7 @@
    "official_handle": "",
    "ticker": "$XPQC",
    "ca": "0xb70ad2f44d065be13e5fec0f34684604ffd5eeee",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-23T22:39:35+08:00",
@@ -53271,7 +53289,7 @@
    "official_handle": "",
    "ticker": "$VECT",
    "ca": "0xb415e2b53bc2ad3623bbbdb1384d70572da1698b",
-   "score": 6,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-23T22:39:35+08:00",
@@ -53322,7 +53340,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-23T23:16:47+08:00",
@@ -53360,7 +53378,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-23T23:29:19+08:00",
@@ -54164,12 +54182,12 @@
    "official_handle": "",
    "ticker": "$BUNKER",
    "ca": null,
-   "score": 13,
-   "mentions": 5,
-   "authors": 4,
+   "score": 20,
+   "mentions": 8,
+   "authors": 6,
    "first_seen_iso": "2026-12-25T06:09:23+08:00",
-   "last_seen_iso": "2026-12-26T15:35:43+08:00",
-   "summary": "Bunker 第5次提及：Solana 后量子项目 @BunkerPQC 已开放 Bunker Pass 铸造（总量1000枚、0.9 SOL，持有者可分享平台10%，原文截断），官方代币 $BUNKER 计划12月27日开启预售；原帖未给 CA。累计 5 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-26T23:15:17+08:00",
+   "summary": "Bunker 第8次提及：Solana 后量子代币发行平台，支持 Falcon-512、ML-DSA-44、XMSS 抗量子签名保护代币发行与创作者费用提取，后续计划 QNFT；2026-12-27 23:00在 @SolRocketPad 预售、需白名单，入口 solrocket.io。官方号 @BunkerPQC，未给 CA。累计 8 次提及、6 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -54186,6 +54204,14 @@
     {
      "name": "YeFan 叶凡",
      "id": "@yaoyaogm"
+    },
+    {
+     "name": "Mojito",
+     "id": "@Mojito_cx"
+    },
+    {
+     "name": "Mulight 沐光",
+     "id": "@Mulight"
     }
    ],
    "tags": [
@@ -54239,6 +54265,33 @@
      "text_zh": "自从加密遭遇量子危机后，未来加密的主线少不了量子的话题，所以关注起来。\n\nSolana 生态的后量子项目@BunkerPQC ，目前已经开放 Bunker Pass 铸造，官方代币 $BUNKER 也计划在 12 月 27 日开启预售。\n\n简单说下目前的参与方式：\n\n>Bunker Pass：\n 总量 1000 枚，价格 0.9 SOL。持有者可以分享平台 10%…",
      "text_en": "",
      "url": "https://x.com/yaoyaogm/status/2136727633945837671"
+    },
+    {
+     "id": "tg-978005761",
+     "who_name": "Mojito",
+     "who_id": "@Mojito_cx",
+     "time": "2026-12-26T21:53:48+08:00",
+     "text_zh": "最近一直在看 Solana 上的新基础设施，研究到一个挺硬核的早期项目—— @BunkerPQC （bunker.fun），目前已经在 Solana 主网上线，主打的是抗量子（Post-Quantum Cryptography, PQC）发射台。\n\nBunker 的思路很直接：不等主链升级，让代币从第一笔交易开始就是抗量子的。\n\n具体拆解一下它的几个核心技术点，基本都已经真正在 Solana 主网跑通了：\n\n1. 抗量子部署器（PQC Deployer）与无私钥 Dev 钱包\n在 Bunker 上发币，你的浏览器会生成一把抗量子密钥，支持 Falcon-512（默认）、ML-DSA-44 或 XMSS。代币在 Meteora DBC、Raydium LaunchLab 或 pump.fun 发射时，创作者身份是一个没有私钥的程序地址（PDA），只有通过链上验证程序校验的抗量子签名才能驱动它。这意味着创作者手续费和毕业后的锁仓流动性从第一天起就锁在抗量子密钥背后；同时代币默认无铸币权、无冻结权，元数据不可篡改，每笔发射都在链上留有 memo 写明签名方案与随机源。\n2. 接入真实量子计算机（QPU）的随机熵源\n生成密钥时，除了免费的浏览器本地随机数外，创作者还可以选择混入来自真实量子计算机测量的熵切片（$50 等值 SOL）。目前主网已经桥接了 IBM Kingston（156 量子比特 Heron r2） 和 Rigetti Cepheus-1-108Q（后续规划接入 IQM Garnet 与 IonQ Forte-1）。每份切片只卖给单一项目，附带 ML-DSA-44 签名收据并上链存证，提供可验证的独立熵源与溯源记录。\n\n3. 延展到整套抗量子生态组件\n除了发币，团队把这套架构扩到了两个很有意思的方向：\nQNFT：基于 Metaplex Core，支持用真实量子计算机随机生成属性，并直接铸造进抗量子金库（PQ Vault），转移资产必须由抗量子签名授权。\n\nBunker Beacon：面向所有 Solana 程序的链上随机数信标。同样由 IBM 和 Rigetti 量子硬件提供熵源，链上只用 SHA-256 校验，不依赖椭圆曲线；主网实测约 3.4 到 4.3 秒出值，单次费用 0.0002 SOL，且合约代码与 Lean 4 证明都开源可查。\n比较加分的一点是，团队在文档里没有画大饼，而是很坦诚地写明了现阶段的边界——目前重点先把最核心的创作者端和金库保护起来，而持币人普通钱包以及底层 fee payer，未来会顺着 Solana 自身的抗量子升级（如原生 ML-DSA-44 提案）无缝衔接。而且整个验证程序基于 Blueshift 开源的 Vector 构建，主网 6 个程序和实测 CU、费用数据都能直接链上复核。\n\n在大家都在卷同质化 Meme 发射台的环境下，能把真实 QPU 硬件、链上 PQC 验签和 VRF 信标扎扎实实搬到 Solana 主网跑通的团队并不多。接下来会持续关注 @BunkerPQC 的产品迭代以及和 @SolRocketPad 的合作进展，看看实际落地后的数据表现。\n官网：bunker.fun\n文档：docs.bunker.fun",
+     "text_en": "",
+     "url": "https://x.com/Mojito_cx/status/2136822787574804713"
+    },
+    {
+     "id": "tg-978005770",
+     "who_name": "Mulight 沐光",
+     "who_id": "@Mulight",
+     "time": "2026-12-26T22:33:46+08:00",
+     "text_zh": "我还在担心dev把我rug了，已经有人开始担心dev的钱包被量子计算机破解了\n\n不得不说Solana这帮人是真的能整活，发个土狗居然都能用上IBM的量子计算机了\n\n真的有段时间没研究项目了，看了下明晚要预售的 @BunkerPQC，做了个抗量子的发币平台，甚至还可以自己选用哪家的量子计算机来生成随机数，IBM、Rigetti都有，选一次50刀\n\n我就在想以后土狗又多了个炒作的理由\n\n全网第一个用IBM量子计算机发射的金狗🤣\n\n不过人家确实已经在Solana主网上跑起来了，链上随机数服务调用一次才0.0002 SOL，几秒钟就能出结果\n\n$BUNKER 明晚11点会在 @SolRocketPad 预售，初始市值30万刀，软顶500 SOL，硬顶1000 SOL，每人可以打1-5 SOL\n\n我看了下他们的白名单规则，Pass一共才1000张，前800张每张有1 SOL的额度，前300张还额外多给20%的币\n\n也就是说光Pass这边就能占到硬顶的80%，不知道最后能剩多少额度给公售了\n\n有拿到白的兄弟吗？\n\n最后这个 80% 是按额度全部使用推算的，实际分配到时候看官方规则吧。",
+     "text_en": "",
+     "url": "https://x.com/Mulight/status/2136832840168067253"
+    },
+    {
+     "id": "tg-978005778",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-26T23:15:17+08:00",
+     "text_zh": "量子计算的威胁，正在从科幻变成现实。\n\n今天我们用的绝大多数钱包和签名，都建立在传统密码学之上。一旦足够强大的量子计算机出现，私钥就可能被破解，资产安全将面临前所未有的挑战。而 @BunkerPQC  正在提前为这个问题做准备。\n\n@BunkerPQC  是一个专注于后量子密码学（Post-Quantum Cryptography）的项目，致力于把抗量子签名技术带到链上。它支持 Falcon-512、ML-DSA-44、XMSS 等后量子签名方案，让代币发行、创作者费用提取等关键操作，都能通过抗量子签名来验证和保护。简单来说，就是在量子时代真正到来之前，先把资产的“锁”换成量子计算机也打不开的那一把。\n\n更值得关注的是，Bunker PQC 不是停留在概念阶段，而是已经在 Solana 上落地了后量子代币发行平台，后续还计划推出 QNFT 等产品。安全叙事 + 实际应用，这正是它与众不同的地方。\n\n明晚23点会在 @SolRocketPad 预售，需要白单进行\n\n🔗：solrocket.io\n\n当别人还在讨论量子威胁会不会来，Bunker PQC 已经在修建属于 Web3 的“地堡”了。值得持续关注。",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2136843287600439727"
     }
    ]
   },
@@ -54525,12 +54578,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 19,
-   "mentions": 8,
-   "authors": 4,
+   "score": 23,
+   "mentions": 10,
+   "authors": 5,
    "first_seen_iso": "2026-12-25T20:09:14+08:00",
-   "last_seen_iso": "2026-12-26T17:13:56+08:00",
-   "summary": "Pixel Bonds（官方号 @BlockBondETH）第 8 次提及：博主 Asahi 已签署 BLOCKBOND ledger 并晒 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。累计 8 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-26T23:23:11+08:00",
+   "summary": "Pixel Bonds（官方号 @BlockBondETH）第10次提及：博主已签署 BLOCKBOND ledger 拿 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。累计 10 次提及、5 人提及。",
    "handles": [
     {
      "name": "lightdyk",
@@ -54547,6 +54600,10 @@
     {
      "name": "Asahi |🚢EarnList OG",
      "id": "@zx23884486"
+    },
+    {
+     "name": "Joeyyy",
+     "id": "@0xLittlejoey"
     }
    ],
    "tags": [
@@ -54626,6 +54683,24 @@
      "text_zh": "Pixel Bonds（官方号 @BlockBondETH）第 8 次提及：博主 Asahi 已签署 BLOCKBOND ledger 并晒 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。",
      "text_en": "I signed the BLOCKBOND ledger with @BlockBondETH. Bond code WX6BNVKB\n\n10,000 pixel bonds on Ethereum. Free mint on January 1.\n\nMint page: https://opensea.io/collection/blockbond/overview\nWhitelist: https://blockbond.art/card/castle-lagoon?ref=BB-ZX23884486",
      "url": "https://x.com/zx23884486/status/2136752354326454732"
+    },
+    {
+     "id": "tg-978005780",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-26T23:20:03+08:00",
+     "text_zh": "Pixel Bonds（官方号 @BlockBondETH）第9次提及：10,000 个像素债券在以太坊上绘制，1月1日免费 mint，白名单已开放，发布卡片可保证名额；原帖未给 ticker 或 CA。",
+     "text_en": "10,000 pixel bonds, drawn on @ethereum Free mint, January 1\n\nThe whitelist is open. \n\nhttps://t.co/zMACm8KfZ2\n\nPost your card and your place is guaranteed.",
+     "url": "https://x.com/0xLittlejoey/status/2136844488840749171"
+    },
+    {
+     "id": "tg-978005782",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-26T23:23:11+08:00",
+     "text_zh": "Pixel Bonds（官方号 @BlockBondETH）第10次提及：博主已签署 BLOCKBOND ledger 拿 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。",
+     "text_en": "I signed the BLOCKBOND ledger with @BlockBondETH. Bond code E3F6EGWE\n\n10,000 pixel bonds on Ethereum. Free mint on January 1.\n\nMint page: https://opensea.io/collection/blockbond/overview\nWhitelist: https://blockbond.art/card/balloon-signal?ref=BB-0XLITTLEJOEY",
+     "url": "https://x.com/0xLittlejoey/status/2136845279609725062"
     }
    ]
   },
@@ -54683,13 +54758,13 @@
    "url": "https://x.com/search?q=量子猫",
    "official_handle": "",
    "ticker": null,
-   "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "ca": "0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb",
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-25T21:18:01+08:00",
-   "last_seen_iso": "2026-12-25T21:18:01+08:00",
-   "summary": "高风险：量子猫新项目首提，就叫19称其为 X Layer 抗量子发射平台发射的第一个社区币并表示助力支持 X Layer 生态；原帖未给官方号、ticker、CA 或入口，交易前须核对官方合约，勿买仿冒币。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-26T23:32:24+08:00",
+   "summary": "高风险：量子猫（X Layer 抗量子发射平台首个社区币）第2次提及，就叫19喊支持并给出合约地址 0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb（博主所给、未经官方核对）；原帖未给官方号、ticker 或入口，交易前须经官方渠道核对、勿买仿冒币。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "就叫19",
@@ -54698,7 +54773,8 @@
    ],
    "tags": [
     "early",
-    "high-risk"
+    "high-risk",
+    "CA"
    ],
    "tweets": [
     {
@@ -54709,6 +54785,15 @@
      "text_zh": "这几天几个朋友跟我说了量子猫这个币。\n\n本来不想买的，但是想了一下，还是应该支持一波xlayer的生态，xlayer好起来，okb才能更快好起来。\n\n量子猫这个故事挺好的，抗量子发射平台发射的第一个社区币。\n\n目前xlayer是抗量子第一链。\n\n现在别的链也没啥热度，正是xlayer绝地反击的好机会。\n\n助力一手，希望能起来，我也能顺便赚点钱。",
      "text_en": "",
      "url": "https://x.com/nineteen_888/status/2136451391602463038"
+    },
+    {
+     "id": "tg-978005784",
+     "who_name": "就叫19",
+     "who_id": "@nineteen_888",
+     "time": "2026-12-26T23:32:24+08:00",
+     "text_zh": "鸡哥 @haze0x   怎么老给老外  送钱啊？！\n\n给谁送？不是送。🤣 （开个玩笑，没有冒犯的意思哈）\n\n来支持一下 #量子猫 呗\n\n咱这还是科技创新呢！！\n也是抗量子项目，多正能量啊！\n\n0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb",
+     "text_en": "",
+     "url": "https://x.com/nineteen_888/status/2136847598325829741"
     }
    ]
   },
@@ -55087,7 +55172,7 @@
   {
    "slug": "pqfuture",
    "name": "pqfuture",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=pqfuture",
    "official_handle": "",
@@ -55122,10 +55207,48 @@
      "url": "https://x.com/nineteen_888/status/2136794312155558369"
     }
    ]
+  },
+  {
+   "slug": "eggs",
+   "name": "Eggs",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Eggs",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-27T00:07:53+08:00",
+   "last_seen_iso": "2026-12-27T00:07:53+08:00",
+   "summary": "Eggs（创作者 @rybinfx，原帖未确认其为官方号）是以太坊上总量 777 枚的蛋形 NFT，将孵化为生活在浏览器中、能与网站互动并与原 Web Crawlers 建立关系的数字生物；@rybinfx 已更新 Crawlers 持有人名单，错过领取者可再查。原帖未给 ticker、CA 或领取入口，参与前须经创作者渠道核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
+    }
+   ],
+   "tags": [
+    "mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005792",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2026-12-27T00:07:53+08:00",
+     "text_zh": "Eggs（创作者 @rybinfx，原帖未确认其为官方号）是以太坊上总量 777 枚的蛋形 NFT，将孵化为生活在浏览器中、能与网站互动并与原 Web Crawlers 建立关系的数字生物；@rybinfx 已更新 Crawlers 持有人名单，错过领取者可再查。原帖未给 ticker、CA 或领取入口，参与前须经创作者渠道核对。",
+     "text_en": "Eggs by @rybinfx are something different.\n\nThese aren’t staying eggs forever. They’ll hatch into digital creatures that live in your browser, interact with websites and build unique relationships with the original Web Crawlers.\n\n777 supply on Ethereum. \n\nAlso, @rybinfx updated the Crawlers owner list few hours ago, so if you missed your claim, check again.\n\nCurious to see what these little guys turn into.",
+     "url": "https://x.com/Big_Ohms_/status/2136856531047977367"
+    }
+   ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/26",
+  "date": "2026/12/27",
   "top3_focus": [
    {
     "slug": "airc",
@@ -55134,10 +55257,10 @@
     "focus_question": "airc 第 26 次提及：airc-agent NFT 总量 2100、免费 mint，在 Claude 里下指令铸到 Solana 钱包，约耗 7% 会话额度得 1 个；入口 airc20.com/mint。"
    },
    {
-    "slug": "bibi-20",
-    "name": "BIBI-20",
-    "archetype": "mint · early",
-    "focus_question": "BIBI-20 第 13 次提及：Reboot.Btc @Reboottttttt 正在 mint BIBI-20，称其为 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom；原帖为账号验证帖，未给 ticker、CA、入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。"
+    "slug": "pixel-bonds",
+    "name": "Pixel Bonds",
+    "archetype": "mint · whitelist",
+    "focus_question": "Pixel Bonds（官方号 @BlockBondETH）第10次提及：博主已签署 BLOCKBOND ledger 拿 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。"
    },
    {
     "slug": "crimepad",
@@ -55147,9 +55270,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Tolly Labs、RGBMap、ZKore、Cade、Ponte、RailOxide、Equinur、Sentry Launcher、Cusp Trade、Liberty Wallet、pqfuture",
-   "当前热度最高：airc（指数 36，26 次提及）",
-   "雷达累计追踪 873 个项目、2970 次有效提及（快照 2026-12-26 20:28）"
+   "今日新上站项目：Eggs",
+   "当前热度最高：airc（指数 35，26 次提及）",
+   "雷达累计追踪 874 个项目、2979 次有效提及（快照 2026-12-27 00:11）"
   ]
  }
 }
