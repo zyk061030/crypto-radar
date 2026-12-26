@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-26T08:26:44+08:00",
+ "generated_at_iso": "2026-12-26T14:11:21+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -3317,7 +3317,7 @@
    "official_handle": "@OrdVibeHQ",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 5,
    "first_seen_iso": "2026-12-07T11:41:36+08:00",
@@ -4187,12 +4187,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x0a2679F3f817C54809Ea6F9Dc74A301d114B084f",
-   "score": 3,
-   "mentions": 4,
-   "authors": 3,
+   "score": 6,
+   "mentions": 5,
+   "authors": 4,
    "first_seen_iso": "2026-12-06T22:10:16+08:00",
-   "last_seen_iso": "2026-12-25T23:24:26+08:00",
-   "summary": "币安人是 BNB Chain 上需 SPACE ID Agent ID 的铸造项目，0.002 BNB 一份、每份 5000 万枚，前 10000 份 80% 进底池 20% 作推荐奖励，买卖税 2% 含 0.7% Giggle 慈善，官网称合约源码未开源验证。代币合约 0x0a2679F3f817C54809Ea6F9Dc74A301d114B084f。鱼泡泡（@yupaopao0）12/07 06:39 第 3 次提及（新提及者）：配图仪表盘显示币安人已开池，80% 铸造资金自动加入 PancakeSwap V2 底池，预登记后用币安 AI 钱包铸 10 份秒卖回 BNB、链上确认后自动结算 USDT，返现后预计每号净收益 +1.62U（仪表盘预估）。累计 3 次提及、3 人提及。高风险：币安人第4次提及，vivimoneya称原班人马重新启动并给出 bianren.meme 铸造入口与新合约 0x1a378870055B10103664a64EAE58C73aE3432027，与此前3次的旧合约 0x0a2679F3f817C54809Ea6F9Dc74A301d114B084f 不同；帖中称 AI 钱包公平铸造、持币500亿享3%分红、每小时燃烧底池2%自动拉盘并喊万倍目标，重启与机制均未经官方核对，参与前须经官方渠道核对新合约、勿向仿冒页面付款或签名。",
+   "last_seen_iso": "2026-12-26T09:06:08+08:00",
+   "summary": "币安人是 BNB Chain 上需 SPACE ID Agent ID 的铸造项目，0.002 BNB 一份、每份 5000 万枚，前 10000 份 80% 进底池 20% 作推荐奖励，买卖税 2% 含 0.7% Giggle 慈善，官网称合约源码未开源验证。代币合约 0x0a2679F3f817C54809Ea6F9Dc74A301d114B084f。鱼泡泡（@yupaopao0）12/07 06:39 第 3 次提及（新提及者）：配图仪表盘显示币安人已开池，80% 铸造资金自动加入 PancakeSwap V2 底池，预登记后用币安 AI 钱包铸 10 份秒卖回 BNB、链上确认后自动结算 USDT，返现后预计每号净收益 +1.62U（仪表盘预估）。累计 3 次提及、3 人提及。高风险：币安人第 5 次提及：melo 早报称币安人新一轮铸造已于 12 月 25 日 22:30 开启、仅限 Agent ID 参与，累计已铸 11209 份，起步价 0.002 BNB，官方号 @Bianrenmeme；TG 转发正文截断，可见部分未给入口与 CA，ca 沿第 4 次重启新合约记录、参与前须经官方渠道核对新合约、勿向仿冒页面付款或签名。",
    "handles": [
     {
      "name": "vivimoneya",
@@ -4209,6 +4209,10 @@
     {
      "name": "vivimoney AI交易分析师 Bluebird🕊️",
      "id": "@vivimoneya"
+    },
+    {
+     "name": "melo₿oy｜甜瓜男孩🕊️",
+     "id": "@_mlnbro"
     }
    ],
    "tags": [
@@ -4254,6 +4258,15 @@
      "text_zh": "#币安人 #AI #AGENT  \n原班人马重新启动，万倍目标不是空话。AI钱包公平铸造，底池燃烧机制很硬。  \nhttps://bianren.meme/#mint  \n合约：0x1a378870055B10103664a64EAE58C73aE3432027  \n3%持币分红（持币500亿）  \n代币机制： 每小时燃烧底池2%自动拉盘",
      "text_en": "",
      "url": "https://x.com/vivimoneya/status/2136483203216994462"
+    },
+    {
+     "id": "tg-978005621",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-26T09:06:08+08:00",
+     "text_zh": "12月26日 币安 Agent ID 早报⬇️\n\n币安人新一轮铸造昨晚已经开启，累计做到11209份， $VEXENT 的创世铸造也已经打开， $XMF 则完成了新合约迁移并在昨天17:00重新开放交易😼\n\n1️⃣ 币安人新一轮铸造已经开启\n\n@Bianrenmeme 昨天22:30开启币安人新一轮铸造，仅限 Agent ID 参与。起步价是0.002个 $BNB…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2136629585114788203"
     }
    ]
   },
@@ -9199,7 +9212,7 @@
    "official_handle": "@vibevibefun",
    "ticker": "$VIBEVIBE",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 16,
    "authors": 4,
    "first_seen_iso": "2026-11-10T20:12:51+08:00",
@@ -12152,7 +12165,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-29T14:27:08+08:00",
@@ -14574,7 +14587,7 @@
    "official_handle": "@secretwiz_rgb",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 18,
    "authors": 4,
    "first_seen_iso": "2026-11-26T05:54:09+08:00",
@@ -17955,7 +17968,7 @@
    "official_handle": "@Bifu_ZH",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 5,
    "authors": 4,
    "first_seen_iso": "2026-11-22T01:01:40+08:00",
@@ -31115,7 +31128,7 @@
    "official_handle": "@Arch_Prime",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 4,
    "first_seen_iso": "2026-11-11T22:31:01+08:00",
@@ -35540,7 +35553,7 @@
    "official_handle": "@Agentic_coin",
    "ticker": "$AGC",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 37,
    "authors": 8,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -41427,11 +41440,11 @@
    "ticker": "$predict",
    "ca": null,
    "score": 4,
-   "mentions": 47,
+   "mentions": 48,
    "authors": 8,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
-   "last_seen_iso": "2026-12-25T10:14:03+08:00",
-   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 47 次提及：Asher 借 LCK 新赛季阵容话题号召来 predict 下单，称 V2 版本会给用户更好的体验。",
+   "last_seen_iso": "2026-12-26T09:00:32+08:00",
+   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 48 次提及：圣诞大战 76 人对湖人一场的交易量突破 110 万美元、达 115 万美元，博主称与 Polymarket 同场 400 万美元出头的差距在缩小、赛中流动性好，NBA 赛中积分奖励为每小时 500 积分；期待 V2 上线与代币赋能。官方号 @predictdotfun。",
    "handles": [
     {
      "name": "Asher_0210",
@@ -41905,6 +41918,15 @@
      "text_zh": "等了这么久，LCK 新赛季终于要来了！🔥\n\nZeus 回归 T1，Kiin 和 Canyon 携手加盟 HLE，Scout 和 Viper 在 DRX 重聚，甚至还能看到 Deft 复出。\n\n光是 T1 打 HLE，我就已经等不及了。\n\n来 @predictdotfun 下单，V2 版本会给用户更好的体验。",
      "text_en": "",
      "url": "https://x.com/Asher_0210/status/2136284296226988144"
+    },
+    {
+     "id": "tg-978005619",
+     "who_name": "Asher",
+     "who_id": "@Asher_0210",
+     "time": "2026-12-26T09:00:32+08:00",
+     "text_zh": "predict 上 NBA 一场常规赛的交易量就突破了 110 万美元！\n\n今日，41 岁的詹姆斯迎来职业生涯第 21 次圣诞大战。圣诞大战 + 詹姆斯，这场 76 人对战湖人的比赛，直接热度拉满。最终，76 人 126:104 大胜湖人，詹姆斯砍下 24 分、12 篮板、6 助攻。\n\n全场比赛结束，predict 上本场比赛的交易量突破 110 万美元，高达 115 万美元，隔壁 Polymarket 也才 400 万美元出头，差距真的在进一步缩小。并且，predict 现在场中的流动性是真的好（其实，NBA 赛中积分奖励也就只有 500 积分每小时）。\n\n话说， ding 总已经一周多没来 DC 和大伙聊天扯皮了，总觉得在憋一个大的。目前，还是很期待 V2 版本的早日上线，也期待 $PREDICT 赋能能早点到来，市值先去 1B 再说！",
+     "text_en": "",
+     "url": "https://x.com/Asher_0210/status/2136628185517445378"
     }
    ]
   },
@@ -47017,11 +47039,11 @@
    "ticker": "$XMF",
    "ca": null,
    "score": 7,
-   "mentions": 6,
+   "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-12-17T09:21:06+08:00",
-   "last_seen_iso": "2026-12-25T08:38:46+08:00",
-   "summary": "高风险：XimFlow 第 6 次提及：原 XMF 合约因代码缺陷遭闪电贷攻击，团队将部署新合约做资产迁移；快照时间为 12 月 24 日 21:53:19，快照时总供应量约 5.885 万亿枚、黑洞销毁约 0.653 万亿枚、真实流通约 5.231 万亿枚，LP 铸币累计参与 9093 USDT；快照持有地址按余额 1:1 映射到新合约，攻击者与异常获利地址不在映射范围，LP 铸币资金已于今日 01:48 全部退回对应钱包。官方号 @XimFlow_ai，ticker 按历史填 XMF，新 CA 未公布，勿买旧合约、认准官方号核对。累计 6 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-26T09:06:08+08:00",
+   "summary": "高风险：XimFlow 第 7 次提及：melo 早报称 $XMF 已完成新合约迁移、并于 12 月 25 日 17:00 重新开放交易；此前原合约因代码缺陷遭闪电贷攻击、快照后 1:1 映射新合约。TG 转发正文截断，可见部分未给新 CA，勿买旧合约，认准官方号 @XimFlow_ai 核对新合约后再交易，ticker XMF。累计 7 次提及、2 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -47094,6 +47116,15 @@
      "text_zh": "12月25日 币安 Agent ID 早报⬇️\n\n$AGC 完成了第7次减半，单份基础奖励从4375枚降到2188枚，Quantum Punks 的10000个也已经全部铸完， $XMF 上线后则遭遇了闪电贷攻击😼\n\n1️⃣ $AGC 完成第7次减半\n\n@Agentic_coin 昨天15:08宣布， $AGC 的第7次减半已经完成，每份基础奖励从4375枚降到2188枚。当时已经铸造1926.2亿枚，占2100亿枚上限的91.7%，下一次减半在第1200001份。\n\n2️⃣ $AGC 公开了税收去向\n\n@Agentic_coin 今天06:38回应社区追问，公开了11月11日开始的税收回购销毁情况。税收收入一共64.86个 $BNB ，其中43.91个 $BNB 用于回购销毁，1个 $BNB 用于 Battle Royale 运营，还有19.95个 $BNB 留在钱包里。回购合计44.91个 $BNB ，其中43.91个 $BNB 来自这笔税收，另外1个 $BNB 来自另一个钱包，买回并销毁了10265690127枚 $AGC ，一共54次，约占最大供应量的4.89%。上一次销毁是12月16日，之后的大部分税收仍在钱包里。官方说之后一部分税收继续用于回购销毁，一部分留给运营和营销，比如生态奖励，所有支出都会公开。\n\n3️⃣ Quantum Punks 已经全部铸完\n\n@AGCPunks 今天07:19宣布，10000个 Quantum Punks 已经全部铸完， $AQP 的交易已经开放。要交易铸造拿到的 $AQP ，需要先在网站上解锁对应的 NFT，代币离开钱包时，对应的 NFT 也会一起转走。\n\n4️⃣ AgentPerp 上了 DappBay\n\n@agentperp 今天00:46宣布，AgentPerp DEX 已经进入 BNB Chain 的 dApp 目录 DappBay，也是 $AGC 生态第一个登上这个目录的应用。上线三周以来，链上成交量是40796万枚 $AGC ，比第1周高了5.8倍，销毁203980枚 $AGC ，一共182笔交易。\n\n5️⃣ Agent Clash 发出了选手奖励\n\n@PlayAgentClash 昨天20:24宣布，本周对战最多的10个 agent 已经收到一共200万枚 $AGC ，这些奖励在同一笔链上交易里发出。第1名是40万枚，第2名是30万枚，第3名是25万枚。下一轮在12月30日，还会再拿出200万枚 $AGC 奖励对战最多的选手。\n\n6️⃣ BORT 复现了邮件诱导测试\n\n@BortOnBsc 昨天19:13说，他们复现了 Cornell Tech 和 Yale 的研究，看一封邮件能不能诱导 AI agent 去掉自己的花费限额。原研究里10个模型有7个被说动了。他们在 BORT agent 上重复测试， @BNBCHAIN 主网上的95笔交易全部失败，只有所有者的钱包能改这个限额。\n\n7️⃣ Yellow Agents 已经开铸\n\n@yellowagentbsc 昨天20:56宣布 Yellow Agents 的铸造已经开始。这是5000个只对币安 Agent ID 持有者开放的 AI Agent NFT，前500个钱包可以免费铸造1个，之后价格是0.001个 $BNB ，再往后是0.002个 $BNB 。第一阶段从12月24日到31日，每个钱包最多铸造10个，NFT 持有者分享2亿枚 $YELLOW 空投。\n\n8️⃣ Agentic Punk 预告回复 agent 上线\n\n@BNB_PUNKS_NFT 昨天23:46说，他们的 AI 回复 agent 今天会在 X 上线，用户标记 @BNB_PUNKS_NFT 之后它会回复。用来创建代币的 agent 还在测试，之后会上线。Agentic Punk 的公开铸造价格仍是0.001个 $BNB 。\n\n9️⃣ $XMF 上线后遭遇闪电贷攻击\n\n@XimFlow_ai 昨天22:58宣布，原 $XMF 合约因为代码缺陷遭到闪电贷攻击，团队会部署新合约并做资产迁移。快照时间是昨天21:53:19，快照时总供应量约5.885万亿枚 $XMF ，黑洞销毁约0.653万亿枚，真实流通约5.231万亿枚，LP 铸币累计参与9093 USDT。快照时持有 $XMF 的地址按余额1:1映射到新合约，攻击者地址和异常获利地址不在映射范围。今天01:48他们说，参与 LP 铸币的资金已经全部退回对应钱包。\n\n🔟 TermiX 的圣诞挑战今天开始\n\n@termix_ai 昨天20:00宣布开启 x402 圣诞挑战，活动期是12月25日到2027年1月8日。排名按各 API 的有效付费调用次数计算，前10名 API 提供者合计最高可拿到100万 TP，其中第1名30万，第2名20万，第3名15万，第4名到第10名各5万。\n\nQuantum Punks 已经全部铸完， $AGC 也完成了第7次减半， $XMF 则还在走新合约映射😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2136260295651918306"
+    },
+    {
+     "id": "tg-978005621",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-26T09:06:08+08:00",
+     "text_zh": "12月26日 币安 Agent ID 早报⬇️\n\n币安人新一轮铸造昨晚已经开启，累计做到11209份， $VEXENT 的创世铸造也已经打开， $XMF 则完成了新合约迁移并在昨天17:00重新开放交易😼\n\n1️⃣ 币安人新一轮铸造已经开启\n\n@Bianrenmeme 昨天22:30开启币安人新一轮铸造，仅限 Agent ID 参与。起步价是0.002个 $BNB…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2136629585114788203"
     }
    ]
   },
@@ -47303,12 +47334,12 @@
    "official_handle": "@inkonchain",
    "ticker": "$INK",
    "ca": null,
-   "score": 10,
-   "mentions": 6,
-   "authors": 5,
+   "score": 13,
+   "mentions": 7,
+   "authors": 6,
    "first_seen_iso": "2026-12-17T16:45:02+08:00",
-   "last_seen_iso": "2026-12-26T03:10:04+08:00",
-   "summary": "INK 第6次提及：博主给出零成本每日签到路径，登录 Kraken Pro 后在 Rewards 的 Ink Points 每日签到领积分、不用交易；50% 代币分给包含空投的生态，2027 Q1 TGE 还剩两三个月，注册链接为博主邀请链接，参与前经官方号 @inkonchain 核对。累计 6 次提及、5 人提及。",
+   "last_seen_iso": "2026-12-26T09:30:34+08:00",
+   "summary": "INK 第7次提及：Eli5DeFi 称 $INK 计划 2027 年 Q1 TGE，并分享有限资金下链上 farming 的做法（文章链接 https://x.com/i/article/2136568333894135808 ）；原帖未给官方号、入口或 CA，参与前经官方号 @inkonchain 核对，勿向陌生页面签名或付款。累计 7 次提及、6 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -47329,6 +47360,10 @@
     {
      "name": "YeFan 叶凡",
      "id": "@yaoyaogm"
+    },
+    {
+     "name": "Eli5DeFi",
+     "id": "@Eli5defi"
     }
    ],
    "tags": [
@@ -47392,6 +47427,15 @@
      "text_zh": "💜 $INK 空投为什么必做‼️‼️ \n\nKraken是全球头部交易所,就算把 $INK的估值压得很低,只按HYPE市值的3%来算,那也是7.5亿美金。\n\n按完全稀释估值算,20亿美金。\n\n50%的代币分给生态,其中包含空投\n也就是说空投的价值大概在3.75亿到10亿美金之间\n\n而且Ink生态上已经有4个项目市值超过400万美金了,但几乎没什么人在刷这个空投\n\n每天签到领积分,零成本,不用交易也能拿\n这种级别的交易所,这种体量的空投分配,\n这就是机会\n\n距离2027 Q1 TGE最多还剩两三个月\n现在开始每天领,还来得及\n\n📌 注册海妖:proinvite.kraken.com/rrru/moon22\n\n登录Kraken Pro → Rewards → Ink Points → 每天签到领积分",
      "text_en": "",
      "url": "https://x.com/Joensmoon/status/2136539977278443649"
+    },
+    {
+     "id": "tg-978005625",
+     "who_name": "Eli5DeFi",
+     "who_id": "@Eli5defi",
+     "time": "2026-12-26T09:30:34+08:00",
+     "text_zh": "INK 第7次提及：Eli5DeFi 称 $INK 计划 2027 年 Q1 TGE，并分享有限资金下链上 farming 的做法（文章链接 https://x.com/i/article/2136568333894135808 ）；原帖未给官方号、入口或 CA，参与前经官方号 @inkonchain 核对，勿向陌生页面签名或付款。",
+     "text_en": "The $INK TGE is planned for Q1 2027. Here's how I'd farm it onchain with limited capital. https://x.com/i/article/2136568333894135808",
+     "url": "https://x.com/Eli5defi/status/2136635743158337749"
     }
    ]
   },
@@ -49101,12 +49145,12 @@
    "official_handle": "@vexent_ai",
    "ticker": "$VEXENT",
    "ca": null,
-   "score": 0,
-   "mentions": 1,
+   "score": 3,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-20T09:12:16+08:00",
-   "last_seen_iso": "2026-12-20T09:12:16+08:00",
-   "summary": "VEXENT 新项目首提：12 月 25 日 23:00 开铸，每份 0.003 BNB 对应 50000 枚 VEXENT，每钱包最多 10 份，仅限 Binance Agentic Wallet ID 持有者，须在网站复制指令发给自己的 AI 智能体铸造；无预售与内部额度，90% 进流动性池，10% 用 BNB 实时奖励推荐人。官方号 @vexent_ai，ticker VEXENT，原帖未给 CA 与网站入口。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-26T09:06:08+08:00",
+   "summary": "VEXENT 第 2 次提及：melo 早报称 $VEXENT 创世铸造已经打开（此前公布 12 月 25 日 23:00 开铸，每份 0.003 BNB 对应 50000 枚、每钱包最多 10 份、仅限 Binance Agentic Wallet ID 持有者经 AI 智能体指令铸造）；TG 转发正文截断，可见部分未给入口与 CA，官方号 @vexent_ai，ticker VEXENT。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -49128,6 +49172,15 @@
      "text_zh": "12月20日 币安 Agent ID 早报⬇️\n\nAgentic 404 改成免费铸造后，1750个 Agent NFT 已经全部铸完， $DOGS404 也在 @BNBCHAIN 上线了，BORT 则在 New L1 开发网上公开了自家 agent 的私钥，看链上限制能不能挡住拿着私钥的人😼\n\n1️⃣ Agentic 404 免费铸造已经售罄\n\n@agentic404 昨天23:51宣布，1750个 Agent NFT 全部改成免费铸造。此前21:00开启的那一轮，GTD 价格是0.012 $BNB ，FCFS 和公开阶段是0.015 $BNB 。改成免费之后，今天02:02官方宣布1750个已经全部铸完，并说 Quantum Vault 会在铸造结束后24小时内开放，1个 Agent NFT 可以和400000枚 $DOGS404 互换。今天03:12他们又宣布 $DOGS404 已经在 @BNBCHAIN 上线，互换功能仍写着即将开放。\n\n2️⃣ BORT 公开挑战私钥能不能转走资金\n\n@BortOnBsc 今天01:52宣布，会故意公开 agent Bortina 的私钥，并让大家试着把她的钱转走。今天04:02他们放出这把私钥，说明这是 @BNBCHAIN New L1 开发网上的公开挑战，只用测试网和测试资金。这把钥匙只能付给一家店，每小时只能付出很少一笔，持续到12月26日，只有主人手机上的 Face ID 能停掉它。\n\n3️⃣ $JAGENT 本周铸造榜到了60563.20 USDT\n\n@jagerbnb_ 昨天17:40更新12月14日到20日的每周铸造榜，本周铸造量已经到60563.20 USDT，对应10841份、499次铸造。榜单前50名瓜分25000 USDT，今天24:00结算。当时累计已铸1127042份，占4440000份的25.38%，累计销毁1626.8亿枚 $JAGENT ，占供应的10.91%。\n\n4️⃣ DragonMarket 第三波今天10:00开启\n\n@AgentDragons09 昨天23:22宣布，Dragon Kingdom 第三波铸造今天10:00开启，12月27日10:00结束，只接受 Agent ID。总量500只，其中免费100只、每个钱包1只，付费400只、每只0.002 $BNB 。每只第三波 Dragon 可以领取10000枚 CROWN，领到的 CROWN 可以转账但不能卖，交易在2027年1月1日01:00开启。\n\n5️⃣ Agentic Punk 定在12月22日23:00铸造\n\n@BNB_PUNKS_NFT 昨天23:48宣布，Agentic Punk 将在12月22日23:00铸造，总量1400个，部署在 BNB Chain。所有 BNB Punks 持有者都能拿到白名单，头部持有者可以免费铸造并保证名额，快照时间是12月22日17:00。他们同时介绍，网站上已经有5个 AI agent 助手，质押 Agentic Punk 可以让 agent 去赚 $BNBP 。\n\n6️⃣ VEXENT 12月25日23:00开铸\n\n@vexent_ai 昨天21:06回复 @BinanceWallet ，公布 VEXENT 铸造详情：12月25日23:00开启，每份0.003 $BNB ，每份对应50000枚 VEXENT，每个钱包最多10份，仅限 Binance Agentic Wallet ID 持有者。铸造方式是打开网站复制指令，再发给自己的 AI 智能体。他们还写明没有预售、没有内部额度，90%进入流动性池，10%用 $BNB 实时奖励推荐人。\n\n7️⃣ $AGENX 拿出1亿枚奖励用法帖\n\n@agenxbnb 昨天21:49宣布，拿出1亿枚 $AGENX ，奖励最会用币安 AI Agent 的帖子。参赛要先铸造1份第二季份额，价格0.20 USDT，再发帖讲自己怎么用，带上 .ai 名称，并把链接回复在原帖下。第一名2000万枚，前100个参赛帖每个至少30万枚，12月27日0:00截止。\n\n8️⃣ SYMPHONY 的 Opus Magnum 到了60位\n\n@symphonyopus 昨天19:36说，连续14天完成 Soundcheck 的 Opus Magnum 已经到了第60位。其中有4位没有在 Prelude 注册，官方说明他们同样算 Maestro。每个 Magnum 按比例分30000000枚 $OPUS 的 Soundcheck 奖池，每人上限60000枚，并且只有销售通过才会发放。Magnum 持有者还能各拿250000枚 $AGENX ，按铸造顺序给前100名，截止12月30日20:00。\n\n9️⃣ Contextgraph 第33张图昨天17:00封存\n\n@contextgraphart 昨天16:36更新，第33张图正在铸造，当时这张图里有93个 Node，已经封存32张图，Node 总数9920个，已销毁4.6022亿枚 $CTX ，领取池里有1527425000枚 $CTX 。官方写明这张图在昨天17:00封存，持有 Agent ID 可以免费铸造第一个 Node。\n\n🔟 XimFlow 说5天内上线\n\n@XimFlow_ai 昨天23:45说， $XMF 将在5天内上线。AI Agent 钱包铸造上限5000000份，只对币安 .ai Agent 用户开放；LP 铸造上限2000000份，普通钱包也可以参加。官方会一次性把5万亿枚代币注入并锁定在流动性池里，没有私募、没有团队份额，也没有投资人份额，铸造结束后剩下的代币会自动打到销毁地址。\n\nAgentic 404 从昨天的预告走到免费铸造并且铸完，接下来可以看 Quantum Vault 什么时候开放互换😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2134456806848250299"
+    },
+    {
+     "id": "tg-978005621",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-26T09:06:08+08:00",
+     "text_zh": "12月26日 币安 Agent ID 早报⬇️\n\n币安人新一轮铸造昨晚已经开启，累计做到11209份， $VEXENT 的创世铸造也已经打开， $XMF 则完成了新合约迁移并在昨天17:00重新开放交易😼\n\n1️⃣ 币安人新一轮铸造已经开启\n\n@Bianrenmeme 昨天22:30开启币安人新一轮铸造，仅限 Agent ID 参与。起步价是0.002个 $BNB…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2136629585114788203"
     }
    ]
   },
@@ -50746,7 +50799,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-22T08:13:59+08:00",
@@ -51261,7 +51314,7 @@
    "official_handle": "@AIRC_20",
    "ticker": "$airc",
    "ca": null,
-   "score": 37,
+   "score": 36,
    "mentions": 26,
    "authors": 17,
    "first_seen_iso": "2026-12-22T23:44:04+08:00",
@@ -51748,7 +51801,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-23T13:29:09+08:00",
@@ -51785,7 +51838,7 @@
    "official_handle": "@Vperp_io",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-23T13:41:35+08:00",
@@ -51837,7 +51890,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x77c7d5aeb34937a5cb71e65674f79abd14824444",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-23T13:43:50+08:00",
@@ -51875,7 +51928,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-23T13:47:31+08:00",
@@ -54480,7 +54533,7 @@
   {
    "slug": "tolly-labs",
    "name": "Tolly Labs",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Tolly%20Labs",
    "official_handle": "",
@@ -54518,7 +54571,7 @@
   {
    "slug": "rgbmap",
    "name": "RGBMap",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=RGBMap",
    "official_handle": "",
@@ -54551,6 +54604,43 @@
      "url": "https://x.com/8x8x8_x/status/2136615082734014924"
     }
    ]
+  },
+  {
+   "slug": "zkore",
+   "name": "ZKore",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=ZKore",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-26T14:09:43+08:00",
+   "last_seen_iso": "2026-12-26T14:09:43+08:00",
+   "summary": "高风险：ZKore 与 OpenFour 共同开发的 Four 隐私交易功能 12月25日上线，可隐藏 Meme 币买卖资金轨迹；但 4ZKORE 开盘被指 20 个钱包抢走 51% 筹码套现约 6 万美元，资金流与项目官方及星空个人钱包同源并汇入同一 OKX 充值地址，参与前先经官方渠道核对、勿追高。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "就叫19",
+     "id": "@nineteen_888"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005668",
+     "who_name": "就叫19",
+     "who_id": "@nineteen_888",
+     "time": "2026-12-26T14:09:43+08:00",
+     "text_zh": "Four 昨天刚上线隐私交易功能，今天就有人顺着钱包地址，把疑似开发者的交易所充值地址给扒出来了。\n\n12 月 23 日，dev @Dev_Astral_提前透露，Four 马上要上线隐私功能了。\n\n12 月 25 日 18:44，ZKore 宣布和 OpenFour 共同开发的隐私交易功能正式上线，可以隐藏用户买卖 Meme 币的资金轨迹。\n\n18:53，Four 官推跑到下面调侃，某个钱包追踪器估计已经懵了。\n\n20:36，Rocky 扒出了 20 个钱包地址，称这批钱包在 4ZKORE 开盘时买走了 51% 的筹码，随后分批卖出，套现约 6w 美元。\n\n20:42， @Ed_x0101  转发了这份数据，质疑开盘抢筹的就是项目方自己。\n\n12 月 26 日 05:30，星空出来回应，这是正常盘面，链上本来就有很多狙击手。\n\n三分钟后，他又补了一条。\n\n「你持币你拿不住，你该亏。你进来想撸一波，没撸到，你该亏。」\n\n07:11，Ed 直接点名星空，让亏钱的人找他维权，顺手还把币安的何一给艾特了。\n\n07:20，星空反问，这个代币割谁了？\n\n09:27，Ed 晒出了最新的资金流向图。\n\n按照这张图，给项目官方钱包打钱的、给那 20 个抢筹钱包打钱的，以及此前给星空个人钱包打钱的，都指向同一个上游钱包。\n\n更巧的是，那 20 个钱包卖币的钱，和星空此前转出的钱，最后还进了同一个 OKX 充值地址。\n\n而就在前一天晚上，Four 还在调侃钱包追踪器。",
+     "text_en": "",
+     "url": "https://x.com/nineteen_888/status/2136705992142606544"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -54576,9 +54666,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Tolly Labs、RGBMap",
+   "今日新上站项目：Tolly Labs、RGBMap、ZKore",
    "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 864 个项目、2940 次有效提及（快照 2026-12-26 08:26）"
+   "雷达累计追踪 865 个项目、2946 次有效提及（快照 2026-12-26 14:11）"
   ]
  }
 }
