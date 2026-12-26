@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-26T20:04:39+08:00",
+ "generated_at_iso": "2026-12-26T20:28:53+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -52545,7 +52545,7 @@
    "official_handle": "",
    "ticker": "$AGTC",
    "ca": null,
-   "score": 13,
+   "score": 10,
    "mentions": 10,
    "authors": 8,
    "first_seen_iso": "2026-12-23T19:04:32+08:00",
@@ -52782,7 +52782,7 @@
    "official_handle": "@Bibi20dotcom",
    "ticker": null,
    "ca": null,
-   "score": 35,
+   "score": 30,
    "mentions": 13,
    "authors": 8,
    "first_seen_iso": "2026-12-23T20:22:10+08:00",
@@ -52955,7 +52955,7 @@
    "official_handle": "@onfuzzyio",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-23T20:28:37+08:00",
@@ -55149,7 +55149,7 @@
   "overnight_changes": [
    "今日新上站项目：Tolly Labs、RGBMap、ZKore、Cade、Ponte、RailOxide、Equinur、Sentry Launcher、Cusp Trade、Liberty Wallet、pqfuture",
    "当前热度最高：airc（指数 36，26 次提及）",
-   "雷达累计追踪 873 个项目、2970 次有效提及（快照 2026-12-26 20:04）"
+   "雷达累计追踪 873 个项目、2970 次有效提及（快照 2026-12-26 20:28）"
   ]
  }
 }
