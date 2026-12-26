@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-27T00:34:00+08:00",
+ "generated_at_iso": "2026-12-27T06:35:54+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -101,7 +101,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 2,
    "first_seen_iso": "2026-12-10T21:06:39+08:00",
@@ -769,7 +769,7 @@
    "official_handle": "@Ordcraft_World",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 9,
    "authors": 2,
    "first_seen_iso": "2026-12-10T00:22:55+08:00",
@@ -42052,7 +42052,7 @@
    "official_handle": "@ShieldedNaka",
    "ticker": "$SHNAKAS",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-11-07T12:00:00+08:00",
@@ -43177,12 +43177,12 @@
    "official_handle": "@XLayerOfficial",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 3,
-   "authors": 2,
+   "score": 6,
+   "mentions": 4,
+   "authors": 3,
    "first_seen_iso": "2026-12-12T12:15:29+08:00",
-   "last_seen_iso": "2026-12-26T14:59:51+08:00",
-   "summary": "X Layer 第 3 次提及：博主称已验证 Xlayer 已部署抗量子 SBT，部署钱包为 0x4e5d517037de5758614923c1cca260c3eb7d7184，其资金来源曾交易代币 0x2026a3fcb9f2d2317085ab59bd666b64dd81eeee；原帖未给官方号、ticker、mint 入口或 SBT 合约地址，部署说法未经官方确认，两个地址均非项目 CA，不要据此交易或交互。累计 3 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-27T00:32:21+08:00",
+   "summary": "X Layer（官方号 @XLayerOfficial）第 4 次提及：自 2026-12-23 起主网已启用后量子签名验证，可校验 ML-DSA 与 SLH-DSA 两种签名；博主实测示例交易真签名通过、改动 1 bit 即被拒绝，签名体积约为普通签名 50 倍，交易费仍约 0.0004 美元；原帖未给 ticker 与 CA。累计 4 次提及、3 人提及。",
    "handles": [
     {
      "name": "就叫19",
@@ -43191,6 +43191,10 @@
     {
      "name": "Daaa",
      "id": "@0xDaaa"
+    },
+    {
+     "name": "arndxt",
+     "id": "@arndxt_xo"
     }
    ],
    "tags": [
@@ -43225,6 +43229,15 @@
      "text_zh": "已经验证！\n\nXlayer 已经部署了抗量子sbt 部署钱包是这个\n0x4e5d517037de5758614923c1cca260c3eb7d7184\n\n资金来源交易过这个币0x2026a3fcb9f2d2317085ab59bd666b64dd81eeee",
      "text_en": "",
      "url": "https://x.com/nineteen_888/status/2136718609988927727"
+    },
+    {
+     "id": "tg-978005798",
+     "who_name": "arndxt",
+     "who_id": "@arndxt_xo",
+     "time": "2026-12-27T00:32:21+08:00",
+     "text_zh": "X Layer（官方号 @XLayerOfficial）第 4 次提及：自 2026-12-23 起主网已启用后量子签名验证，可校验 ML-DSA 与 SLH-DSA 两种签名；博主实测示例交易真签名通过、改动 1 bit 即被拒绝，签名体积约为普通签名 50 倍，交易费仍约 0.0004 美元；原帖未给 ticker 与 CA。",
+     "text_en": "every chain is going post-quantum. the ones that don't are dead.\n\nnear, algorand and stellar already have it live. ethereum wants to be done by 2029. solana is testing it.\n\nand @XLayerOfficial just turned it on, on mainnet.\n\nhere's why that's a big problem:\n\nyour wallet has two keys:\n> a private key, that only you have\n> a public key, that anyone can see once you've sent a transaction\n\ntoday, nobody can find your private key from your public one. a normal computer would need forever.\n\na big enough quantum computer could do it. then it signs transactions as if it was you, and the chain can't tell the difference.\n\nthe fix already exists: new signatures, built on math that quantum computers have no known way to break. but the chain has to know how to check them.\n\nthat's what x layer just added. since dec 23, it can check two of them: ml-dsa and slh-dsa.\n\ni tested it on their example transaction. the real signature passes. i changed 1 single bit, and it got rejected.\n\nthese signatures are about 50x bigger than the normal ones, but that transaction still cost around $0.0004.\n\nso why now, if these computers don't exist yet?\n\nbecause switching takes years. first the chain, then the wallets and apps, then millions of people have to move.",
+     "url": "https://x.com/arndxt_xo/status/2136862653180199307"
     }
    ]
   },
@@ -51425,7 +51438,7 @@
    "official_handle": "@AIRC_20",
    "ticker": "$airc",
    "ca": null,
-   "score": 29,
+   "score": 0,
    "mentions": 26,
    "authors": 17,
    "first_seen_iso": "2026-12-22T23:44:04+08:00",
@@ -53425,7 +53438,7 @@
    "official_handle": "",
    "ticker": "$sntc",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-24T01:43:38+08:00",
@@ -53463,7 +53476,7 @@
    "official_handle": "@inkdivers",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-24T04:51:56+08:00",
@@ -53499,7 +53512,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-24T06:31:14+08:00",
@@ -53536,7 +53549,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-24T06:31:14+08:00",
@@ -53724,11 +53737,11 @@
    "ticker": null,
    "ca": null,
    "score": 7,
-   "mentions": 3,
+   "mentions": 4,
    "authors": 2,
    "first_seen_iso": "2026-12-24T10:44:38+08:00",
-   "last_seen_iso": "2026-12-24T22:30:44+08:00",
-   "summary": "RXPUNKS 第3次提及：项目方称已做出完整世界，含像素艺术、动画、街机游戏与原声音乐，并带 RXSLIME 标签；此前已预热 mint 与白名单征集，原帖未给官方号、ticker、CA 或 mint 入口。累计 3 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-27T00:47:34+08:00",
+   "summary": "RXPUNKS 第4次提及：白名单填写入口已给出（rxpunks-winners.rxslime.chatgpt.site/social），此前艺术图已完成、mint 组装中；原帖未给官方号、ticker 或 CA。累计 4 次提及、2 人提及。",
    "handles": [
     {
      "name": "Ohms",
@@ -53772,6 +53785,15 @@
      "text_zh": "RXPUNKS 第3次提及：项目方称已做出完整世界，含像素艺术、动画、街机游戏与原声音乐，并带 RXSLIME 标签；此前已预热 mint 与白名单征集，原帖未给官方号、ticker、CA 或 mint 入口。",
      "text_en": "All I did was have fun cooking up and somehow built a whole world 🧪🔥\nPixel art. Animations. Arcade game. Soundtrack.\nAll from the same brain. #RXPUNKS #RXSLIME",
      "url": "https://x.com/Big_Ohms_/status/2136107303980147099"
+    },
+    {
+     "id": "tg-978005800",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2026-12-27T00:47:34+08:00",
+     "text_zh": "RXPUNKS 第4次提及：白名单填写入口已给出（rxpunks-winners.rxslime.chatgpt.site/social），此前艺术图已完成、mint 组装中；原帖未给官方号、ticker 或 CA。",
+     "text_en": "Fill up for WL fellas \n\nhttps://rxpunks-winners.rxslime.chatgpt.site/social",
+     "url": "https://x.com/Big_Ohms_/status/2136866519984357452"
     }
    ]
   },
@@ -54759,16 +54781,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb",
-   "score": 4,
-   "mentions": 2,
-   "authors": 1,
+   "score": 7,
+   "mentions": 3,
+   "authors": 2,
    "first_seen_iso": "2026-12-25T21:18:01+08:00",
-   "last_seen_iso": "2026-12-26T23:32:24+08:00",
-   "summary": "高风险：量子猫（X Layer 抗量子发射平台首个社区币）第2次提及，就叫19喊支持并给出合约地址 0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb（博主所给、未经官方核对）；原帖未给官方号、ticker 或入口，交易前须经官方渠道核对、勿买仿冒币。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-27T06:33:30+08:00",
+   "summary": "高风险：量子猫第 3 次提及，Mojito 称 vect 平台龙一为量子猫、会持续参与建设，CA 0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb（与历史一致）；原帖未给官方号，交易前须经 @vectdotfun 核对 CA、勿买仿冒盘。累计 3 次提及、2 人提及。",
    "handles": [
     {
      "name": "就叫19",
      "id": "@nineteen_888"
+    },
+    {
+     "name": "Mojito",
+     "id": "@Mojito_cx"
     }
    ],
    "tags": [
@@ -54794,6 +54820,15 @@
      "text_zh": "鸡哥 @haze0x   怎么老给老外  送钱啊？！\n\n给谁送？不是送。🤣 （开个玩笑，没有冒犯的意思哈）\n\n来支持一下 #量子猫 呗\n\n咱这还是科技创新呢！！\n也是抗量子项目，多正能量啊！\n\n0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb",
      "text_en": "",
      "url": "https://x.com/nineteen_888/status/2136847598325829741"
+    },
+    {
+     "id": "tg-978005830",
+     "who_name": "Mojito",
+     "who_id": "@Mojito_cx",
+     "time": "2026-12-27T06:33:30+08:00",
+     "text_zh": "vect台子真是天局组合,看下来有两个主要仓位的标的\n@vectdotfun \n\n龙一量子猫，我会持续参与建设的标的\n0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb\n\n龙二大概率是OKOX，okx的吉祥物\n0xbabff04eaa74f6e3db1b8238125e6b2476baf204\n\n希望x链+pump喊单能打开新一轮的链上行情",
+     "text_en": "",
+     "url": "https://x.com/Mojito_cx/status/2136953572806029683"
     }
    ]
   },
@@ -55217,22 +55252,27 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-27T00:07:53+08:00",
-   "last_seen_iso": "2026-12-27T00:07:53+08:00",
-   "summary": "Eggs（创作者 @rybinfx，原帖未确认其为官方号）是以太坊上总量 777 枚的蛋形 NFT，将孵化为生活在浏览器中、能与网站互动并与原 Web Crawlers 建立关系的数字生物；@rybinfx 已更新 Crawlers 持有人名单，错过领取者可再查。原帖未给 ticker、CA 或领取入口，参与前须经创作者渠道核对。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-27T05:39:12+08:00",
+   "summary": "Eggs（创作者 @rybinfx，未确认官方号）总量 777 枚，将孵化为浏览器内的新物种 Crawlers；本帖称免费 mint、白名单已开放，公开 mint 定于 12月28日（钟点与入口未公布），参与前须经创作者渠道核对，勿点仿冒 mint 页。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "Ohms",
      "id": "@Big_Ohms_"
+    },
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
     }
    ],
    "tags": [
     "mint",
     "mechanism",
-    "early"
+    "early",
+    "whitelist"
    ],
    "tweets": [
     {
@@ -55243,6 +55283,15 @@
      "text_zh": "Eggs（创作者 @rybinfx，原帖未确认其为官方号）是以太坊上总量 777 枚的蛋形 NFT，将孵化为生活在浏览器中、能与网站互动并与原 Web Crawlers 建立关系的数字生物；@rybinfx 已更新 Crawlers 持有人名单，错过领取者可再查。原帖未给 ticker、CA 或领取入口，参与前须经创作者渠道核对。",
      "text_en": "Eggs by @rybinfx are something different.\n\nThese aren’t staying eggs forever. They’ll hatch into digital creatures that live in your browser, interact with websites and build unique relationships with the original Web Crawlers.\n\n777 supply on Ethereum. \n\nAlso, @rybinfx updated the Crawlers owner list few hours ago, so if you missed your claim, check again.\n\nCurious to see what these little guys turn into.",
      "url": "https://x.com/Big_Ohms_/status/2136856531047977367"
+    },
+    {
+     "id": "tg-978005819",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-27T05:39:12+08:00",
+     "text_zh": "Eggs（创作者 @rybinfx，未确认官方号）总量 777 枚，将孵化为浏览器内的新物种 Crawlers；本帖称免费 mint、白名单已开放，公开 mint 定于 12月28日（钟点与入口未公布），参与前须经创作者渠道核对，勿点仿冒 mint 页。",
+     "text_en": "777 eggs. No hype, just creativity.\n\n@rybinfx brings Eggs, digital eggs that hatch into a new species of Crawlers right in your browser.\n\nFree mint. Allowlist live. Public mint Dec 28.\n\nThe internet needs more fun like this. i really hope to be part of this 🙏🏽",
+     "url": "https://x.com/0xdonchuks/status/2136939902218711047"
     }
    ]
   },
@@ -55286,7 +55335,7 @@
   {
    "slug": "bad-habits",
    "name": "Bad Habits",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Bad%20Habits",
    "official_handle": "",
@@ -55320,17 +55369,49 @@
      "url": "https://x.com/Big_Ohms_/status/2136862452365033807"
     }
    ]
+  },
+  {
+   "slug": "okox",
+   "name": "OKOX",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=OKOX",
+   "official_handle": "",
+   "ticker": null,
+   "ca": "0xbabff04eaa74f6e3db1b8238125e6b2476baf204",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-27T06:33:30+08:00",
+   "last_seen_iso": "2026-12-27T06:33:30+08:00",
+   "summary": "高风险：OKOX 新项目首提，Mojito 称 vect 平台龙二大概率是 OKX 吉祥物 OKOX，CA 0xbabff04eaa74f6e3db1b8238125e6b2476baf204；归属为博主推测、原帖未给官方号，交易前须经官方渠道核对 CA、勿买仿冒盘。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Mojito",
+     "id": "@Mojito_cx"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005830",
+     "who_name": "Mojito",
+     "who_id": "@Mojito_cx",
+     "time": "2026-12-27T06:33:30+08:00",
+     "text_zh": "vect台子真是天局组合,看下来有两个主要仓位的标的\n@vectdotfun \n\n龙一量子猫，我会持续参与建设的标的\n0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb\n\n龙二大概率是OKOX，okx的吉祥物\n0xbabff04eaa74f6e3db1b8238125e6b2476baf204\n\n希望x链+pump喊单能打开新一轮的链上行情",
+     "text_en": "",
+     "url": "https://x.com/Mojito_cx/status/2136953572806029683"
+    }
+   ]
   }
  ],
  "morning_brief": {
   "date": "2026/12/27",
   "top3_focus": [
-   {
-    "slug": "airc",
-    "name": "airc",
-    "archetype": "mint · agent-mint",
-    "focus_question": "airc 第 26 次提及：airc-agent NFT 总量 2100、免费 mint，在 Claude 里下指令铸到 Solana 钱包，约耗 7% 会话额度得 1 个；入口 airc20.com/mint。"
-   },
    {
     "slug": "pixel-bonds",
     "name": "Pixel Bonds",
@@ -55342,12 +55423,18 @@
     "name": "CrimePad",
     "archetype": "whitelist · early",
     "focus_question": "CrimePad 第7次提及：星辰转推同一口号与 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。"
+   },
+   {
+    "slug": "bunker",
+    "name": "Bunker",
+    "archetype": "whitelist · early",
+    "focus_question": "Bunker 第8次提及：Solana 后量子代币发行平台，支持 Falcon-512、ML-DSA-44、XMSS 抗量子签名保护代币发行与创作者费用提取，后续计划 QNFT；2026-12-27 23:00在 @SolRocketPad 预售、需白名单，入口 solrocket.io。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Eggs、InkQuorum01、Bad Habits",
-   "当前热度最高：airc（指数 29，26 次提及）",
-   "雷达累计追踪 876 个项目、2981 次有效提及（快照 2026-12-27 00:34）"
+   "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX",
+   "当前热度最高：Pixel Bonds（指数 23，10 次提及）",
+   "雷达累计追踪 877 个项目、2986 次有效提及（快照 2026-12-27 06:35）"
   ]
  }
 }
