@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-27T00:11:32+08:00",
+ "generated_at_iso": "2026-12-27T00:27:32+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -51425,7 +51425,7 @@
    "official_handle": "@AIRC_20",
    "ticker": "$airc",
    "ca": null,
-   "score": 35,
+   "score": 32,
    "mentions": 26,
    "authors": 17,
    "first_seen_iso": "2026-12-22T23:44:04+08:00",
@@ -55211,7 +55211,7 @@
   {
    "slug": "eggs",
    "name": "Eggs",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Eggs",
    "official_handle": "",
@@ -55245,6 +55245,43 @@
      "url": "https://x.com/Big_Ohms_/status/2136856531047977367"
     }
    ]
+  },
+  {
+   "slug": "inkquorum01",
+   "name": "InkQuorum01",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=InkQuorum01",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-27T00:24:28+08:00",
+   "last_seen_iso": "2026-12-27T00:24:28+08:00",
+   "summary": "InkQuorum01（官方号 @inkquorum01）：Ink 链上免费 INKFISH NFT mint 已开启，每钱包限 1 张、共 2000 张，入口 quorum01.xyz，2026-12-29 20:00 北京时间截止。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Asahi |🚢EarnList OG",
+     "id": "@zx23884486"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005796",
+     "who_name": "Asahi |🚢EarnList OG",
+     "who_id": "@zx23884486",
+     "time": "2026-12-27T00:24:28+08:00",
+     "text_zh": "InkQuorum01（官方号 @inkquorum01）：Ink 链上免费 INKFISH NFT mint 已开启，每钱包限 1 张、共 2000 张，入口 quorum01.xyz，2026-12-29 20:00 北京时间截止。",
+     "text_en": "MINT IS LIVE!!!!\n\nFREE, One per wallet, 2,000 in all, open until Dec 29, 12:00 UTC.\n\nhttps://t.co/tBFc4JzN1U",
+     "url": "https://x.com/zx23884486/status/2136860644070854824"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -55270,9 +55307,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Eggs",
-   "当前热度最高：airc（指数 35，26 次提及）",
-   "雷达累计追踪 874 个项目、2979 次有效提及（快照 2026-12-27 00:11）"
+   "今日新上站项目：Eggs、InkQuorum01",
+   "当前热度最高：airc（指数 32，26 次提及）",
+   "雷达累计追踪 875 个项目、2980 次有效提及（快照 2026-12-27 00:27）"
   ]
  }
 }
