@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-26T14:11:21+08:00",
+ "generated_at_iso": "2026-12-26T17:04:31+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -33190,7 +33190,7 @@
    "official_handle": "@Backpack_CN",
    "ticker": "$BP",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 3,
    "first_seen_iso": "2026-11-08T10:38:45+08:00",
@@ -38114,7 +38114,7 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 52,
    "authors": 15,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
@@ -40599,7 +40599,7 @@
    "official_handle": "@kalosfun",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 6,
    "mentions": 17,
    "authors": 3,
    "first_seen_iso": "2026-11-07T06:02:50+08:00",
@@ -43111,12 +43111,12 @@
    "official_handle": "@XLayerOfficial",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 2,
+   "score": 3,
+   "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-12T12:15:29+08:00",
-   "last_seen_iso": "2026-12-12T12:31:59+08:00",
-   "summary": "X Layer（官方号 @XLayerOfficial）测试网上线可自主验证的抗量子签名：无需代码即可创建抗量子钱包、领取测试币并发起可在浏览器核验的后量子签名转账，预编译层原生支持 ML-DSA-65 与 SLH-DSA 两种 NIST 标准算法，并提供 PQ SDK 供开发者生成与验证后量子签名；体验入口为 web3.okx.com 的 xlayer 页面，原帖未给 ticker 与 CA。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-26T14:59:51+08:00",
+   "summary": "X Layer 第 3 次提及：博主称已验证 Xlayer 已部署抗量子 SBT，部署钱包为 0x4e5d517037de5758614923c1cca260c3eb7d7184，其资金来源曾交易代币 0x2026a3fcb9f2d2317085ab59bd666b64dd81eeee；原帖未给官方号、ticker、mint 入口或 SBT 合约地址，部署说法未经官方确认，两个地址均非项目 CA，不要据此交易或交互。累计 3 次提及、2 人提及。",
    "handles": [
     {
      "name": "就叫19",
@@ -43129,7 +43129,8 @@
    ],
    "tags": [
     "testnet",
-    "mechanism"
+    "mechanism",
+    "early"
    ],
    "tweets": [
     {
@@ -43149,6 +43150,15 @@
      "text_zh": "安全防护，始终先行。\n\n@XLayerOfficial 测试网率先实现全网首个可自主验证的抗量子签名，我们携手生态伙伴，迈出系列安全升级计划的第一步：\n▪️ 无需代码，创建抗量子钱包、领取测试币，发起可在浏览器核验的后量子签名转账\n▪️ 预编译层原生支持 ML-DSA-65、SLH-DSA 两种 NIST 标准后量子签名算法\n▪️ 提供 PQ SDK，开发者可生成并验证后量子签名\n\n量子计算对钱包安全的威胁尚未迫近，但我们已开始为未来做准备。去体验：web3.okx.com/zh-hans/xlayer…",
      "text_en": "",
      "url": "https://x.com/0xDaaa/status/2131607968273834189"
+    },
+    {
+     "id": "tg-978005679",
+     "who_name": "就叫19",
+     "who_id": "@nineteen_888",
+     "time": "2026-12-26T14:59:51+08:00",
+     "text_zh": "已经验证！\n\nXlayer 已经部署了抗量子sbt 部署钱包是这个\n0x4e5d517037de5758614923c1cca260c3eb7d7184\n\n资金来源交易过这个币0x2026a3fcb9f2d2317085ab59bd666b64dd81eeee",
+     "text_en": "",
+     "url": "https://x.com/nineteen_888/status/2136718609988927727"
     }
    ]
   },
@@ -46617,12 +46627,12 @@
    "official_handle": "@blinktrade",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
+   "score": 3,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-16T15:44:11+08:00",
-   "last_seen_iso": "2026-12-16T15:44:11+08:00",
-   "summary": "Blink 新项目首提：官方号 @blinktrade，博主称其为传统金融级交易执行基础设施，测试网本周四（12月17日）开放，现在可经 blink.trade 提交候补名单；原帖未给 ticker 或 CA，空投未提及。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-26T15:15:16+08:00",
+   "summary": "Blink 第 2 次提及：基于 Solana 的高性能交易平台，官方号 @blinktrade，测试网已向所有人开放，可在 app.blink.trade 用 Solana 钱包登录、每 24 小时领取一次测试币并开多/空仓保持活跃积累交互；原帖未给 ticker 或 CA，空投未明说。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -46643,6 +46653,15 @@
      "text_zh": "测试网周四开放\n\n现在可以提交候补名单\n\n✅🔗：https://www.blink.trade/\n\n@blinktrade  是一个传统金融级交易执行基础设施，测试网即将上线\n\n提示：仅信息整理，不构成投资建议 DYOR",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2133105848851333135"
+    },
+    {
+     "id": "tg-978005682",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-26T15:15:16+08:00",
+     "text_zh": "blink 测试网已向所有人开放\n\n🔗：https://app.blink.trade\n\n1. 使用 solana 钱包进行登录\n\n2. 点击充值即可领取测试币（24小时一次）\n\n3. 使用测试币开仓，多/空\n\n4. 保持活跃，积累交互\n\n@blinktrade 是一个基于 Solana 的高性能交易平台",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2136722429636382854"
     }
    ]
   },
@@ -49416,7 +49435,7 @@
    "official_handle": "@RallyOnChain",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 4,
    "first_seen_iso": "2026-12-20T18:35:12+08:00",
@@ -50446,12 +50465,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 3,
-   "authors": 3,
+   "score": 9,
+   "mentions": 4,
+   "authors": 4,
    "first_seen_iso": "2026-12-21T20:01:08+08:00",
-   "last_seen_iso": "2026-12-26T01:24:18+08:00",
-   "summary": "ScrapCage 第 3 次提及：Asahi 转推称 ScrapCage 已在 Ink（@inkonchain）测试网上线，呼吁占位进入收藏机器人竞技场；官方号 @ScrapCage（见首提），本条未给入口、ticker 或 CA，参与步骤见首提。累计 3 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-26T17:00:08+08:00",
+   "summary": "ScrapCage 第 4 次提及：Ink 测试网机器人卡牌对战，可升级机器人并打单挑、五人混战或组队战；质押测试 ETH 赚积分与 scrapINK，奖励无现金价值且尚无代币，官方号 @ScrapCage。累计 4 次提及、4 人提及。",
    "handles": [
     {
      "name": "jonze.",
@@ -50464,6 +50483,10 @@
     {
      "name": "Asahi |🚢EarnList OG",
      "id": "@zx23884486"
+    },
+    {
+     "name": "Eli5DeFi",
+     "id": "@Eli5defi"
     }
    ],
    "tags": [
@@ -50498,6 +50521,15 @@
      "text_zh": "ScrapCage 第 3 次提及：Asahi 转推称 ScrapCage 已在 Ink（@inkonchain）测试网上线，呼吁占位进入收藏机器人竞技场；官方号 @ScrapCage（见首提），本条未给入口、ticker 或 CA，参与步骤见首提。",
      "text_en": "ScrapCage is live on the @inkonchain testnet!\n\nSecure a spot in the arena for collectible bots ✨",
      "url": "https://x.com/zx23884486/status/2136513372783030465"
+    },
+    {
+     "id": "tg-978005701",
+     "who_name": "Eli5DeFi",
+     "who_id": "@Eli5defi",
+     "time": "2026-12-26T17:00:08+08:00",
+     "text_zh": "ScrapCage 第 4 次提及：Ink 测试网机器人卡牌对战，可升级机器人并打单挑、五人混战或组队战；质押测试 ETH 赚积分与 scrapINK，奖励无现金价值且尚无代币，官方号 @ScrapCage。",
+     "text_en": "➥ Project Spotlight - Week 52/2026\n\nFive of this week’s nine picks are on Ink, including a robot fighting game and a testnet vault that models stock hedges.\n\n➢ @WiredonInk\n➢ @CadeMarket\n➢ @ScrapCage\n➢ @getponte\n➢ @hookitfun\n➢ @railoxide\n➢ @Equinur\n➢ @sentrylauncher\n➢ @Cusp_app\n\n…\n\n— | WIRED\n\nEach of the 999 animated cat NFTs on Ink is backed by 1 $WIRED. Activating a cat burns that token. Redeeming it burns the NFT and returns 1 $WIRED.\n\nActivated cats split 2% of each standard $WIRED swap in WETH. Rarity sets the payout weight, so an Apparition earns five times as much as a Flicker over the same period.\n\n— | Cade\n\nPlayers pick a side in short prediction rounds on sports, stocks or crypto. Both sides contribute to the same pot. If you put up 10% of the money on the winning side, you get 10% of the pot after fees.\n\nCade charges a 3% base fee per prediction. After the opening window, joining the side with more money can cost extra.\n\n— | ScrapCage\n\nEach card is a robot armed with weapons like saws or crushers. You can upgrade your bot, go head-to-head in a duel, join a rumble with up to five bots or team up for a crew battle.\n\nOn Ink’s testnet, players stake test ETH to earn points and scrapINK. The rewards have no cash value, and there’s no token.\n\n— | Ponte\n\nYou can buy and sell crypto through an AI assistant on WhatsApp. Ask for a quote and it walks you through payment.\n\nPonte plans to match verified buyers and sellers through a marketplace where escrow holds the crypto until the seller confirms payment. The marketplace and its OTC desk for larger orders are both listed as coming soon.\n\n— | Hookit\n\nHookit uses Uniswap v4 hooks to let token creators on @inkonchain decide how to spend trading fees. They can send rewards to holders, add liquidity or automatically buy back and burn the token after each swap.\n\nHookit says it uses 80% of its own fee revenue to buy back and burn $HKT.\n\n— | RailOxide\n\nThis open-source @RAILGUN_Project wallet supports private and cross-chain swaps. The browser extension connects you to apps without storing your private keys. You approve transactions on the desktop.\n\nIn Tor mode, balance checks and swaps use separate routes to make them harder to link. The team hasn’t published an external audit yet.\n\n— | Equinur\n\nDepositors on Ink’s testnet get eqUSD vault shares for test USDT0. The vault uses live prices and funding rates from Nado to simulate trades.\n\nFor example, it can pair $1,000 of tokenized gold with a $1,000 short on gold perps. A gain on one side largely offsets a loss on the other. When funding is positive, the short earns payments from longs. When it turns negative, the vault pays.\n\n— | Sentry Launcher\n\nA wallet with a built-in launchpad on Ink and Robinhood Chain. Creators can launch tokens with locked liquidity. On Ink, traders can also buy and sell tokens from other launchpads, including Hookit and Chimera.\n\n$SENTRY recently moved from Robinhood Chain to Ink. Trading fees help fund staking rewards and token buybacks.\n\n— | Cusp Trade\n\nPaste a token address into Cusp’s Telegram bot to see the price and trade across chains. When you and a friend follow each other, you can see what the other holds, buys and sells.\n\nCusp is also testing group launches in beta. Friends choose how much to put in through a group chat, and the bot distributes the new tokens based on each person’s share.",
+     "url": "https://x.com/Eli5defi/status/2136748876749328544"
     }
    ]
   },
@@ -51965,7 +51997,7 @@
    "official_handle": "@OseroHQ",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-23T15:45:02+08:00",
@@ -52003,7 +52035,7 @@
    "official_handle": "",
    "ticker": "$ZADI",
    "ca": null,
-   "score": 94,
+   "score": 12,
    "mentions": 24,
    "authors": 21,
    "first_seen_iso": "2026-12-23T15:53:51+08:00",
@@ -52329,7 +52361,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-23T16:32:46+08:00",
@@ -52367,7 +52399,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-23T16:35:15+08:00",
@@ -53786,16 +53818,20 @@
    "official_handle": "",
    "ticker": "$HKT",
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-24T16:45:38+08:00",
-   "last_seen_iso": "2026-12-24T16:45:38+08:00",
-   "summary": "高风险：Hookit（@hookitfun）是 Ink 上的发射台，平台币 $HKT 约570万美元市值；平台每笔交易拿出一部分回购销毁 HKT（10亿枚已烧至9.12亿），另一部分手续费买成平台新币、按比例发给 HKT 持有人。帖末 CA 未明确标注归属，交易前经官方号核对、勿买同名仿冒币。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-26T17:00:08+08:00",
+   "summary": "Hookit 第 2 次提及：用 Uniswap v4 hooks 让 Ink 上代币创作者决定交易费去向，可奖励持有人、加流动性或每笔兑换后自动回购销毁；Hookit 称用自身费用收入的 80% 回购销毁 $HKT，官方号 @hookitfun。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "YeFan 叶凡",
      "id": "@yaoyaogm"
+    },
+    {
+     "name": "Eli5DeFi",
+     "id": "@Eli5defi"
     }
    ],
    "tags": [
@@ -53812,6 +53848,15 @@
      "text_zh": "这两天刷推，满屏都是 $INK\n\n有人晒 $HKT 8 天 23 倍，有人在整理埋伏清单，还有人在问 Ink 到底是哪条链\n\n一般聊到这个阶段，我都会认真翻一遍生态\n\n❚ 为什么是 Ink，为什么是现在\n\n简单讲，Ink 是 Kraken 孵化的以太坊 L2，背后站着一家正经的老牌交易所\n\n在我看来，它像一个刚通地铁的开发区，地早就圈好了，最近才开始真正进人\n\n三件事凑到了一起 ⬇️\n\n1/ 发币时间有了\n- 12 月 17 日 Ink 基金会预告 $INK，总量 10 亿枚，计划 2027 年 Q1 发行\n- 其中 50% 留给生态\n\n2/ 入口打开了\n- Pumpfun 12 月 20 日宣布支持 Ink，OpenSea 和 fomo 在 24 日凌晨前后脚接入\n- 以前想买都找不到门，现在门一扇接一扇地开\n\n3/ 老板亲自下场\n- Kraken 联席 CEO Arjun Sethi 公开说，会捐 100 万美金给 Ink 上最好的项目\n\n反映到数据上，一周里 DEX 日成交从 12m 涨到 23m，TVL 从 131m 涨到 151m（DefiLlama）\n\n链上发射台也从 9 月的 5 个左右，变成现在的 28 个\n\n❚ 生态里有哪些值得盯的\n\n市值都是 DexScreener 12 月 24 日中午的数\n\n1/ 发射台，最先热起来的一批\n- HKT 约 5.7m，Hookit(@hookitfun) 的平台币，也是这一波的龙头\n- 平台每笔交易都会拿出一部分回购销毁 HKT，10 亿枚已经烧到 9.12 亿\n- 另外还有一部分手续费会买成平台新币，按比例发给 HKT 持有人，等于拿着一个币，顺带收平台上的新币\n- SENTRY 约 5.3m，12 月 23 日刚在 Ink 开始交易，24 小时涨了 59%，两家贴身追，有竞争才有热闹看\n\n2/ 吉祥物，最容易被记住的一批\n- ANITA 约 2.5m，Ink 的吉祥物\n- BEAST 约 2.3m，Kraken 的吉祥物\n- 新链起来的时候，吉祥物天然自带传播，不用解释\n\n3/ 小猫，盘子最小的一批\n- INKU 约 1.7m，从 Inkubator 跑出来的\n- INKAT 约 0.53m，从 Hookit 跑出来的，24 小时涨了 83%\n- 发射台已经热了，接下来就看平台上能不能跑出第一只真正破圈的 meme，这是我个人最期待的位置\n\n4/ NFT 方向\n- WIRED 约 7m，NFT + 代币的玩法，目前市值比两家发射台都高\n- THINK 约 0.94m，和 NFTX 相关\n\n5/ 不想追币的，可以看基建\n- Tydro，基于 Aave 的借贷\n- Nado，做现货和永续\n- 这两个都在基金会公布的 $INK 生态分配对象里，具体规则还没出，但提前熟悉一下产品总归不亏\n\n❚ 接下来看什么\n\n- $INK 的空投和公售细则，什么时候公布\n- Arjun 那 100 万美金，最后落到哪几个项目头上\n- Hookit 和 Sentry，谁先跑出生态里第一只大金狗\n\n任何一件落地，都可能是下一波热度的起点\n\n❚ 想上车，钱怎么过去\n\n以前玩新链最劝退的就是这一步，找桥、换币、等到账，折腾完兴致都没了\n\n这次用 Bitget Wallet 站内跨链，说实话有点舒服\n\nETH、Base、Arbitrum、Polygon、Robinhood、BNB、Morph 七条链都能直接跨到 Ink，体感 3 秒左右到账\n\n泡面盖子还没压好，钱已经到了\n\n跨完也不用换 App，K 线、持币地址、买入都在同一个页面，图里就是 HKT 的行情页\n\n两个实用小技巧 ⬇️\n\n- 跨的时候留一点 ETH，Ink 的 Gas 用的就是它\n- 同名代币不少，从 Hookit 官网点进去复制合约再搜，一步到位\n\n链最好玩的阶段，就是大家还在问「这是哪条链」的时候\n\n你们觉得 Ink 上第一只破圈的金狗，会从哪家发射台跑出来？\n\nCA：0xcf010BA185Fd6ee6027b141e2C32614D673f8258\n\n如果你喜欢使用钱包打狗，可以试试 Bitget wallet @BitgetWalletCN，跨链功能很方便，具体操作看我附上的视频，注册链接：web3.bitget.com/share/1qq0dR?i…",
      "text_en": "",
      "url": "https://x.com/yaoyaogm/status/2136020447645094322"
+    },
+    {
+     "id": "tg-978005701",
+     "who_name": "Eli5DeFi",
+     "who_id": "@Eli5defi",
+     "time": "2026-12-26T17:00:08+08:00",
+     "text_zh": "Hookit 第 2 次提及：用 Uniswap v4 hooks 让 Ink 上代币创作者决定交易费去向，可奖励持有人、加流动性或每笔兑换后自动回购销毁；Hookit 称用自身费用收入的 80% 回购销毁 $HKT，官方号 @hookitfun。",
+     "text_en": "➥ Project Spotlight - Week 52/2026\n\nFive of this week’s nine picks are on Ink, including a robot fighting game and a testnet vault that models stock hedges.\n\n➢ @WiredonInk\n➢ @CadeMarket\n➢ @ScrapCage\n➢ @getponte\n➢ @hookitfun\n➢ @railoxide\n➢ @Equinur\n➢ @sentrylauncher\n➢ @Cusp_app\n\n…\n\n— | WIRED\n\nEach of the 999 animated cat NFTs on Ink is backed by 1 $WIRED. Activating a cat burns that token. Redeeming it burns the NFT and returns 1 $WIRED.\n\nActivated cats split 2% of each standard $WIRED swap in WETH. Rarity sets the payout weight, so an Apparition earns five times as much as a Flicker over the same period.\n\n— | Cade\n\nPlayers pick a side in short prediction rounds on sports, stocks or crypto. Both sides contribute to the same pot. If you put up 10% of the money on the winning side, you get 10% of the pot after fees.\n\nCade charges a 3% base fee per prediction. After the opening window, joining the side with more money can cost extra.\n\n— | ScrapCage\n\nEach card is a robot armed with weapons like saws or crushers. You can upgrade your bot, go head-to-head in a duel, join a rumble with up to five bots or team up for a crew battle.\n\nOn Ink’s testnet, players stake test ETH to earn points and scrapINK. The rewards have no cash value, and there’s no token.\n\n— | Ponte\n\nYou can buy and sell crypto through an AI assistant on WhatsApp. Ask for a quote and it walks you through payment.\n\nPonte plans to match verified buyers and sellers through a marketplace where escrow holds the crypto until the seller confirms payment. The marketplace and its OTC desk for larger orders are both listed as coming soon.\n\n— | Hookit\n\nHookit uses Uniswap v4 hooks to let token creators on @inkonchain decide how to spend trading fees. They can send rewards to holders, add liquidity or automatically buy back and burn the token after each swap.\n\nHookit says it uses 80% of its own fee revenue to buy back and burn $HKT.\n\n— | RailOxide\n\nThis open-source @RAILGUN_Project wallet supports private and cross-chain swaps. The browser extension connects you to apps without storing your private keys. You approve transactions on the desktop.\n\nIn Tor mode, balance checks and swaps use separate routes to make them harder to link. The team hasn’t published an external audit yet.\n\n— | Equinur\n\nDepositors on Ink’s testnet get eqUSD vault shares for test USDT0. The vault uses live prices and funding rates from Nado to simulate trades.\n\nFor example, it can pair $1,000 of tokenized gold with a $1,000 short on gold perps. A gain on one side largely offsets a loss on the other. When funding is positive, the short earns payments from longs. When it turns negative, the vault pays.\n\n— | Sentry Launcher\n\nA wallet with a built-in launchpad on Ink and Robinhood Chain. Creators can launch tokens with locked liquidity. On Ink, traders can also buy and sell tokens from other launchpads, including Hookit and Chimera.\n\n$SENTRY recently moved from Robinhood Chain to Ink. Trading fees help fund staking rewards and token buybacks.\n\n— | Cusp Trade\n\nPaste a token address into Cusp’s Telegram bot to see the price and trade across chains. When you and a friend follow each other, you can see what the other holds, buys and sells.\n\nCusp is also testing group launches in beta. Friends choose how much to put in through a group chat, and the bot distributes the new tokens based on each person’s share.",
+     "url": "https://x.com/Eli5defi/status/2136748876749328544"
     }
    ]
   },
@@ -53934,12 +53979,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 18,
-   "mentions": 6,
-   "authors": 6,
+   "score": 21,
+   "mentions": 7,
+   "authors": 7,
    "first_seen_iso": "2026-12-25T03:35:50+08:00",
-   "last_seen_iso": "2026-12-25T09:09:45+08:00",
-   "summary": "CrimePad 第6次提及：流星转推同一口号与 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。累计 6 次提及、6 人提及。",
+   "last_seen_iso": "2026-12-26T15:33:03+08:00",
+   "summary": "CrimePad 第7次提及：星辰转推同一口号与 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。累计 7 次提及、7 人提及。",
    "handles": [
     {
      "name": "AKAKAY.eth",
@@ -53964,6 +54009,10 @@
     {
      "name": "流星",
      "id": "@0xliuxing"
+    },
+    {
+     "name": "星辰",
+     "id": "@xinchne_eth"
     }
    ],
    "tags": [
@@ -54024,6 +54073,15 @@
      "text_zh": "CrimePad 第6次提及：流星转推同一口号与 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。",
      "text_en": "This is not another launchpad, we can explain\n\nhttps://crimepad.wtf/waitlist",
      "url": "https://x.com/0xliuxing/status/2136268121845678479"
+    },
+    {
+     "id": "tg-978005684",
+     "who_name": "星辰",
+     "who_id": "@xinchne_eth",
+     "time": "2026-12-26T15:33:03+08:00",
+     "text_zh": "CrimePad 第7次提及：星辰转推同一口号与 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。",
+     "text_en": "Your new job starts tomorrow\n\nhttps://crimepad.wtf/waitlist",
+     "url": "https://x.com/xinchne_eth/status/2136726968024646028"
     }
    ]
   },
@@ -54034,14 +54092,14 @@
    "high_risk": false,
    "url": "https://x.com/search?q=Bunker",
    "official_handle": "",
-   "ticker": null,
+   "ticker": "$BUNKER",
    "ca": null,
-   "score": 10,
-   "mentions": 4,
-   "authors": 3,
+   "score": 13,
+   "mentions": 5,
+   "authors": 4,
    "first_seen_iso": "2026-12-25T06:09:23+08:00",
-   "last_seen_iso": "2026-12-25T12:03:59+08:00",
-   "summary": "Bunker 第4次提及：博主称昨日看到官方号 @BunkerPQC 有白名单形式可参与预售，并提到上一期表现不错；原帖未给 ticker、CA、预售时间或入口。累计 4 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-26T15:35:43+08:00",
+   "summary": "Bunker 第5次提及：Solana 后量子项目 @BunkerPQC 已开放 Bunker Pass 铸造（总量1000枚、0.9 SOL，持有者可分享平台10%，原文截断），官方代币 $BUNKER 计划12月27日开启预售；原帖未给 CA。累计 5 次提及、4 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -54054,12 +54112,17 @@
     {
      "name": "迪尔Dir.",
      "id": "@gn_zebraleyuan"
+    },
+    {
+     "name": "YeFan 叶凡",
+     "id": "@yaoyaogm"
     }
    ],
    "tags": [
     "whitelist",
     "early",
-    "mechanism"
+    "mechanism",
+    "mint"
    ],
    "tweets": [
     {
@@ -54097,6 +54160,15 @@
      "text_zh": "真的很久没玩过SOL链的项目了\n\n昨天刚看到的 @BunkerPQC \n有白名单的形式 可以参与预售\n\n另外看到好多介绍的帖子说 上一期的表现还不错 看看这个到时候咋样吧\n\n不是广告哈 DYOR",
      "text_en": "",
      "url": "https://x.com/gn_zebraleyuan/status/2136311963118653729"
+    },
+    {
+     "id": "tg-978005685",
+     "who_name": "YeFan 叶凡",
+     "who_id": "@yaoyaogm",
+     "time": "2026-12-26T15:35:43+08:00",
+     "text_zh": "自从加密遭遇量子危机后，未来加密的主线少不了量子的话题，所以关注起来。\n\nSolana 生态的后量子项目@BunkerPQC ，目前已经开放 Bunker Pass 铸造，官方代币 $BUNKER 也计划在 12 月 27 日开启预售。\n\n简单说下目前的参与方式：\n\n>Bunker Pass：\n 总量 1000 枚，价格 0.9 SOL。持有者可以分享平台 10%…",
+     "text_en": "",
+     "url": "https://x.com/yaoyaogm/status/2136727633945837671"
     }
    ]
   },
@@ -54465,12 +54537,12 @@
    "official_handle": "",
    "ticker": "$WIRED",
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-25T20:57:08+08:00",
-   "last_seen_iso": "2026-12-25T20:57:08+08:00",
-   "summary": "WiredonInk 猫 NFT 与 $WIRED 机制：$WIRED 总量 999，激活一只猫需销毁其背后的 1 $WIRED 开始赚 WETH，销毁 NFT 可赎回 1 $WIRED；12 月 25 日已有 798 只猫激活、仅 201 $WIRED 流通，官方号 @WiredonInk。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-26T17:00:08+08:00",
+   "summary": "WiredonInk 第 2 次提及：Ink 上 999 只动画猫 NFT 各由 1 $WIRED 背书，激活猫销毁该代币、赎回销毁 NFT 换回 1 $WIRED；已激活猫按稀有度权重瓜分每笔标准 $WIRED 兑换的 2% WETH，Apparition 收益权重为 Flicker 的 5 倍，官方号 @WiredonInk。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "Eli5DeFi",
@@ -54490,6 +54562,15 @@
      "text_zh": "WiredonInk 猫 NFT 与 $WIRED 机制：$WIRED 总量 999，激活一只猫需销毁其背后的 1 $WIRED 开始赚 WETH，销毁 NFT 可赎回 1 $WIRED；12 月 25 日已有 798 只猫激活、仅 201 $WIRED 流通，官方号 @WiredonInk。",
      "text_en": "Would you pay 33 ETH for one cat if two cats could earn the same WETH for 16.85 ETH?\n\nI reviewed the Dec 25 listings for @WiredonInk:\n\n- A Hypurrdrive + a Feverdream matched an Apparition’s 5× reward weight.\n- Over 30 days, both setups earned the same: 0.1726 WETH.\n\nToken mechanics:\n\n- $WIRED max supply: 999\n- On Dec 25, 798 cats were active → only 201 $WIRED liquid\n\nHow activation/redemption works:\n\n- Activate a cat: burn the 1 $WIRED backing it to start earning WETH\n- Redeem: burn the NFT to get 1 $WIRED back (rewards stop, but you can still claim what you already earned)",
      "url": "https://x.com/Eli5defi/status/2136446135187452253"
+    },
+    {
+     "id": "tg-978005701",
+     "who_name": "Eli5DeFi",
+     "who_id": "@Eli5defi",
+     "time": "2026-12-26T17:00:08+08:00",
+     "text_zh": "WiredonInk 第 2 次提及：Ink 上 999 只动画猫 NFT 各由 1 $WIRED 背书，激活猫销毁该代币、赎回销毁 NFT 换回 1 $WIRED；已激活猫按稀有度权重瓜分每笔标准 $WIRED 兑换的 2% WETH，Apparition 收益权重为 Flicker 的 5 倍，官方号 @WiredonInk。",
+     "text_en": "➥ Project Spotlight - Week 52/2026\n\nFive of this week’s nine picks are on Ink, including a robot fighting game and a testnet vault that models stock hedges.\n\n➢ @WiredonInk\n➢ @CadeMarket\n➢ @ScrapCage\n➢ @getponte\n➢ @hookitfun\n➢ @railoxide\n➢ @Equinur\n➢ @sentrylauncher\n➢ @Cusp_app\n\n…\n\n— | WIRED\n\nEach of the 999 animated cat NFTs on Ink is backed by 1 $WIRED. Activating a cat burns that token. Redeeming it burns the NFT and returns 1 $WIRED.\n\nActivated cats split 2% of each standard $WIRED swap in WETH. Rarity sets the payout weight, so an Apparition earns five times as much as a Flicker over the same period.\n\n— | Cade\n\nPlayers pick a side in short prediction rounds on sports, stocks or crypto. Both sides contribute to the same pot. If you put up 10% of the money on the winning side, you get 10% of the pot after fees.\n\nCade charges a 3% base fee per prediction. After the opening window, joining the side with more money can cost extra.\n\n— | ScrapCage\n\nEach card is a robot armed with weapons like saws or crushers. You can upgrade your bot, go head-to-head in a duel, join a rumble with up to five bots or team up for a crew battle.\n\nOn Ink’s testnet, players stake test ETH to earn points and scrapINK. The rewards have no cash value, and there’s no token.\n\n— | Ponte\n\nYou can buy and sell crypto through an AI assistant on WhatsApp. Ask for a quote and it walks you through payment.\n\nPonte plans to match verified buyers and sellers through a marketplace where escrow holds the crypto until the seller confirms payment. The marketplace and its OTC desk for larger orders are both listed as coming soon.\n\n— | Hookit\n\nHookit uses Uniswap v4 hooks to let token creators on @inkonchain decide how to spend trading fees. They can send rewards to holders, add liquidity or automatically buy back and burn the token after each swap.\n\nHookit says it uses 80% of its own fee revenue to buy back and burn $HKT.\n\n— | RailOxide\n\nThis open-source @RAILGUN_Project wallet supports private and cross-chain swaps. The browser extension connects you to apps without storing your private keys. You approve transactions on the desktop.\n\nIn Tor mode, balance checks and swaps use separate routes to make them harder to link. The team hasn’t published an external audit yet.\n\n— | Equinur\n\nDepositors on Ink’s testnet get eqUSD vault shares for test USDT0. The vault uses live prices and funding rates from Nado to simulate trades.\n\nFor example, it can pair $1,000 of tokenized gold with a $1,000 short on gold perps. A gain on one side largely offsets a loss on the other. When funding is positive, the short earns payments from longs. When it turns negative, the vault pays.\n\n— | Sentry Launcher\n\nA wallet with a built-in launchpad on Ink and Robinhood Chain. Creators can launch tokens with locked liquidity. On Ink, traders can also buy and sell tokens from other launchpads, including Hookit and Chimera.\n\n$SENTRY recently moved from Robinhood Chain to Ink. Trading fees help fund staking rewards and token buybacks.\n\n— | Cusp Trade\n\nPaste a token address into Cusp’s Telegram bot to see the price and trade across chains. When you and a friend follow each other, you can see what the other holds, buys and sells.\n\nCusp is also testing group launches in beta. Friends choose how much to put in through a group chat, and the bot distributes the new tokens based on each person’s share.",
+     "url": "https://x.com/Eli5defi/status/2136748876749328544"
     }
    ]
   },
@@ -54608,7 +54689,7 @@
   {
    "slug": "zkore",
    "name": "ZKore",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=ZKore",
    "official_handle": "",
@@ -54641,17 +54722,234 @@
      "url": "https://x.com/nineteen_888/status/2136705992142606544"
     }
    ]
+  },
+  {
+   "slug": "cade",
+   "name": "Cade",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Cade",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-26T17:00:08+08:00",
+   "last_seen_iso": "2026-12-26T17:00:08+08:00",
+   "summary": "Cade 新项目首提：体育、股票与加密短周期预测对局，双方资金进同一奖池，赢方按出资占比瓜分扣费后奖池；基础费 3%，开局窗口后加入资金较多一方可能额外收费，官方号 @CadeMarket，未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@Eli5defi"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005701",
+     "who_name": "Eli5DeFi",
+     "who_id": "@Eli5defi",
+     "time": "2026-12-26T17:00:08+08:00",
+     "text_zh": "Cade 新项目首提：体育、股票与加密短周期预测对局，双方资金进同一奖池，赢方按出资占比瓜分扣费后奖池；基础费 3%，开局窗口后加入资金较多一方可能额外收费，官方号 @CadeMarket，未给 ticker/CA。",
+     "text_en": "➥ Project Spotlight - Week 52/2026\n\nFive of this week’s nine picks are on Ink, including a robot fighting game and a testnet vault that models stock hedges.\n\n➢ @WiredonInk\n➢ @CadeMarket\n➢ @ScrapCage\n➢ @getponte\n➢ @hookitfun\n➢ @railoxide\n➢ @Equinur\n➢ @sentrylauncher\n➢ @Cusp_app\n\n…\n\n— | WIRED\n\nEach of the 999 animated cat NFTs on Ink is backed by 1 $WIRED. Activating a cat burns that token. Redeeming it burns the NFT and returns 1 $WIRED.\n\nActivated cats split 2% of each standard $WIRED swap in WETH. Rarity sets the payout weight, so an Apparition earns five times as much as a Flicker over the same period.\n\n— | Cade\n\nPlayers pick a side in short prediction rounds on sports, stocks or crypto. Both sides contribute to the same pot. If you put up 10% of the money on the winning side, you get 10% of the pot after fees.\n\nCade charges a 3% base fee per prediction. After the opening window, joining the side with more money can cost extra.\n\n— | ScrapCage\n\nEach card is a robot armed with weapons like saws or crushers. You can upgrade your bot, go head-to-head in a duel, join a rumble with up to five bots or team up for a crew battle.\n\nOn Ink’s testnet, players stake test ETH to earn points and scrapINK. The rewards have no cash value, and there’s no token.\n\n— | Ponte\n\nYou can buy and sell crypto through an AI assistant on WhatsApp. Ask for a quote and it walks you through payment.\n\nPonte plans to match verified buyers and sellers through a marketplace where escrow holds the crypto until the seller confirms payment. The marketplace and its OTC desk for larger orders are both listed as coming soon.\n\n— | Hookit\n\nHookit uses Uniswap v4 hooks to let token creators on @inkonchain decide how to spend trading fees. They can send rewards to holders, add liquidity or automatically buy back and burn the token after each swap.\n\nHookit says it uses 80% of its own fee revenue to buy back and burn $HKT.\n\n— | RailOxide\n\nThis open-source @RAILGUN_Project wallet supports private and cross-chain swaps. The browser extension connects you to apps without storing your private keys. You approve transactions on the desktop.\n\nIn Tor mode, balance checks and swaps use separate routes to make them harder to link. The team hasn’t published an external audit yet.\n\n— | Equinur\n\nDepositors on Ink’s testnet get eqUSD vault shares for test USDT0. The vault uses live prices and funding rates from Nado to simulate trades.\n\nFor example, it can pair $1,000 of tokenized gold with a $1,000 short on gold perps. A gain on one side largely offsets a loss on the other. When funding is positive, the short earns payments from longs. When it turns negative, the vault pays.\n\n— | Sentry Launcher\n\nA wallet with a built-in launchpad on Ink and Robinhood Chain. Creators can launch tokens with locked liquidity. On Ink, traders can also buy and sell tokens from other launchpads, including Hookit and Chimera.\n\n$SENTRY recently moved from Robinhood Chain to Ink. Trading fees help fund staking rewards and token buybacks.\n\n— | Cusp Trade\n\nPaste a token address into Cusp’s Telegram bot to see the price and trade across chains. When you and a friend follow each other, you can see what the other holds, buys and sells.\n\nCusp is also testing group launches in beta. Friends choose how much to put in through a group chat, and the bot distributes the new tokens based on each person’s share.",
+     "url": "https://x.com/Eli5defi/status/2136748876749328544"
+    }
+   ]
+  },
+  {
+   "slug": "ponte",
+   "name": "Ponte",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Ponte",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-26T17:00:08+08:00",
+   "last_seen_iso": "2026-12-26T17:00:08+08:00",
+   "summary": "Ponte 新项目首提：通过 WhatsApp 的 AI 助手买卖加密资产，先报价再引导付款；计划用托管市场撮合已验证买卖双方，大额 OTC 桌与市场均标注即将上线，官方号 @getponte，未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@Eli5defi"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005701",
+     "who_name": "Eli5DeFi",
+     "who_id": "@Eli5defi",
+     "time": "2026-12-26T17:00:08+08:00",
+     "text_zh": "Ponte 新项目首提：通过 WhatsApp 的 AI 助手买卖加密资产，先报价再引导付款；计划用托管市场撮合已验证买卖双方，大额 OTC 桌与市场均标注即将上线，官方号 @getponte，未给 ticker/CA。",
+     "text_en": "➥ Project Spotlight - Week 52/2026\n\nFive of this week’s nine picks are on Ink, including a robot fighting game and a testnet vault that models stock hedges.\n\n➢ @WiredonInk\n➢ @CadeMarket\n➢ @ScrapCage\n➢ @getponte\n➢ @hookitfun\n➢ @railoxide\n➢ @Equinur\n➢ @sentrylauncher\n➢ @Cusp_app\n\n…\n\n— | WIRED\n\nEach of the 999 animated cat NFTs on Ink is backed by 1 $WIRED. Activating a cat burns that token. Redeeming it burns the NFT and returns 1 $WIRED.\n\nActivated cats split 2% of each standard $WIRED swap in WETH. Rarity sets the payout weight, so an Apparition earns five times as much as a Flicker over the same period.\n\n— | Cade\n\nPlayers pick a side in short prediction rounds on sports, stocks or crypto. Both sides contribute to the same pot. If you put up 10% of the money on the winning side, you get 10% of the pot after fees.\n\nCade charges a 3% base fee per prediction. After the opening window, joining the side with more money can cost extra.\n\n— | ScrapCage\n\nEach card is a robot armed with weapons like saws or crushers. You can upgrade your bot, go head-to-head in a duel, join a rumble with up to five bots or team up for a crew battle.\n\nOn Ink’s testnet, players stake test ETH to earn points and scrapINK. The rewards have no cash value, and there’s no token.\n\n— | Ponte\n\nYou can buy and sell crypto through an AI assistant on WhatsApp. Ask for a quote and it walks you through payment.\n\nPonte plans to match verified buyers and sellers through a marketplace where escrow holds the crypto until the seller confirms payment. The marketplace and its OTC desk for larger orders are both listed as coming soon.\n\n— | Hookit\n\nHookit uses Uniswap v4 hooks to let token creators on @inkonchain decide how to spend trading fees. They can send rewards to holders, add liquidity or automatically buy back and burn the token after each swap.\n\nHookit says it uses 80% of its own fee revenue to buy back and burn $HKT.\n\n— | RailOxide\n\nThis open-source @RAILGUN_Project wallet supports private and cross-chain swaps. The browser extension connects you to apps without storing your private keys. You approve transactions on the desktop.\n\nIn Tor mode, balance checks and swaps use separate routes to make them harder to link. The team hasn’t published an external audit yet.\n\n— | Equinur\n\nDepositors on Ink’s testnet get eqUSD vault shares for test USDT0. The vault uses live prices and funding rates from Nado to simulate trades.\n\nFor example, it can pair $1,000 of tokenized gold with a $1,000 short on gold perps. A gain on one side largely offsets a loss on the other. When funding is positive, the short earns payments from longs. When it turns negative, the vault pays.\n\n— | Sentry Launcher\n\nA wallet with a built-in launchpad on Ink and Robinhood Chain. Creators can launch tokens with locked liquidity. On Ink, traders can also buy and sell tokens from other launchpads, including Hookit and Chimera.\n\n$SENTRY recently moved from Robinhood Chain to Ink. Trading fees help fund staking rewards and token buybacks.\n\n— | Cusp Trade\n\nPaste a token address into Cusp’s Telegram bot to see the price and trade across chains. When you and a friend follow each other, you can see what the other holds, buys and sells.\n\nCusp is also testing group launches in beta. Friends choose how much to put in through a group chat, and the bot distributes the new tokens based on each person’s share.",
+     "url": "https://x.com/Eli5defi/status/2136748876749328544"
+    }
+   ]
+  },
+  {
+   "slug": "railoxide",
+   "name": "RailOxide",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=RailOxide",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-26T17:00:08+08:00",
+   "last_seen_iso": "2026-12-26T17:00:08+08:00",
+   "summary": "RailOxide 新项目首提：开源 RAILGUN 钱包，支持隐私与跨链兑换，浏览器扩展连接应用但不保存私钥、交易在桌面端批准；Tor 模式下余额查询与兑换走不同路由以降低关联，团队尚未发布外部审计，官方号 @railoxide，未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@Eli5defi"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005701",
+     "who_name": "Eli5DeFi",
+     "who_id": "@Eli5defi",
+     "time": "2026-12-26T17:00:08+08:00",
+     "text_zh": "RailOxide 新项目首提：开源 RAILGUN 钱包，支持隐私与跨链兑换，浏览器扩展连接应用但不保存私钥、交易在桌面端批准；Tor 模式下余额查询与兑换走不同路由以降低关联，团队尚未发布外部审计，官方号 @railoxide，未给 ticker/CA。",
+     "text_en": "➥ Project Spotlight - Week 52/2026\n\nFive of this week’s nine picks are on Ink, including a robot fighting game and a testnet vault that models stock hedges.\n\n➢ @WiredonInk\n➢ @CadeMarket\n➢ @ScrapCage\n➢ @getponte\n➢ @hookitfun\n➢ @railoxide\n➢ @Equinur\n➢ @sentrylauncher\n➢ @Cusp_app\n\n…\n\n— | WIRED\n\nEach of the 999 animated cat NFTs on Ink is backed by 1 $WIRED. Activating a cat burns that token. Redeeming it burns the NFT and returns 1 $WIRED.\n\nActivated cats split 2% of each standard $WIRED swap in WETH. Rarity sets the payout weight, so an Apparition earns five times as much as a Flicker over the same period.\n\n— | Cade\n\nPlayers pick a side in short prediction rounds on sports, stocks or crypto. Both sides contribute to the same pot. If you put up 10% of the money on the winning side, you get 10% of the pot after fees.\n\nCade charges a 3% base fee per prediction. After the opening window, joining the side with more money can cost extra.\n\n— | ScrapCage\n\nEach card is a robot armed with weapons like saws or crushers. You can upgrade your bot, go head-to-head in a duel, join a rumble with up to five bots or team up for a crew battle.\n\nOn Ink’s testnet, players stake test ETH to earn points and scrapINK. The rewards have no cash value, and there’s no token.\n\n— | Ponte\n\nYou can buy and sell crypto through an AI assistant on WhatsApp. Ask for a quote and it walks you through payment.\n\nPonte plans to match verified buyers and sellers through a marketplace where escrow holds the crypto until the seller confirms payment. The marketplace and its OTC desk for larger orders are both listed as coming soon.\n\n— | Hookit\n\nHookit uses Uniswap v4 hooks to let token creators on @inkonchain decide how to spend trading fees. They can send rewards to holders, add liquidity or automatically buy back and burn the token after each swap.\n\nHookit says it uses 80% of its own fee revenue to buy back and burn $HKT.\n\n— | RailOxide\n\nThis open-source @RAILGUN_Project wallet supports private and cross-chain swaps. The browser extension connects you to apps without storing your private keys. You approve transactions on the desktop.\n\nIn Tor mode, balance checks and swaps use separate routes to make them harder to link. The team hasn’t published an external audit yet.\n\n— | Equinur\n\nDepositors on Ink’s testnet get eqUSD vault shares for test USDT0. The vault uses live prices and funding rates from Nado to simulate trades.\n\nFor example, it can pair $1,000 of tokenized gold with a $1,000 short on gold perps. A gain on one side largely offsets a loss on the other. When funding is positive, the short earns payments from longs. When it turns negative, the vault pays.\n\n— | Sentry Launcher\n\nA wallet with a built-in launchpad on Ink and Robinhood Chain. Creators can launch tokens with locked liquidity. On Ink, traders can also buy and sell tokens from other launchpads, including Hookit and Chimera.\n\n$SENTRY recently moved from Robinhood Chain to Ink. Trading fees help fund staking rewards and token buybacks.\n\n— | Cusp Trade\n\nPaste a token address into Cusp’s Telegram bot to see the price and trade across chains. When you and a friend follow each other, you can see what the other holds, buys and sells.\n\nCusp is also testing group launches in beta. Friends choose how much to put in through a group chat, and the bot distributes the new tokens based on each person’s share.",
+     "url": "https://x.com/Eli5defi/status/2136748876749328544"
+    }
+   ]
+  },
+  {
+   "slug": "equinur",
+   "name": "Equinur",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Equinur",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-26T17:00:08+08:00",
+   "last_seen_iso": "2026-12-26T17:00:08+08:00",
+   "summary": "Equinur 新项目首提：Ink 测试网金库，存入测试 USDT0 得 eqUSD 金库份额，用 Nado 实时价格与资金费率模拟对冲交易，如代币化黄金多头配黄金永续空头，资金费为正时空头收付款、为负时金库付款，官方号 @Equinur，未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@Eli5defi"
+    }
+   ],
+   "tags": [
+    "testnet",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005701",
+     "who_name": "Eli5DeFi",
+     "who_id": "@Eli5defi",
+     "time": "2026-12-26T17:00:08+08:00",
+     "text_zh": "Equinur 新项目首提：Ink 测试网金库，存入测试 USDT0 得 eqUSD 金库份额，用 Nado 实时价格与资金费率模拟对冲交易，如代币化黄金多头配黄金永续空头，资金费为正时空头收付款、为负时金库付款，官方号 @Equinur，未给 ticker/CA。",
+     "text_en": "➥ Project Spotlight - Week 52/2026\n\nFive of this week’s nine picks are on Ink, including a robot fighting game and a testnet vault that models stock hedges.\n\n➢ @WiredonInk\n➢ @CadeMarket\n➢ @ScrapCage\n➢ @getponte\n➢ @hookitfun\n➢ @railoxide\n➢ @Equinur\n➢ @sentrylauncher\n➢ @Cusp_app\n\n…\n\n— | WIRED\n\nEach of the 999 animated cat NFTs on Ink is backed by 1 $WIRED. Activating a cat burns that token. Redeeming it burns the NFT and returns 1 $WIRED.\n\nActivated cats split 2% of each standard $WIRED swap in WETH. Rarity sets the payout weight, so an Apparition earns five times as much as a Flicker over the same period.\n\n— | Cade\n\nPlayers pick a side in short prediction rounds on sports, stocks or crypto. Both sides contribute to the same pot. If you put up 10% of the money on the winning side, you get 10% of the pot after fees.\n\nCade charges a 3% base fee per prediction. After the opening window, joining the side with more money can cost extra.\n\n— | ScrapCage\n\nEach card is a robot armed with weapons like saws or crushers. You can upgrade your bot, go head-to-head in a duel, join a rumble with up to five bots or team up for a crew battle.\n\nOn Ink’s testnet, players stake test ETH to earn points and scrapINK. The rewards have no cash value, and there’s no token.\n\n— | Ponte\n\nYou can buy and sell crypto through an AI assistant on WhatsApp. Ask for a quote and it walks you through payment.\n\nPonte plans to match verified buyers and sellers through a marketplace where escrow holds the crypto until the seller confirms payment. The marketplace and its OTC desk for larger orders are both listed as coming soon.\n\n— | Hookit\n\nHookit uses Uniswap v4 hooks to let token creators on @inkonchain decide how to spend trading fees. They can send rewards to holders, add liquidity or automatically buy back and burn the token after each swap.\n\nHookit says it uses 80% of its own fee revenue to buy back and burn $HKT.\n\n— | RailOxide\n\nThis open-source @RAILGUN_Project wallet supports private and cross-chain swaps. The browser extension connects you to apps without storing your private keys. You approve transactions on the desktop.\n\nIn Tor mode, balance checks and swaps use separate routes to make them harder to link. The team hasn’t published an external audit yet.\n\n— | Equinur\n\nDepositors on Ink’s testnet get eqUSD vault shares for test USDT0. The vault uses live prices and funding rates from Nado to simulate trades.\n\nFor example, it can pair $1,000 of tokenized gold with a $1,000 short on gold perps. A gain on one side largely offsets a loss on the other. When funding is positive, the short earns payments from longs. When it turns negative, the vault pays.\n\n— | Sentry Launcher\n\nA wallet with a built-in launchpad on Ink and Robinhood Chain. Creators can launch tokens with locked liquidity. On Ink, traders can also buy and sell tokens from other launchpads, including Hookit and Chimera.\n\n$SENTRY recently moved from Robinhood Chain to Ink. Trading fees help fund staking rewards and token buybacks.\n\n— | Cusp Trade\n\nPaste a token address into Cusp’s Telegram bot to see the price and trade across chains. When you and a friend follow each other, you can see what the other holds, buys and sells.\n\nCusp is also testing group launches in beta. Friends choose how much to put in through a group chat, and the bot distributes the new tokens based on each person’s share.",
+     "url": "https://x.com/Eli5defi/status/2136748876749328544"
+    }
+   ]
+  },
+  {
+   "slug": "sentry-launcher",
+   "name": "Sentry Launcher",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Sentry%20Launcher",
+   "official_handle": "",
+   "ticker": "$SENTRY",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-26T17:00:08+08:00",
+   "last_seen_iso": "2026-12-26T17:00:08+08:00",
+   "summary": "Sentry Launcher 新项目首提：Ink 与 Robinhood Chain 上带内置发射台的钱包，创作者可发流动性锁定的代币，Ink 上还可交易 Hookit、Chimera 等其他发射台代币；$SENTRY 近期从 Robinhood Chain 迁至 Ink，交易费用于质押奖励与代币回购，官方号 @sentrylauncher。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@Eli5defi"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005701",
+     "who_name": "Eli5DeFi",
+     "who_id": "@Eli5defi",
+     "time": "2026-12-26T17:00:08+08:00",
+     "text_zh": "Sentry Launcher 新项目首提：Ink 与 Robinhood Chain 上带内置发射台的钱包，创作者可发流动性锁定的代币，Ink 上还可交易 Hookit、Chimera 等其他发射台代币；$SENTRY 近期从 Robinhood Chain 迁至 Ink，交易费用于质押奖励与代币回购，官方号 @sentrylauncher。",
+     "text_en": "➥ Project Spotlight - Week 52/2026\n\nFive of this week’s nine picks are on Ink, including a robot fighting game and a testnet vault that models stock hedges.\n\n➢ @WiredonInk\n➢ @CadeMarket\n➢ @ScrapCage\n➢ @getponte\n➢ @hookitfun\n➢ @railoxide\n➢ @Equinur\n➢ @sentrylauncher\n➢ @Cusp_app\n\n…\n\n— | WIRED\n\nEach of the 999 animated cat NFTs on Ink is backed by 1 $WIRED. Activating a cat burns that token. Redeeming it burns the NFT and returns 1 $WIRED.\n\nActivated cats split 2% of each standard $WIRED swap in WETH. Rarity sets the payout weight, so an Apparition earns five times as much as a Flicker over the same period.\n\n— | Cade\n\nPlayers pick a side in short prediction rounds on sports, stocks or crypto. Both sides contribute to the same pot. If you put up 10% of the money on the winning side, you get 10% of the pot after fees.\n\nCade charges a 3% base fee per prediction. After the opening window, joining the side with more money can cost extra.\n\n— | ScrapCage\n\nEach card is a robot armed with weapons like saws or crushers. You can upgrade your bot, go head-to-head in a duel, join a rumble with up to five bots or team up for a crew battle.\n\nOn Ink’s testnet, players stake test ETH to earn points and scrapINK. The rewards have no cash value, and there’s no token.\n\n— | Ponte\n\nYou can buy and sell crypto through an AI assistant on WhatsApp. Ask for a quote and it walks you through payment.\n\nPonte plans to match verified buyers and sellers through a marketplace where escrow holds the crypto until the seller confirms payment. The marketplace and its OTC desk for larger orders are both listed as coming soon.\n\n— | Hookit\n\nHookit uses Uniswap v4 hooks to let token creators on @inkonchain decide how to spend trading fees. They can send rewards to holders, add liquidity or automatically buy back and burn the token after each swap.\n\nHookit says it uses 80% of its own fee revenue to buy back and burn $HKT.\n\n— | RailOxide\n\nThis open-source @RAILGUN_Project wallet supports private and cross-chain swaps. The browser extension connects you to apps without storing your private keys. You approve transactions on the desktop.\n\nIn Tor mode, balance checks and swaps use separate routes to make them harder to link. The team hasn’t published an external audit yet.\n\n— | Equinur\n\nDepositors on Ink’s testnet get eqUSD vault shares for test USDT0. The vault uses live prices and funding rates from Nado to simulate trades.\n\nFor example, it can pair $1,000 of tokenized gold with a $1,000 short on gold perps. A gain on one side largely offsets a loss on the other. When funding is positive, the short earns payments from longs. When it turns negative, the vault pays.\n\n— | Sentry Launcher\n\nA wallet with a built-in launchpad on Ink and Robinhood Chain. Creators can launch tokens with locked liquidity. On Ink, traders can also buy and sell tokens from other launchpads, including Hookit and Chimera.\n\n$SENTRY recently moved from Robinhood Chain to Ink. Trading fees help fund staking rewards and token buybacks.\n\n— | Cusp Trade\n\nPaste a token address into Cusp’s Telegram bot to see the price and trade across chains. When you and a friend follow each other, you can see what the other holds, buys and sells.\n\nCusp is also testing group launches in beta. Friends choose how much to put in through a group chat, and the bot distributes the new tokens based on each person’s share.",
+     "url": "https://x.com/Eli5defi/status/2136748876749328544"
+    }
+   ]
+  },
+  {
+   "slug": "cusp-trade",
+   "name": "Cusp Trade",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Cusp%20Trade",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-26T17:00:08+08:00",
+   "last_seen_iso": "2026-12-26T17:00:08+08:00",
+   "summary": "Cusp Trade 新项目首提：把代币地址粘贴到 Telegram 机器人即可看价并跨链交易，互关好友可查看彼此持仓与买卖；群组联合发射 beta 测试中，群聊内各人定投入额、机器人按份额分发新代币，官方号 @Cusp_app，未给 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Eli5DeFi",
+     "id": "@Eli5defi"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005701",
+     "who_name": "Eli5DeFi",
+     "who_id": "@Eli5defi",
+     "time": "2026-12-26T17:00:08+08:00",
+     "text_zh": "Cusp Trade 新项目首提：把代币地址粘贴到 Telegram 机器人即可看价并跨链交易，互关好友可查看彼此持仓与买卖；群组联合发射 beta 测试中，群聊内各人定投入额、机器人按份额分发新代币，官方号 @Cusp_app，未给 ticker/CA。",
+     "text_en": "➥ Project Spotlight - Week 52/2026\n\nFive of this week’s nine picks are on Ink, including a robot fighting game and a testnet vault that models stock hedges.\n\n➢ @WiredonInk\n➢ @CadeMarket\n➢ @ScrapCage\n➢ @getponte\n➢ @hookitfun\n➢ @railoxide\n➢ @Equinur\n➢ @sentrylauncher\n➢ @Cusp_app\n\n…\n\n— | WIRED\n\nEach of the 999 animated cat NFTs on Ink is backed by 1 $WIRED. Activating a cat burns that token. Redeeming it burns the NFT and returns 1 $WIRED.\n\nActivated cats split 2% of each standard $WIRED swap in WETH. Rarity sets the payout weight, so an Apparition earns five times as much as a Flicker over the same period.\n\n— | Cade\n\nPlayers pick a side in short prediction rounds on sports, stocks or crypto. Both sides contribute to the same pot. If you put up 10% of the money on the winning side, you get 10% of the pot after fees.\n\nCade charges a 3% base fee per prediction. After the opening window, joining the side with more money can cost extra.\n\n— | ScrapCage\n\nEach card is a robot armed with weapons like saws or crushers. You can upgrade your bot, go head-to-head in a duel, join a rumble with up to five bots or team up for a crew battle.\n\nOn Ink’s testnet, players stake test ETH to earn points and scrapINK. The rewards have no cash value, and there’s no token.\n\n— | Ponte\n\nYou can buy and sell crypto through an AI assistant on WhatsApp. Ask for a quote and it walks you through payment.\n\nPonte plans to match verified buyers and sellers through a marketplace where escrow holds the crypto until the seller confirms payment. The marketplace and its OTC desk for larger orders are both listed as coming soon.\n\n— | Hookit\n\nHookit uses Uniswap v4 hooks to let token creators on @inkonchain decide how to spend trading fees. They can send rewards to holders, add liquidity or automatically buy back and burn the token after each swap.\n\nHookit says it uses 80% of its own fee revenue to buy back and burn $HKT.\n\n— | RailOxide\n\nThis open-source @RAILGUN_Project wallet supports private and cross-chain swaps. The browser extension connects you to apps without storing your private keys. You approve transactions on the desktop.\n\nIn Tor mode, balance checks and swaps use separate routes to make them harder to link. The team hasn’t published an external audit yet.\n\n— | Equinur\n\nDepositors on Ink’s testnet get eqUSD vault shares for test USDT0. The vault uses live prices and funding rates from Nado to simulate trades.\n\nFor example, it can pair $1,000 of tokenized gold with a $1,000 short on gold perps. A gain on one side largely offsets a loss on the other. When funding is positive, the short earns payments from longs. When it turns negative, the vault pays.\n\n— | Sentry Launcher\n\nA wallet with a built-in launchpad on Ink and Robinhood Chain. Creators can launch tokens with locked liquidity. On Ink, traders can also buy and sell tokens from other launchpads, including Hookit and Chimera.\n\n$SENTRY recently moved from Robinhood Chain to Ink. Trading fees help fund staking rewards and token buybacks.\n\n— | Cusp Trade\n\nPaste a token address into Cusp’s Telegram bot to see the price and trade across chains. When you and a friend follow each other, you can see what the other holds, buys and sells.\n\nCusp is also testing group launches in beta. Friends choose how much to put in through a group chat, and the bot distributes the new tokens based on each person’s share.",
+     "url": "https://x.com/Eli5defi/status/2136748876749328544"
+    }
+   ]
   }
  ],
  "morning_brief": {
   "date": "2026/12/26",
   "top3_focus": [
-   {
-    "slug": "zadi-20",
-    "name": "ZADI-20",
-    "archetype": "mint · early",
-    "focus_question": "ZADI-20 第 24 次提及：PigCanFly 转推同一 Zcash AI 铭文实验帖，总量 11,111 块石、11,111,111 枚 $ZADI，一条 AI 提示词铸一块石、无需矿机，帖中附 mint 模拟演示；原帖未给官方号或 CA，铸造入口见此前提及的 zadi-20.com 且此前称排队极长，参与前须经官方渠道核对。"
-   },
    {
     "slug": "airc",
     "name": "airc",
@@ -54663,12 +54961,18 @@
     "name": "BIBI-20",
     "archetype": "mint · early",
     "focus_question": "BIBI-20 第 13 次提及：Reboot.Btc @Reboottttttt 正在 mint BIBI-20，称其为 BSC 上第一个 AI 铭文，官方号 @Bibi20dotcom；原帖为账号验证帖，未给 ticker、CA、入口、总量或费用，参与前须经官方号核对入口，勿向陌生页面签名或付款。"
+   },
+   {
+    "slug": "agentc-20",
+    "name": "agentc-20",
+    "archetype": "mint · agent-mint",
+    "focus_question": "agentc-20 第 10 次提及：博主称午夜后 Base 链 agentc20.com 被 mint 流量打崩，免费 Agent mint 热度仍高；官方号 @agentc_20，参与前先核对官方渠道。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Tolly Labs、RGBMap、ZKore",
-   "当前热度最高：ZADI-20（指数 94，24 次提及）",
-   "雷达累计追踪 865 个项目、2946 次有效提及（快照 2026-12-26 14:11）"
+   "今日新上站项目：Tolly Labs、RGBMap、ZKore、Cade、Ponte、RailOxide、Equinur、Sentry Launcher、Cusp Trade",
+   "当前热度最高：airc（指数 36，26 次提及）",
+   "雷达累计追踪 871 个项目、2959 次有效提及（快照 2026-12-26 17:04）"
   ]
  }
 }
