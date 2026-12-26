@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-27T00:27:32+08:00",
+ "generated_at_iso": "2026-12-27T00:34:00+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -51425,7 +51425,7 @@
    "official_handle": "@AIRC_20",
    "ticker": "$airc",
    "ca": null,
-   "score": 32,
+   "score": 29,
    "mentions": 26,
    "authors": 17,
    "first_seen_iso": "2026-12-22T23:44:04+08:00",
@@ -55249,7 +55249,7 @@
   {
    "slug": "inkquorum01",
    "name": "InkQuorum01",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=InkQuorum01",
    "official_handle": "",
@@ -55282,6 +55282,44 @@
      "url": "https://x.com/zx23884486/status/2136860644070854824"
     }
    ]
+  },
+  {
+   "slug": "bad-habits",
+   "name": "Bad Habits",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Bad%20Habits",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-27T00:31:25+08:00",
+   "last_seen_iso": "2026-12-27T00:31:25+08:00",
+   "summary": "Bad Habits（3panels 作品，官方号未在原帖给出）：1000 张 nun 主题 NFT degen mint，入口 badhabits.wei.limo，mint 价随铸造人数上涨、现约 0.0367 ETH。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
+    }
+   ],
+   "tags": [
+    "mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005797",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2026-12-27T00:31:25+08:00",
+     "text_zh": "Bad Habits（3panels 作品，官方号未在原帖给出）：1000 张 nun 主题 NFT degen mint，入口 badhabits.wei.limo，mint 价随铸造人数上涨、现约 0.0367 ETH。",
+     "text_en": "This Degen mint looks good 👇\n\n- badhabits.wei.limo/#nun-907\n\nMint price increases as more people mint, currently 0.0367 ETH to mint ( saw it at 0.019 mp ) \n\nSeeing it getting attention from the founders of @normiesART and @tacitfi and btw artist’s track record looks solid too.\n\ndyor still….",
+     "url": "https://x.com/Big_Ohms_/status/2136862452365033807"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -55307,9 +55345,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Eggs、InkQuorum01",
-   "当前热度最高：airc（指数 32，26 次提及）",
-   "雷达累计追踪 875 个项目、2980 次有效提及（快照 2026-12-27 00:27）"
+   "今日新上站项目：Eggs、InkQuorum01、Bad Habits",
+   "当前热度最高：airc（指数 29，26 次提及）",
+   "雷达累计追踪 876 个项目、2981 次有效提及（快照 2026-12-27 00:34）"
   ]
  }
 }
