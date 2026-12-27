@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-27T08:27:02+08:00",
+ "generated_at_iso": "2026-12-27T08:49:13+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -47468,7 +47468,7 @@
    "official_handle": "@inkonchain",
    "ticker": "$INK",
    "ca": null,
-   "score": 13,
+   "score": 12,
    "mentions": 7,
    "authors": 6,
    "first_seen_iso": "2026-12-17T16:45:02+08:00",
@@ -55427,7 +55427,7 @@
   {
    "slug": "okox",
    "name": "OKOX",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=OKOX",
    "official_handle": "",
@@ -55461,6 +55461,44 @@
      "url": "https://x.com/Mojito_cx/status/2136953572806029683"
     }
    ]
+  },
+  {
+   "slug": "living-onchain",
+   "name": "living onchain",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=living%20onchain",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-27T08:47:30+08:00",
+   "last_seen_iso": "2026-12-27T08:47:30+08:00",
+   "summary": "living onchain 新项目首提（创作者 @ciborro，官方号未在原帖确认）：总量 1000、免费 mint、仅在 OpenSea，12月28日开铸，博主征集钱包发 GTD 名额；原帖未给 ticker/CA，留地址前先经创作者核对、勿向仿冒账号交钱包。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005849",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2026-12-27T08:47:30+08:00",
+     "text_zh": "living onchain 新项目首提（创作者 @ciborro，官方号未在原帖确认）：总量 1000、免费 mint、仅在 OpenSea，12月28日开铸，博主征集钱包发 GTD 名额；原帖未给 ticker/CA，留地址前先经创作者核对、勿向仿冒账号交钱包。",
+     "text_en": "Got some living onchain by @ciborro gtd spots \n\nFree mint, only at @opensea \n1000 supply, mint on the 28 dec \n\ndrop wallet below 👇",
+     "url": "https://x.com/Big_Ohms_/status/2136987296272654604"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -55486,9 +55524,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX",
+   "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX、living onchain",
    "当前热度最高：Pixel Bonds（指数 23，10 次提及）",
-   "雷达累计追踪 877 个项目、2992 次有效提及（快照 2026-12-27 08:27）"
+   "雷达累计追踪 878 个项目、2993 次有效提及（快照 2026-12-27 08:49）"
   ]
  }
 }
