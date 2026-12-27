@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-27T12:19:53+08:00",
+ "generated_at_iso": "2026-12-27T14:34:43+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -29195,12 +29195,12 @@
    "official_handle": "@variational_io",
    "ticker": "$VAR",
    "ca": null,
-   "score": 6,
-   "mentions": 9,
+   "score": 7,
+   "mentions": 10,
    "authors": 7,
    "first_seen_iso": "2026-11-13T09:54:59+08:00",
-   "last_seen_iso": "2026-12-27T12:15:02+08:00",
-   "summary": "Variational 是新项目：去中心化衍生品/TradFi 交易平台。币天天（@xiaofeilong99）11/13 09:54 在 Alpha 早报里挖出（第 1 次提及，雷达首次收录）：Variational（@variational_io）11 月 11 日正式结束内测，主网对所有人开放，不再需要邀请码；团队公布的内测数据：约 $1.5B OI、累计成交 $80B+、TradFi 品种占比过半；现在新地址可以开始养，但官方还没给明确积分兑币时间表。官方账号 @variational_io（原帖给出）。原帖未给项目入口链接，卡片不写入口链接。无 CA。ticker VAR（$VAR）。Asher（@Asher_0210）11/19 11:00 第 2 次提及（新提及者，附 X 文章《Variational再融资1.1亿美元，小币种合约会是撬动Hyperliquid的突破口吗？》）：Arbitrum 零手续费 Perp DEX，核心产品 Omni、内置做市商 OLP，传统资产占日成交量一半以上、近一月成交超 617 亿美元、未平仓量 Perp DEX 第三；1.1 亿美元 B 轮融资、估值 15 亿美元；TGE 定 2026 年第四季度、积分活动延续至 TGE、每周发 15 万分；predict 市场 12 月 31 日前发币概率 61%；团队仍计划年内 TGE。第 3、4 次提及随攒批补入。The DeFi Investor（@TheDeFinvestor）12/04 01:36 第 5 次提及（新提及者）：Variational 空投注册页已上线，可登记领空投。累计 5 次提及、3 人提及。高风险：Variational 第 9 次提及，每周发放 15 万 Points、周五发放，博主列入在刷积分清单；此前第 8 次称 TGE 延期至 1 月 20 日、回购比例未定，官方号 @variational_io，参与前先核对定价与 TGE 安排。",
+   "last_seen_iso": "2026-12-27T14:30:03+08:00",
+   "summary": "Variational 是新项目：去中心化衍生品/TradFi 交易平台。币天天（@xiaofeilong99）11/13 09:54 在 Alpha 早报里挖出（第 1 次提及，雷达首次收录）：Variational（@variational_io）11 月 11 日正式结束内测，主网对所有人开放，不再需要邀请码；团队公布的内测数据：约 $1.5B OI、累计成交 $80B+、TradFi 品种占比过半；现在新地址可以开始养，但官方还没给明确积分兑币时间表。官方账号 @variational_io（原帖给出）。原帖未给项目入口链接，卡片不写入口链接。无 CA。ticker VAR（$VAR）。Asher（@Asher_0210）11/19 11:00 第 2 次提及（新提及者，附 X 文章《Variational再融资1.1亿美元，小币种合约会是撬动Hyperliquid的突破口吗？》）：Arbitrum 零手续费 Perp DEX，核心产品 Omni、内置做市商 OLP，传统资产占日成交量一半以上、近一月成交超 617 亿美元、未平仓量 Perp DEX 第三；1.1 亿美元 B 轮融资、估值 15 亿美元；TGE 定 2026 年第四季度、积分活动延续至 TGE、每周发 15 万分；predict 市场 12 月 31 日前发币概率 61%；团队仍计划年内 TGE。第 3、4 次提及随攒批补入。The DeFi Investor（@TheDeFinvestor）12/04 01:36 第 5 次提及（新提及者）：Variational 空投注册页已上线，可登记领空投。累计 5 次提及、3 人提及。高风险：Variational 第 10 次提及，1 月 7 日前注册并签署 Airdrop Terms；此前高风险保留（RFQ/OLP 定价黑盒、生态金库解锁不清、TGE 两次推迟），官方号 @variational_io，签署前须经官方渠道核对。",
    "handles": [
     {
      "name": "xiaofeilong99",
@@ -29311,6 +29311,15 @@
      "text_zh": "这些，兄弟们都刷了几个？\n\n1. Arcus（每周 25万 points，周三发放）\n\n2. RISEx （每周 20万 points，周二发放）\n\n3. BULK（每周 1,00万 AURA（周六发放）\n\n4. entropyIO（目前还没有 Points 制度）\n\n5. Ondo Finance（每周发放 500万 Points）\n\n6. Variational（每周发放 15万 Points 周五发放）",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2137039519455277526"
+    },
+    {
+     "id": "tg-978005907",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-27T14:30:03+08:00",
+     "text_zh": "兄弟们，这些别忘记了注册领取\n\nOndoPerps｜第一季领取截止：12 月 28 日\n\nStandX dUSD｜领取截止：12 月 31 日\n\nextendedapp｜12 月 31 日前签署 xten 条款\n\nRiverdotInc｜12 月 31 日前兑换积分\n\npredictdotfun｜1 月 10 日前选择归属方案\n\nJupiterExchange｜质押奖励领取截止：1 月 12 日…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137073494789914791"
     }
    ]
   },
@@ -29995,12 +30004,12 @@
    "official_handle": "@extendedapp",
    "ticker": "$XTEN",
    "ca": null,
-   "score": 0,
-   "mentions": 6,
+   "score": 3,
+   "mentions": 7,
    "authors": 4,
    "first_seen_iso": "2026-11-12T21:30:03+08:00",
-   "last_seen_iso": "2026-12-11T11:44:13+08:00",
-   "summary": "Extended 是新项目：空投签署条款，入口 extended.exchange。每日空投/New Airdrop🪂（@yujuhao）11/12 21:30 在空投汇总帖「这些项目，空投别忘了注册领取」里发帖挖出（第 1 次提及，雷达首次收录）：@extendedapp 空投签署条款，入口 extended.exchange。官方账号 @extendedapp（原帖给出），入口 https://extended.exchange。ticker $XTEN（第 2 次提及原帖给出，首提已回填），无 CA。rektdiomedes（@rektdiomedes）11/12 21:56 第 2 次提及：在宏观清单帖里单列——Extended $XTEN allocation checker 已上线，可查空投分配。每日空投（@yujuhao）11/21 12:14 第 3 次提及：$XTEN TGE 定于 11 月 30 日上线，App 内签分发条款领币，12 月 31 日 23:59 UTC 截止、逾期份额归生态基金，TGE 前签走首批、之后滚动发放，领币不用质押、质押功能 TGE 同步开放，并提醒只在官方 App 操作、谨防钓鱼。每日空投（@yujuhao）11/26 22:02 第 4 次提及：$XTEN TGE 时间线——11 月 29 日分配开启、质押上线，11 月 30 日 UTC15:00 XTEN/USDC 现货开市，首批名额须 11 月 29 日 08:30 前签协议，签署截止 12 月 31 日。The DeFi Investor（@TheDeFinvestor）12/04 01:36 第 5 次提及（新提及者）：Extended 代币 XTEN 已上线、空投已分发，TGE 落地。累计 5 次提及、2 人提及。Extended 第 6 次提及：ExtendedApp 宣布 750 万美元回购计划；原帖未给回购执行节奏、资金来源与 XTEN 处置方式（销毁或回库），细则以官方公告为准。",
+   "last_seen_iso": "2026-12-27T14:30:03+08:00",
+   "summary": "Extended 是新项目：空投签署条款，入口 extended.exchange。每日空投/New Airdrop🪂（@yujuhao）11/12 21:30 在空投汇总帖「这些项目，空投别忘了注册领取」里发帖挖出（第 1 次提及，雷达首次收录）：@extendedapp 空投签署条款，入口 extended.exchange。官方账号 @extendedapp（原帖给出），入口 https://extended.exchange。ticker $XTEN（第 2 次提及原帖给出，首提已回填），无 CA。rektdiomedes（@rektdiomedes）11/12 21:56 第 2 次提及：在宏观清单帖里单列——Extended $XTEN allocation checker 已上线，可查空投分配。每日空投（@yujuhao）11/21 12:14 第 3 次提及：$XTEN TGE 定于 11 月 30 日上线，App 内签分发条款领币，12 月 31 日 23:59 UTC 截止、逾期份额归生态基金，TGE 前签走首批、之后滚动发放，领币不用质押、质押功能 TGE 同步开放，并提醒只在官方 App 操作、谨防钓鱼。每日空投（@yujuhao）11/26 22:02 第 4 次提及：$XTEN TGE 时间线——11 月 29 日分配开启、质押上线，11 月 30 日 UTC15:00 XTEN/USDC 现货开市，首批名额须 11 月 29 日 08:30 前签协议，签署截止 12 月 31 日。The DeFi Investor（@TheDeFinvestor）12/04 01:36 第 5 次提及（新提及者）：Extended 代币 XTEN 已上线、空投已分发，TGE 落地。累计 5 次提及、2 人提及。Extended 第 7 次提及：12 月 31 日前签署 xten 条款；原帖未给签署入口，操作前须经官方渠道核对。",
    "handles": [
     {
      "name": "yujuhao",
@@ -30073,6 +30082,15 @@
      "text_zh": "Extended 第 6 次提及：ExtendedApp 宣布 750 万美元回购计划；原帖未给回购执行节奏、资金来源与 XTEN 处置方式（销毁或回库），细则以官方公告为准。",
      "text_en": "Crypto + Macro Stuff I'm Looking At Today\n\n...\n\n- Fed raised 25 bps yesterday\n\n- Core CPI comes in at 2.9% today, and Headline at 3.7%, their highest levels since May of this year\n\n- Assets getting crushed in wake of above\n\n- $QQQ at $632.60\n\n- $JUMP airdrop checker goes live tomorrow (excited for this)\n\n- And continued focus on upcoming $VAR airdrop as well \n\n- Chinese AI startup DeepSeek seeking to list in Shanghai at $250B apparently (h/t zerohedge)\n\n- BOJ apparently going to raise rates from 1.25% to 1.50%\n\n- House Democrats introduce legislation to raise minimum wage from $7.25 to $25.00 per hour (this is actually a fascinating subject if you really dive into it)\n\n- House also just passed a bill to ban Chinese cars from the US until at least 2042\n\n- Perpltrade announces they are shutting down, less than a year after raising 8 figures\n\n- Several former UFC fighters have been indicted for fight-rigging\n\n- US House passes ban on gov officials buying stocks\n\n- CITI forecasts the Fed to pivot later this year, predicting 75 bps of cuts\n\n- Seeing lot of debate about how hawkish vs not-hawkish Warsh's comments were yesterday\n\n- In that same vein, am seeing absolute carnage among RE Bros on the TL, and seeing even the most pro-hike \"real estate is too expensive\" types from the last two years now saying the Fed is making a mistake continuing to hike (I agree obviously, but I do think its going to give us some very interesting opportunities to make money by capilazing on that mistake)\n\n- ExtendedApp announces $7.5M buyback program\n\n- DefiLlama launches 'quantum readiness tracker' (link below)\n\n- My bros at protocol_fx/FX100/AladdinDAO just released the new mobile UI for the FX100 testnet! \n\n- Apparently the death of Ondo Finance's Nathan Allman has created a big mess re: control of the estate/Ondo/etc (link below)\n\n- Also Ondo has introduced Ondo Prime, a platform for enabling users to mint and redeem tokenized stocks and ETF's and etc\n\n- Saw several tweets today full of data on how just poorly most sports betters do, and just how massive the industry is getting... is wild...\n\n- @Mezzanine_fi launches their second market - the OnRe Optimizer\n\n- Venture investments into robotics + physical AI hit $50B in the first 9 months of 2026 (h/t Kobeissi)\n\n- Obscene reports coming out regarding the extent of Medicaid in-home care fraud in NYC and similar places - apparently 11% of all jobs in NYC are now in-home care, many of which are six figures in pay and don't even get taxed, in yet another example of America's public trust and social cohesion evaporating (I do maintain hope/optimism in certain ways though)\n\n- Ethena announced a big new partnership with Tether, including Tether buying up to 3% of the $ENA token supply\n\n- Mantle rolls out their quantum-resistance plans (as have a number of other prominent chains)\n\n- $VVV says token emissions will halve in 2027\n\n- Finally, it looks like lawmakers are seriously considering trying to restrict AI access, shut down open-source stuff, etc - and seeing interesting predictions that this may really allow crypto to shine via decentralized, permissionless crypto-AI synthesis\n\nConclusion\n\nWild times lads!\n\nEasy to get disheartened, but you just gotta remember that every development that looks bad on the surface holds some other layer that can be a blessing...\n\nAs things get crazier and crazier the volatility and fluidity will allow for massive opportunities to capitalize and make money...\n\nBut yeah...\n\nHonored to sail these choppy brypto seas with you as always 💪🫡",
      "url": "https://x.com/0xCheeezzyyyy/status/2131233553111511134"
+    },
+    {
+     "id": "tg-978005907",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-27T14:30:03+08:00",
+     "text_zh": "兄弟们，这些别忘记了注册领取\n\nOndoPerps｜第一季领取截止：12 月 28 日\n\nStandX dUSD｜领取截止：12 月 31 日\n\nextendedapp｜12 月 31 日前签署 xten 条款\n\nRiverdotInc｜12 月 31 日前兑换积分\n\npredictdotfun｜1 月 10 日前选择归属方案\n\nJupiterExchange｜质押奖励领取截止：1 月 12 日…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137073494789914791"
     }
    ]
   },
@@ -31801,7 +31819,7 @@
    "official_handle": "@boros_fi",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 25,
    "authors": 3,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
@@ -34819,12 +34837,12 @@
    "official_handle": "@RiverdotInc",
    "ticker": "$RIVER",
    "ca": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-   "score": 3,
-   "mentions": 4,
-   "authors": 2,
+   "score": 6,
+   "mentions": 5,
+   "authors": 3,
    "first_seen_iso": "2026-11-08T14:34:44+08:00",
-   "last_seen_iso": "2026-12-26T18:29:00+08:00",
-   "summary": "River 是积分季项目：S7 进行到中期，预计 12 月 31 日结束并开启 S8；pts 积分暂无流动性，主币持续下跌，暂无新产品线。BIBI一姐（@bibisister0508）11/8 14:34 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @RiverdotInc（原帖点名），卡片链接直链官方号。ticker RIVER，CA 见下方。第 2 次提及（11/25）：币安钱包 $RIVER 交易赛，11 月 24 日至 12 月 8 日两轮、20 万美元奖励。BIBI一姐（@bibisister0508）11/29 20:47 第 3 次提及：River pts 已无流动性、只能兑换成 base 代币（CA 0xda7ad9dea9397cffddae2f8a052b82f1484252b3）质押解锁，主币从 89 美元跌至 0.5 美元（近 180 倍跌幅，首提预言的 0.5 美元关口已到），币安 Alpha 交易大赛进行中、Alpha 即将下架。累计 3 次提及、1 人提及。River 第 4 次提及：S7 赛季还剩最后 6 天，博主已获 27,073 riverpts 暂列总榜第一；pts 暂无其他赋能，赛季结束后统计完成可 claim，可兑换成质押的 sRIVER 或卖出（池子很浅），S8 可能下月开始；官方号 @RiverdotInc，无 ticker。",
+   "last_seen_iso": "2026-12-27T14:30:03+08:00",
+   "summary": "River 是积分季项目：S7 进行到中期，预计 12 月 31 日结束并开启 S8；pts 积分暂无流动性，主币持续下跌，暂无新产品线。BIBI一姐（@bibisister0508）11/8 14:34 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @RiverdotInc（原帖点名），卡片链接直链官方号。ticker RIVER，CA 见下方。第 2 次提及（11/25）：币安钱包 $RIVER 交易赛，11 月 24 日至 12 月 8 日两轮、20 万美元奖励。BIBI一姐（@bibisister0508）11/29 20:47 第 3 次提及：River pts 已无流动性、只能兑换成 base 代币（CA 0xda7ad9dea9397cffddae2f8a052b82f1484252b3）质押解锁，主币从 89 美元跌至 0.5 美元（近 180 倍跌幅，首提预言的 0.5 美元关口已到），币安 Alpha 交易大赛进行中、Alpha 即将下架。累计 3 次提及、1 人提及。River 第 5 次提及：12 月 31 日前兑换积分；官方号 @RiverdotInc，原帖未给兑换入口，操作前须经官方渠道核对。",
    "handles": [
     {
      "name": "bibisister0508",
@@ -34833,6 +34851,10 @@
     {
      "name": "BIBI一姐（重开版)",
      "id": "@bibisister0508"
+    },
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
     }
    ],
    "tags": [
@@ -34875,6 +34897,15 @@
      "text_zh": "🌟监控到CA动态\n你关注的用户: BIBI一姐（重开版)(备注:BIBI一姐（重开版))\n用户所属分组: 中文区\nCA地址: 0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
      "text_en": "",
      "url": "https://x.com/bibisister0508/status/2136771243953270928"
+    },
+    {
+     "id": "tg-978005907",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-27T14:30:03+08:00",
+     "text_zh": "兄弟们，这些别忘记了注册领取\n\nOndoPerps｜第一季领取截止：12 月 28 日\n\nStandX dUSD｜领取截止：12 月 31 日\n\nextendedapp｜12 月 31 日前签署 xten 条款\n\nRiverdotInc｜12 月 31 日前兑换积分\n\npredictdotfun｜1 月 10 日前选择归属方案\n\nJupiterExchange｜质押奖励领取截止：1 月 12 日…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137073494789914791"
     }
    ]
   },
@@ -41608,12 +41639,12 @@
    "official_handle": "@predictdotfun",
    "ticker": "$predict",
    "ca": null,
-   "score": 4,
-   "mentions": 49,
+   "score": 7,
+   "mentions": 50,
    "authors": 8,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
-   "last_seen_iso": "2026-12-26T23:21:03+08:00",
-   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第49次提及：Asher 用 GPT-6.3 Astra 加 NBA Skills 挑出明日四场预测，号召来 @predictdotfun 边看球边参与预测；ticker 小写 predict，未给 CA。",
+   "last_seen_iso": "2026-12-27T14:30:03+08:00",
+   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 50 次提及：1 月 10 日前选择归属方案；官方号 @predictdotfun，原帖未给选择入口，操作前须经官方渠道核对。",
    "handles": [
     {
      "name": "Asher_0210",
@@ -42105,6 +42136,15 @@
      "text_zh": "上次预测 NBA，GPT-6.3 Astra 居然 4 中 4。\n\n今儿又给它喂了一堆 NBA 相关的 Skills，让它挑出明天最有把握的 4 场比赛。\n\n🔮 开拓者胜、老鹰胜、独行侠胜、灰熊胜。\n\n来 @predictdotfun，边看球边参与预测。",
      "text_en": "",
      "url": "https://x.com/Asher_0210/status/2136844743904727327"
+    },
+    {
+     "id": "tg-978005907",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-27T14:30:03+08:00",
+     "text_zh": "兄弟们，这些别忘记了注册领取\n\nOndoPerps｜第一季领取截止：12 月 28 日\n\nStandX dUSD｜领取截止：12 月 31 日\n\nextendedapp｜12 月 31 日前签署 xten 条款\n\nRiverdotInc｜12 月 31 日前兑换积分\n\npredictdotfun｜1 月 10 日前选择归属方案\n\nJupiterExchange｜质押奖励领取截止：1 月 12 日…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137073494789914791"
     }
    ]
   },
@@ -42481,6 +42521,55 @@
    ]
   },
   {
+   "slug": "standx",
+   "name": "StandX",
+   "is_new": false,
+   "high_risk": false,
+   "url": "https://x.com/search?q=StandX",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 2,
+   "authors": 1,
+   "first_seen_iso": "2026-11-12T21:30:03+08:00",
+   "last_seen_iso": "2026-12-27T14:30:03+08:00",
+   "summary": "StandX 第 2 次提及：dUSD 领取截止 12 月 31 日；原帖未给领取入口，领取前须经官方渠道核对。累计 2 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": ""
+    },
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "airdrop"
+   ],
+   "tweets": [
+    {
+     "id": "tg-977992932",
+     "who_name": "zsygtbbbbot",
+     "who_id": "",
+     "time": "2026-11-12T21:30:03+08:00",
+     "text_zh": "这些项目，空投别忘了注册领取\n\n@extendedapp （签署条款）\n🔗：extended.exchange\n\n@predictdotfun （查询，选择领取方案）\n🔗：predict.fun/zh-cn/points/a…\n\n@saturn_credit （空投注册）\n🔗：claim.saturn.credit\n\n@kiedexapp （空投查询）\n🔗：kiedex.app/airdrop\n\n@KorProtocol （空投领取）\n🔗：airdrop.korprotocol.foundation\n\n@StandX_Official （空投领取）\n🔗：standx.com/airdrop",
+     "text_en": "",
+     "url": ""
+    },
+    {
+     "id": "tg-978005907",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-27T14:30:03+08:00",
+     "text_zh": "兄弟们，这些别忘记了注册领取\n\nOndoPerps｜第一季领取截止：12 月 28 日\n\nStandX dUSD｜领取截止：12 月 31 日\n\nextendedapp｜12 月 31 日前签署 xten 条款\n\nRiverdotInc｜12 月 31 日前兑换积分\n\npredictdotfun｜1 月 10 日前选择归属方案\n\nJupiterExchange｜质押奖励领取截止：1 月 12 日…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137073494789914791"
+    }
+   ]
+  },
+  {
    "slug": "gobz-punks",
    "name": "Gobz Punks",
    "is_new": false,
@@ -42606,7 +42695,7 @@
    ]
   },
   {
-   "slug": "project-613",
+   "slug": "project-614",
    "name": "羊来",
    "is_new": false,
    "high_risk": false,
@@ -45240,7 +45329,7 @@
    ]
   },
   {
-   "slug": "project-666",
+   "slug": "project-667",
    "name": "羊墩墩",
    "is_new": false,
    "high_risk": false,
@@ -47562,7 +47651,7 @@
    "official_handle": "@inkonchain",
    "ticker": "$INK",
    "ca": null,
-   "score": 12,
+   "score": 9,
    "mentions": 7,
    "authors": 6,
    "first_seen_iso": "2026-12-17T16:45:02+08:00",
@@ -50599,7 +50688,7 @@
    ]
   },
   {
-   "slug": "project-787",
+   "slug": "project-788",
    "name": "咕咕嘎嘎",
    "is_new": false,
    "high_risk": true,
@@ -50637,7 +50726,7 @@
    ]
   },
   {
-   "slug": "project-788",
+   "slug": "project-789",
    "name": "奶蛙",
    "is_new": false,
    "high_risk": true,
@@ -53963,7 +54052,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-24T14:02:22+08:00",
@@ -54940,7 +55029,7 @@
    ]
   },
   {
-   "slug": "project-861",
+   "slug": "project-862",
    "name": "量子猫",
    "is_new": false,
    "high_risk": true,
@@ -55689,7 +55778,7 @@
   {
    "slug": "risex",
    "name": "RISEx",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=RISEx",
    "official_handle": "",
@@ -55725,7 +55814,7 @@
   {
    "slug": "entropyio",
    "name": "entropyIO",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=entropyIO",
    "official_handle": "",
@@ -55757,6 +55846,115 @@
      "url": "https://x.com/yujuhao/status/2137039519455277526"
     }
    ]
+  },
+  {
+   "slug": "ondoperps",
+   "name": "OndoPerps",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=OndoPerps",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-27T14:30:03+08:00",
+   "last_seen_iso": "2026-12-27T14:30:03+08:00",
+   "summary": "OndoPerps 新项目首提：第一季领取截止 12 月 28 日，博主提醒别忘记注册领取；原帖未给官方号、ticker、CA 与领取入口，领取前须经官方渠道核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "airdrop"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005907",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-27T14:30:03+08:00",
+     "text_zh": "兄弟们，这些别忘记了注册领取\n\nOndoPerps｜第一季领取截止：12 月 28 日\n\nStandX dUSD｜领取截止：12 月 31 日\n\nextendedapp｜12 月 31 日前签署 xten 条款\n\nRiverdotInc｜12 月 31 日前兑换积分\n\npredictdotfun｜1 月 10 日前选择归属方案\n\nJupiterExchange｜质押奖励领取截止：1 月 12 日…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137073494789914791"
+    }
+   ]
+  },
+  {
+   "slug": "jupiterexchange",
+   "name": "JupiterExchange",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=JupiterExchange",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-27T14:30:03+08:00",
+   "last_seen_iso": "2026-12-27T14:30:03+08:00",
+   "summary": "JupiterExchange 新项目首提：质押奖励领取截止 1 月 12 日；原帖未给官方号、ticker、CA 与领取入口，领取前须经官方渠道核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "airdrop"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005907",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-27T14:30:03+08:00",
+     "text_zh": "兄弟们，这些别忘记了注册领取\n\nOndoPerps｜第一季领取截止：12 月 28 日\n\nStandX dUSD｜领取截止：12 月 31 日\n\nextendedapp｜12 月 31 日前签署 xten 条款\n\nRiverdotInc｜12 月 31 日前兑换积分\n\npredictdotfun｜1 月 10 日前选择归属方案\n\nJupiterExchange｜质押奖励领取截止：1 月 12 日…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137073494789914791"
+    }
+   ]
+  },
+  {
+   "slug": "ostium",
+   "name": "Ostium",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=Ostium",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-27T14:30:03+08:00",
+   "last_seen_iso": "2026-12-27T14:30:03+08:00",
+   "summary": "高风险：Ostium 新项目首提，OLP 黑客损失恢复领取截止 12 月 29 日；原帖未给官方号、ticker、CA 与领取入口，涉及黑客损失恢复，领取前务必经官方渠道核对、谨防仿冒领取页。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005907",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-27T14:30:03+08:00",
+     "text_zh": "兄弟们，这些别忘记了注册领取\n\nOndoPerps｜第一季领取截止：12 月 28 日\n\nStandX dUSD｜领取截止：12 月 31 日\n\nextendedapp｜12 月 31 日前签署 xten 条款\n\nRiverdotInc｜12 月 31 日前兑换积分\n\npredictdotfun｜1 月 10 日前选择归属方案\n\nJupiterExchange｜质押奖励领取截止：1 月 12 日…",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137073494789914791"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -55782,9 +55980,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX、living onchain、TRIFORGE、RISEx、entropyIO",
+   "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX、living onchain、TRIFORGE、RISEx、entropyIO、OndoPerps、JupiterExchange、Ostium",
    "当前热度最高：Pixel Bonds（指数 23，10 次提及）",
-   "雷达累计追踪 881 个项目、3011 次有效提及（快照 2026-12-27 12:19）"
+   "雷达累计追踪 885 个项目、3020 次有效提及（快照 2026-12-27 14:34）"
   ]
  }
 }
