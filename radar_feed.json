@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-27T20:30:08+08:00",
+ "generated_at_iso": "2026-12-27T20:35:30+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -56151,7 +56151,7 @@
   {
    "slug": "buddy",
    "name": "Buddy",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Buddy",
    "official_handle": "",
@@ -56184,6 +56184,44 @@
      "url": "https://x.com/0xdonchuks/status/2137142644773949756"
     }
    ]
+  },
+  {
+   "slug": "o",
+   "name": "小O",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=小O",
+   "official_handle": "",
+   "ticker": null,
+   "ca": "0x5a7c3fd14661a3db9996cc2961555cd068b9f204",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-27T20:32:20+08:00",
+   "last_seen_iso": "2026-12-27T20:32:20+08:00",
+   "summary": "高风险：小O 新项目首提，浮梦 niu niu 给出 CA 0x5a7c3fd14661a3db9996cc2961555cd068b9f204，称其为 x 链的 BIBI；原帖未给官方号、ticker、官网或机制，meme 币波动与仿冒风险高，交易前须经官方渠道核对 CA、勿追高。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "浮梦 niu niu",
+     "id": "@niuniu88688"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005993",
+     "who_name": "浮梦 niu niu",
+     "who_id": "@niuniu88688",
+     "time": "2026-12-27T20:32:20+08:00",
+     "text_zh": "高风险：小O 新项目首提，浮梦 niu niu 给出 CA 0x5a7c3fd14661a3db9996cc2961555cd068b9f204，称其为 x 链的 BIBI；原帖未给官方号、ticker、官网或机制，meme 币波动与仿冒风险高，交易前须经官方渠道核对 CA、勿追高。",
+     "text_en": "0x5a7c3fd14661a3db9996cc2961555cd068b9f204\n小O\nx链的BIBI",
+     "url": "https://x.com/niuniu88688/status/2137164674382889066"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -56209,9 +56247,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX、living onchain、TRIFORGE、RISEx、entropyIO、OndoPerps、JupiterExchange、Ostium、bonkiezINK、Buddy",
+   "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX、living onchain、TRIFORGE、RISEx、entropyIO、OndoPerps、JupiterExchange、Ostium、bonkiezINK、Buddy、小O",
    "当前热度最高：Pixel Bonds（指数 26，12 次提及）",
-   "雷达累计追踪 887 个项目、3036 次有效提及（快照 2026-12-27 20:30）"
+   "雷达累计追踪 888 个项目、3037 次有效提及（快照 2026-12-27 20:35）"
   ]
  }
 }
