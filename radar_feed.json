@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-28T01:23:20+08:00",
+ "generated_at_iso": "2026-12-28T03:07:06+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -22975,7 +22975,7 @@
    "official_handle": "@DowProtocol",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 9,
    "authors": 4,
    "first_seen_iso": "2026-11-16T16:29:02+08:00",
@@ -56309,7 +56309,7 @@
   {
    "slug": "unx-zone",
    "name": "unx.zone",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=unx.zone",
    "official_handle": "",
@@ -56342,6 +56342,44 @@
      "url": "https://x.com/Big_Ohms_/status/2137237236101894246"
     }
    ]
+  },
+  {
+   "slug": "pressink",
+   "name": "Pressink",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=Pressink",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-28T03:05:59+08:00",
+   "last_seen_iso": "2026-12-28T03:05:59+08:00",
+   "summary": "Pressink（官方号 @pressinknft，入口 pressink.xyz）被博主称为 Ponzi play：奖池破裂时参与者可分得一些 ETH。原帖未给 ticker 或 CA，庞氏机制高风险，参与前须经官方号核对，勿投入无法承受损失的资金。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006047",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2026-12-28T03:05:59+08:00",
+     "text_zh": "Pressink（官方号 @pressinknft，入口 pressink.xyz）被博主称为 Ponzi play：奖池破裂时参与者可分得一些 ETH。原帖未给 ticker 或 CA，庞氏机制高风险，参与前须经官方号核对，勿投入无法承受损失的资金。",
+     "text_en": "Ponzi play \n\n- https://pressink.xyz/ @pressinknft \n\nIf the pot breaks you get some ETH\n\ndyor !",
+     "url": "https://x.com/Big_Ohms_/status/2137263741217419390"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -56367,9 +56405,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：meow、unx.zone",
+   "今日新上站项目：meow、unx.zone、Pressink",
    "当前热度最高：Pixel Bonds（指数 29，13 次提及）",
-   "雷达累计追踪 890 个项目、3043 次有效提及（快照 2026-12-28 01:23）"
+   "雷达累计追踪 891 个项目、3044 次有效提及（快照 2026-12-28 03:07）"
   ]
  }
 }
