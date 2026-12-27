@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-28T00:36:59+08:00",
+ "generated_at_iso": "2026-12-28T01:23:20+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -53389,7 +53389,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 5,
    "first_seen_iso": "2026-12-23T20:30:31+08:00",
@@ -55007,12 +55007,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 26,
-   "mentions": 12,
-   "authors": 6,
+   "score": 29,
+   "mentions": 13,
+   "authors": 7,
    "first_seen_iso": "2026-12-25T20:09:14+08:00",
-   "last_seen_iso": "2026-12-27T19:34:51+08:00",
-   "summary": "Pixel Bonds（官方号 @BlockBondETH）第12次提及：10,000 个像素债券在以太坊上绘制，1月1日免费 mint，白名单已开放，发布卡片可保证名额；原帖未给 ticker 或 CA。累计 12 次提及、6 人提及。",
+   "last_seen_iso": "2026-12-28T00:41:46+08:00",
+   "summary": "Pixel Bonds（官方号 @BlockBondETH）第 13 次提及：博主已签署 BLOCKBOND ledger 并晒 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。累计 13 次提及、7 人提及。",
    "handles": [
     {
      "name": "lightdyk",
@@ -55037,6 +55037,10 @@
     {
      "name": "方源",
      "id": "@aFangYuan"
+    },
+    {
+     "name": "0xTenson 美羊羊桑",
+     "id": "@Ten1sion"
     }
    ],
    "tags": [
@@ -55152,6 +55156,15 @@
      "text_zh": "Pixel Bonds（官方号 @BlockBondETH）第12次提及：10,000 个像素债券在以太坊上绘制，1月1日免费 mint，白名单已开放，发布卡片可保证名额；原帖未给 ticker 或 CA。",
      "text_en": "10,000 pixel bonds, drawn on @ethereum Free mint, January 1\n\nThe whitelist is open. \n\nhttps://t.co/zMACm8KfZ2\n\nPost your card and your place is guaranteed.",
      "url": "https://x.com/aFangYuan/status/2137150197209964882"
+    },
+    {
+     "id": "tg-978006033",
+     "who_name": "0xTenson 美羊羊桑",
+     "who_id": "@Ten1sion",
+     "time": "2026-12-28T00:41:46+08:00",
+     "text_zh": "Pixel Bonds（官方号 @BlockBondETH）第 13 次提及：博主已签署 BLOCKBOND ledger 并晒 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。",
+     "text_en": "I signed the BLOCKBOND ledger with @BlockBondETH. Bond code HR8XZ67F\n\n10,000 pixel bonds on Ethereum. Free mint on January 1.\n\nMint page: https://opensea.io/collection/blockbond/overview\nWhitelist: https://blockbond.art/card/owl-bone?ref=BB-TEN1SION",
+     "url": "https://x.com/Ten1sion/status/2137227415718096916"
     }
    ]
   },
@@ -56258,7 +56271,7 @@
   {
    "slug": "meow",
    "name": "meow",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=meow",
    "official_handle": "",
@@ -56292,6 +56305,43 @@
      "url": "https://x.com/nineteen_888/status/2137225691934654664"
     }
    ]
+  },
+  {
+   "slug": "unx-zone",
+   "name": "unx.zone",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=unx.zone",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-28T01:20:40+08:00",
+   "last_seen_iso": "2026-12-28T01:20:40+08:00",
+   "summary": "unx.zone（@unxdotzone）：1,221 个 exiles、在 Ink Chain 上免费 mint，入口 unx.zone 申请。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006040",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2026-12-28T01:20:40+08:00",
+     "text_zh": "unx.zone（@unxdotzone）：1,221 个 exiles、在 Ink Chain 上免费 mint，入口 unx.zone 申请。",
+     "text_en": "1,221 exiles. \nFree mint on @inkonchain\n\nApply for fun - https://unx.zone @unxdotzone \n\ndyor !",
+     "url": "https://x.com/Big_Ohms_/status/2137237236101894246"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -56301,7 +56351,7 @@
     "slug": "pixel-bonds",
     "name": "Pixel Bonds",
     "archetype": "mint · whitelist",
-    "focus_question": "Pixel Bonds（官方号 @BlockBondETH）第12次提及：10,000 个像素债券在以太坊上绘制，1月1日免费 mint，白名单已开放，发布卡片可保证名额；原帖未给 ticker 或 CA。"
+    "focus_question": "Pixel Bonds（官方号 @BlockBondETH）第 13 次提及：博主已签署 BLOCKBOND ledger 并晒 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。"
    },
    {
     "slug": "bunker",
@@ -56317,9 +56367,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：meow",
-   "当前热度最高：Pixel Bonds（指数 26，12 次提及）",
-   "雷达累计追踪 889 个项目、3041 次有效提及（快照 2026-12-28 00:36）"
+   "今日新上站项目：meow、unx.zone",
+   "当前热度最高：Pixel Bonds（指数 29，13 次提及）",
+   "雷达累计追踪 890 个项目、3043 次有效提及（快照 2026-12-28 01:23）"
   ]
  }
 }
