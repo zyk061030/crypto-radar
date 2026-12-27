@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-27T20:35:30+08:00",
+ "generated_at_iso": "2026-12-28T00:36:59+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -31558,7 +31558,7 @@
    "official_handle": "@flapdotsh",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 6,
    "authors": 5,
    "first_seen_iso": "2026-11-11T15:29:45+08:00",
@@ -37667,7 +37667,7 @@
    "official_handle": "@SmartXTerminal",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 34,
    "authors": 21,
    "first_seen_iso": "2026-11-07T21:38:47+08:00",
@@ -41706,11 +41706,11 @@
    "ticker": "$predict",
    "ca": null,
    "score": 7,
-   "mentions": 50,
+   "mentions": 51,
    "authors": 8,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
-   "last_seen_iso": "2026-12-27T14:30:03+08:00",
-   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第 50 次提及：1 月 10 日前选择归属方案；官方号 @predictdotfun，原帖未给选择入口，操作前须经官方渠道核对。",
+   "last_seen_iso": "2026-12-27T23:19:36+08:00",
+   "summary": "predict 第 38 次提及：博主称币安约半小时前发公告，predict 现货交易将于明日（2026-12-11）下午 6 点正式开启，属 TGE 当日上线币安现货；此前上线因市场状况推迟，博主称团队在等币安完成被盗事件后的安全整改与善后，S1 赛季早已结束。累计 38 次提及。predict 第51次提及：Asher 复盘 GPT-6.3 Astra 昨日 NBA 预测 4 中 2，再挑明日 4 场（火箭、尼克斯、骑士、魔术胜），号召来 @predictdotfun 边看球边参与预测；ticker 小写 predict，未给 CA。",
    "handles": [
     {
      "name": "Asher_0210",
@@ -42211,6 +42211,15 @@
      "text_zh": "兄弟们，这些别忘记了注册领取\n\nOndoPerps｜第一季领取截止：12 月 28 日\n\nStandX dUSD｜领取截止：12 月 31 日\n\nextendedapp｜12 月 31 日前签署 xten 条款\n\nRiverdotInc｜12 月 31 日前兑换积分\n\npredictdotfun｜1 月 10 日前选择归属方案\n\nJupiterExchange｜质押奖励领取截止：1 月 12 日…",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2137073494789914791"
+    },
+    {
+     "id": "tg-978006020",
+     "who_name": "Asher",
+     "who_id": "@Asher_0210",
+     "time": "2026-12-27T23:19:36+08:00",
+     "text_zh": "昨天让 GPT-6.3 Astra 预测的 4 场 NBA，竟 4 中 2，训了半天。\n\n让它再挑明天最有把握的 4 场比赛。\n\n🔮 火箭胜、尼克斯胜、骑士胜、魔术胜。\n\n来 @predictdotfun，边看球边参与预测。",
+     "text_en": "",
+     "url": "https://x.com/Asher_0210/status/2137206767516053659"
     }
    ]
   },
@@ -53658,12 +53667,12 @@
    "official_handle": "",
    "ticker": "$VECT",
    "ca": "0xb415e2b53bc2ad3623bbbdb1384d70572da1698b",
-   "score": 0,
-   "mentions": 2,
+   "score": 3,
+   "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-23T22:39:35+08:00",
-   "last_seen_iso": "2026-12-23T23:32:14+08:00",
-   "summary": "高风险：VECT 第2次提及，就叫19 称 @vectdotfun 是最早、做得最好的量子概念平台之一，平台第一个代币 Solana CA 为 4VBvCEMrPEU6yYF43pdahJafdHGaRxtMtKENqYpnpump（博主称部署地址为官方工厂合约部署者），第二个代币名为量子猫、原帖未给其 CA，博主称两个都买了点；交易前须经官方号 @vectdotfun 核对 CA、勿买仿冒盘。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-27T20:42:21+08:00",
+   "summary": "高风险：VECT 第3次提及，就叫19 转推官方号 @vectdotfun 文章，称平台在 X Layer 上用 ML-DSA-65 抗量子签名签署发射许可、绑定代币参数与 Fair Launch 条款，可在 vect.fun/app/post-quantum 验证发射记录；概念平台高波动，参与发射或交易前须经官方号核对。累计 3 次提及、2 人提及。",
    "handles": [
     {
      "name": "RK_Rocky",
@@ -53677,7 +53686,8 @@
    "tags": [
     "CA",
     "early",
-    "high-risk"
+    "high-risk",
+    "mechanism"
    ],
    "tweets": [
     {
@@ -53697,6 +53707,15 @@
      "text_zh": "Layer 这次在量子概念上\n无论技术还是生态，可能都领先了一步。\n\n@vectdotfun 这个应该是做得最棒的量子概念平台之一\n也是最早的。\n\n第一个代币是： solana:4VBvCEMrPEU6yYF43pdahJafdHGaRxtMtKENqYpnpump \n 看部署地址，就是官方工厂合约的部署者地址\n\n第二个代币： #量子猫 \n就是项目的名字，两个感觉都不错，都买了点",
      "text_en": "",
      "url": "https://x.com/nineteen_888/status/2135760393473769894"
+    },
+    {
+     "id": "tg-978005995",
+     "who_name": "就叫19",
+     "who_id": "@nineteen_888",
+     "time": "2026-12-27T20:42:21+08:00",
+     "text_zh": "高风险：VECT 第3次提及，就叫19 转推官方号 @vectdotfun 文章，称平台在 X Layer 上用 ML-DSA-65 抗量子签名签署发射许可、绑定代币参数与 Fair Launch 条款，可在 vect.fun/app/post-quantum 验证发射记录；概念平台高波动，参与发射或交易前须经官方号核对。",
+     "text_en": "https://x.com/i/article/2137083046008377344",
+     "url": "https://x.com/nineteen_888/status/2137167195432239439"
     }
    ]
   },
@@ -54569,12 +54588,12 @@
    "official_handle": "",
    "ticker": "$BUNKER",
    "ca": null,
-   "score": 20,
-   "mentions": 8,
-   "authors": 6,
+   "score": 23,
+   "mentions": 9,
+   "authors": 7,
    "first_seen_iso": "2026-12-25T06:09:23+08:00",
-   "last_seen_iso": "2026-12-26T23:15:17+08:00",
-   "summary": "Bunker 第8次提及：Solana 后量子代币发行平台，支持 Falcon-512、ML-DSA-44、XMSS 抗量子签名保护代币发行与创作者费用提取，后续计划 QNFT；2026-12-27 23:00在 @SolRocketPad 预售、需白名单，入口 solrocket.io。官方号 @BunkerPQC，未给 CA。累计 8 次提及、6 人提及。",
+   "last_seen_iso": "2026-12-27T23:47:04+08:00",
+   "summary": "Bunker 第9次提及：Solana 后量子代币发行平台，项目方密钥用 Falcon-512、ML-DSA-44、XMSS 后量子签名替代传统方案，手续费提取绑定抗量子密钥，并接入 IBM 与 Rigetti 真实量子硬件作随机数熵源；Bunker Pass 限量1000张、每张0.9 SOL，持有者分平台收入10%，前800名拿预售白单、前300名预售额度额外加20%。本帖称 $BUNKER 预售于北京时间2026-12-29 23:00经 @SolRocketPad 开始，硬顶1000 SOL、单钱包1至5 SOL、初始估值约30万美元，与此前多帖所记2026-12-27 23:00不一致，待官方核对；官方声明目前没有已发行代币，看到同名币先确认来源。官方号 @BunkerPQC，官网 bunker.fun，原帖未给 CA。累计 9 次提及、7 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -54599,6 +54618,10 @@
     {
      "name": "Mulight 沐光",
      "id": "@Mulight"
+    },
+    {
+     "name": "Eden",
+     "id": "@Web3Eden01"
     }
    ],
    "tags": [
@@ -54679,6 +54702,15 @@
      "text_zh": "量子计算的威胁，正在从科幻变成现实。\n\n今天我们用的绝大多数钱包和签名，都建立在传统密码学之上。一旦足够强大的量子计算机出现，私钥就可能被破解，资产安全将面临前所未有的挑战。而 @BunkerPQC  正在提前为这个问题做准备。\n\n@BunkerPQC  是一个专注于后量子密码学（Post-Quantum Cryptography）的项目，致力于把抗量子签名技术带到链上。它支持 Falcon-512、ML-DSA-44、XMSS 等后量子签名方案，让代币发行、创作者费用提取等关键操作，都能通过抗量子签名来验证和保护。简单来说，就是在量子时代真正到来之前，先把资产的“锁”换成量子计算机也打不开的那一把。\n\n更值得关注的是，Bunker PQC 不是停留在概念阶段，而是已经在 Solana 上落地了后量子代币发行平台，后续还计划推出 QNFT 等产品。安全叙事 + 实际应用，这正是它与众不同的地方。\n\n明晚23点会在 @SolRocketPad 预售，需要白单进行\n\n🔗：solrocket.io\n\n当别人还在讨论量子威胁会不会来，Bunker PQC 已经在修建属于 Web3 的“地堡”了。值得持续关注。",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2136843287600439727"
+    },
+    {
+     "id": "tg-978006024",
+     "who_name": "Eden",
+     "who_id": "@Web3Eden01",
+     "time": "2026-12-27T23:47:04+08:00",
+     "text_zh": "量子计算对crypto的威胁到底有多近？不好说。但一个事实是，Solana 上大量使用的 Ed25519 签名，理论上在足够强的量子计算机面前是可以被攻破的。私钥一旦泄露，钱包里的东西就全暴露了。\n\n@BunkerPQC 做的事情就是把这层风险提前堵上。它在 Solana 上建了一个代币发行平台，发币时项目方的密钥用…",
+     "text_en": "",
+     "url": "https://x.com/Web3Eden01/status/2137213669805273497"
     }
    ]
   },
@@ -56188,7 +56220,7 @@
   {
    "slug": "o",
    "name": "小O",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=小O",
    "official_handle": "",
@@ -56222,10 +56254,48 @@
      "url": "https://x.com/niuniu88688/status/2137164674382889066"
     }
    ]
+  },
+  {
+   "slug": "meow",
+   "name": "meow",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=meow",
+   "official_handle": "",
+   "ticker": "$meow",
+   "ca": "0x7c5b059798d150ff22264d35a161299491810196",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-28T00:34:48+08:00",
+   "last_seen_iso": "2026-12-28T00:34:48+08:00",
+   "summary": "高风险：meow 新项目首提，博主称 OKX 创始人徐老板此前唯一互动过的发射台 @xlaunchfun 现开量子发射，$meow 为 OG 第一个代币，入口 xlaunch.fun/token/0x7c5b059798d150ff22264d35a161299491810196；原帖未给 meow 官方号，@xlaunchfun 为发射台账号，交易前须经官方渠道核对 CA，勿向仿冒页面付款或签名。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "就叫19",
+     "id": "@nineteen_888"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006029",
+     "who_name": "就叫19",
+     "who_id": "@nineteen_888",
+     "time": "2026-12-28T00:34:48+08:00",
+     "text_zh": "okx创始人徐老板之前唯一互动过的台子@xlaunchfun\n老徐第一次烧币就是烧他们家的 starman\n上次 X链 meme 风 很火的的！\n\n现在开量子发射了，而且还是 $meow\n也是 OG 第一个！\n\nhttps://xlaunch.fun/token/0x7c5b059798d150ff22264d35a161299491810196",
+     "text_en": "",
+     "url": "https://x.com/nineteen_888/status/2137225691934654664"
+    }
+   ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/27",
+  "date": "2026/12/28",
   "top3_focus": [
    {
     "slug": "pixel-bonds",
@@ -56234,22 +56304,22 @@
     "focus_question": "Pixel Bonds（官方号 @BlockBondETH）第12次提及：10,000 个像素债券在以太坊上绘制，1月1日免费 mint，白名单已开放，发布卡片可保证名额；原帖未给 ticker 或 CA。"
    },
    {
+    "slug": "bunker",
+    "name": "Bunker",
+    "archetype": "whitelist · early",
+    "focus_question": "Bunker 第9次提及：Solana 后量子代币发行平台，项目方密钥用 Falcon-512、ML-DSA-44、XMSS 后量子签名替代传统方案，手续费提取绑定抗量子密钥，并接入 IBM 与 Rigetti 真实量子硬件作随机数熵源；Bunker Pass 限量1000张、每张0.9 SOL，持有者分平台收入10%，前800名拿预售白单、前300名预售额度额外加20%。"
+   },
+   {
     "slug": "crimepad",
     "name": "CrimePad",
     "archetype": "whitelist · early",
     "focus_question": "CrimePad 第7次提及：星辰转推同一口号与 crimepad.wtf/waitlist 等待名单入口，仍未披露官方号、ticker、CA 或具体机制。"
-   },
-   {
-    "slug": "bunker",
-    "name": "Bunker",
-    "archetype": "whitelist · early",
-    "focus_question": "Bunker 第8次提及：Solana 后量子代币发行平台，支持 Falcon-512、ML-DSA-44、XMSS 抗量子签名保护代币发行与创作者费用提取，后续计划 QNFT；2026-12-27 23:00在 @SolRocketPad 预售、需白名单，入口 solrocket.io。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX、living onchain、TRIFORGE、RISEx、entropyIO、OndoPerps、JupiterExchange、Ostium、bonkiezINK、Buddy、小O",
+   "今日新上站项目：meow",
    "当前热度最高：Pixel Bonds（指数 26，12 次提及）",
-   "雷达累计追踪 888 个项目、3037 次有效提及（快照 2026-12-27 20:35）"
+   "雷达累计追踪 889 个项目、3041 次有效提及（快照 2026-12-28 00:36）"
   ]
  }
 }
