@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-27T06:35:54+08:00",
+ "generated_at_iso": "2026-12-27T08:27:02+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -101,12 +101,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 5,
+   "score": 3,
+   "mentions": 6,
    "authors": 2,
    "first_seen_iso": "2026-12-10T21:06:39+08:00",
-   "last_seen_iso": "2026-12-24T06:31:14+08:00",
-   "summary": "UniSat 新项目首提：UniSat 钱包 v1.9.0 正式开放 RGB 测试，测试期 2026-12-10 至 12-17；更新后可在钱包切换 Signet 测试网发送和接收 RGB 测试资产，也可用 UniSat Inscribe 发行自己的测试资产，教程见 docs.unisat.io。LiuXing（@ETH116688）12/10 21:06 发帖挖出（第 1 次提及，雷达首次收录）：博主推测 RGB 协议上 USDT 或将到来，此为博主推测、非官方确认。原帖未给官方号，卡片链接走 X 搜索、不编造。无 ticker / CA。累计 1 次提及、1 人提及。UniSat 第5次提及：钱包 v1.9.1 已在比特币主网收发 RGB 资产，Inscribe 开放主网 RGB 代币发行，链下数据可云备份一键恢复；下一步给 UniHexa 做 RGB 原生支持，Utexo 先开比特币原生资产 USDT 交易对。官方号 @unisat_wallet，无 ticker/CA。",
+   "last_seen_iso": "2026-12-27T08:00:03+08:00",
+   "summary": "UniSat 新项目首提：UniSat 钱包 v1.9.0 正式开放 RGB 测试，测试期 2026-12-10 至 12-17；更新后可在钱包切换 Signet 测试网发送和接收 RGB 测试资产，也可用 UniSat Inscribe 发行自己的测试资产，教程见 docs.unisat.io。LiuXing（@ETH116688）12/10 21:06 发帖挖出（第 1 次提及，雷达首次收录）：博主推测 RGB 协议上 USDT 或将到来，此为博主推测、非官方确认。原帖未给官方号，卡片链接走 X 搜索、不编造。无 ticker / CA。累计 1 次提及、1 人提及。UniSat 第6次提及：官方发布 RGB 备份说明，恢复需助记词加 RGB 数据，可自动云备份或手动导出加密备份文件；RGB 只支持助记词创建或导入的钱包（私钥导入不行），需 v1.9.1 或更新版本，RGB NFT 尚不支持、先别往 UniSat 转。官方号 @unisat_wallet，无 ticker/CA。",
    "handles": [
     {
      "name": "ETH116688",
@@ -166,6 +166,15 @@
      "text_zh": "BTC 生态日报 No.085｜12.24\n\n1⃣ UniSat 钱包在比特币主网上线 RGB，下一步接 UniHexa @unisat_wallet @Uni_Hexa @utexocom ⭐⭐⭐⭐⭐\nUniSat Wallet v1.9.1 已能在比特币主网收发 RGB 资产，UniSat Inscribe 也开放了主网 RGB 代币发行。RGB NFT（UDA）还在路线图上。RGB 链下数据默认自动备份到云端，重装后用原助记词登录，再一键恢复就能找回。UniSat 说已经开始给 UniHexa 做 RGB 原生支持，Utexo 补充下一步先开比特币原生资产的 USDT 交易对。\n\n2⃣ KaleidoSwap 浏览器插件 1.0 开源上架 Chrome @kaleidoswap ⭐⭐⭐⭐\nKaleidoSwap Extension 1.0 已开源并上架 Chrome 商店，用一个 Passkey 自托管。能在主链、闪电网络、Spark 和 Arkade 收款，也能从 Spark 付闪电发票，或从 Arkade 走意图互换付款。RGB 证明在浏览器本地验证。官方说可以准备接收 Utexo 桥过来的 USDT，另外接了 Flashnet，能换稳定币，也能从其他链桥 USDT 或 USDC。\n\n3⃣ Lorenzo 公布 BRC-20 单步转账修订提案 B20IP-0001 @lorenzonical ⭐⭐⭐⭐\n12 月初的投票里，398 人中有 75% 赞成在主网 UniSat 索引器启用单步转账（SST），Lorenzo 宣布按承诺推进。方案借 Fractal 上的经验做了简化，并新建 brc20-dev，把修订提案编为 B20IP-0001。和其他索引器团队的协作还在进行，主网激活日期没定。\n\n4⃣ Stacks 后量子升级目标定在 2027 年 3 月 31 日 @Stacks ⭐⭐⭐\n后量子金库已经在 Stacks 测试网上线。官方说开发比预期快，这次给出的全网升级目标是 2027 年 3 月 31 日，一次给区块、交易和账户加上后量子防护。\n\n5⃣ DarkHorse 创世 Meme 投票超 2,200 万票，北京 12/24 20:00 截票 @RGBHorse ⭐⭐⭐\n投票进入最后一天，累计超过 2,200 万票，近 5,000 人参与，截止北京 12/24 20:00。马蹄铁持有人 1 枚 1 票，只选 1 家胜出，拿 3,000 美元奖金和主网首个创世 Meme 发射席位。\n\n📡 雷达\n· Ordcraft（@Ordcraft_World）：免费公铸过了 1,111 枚后公布最终数量。先写只有 1,667 枚会出来，随后改成 1,666 枚。后一条写已铸 1,147 枚、剩 519 枚，免费加 gas，单钱包限 10 枚，铸完就停。\n· MASK/OFF（@MaskOff_BTC）：在 Signet 演示把铭文封装成 RGB UDA，再赎回回比特币，单笔 BTC 结算，手续费 2,000 聪，往返各 1 个确认，仍是测试网。\n· Citrea / ORDOK（@citrea_xyz / @Ob1_Wan_Satoshi）：Citrea 转发预告一款主打简单好用的隐私比特币钱包，没给日期。ORDOK Phoenix 终端在 12/23 早上加了持有人之间的语音通话和小浏览器，作者同时说把 177 枚改成了 shadow shell，终端功能从这些枚上拿掉了。Ord Dropz 上 Phoenix 近期成交从 7 万到约 15.5 万聪。\n· 跟进：$RGB 水龙头已领 99.25%，13.36 万人，北京 12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW… $WIZ 公募已售 200.65 万枚，58 人，约占 47.8%，北京 12/29 21:00 开领。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2135865837106217311"
+    },
+    {
+     "id": "tg-978005838",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-27T08:00:03+08:00",
+     "text_zh": "BTC 生态日报 No.088｜12.27\n\n1⃣ 四字母符文 XMAS 已被蚀刻，10 亿枚在一个地址 @TrenchesRune ⭐⭐⭐\n解锁块 981,707 在北京 12/27 00:53 出块，蚀刻就在这个块里。@TrenchesRune 北京 01:08 说拿到了 XMAS，贴出的交易号和这笔蚀刻一致，收到币的地址也是他们之前 YEAR、YOLO、ZONE 的存放地址。UniSat 索引显示预挖 10 亿枚，没有公开铸造，持有人 1 个，交易只有蚀刻这一笔，还没有二级成交。\n\n2⃣ $WIZ 公募从 51.0% 涨到 73.6%，91 人参与 @secretwiz_rgb ⭐⭐⭐\nMASKED 接口显示已售 309.19 万枚，占 420 万枚的 73.6%，91 人。上一期是 214.24 万枚、51.0%、63 人。领取仍从北京 12/29 21:00 开始，官方公告前不能在 MASKED 二级交易。\n\n3⃣ RGBStone 地板 24 小时涨了 101.4%，到 0.00058 BTC @RGB_Stone ⭐⭐⭐\nRGBStone 北京 12/26 11:42 发的数据：地板 24 小时涨 101.4% 到 0.00058 BTC，70.5% 已质押，挂单只剩 96 张（1.1%）。上一期写的是地板 0.000326 BTC、挂单 135 张。\n\n4⃣ DarkHorse 发了技术白皮书，$BADGER 预售还没看到开启公告 @RGBHorse @BadgerRGB ⭐⭐⭐\nDarkHorse 北京 12/26 23:58 放出技术白皮书：只追加账本，每天锚定比特币主网，冷库用 2-of-3 多签。回复质疑时说，以后如果发平台币，总量的 6% 给马蹄铁持有人，也没承诺过空投值多少钱。$BADGER 预售此前定在 12/26（UTC），到交稿时官方还没宣布开了或结束了。\n\n5⃣ Tolly RGB 的电子现金可以在 Signet 钱包里试 @TollyLabs ⭐⭐⭐\nTolly Labs 北京 12/26 21:29 说，用 Cashu 把 RGB 上的 USDT 换成 1:1 的电子现金，复制一段文字发给对方，对方在 Tolly RGB 钱包里兑回 RGB USDT。现在只在比特币 Signet 上开放测试，主网日期还没给。\n\n📡 雷达\n· UniSat（@unisat_wallet）：发了 RGB 备份说明，恢复要助记词加 RGB 数据，可以自动云备份，也能手动导出加密备份文件。回复里说 RGB 只支持助记词创建或导入的钱包，私钥导入的不行，要用 v1.9.1 或更新版本；RGB NFT 还不支持，先别往 UniSat 转。\n· Ordcraft（@Ordcraft_World）：北京 12/26 20:41 宣布 1,666 枚售罄。北京 12/27 04:21 说正在上 @ord_net 二级，持有人群聊也在弄，锻造游戏和在 Etchy 发符文还在讨论，没定。\n· SatSea（@thesatsea）：满月回顾写累计成交超过 24.8 万美元，成交 28,240+ 笔，整体封印率 74.1% 以上。SatSea：satsea.xyz/?ref=TBUPG\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2136975351142346792"
     }
    ]
   },
@@ -14609,12 +14618,12 @@
    "official_handle": "@secretwiz_rgb",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 18,
+   "score": 4,
+   "mentions": 19,
    "authors": 4,
    "first_seen_iso": "2026-11-26T05:54:09+08:00",
-   "last_seen_iso": "2026-12-26T08:08:29+08:00",
-   "summary": "【高风险】SecretWiz 是新项目：RGB 像素巫师 UDA NFT，白名单免费铸预告 11/28，官网 secretwiz.xyz 已开放白名单登记。观心☯️（@8x8x8_x）11/26 05:54 在 BTC 生态日报 No.057 里发帖挖出（第 1 次提及，雷达首次收录）。⚠️ 混淆警示：日报明确警告切勿与 Shielded Wizards（@ShieldedWizBTC）混淆，称其为山寨新盘；参与前务必核对官方账号 @secretwiz_rgb 与官网 secretwiz.xyz。官方账号 @secretwiz_rgb（日报点名），卡片链接直链官方号。无 ticker / CA。第 2、3 次提及已随攒批计入。二姐（@erjie22）12/02 20:01 第 4 次提及：打 SecretWiz 需用 MASKED 钱包把公开余额转入 RGB 余额，公售 3u＋封装费 1.5u，入口 maskedwallet.com/rgb/launchpad/secretwiz。LiuXing（@ETH116688）12/02 20:39 第 5 次提及（新提及者）：开铸前 20 多分钟提醒——充值到 MASKED 钱包，别忘了同步区块、转入 RGB 余额，mint 直达链接 maskedwallet.com/rgb/launchpad/secretwiz。Cloris牛输记（@CLORIS88888）12/03 03:06 第 6 次提及已随攒批计入。观心☯️（@8x8x8_x）12/03 07:33 在 BTC 生态日报 No.064 里第 7 次提及：SecretWiz 已在 MASKED 开铸，4888 张、每钱包最多 2 张。LiuXing（@ETH116688）12/03 07:50 第 8 次提及：mint 只剩几百个，$WIZ 按稀有度分配——巫师越稀有、分配越多。LiuXing（@ETH116688）12/03 23:07 第 9 次提及：$WIZ 空投额度查询已开放，secretwiz.xyz 可查分配，MASKED NFT 市场已开。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 10 次提及：已售罄（12/3 14:39，4,888 张铸完），Grimoire 已上线，可查特质、稀有度与 $WIZ 份额；总量 2100 万枚、90% 按稀有度分给持有人。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 11 次提及：$WIZ 快照定在 2026-12-15 13:00 UTC（北京 21:00），按快照时持有的 SecretWiz NFT 算份额、可查预计份额，领取未开。累计 11 次提及、4 人提及。SecretWiz 第18次提及：MASKED 已支持连接 UniSat 钱包参与 WIZ 公募，已售 214.24 万枚占 420 万枚的 51.0%（63 人），领取从北京时间 2026-12-29 21:00 开始，官方公告前不能在 MASKED 二级交易。官方号 @secretwiz_rgb，ticker 按历史为 null、无 CA。",
+   "last_seen_iso": "2026-12-27T08:00:03+08:00",
+   "summary": "【高风险】SecretWiz 是新项目：RGB 像素巫师 UDA NFT，白名单免费铸预告 11/28，官网 secretwiz.xyz 已开放白名单登记。观心☯️（@8x8x8_x）11/26 05:54 在 BTC 生态日报 No.057 里发帖挖出（第 1 次提及，雷达首次收录）。⚠️ 混淆警示：日报明确警告切勿与 Shielded Wizards（@ShieldedWizBTC）混淆，称其为山寨新盘；参与前务必核对官方账号 @secretwiz_rgb 与官网 secretwiz.xyz。官方账号 @secretwiz_rgb（日报点名），卡片链接直链官方号。无 ticker / CA。第 2、3 次提及已随攒批计入。二姐（@erjie22）12/02 20:01 第 4 次提及：打 SecretWiz 需用 MASKED 钱包把公开余额转入 RGB 余额，公售 3u＋封装费 1.5u，入口 maskedwallet.com/rgb/launchpad/secretwiz。LiuXing（@ETH116688）12/02 20:39 第 5 次提及（新提及者）：开铸前 20 多分钟提醒——充值到 MASKED 钱包，别忘了同步区块、转入 RGB 余额，mint 直达链接 maskedwallet.com/rgb/launchpad/secretwiz。Cloris牛输记（@CLORIS88888）12/03 03:06 第 6 次提及已随攒批计入。观心☯️（@8x8x8_x）12/03 07:33 在 BTC 生态日报 No.064 里第 7 次提及：SecretWiz 已在 MASKED 开铸，4888 张、每钱包最多 2 张。LiuXing（@ETH116688）12/03 07:50 第 8 次提及：mint 只剩几百个，$WIZ 按稀有度分配——巫师越稀有、分配越多。LiuXing（@ETH116688）12/03 23:07 第 9 次提及：$WIZ 空投额度查询已开放，secretwiz.xyz 可查分配，MASKED NFT 市场已开。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 10 次提及：已售罄（12/3 14:39，4,888 张铸完），Grimoire 已上线，可查特质、稀有度与 $WIZ 份额；总量 2100 万枚、90% 按稀有度分给持有人。观心☯️（@8x8x8_x）12/09 07:36 在 BTC 生态日报 No.070 里第 11 次提及：$WIZ 快照定在 2026-12-15 13:00 UTC（北京 21:00），按快照时持有的 SecretWiz NFT 算份额、可查预计份额，领取未开。累计 11 次提及、4 人提及。SecretWiz 第19次提及：$WIZ 公募已售 309.19 万枚、占 420 万枚的 73.6%（91 人参与），较上一期 51.0%（63 人）明显推进；领取仍从北京时间 2026-12-29 21:00 开始，官方公告前不能在 MASKED 二级交易。官方号 @secretwiz_rgb，ticker 按历史为 null、无 CA。",
    "handles": [
     {
      "name": "guanxin",
@@ -14807,6 +14816,15 @@
      "text_zh": "BTC 生态日报 No.087｜12.26\n\n1⃣ $BADGER 预售定在 12/26（UTC），创世空投只剩约 20% @BadgerRGB @RGBHorse ⭐⭐⭐⭐\nHoney Badger 回复确认，0.15 BTC 硬顶的公平超募预售在 12/26（UTC）开。募到的 0.15 BTC 会和 4 亿枚 $BADGER 组成 LP。5,000 万枚创世空投把 @HoneyBadgersBtc 持有人加了进来，每张 1,000 枚，单地址最多 6,000 枚，快照已经拍完。超过 15,000 人已领，池子只剩约 20%。全体马蹄铁持有人另分总量的 3%，投没投票都有，上线后在 DarkHorse 领。DarkHorse 说投票不烧马蹄铁，1 枚 1 票不是按 1:1 换平台币。\n\n2⃣ MASKED 可以用 UniSat 钱包直接铸 $WIZ，公募已过半 @secretwiz_rgb @unisat_wallet ⭐⭐⭐\nMASKED 已支持连接 UniSat 钱包参与 $WIZ 公募。接口显示已售 214.24 万枚，占 420 万枚的 51.0%，63 人。领取从北京 12/29 21:00 开始，官方公告前不能在 MASKED 二级交易。\n\n3⃣ 四字母符文 XMAS 还没解锁，解锁块高 981,707 ⭐⭐⭐\n交稿时比特币主网块高 981,600，还差 107 个块。ordinals.com 预计北京 12/26 23:31 解锁，实际时间会随出块速度变。这个名字没有预留，到块高后谁先把蚀刻做上链，名字归谁。\n\n4⃣ Tolly RGB 核心套件已在 Signet 上线 @TollyLabs ⭐⭐⭐\nTolly Labs 说核心产品套件已经在比特币 Signet 跑起来，接下来改速度、稳定性和易用性，准备上主网。这些改进会先放到 Signet 上测。主网日期没给。\n\n5⃣ RGBStone 晒出 48 小时变化：挂单少了一半 @RGB_Stone @thesatsea ⭐⭐⭐\nRGBStone 写，48 小时里挂单从 276 张（3.1%）降到 135 张（1.5%），质押率从 69.0% 到 69.6%（6,268/9,000），地板价从 0.000288 涨到 0.000326 BTC，最高出价从 0.00019 涨到 0.000261 BTC，总成交额过了 10.5 万美元。SatSea 开了圣诞邀请抽奖，邀请新用户并完成关注转发等步骤可抽 RGB NFT，报名截止北京 1/1 08:00。SatSea 也说在推 UniSat、KaleidoSwap 和 OKX 钱包支持 RGB NFT。SatSea：satsea.xyz/?ref=TBUPG\n\n📡 雷达\n· Stacks（@Stacks）：转述 CoinGecko 2026 报告，Fireblocks、BitGo、Fordefi 加了托管和钱包支持，Bullish 上线 STX 和 sBTC，sBTC 新增 5 家签名方，包括 Blueprint 和 Republic。\n· RGBMap（@RGBMap_）：助记词只能恢复比特币私钥，恢复不了本地的 RGB 交付数据和状态。重置钱包或换设备前，要确认 RGB 备份也在。\n· $PPRGB（@PPRGBthereal）：三周年文章写，资产还在 Lnfi，自己的网关在做安全测试，迁主网没定日期。DarkHorse 说等它迁完主网再支持 $PPRGB 交易。\n· 跟进：$RGB 水龙头已在北京 12/25 12:00 结束，最终领出 99.25%，13.36 万人。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW… MASK/OFF 回复说白名单分配已经在进行，细节稍后公布。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2136615082734014924"
+    },
+    {
+     "id": "tg-978005838",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-27T08:00:03+08:00",
+     "text_zh": "BTC 生态日报 No.088｜12.27\n\n1⃣ 四字母符文 XMAS 已被蚀刻，10 亿枚在一个地址 @TrenchesRune ⭐⭐⭐\n解锁块 981,707 在北京 12/27 00:53 出块，蚀刻就在这个块里。@TrenchesRune 北京 01:08 说拿到了 XMAS，贴出的交易号和这笔蚀刻一致，收到币的地址也是他们之前 YEAR、YOLO、ZONE 的存放地址。UniSat 索引显示预挖 10 亿枚，没有公开铸造，持有人 1 个，交易只有蚀刻这一笔，还没有二级成交。\n\n2⃣ $WIZ 公募从 51.0% 涨到 73.6%，91 人参与 @secretwiz_rgb ⭐⭐⭐\nMASKED 接口显示已售 309.19 万枚，占 420 万枚的 73.6%，91 人。上一期是 214.24 万枚、51.0%、63 人。领取仍从北京 12/29 21:00 开始，官方公告前不能在 MASKED 二级交易。\n\n3⃣ RGBStone 地板 24 小时涨了 101.4%，到 0.00058 BTC @RGB_Stone ⭐⭐⭐\nRGBStone 北京 12/26 11:42 发的数据：地板 24 小时涨 101.4% 到 0.00058 BTC，70.5% 已质押，挂单只剩 96 张（1.1%）。上一期写的是地板 0.000326 BTC、挂单 135 张。\n\n4⃣ DarkHorse 发了技术白皮书，$BADGER 预售还没看到开启公告 @RGBHorse @BadgerRGB ⭐⭐⭐\nDarkHorse 北京 12/26 23:58 放出技术白皮书：只追加账本，每天锚定比特币主网，冷库用 2-of-3 多签。回复质疑时说，以后如果发平台币，总量的 6% 给马蹄铁持有人，也没承诺过空投值多少钱。$BADGER 预售此前定在 12/26（UTC），到交稿时官方还没宣布开了或结束了。\n\n5⃣ Tolly RGB 的电子现金可以在 Signet 钱包里试 @TollyLabs ⭐⭐⭐\nTolly Labs 北京 12/26 21:29 说，用 Cashu 把 RGB 上的 USDT 换成 1:1 的电子现金，复制一段文字发给对方，对方在 Tolly RGB 钱包里兑回 RGB USDT。现在只在比特币 Signet 上开放测试，主网日期还没给。\n\n📡 雷达\n· UniSat（@unisat_wallet）：发了 RGB 备份说明，恢复要助记词加 RGB 数据，可以自动云备份，也能手动导出加密备份文件。回复里说 RGB 只支持助记词创建或导入的钱包，私钥导入的不行，要用 v1.9.1 或更新版本；RGB NFT 还不支持，先别往 UniSat 转。\n· Ordcraft（@Ordcraft_World）：北京 12/26 20:41 宣布 1,666 枚售罄。北京 12/27 04:21 说正在上 @ord_net 二级，持有人群聊也在弄，锻造游戏和在 Etchy 发符文还在讨论，没定。\n· SatSea（@thesatsea）：满月回顾写累计成交超过 24.8 万美元，成交 28,240+ 笔，整体封印率 74.1% 以上。SatSea：satsea.xyz/?ref=TBUPG\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2136975351142346792"
     }
    ]
   },
@@ -39588,11 +39606,11 @@
    "ticker": null,
    "ca": null,
    "score": 10,
-   "mentions": 45,
+   "mentions": 46,
    "authors": 14,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
-   "last_seen_iso": "2026-12-26T17:46:39+08:00",
-   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第45次提及：DarkHorse @RGBHorse 主网首个创世 meme 平头哥预售尚未开启，官方回复定在 12月26日 UTC（北京时间今日 08:00 至明日 08:00 之间），开启后走黑马官方结账页用 BTC 参与，48 小时公平超募、硬顶 0.15 BTC、超募自动退回，官方称预售 BTC 全部进流动性池；持有至少 300 个马蹄铁者开盘时在黑马上单独领一份空投、不扣马蹄铁。官方号 @RGBHorse，无 ticker/CA。",
+   "last_seen_iso": "2026-12-27T08:00:03+08:00",
+   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第46次提及：DarkHorse 已发布技术白皮书（只追加账本、每天锚定比特币主网、冷库 2-of-3 多签）；官方回复称以后若发平台币，总量的 6% 给马蹄铁持有人，但未承诺空投价值。官方号 @RGBHorse，无 ticker/CA。",
    "handles": [
     {
      "name": "aFangYuan",
@@ -40072,6 +40090,15 @@
      "text_zh": "兄弟们，又有Alpha项目推荐了，这次是比特币 RGB 发射台黑马 DarkHorse @RGBHorse 的主网首个创世 meme $BADGER ，也就是平头哥 Honey Badger @BadgerRGB 。它在创世投票里拿到83.03%的票排第一，目前预售还没开，官方回复定在12月26日 UTC，也就是今天早上8点到明天早上8点之间。\n\n免费空投现在还能查，入口在 badgerbtc.com ，查地址不用连钱包。12月17日快照时持有超过20美元 $BTC ，或者拿过 Runes、Ordinals、BRC-20、RGB NFT 的地址最多可以领12000枚 $BADGER ，在 Solana、BSC 或 Robinhood 交易亏超过50美元的最多可以领6000枚，5000万枚网站空投目前只剩18%。持有至少300个马蹄铁的人开盘时在黑马上单独领一份，不会扣掉马蹄铁。\n\n预售是48小时公平超募，硬顶只有0.15个 $BTC ，超出自动退回，开了以后走黑马官方结账页用 $BTC 参与。总量10亿枚，50%用于预售，40%放进初始流动性并且永久销毁 LP，8%做社区空投，2%归团队和市场，官方说收到的预售 $BTC 全部放进流动性池。\n\n黑马和平头哥都没有公布融资，黑马公开出来的建设者是 Julian Weber @julnweber ，平头哥团队没有公开实名。风险也要说清楚，官网写开盘价等于预售价，平头哥又回复用0.15个 $BTC 配4亿枚 $BADGER 建池，按5亿枚预售算开盘价会比预售价高25%，官方还没解释怎么对齐。另外外面有同名的旧 $BADGER ，别和以太坊或者 BSC 上的合约弄混。\n\n预售还没开，想提前蹲黑马主网第一个创世 meme 的，可以先去官网查一下空投，等开了再决定要不要参加😼\n@RGBHorse @BadgerRGB x.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2136760573492895800"
+    },
+    {
+     "id": "tg-978005838",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-27T08:00:03+08:00",
+     "text_zh": "BTC 生态日报 No.088｜12.27\n\n1⃣ 四字母符文 XMAS 已被蚀刻，10 亿枚在一个地址 @TrenchesRune ⭐⭐⭐\n解锁块 981,707 在北京 12/27 00:53 出块，蚀刻就在这个块里。@TrenchesRune 北京 01:08 说拿到了 XMAS，贴出的交易号和这笔蚀刻一致，收到币的地址也是他们之前 YEAR、YOLO、ZONE 的存放地址。UniSat 索引显示预挖 10 亿枚，没有公开铸造，持有人 1 个，交易只有蚀刻这一笔，还没有二级成交。\n\n2⃣ $WIZ 公募从 51.0% 涨到 73.6%，91 人参与 @secretwiz_rgb ⭐⭐⭐\nMASKED 接口显示已售 309.19 万枚，占 420 万枚的 73.6%，91 人。上一期是 214.24 万枚、51.0%、63 人。领取仍从北京 12/29 21:00 开始，官方公告前不能在 MASKED 二级交易。\n\n3⃣ RGBStone 地板 24 小时涨了 101.4%，到 0.00058 BTC @RGB_Stone ⭐⭐⭐\nRGBStone 北京 12/26 11:42 发的数据：地板 24 小时涨 101.4% 到 0.00058 BTC，70.5% 已质押，挂单只剩 96 张（1.1%）。上一期写的是地板 0.000326 BTC、挂单 135 张。\n\n4⃣ DarkHorse 发了技术白皮书，$BADGER 预售还没看到开启公告 @RGBHorse @BadgerRGB ⭐⭐⭐\nDarkHorse 北京 12/26 23:58 放出技术白皮书：只追加账本，每天锚定比特币主网，冷库用 2-of-3 多签。回复质疑时说，以后如果发平台币，总量的 6% 给马蹄铁持有人，也没承诺过空投值多少钱。$BADGER 预售此前定在 12/26（UTC），到交稿时官方还没宣布开了或结束了。\n\n5⃣ Tolly RGB 的电子现金可以在 Signet 钱包里试 @TollyLabs ⭐⭐⭐\nTolly Labs 北京 12/26 21:29 说，用 Cashu 把 RGB 上的 USDT 换成 1:1 的电子现金，复制一段文字发给对方，对方在 Tolly RGB 钱包里兑回 RGB USDT。现在只在比特币 Signet 上开放测试，主网日期还没给。\n\n📡 雷达\n· UniSat（@unisat_wallet）：发了 RGB 备份说明，恢复要助记词加 RGB 数据，可以自动云备份，也能手动导出加密备份文件。回复里说 RGB 只支持助记词创建或导入的钱包，私钥导入的不行，要用 v1.9.1 或更新版本；RGB NFT 还不支持，先别往 UniSat 转。\n· Ordcraft（@Ordcraft_World）：北京 12/26 20:41 宣布 1,666 枚售罄。北京 12/27 04:21 说正在上 @ord_net 二级，持有人群聊也在弄，锻造游戏和在 Etchy 发符文还在讨论，没定。\n· SatSea（@thesatsea）：满月回顾写累计成交超过 24.8 万美元，成交 28,240+ 笔，整体封印率 74.1% 以上。SatSea：satsea.xyz/?ref=TBUPG\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2136975351142346792"
     }
    ]
   },
@@ -40656,7 +40683,7 @@
    "official_handle": "@kalosfun",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 17,
    "authors": 3,
    "first_seen_iso": "2026-11-07T06:02:50+08:00",
@@ -44579,12 +44606,12 @@
    "official_handle": "@EtchydotFun",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 5,
+   "score": 4,
+   "mentions": 6,
    "authors": 2,
    "first_seen_iso": "2026-12-14T05:56:20+08:00",
-   "last_seen_iso": "2026-12-26T08:08:29+08:00",
-   "summary": "Etchy 第5次提及：四字母符文 XMAS 尚未解锁，解锁块高 981707，交稿时主网块高 981600 还差 107 个块，预计北京时间 2026-12-26 23:31 解锁（随出块速度变）；名字无预留，到块高后谁先蚀刻上链归谁。ticker 按历史为 null、无 CA。累计 5 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-27T08:00:03+08:00",
+   "summary": "Etchy 第6次提及：四字母符文 XMAS 已在区块 981707（北京时间 2026-12-27 00:53）被蚀刻，10 亿枚预挖全部在一个地址、持有人仅 1 个，无公开铸造、尚无二级成交；蚀刻方 @TrenchesRune 01:08 称已拿到，交易与收到地址与其此前 YEAR/YOLO/ZONE 存放地址一致。ticker 按历史为 null、无 CA。累计 6 次提及、2 人提及。",
    "handles": [
     {
      "name": "观心☯️",
@@ -44645,6 +44672,15 @@
      "text_zh": "BTC 生态日报 No.087｜12.26\n\n1⃣ $BADGER 预售定在 12/26（UTC），创世空投只剩约 20% @BadgerRGB @RGBHorse ⭐⭐⭐⭐\nHoney Badger 回复确认，0.15 BTC 硬顶的公平超募预售在 12/26（UTC）开。募到的 0.15 BTC 会和 4 亿枚 $BADGER 组成 LP。5,000 万枚创世空投把 @HoneyBadgersBtc 持有人加了进来，每张 1,000 枚，单地址最多 6,000 枚，快照已经拍完。超过 15,000 人已领，池子只剩约 20%。全体马蹄铁持有人另分总量的 3%，投没投票都有，上线后在 DarkHorse 领。DarkHorse 说投票不烧马蹄铁，1 枚 1 票不是按 1:1 换平台币。\n\n2⃣ MASKED 可以用 UniSat 钱包直接铸 $WIZ，公募已过半 @secretwiz_rgb @unisat_wallet ⭐⭐⭐\nMASKED 已支持连接 UniSat 钱包参与 $WIZ 公募。接口显示已售 214.24 万枚，占 420 万枚的 51.0%，63 人。领取从北京 12/29 21:00 开始，官方公告前不能在 MASKED 二级交易。\n\n3⃣ 四字母符文 XMAS 还没解锁，解锁块高 981,707 ⭐⭐⭐\n交稿时比特币主网块高 981,600，还差 107 个块。ordinals.com 预计北京 12/26 23:31 解锁，实际时间会随出块速度变。这个名字没有预留，到块高后谁先把蚀刻做上链，名字归谁。\n\n4⃣ Tolly RGB 核心套件已在 Signet 上线 @TollyLabs ⭐⭐⭐\nTolly Labs 说核心产品套件已经在比特币 Signet 跑起来，接下来改速度、稳定性和易用性，准备上主网。这些改进会先放到 Signet 上测。主网日期没给。\n\n5⃣ RGBStone 晒出 48 小时变化：挂单少了一半 @RGB_Stone @thesatsea ⭐⭐⭐\nRGBStone 写，48 小时里挂单从 276 张（3.1%）降到 135 张（1.5%），质押率从 69.0% 到 69.6%（6,268/9,000），地板价从 0.000288 涨到 0.000326 BTC，最高出价从 0.00019 涨到 0.000261 BTC，总成交额过了 10.5 万美元。SatSea 开了圣诞邀请抽奖，邀请新用户并完成关注转发等步骤可抽 RGB NFT，报名截止北京 1/1 08:00。SatSea 也说在推 UniSat、KaleidoSwap 和 OKX 钱包支持 RGB NFT。SatSea：satsea.xyz/?ref=TBUPG\n\n📡 雷达\n· Stacks（@Stacks）：转述 CoinGecko 2026 报告，Fireblocks、BitGo、Fordefi 加了托管和钱包支持，Bullish 上线 STX 和 sBTC，sBTC 新增 5 家签名方，包括 Blueprint 和 Republic。\n· RGBMap（@RGBMap_）：助记词只能恢复比特币私钥，恢复不了本地的 RGB 交付数据和状态。重置钱包或换设备前，要确认 RGB 备份也在。\n· $PPRGB（@PPRGBthereal）：三周年文章写，资产还在 Lnfi，自己的网关在做安全测试，迁主网没定日期。DarkHorse 说等它迁完主网再支持 $PPRGB 交易。\n· 跟进：$RGB 水龙头已在北京 12/25 12:00 结束，最终领出 99.25%，13.36 万人。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW… MASK/OFF 回复说白名单分配已经在进行，细节稍后公布。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2136615082734014924"
+    },
+    {
+     "id": "tg-978005838",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-27T08:00:03+08:00",
+     "text_zh": "BTC 生态日报 No.088｜12.27\n\n1⃣ 四字母符文 XMAS 已被蚀刻，10 亿枚在一个地址 @TrenchesRune ⭐⭐⭐\n解锁块 981,707 在北京 12/27 00:53 出块，蚀刻就在这个块里。@TrenchesRune 北京 01:08 说拿到了 XMAS，贴出的交易号和这笔蚀刻一致，收到币的地址也是他们之前 YEAR、YOLO、ZONE 的存放地址。UniSat 索引显示预挖 10 亿枚，没有公开铸造，持有人 1 个，交易只有蚀刻这一笔，还没有二级成交。\n\n2⃣ $WIZ 公募从 51.0% 涨到 73.6%，91 人参与 @secretwiz_rgb ⭐⭐⭐\nMASKED 接口显示已售 309.19 万枚，占 420 万枚的 73.6%，91 人。上一期是 214.24 万枚、51.0%、63 人。领取仍从北京 12/29 21:00 开始，官方公告前不能在 MASKED 二级交易。\n\n3⃣ RGBStone 地板 24 小时涨了 101.4%，到 0.00058 BTC @RGB_Stone ⭐⭐⭐\nRGBStone 北京 12/26 11:42 发的数据：地板 24 小时涨 101.4% 到 0.00058 BTC，70.5% 已质押，挂单只剩 96 张（1.1%）。上一期写的是地板 0.000326 BTC、挂单 135 张。\n\n4⃣ DarkHorse 发了技术白皮书，$BADGER 预售还没看到开启公告 @RGBHorse @BadgerRGB ⭐⭐⭐\nDarkHorse 北京 12/26 23:58 放出技术白皮书：只追加账本，每天锚定比特币主网，冷库用 2-of-3 多签。回复质疑时说，以后如果发平台币，总量的 6% 给马蹄铁持有人，也没承诺过空投值多少钱。$BADGER 预售此前定在 12/26（UTC），到交稿时官方还没宣布开了或结束了。\n\n5⃣ Tolly RGB 的电子现金可以在 Signet 钱包里试 @TollyLabs ⭐⭐⭐\nTolly Labs 北京 12/26 21:29 说，用 Cashu 把 RGB 上的 USDT 换成 1:1 的电子现金，复制一段文字发给对方，对方在 Tolly RGB 钱包里兑回 RGB USDT。现在只在比特币 Signet 上开放测试，主网日期还没给。\n\n📡 雷达\n· UniSat（@unisat_wallet）：发了 RGB 备份说明，恢复要助记词加 RGB 数据，可以自动云备份，也能手动导出加密备份文件。回复里说 RGB 只支持助记词创建或导入的钱包，私钥导入的不行，要用 v1.9.1 或更新版本；RGB NFT 还不支持，先别往 UniSat 转。\n· Ordcraft（@Ordcraft_World）：北京 12/26 20:41 宣布 1,666 枚售罄。北京 12/27 04:21 说正在上 @ord_net 二级，持有人群聊也在弄，锻造游戏和在 Etchy 发符文还在讨论，没定。\n· SatSea（@thesatsea）：满月回顾写累计成交超过 24.8 万美元，成交 28,240+ 笔，整体封印率 74.1% 以上。SatSea：satsea.xyz/?ref=TBUPG\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2136975351142346792"
     }
    ]
   },
@@ -49167,7 +49203,7 @@
    "official_handle": "@BNB_PUNKS_NFT",
    "ticker": "$BNBP",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-20T09:12:16+08:00",
@@ -51153,11 +51189,11 @@
    "ticker": null,
    "ca": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
    "score": 10,
-   "mentions": 12,
+   "mentions": 13,
    "authors": 10,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
-   "last_seen_iso": "2026-12-26T17:46:39+08:00",
-   "summary": "高风险：BadgerBTC 第12次提及，平头哥 Honey Badger @BadgerRGB 以 83.03% 票数拿下 DarkHorse 主网首个创世 meme 席位，预售尚未开启，官方回复定在 12月26日 UTC（北京时间今日 08:00 至明日 08:00 之间）；48 小时公平超募、硬顶 0.15 BTC、超募自动退回，总量 10 亿枚（50% 预售、40% 初始流动性并永久销毁 LP、8% 社区空投、2% 团队市场）。5000 万枚网站空投只剩约 18%，badgerbtc.com 可查资格不用连钱包，12月17日快照持 BTC 超 20 美元或持 Runes/Ordinals/BRC-20/RGB NFT 最多领 12000 枚，Solana/BSC/Robinhood 交易亏超 50 美元最多领 6000 枚，首提称领取截止北京时间 12月27日 07:59 且涉及离线签名。风险：官网称开盘价等于预售价，但 0.15 BTC 配 4 亿枚建池按 5 亿枚预售算开盘价高 25%，官方未解释对齐；另有同名旧代币，勿与以太坊或 BSC 合约混淆，ticker 按历史为 null，参与前认准官方号 @BadgerRGB。累计 12 次提及、10 人提及。",
+   "last_seen_iso": "2026-12-27T08:00:03+08:00",
+   "summary": "高风险：BadgerBTC 第13次提及，$BADGER 预售此前定在 2026-12-26（UTC，北京时间 12-26 08:00 至 12-27 08:00），日报交稿时官方仍未宣布开启或结束，窗口已过仍无开启公告，参与前须等官方号 @BadgerRGB 明确通知、勿向仿冒页面付款。ticker 按历史为 null，ca 沿历史值以免拆卡。累计 13 次提及、10 人提及。",
    "handles": [
     {
      "name": "RK_Rocky",
@@ -51316,6 +51352,15 @@
      "text_zh": "兄弟们，又有Alpha项目推荐了，这次是比特币 RGB 发射台黑马 DarkHorse @RGBHorse 的主网首个创世 meme $BADGER ，也就是平头哥 Honey Badger @BadgerRGB 。它在创世投票里拿到83.03%的票排第一，目前预售还没开，官方回复定在12月26日 UTC，也就是今天早上8点到明天早上8点之间。\n\n免费空投现在还能查，入口在 badgerbtc.com ，查地址不用连钱包。12月17日快照时持有超过20美元 $BTC ，或者拿过 Runes、Ordinals、BRC-20、RGB NFT 的地址最多可以领12000枚 $BADGER ，在 Solana、BSC 或 Robinhood 交易亏超过50美元的最多可以领6000枚，5000万枚网站空投目前只剩18%。持有至少300个马蹄铁的人开盘时在黑马上单独领一份，不会扣掉马蹄铁。\n\n预售是48小时公平超募，硬顶只有0.15个 $BTC ，超出自动退回，开了以后走黑马官方结账页用 $BTC 参与。总量10亿枚，50%用于预售，40%放进初始流动性并且永久销毁 LP，8%做社区空投，2%归团队和市场，官方说收到的预售 $BTC 全部放进流动性池。\n\n黑马和平头哥都没有公布融资，黑马公开出来的建设者是 Julian Weber @julnweber ，平头哥团队没有公开实名。风险也要说清楚，官网写开盘价等于预售价，平头哥又回复用0.15个 $BTC 配4亿枚 $BADGER 建池，按5亿枚预售算开盘价会比预售价高25%，官方还没解释怎么对齐。另外外面有同名的旧 $BADGER ，别和以太坊或者 BSC 上的合约弄混。\n\n预售还没开，想提前蹲黑马主网第一个创世 meme 的，可以先去官网查一下空投，等开了再决定要不要参加😼\n@RGBHorse @BadgerRGB x.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2136760573492895800"
+    },
+    {
+     "id": "tg-978005838",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-27T08:00:03+08:00",
+     "text_zh": "BTC 生态日报 No.088｜12.27\n\n1⃣ 四字母符文 XMAS 已被蚀刻，10 亿枚在一个地址 @TrenchesRune ⭐⭐⭐\n解锁块 981,707 在北京 12/27 00:53 出块，蚀刻就在这个块里。@TrenchesRune 北京 01:08 说拿到了 XMAS，贴出的交易号和这笔蚀刻一致，收到币的地址也是他们之前 YEAR、YOLO、ZONE 的存放地址。UniSat 索引显示预挖 10 亿枚，没有公开铸造，持有人 1 个，交易只有蚀刻这一笔，还没有二级成交。\n\n2⃣ $WIZ 公募从 51.0% 涨到 73.6%，91 人参与 @secretwiz_rgb ⭐⭐⭐\nMASKED 接口显示已售 309.19 万枚，占 420 万枚的 73.6%，91 人。上一期是 214.24 万枚、51.0%、63 人。领取仍从北京 12/29 21:00 开始，官方公告前不能在 MASKED 二级交易。\n\n3⃣ RGBStone 地板 24 小时涨了 101.4%，到 0.00058 BTC @RGB_Stone ⭐⭐⭐\nRGBStone 北京 12/26 11:42 发的数据：地板 24 小时涨 101.4% 到 0.00058 BTC，70.5% 已质押，挂单只剩 96 张（1.1%）。上一期写的是地板 0.000326 BTC、挂单 135 张。\n\n4⃣ DarkHorse 发了技术白皮书，$BADGER 预售还没看到开启公告 @RGBHorse @BadgerRGB ⭐⭐⭐\nDarkHorse 北京 12/26 23:58 放出技术白皮书：只追加账本，每天锚定比特币主网，冷库用 2-of-3 多签。回复质疑时说，以后如果发平台币，总量的 6% 给马蹄铁持有人，也没承诺过空投值多少钱。$BADGER 预售此前定在 12/26（UTC），到交稿时官方还没宣布开了或结束了。\n\n5⃣ Tolly RGB 的电子现金可以在 Signet 钱包里试 @TollyLabs ⭐⭐⭐\nTolly Labs 北京 12/26 21:29 说，用 Cashu 把 RGB 上的 USDT 换成 1:1 的电子现金，复制一段文字发给对方，对方在 Tolly RGB 钱包里兑回 RGB USDT。现在只在比特币 Signet 上开放测试，主网日期还没给。\n\n📡 雷达\n· UniSat（@unisat_wallet）：发了 RGB 备份说明，恢复要助记词加 RGB 数据，可以自动云备份，也能手动导出加密备份文件。回复里说 RGB 只支持助记词创建或导入的钱包，私钥导入的不行，要用 v1.9.1 或更新版本；RGB NFT 还不支持，先别往 UniSat 转。\n· Ordcraft（@Ordcraft_World）：北京 12/26 20:41 宣布 1,666 枚售罄。北京 12/27 04:21 说正在上 @ord_net 二级，持有人群聊也在弄，锻造游戏和在 Etchy 发符文还在讨论，没定。\n· SatSea（@thesatsea）：满月回顾写累计成交超过 24.8 万美元，成交 28,240+ 笔，整体封印率 74.1% 以上。SatSea：satsea.xyz/?ref=TBUPG\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2136975351142346792"
     }
    ]
   },
@@ -53586,7 +53631,7 @@
    "official_handle": "",
    "ticker": "$QA4337",
    "ca": "0x63b4285554e37c69bbf0e16e5cd6b53b26487777",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-24T07:47:15+08:00",
@@ -53624,7 +53669,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-24T08:17:07+08:00",
@@ -54841,12 +54886,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-26T08:08:29+08:00",
-   "last_seen_iso": "2026-12-26T08:08:29+08:00",
-   "summary": "Tolly Labs 新项目首提：RGB 核心产品套件已在比特币 Signet 上线，接下来改速度、稳定性和易用性并先在 Signet 测试，准备上主网，主网日期未给。官方号 @TollyLabs，无 ticker/CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-27T08:00:03+08:00",
+   "summary": "Tolly Labs 第2次提及：RGB 电子现金已可在比特币 Signet 钱包试用，用 Cashu 把 RGB 上的 USDT 换成 1:1 电子现金、复制文字发给对方即可在 Tolly RGB 钱包兑回 RGB USDT；目前仅 Signet 测试，主网日期未给。官方号 @TollyLabs，无 ticker/CA。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "观心☯️",
@@ -54867,6 +54912,15 @@
      "text_zh": "BTC 生态日报 No.087｜12.26\n\n1⃣ $BADGER 预售定在 12/26（UTC），创世空投只剩约 20% @BadgerRGB @RGBHorse ⭐⭐⭐⭐\nHoney Badger 回复确认，0.15 BTC 硬顶的公平超募预售在 12/26（UTC）开。募到的 0.15 BTC 会和 4 亿枚 $BADGER 组成 LP。5,000 万枚创世空投把 @HoneyBadgersBtc 持有人加了进来，每张 1,000 枚，单地址最多 6,000 枚，快照已经拍完。超过 15,000 人已领，池子只剩约 20%。全体马蹄铁持有人另分总量的 3%，投没投票都有，上线后在 DarkHorse 领。DarkHorse 说投票不烧马蹄铁，1 枚 1 票不是按 1:1 换平台币。\n\n2⃣ MASKED 可以用 UniSat 钱包直接铸 $WIZ，公募已过半 @secretwiz_rgb @unisat_wallet ⭐⭐⭐\nMASKED 已支持连接 UniSat 钱包参与 $WIZ 公募。接口显示已售 214.24 万枚，占 420 万枚的 51.0%，63 人。领取从北京 12/29 21:00 开始，官方公告前不能在 MASKED 二级交易。\n\n3⃣ 四字母符文 XMAS 还没解锁，解锁块高 981,707 ⭐⭐⭐\n交稿时比特币主网块高 981,600，还差 107 个块。ordinals.com 预计北京 12/26 23:31 解锁，实际时间会随出块速度变。这个名字没有预留，到块高后谁先把蚀刻做上链，名字归谁。\n\n4⃣ Tolly RGB 核心套件已在 Signet 上线 @TollyLabs ⭐⭐⭐\nTolly Labs 说核心产品套件已经在比特币 Signet 跑起来，接下来改速度、稳定性和易用性，准备上主网。这些改进会先放到 Signet 上测。主网日期没给。\n\n5⃣ RGBStone 晒出 48 小时变化：挂单少了一半 @RGB_Stone @thesatsea ⭐⭐⭐\nRGBStone 写，48 小时里挂单从 276 张（3.1%）降到 135 张（1.5%），质押率从 69.0% 到 69.6%（6,268/9,000），地板价从 0.000288 涨到 0.000326 BTC，最高出价从 0.00019 涨到 0.000261 BTC，总成交额过了 10.5 万美元。SatSea 开了圣诞邀请抽奖，邀请新用户并完成关注转发等步骤可抽 RGB NFT，报名截止北京 1/1 08:00。SatSea 也说在推 UniSat、KaleidoSwap 和 OKX 钱包支持 RGB NFT。SatSea：satsea.xyz/?ref=TBUPG\n\n📡 雷达\n· Stacks（@Stacks）：转述 CoinGecko 2026 报告，Fireblocks、BitGo、Fordefi 加了托管和钱包支持，Bullish 上线 STX 和 sBTC，sBTC 新增 5 家签名方，包括 Blueprint 和 Republic。\n· RGBMap（@RGBMap_）：助记词只能恢复比特币私钥，恢复不了本地的 RGB 交付数据和状态。重置钱包或换设备前，要确认 RGB 备份也在。\n· $PPRGB（@PPRGBthereal）：三周年文章写，资产还在 Lnfi，自己的网关在做安全测试，迁主网没定日期。DarkHorse 说等它迁完主网再支持 $PPRGB 交易。\n· 跟进：$RGB 水龙头已在北京 12/25 12:00 结束，最终领出 99.25%，13.36 万人。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW… MASK/OFF 回复说白名单分配已经在进行，细节稍后公布。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2136615082734014924"
+    },
+    {
+     "id": "tg-978005838",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-27T08:00:03+08:00",
+     "text_zh": "BTC 生态日报 No.088｜12.27\n\n1⃣ 四字母符文 XMAS 已被蚀刻，10 亿枚在一个地址 @TrenchesRune ⭐⭐⭐\n解锁块 981,707 在北京 12/27 00:53 出块，蚀刻就在这个块里。@TrenchesRune 北京 01:08 说拿到了 XMAS，贴出的交易号和这笔蚀刻一致，收到币的地址也是他们之前 YEAR、YOLO、ZONE 的存放地址。UniSat 索引显示预挖 10 亿枚，没有公开铸造，持有人 1 个，交易只有蚀刻这一笔，还没有二级成交。\n\n2⃣ $WIZ 公募从 51.0% 涨到 73.6%，91 人参与 @secretwiz_rgb ⭐⭐⭐\nMASKED 接口显示已售 309.19 万枚，占 420 万枚的 73.6%，91 人。上一期是 214.24 万枚、51.0%、63 人。领取仍从北京 12/29 21:00 开始，官方公告前不能在 MASKED 二级交易。\n\n3⃣ RGBStone 地板 24 小时涨了 101.4%，到 0.00058 BTC @RGB_Stone ⭐⭐⭐\nRGBStone 北京 12/26 11:42 发的数据：地板 24 小时涨 101.4% 到 0.00058 BTC，70.5% 已质押，挂单只剩 96 张（1.1%）。上一期写的是地板 0.000326 BTC、挂单 135 张。\n\n4⃣ DarkHorse 发了技术白皮书，$BADGER 预售还没看到开启公告 @RGBHorse @BadgerRGB ⭐⭐⭐\nDarkHorse 北京 12/26 23:58 放出技术白皮书：只追加账本，每天锚定比特币主网，冷库用 2-of-3 多签。回复质疑时说，以后如果发平台币，总量的 6% 给马蹄铁持有人，也没承诺过空投值多少钱。$BADGER 预售此前定在 12/26（UTC），到交稿时官方还没宣布开了或结束了。\n\n5⃣ Tolly RGB 的电子现金可以在 Signet 钱包里试 @TollyLabs ⭐⭐⭐\nTolly Labs 北京 12/26 21:29 说，用 Cashu 把 RGB 上的 USDT 换成 1:1 的电子现金，复制一段文字发给对方，对方在 Tolly RGB 钱包里兑回 RGB USDT。现在只在比特币 Signet 上开放测试，主网日期还没给。\n\n📡 雷达\n· UniSat（@unisat_wallet）：发了 RGB 备份说明，恢复要助记词加 RGB 数据，可以自动云备份，也能手动导出加密备份文件。回复里说 RGB 只支持助记词创建或导入的钱包，私钥导入的不行，要用 v1.9.1 或更新版本；RGB NFT 还不支持，先别往 UniSat 转。\n· Ordcraft（@Ordcraft_World）：北京 12/26 20:41 宣布 1,666 枚售罄。北京 12/27 04:21 说正在上 @ord_net 二级，持有人群聊也在弄，锻造游戏和在 Etchy 发符文还在讨论，没定。\n· SatSea（@thesatsea）：满月回顾写累计成交超过 24.8 万美元，成交 28,240+ 笔，整体封印率 74.1% 以上。SatSea：satsea.xyz/?ref=TBUPG\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2136975351142346792"
     }
    ]
   },
@@ -55434,7 +55488,7 @@
   "overnight_changes": [
    "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX",
    "当前热度最高：Pixel Bonds（指数 23，10 次提及）",
-   "雷达累计追踪 877 个项目、2986 次有效提及（快照 2026-12-27 06:35）"
+   "雷达累计追踪 877 个项目、2992 次有效提及（快照 2026-12-27 08:27）"
   ]
  }
 }
