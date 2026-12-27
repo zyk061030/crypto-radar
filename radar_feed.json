@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-27T19:07:41+08:00",
+ "generated_at_iso": "2026-12-27T20:30:08+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1740,12 +1740,12 @@
    "official_handle": "@Outcomexyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 2,
-   "authors": 2,
+   "score": 6,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-12-08T23:54:32+08:00",
-   "last_seen_iso": "2026-12-26T18:09:26+08:00",
-   "summary": "Outcome 新项目首提：基于 Hyperliquid 的预测市场，本季英超冠军市场已有约 1600 万美元资金押注，blocmates 发布 Explained 视频拆解其运作方式；官方号 @Outcomexyz（原帖点名）。Outcome 第 2 次提及：其在 Hyperliquid HIP-4 上的预测市场 Trade-to-Earn 激励池由 100 万美元翻倍至 200 万美元，直播赛事奖励最高加成 125%，激励侧重奖励比赛进行中维持紧报价的做市商；官方号 @Outcomexyz（原帖点名），无 ticker/CA。",
+   "last_seen_iso": "2026-12-27T19:46:19+08:00",
+   "summary": "Outcome 新项目首提：基于 Hyperliquid 的预测市场，本季英超冠军市场已有约 1600 万美元资金押注，blocmates 发布 Explained 视频拆解其运作方式；官方号 @Outcomexyz（原帖点名）。Outcome 第 3 次提及：基于 Hyperliquid 的预测市场，200 万美元奖励计划定于 12 月 28 日启动（原帖未给具体钟点与入口）；官方号此前记录为 @Outcomexyz，本帖未给 ticker 或 CA。",
    "handles": [
     {
      "name": "blocmates",
@@ -1754,6 +1754,10 @@
     {
      "name": "Tindorr 🌯",
      "id": "@0xTindorr"
+    },
+    {
+     "name": "The DeFi Investor 🔎",
+     "id": "@TheDeFinvestor"
     }
    ],
    "tags": [
@@ -1778,6 +1782,15 @@
      "text_zh": "Outcome 第 2 次提及：其在 Hyperliquid HIP-4 上的预测市场 Trade-to-Earn 激励池由 100 万美元翻倍至 200 万美元，直播赛事奖励最高加成 125%，激励侧重奖励比赛进行中维持紧报价的做市商；官方号 @Outcomexyz（原帖点名），无 ticker/CA。",
      "text_en": "Another $1M in incentives is coming to prediction markets on Hyperliquid’s HIP-4\n\n@Outcomexyz is doubling its Trade-to-Earn pool from $1M to $2M, with up to a 125% boost on live game rewards\n\nPaying makers to hold tight quotes mid-game is a much better use of incentives than rewarding empty volume imo. \n\nThe real test is whether the depth sticks around once the rewards slow down",
      "url": "https://x.com/0xTindorr/status/2136766321316495765"
+    },
+    {
+     "id": "tg-978005984",
+     "who_name": "The DeFi Investor 🔎",
+     "who_id": "@TheDeFinvestor",
+     "time": "2026-12-27T19:46:19+08:00",
+     "text_zh": "Outcome 第 3 次提及：基于 Hyperliquid 的预测市场，200 万美元奖励计划定于 12 月 28 日启动（原帖未给具体钟点与入口）；官方号此前记录为 @Outcomexyz，本帖未给 ticker 或 CA。",
+     "text_en": "Crypto Watchlist for the week ahead:\n\nCHIP - USDai will launch a token buyback program on Jan. 1\n\nBTC - US FOMC meeting minutes will be released on Dec. 30\n\nASTER - Voting for Aster's proposal to use 100% of its revenue for buybacks ends on Jan. 6\n\nHBAR - $179 million worth of HBAR will be unlocked on Dec. 31\n\nJUP - Voting for Jupiter's proposal to extend JUP staking rewards in 2027 ends on Dec. 27\n\nOutcome - Outcome, a Hyperliquid powered prediction market, will launch a $2M rewards program on Dec. 28\n\nI hope you found this helpful🫡",
+     "url": "https://x.com/TheDeFinvestor/status/2137153092453814693"
     }
    ]
   },
@@ -6471,12 +6484,12 @@
    "official_handle": "@Nylum_xyz",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 6,
+   "score": 3,
+   "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-12-05T06:56:16+08:00",
-   "last_seen_iso": "2026-12-15T22:09:46+08:00",
-   "summary": "Nylum 是新项目：Robinhood 链上 AI 智能体网络，五个专业智能体协同工作（市场、链上、CT、研究、决策）；Genesis 创世身份共 2,222 个，免费领取（仅付 gas），钱包历史由人工审核，快照时间为 2026-12-08 16:00 UTC（北京时间 12 月 9 日 00:00）。官网入口 nylum.xyz（https://nylum.xyz/），页面口号为 Reveal your agent。Chuk$（@0xdonchuks）12/05 06:56 转推 Nylum（@Nylum_xyz）原帖挖出（第 1 次提及，雷达首次收录）。Chuk$（@0xdonchuks）12/05 06:56 原创发帖第 2 次提及：亮出自己的 Genesis 智能体 Signal 3C07·32F7，专属领取页 nylum.xyz/p/0xdonchuks/3C07-32F7，白名单制 2,222 个创世 NFT。官方账号 @Nylum_xyz（转推原帖作者），卡片链接直链官方号。无 ticker / CA。indak88（@indak88）12/08 23:32 第 3 次提及（新提及者）：原帖称只剩约 24 小时、明天 16:00 UTC 做 NYLUM 快照、之后 Season 1 名单关闭，未注册者今天是本季最后一个完整注册日，并向少数社区开放私信申请；按发帖时间推算为北京时间 12-10 00:00，与此前 12-09 00:00 的快照口径不一致，以项目方为准；Genesis NFT 为 Robinhood 链上 AI 智能体的入口钥匙。第 4 次提及：钱包里的 NFT 将成为 AI 智能体，五大智能体（研究、市场、链上、社交、策略）共用一个核心，NYLUM Genesis NFT 是入口钥匙；原帖称评论区部分钱包将获得名额。第 5 次提及：lightdyk 亮出自己的 Nylum 智能体信号 C89B-A2F1，称正在申请 Robinhood Chain 上的 Genesis 白名单，免费领取、仅付 gas。累计 5 次提及、2 人提及。Nylum 第 6 次提及：lightdyk 称五个智能体全天做研究、共用一把 Genesis 钥匙，并约在 mint 见，点名官方号 @Nylum_xyz；原帖未给 mint 时间、入口、ticker 或 CA。",
+   "last_seen_iso": "2026-12-27T19:43:41+08:00",
+   "summary": "Nylum 是新项目：Robinhood 链上 AI 智能体网络，五个专业智能体协同工作（市场、链上、CT、研究、决策）；Genesis 创世身份共 2,222 个，免费领取（仅付 gas），钱包历史由人工审核，快照时间为 2026-12-08 16:00 UTC（北京时间 12 月 9 日 00:00）。官网入口 nylum.xyz（https://nylum.xyz/），页面口号为 Reveal your agent。Chuk$（@0xdonchuks）12/05 06:56 转推 Nylum（@Nylum_xyz）原帖挖出（第 1 次提及，雷达首次收录）。Chuk$（@0xdonchuks）12/05 06:56 原创发帖第 2 次提及：亮出自己的 Genesis 智能体 Signal 3C07·32F7，专属领取页 nylum.xyz/p/0xdonchuks/3C07-32F7，白名单制 2,222 个创世 NFT。官方账号 @Nylum_xyz（转推原帖作者），卡片链接直链官方号。无 ticker / CA。indak88（@indak88）12/08 23:32 第 3 次提及（新提及者）：原帖称只剩约 24 小时、明天 16:00 UTC 做 NYLUM 快照、之后 Season 1 名单关闭，未注册者今天是本季最后一个完整注册日，并向少数社区开放私信申请；按发帖时间推算为北京时间 12-10 00:00，与此前 12-09 00:00 的快照口径不一致，以项目方为准；Genesis NFT 为 Robinhood 链上 AI 智能体的入口钥匙。第 4 次提及：钱包里的 NFT 将成为 AI 智能体，五大智能体（研究、市场、链上、社交、策略）共用一个核心，NYLUM Genesis NFT 是入口钥匙；原帖称评论区部分钱包将获得名额。第 5 次提及：lightdyk 亮出自己的 Nylum 智能体信号 C89B-A2F1，称正在申请 Robinhood Chain 上的 Genesis 白名单，免费领取、仅付 gas。累计 5 次提及、2 人提及。Nylum（官方号 @Nylum_xyz）第7次提及：合作发放 20 个 NYLUM Genesis Mint GTD 名额，关注 @Nylum_xyz 与 @MobWeth、点赞转推并评论 EVM 钱包地址参与，原帖称今晚 10-12 点抽选（未注明时区）；原帖未给 ticker 或 CA。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -6550,6 +6563,15 @@
      "text_zh": "Nylum 第 6 次提及：lightdyk 称五个智能体全天做研究、共用一把 Genesis 钥匙，并约在 mint 见，点名官方号 @Nylum_xyz；原帖未给 mint 时间、入口、ticker 或 CA。",
      "text_en": "Everyone's asking who's doing their research at 4 AM.\n\nMine never sleep. Five agents, one Genesis key, zero days off.\n\nSee you at mint @Nylum_xyz #NYLUMcreators",
      "url": "https://x.com/indak88/status/2132840535530574177"
+    },
+    {
+     "id": "tg-978005982",
+     "who_name": "lightdyk",
+     "who_id": "@indak88",
+     "time": "2026-12-27T19:43:41+08:00",
+     "text_zh": "Nylum（官方号 @Nylum_xyz）第7次提及：合作发放 20 个 NYLUM Genesis Mint GTD 名额，关注 @Nylum_xyz 与 @MobWeth、点赞转推并评论 EVM 钱包地址参与，原帖称今晚 10-12 点抽选（未注明时区）；原帖未给 ticker 或 CA。",
+     "text_en": "GIVEAWAY GTD NYLUM \n\ngue punya 20 GTD spots buat dibagiin ke komunitas untuk NYLUM Genesist Mint\n\nin collaboration with @Nylum_xyz 🤝\n\ncara ikut:\n> wajib follow @Nylum_xyz & @MobWeth \n> like & repost\n> comment your EVM wallet address\n\njam 10-12 malem gue gacha\ngood luck, barudak!",
+     "url": "https://x.com/indak88/status/2137152426050539659"
     }
    ]
   },
@@ -18044,7 +18066,7 @@
    "official_handle": "@Bifu_ZH",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 4,
    "first_seen_iso": "2026-11-22T01:01:40+08:00",
@@ -34014,7 +34036,7 @@
    "official_handle": "@42space",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 32,
    "authors": 8,
    "first_seen_iso": "2026-11-09T08:43:39+08:00",
@@ -38196,12 +38218,12 @@
    "official_handle": "@MontraXYZ",
    "ticker": "$MONTRA",
    "ca": "0x063f7cc5339f92a5fd7baf3d22233044fda1f327",
-   "score": 0,
-   "mentions": 9,
+   "score": 3,
+   "mentions": 10,
    "authors": 2,
    "first_seen_iso": "2026-11-07T17:00:09+08:00",
-   "last_seen_iso": "2026-12-08T23:55:51+08:00",
-   "summary": "Montra（@MontraXYZ）是 Elysium 的 launchpad，出自 Eli5DeFi 17:00 的「Project Spotlight - Week 45/2026」精选盘点：一步创建代币并锁定 Uniswap v4 池，无 bonding curve，计划空投 25% $MONTRA。第 2 次提及（11/10 12:10，melo₿oy｜甜瓜男孩🕊️ @_mlnbro）：平台币 $MONTRA 已于 2026-11-10 08:36 开盘，官方 CA 0x063f7cc5339f92a5fd7baf3d22233044fda1f327，交易对 $KNTQ，现价约 0.0035 美元、市值约 350 万美元，开盘以来成交约 700 万美元，持有人约 3000 个，总量 40 亿枚、已销毁约 30 亿；25% 空投拆成五份各 5%，上线时锁进链上金库，协议固定抽 0.4%，回购开关打开后 70% 买回销毁、30% 进金库，开关没开之前全进金库；其余 75% 的分配表官方未披露，回购开关是否已开也没有单独公告。第 3 次提及（12/01 08:23，Chuk$ @0xdonchuks）：Contribution Campaign 本周已审核 1200 多名用户，正在分发 2.5 亿枚 MONTRA（现值约 850 万美元）。第 4 次提及（12/02 18:57，Chuk$ @0xdonchuks）：无迁移发射机制详解长文——代币从首个区块直接进专属 Uniswap v4 池、无 bonding curve、无迁移；初始流动性永久锁入 LaunchHook；费率档 1%/2%/3%/5%/10% 只可下调，0.4% 协议费回购销毁 MONTRA；毕业里程碑约 16.8x 与 142.6x。第 5 次提及（12/02 19:19，Chuk$ @0xdonchuks）：@MontraXYZ season 已上线、平台全部代币创历史新高、日交易量第二，分发 2.5 亿枚 MONTRA（约 850 万美元），已注册用户超 1200 人。第 6 次提及（12/04 06:28，Chuk$ @0xdonchuks）：本周新上线质押机制——最低 1000 $MONTRA 锁 3/7/14/30 天赚 mYIELD，奖励来自平台前十代币，协议费每日回购前十代币分给质押者。第 7 次提及（12/04 15:30，Chuk$ @0xdonchuks 转推）：新上线流动性提供功能：自选价格区间、直接存入代币、跟踪仓位与手续费。第 8 次提及（12/07 19:16，Chuk$ @0xdonchuks）：费用模型——创作者选五档交易费只可下调、协议固定 0.4%，单笔交易建 Uniswap v4 池并永久锁定初始流动性，创作者可向长期持有者分费，协议收入 70% 回购销毁 / 25% 国库 / 5% 给质押者。第 9 次提及（12/08 23:55，Chuk$ @0xdonchuks）：拆解 Launch Listings 新机制——已有代币经跨链桥 1:1 映射到 Elysium、做市商预置流动性、价格对齐与类目分发，让代币无需在新生态从零重启。累计 9 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-27T19:05:55+08:00",
+   "summary": "Montra（@MontraXYZ）是 Elysium 的 launchpad，出自 Eli5DeFi 17:00 的「Project Spotlight - Week 45/2026」精选盘点：一步创建代币并锁定 Uniswap v4 池，无 bonding curve，计划空投 25% $MONTRA。第 2 次提及（11/10 12:10，melo₿oy｜甜瓜男孩🕊️ @_mlnbro）：平台币 $MONTRA 已于 2026-11-10 08:36 开盘，官方 CA 0x063f7cc5339f92a5fd7baf3d22233044fda1f327，交易对 $KNTQ，现价约 0.0035 美元、市值约 350 万美元，开盘以来成交约 700 万美元，持有人约 3000 个，总量 40 亿枚、已销毁约 30 亿；25% 空投拆成五份各 5%，上线时锁进链上金库，协议固定抽 0.4%，回购开关打开后 70% 买回销毁、30% 进金库，开关没开之前全进金库；其余 75% 的分配表官方未披露，回购开关是否已开也没有单独公告。第 3 次提及（12/01 08:23，Chuk$ @0xdonchuks）：Contribution Campaign 本周已审核 1200 多名用户，正在分发 2.5 亿枚 MONTRA（现值约 850 万美元）。第 4 次提及（12/02 18:57，Chuk$ @0xdonchuks）：无迁移发射机制详解长文——代币从首个区块直接进专属 Uniswap v4 池、无 bonding curve、无迁移；初始流动性永久锁入 LaunchHook；费率档 1%/2%/3%/5%/10% 只可下调，0.4% 协议费回购销毁 MONTRA；毕业里程碑约 16.8x 与 142.6x。第 5 次提及（12/02 19:19，Chuk$ @0xdonchuks）：@MontraXYZ season 已上线、平台全部代币创历史新高、日交易量第二，分发 2.5 亿枚 MONTRA（约 850 万美元），已注册用户超 1200 人。第 6 次提及（12/04 06:28，Chuk$ @0xdonchuks）：本周新上线质押机制——最低 1000 $MONTRA 锁 3/7/14/30 天赚 mYIELD，奖励来自平台前十代币，协议费每日回购前十代币分给质押者。第 7 次提及（12/04 15:30，Chuk$ @0xdonchuks 转推）：新上线流动性提供功能：自选价格区间、直接存入代币、跟踪仓位与手续费。第 8 次提及（12/07 19:16，Chuk$ @0xdonchuks）：费用模型——创作者选五档交易费只可下调、协议固定 0.4%，单笔交易建 Uniswap v4 池并永久锁定初始流动性，创作者可向长期持有者分费，协议收入 70% 回购销毁 / 25% 国库 / 5% 给质押者。第 9 次提及（12/08 23:55，Chuk$ @0xdonchuks）：拆解 Launch Listings 新机制——已有代币经跨链桥 1:1 映射到 Elysium、做市商预置流动性、价格对齐与类目分发，让代币无需在新生态从零重启。累计 9 次提及、3 人提及。Montra 第10次提及：除代币发射与交易外面向开发者开放基础设施，开发者资源包括公开 API，可在其上构建其他应用；官方号 @MontraXYZ。",
    "handles": [
     {
      "name": "Eli5defi",
@@ -38214,6 +38236,10 @@
     {
      "name": "0xdonchuks",
      "id": ""
+    },
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
     }
    ],
    "tags": [
@@ -38302,6 +38328,15 @@
      "text_zh": "Montra 第 9 次提及：Chuk$ 拆解其新产品 Launch Listings（coming soon），存量代币经桥 1:1 映射进 Elysium、由专业做市商预置流动性并对齐原链价格、在 Listings 类目分发，无需在新链重发代币；官方号 @MontraXYZ（原帖点名），流动性深度与价格对齐不保证。",
      "text_en": "A token doesn’t always need to launch on Elysium to find a market there.\n\nOne thing I took away from @MontraXYZ founder @spinor_ recent posts is the bigger vision behind what they’re building.\n\nHe talks about tokenized alpha becoming a new asset class, with Elysium potentially becoming a home for new markets, trading strategies and assets.\n\nI wanted to understand what that could look like in practice.\n\nOne product that caught my attention is Montra Launch Listings.\n\nThe idea is simple: an existing token shouldn’t have to start from zero just because it wants access to another ecosystem.\n\nA project may already have its token, holders, liquidity and trading history on another chain. Relaunching a separate token on Elysium would fragment that existing community.\n\nMontra’s Listings approach is designed to solve a different problem.\n\nHow is it supposed to work?\n\nBridge: The existing token is brought to Elysium through an established bridge partner. The intention is a one-for-one representation, not a newly created replacement token.\nSeed the market: Montra works with a professional market maker to prepare liquidity before trading opens.\nPrice alignment: The market maker manages liquidity with the aim of keeping the Elysium market aligned with the token’s home market. This matters because a poorly managed market can drift away from its original price.\nDistribution: The asset gets a place in Montra’s Listings category, making it discoverable to Elysium traders.\n\nThere’s an important distinction here.\n\nA bridge alone only gets an asset onto another chain. It doesn’t automatically create liquidity, a healthy market or a way for traders to discover it.\n\nThat’s the part Montra is trying to address.\n\nWhy does this matter?\n\nThink about the possibilities.\n\nAn established project could reach a new trading community without abandoning its existing token identity.\n\nAn asset could gain another market and another route to liquidity.\n\nAnd Elysium could gradually become home to assets that weren’t originally created there.\n\nThis connects directly to Spinor’s vision of tokenized alpha and the development of new asset markets around Hyperliquid and Elysium.\n\nI find this direction more interesting than simply adding another token launchpad.\n\nOne important caveat: Montra Launch Listings is currently marked as coming soon. These are the announced design and intended workflow, not a claim that the product is already live. Liquidity depth and price alignment are also not guaranteed.\n\nI’m interested to see how this develops.\n\nThe bigger opportunity may be making Elysium a place where existing assets can find new markets, not just where new tokens are born.\n\nSources:\nMontra Listings: https://t.co/SD1bVaHKI8\nTechnical documentation: https://t.co/WyKH8cJhzJ",
      "url": "https://x.com/0xdonchuks/status/2130330517031518637"
+    },
+    {
+     "id": "tg-978005969",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-27T19:05:55+08:00",
+     "text_zh": "Montra 第10次提及：除代币发射与交易外面向开发者开放基础设施，开发者资源包括公开 API，可在其上构建其他应用；官方号 @MontraXYZ。",
+     "text_en": "One thing I think people should pay more attention to about @MontraXYZ is what it offers developers, not just traders.\n\nBeyond token launches and trading, Montra creates room for other applications to build around its infrastructure.\n\nIts developer resources include public APIs,…",
+     "url": "https://x.com/0xdonchuks/status/2137142922361368790"
     }
    ]
   },
@@ -50803,12 +50838,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 9,
-   "mentions": 5,
-   "authors": 5,
+   "score": 13,
+   "mentions": 7,
+   "authors": 6,
    "first_seen_iso": "2026-12-21T20:01:08+08:00",
-   "last_seen_iso": "2026-12-27T18:51:29+08:00",
-   "summary": "ScrapCage 第 5 次提及：AKAKAY.eth 称 Ink 测试网项目 @ScrapCage 可零成本参与，给出 Superbridge 测试网跨链链接（把测试水跨到 Ink 测试网）与 scrapcage.com 入口（带博主邀请参数）；尚无代币，参与步骤见首提。累计 5 次提及、5 人提及。",
+   "last_seen_iso": "2026-12-27T19:51:19+08:00",
+   "summary": "ScrapCage 第 7 次提及：二姐称这两天有 5 倍 scrapINK、顺手玩玩，并给出 scrapcage.com 市场入口；此前记录为 Ink 测试网收藏机器人对战游戏，官方号 @ScrapCage，scrapINK 为积分而非代币 ticker。累计 7 次提及、6 人提及。",
    "handles": [
     {
      "name": "jonze.",
@@ -50829,6 +50864,10 @@
     {
      "name": "AKAKAY.eth",
      "id": "@AKAKAY04"
+    },
+    {
+     "name": "二姐",
+     "id": "@erjie22"
     }
    ],
    "tags": [
@@ -50881,6 +50920,24 @@
      "text_zh": "0撸的  ink测试网  @ScrapCage \n\n把测试水跨到ink测试\nhttps://testnets.superbridge.app/?toChainId=763373\n\n链接\nhttps://scrapcage.com/?ref=akakay04",
      "text_en": "",
      "url": "https://x.com/AKAKAY04/status/2137139294326391044"
+    },
+    {
+     "id": "tg-978005973",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-27T19:21:34+08:00",
+     "text_zh": "ScrapCage 第 6 次提及：二姐转推称该收藏机器人对战游戏已在 Ink 测试网上线，可进入竞技场占位；此前记录为 Ink Sepolia 测试网 BattleBots 风格游戏，官方号 @ScrapCage，尚无代币。",
+     "text_en": "ScrapCage is live on the @inkonchain testnet!\n\nSecure a spot in the arena for collectible bots ✨",
+     "url": "https://x.com/erjie22/status/2137146862293713254"
+    },
+    {
+     "id": "tg-978005986",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-27T19:51:19+08:00",
+     "text_zh": "总有一天把自己逼成个超级无敌手。趁这两天 5 倍 scrapINK 顺手玩玩。\n\nhttps://scrapcage.com/#/market",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2137154352070692955"
     }
    ]
   },
@@ -54918,12 +54975,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 23,
-   "mentions": 11,
-   "authors": 5,
+   "score": 26,
+   "mentions": 12,
+   "authors": 6,
    "first_seen_iso": "2026-12-25T20:09:14+08:00",
-   "last_seen_iso": "2026-12-27T18:08:35+08:00",
-   "summary": "Pixel Bonds（官方号 @BlockBondETH）第11次提及：BLOCKBOND 公开 mint 机器人投票已开，前300个投反对票的真实钱包得免费白名单名额，需投票、点赞、转发并评论 code，入口 blockbond.art/activity；原帖未给 ticker 或 CA。累计 11 次提及、5 人提及。",
+   "last_seen_iso": "2026-12-27T19:34:51+08:00",
+   "summary": "Pixel Bonds（官方号 @BlockBondETH）第12次提及：10,000 个像素债券在以太坊上绘制，1月1日免费 mint，白名单已开放，发布卡片可保证名额；原帖未给 ticker 或 CA。累计 12 次提及、6 人提及。",
    "handles": [
     {
      "name": "lightdyk",
@@ -54944,6 +55001,10 @@
     {
      "name": "Joeyyy",
      "id": "@0xLittlejoey"
+    },
+    {
+     "name": "方源",
+     "id": "@aFangYuan"
     }
    ],
    "tags": [
@@ -55050,6 +55111,15 @@
      "text_zh": "Pixel Bonds（官方号 @BlockBondETH）第11次提及：BLOCKBOND 公开 mint 机器人投票已开，前300个投反对票的真实钱包得免费白名单名额，需投票、点赞、转发并评论 code，入口 blockbond.art/activity；原帖未给 ticker 或 CA。",
      "text_en": "Do you support bots in the BLOCKBOND public mint? Yes or No.\n\nVote here: https://blockbond.art/activity\n\nThe first 300 real wallets that say No get a free whitelist spot. Vote, like, repost, then comment your code.",
      "url": "https://x.com/0xLittlejoey/status/2137128489686122833"
+    },
+    {
+     "id": "tg-978005980",
+     "who_name": "方源",
+     "who_id": "@aFangYuan",
+     "time": "2026-12-27T19:34:51+08:00",
+     "text_zh": "Pixel Bonds（官方号 @BlockBondETH）第12次提及：10,000 个像素债券在以太坊上绘制，1月1日免费 mint，白名单已开放，发布卡片可保证名额；原帖未给 ticker 或 CA。",
+     "text_en": "10,000 pixel bonds, drawn on @ethereum Free mint, January 1\n\nThe whitelist is open. \n\nhttps://t.co/zMACm8KfZ2\n\nPost your card and your place is guaranteed.",
+     "url": "https://x.com/aFangYuan/status/2137150197209964882"
     }
    ]
   },
@@ -56036,16 +56106,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-27T15:04:28+08:00",
-   "last_seen_iso": "2026-12-27T15:04:28+08:00",
-   "summary": "bonkiezINK 新项目首提：Ink 链搞怪头像 NFT 合集，总量 3,333 个，靠给 Ink 头部高价 NFT 持有者发免费 OG 资格起热度；2026-12-27 22:00–12-28 02:00 Ink OG 轮免费（每钱包 1 个、累计 1,500 个即停），02:00–03:00 GTD 白名单轮免费，03:00 公售约 2.28 美元（前轮未打完才开）；官方号 @bonkiezINK，原帖未给入口/ticker/CA，博主称未认真研究、只拿免费白单，参与前经官方号核对入口。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-27T19:26:26+08:00",
+   "summary": "bonkiezINK 第2次提及：总量 3,333 个的怪萌风格 PFP NFT，今晚在 Kraken L2 Ink Chain 经 OpenSea 铸造；INK 生态早期 NFT 持有者（WIRED、QUOTRONS、THINKERS_、Templars）12-27 22:00 北京时间免费铸造，GTD 白名单轮 12-28 02:00，公售 12-28 03:00；官方号 @bonkiezINK，原帖入口为截断的 opensea.io/collection/bon…，参与前经官方号核对完整入口。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "二姐",
      "id": "@erjie22"
+    },
+    {
+     "name": "LiuXing",
+     "id": "@ETH116688"
     }
    ],
    "tags": [
@@ -56062,6 +56136,15 @@
      "text_zh": "刚才看到这个 bonkiezINK 了，顺手去要了一个GTD白单。\n\n最近感冒了，并没有认真研究，就是拿了免费的就玩一玩。\n\n唯一知道的信息它靠给 Ink 链上头部高价 NFT（WIRED、QUOTRONS等NFT）发免费 OG 资格而起来的热度。\n\n 在Ink 链 上的一个搞怪风格头像 NFT 合集，总量 3,333 个。\n\n今晚 12 月 27 日 21:30，团队预留免费，最多留 133 个。\n\n今晚 12 月 27 日 22:00 – 次日 02:00，Ink OG 轮免费，每钱包限 1 个，累计打满 1,500 个即停。\n\n明天凌晨 12 月 28 日 02:00 – 03:00，GTD 白名单轮，免费，每钱包限 1 个。\n\n明天凌晨 12 月 28 日 03:00（前几轮没打完才会开），公售，OpenSea 显示约 2.28 美元，每钱包限 1 个。\n\n@bonkiezINK",
      "text_en": "",
      "url": "https://x.com/erjie22/status/2137082161216000493"
+    },
+    {
+     "id": "tg-978005977",
+     "who_name": "LiuXing",
+     "who_id": "@ETH116688",
+     "time": "2026-12-27T19:26:26+08:00",
+     "text_zh": "最近Ink链NFT有点fomo，可能和 $INK 即将TGE有关\n一个总量 3333 的怪萌风格 PFP NFT 项目@bonkiezINK\n\n今晚通过 OpenSea 在Kraken 的 L2 网络 Ink Chain铸造\n\n主打独特搞怪的艺术风格，定位为“A world of 3333 weird Bonkiez”， Ink 生态早期NFT持有者 freemint，可以已关注下公售 看有机会吗\n\n铸造时间：\n\n- INK OGs（持有 WIRED、QUOTRONS、THINKERS_、Templars）  27日 22:00（北京时间）  \n \n- Bonkiez GTD 28日 02:00（北京时间）  \n\n- Public sale 28日 03:00（北京时间）\n\n🔗：opensea.io/collection/bon…",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2137148079333585403"
     }
    ]
   },
@@ -56110,7 +56193,7 @@
     "slug": "pixel-bonds",
     "name": "Pixel Bonds",
     "archetype": "mint · whitelist",
-    "focus_question": "Pixel Bonds（官方号 @BlockBondETH）第11次提及：BLOCKBOND 公开 mint 机器人投票已开，前300个投反对票的真实钱包得免费白名单名额，需投票、点赞、转发并评论 code，入口 blockbond.art/activity；原帖未给 ticker 或 CA。"
+    "focus_question": "Pixel Bonds（官方号 @BlockBondETH）第12次提及：10,000 个像素债券在以太坊上绘制，1月1日免费 mint，白名单已开放，发布卡片可保证名额；原帖未给 ticker 或 CA。"
    },
    {
     "slug": "crimepad",
@@ -56127,8 +56210,8 @@
   ],
   "overnight_changes": [
    "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX、living onchain、TRIFORGE、RISEx、entropyIO、OndoPerps、JupiterExchange、Ostium、bonkiezINK、Buddy",
-   "当前热度最高：Pixel Bonds（指数 23，11 次提及）",
-   "雷达累计追踪 887 个项目、3029 次有效提及（快照 2026-12-27 19:07）"
+   "当前热度最高：Pixel Bonds（指数 26，12 次提及）",
+   "雷达累计追踪 887 个项目、3036 次有效提及（快照 2026-12-27 20:30）"
   ]
  }
 }
