@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-27T14:34:43+08:00",
+ "generated_at_iso": "2026-12-27T15:08:01+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -40799,12 +40799,12 @@
    "official_handle": "@kalosfun",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 17,
+   "score": 3,
+   "mentions": 18,
    "authors": 3,
    "first_seen_iso": "2026-11-07T06:02:50+08:00",
-   "last_seen_iso": "2026-12-24T10:29:01+08:00",
-   "summary": "Kalos（@kalosfun）测试网今日收官，最终季积分已更新：真实用户的测试网积分转为 Mainnet 积分，刷量 / 机器人积分被削减并重新分配，帖子还带了排名信息。sanyi.eth 11/8 16:15 第 2 次提及：前几天开了 NFT 的 MINT，主网开后 Season 1 就开始，过去测试网上的所有数据都会分别计积分算到 S1 里面，等 S1 结束之后就发币。Cloris牛输记（@CLORIS88888）11/9 20:30 第 3 次提及：在 Elysium 链 21 点上线值得盯的项目整理里称 Kalos 是生态内最主要的 NFT 平台，被选为官方孵化器第一个项目，是未上线台子里热度爬升最明显的一个。Chuk$（@0xdonchuks）11/15 12:18 第 4 次提及（转推）：Kalos（@kalosfun）在 Elysium（@Enter_Elysium）上推出新的 Uniswap V4 Hook——按需动态选费、单资产收手续费（$USDC / $HYPE / $KNTQ，均为手续费资产、不是 Kalos 的 ticker）、提供流动性更简单，Discord 随后公开。Chuk$（@0xdonchuks）11/16 20:37 第 5 次提及：NFT 质押新机制——只有质押者才能靠持有 NFT 赚积分，质押 3 张以上每小时分 Kalos NFT 收入，已有 200+ 质押、在售仅 100+。Chuk$（@0xdonchuks）12/01 06:30 第 6 次提及：Elysium 链 HYPE/USDC 池约 558% APR、做市赚空投积分。Chuk$（@0xdonchuks）12/01 18:23 第 7 次提及（转推）：Kalos NFT 供应小、已做碎片化，现可分数交易，附 Dexscreener 链接（Elysium 链）。Chuk$（@0xdonchuks）12/07 06:13 第 8 次提及（转推）：为 Kalos 打磨两周的新收入产品已就绪、本周上线，收入大头回流用户与持有人，可能加快积分季并让 $KALOS 更早推出，另抽一部分收入在 Elysium 上回购 $KNTQ。Chuk$（@0xdonchuks）12/10 04:45 第 9 次提及（转推）：全链发射台已上线，入口 kalos.fun/launch，可在多达 5 条链同步发射；称系赚 Season 1 积分最后机会，截止未公布。Chuk$（@0xdonchuks）12/10 17:21 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币，帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。累计 10 次提及、3 人提及。无 ticker / CA（$KALOS、$KNTQ 仅为推文提及的未来代币与回购对象，不是卡片 ticker）。Kalos 空投检查领取已开，入口 kalos.fun/rewards，只有 48 小时领取窗口，官方号 @kalosfun。",
+   "last_seen_iso": "2026-12-27T14:42:07+08:00",
+   "summary": "Kalos（@kalosfun）测试网今日收官，最终季积分已更新：真实用户的测试网积分转为 Mainnet 积分，刷量 / 机器人积分被削减并重新分配，帖子还带了排名信息。sanyi.eth 11/8 16:15 第 2 次提及：前几天开了 NFT 的 MINT，主网开后 Season 1 就开始，过去测试网上的所有数据都会分别计积分算到 S1 里面，等 S1 结束之后就发币。Cloris牛输记（@CLORIS88888）11/9 20:30 第 3 次提及：在 Elysium 链 21 点上线值得盯的项目整理里称 Kalos 是生态内最主要的 NFT 平台，被选为官方孵化器第一个项目，是未上线台子里热度爬升最明显的一个。Chuk$（@0xdonchuks）11/15 12:18 第 4 次提及（转推）：Kalos（@kalosfun）在 Elysium（@Enter_Elysium）上推出新的 Uniswap V4 Hook——按需动态选费、单资产收手续费（$USDC / $HYPE / $KNTQ，均为手续费资产、不是 Kalos 的 ticker）、提供流动性更简单，Discord 随后公开。Chuk$（@0xdonchuks）11/16 20:37 第 5 次提及：NFT 质押新机制——只有质押者才能靠持有 NFT 赚积分，质押 3 张以上每小时分 Kalos NFT 收入，已有 200+ 质押、在售仅 100+。Chuk$（@0xdonchuks）12/01 06:30 第 6 次提及：Elysium 链 HYPE/USDC 池约 558% APR、做市赚空投积分。Chuk$（@0xdonchuks）12/01 18:23 第 7 次提及（转推）：Kalos NFT 供应小、已做碎片化，现可分数交易，附 Dexscreener 链接（Elysium 链）。Chuk$（@0xdonchuks）12/07 06:13 第 8 次提及（转推）：为 Kalos 打磨两周的新收入产品已就绪、本周上线，收入大头回流用户与持有人，可能加快积分季并让 $KALOS 更早推出，另抽一部分收入在 Elysium 上回购 $KNTQ。Chuk$（@0xdonchuks）12/10 04:45 第 9 次提及（转推）：全链发射台已上线，入口 kalos.fun/launch，可在多达 5 条链同步发射；称系赚 Season 1 积分最后机会，截止未公布。Chuk$（@0xdonchuks）12/10 17:21 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币，帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。累计 10 次提及、3 人提及。无 ticker / CA（$KALOS、$KNTQ 仅为推文提及的未来代币与回购对象，不是卡片 ticker）。Kalos 第 18 次提及：Chuk$ 转推称选择 45 天归属（vest）代币者已收到全部空投分配，提醒查钱包；原帖未给入口、官方号或 CA（官方号 @kalosfun 见历史提及），核对到账时谨防仿冒页面。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -40987,6 +40987,15 @@
      "text_zh": ". @kalosfun 空投检查领取\n\n🔗：https://kalos.fun/rewards\n\n只有 48 小时的领取时间",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2135925679321497969"
+    },
+    {
+     "id": "tg-978005909",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-27T14:42:07+08:00",
+     "text_zh": "Kalos 第 18 次提及：Chuk$ 转推称选择 45 天归属（vest）代币者已收到全部空投分配，提醒查钱包；原帖未给入口、官方号或 CA（官方号 @kalosfun 见历史提及），核对到账时谨防仿冒页面。",
+     "text_en": "Check your wallets.\n\nThose who chose to vest their tokens over 45 days, were just airdropped their entire allocation.\n\nKalos mode.",
+     "url": "https://x.com/0xdonchuks/status/2137076533269348481"
     }
    ]
   },
@@ -55850,7 +55859,7 @@
   {
    "slug": "ondoperps",
    "name": "OndoPerps",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=OndoPerps",
    "official_handle": "",
@@ -55886,7 +55895,7 @@
   {
    "slug": "jupiterexchange",
    "name": "JupiterExchange",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=JupiterExchange",
    "official_handle": "",
@@ -55922,7 +55931,7 @@
   {
    "slug": "ostium",
    "name": "Ostium",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=Ostium",
    "official_handle": "",
@@ -55955,6 +55964,44 @@
      "url": "https://x.com/yujuhao/status/2137073494789914791"
     }
    ]
+  },
+  {
+   "slug": "bonkiezink",
+   "name": "bonkiezINK",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=bonkiezINK",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-27T15:04:28+08:00",
+   "last_seen_iso": "2026-12-27T15:04:28+08:00",
+   "summary": "bonkiezINK 新项目首提：Ink 链搞怪头像 NFT 合集，总量 3,333 个，靠给 Ink 头部高价 NFT 持有者发免费 OG 资格起热度；2026-12-27 22:00–12-28 02:00 Ink OG 轮免费（每钱包 1 个、累计 1,500 个即停），02:00–03:00 GTD 白名单轮免费，03:00 公售约 2.28 美元（前轮未打完才开）；官方号 @bonkiezINK，原帖未给入口/ticker/CA，博主称未认真研究、只拿免费白单，参与前经官方号核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "二姐",
+     "id": "@erjie22"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005917",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-27T15:04:28+08:00",
+     "text_zh": "刚才看到这个 bonkiezINK 了，顺手去要了一个GTD白单。\n\n最近感冒了，并没有认真研究，就是拿了免费的就玩一玩。\n\n唯一知道的信息它靠给 Ink 链上头部高价 NFT（WIRED、QUOTRONS等NFT）发免费 OG 资格而起来的热度。\n\n 在Ink 链 上的一个搞怪风格头像 NFT 合集，总量 3,333 个。\n\n今晚 12 月 27 日 21:30，团队预留免费，最多留 133 个。\n\n今晚 12 月 27 日 22:00 – 次日 02:00，Ink OG 轮免费，每钱包限 1 个，累计打满 1,500 个即停。\n\n明天凌晨 12 月 28 日 02:00 – 03:00，GTD 白名单轮，免费，每钱包限 1 个。\n\n明天凌晨 12 月 28 日 03:00（前几轮没打完才会开），公售，OpenSea 显示约 2.28 美元，每钱包限 1 个。\n\n@bonkiezINK",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2137082161216000493"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -55980,9 +56027,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX、living onchain、TRIFORGE、RISEx、entropyIO、OndoPerps、JupiterExchange、Ostium",
+   "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX、living onchain、TRIFORGE、RISEx、entropyIO、OndoPerps、JupiterExchange、Ostium、bonkiezINK",
    "当前热度最高：Pixel Bonds（指数 23，10 次提及）",
-   "雷达累计追踪 885 个项目、3020 次有效提及（快照 2026-12-27 14:34）"
+   "雷达累计追踪 886 个项目、3022 次有效提及（快照 2026-12-27 15:08）"
   ]
  }
 }
