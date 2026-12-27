@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-27T09:55:11+08:00",
+ "generated_at_iso": "2026-12-27T12:19:53+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -12214,12 +12214,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 2,
+   "score": 3,
+   "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-11-29T14:27:08+08:00",
-   "last_seen_iso": "2026-12-23T12:15:01+08:00",
-   "summary": "BULK 是新项目：交易平台 Traders S1 挑战赛提醒。每日空投（@yujuhao）11/29 14:27 发帖挖出（第 1 次提及，雷达首次收录）：新挑战者系列排名已更新，S1 赛季即将结束，冲刺前 100 名、抓紧最后时间，查询排名入口 https://app.bulk.trade/challenger，官网 app.bulk.trade。原帖未点名项目官方账号，卡片链接走 X 搜索、不编造。无 ticker / CA。累计 1 次提及、1 人提及。BULK 第2次提及：圣诞奖励活动剩余2天多，总奖池10万美元，圣诞节当天以USDC发放，参与门槛为活动期间累计交易额至少10万美元；原帖未给官方号、ticker或CA，ticker按历史为null，补交易额前先经官方渠道核对活动规则。",
+   "last_seen_iso": "2026-12-27T12:15:02+08:00",
+   "summary": "BULK 是新项目：交易平台 Traders S1 挑战赛提醒。每日空投（@yujuhao）11/29 14:27 发帖挖出（第 1 次提及，雷达首次收录）：新挑战者系列排名已更新，S1 赛季即将结束，冲刺前 100 名、抓紧最后时间，查询排名入口 https://app.bulk.trade/challenger，官网 app.bulk.trade。原帖未点名项目官方账号，卡片链接走 X 搜索、不编造。无 ticker / CA。累计 1 次提及、1 人提及。BULK 第 3 次提及：每周发放 AURA（原帖写作 1,00万）、周六发放，博主列入在刷积分项目清单；原帖未给官方号、ticker 或 CA，ticker 按历史为 null。",
    "handles": [
     {
      "name": "yujuhao",
@@ -12247,6 +12247,15 @@
      "text_zh": "BULK 也有个圣诞奖励活动\n\n还剩下 2天多的时间可以参与\n\n总奖池有 10万美元，圣诞那天发放\n\n发放时间：圣诞节当天以 USDC 发放\n\n参与门槛：活动期间累计交易额 ≥10 万美元\n\n本来就有在刷的，可以看一下\n\n交易额不够的话，可以补一点",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2135589967514714328"
+    },
+    {
+     "id": "tg-978005894",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-27T12:15:02+08:00",
+     "text_zh": "这些，兄弟们都刷了几个？\n\n1. Arcus（每周 25万 points，周三发放）\n\n2. RISEx （每周 20万 points，周二发放）\n\n3. BULK（每周 1,00万 AURA（周六发放）\n\n4. entropyIO（目前还没有 Points 制度）\n\n5. Ondo Finance（每周发放 500万 Points）\n\n6. Variational（每周发放 15万 Points 周五发放）",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137039519455277526"
     }
    ]
   },
@@ -19893,12 +19902,12 @@
    "official_handle": "@arcus_xyz",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 1,
+   "score": 3,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-19T20:36:01+08:00",
-   "last_seen_iso": "2026-11-19T20:36:01+08:00",
-   "summary": "Arcus 是新项目：积分季项目。每日空投/New Airdrop🪂（@yujuhao）11/19 20:36 发帖挖出（第 1 次提及，雷达首次收录）：第 1 季第 7 周已完成、已分配 250,000 积分，积分将于每周三东部时间下午 3 点发放，用户可在官网查看积分与排名。官方账号 @arcus_xyz（原帖点名），卡片链接直链官方号（@yujuhao 是发帖博主每日空投自己的账号，不是项目官方号）。卡片入口 https://app.arcus.xyz/rewards（原帖给的查分链接）。11 月中旬曾传出约 230 万美元被盗消息，参与需留意（该消息出自 11 月中旬宏观汇总，原文称疑似被盗、未证实）。无 ticker / CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-27T12:15:02+08:00",
+   "summary": "Arcus 是新项目：积分季项目。每日空投/New Airdrop🪂（@yujuhao）11/19 20:36 发帖挖出（第 1 次提及，雷达首次收录）：第 1 季第 7 周已完成、已分配 250,000 积分，积分将于每周三东部时间下午 3 点发放，用户可在官网查看积分与排名。官方账号 @arcus_xyz（原帖点名），卡片链接直链官方号（@yujuhao 是发帖博主每日空投自己的账号，不是项目官方号）。卡片入口 https://app.arcus.xyz/rewards（原帖给的查分链接）。11 月中旬曾传出约 230 万美元被盗消息，参与需留意（该消息出自 11 月中旬宏观汇总，原文称疑似被盗、未证实）。无 ticker / CA。累计 1 次提及、1 人提及。Arcus 第 2 次提及：积分季每周发放 25 万 points、周三发放，博主列入在刷积分项目清单；原帖未给官方号、ticker 或 CA，ticker 按历史为 null。",
    "handles": [
     {
      "name": "yujuhao",
@@ -19918,6 +19927,15 @@
      "text_zh": "查看您的积分和排名\n\n✅🔗：https://app.arcus.xyz/rewards\n\n@arcus_xyz 第 1 季第 7 周已完成：\n\n已分配 250,000 积分\n\n积分将于每周三东部时间下午 3 点发放",
      "text_en": "查看您的积分和排名 ✅🔗：https://app.arcus.xyz/rewards @arcus_xyz 第 1 季第 7 周已完成：已分配 250,000 积分 积分将于每周三东部时间下午 3 点发放",
      "url": "https://x.com/yujuhao/status/2123394860937851255"
+    },
+    {
+     "id": "tg-978005894",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-27T12:15:02+08:00",
+     "text_zh": "这些，兄弟们都刷了几个？\n\n1. Arcus（每周 25万 points，周三发放）\n\n2. RISEx （每周 20万 points，周二发放）\n\n3. BULK（每周 1,00万 AURA（周六发放）\n\n4. entropyIO（目前还没有 Points 制度）\n\n5. Ondo Finance（每周发放 500万 Points）\n\n6. Variational（每周发放 15万 Points 周五发放）",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137039519455277526"
     }
    ]
   },
@@ -29177,12 +29195,12 @@
    "official_handle": "@variational_io",
    "ticker": "$VAR",
    "ca": null,
-   "score": 3,
-   "mentions": 8,
+   "score": 6,
+   "mentions": 9,
    "authors": 7,
    "first_seen_iso": "2026-11-13T09:54:59+08:00",
-   "last_seen_iso": "2026-12-27T09:36:05+08:00",
-   "summary": "Variational 是新项目：去中心化衍生品/TradFi 交易平台。币天天（@xiaofeilong99）11/13 09:54 在 Alpha 早报里挖出（第 1 次提及，雷达首次收录）：Variational（@variational_io）11 月 11 日正式结束内测，主网对所有人开放，不再需要邀请码；团队公布的内测数据：约 $1.5B OI、累计成交 $80B+、TradFi 品种占比过半；现在新地址可以开始养，但官方还没给明确积分兑币时间表。官方账号 @variational_io（原帖给出）。原帖未给项目入口链接，卡片不写入口链接。无 CA。ticker VAR（$VAR）。Asher（@Asher_0210）11/19 11:00 第 2 次提及（新提及者，附 X 文章《Variational再融资1.1亿美元，小币种合约会是撬动Hyperliquid的突破口吗？》）：Arbitrum 零手续费 Perp DEX，核心产品 Omni、内置做市商 OLP，传统资产占日成交量一半以上、近一月成交超 617 亿美元、未平仓量 Perp DEX 第三；1.1 亿美元 B 轮融资、估值 15 亿美元；TGE 定 2026 年第四季度、积分活动延续至 TGE、每周发 15 万分；predict 市场 12 月 31 日前发币概率 61%；团队仍计划年内 TGE。第 3、4 次提及随攒批补入。The DeFi Investor（@TheDeFinvestor）12/04 01:36 第 5 次提及（新提及者）：Variational 空投注册页已上线，可登记领空投。累计 5 次提及、3 人提及。高风险：Variational 第8次提及，TGE 由原定 Q4 延期至 1 月 20 日（博主称因迁移 Arc 链）；文档中 100% 回购表述已被删除、最终回购比例未定，Protocol Treasury 收入仅约占用户点差的 20%，其余用于对冲、邀请奖励与 OLP 利润；女巫过滤被指严格、结果未出。官方号 @variational_io，等 TGE 或刷积分前先核对回购与女巫口径。",
+   "last_seen_iso": "2026-12-27T12:15:02+08:00",
+   "summary": "Variational 是新项目：去中心化衍生品/TradFi 交易平台。币天天（@xiaofeilong99）11/13 09:54 在 Alpha 早报里挖出（第 1 次提及，雷达首次收录）：Variational（@variational_io）11 月 11 日正式结束内测，主网对所有人开放，不再需要邀请码；团队公布的内测数据：约 $1.5B OI、累计成交 $80B+、TradFi 品种占比过半；现在新地址可以开始养，但官方还没给明确积分兑币时间表。官方账号 @variational_io（原帖给出）。原帖未给项目入口链接，卡片不写入口链接。无 CA。ticker VAR（$VAR）。Asher（@Asher_0210）11/19 11:00 第 2 次提及（新提及者，附 X 文章《Variational再融资1.1亿美元，小币种合约会是撬动Hyperliquid的突破口吗？》）：Arbitrum 零手续费 Perp DEX，核心产品 Omni、内置做市商 OLP，传统资产占日成交量一半以上、近一月成交超 617 亿美元、未平仓量 Perp DEX 第三；1.1 亿美元 B 轮融资、估值 15 亿美元；TGE 定 2026 年第四季度、积分活动延续至 TGE、每周发 15 万分；predict 市场 12 月 31 日前发币概率 61%；团队仍计划年内 TGE。第 3、4 次提及随攒批补入。The DeFi Investor（@TheDeFinvestor）12/04 01:36 第 5 次提及（新提及者）：Variational 空投注册页已上线，可登记领空投。累计 5 次提及、3 人提及。高风险：Variational 第 9 次提及，每周发放 15 万 Points、周五发放，博主列入在刷积分清单；此前第 8 次称 TGE 延期至 1 月 20 日、回购比例未定，官方号 @variational_io，参与前先核对定价与 TGE 安排。",
    "handles": [
     {
      "name": "xiaofeilong99",
@@ -29284,6 +29302,15 @@
      "text_zh": "卧槽，var 的分歧感觉很大啊，各种fud啊，也侧面说明了大家对var的期待很高，var的名气很大\n\n分歧1：TGE延期，原本定的是Q4，结果延期到了1月20\n\n这个延期的话，我感觉也还好，因为要迁移到arc链，主要是当时说Q4 进行TGE，当时说这句话的时间节点距离Q4还有很长时间，中间难免会有意外，毕竟计划永远赶不上变化\n\n分歧2：var的交易量暴跌，要完蛋了\n\n这个交易量暴跌，是因为美股休市了，var这个项目目前的创新就是那个swaps，而且很多交易量就是swaps贡献了，尤其是US100那个市场，每天就有1B多交易量，所以短时间内，直接说交易量暴跌，有点牵强了\n\n分歧3：100%回购在文档中删除了\n\n这个回购，我记得最开始文档写的是不低于30%的比例，后来改到了100%，但目前文档关于这个回购的文字确实删掉了，目前唯一能看到的是团队成员说会有回购，所以大家对这个比例有担忧，但最终比例我感觉不会低\n\n这里说明下：Protocol Treasury的收入只是用户支付点差的约20%，其余的点差收入用去对冲、邀请奖励和OLP利润了，Protocol Treasury不是整个平台的毛收入，只是一部分\n\n分歧4：查女巫\n\n对于女巫的过滤力度大家认为很严格，我不敢说太多话，因为还没出结果，万一就是走个样子呢，也不怪大家，毕竟玩了这么多perp，不少人都是亏钱刷的积分，被女巫了确实难受，我当时也是亏钱拿积分的受害者，现在想想我就是个傻逼\n\n最后，虽然有不少分歧，但var是大毛应该没跑了吧？狠狠羡慕 @Airdrop_Guard  @Metabape 了，我没刷，看你们发财，我站旁边眼红就行了 🤡",
      "text_en": "",
      "url": "https://x.com/0x_xifeng/status/2136999521431515644"
+    },
+    {
+     "id": "tg-978005894",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-27T12:15:02+08:00",
+     "text_zh": "这些，兄弟们都刷了几个？\n\n1. Arcus（每周 25万 points，周三发放）\n\n2. RISEx （每周 20万 points，周二发放）\n\n3. BULK（每周 1,00万 AURA（周六发放）\n\n4. entropyIO（目前还没有 Points 制度）\n\n5. Ondo Finance（每周发放 500万 Points）\n\n6. Variational（每周发放 15万 Points 周五发放）",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137039519455277526"
     }
    ]
   },
@@ -31774,7 +31801,7 @@
    "official_handle": "@boros_fi",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 25,
    "authors": 3,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
@@ -40741,7 +40768,7 @@
    "official_handle": "@kalosfun",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 17,
    "authors": 3,
    "first_seen_iso": "2026-11-07T06:02:50+08:00",
@@ -45942,7 +45969,7 @@
    "official_handle": "",
    "ticker": "$KYN",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-15T11:34:01+08:00",
@@ -47375,7 +47402,7 @@
    "official_handle": "@PrimordiaInk",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 6,
    "authors": 5,
    "first_seen_iso": "2026-12-17T12:36:01+08:00",
@@ -52083,7 +52110,7 @@
    "official_handle": "@Vperp_io",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-23T13:41:35+08:00",
@@ -55624,7 +55651,7 @@
   {
    "slug": "triforge",
    "name": "TRIFORGE",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=TRIFORGE",
    "official_handle": "",
@@ -55658,6 +55685,78 @@
      "url": "https://x.com/_mlnbro/status/2137003271034442031"
     }
    ]
+  },
+  {
+   "slug": "risex",
+   "name": "RISEx",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=RISEx",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-27T12:15:02+08:00",
+   "last_seen_iso": "2026-12-27T12:15:02+08:00",
+   "summary": "RISEx 新项目首提：每周发放 20 万 points、周二发放，博主列入在刷积分项目清单；原帖未给官方号、ticker、CA 或入口，参与前先经官方渠道核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "airdrop"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005894",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-27T12:15:02+08:00",
+     "text_zh": "这些，兄弟们都刷了几个？\n\n1. Arcus（每周 25万 points，周三发放）\n\n2. RISEx （每周 20万 points，周二发放）\n\n3. BULK（每周 1,00万 AURA（周六发放）\n\n4. entropyIO（目前还没有 Points 制度）\n\n5. Ondo Finance（每周发放 500万 Points）\n\n6. Variational（每周发放 15万 Points 周五发放）",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137039519455277526"
+    }
+   ]
+  },
+  {
+   "slug": "entropyio",
+   "name": "entropyIO",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=entropyIO",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-27T12:15:02+08:00",
+   "last_seen_iso": "2026-12-27T12:15:02+08:00",
+   "summary": "entropyIO 新项目首提：博主列入在刷清单并注明目前还没有 Points 制度，属积分上线前的早期关注；原帖未给官方号、ticker、CA 或入口，参与前先经官方渠道核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005894",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-27T12:15:02+08:00",
+     "text_zh": "这些，兄弟们都刷了几个？\n\n1. Arcus（每周 25万 points，周三发放）\n\n2. RISEx （每周 20万 points，周二发放）\n\n3. BULK（每周 1,00万 AURA（周六发放）\n\n4. entropyIO（目前还没有 Points 制度）\n\n5. Ondo Finance（每周发放 500万 Points）\n\n6. Variational（每周发放 15万 Points 周五发放）",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137039519455277526"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -55683,9 +55782,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX、living onchain、TRIFORGE",
+   "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX、living onchain、TRIFORGE、RISEx、entropyIO",
    "当前热度最高：Pixel Bonds（指数 23，10 次提及）",
-   "雷达累计追踪 879 个项目、3006 次有效提及（快照 2026-12-27 09:55）"
+   "雷达累计追踪 881 个项目、3011 次有效提及（快照 2026-12-27 12:19）"
   ]
  }
 }
