@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-27T15:08:01+08:00",
+ "generated_at_iso": "2026-12-27T19:07:41+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -30873,7 +30873,7 @@
    "official_handle": "@zkunnamed",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 9,
    "authors": 5,
    "first_seen_iso": "2026-11-12T10:44:04+08:00",
@@ -33315,12 +33315,12 @@
    "official_handle": "@Backpack_CN",
    "ticker": "$BP",
    "ca": null,
-   "score": 0,
-   "mentions": 5,
-   "authors": 3,
+   "score": 3,
+   "mentions": 6,
+   "authors": 4,
    "first_seen_iso": "2026-11-08T10:38:45+08:00",
-   "last_seen_iso": "2026-12-23T14:34:04+08:00",
-   "summary": "Backpack 通过 DFlow API 大规模开放 B 端接入，为合作伙伴提供合规美股接口，已有 6 家平台接入、1 万只股票代币排队上链。Backpack 第 5 次提及：富途内地服务限买与闲置户清退背景下，Backpack 已打通与富途的双向整股转仓，Backpack 侧转入转出 0 平台费、美股交易 0 佣金、支持香港银行卡出入金；实操需先完成 KYC 并开通证券权限，在 Backpack 发起经纪商转移申请后按 DTC 信息在富途提交转出，通常 3-10 个工作日到账，转入股票可作抵押品，也可反向免费转出至富途、IBKR、长桥、DriveWealth 等；官方号 @Backpack 与 @Backpack_CN，无 CA。",
+   "last_seen_iso": "2026-12-27T16:26:53+08:00",
+   "summary": "Backpack 通过 DFlow API 大规模开放 B 端接入，为合作伙伴提供合规美股接口，已有 6 家平台接入、1 万只股票代币排队上链。Backpack 第 6 次提及：限时新用户活动，2026-12-25 20:00 至 2027-01-08 20:00（UTC+8）期间累计净入金至少 500 USDT 且股票交易累计成交额至少 500 USDT，每人可获 20 股 GoPro（$GPRO）真实股票，活动结束后 5 个工作日内统一发放；仅限通过受邀队长专属渠道注册的新用户，入口 backpack.exchange/join/eth168 为博主邀请链接，官方号 @Backpack，无 CA，同一用户只能参与一次。",
    "handles": [
     {
      "name": "vivimoneya",
@@ -33337,6 +33337,10 @@
     {
      "name": "vivimoney AI交易分析师 Bluebird🕊️",
      "id": "@vivimoneya"
+    },
+    {
+     "name": "LiuXing",
+     "id": "@ETH116688"
     }
    ],
    "tags": [
@@ -33388,6 +33392,15 @@
      "text_zh": "富途清退内地闲置户还限买，0资费把美股整股搬到Backpack继续玩还更自由！手把手教你把美股0费转去Backpack继续交易！\n\n富途这波整改，富途这波真把不少内地用户整懵了。从2022年就开始严控内地身份新开户，今年更狠：6月12日起，内地服务直接暂停买入和入金，只允许卖出提现；零结余、连续12个月没操作的账户更是收到销户通知，直接清退。\n\n以前开个户躺着等机会，现在连账户都可能被注销。手里有美股持仓的更难受——想继续交易？要么找有境外身份的渠道，要么被迫卖出，滑点和手续费都是钱。\n\n零余额+长期不动的账户更是直接走注销流程。手里有仓位的兄弟最尴尬——继续在富途玩受限，卖出再换平台又得付滑点和税费。\n\n好消息是Backpack已经打通和富途的双向整股转仓，而且Backpack这边转入转出都0平台费。\n\n传统路径转出一只美股往往150美元起步，转3-5只轻松上千；Backpack直接省掉。\n\n美股本身交易也是0佣金，香港银行卡出入金也支持，整体体验对国内用户友好不少。\n\n转仓实操干货（只支持整股）：\n→确保Backpack已完成KYC并开通证券交易权限。\n→在Backpack发起转入申请：选择经纪商转移路径，填富途账户号、股票、整股数量，获取接收信息。\n→富途App操作转出：账户→转入转出→转出股票，按Backpack给的DTC信息（券商名、DTC代码、结算部门联系方式）填写提交。\n→两边都提交后等待匹配，通常3-10个工作日到账。\n\nTips：转进去后不仅可以继续交易，还能把股票当抵押品用，资金利用率更高。哪天想换回其他券商，也可以反向免费转出（目前支持富途、IBKR、长桥、DriveWealth等）。\n\n有人甚至用“Backpack买美股→免费转仓→其他券商卖出提现”做灵活出入金路径，具体看各平台审核。\n\n大家别急着清仓，先试试把仓位搬过去，成本几乎为零。适合手里有富途美股、想继续交易又不想付高额转仓费的人 。单纯个人经验分享，投资有风险，入市需谨慎@Backpack_CN @Backpack @CryptoPikachu @Miiiho420 #Backpack #富途Backpack转仓 #美股0佣金 #跨境交易 #美股交易 #跨境券商 #免费转仓 #香港银行卡 #免费搬仓 #香港出入金",
      "text_en": "",
      "url": "https://x.com/vivimoneya/status/2135624952963346449"
+    },
+    {
+     "id": "tg-978005938",
+     "who_name": "LiuXing",
+     "who_id": "@ETH116688",
+     "time": "2026-12-27T16:26:53+08:00",
+     "text_zh": "🎁 元旦快到了，给兄弟们 准备了一份实在的美股福利！\n\nLiu Xing和 @Backpack 搞了个限时专属活动，直接给符合条件的新用户空投 20 股 GoPro（ $GPRO）真实股票\n\n活动时间：2026 年 12 月 25 日 20:00 — 2027 年 1 月 8 日 20:00（UTC+8）\n\n参与条件：\n1️⃣ 活动期间累计净入金 ≥ 500 USDT\n2️⃣ 股票交易累计成交额 ≥ 500 USDT\n两项都达标，每人可获得 20 股 $GPRO\n\n▫️ 仅限通过受邀队长专属渠道注册的新用户👇\n🔗：backpack.exchange/join/eth168\n▫️ 净入金 = 总入金 - 总出金\n▫️ 股票现货和合约交易均计入成交额，股票现货交易每股 0 手续费\n▫️ 活动结束后 5 个工作日内统一发放奖励\n\n同一用户（KYC、设备、IP 等维度）只能参与一次，批量注册、刷号、对倒交易都会触发风控，严重的还可能限制账户功能\n\n提前祝大家元旦快乐，2027 年开门红！\n\nx.com/ETH116688/stat…",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2137102893463613883"
     }
    ]
   },
@@ -33530,12 +33543,12 @@
    "official_handle": "@Bullshot911",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 25,
+   "score": 3,
+   "mentions": 26,
    "authors": 5,
    "first_seen_iso": "2026-11-09T13:16:30+08:00",
-   "last_seen_iso": "2026-12-22T15:08:57+08:00",
-   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 第 25 次提及：Joeyyy 在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io（博主邀请链接），官方号 @Bullshot911。",
+   "last_seen_iso": "2026-12-27T17:15:56+08:00",
+   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 第 26 次提及：Asahi 又一周在 Bull GEM 矿场堆叠 GEMS、升级矿工，称其为 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io（博主邀请链接），官方号 @Bullshot911。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -33787,6 +33800,15 @@
      "text_zh": "Bullshot 第 25 次提及：Joeyyy 在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io（博主邀请链接），官方号 @Bullshot911。",
      "text_en": "Mining deep in the quarries with @Bullshot911! Don't sleep on Bull Gems on Base ⚒️💎 https://gem.bullshot.io/r/0xa5509bf9 #Bullshot https://x.com/Bullshot911",
      "url": "https://x.com/0xLittlejoey/status/2135271348729725236"
+    },
+    {
+     "id": "tg-978005951",
+     "who_name": "Asahi |🚢EarnList OG",
+     "who_id": "@zx23884486",
+     "time": "2026-12-27T17:15:56+08:00",
+     "text_zh": "Bullshot 第 26 次提及：Asahi 又一周在 Bull GEM 矿场堆叠 GEMS、升级矿工，称其为 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io（博主邀请链接），官方号 @Bullshot911。",
+     "text_en": "Another solid week stacking GEMS and upgrading miners on @Bullshot911! ⚒️🔥\n\nBull GEM on Base is easily the smoothest idle miner right now. Check it out: https://gem.bullshot.io/r/0xb6656bcd\n\n#Bullshot #BullGems #BaseChain",
+     "url": "https://x.com/zx23884486/status/2137115239389020573"
     }
    ]
   },
@@ -47355,7 +47377,7 @@
    "official_handle": "",
    "ticker": "$XMF",
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-12-17T09:21:06+08:00",
@@ -47660,7 +47682,7 @@
    "official_handle": "@inkonchain",
    "ticker": "$INK",
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 7,
    "authors": 6,
    "first_seen_iso": "2026-12-17T16:45:02+08:00",
@@ -50782,11 +50804,11 @@
    "ticker": null,
    "ca": null,
    "score": 9,
-   "mentions": 4,
-   "authors": 4,
+   "mentions": 5,
+   "authors": 5,
    "first_seen_iso": "2026-12-21T20:01:08+08:00",
-   "last_seen_iso": "2026-12-26T17:00:08+08:00",
-   "summary": "ScrapCage 第 4 次提及：Ink 测试网机器人卡牌对战，可升级机器人并打单挑、五人混战或组队战；质押测试 ETH 赚积分与 scrapINK，奖励无现金价值且尚无代币，官方号 @ScrapCage。累计 4 次提及、4 人提及。",
+   "last_seen_iso": "2026-12-27T18:51:29+08:00",
+   "summary": "ScrapCage 第 5 次提及：AKAKAY.eth 称 Ink 测试网项目 @ScrapCage 可零成本参与，给出 Superbridge 测试网跨链链接（把测试水跨到 Ink 测试网）与 scrapcage.com 入口（带博主邀请参数）；尚无代币，参与步骤见首提。累计 5 次提及、5 人提及。",
    "handles": [
     {
      "name": "jonze.",
@@ -50803,6 +50825,10 @@
     {
      "name": "Eli5DeFi",
      "id": "@Eli5defi"
+    },
+    {
+     "name": "AKAKAY.eth",
+     "id": "@AKAKAY04"
     }
    ],
    "tags": [
@@ -50846,6 +50872,15 @@
      "text_zh": "ScrapCage 第 4 次提及：Ink 测试网机器人卡牌对战，可升级机器人并打单挑、五人混战或组队战；质押测试 ETH 赚积分与 scrapINK，奖励无现金价值且尚无代币，官方号 @ScrapCage。",
      "text_en": "➥ Project Spotlight - Week 52/2026\n\nFive of this week’s nine picks are on Ink, including a robot fighting game and a testnet vault that models stock hedges.\n\n➢ @WiredonInk\n➢ @CadeMarket\n➢ @ScrapCage\n➢ @getponte\n➢ @hookitfun\n➢ @railoxide\n➢ @Equinur\n➢ @sentrylauncher\n➢ @Cusp_app\n\n…\n\n— | WIRED\n\nEach of the 999 animated cat NFTs on Ink is backed by 1 $WIRED. Activating a cat burns that token. Redeeming it burns the NFT and returns 1 $WIRED.\n\nActivated cats split 2% of each standard $WIRED swap in WETH. Rarity sets the payout weight, so an Apparition earns five times as much as a Flicker over the same period.\n\n— | Cade\n\nPlayers pick a side in short prediction rounds on sports, stocks or crypto. Both sides contribute to the same pot. If you put up 10% of the money on the winning side, you get 10% of the pot after fees.\n\nCade charges a 3% base fee per prediction. After the opening window, joining the side with more money can cost extra.\n\n— | ScrapCage\n\nEach card is a robot armed with weapons like saws or crushers. You can upgrade your bot, go head-to-head in a duel, join a rumble with up to five bots or team up for a crew battle.\n\nOn Ink’s testnet, players stake test ETH to earn points and scrapINK. The rewards have no cash value, and there’s no token.\n\n— | Ponte\n\nYou can buy and sell crypto through an AI assistant on WhatsApp. Ask for a quote and it walks you through payment.\n\nPonte plans to match verified buyers and sellers through a marketplace where escrow holds the crypto until the seller confirms payment. The marketplace and its OTC desk for larger orders are both listed as coming soon.\n\n— | Hookit\n\nHookit uses Uniswap v4 hooks to let token creators on @inkonchain decide how to spend trading fees. They can send rewards to holders, add liquidity or automatically buy back and burn the token after each swap.\n\nHookit says it uses 80% of its own fee revenue to buy back and burn $HKT.\n\n— | RailOxide\n\nThis open-source @RAILGUN_Project wallet supports private and cross-chain swaps. The browser extension connects you to apps without storing your private keys. You approve transactions on the desktop.\n\nIn Tor mode, balance checks and swaps use separate routes to make them harder to link. The team hasn’t published an external audit yet.\n\n— | Equinur\n\nDepositors on Ink’s testnet get eqUSD vault shares for test USDT0. The vault uses live prices and funding rates from Nado to simulate trades.\n\nFor example, it can pair $1,000 of tokenized gold with a $1,000 short on gold perps. A gain on one side largely offsets a loss on the other. When funding is positive, the short earns payments from longs. When it turns negative, the vault pays.\n\n— | Sentry Launcher\n\nA wallet with a built-in launchpad on Ink and Robinhood Chain. Creators can launch tokens with locked liquidity. On Ink, traders can also buy and sell tokens from other launchpads, including Hookit and Chimera.\n\n$SENTRY recently moved from Robinhood Chain to Ink. Trading fees help fund staking rewards and token buybacks.\n\n— | Cusp Trade\n\nPaste a token address into Cusp’s Telegram bot to see the price and trade across chains. When you and a friend follow each other, you can see what the other holds, buys and sells.\n\nCusp is also testing group launches in beta. Friends choose how much to put in through a group chat, and the bot distributes the new tokens based on each person’s share.",
      "url": "https://x.com/Eli5defi/status/2136748876749328544"
+    },
+    {
+     "id": "tg-978005965",
+     "who_name": "AKAKAY.eth",
+     "who_id": "@AKAKAY04",
+     "time": "2026-12-27T18:51:29+08:00",
+     "text_zh": "0撸的  ink测试网  @ScrapCage \n\n把测试水跨到ink测试\nhttps://testnets.superbridge.app/?toChainId=763373\n\n链接\nhttps://scrapcage.com/?ref=akakay04",
+     "text_en": "",
+     "url": "https://x.com/AKAKAY04/status/2137139294326391044"
     }
    ]
   },
@@ -51389,12 +51424,12 @@
    "official_handle": "@BadgerRGB",
    "ticker": null,
    "ca": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
-   "score": 10,
-   "mentions": 13,
+   "score": 14,
+   "mentions": 15,
    "authors": 10,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
-   "last_seen_iso": "2026-12-27T08:00:03+08:00",
-   "summary": "高风险：BadgerBTC 第13次提及，$BADGER 预售此前定在 2026-12-26（UTC，北京时间 12-26 08:00 至 12-27 08:00），日报交稿时官方仍未宣布开启或结束，窗口已过仍无开启公告，参与前须等官方号 @BadgerRGB 明确通知、勿向仿冒页面付款。ticker 按历史为 null，ca 沿历史值以免拆卡。累计 13 次提及、10 人提及。",
+   "last_seen_iso": "2026-12-27T15:38:00+08:00",
+   "summary": "高风险：BadgerBTC 第15次提及，二姐称黑马（RGBHorse/DarkHorse）首个 meme $BADGER 现在可以打了、自己正在充钱并看好其黑马背书，同时声明项目有风险、仅个人体验分享不构成投资建议；上一条已确认预售 2026-12-27 14:30 至 12-29 14:30（北京时间）在 dhorse.fun 进行、硬顶 0.15 BTC 超募按比例分配并自动退还。官方号 @BadgerRGB、发射台 @RGBHorse，ticker 按历史为 null、ca 沿历史值以免拆卡；同名币混淆风险仍在，付款前认准官方渠道、勿向仿冒页面付款。累计 15 次提及、10 人提及。",
    "handles": [
     {
      "name": "RK_Rocky",
@@ -51562,6 +51597,24 @@
      "text_zh": "BTC 生态日报 No.088｜12.27\n\n1⃣ 四字母符文 XMAS 已被蚀刻，10 亿枚在一个地址 @TrenchesRune ⭐⭐⭐\n解锁块 981,707 在北京 12/27 00:53 出块，蚀刻就在这个块里。@TrenchesRune 北京 01:08 说拿到了 XMAS，贴出的交易号和这笔蚀刻一致，收到币的地址也是他们之前 YEAR、YOLO、ZONE 的存放地址。UniSat 索引显示预挖 10 亿枚，没有公开铸造，持有人 1 个，交易只有蚀刻这一笔，还没有二级成交。\n\n2⃣ $WIZ 公募从 51.0% 涨到 73.6%，91 人参与 @secretwiz_rgb ⭐⭐⭐\nMASKED 接口显示已售 309.19 万枚，占 420 万枚的 73.6%，91 人。上一期是 214.24 万枚、51.0%、63 人。领取仍从北京 12/29 21:00 开始，官方公告前不能在 MASKED 二级交易。\n\n3⃣ RGBStone 地板 24 小时涨了 101.4%，到 0.00058 BTC @RGB_Stone ⭐⭐⭐\nRGBStone 北京 12/26 11:42 发的数据：地板 24 小时涨 101.4% 到 0.00058 BTC，70.5% 已质押，挂单只剩 96 张（1.1%）。上一期写的是地板 0.000326 BTC、挂单 135 张。\n\n4⃣ DarkHorse 发了技术白皮书，$BADGER 预售还没看到开启公告 @RGBHorse @BadgerRGB ⭐⭐⭐\nDarkHorse 北京 12/26 23:58 放出技术白皮书：只追加账本，每天锚定比特币主网，冷库用 2-of-3 多签。回复质疑时说，以后如果发平台币，总量的 6% 给马蹄铁持有人，也没承诺过空投值多少钱。$BADGER 预售此前定在 12/26（UTC），到交稿时官方还没宣布开了或结束了。\n\n5⃣ Tolly RGB 的电子现金可以在 Signet 钱包里试 @TollyLabs ⭐⭐⭐\nTolly Labs 北京 12/26 21:29 说，用 Cashu 把 RGB 上的 USDT 换成 1:1 的电子现金，复制一段文字发给对方，对方在 Tolly RGB 钱包里兑回 RGB USDT。现在只在比特币 Signet 上开放测试，主网日期还没给。\n\n📡 雷达\n· UniSat（@unisat_wallet）：发了 RGB 备份说明，恢复要助记词加 RGB 数据，可以自动云备份，也能手动导出加密备份文件。回复里说 RGB 只支持助记词创建或导入的钱包，私钥导入的不行，要用 v1.9.1 或更新版本；RGB NFT 还不支持，先别往 UniSat 转。\n· Ordcraft（@Ordcraft_World）：北京 12/26 20:41 宣布 1,666 枚售罄。北京 12/27 04:21 说正在上 @ord_net 二级，持有人群聊也在弄，锻造游戏和在 Etchy 发符文还在讨论，没定。\n· SatSea（@thesatsea）：满月回顾写累计成交超过 24.8 万美元，成交 28,240+ 笔，整体封印率 74.1% 以上。SatSea：satsea.xyz/?ref=TBUPG\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2136975351142346792"
+    },
+    {
+     "id": "tg-978005927",
+     "who_name": "LiuXing",
+     "who_id": "@ETH116688",
+     "time": "2026-12-27T15:37:11+08:00",
+     "text_zh": "兄弟们， $BADGER 预售在 @RGBHorse 上线啦\n\n预售时间：12月27日至29日，06:30 UTC（48小时） \n交易时间：将在24小时内公布\n\n🔗： https://dhorse.fun \n\n硬顶总额为0.15 BTC，超额认购按比例分配，结算时自动退还多余的BTC，上线价格 = 预售价格  没有VC  公平启动",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2137090394269810845"
+    },
+    {
+     "id": "tg-978005928",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-27T15:38:00+08:00",
+     "text_zh": "黑马上的第一个meme $BADGER 现在可以打了？\n\n我正在充钱，它有黑马的背书，我还是比较看好的。当然我个人感觉。\n\n注意：项目有风险，仅为个人体验分享，不构成任何投资建议。\n\n@RGBHorse",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2137090600298328317"
     }
    ]
   },
@@ -53270,7 +53323,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 3,
    "mentions": 5,
    "authors": 5,
    "first_seen_iso": "2026-12-23T20:30:31+08:00",
@@ -53982,7 +54035,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 5,
    "authors": 2,
    "first_seen_iso": "2026-12-24T10:44:38+08:00",
@@ -54108,7 +54161,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-24T15:15:29+08:00",
@@ -54145,7 +54198,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-24T15:49:28+08:00",
@@ -54183,7 +54236,7 @@
    "official_handle": "",
    "ticker": "$HKT",
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-24T16:45:38+08:00",
@@ -54234,7 +54287,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-24T17:23:35+08:00",
@@ -54272,7 +54325,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-24T18:29:37+08:00",
@@ -54308,7 +54361,7 @@
    "official_handle": "@myridima",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-24T18:47:42+08:00",
@@ -54866,11 +54919,11 @@
    "ticker": null,
    "ca": null,
    "score": 23,
-   "mentions": 10,
+   "mentions": 11,
    "authors": 5,
    "first_seen_iso": "2026-12-25T20:09:14+08:00",
-   "last_seen_iso": "2026-12-26T23:23:11+08:00",
-   "summary": "Pixel Bonds（官方号 @BlockBondETH）第10次提及：博主已签署 BLOCKBOND ledger 拿 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。累计 10 次提及、5 人提及。",
+   "last_seen_iso": "2026-12-27T18:08:35+08:00",
+   "summary": "Pixel Bonds（官方号 @BlockBondETH）第11次提及：BLOCKBOND 公开 mint 机器人投票已开，前300个投反对票的真实钱包得免费白名单名额，需投票、点赞、转发并评论 code，入口 blockbond.art/activity；原帖未给 ticker 或 CA。累计 11 次提及、5 人提及。",
    "handles": [
     {
      "name": "lightdyk",
@@ -54988,6 +55041,15 @@
      "text_zh": "Pixel Bonds（官方号 @BlockBondETH）第10次提及：博主已签署 BLOCKBOND ledger 拿 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。",
      "text_en": "I signed the BLOCKBOND ledger with @BlockBondETH. Bond code E3F6EGWE\n\n10,000 pixel bonds on Ethereum. Free mint on January 1.\n\nMint page: https://opensea.io/collection/blockbond/overview\nWhitelist: https://blockbond.art/card/balloon-signal?ref=BB-0XLITTLEJOEY",
      "url": "https://x.com/0xLittlejoey/status/2136845279609725062"
+    },
+    {
+     "id": "tg-978005958",
+     "who_name": "Joeyyy",
+     "who_id": "@0xLittlejoey",
+     "time": "2026-12-27T18:08:35+08:00",
+     "text_zh": "Pixel Bonds（官方号 @BlockBondETH）第11次提及：BLOCKBOND 公开 mint 机器人投票已开，前300个投反对票的真实钱包得免费白名单名额，需投票、点赞、转发并评论 code，入口 blockbond.art/activity；原帖未给 ticker 或 CA。",
+     "text_en": "Do you support bots in the BLOCKBOND public mint? Yes or No.\n\nVote here: https://blockbond.art/activity\n\nThe first 300 real wallets that say No get a free whitelist spot. Vote, like, repost, then comment your code.",
+     "url": "https://x.com/0xLittlejoey/status/2137128489686122833"
     }
    ]
   },
@@ -55968,7 +56030,7 @@
   {
    "slug": "bonkiezink",
    "name": "bonkiezINK",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=bonkiezINK",
    "official_handle": "",
@@ -56002,6 +56064,43 @@
      "url": "https://x.com/erjie22/status/2137082161216000493"
     }
    ]
+  },
+  {
+   "slug": "buddy",
+   "name": "Buddy",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Buddy",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-27T19:04:49+08:00",
+   "last_seen_iso": "2026-12-27T19:04:49+08:00",
+   "summary": "Buddy 首提：buddy.club 跨语言社交通话应用，实时 AI 翻译消除语言障碍，接听通话可赚 coins；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978005968",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-27T19:04:49+08:00",
+     "text_zh": "Buddy 首提：buddy.club 跨语言社交通话应用，实时 AI 翻译消除语言障碍，接听通话可赚 coins；原帖未给官方号、ticker 或 CA。",
+     "text_en": "What if you could talk to someone from another country without worrying about language? 🌍\n\nWith https://buddy.club, you can enjoy conversation with real-time AI translation, meet new people, learn and earn coins for answering calls.\n\nWatch the video to see how it works!",
+     "url": "https://x.com/0xdonchuks/status/2137142644773949756"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -56011,7 +56110,7 @@
     "slug": "pixel-bonds",
     "name": "Pixel Bonds",
     "archetype": "mint · whitelist",
-    "focus_question": "Pixel Bonds（官方号 @BlockBondETH）第10次提及：博主已签署 BLOCKBOND ledger 拿 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。"
+    "focus_question": "Pixel Bonds（官方号 @BlockBondETH）第11次提及：BLOCKBOND 公开 mint 机器人投票已开，前300个投反对票的真实钱包得免费白名单名额，需投票、点赞、转发并评论 code，入口 blockbond.art/activity；原帖未给 ticker 或 CA。"
    },
    {
     "slug": "crimepad",
@@ -56027,9 +56126,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX、living onchain、TRIFORGE、RISEx、entropyIO、OndoPerps、JupiterExchange、Ostium、bonkiezINK",
-   "当前热度最高：Pixel Bonds（指数 23，10 次提及）",
-   "雷达累计追踪 886 个项目、3022 次有效提及（快照 2026-12-27 15:08）"
+   "今日新上站项目：Eggs、InkQuorum01、Bad Habits、OKOX、living onchain、TRIFORGE、RISEx、entropyIO、OndoPerps、JupiterExchange、Ostium、bonkiezINK、Buddy",
+   "当前热度最高：Pixel Bonds（指数 23，11 次提及）",
+   "雷达累计追踪 887 个项目、3029 次有效提及（快照 2026-12-27 19:07）"
   ]
  }
 }
