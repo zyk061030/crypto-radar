@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-28T16:52:44+08:00",
+ "generated_at_iso": "2026-12-28T18:42:06+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -56891,7 +56891,7 @@
   {
    "slug": "blockhead-frogs",
    "name": "Blockhead Frogs",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Blockhead%20Frogs",
    "official_handle": "",
@@ -56924,6 +56924,44 @@
      "url": "https://x.com/Big_Ohms_/status/2137471102809178257"
     }
    ]
+  },
+  {
+   "slug": "oi",
+   "name": "oi",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=oi",
+   "official_handle": "",
+   "ticker": "$oi",
+   "ca": "0xdaf53c4a95357055cf6d2ecfdd88dca86e5cf204",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-28T18:39:26+08:00",
+   "last_seen_iso": "2026-12-28T18:39:26+08:00",
+   "summary": "高风险：oi 新项目首提，博主 RK_Rocky 仅重复喊 $oi 并给出合约 0xdaf53c4a95357055cf6d2ecfdd88dca86e5cf204；原帖未给官方号、官网、链名或机制，疑似 meme 代币，交易前须经官方渠道核对、勿追高。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "RK_Rocky",
+     "id": "@RK_Bitcoin"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006240",
+     "who_name": "RK_Rocky",
+     "who_id": "@RK_Bitcoin",
+     "time": "2026-12-28T18:39:26+08:00",
+     "text_zh": "高风险：oi 新项目首提，博主 RK_Rocky 仅重复喊 $oi 并给出合约 0xdaf53c4a95357055cf6d2ecfdd88dca86e5cf204；原帖未给官方号、官网、链名或机制，疑似 meme 代币，交易前须经官方渠道核对、勿追高。",
+     "text_en": "$oi $oi $oi $oi \n\n0xdaf53c4a95357055cf6d2ecfdd88dca86e5cf204",
+     "url": "https://x.com/RK_Bitcoin/status/2137498651081720017"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -56949,9 +56987,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：meow、unx.zone、Pressink、Flying Tesla、UGR、CAS20、CAS、Ioks、HL Names、Blockhead Frogs",
+   "今日新上站项目：meow、unx.zone、Pressink、Flying Tesla、UGR、CAS20、CAS、Ioks、HL Names、Blockhead Frogs、oi",
    "当前热度最高：Pixel Bonds（指数 29，13 次提及）",
-   "雷达累计追踪 898 个项目、3080 次有效提及（快照 2026-12-28 16:52）"
+   "雷达累计追踪 899 个项目、3081 次有效提及（快照 2026-12-28 18:42）"
   ]
  }
 }
