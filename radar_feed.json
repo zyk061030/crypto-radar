@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-28T20:58:50+08:00",
+ "generated_at_iso": "2026-12-28T21:08:59+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -57084,7 +57084,7 @@
   {
    "slug": "inkos",
    "name": "InkOS",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=InkOS",
    "official_handle": "",
@@ -57117,6 +57117,44 @@
      "url": "https://x.com/Eli5defi/status/2137533323216146822"
     }
    ]
+  },
+  {
+   "slug": "inkgoons",
+   "name": "inkgoons",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=inkgoons",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-28T21:07:00+08:00",
+   "last_seen_iso": "2026-12-28T21:07:00+08:00",
+   "summary": "inkgoons 新项目首提：Ohms 称拿到 @inkgoons 的 GTD 与 FCFS 白名单名额，免费 mint、总量 2222 个，征集钱包地址留言；原帖未给 ticker、CA 或 mint 入口与时间，留地址前先经官方号 @inkgoons 核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
+    }
+   ],
+   "tags": [
+    "early",
+    "whitelist",
+    "mint"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006283",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2026-12-28T21:07:00+08:00",
+     "text_zh": "inkgoons 新项目首提：Ohms 称拿到 @inkgoons 的 GTD 与 FCFS 白名单名额，免费 mint、总量 2222 个，征集钱包地址留言；原帖未给 ticker、CA 或 mint 入口与时间，留地址前先经官方号 @inkgoons 核对。",
+     "text_en": "Got some @inkgoons gtd & fcfs \n\nFree mint, 2222 supply \n\ndrop wallet address below 👇",
+     "url": "https://x.com/Big_Ohms_/status/2137535787679764789"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -57142,9 +57180,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：meow、unx.zone、Pressink、Flying Tesla、UGR、CAS20、CAS、Ioks、HL Names、Blockhead Frogs、oi、Cr3dentials、ethpq、InkOS",
+   "今日新上站项目：meow、unx.zone、Pressink、Flying Tesla、UGR、CAS20、CAS、Ioks、HL Names、Blockhead Frogs、oi、Cr3dentials、ethpq、InkOS、inkgoons",
    "当前热度最高：Pixel Bonds（指数 25，13 次提及）",
-   "雷达累计追踪 902 个项目、3088 次有效提及（快照 2026-12-28 20:58）"
+   "雷达累计追踪 903 个项目、3089 次有效提及（快照 2026-12-28 21:08）"
   ]
  }
 }
