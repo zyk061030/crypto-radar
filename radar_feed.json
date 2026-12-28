@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-29T07:13:20+08:00",
+ "generated_at_iso": "2026-12-29T07:43:49+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -55408,7 +55408,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 24,
+   "score": 18,
    "mentions": 13,
    "authors": 7,
    "first_seen_iso": "2026-12-25T20:09:14+08:00",
@@ -57420,7 +57420,7 @@
   {
    "slug": "asc",
    "name": "ASC",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=ASC",
    "official_handle": "",
@@ -57453,22 +57453,60 @@
      "url": "https://x.com/0xdonchuks/status/2137687317083038039"
     }
    ]
+  },
+  {
+   "slug": "inkdrop",
+   "name": "Inkdrop",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Inkdrop",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-29T07:37:21+08:00",
+   "last_seen_iso": "2026-12-29T07:37:21+08:00",
+   "summary": "Inkdrop 新项目首提：Ink（@inkonchain）上 666 个 early access 钱包免费 mint、只付 gas，资格需关注官方号 @inkdroponchain、点赞转发并留下 Ink 钱包，名额满或到截止日关闭（转发文本截断、具体日期未显示）；原帖未给 ticker、CA 或 mint 入口，参与前经官方号核对、勿向陌生页面签名或付款。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
+    }
+   ],
+   "tags": [
+    "mint",
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006378",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-29T07:37:21+08:00",
+     "text_zh": "Inkdrop 新项目首提：Ink（@inkonchain）上 666 个 early access 钱包免费 mint、只付 gas，资格需关注官方号 @inkdroponchain、点赞转发并留下 Ink 钱包，名额满或到截止日关闭（转发文本截断、具体日期未显示）；原帖未给 ticker、CA 或 mint 入口，参与前经官方号核对、勿向陌生页面签名或付款。",
+     "text_en": "666 early access wallets for Inkdrop Free Mint on @inkonchain.\n\nLiquid ink drops, sealed in code. Free mint, you only pay gas.\n\nTo qualify:\n• Follow @inkdroponchain\n• Like & Repost\n• Drop your Ink wallet below\n\nStrictly limited to 666 wallets. Closes once full or on December…",
+     "url": "https://x.com/0xdonchuks/status/2137694409479037219"
+    }
+   ]
   }
  ],
  "morning_brief": {
   "date": "2026/12/29",
   "top3_focus": [
    {
-    "slug": "pixel-bonds",
-    "name": "Pixel Bonds",
-    "archetype": "mint · whitelist",
-    "focus_question": "Pixel Bonds（官方号 @BlockBondETH）第 13 次提及：博主已签署 BLOCKBOND ledger 并晒 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。"
-   },
-   {
     "slug": "bunker",
     "name": "Bunker",
     "archetype": "whitelist · early",
     "focus_question": "Bunker 第11次提及：Solana 抗量子加密发射平台 @BunkerPQC，发币可用 IBM 等真实量子计算机生成随机种子，并以 Falcon-512、ML-DSA 等后量子签名保护创建者权限与手续费收益，每次发行带可查种子来源与设备信息的凭证，另做量子 NFT 与可用 SOL 付费的量子计算服务；$BUNKER 接下来在 @SolRocketPad 预售（入口 solrocket.io，本帖未给日期），官方尚未发币、链上已有同名币注意别买错，未给 CA。"
+   },
+   {
+    "slug": "pixel-bonds",
+    "name": "Pixel Bonds",
+    "archetype": "mint · whitelist",
+    "focus_question": "Pixel Bonds（官方号 @BlockBondETH）第 13 次提及：博主已签署 BLOCKBOND ledger 并晒 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。"
    },
    {
     "slug": "rgbhorse",
@@ -57478,9 +57516,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：钻在OK、Squbits、Axolotlrhd、LayerZ、ASC",
-   "当前热度最高：Pixel Bonds（指数 24，13 次提及）",
-   "雷达累计追踪 908 个项目、3105 次有效提及（快照 2026-12-29 07:13）"
+   "今日新上站项目：钻在OK、Squbits、Axolotlrhd、LayerZ、ASC、Inkdrop",
+   "当前热度最高：Bunker（指数 21，11 次提及）",
+   "雷达累计追踪 909 个项目、3106 次有效提及（快照 2026-12-29 07:43）"
   ]
  }
 }
