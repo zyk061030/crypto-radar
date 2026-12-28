@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-28T18:42:06+08:00",
+ "generated_at_iso": "2026-12-28T20:30:42+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -23171,7 +23171,7 @@
    "official_handle": "@EthenaPay",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-11-16T13:28:03+08:00",
@@ -24046,7 +24046,7 @@
    "official_handle": "@popdex_",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-11-15T16:33:57+08:00",
@@ -37774,7 +37774,7 @@
    "official_handle": "@SmartXTerminal",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 34,
    "authors": 21,
    "first_seen_iso": "2026-11-07T21:38:47+08:00",
@@ -55253,7 +55253,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 29,
+   "score": 25,
    "mentions": 13,
    "authors": 7,
    "first_seen_iso": "2026-12-25T20:09:14+08:00",
@@ -56988,8 +56988,8 @@
   ],
   "overnight_changes": [
    "今日新上站项目：meow、unx.zone、Pressink、Flying Tesla、UGR、CAS20、CAS、Ioks、HL Names、Blockhead Frogs、oi",
-   "当前热度最高：Pixel Bonds（指数 29，13 次提及）",
-   "雷达累计追踪 899 个项目、3081 次有效提及（快照 2026-12-28 18:42）"
+   "当前热度最高：Pixel Bonds（指数 25，13 次提及）",
+   "雷达累计追踪 899 个项目、3081 次有效提及（快照 2026-12-28 20:30）"
   ]
  }
 }
