@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-28T08:26:16+08:00",
+ "generated_at_iso": "2026-12-28T09:52:03+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -7462,7 +7462,7 @@
    "official_handle": "@agentperp",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 7,
    "authors": 1,
    "first_seen_iso": "2026-12-04T08:48:10+08:00",
@@ -35802,7 +35802,7 @@
    "official_handle": "@Agentic_coin",
    "ticker": "$AGC",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 38,
    "authors": 8,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -36506,7 +36506,7 @@
    "official_handle": "@BortOnBsc",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 12,
    "authors": 3,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -38394,7 +38394,7 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 52,
    "authors": 15,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
@@ -49533,7 +49533,7 @@
    "official_handle": "@BNB_PUNKS_NFT",
    "ticker": "$BNBP",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-20T09:12:16+08:00",
@@ -54563,7 +54563,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 7,
    "authors": 7,
    "first_seen_iso": "2026-12-25T03:35:50+08:00",
@@ -54678,12 +54678,12 @@
    "official_handle": "",
    "ticker": "$BUNKER",
    "ca": null,
-   "score": 22,
-   "mentions": 9,
-   "authors": 7,
+   "score": 25,
+   "mentions": 10,
+   "authors": 8,
    "first_seen_iso": "2026-12-25T06:09:23+08:00",
-   "last_seen_iso": "2026-12-27T23:47:04+08:00",
-   "summary": "Bunker 第9次提及：Solana 后量子代币发行平台，项目方密钥用 Falcon-512、ML-DSA-44、XMSS 后量子签名替代传统方案，手续费提取绑定抗量子密钥，并接入 IBM 与 Rigetti 真实量子硬件作随机数熵源；Bunker Pass 限量1000张、每张0.9 SOL，持有者分平台收入10%，前800名拿预售白单、前300名预售额度额外加20%。本帖称 $BUNKER 预售于北京时间2026-12-29 23:00经 @SolRocketPad 开始，硬顶1000 SOL、单钱包1至5 SOL、初始估值约30万美元，与此前多帖所记2026-12-27 23:00不一致，待官方核对；官方声明目前没有已发行代币，看到同名币先确认来源。官方号 @BunkerPQC，官网 bunker.fun，原帖未给 CA。累计 9 次提及、7 人提及。",
+   "last_seen_iso": "2026-12-28T09:15:09+08:00",
+   "summary": "Bunker 第10次提及：Solana 后量子发币台 @BunkerPQC，创建者账户只认 Falcon-512、ML-DSA-44 或 XMSS 后量子签名，手续费提取也走该钥匙，不留铸币与冻结权限，发币可走 Meteora、Raydium 等（原文截断）；未给 CA。累计 10 次提及、8 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -54712,6 +54712,10 @@
     {
      "name": "Eden",
      "id": "@Web3Eden01"
+    },
+    {
+     "name": "Kong",
+     "id": "@kongxairdrop"
     }
    ],
    "tags": [
@@ -54801,6 +54805,15 @@
      "text_zh": "量子计算对crypto的威胁到底有多近？不好说。但一个事实是，Solana 上大量使用的 Ed25519 签名，理论上在足够强的量子计算机面前是可以被攻破的。私钥一旦泄露，钱包里的东西就全暴露了。\n\n@BunkerPQC 做的事情就是把这层风险提前堵上。它在 Solana 上建了一个代币发行平台，发币时项目方的密钥用…",
      "text_en": "",
      "url": "https://x.com/Web3Eden01/status/2137213669805273497"
+    },
+    {
+     "id": "tg-978006081",
+     "who_name": "Kong",
+     "who_id": "@kongxairdrop",
+     "time": "2026-12-28T09:15:09+08:00",
+     "text_zh": "看了个 Solana 上的后量子发币台\n@BunkerPQC\n\n现在大部分钱包都是 Ed25519\n以后量子计算机要是够强\n这种私钥就可能被推出来\n\n它的做法是\n发币的创建者账户，从第一笔开始\n就只认后量子签名\nFalcon-512、ML-DSA-44 或 XMSS\n\n创建者手续费也走这把钥匙\n铸币和冻结权限不留\n\n发币可以走\nMeteora\nRaydium…",
+     "text_en": "",
+     "url": "https://x.com/kongxairdrop/status/2137356639418335604"
     }
    ]
   },
@@ -56510,7 +56523,7 @@
   {
    "slug": "flying-tesla",
    "name": "Flying Tesla",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Flying%20Tesla",
    "official_handle": "",
@@ -56543,6 +56556,43 @@
      "url": "https://x.com/_mlnbro/status/2137341478448071029"
     }
    ]
+  },
+  {
+   "slug": "ugr",
+   "name": "UGR",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=UGR",
+   "official_handle": "",
+   "ticker": "$UGR",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-28T09:48:37+08:00",
+   "last_seen_iso": "2026-12-28T09:48:37+08:00",
+   "summary": "高风险：UGR 为前天经 Pump.fun 发行的 Meme 币，开发者发行时买下 99.91% 筹码并分至 2000 个钱包推高市值至 16.2 亿美元，今日凌晨仅卖出约 107.5 万枚即暴跌 80%，99.75% 筹码仍集中在开发者手中，市值严重失真、切勿追高接盘。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "余烬",
+     "id": "@EmberCN"
+    }
+   ],
+   "tags": [
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006089",
+     "who_name": "余烬",
+     "who_id": "@EmberCN",
+     "time": "2026-12-28T09:48:37+08:00",
+     "text_zh": "一个前天通过 Pump.fun 发行的 Meme 币 $UGR，开发者在代币发行时就买下了 99.91% 的筹码，把市值推到了最高 $16.2 亿。\n今天凌晨，他仅卖出 107.5 万枚 UGR 换成 1.1 万枚 SOL ($67 万)，就让 UGR 暴跌了 80%。\n\n◎12/26，开发者在创建代币的同时花费约 86 SOL 买光了内盘的 7.931 亿枚 UGR。紧接着在同一区块内又花费 20,001 SOL 买走了 PumpSwap 池中绝大部分剩余筹码。随后将近 10 亿枚 UGR 拆分至 2,000 个钱包，每个钱包约 50 万枚，只有不到千分之二的筹码在池子里参与定价。\n\n◎今天凌晨，开发者的分仓钱包卖出了约 107.5 万枚 UGR 换成 1.1 万枚 SOL ($67 万)，币价暴跌约 80%。\n暴跌后的 UGR 的市值仍有 $2.85 亿，因为 99.75% 的筹码仍集中在开发者手上的 2,000 个钱包里。\n\n开发者地址：solscan.io/account/3sb6NS…\n\n--------------------------------------------------------------------------\n#Bitget 来了就是VIP！Crypto、美股、CFD，全球先机一站布局",
+     "text_en": "",
+     "url": "https://x.com/EmberCN/status/2137365059341017569"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -56558,7 +56608,7 @@
     "slug": "bunker",
     "name": "Bunker",
     "archetype": "whitelist · early",
-    "focus_question": "Bunker 第9次提及：Solana 后量子代币发行平台，项目方密钥用 Falcon-512、ML-DSA-44、XMSS 后量子签名替代传统方案，手续费提取绑定抗量子密钥，并接入 IBM 与 Rigetti 真实量子硬件作随机数熵源；Bunker Pass 限量1000张、每张0.9 SOL，持有者分平台收入10%，前800名拿预售白单、前300名预售额度额外加20%。"
+    "focus_question": "Bunker 第10次提及：Solana 后量子发币台 @BunkerPQC，创建者账户只认 Falcon-512、ML-DSA-44 或 XMSS 后量子签名，手续费提取也走该钥匙，不留铸币与冻结权限，发币可走 Meteora、Raydium 等（原文截断）；未给 CA。"
    },
    {
     "slug": "scrapcage",
@@ -56568,9 +56618,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：meow、unx.zone、Pressink、Flying Tesla",
+   "今日新上站项目：meow、unx.zone、Pressink、Flying Tesla、UGR",
    "当前热度最高：Pixel Bonds（指数 29，13 次提及）",
-   "雷达累计追踪 892 个项目、3059 次有效提及（快照 2026-12-28 08:26）"
+   "雷达累计追踪 893 个项目、3061 次有效提及（快照 2026-12-28 09:52）"
   ]
  }
 }
