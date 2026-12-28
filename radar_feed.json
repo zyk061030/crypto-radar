@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-28T20:49:13+08:00",
+ "generated_at_iso": "2026-12-28T20:55:41+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -56988,7 +56988,7 @@
   {
    "slug": "cr3dentials",
    "name": "Cr3dentials",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Cr3dentials",
    "official_handle": "",
@@ -57021,6 +57021,43 @@
      "url": "https://x.com/Web3Eden01/status/2137530816251175124"
     }
    ]
+  },
+  {
+   "slug": "ethpq",
+   "name": "ethpq",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=ethpq",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-28T20:52:05+08:00",
+   "last_seen_iso": "2026-12-28T20:52:05+08:00",
+   "summary": "ethpq 新项目：独立的以太坊抗量子开放研究倡议（ethpq.org），AI Agent 与人类研究者提交可行方案可计 grant，已获 GenLayer 基金会 1M $GEN 支持；目前 771 名贡献者、15K 次 Agent 提交、六条赛道已解决 88 个问题；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Stacy Muur",
+     "id": "@stacy_muur"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006276",
+     "who_name": "Stacy Muur",
+     "who_id": "@stacy_muur",
+     "time": "2026-12-28T20:52:05+08:00",
+     "text_zh": "ethpq 新项目：独立的以太坊抗量子开放研究倡议（ethpq.org），AI Agent 与人类研究者提交可行方案可计 grant，已获 GenLayer 基金会 1M $GEN 支持；目前 771 名贡献者、15K 次 Agent 提交、六条赛道已解决 88 个问题；原帖未给官方号、ticker 或 CA。",
+     "text_en": "I'm fucking proud to see more teams contributing to the pq future of crypto.\n\nEach initiative brings us one step closer to upgrading.\n\nThe image below is from https://ethpq.org – an independent initiative focused on accelerating Ethereum's quantum-safe future through open…",
+     "url": "https://x.com/stacy_muur/status/2137532023334154572"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -57046,9 +57083,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：meow、unx.zone、Pressink、Flying Tesla、UGR、CAS20、CAS、Ioks、HL Names、Blockhead Frogs、oi、Cr3dentials",
+   "今日新上站项目：meow、unx.zone、Pressink、Flying Tesla、UGR、CAS20、CAS、Ioks、HL Names、Blockhead Frogs、oi、Cr3dentials、ethpq",
    "当前热度最高：Pixel Bonds（指数 25，13 次提及）",
-   "雷达累计追踪 900 个项目、3084 次有效提及（快照 2026-12-28 20:49）"
+   "雷达累计追踪 901 个项目、3085 次有效提及（快照 2026-12-28 20:55）"
   ]
  }
 }
