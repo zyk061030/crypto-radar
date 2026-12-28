@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-28T21:08:59+08:00",
+ "generated_at_iso": "2026-12-29T00:06:22+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -4244,7 +4244,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x0a2679F3f817C54809Ea6F9Dc74A301d114B084f",
-   "score": 6,
+   "score": 3,
    "mentions": 5,
    "authors": 4,
    "first_seen_iso": "2026-12-06T22:10:16+08:00",
@@ -33308,7 +33308,7 @@
    "official_handle": "@IThinkItsArt",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 11,
    "authors": 5,
    "first_seen_iso": "2026-11-09T14:07:00+08:00",
@@ -38500,7 +38500,7 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 52,
    "authors": 15,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
@@ -39929,7 +39929,7 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 15,
+   "score": 14,
    "mentions": 50,
    "authors": 15,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
@@ -51727,7 +51727,7 @@
    "official_handle": "@BadgerRGB",
    "ticker": null,
    "ca": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
-   "score": 15,
+   "score": 14,
    "mentions": 17,
    "authors": 10,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
@@ -54856,12 +54856,12 @@
    "official_handle": "",
    "ticker": "$BUNKER",
    "ca": null,
-   "score": 18,
-   "mentions": 10,
-   "authors": 8,
+   "score": 21,
+   "mentions": 11,
+   "authors": 9,
    "first_seen_iso": "2026-12-25T06:09:23+08:00",
-   "last_seen_iso": "2026-12-28T09:15:09+08:00",
-   "summary": "Bunker 第10次提及：Solana 后量子发币台 @BunkerPQC，创建者账户只认 Falcon-512、ML-DSA-44 或 XMSS 后量子签名，手续费提取也走该钥匙，不留铸币与冻结权限，发币可走 Meteora、Raydium 等（原文截断）；未给 CA。累计 10 次提及、8 人提及。",
+   "last_seen_iso": "2026-12-28T21:30:04+08:00",
+   "summary": "Bunker 第11次提及：Solana 抗量子加密发射平台 @BunkerPQC，发币可用 IBM 等真实量子计算机生成随机种子，并以 Falcon-512、ML-DSA 等后量子签名保护创建者权限与手续费收益，每次发行带可查种子来源与设备信息的凭证，另做量子 NFT 与可用 SOL 付费的量子计算服务；$BUNKER 接下来在 @SolRocketPad 预售（入口 solrocket.io，本帖未给日期），官方尚未发币、链上已有同名币注意别买错，未给 CA。累计 11 次提及、9 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -54894,6 +54894,10 @@
     {
      "name": "Kong",
      "id": "@kongxairdrop"
+    },
+    {
+     "name": "流星",
+     "id": "@0xliuxing"
     }
    ],
    "tags": [
@@ -54992,6 +54996,15 @@
      "text_zh": "看了个 Solana 上的后量子发币台\n@BunkerPQC\n\n现在大部分钱包都是 Ed25519\n以后量子计算机要是够强\n这种私钥就可能被推出来\n\n它的做法是\n发币的创建者账户，从第一笔开始\n就只认后量子签名\nFalcon-512、ML-DSA-44 或 XMSS\n\n创建者手续费也走这把钥匙\n铸币和冻结权限不留\n\n发币可以走\nMeteora\nRaydium…",
      "text_en": "",
      "url": "https://x.com/kongxairdrop/status/2137356639418335604"
+    },
+    {
+     "id": "tg-978006289",
+     "who_name": "流星",
+     "who_id": "@0xliuxing",
+     "time": "2026-12-28T21:30:04+08:00",
+     "text_zh": "Solana 上又出了一个做抗量子加密的发射平台 @BunkerPQC\n\n简单看了下他们的技术 跟普通的发射平台有点区别\n\n发币的时候可以用 IBM 等真实量子计算机生成随机种子 同时引入 Falcon-512、ML-DSA 等后量子签名算法来保护创建者的权限和手续费收益\n\n每次发行还有对应的凭证 可以查看随机种子的来源和设备信息\n\n除了发币还在做量子 NFT 和量子计算服务 可以直接用 SOL 支付算力费用\n\n接下来 $BUNKER 会在 @SolRocketPad 进行预售\n\n目前官方还没发币 链上已经有同名的了 注意别买错\n\nsolrocket.io",
+     "text_en": "",
+     "url": "https://x.com/0xliuxing/status/2137541587500732559"
     }
    ]
   },
@@ -55513,7 +55526,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb",
-   "score": 10,
+   "score": 9,
    "mentions": 4,
    "authors": 3,
    "first_seen_iso": "2026-12-25T21:18:01+08:00",
@@ -57121,7 +57134,7 @@
   {
    "slug": "inkgoons",
    "name": "inkgoons",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=inkgoons",
    "official_handle": "",
@@ -57155,10 +57168,48 @@
      "url": "https://x.com/Big_Ohms_/status/2137535787679764789"
     }
    ]
+  },
+  {
+   "slug": "ok",
+   "name": "钻在OK",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=钻在OK",
+   "official_handle": "",
+   "ticker": null,
+   "ca": "0x19b33db47edb435bb6503f2fdf1181743928f204",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-29T00:04:11+08:00",
+   "last_seen_iso": "2026-12-29T00:04:11+08:00",
+   "summary": "钻在OK：借 OK 官方社区群与「钻石手」口号叙事的新 meme 代币，博主给出合约地址，称目前 1 群 200 人、后续扩群；原帖未给官方号与 ticker，高波动 meme，参与前须经官方渠道核对 CA，谨防仿冒。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "就叫19",
+     "id": "@nineteen_888"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006319",
+     "who_name": "就叫19",
+     "who_id": "@nineteen_888",
+     "time": "2026-12-29T00:04:11+08:00",
+     "text_zh": "很多人都不知道这个群是干嘛的。\n\nOK 的社区人员拉的群，也就是官方的群。\n\n官方的群又叫这么一个名字。这不是天然的角度吗？\n\n别的链在 PVP，我们在当钻石手。 #钻在OK\n\n现在是 1 群 200 人，如果我们有 5 个群，10 个群呢？\n\n记住我们的口号 #钻在OK #钻在OK #钻在OK\n\n0x19b33db47edb435bb6503f2fdf1181743928f204",
+     "text_en": "",
+     "url": "https://x.com/nineteen_888/status/2137580373823627345"
+    }
+   ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/28",
+  "date": "2026/12/29",
   "top3_focus": [
    {
     "slug": "pixel-bonds",
@@ -57170,7 +57221,7 @@
     "slug": "bunker",
     "name": "Bunker",
     "archetype": "whitelist · early",
-    "focus_question": "Bunker 第10次提及：Solana 后量子发币台 @BunkerPQC，创建者账户只认 Falcon-512、ML-DSA-44 或 XMSS 后量子签名，手续费提取也走该钥匙，不留铸币与冻结权限，发币可走 Meteora、Raydium 等（原文截断）；未给 CA。"
+    "focus_question": "Bunker 第11次提及：Solana 抗量子加密发射平台 @BunkerPQC，发币可用 IBM 等真实量子计算机生成随机种子，并以 Falcon-512、ML-DSA 等后量子签名保护创建者权限与手续费收益，每次发行带可查种子来源与设备信息的凭证，另做量子 NFT 与可用 SOL 付费的量子计算服务；$BUNKER 接下来在 @SolRocketPad 预售（入口 solrocket.io，本帖未给日期），官方尚未发币、链上已有同名币注意别买错，未给 CA。"
    },
    {
     "slug": "rgbhorse",
@@ -57180,9 +57231,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：meow、unx.zone、Pressink、Flying Tesla、UGR、CAS20、CAS、Ioks、HL Names、Blockhead Frogs、oi、Cr3dentials、ethpq、InkOS、inkgoons",
+   "今日新上站项目：钻在OK",
    "当前热度最高：Pixel Bonds（指数 25，13 次提及）",
-   "雷达累计追踪 903 个项目、3089 次有效提及（快照 2026-12-28 21:08）"
+   "雷达累计追踪 904 个项目、3091 次有效提及（快照 2026-12-29 00:06）"
   ]
  }
 }
