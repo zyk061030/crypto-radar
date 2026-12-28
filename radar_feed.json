@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-28T16:33:14+08:00",
+ "generated_at_iso": "2026-12-28T16:40:25+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -56818,7 +56818,7 @@
   {
    "slug": "ioks",
    "name": "Ioks",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Ioks",
    "official_handle": "",
@@ -56851,6 +56851,42 @@
      "url": "https://x.com/zx23884486/status/2137466630238269861"
     }
    ]
+  },
+  {
+   "slug": "hl-names",
+   "name": "HL Names",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=HL%20Names",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-28T16:38:57+08:00",
+   "last_seen_iso": "2026-12-28T16:38:57+08:00",
+   "summary": "HL Names 的 .hl 域名赠送本周仍开放，入口 gift.hlnames.xyz，可把 .hl 名字作为礼物送给朋友；未给官方号、ticker 或 CA，参与前先核对官方渠道。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
+    }
+   ],
+   "tags": [
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006207",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-28T16:38:57+08:00",
+     "text_zh": "HL Names 的 .hl 域名赠送本周仍开放，入口 gift.hlnames.xyz，可把 .hl 名字作为礼物送给朋友；未给官方号、ticker 或 CA，参与前先核对官方渠道。",
+     "text_en": "🎄 Christmas may be over, but the season of giving isn't!\n\n.hl name gifting is still available all week.\n\nSurprise a friend with a belated Christmas gift: https://gift.hlnames.xyz",
+     "url": "https://x.com/0xdonchuks/status/2137468324036374661"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -56876,9 +56912,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：meow、unx.zone、Pressink、Flying Tesla、UGR、CAS20、CAS、Ioks",
+   "今日新上站项目：meow、unx.zone、Pressink、Flying Tesla、UGR、CAS20、CAS、Ioks、HL Names",
    "当前热度最高：Pixel Bonds（指数 29，13 次提及）",
-   "雷达累计追踪 896 个项目、3078 次有效提及（快照 2026-12-28 16:33）"
+   "雷达累计追踪 897 个项目、3079 次有效提及（快照 2026-12-28 16:40）"
   ]
  }
 }
