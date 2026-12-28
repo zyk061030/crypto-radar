@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-28T16:13:12+08:00",
+ "generated_at_iso": "2026-12-28T16:33:14+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -10114,12 +10114,12 @@
    "official_handle": "@ama_protocol",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 5,
+   "score": 4,
+   "mentions": 6,
    "authors": 4,
    "first_seen_iso": "2026-12-02T10:43:00+08:00",
-   "last_seen_iso": "2026-12-28T15:04:53+08:00",
-   "summary": "The Wolf Gang 是新项目：The Wolf Gang（Amadeus Protocol 出品）以太坊免费 mint，3000 只狼，白名单入口 whitelist.ama.one，参与方式为扮演交易机器人。lightdyk（@lightdyk）12/02 10:43 转推 indak88 原帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol（Amadeus Protocol，原帖点名），卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/02 23:43 第 2 次提及（新提及者）：转推介绍 The Wolf Gang，以太坊免费 mint，3000 只狼、莫扎特灵感，参与方式为扮演交易机器人帮人类赚钱。K ∆F I（@kafisayz）12/09 12:23 第 3 次提及：披露效用玩法——玩家使用 Amadeus 计算与社区成员对弈交易，在安全环境中亏损、学习并与真人对局。累计 3 次提及、2 人提及。The Wolf Gang 第 5 次提及：二姐为自己的 Wolfgang 拉支持，号召在任意处发帖或回复请 @ama_protocol 给 @erjie22 一轮免费回合，属白名单模拟交易参与动作，官方号 @ama_protocol。",
+   "last_seen_iso": "2026-12-28T16:28:45+08:00",
+   "summary": "The Wolf Gang 是新项目：The Wolf Gang（Amadeus Protocol 出品）以太坊免费 mint，3000 只狼，白名单入口 whitelist.ama.one，参与方式为扮演交易机器人。lightdyk（@lightdyk）12/02 10:43 转推 indak88 原帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol（Amadeus Protocol，原帖点名），卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/02 23:43 第 2 次提及（新提及者）：转推介绍 The Wolf Gang，以太坊免费 mint，3000 只狼、莫扎特灵感，参与方式为扮演交易机器人帮人类赚钱。K ∆F I（@kafisayz）12/09 12:23 第 3 次提及：披露效用玩法——玩家使用 Amadeus 计算与社区成员对弈交易，在安全环境中亏损、学习并与真人对局。累计 3 次提及、2 人提及。The Wolf Gang 第 6 次提及（官方号 @ama_protocol）：声誉榜前 500 名稳占免费白名单名额，另一通道 whitelist.ama.one 登录 X 玩模拟交易申请白名单；每日领免费礼物与积分直至 1 月 3 日（amahub.ama.one/airdrop），贡献榜每周写 1-2 篇原创体验帖可冲 5 万美元 AMA 奖池。博主估白名单值 100-400 美元为个人估算、非官方承诺。",
    "handles": [
     {
      "name": "lightdyk",
@@ -10187,6 +10187,15 @@
      "text_zh": "The Wolf Gang 第 5 次提及：二姐为自己的 Wolfgang 拉支持，号召在任意处发帖或回复请 @ama_protocol 给 @erjie22 一轮免费回合，属白名单模拟交易参与动作，官方号 @ama_protocol。",
      "text_en": "Who's backing my Wolfgang? Post or reply anywhere with \"Hey @ama_protocol give @erjie22 a free round\" 🐺",
      "url": "https://x.com/erjie22/status/2137444654790611206"
+    },
+    {
+     "id": "tg-978006198",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-28T16:28:45+08:00",
+     "text_zh": "我算了一下，这个白单肯定值钱，应该大概率值个 100～400 美元，所以今天下午认真研究了一下。\n\n但是挺不好拿的，声誉榜前 500 名能稳占一个 Wolf Gang 免费白单名额。\n\n我8000名， 冲进前 500 基本不现实了，所以这条路直接放弃了。\n\n我想拿它的白单，只能走官方的另一条独立的免费白单通道，去官方白单页 whitelist.ama.one。\n\n登录 X 玩一个免费的“模拟交易小游戏”（扮演 AI 狼帮你的虚拟人类赚钱）来申请白名单要实际得多！\n\n刚开始不会上来就亏-$21,623， 最后拿到+$64,881、信任度 100%，这个成绩在白单候选池里应该可以了吧！\n\n反正把能做的都做了，剩下的每天顺手点开领一下免费礼物和积分白嫖就行，一直到 1 月 3 日。amahub.ama.one/airdrop\n\n它还有个贡献榜，我看好多人在参加这个。\n\n贡献榜的话，想顺带冲 5 万美元 $AMA 奖池的话，之后每周写 1～2 篇关于 @ama_protocol 原创体验帖即可参加。",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2137465759261757835"
     }
    ]
   },
@@ -56771,7 +56780,7 @@
   {
    "slug": "cas",
    "name": "CAS",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=CAS",
    "official_handle": "",
@@ -56805,6 +56814,43 @@
      "url": "https://x.com/nineteen_888/status/2137461652295717164"
     }
    ]
+  },
+  {
+   "slug": "ioks",
+   "name": "Ioks",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Ioks",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-28T16:32:16+08:00",
+   "last_seen_iso": "2026-12-28T16:32:16+08:00",
+   "summary": "Ioks 空投申请已开放，入口 ioks.ink，原帖称即将关闭、需尽快填写；未给官方号、ticker 或 CA，申请前先核对官方渠道。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Asahi |🚢EarnList OG",
+     "id": "@zx23884486"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006201",
+     "who_name": "Asahi |🚢EarnList OG",
+     "who_id": "@zx23884486",
+     "time": "2026-12-28T16:32:16+08:00",
+     "text_zh": "Ioks 空投申请已开放，入口 ioks.ink，原帖称即将关闭、需尽快填写；未给官方号、ticker 或 CA，申请前先核对官方渠道。",
+     "text_en": "Ioks AIRDROP application:  \n\nhttps://www.ioks.ink/\n\nFill it fast, closing soon...",
+     "url": "https://x.com/zx23884486/status/2137466630238269861"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -56830,9 +56876,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：meow、unx.zone、Pressink、Flying Tesla、UGR、CAS20、CAS",
+   "今日新上站项目：meow、unx.zone、Pressink、Flying Tesla、UGR、CAS20、CAS、Ioks",
    "当前热度最高：Pixel Bonds（指数 29，13 次提及）",
-   "雷达累计追踪 895 个项目、3076 次有效提及（快照 2026-12-28 16:13）"
+   "雷达累计追踪 896 个项目、3078 次有效提及（快照 2026-12-28 16:33）"
   ]
  }
 }
