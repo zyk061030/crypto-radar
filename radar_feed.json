@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-29T01:24:02+08:00",
+ "generated_at_iso": "2026-12-29T02:21:40+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -51084,7 +51084,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 13,
+   "score": 10,
    "mentions": 7,
    "authors": 6,
    "first_seen_iso": "2026-12-21T20:01:08+08:00",
@@ -57210,7 +57210,7 @@
   {
    "slug": "squbits",
    "name": "Squbits",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Squbits",
    "official_handle": "",
@@ -57243,6 +57243,44 @@
      "url": "https://x.com/jonze100/status/2137599483265331704"
     }
    ]
+  },
+  {
+   "slug": "axolotlrhd",
+   "name": "Axolotlrhd",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Axolotlrhd",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-29T02:19:17+08:00",
+   "last_seen_iso": "2026-12-29T02:19:17+08:00",
+   "summary": "Axolotlrhd 免费 mint GTD 保底白名单留地址活动：原帖称 10 分钟内留 EVM 地址并转发即可参与，官方号 @Axolotlrhd；原帖未给 ticker、CA、mint 入口与明确截止，参与前须经官方号核对入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "lightdyk",
+     "id": "@indak88"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006345",
+     "who_name": "lightdyk",
+     "who_id": "@indak88",
+     "time": "2026-12-29T02:19:17+08:00",
+     "text_zh": "Axolotlrhd 免费 mint GTD 保底白名单留地址活动：原帖称 10 分钟内留 EVM 地址并转发即可参与，官方号 @Axolotlrhd；原帖未给 ticker、CA、mint 入口与明确截止，参与前须经官方号核对入口。",
+     "text_en": "10mins\n\nFree mint GTD For @Axolotlrhd \n\nDrop Evm + RT",
+     "url": "https://x.com/indak88/status/2137614370188439567"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -57268,9 +57306,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：钻在OK、Squbits",
+   "今日新上站项目：钻在OK、Squbits、Axolotlrhd",
    "当前热度最高：Pixel Bonds（指数 25，13 次提及）",
-   "雷达累计追踪 905 个项目、3092 次有效提及（快照 2026-12-29 01:24）"
+   "雷达累计追踪 906 个项目、3093 次有效提及（快照 2026-12-29 02:21）"
   ]
  }
 }
