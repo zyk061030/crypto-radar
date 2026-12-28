@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-29T00:06:22+08:00",
+ "generated_at_iso": "2026-12-29T01:24:02+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -57172,7 +57172,7 @@
   {
    "slug": "ok",
    "name": "钻在OK",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=钻在OK",
    "official_handle": "",
@@ -57206,6 +57206,43 @@
      "url": "https://x.com/nineteen_888/status/2137580373823627345"
     }
    ]
+  },
+  {
+   "slug": "squbits",
+   "name": "Squbits",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Squbits",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-29T01:20:07+08:00",
+   "last_seen_iso": "2026-12-29T01:20:07+08:00",
+   "summary": "Squbits 为带稀有度（uncommon/epic）的 mint 项目，博主 jonze100 已铸 2 个、卖出 1 个得 15 美元并保留 epic，可私信索取 mint 指南；原帖未给官方号、ticker、CA 或入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "jonze.",
+     "id": "@jonze100"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006334",
+     "who_name": "jonze.",
+     "who_id": "@jonze100",
+     "time": "2026-12-29T01:20:07+08:00",
+     "text_zh": "Squbits 为带稀有度（uncommon/epic）的 mint 项目，博主 jonze100 已铸 2 个、卖出 1 个得 15 美元并保留 epic，可私信索取 mint 指南；原帖未给官方号、ticker、CA 或入口。",
+     "text_en": "minted 2 Squbits\n\n1 uncommon and 1 epic.\n\nsold one for $15. keeping the epic.\n\nif you need help, i can send you my mint guide.",
+     "url": "https://x.com/jonze100/status/2137599483265331704"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -57231,9 +57268,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：钻在OK",
+   "今日新上站项目：钻在OK、Squbits",
    "当前热度最高：Pixel Bonds（指数 25，13 次提及）",
-   "雷达累计追踪 904 个项目、3091 次有效提及（快照 2026-12-29 00:06）"
+   "雷达累计追踪 905 个项目、3092 次有效提及（快照 2026-12-29 01:24）"
   ]
  }
 }
