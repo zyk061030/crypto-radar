@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-29T07:00:15+08:00",
+ "generated_at_iso": "2026-12-29T07:13:20+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -46432,7 +46432,7 @@
    "official_handle": "",
    "ticker": "$KYN",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-15T11:34:01+08:00",
@@ -57383,7 +57383,7 @@
   {
    "slug": "layerz",
    "name": "LayerZ",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=LayerZ",
    "official_handle": "",
@@ -57416,6 +57416,43 @@
      "url": "https://x.com/8x8x8_x/status/2137684151583347168"
     }
    ]
+  },
+  {
+   "slug": "asc",
+   "name": "ASC",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=ASC",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-29T07:09:10+08:00",
+   "last_seen_iso": "2026-12-29T07:09:10+08:00",
+   "summary": "ASC 新项目首提：Chuk$ 转推称新 ASC collection 每件都会升级，现开放留 ETH 钱包抢名额、名额很少，原帖未给官方号、ticker 或 CA，参与前须经官方渠道核对、勿向陌生私信交助记词。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@0xdonchuks"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006371",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-29T07:09:10+08:00",
+     "text_zh": "ASC 新项目首提：Chuk$ 转推称新 ASC collection 每件都会升级，现开放留 ETH 钱包抢名额、名额很少，原帖未给官方号、ticker 或 CA，参与前须经官方渠道核对、勿向陌生私信交助记词。",
+     "text_en": "good morning club\n\nevery piece of the new ASC collection will be upgraded and treated like never before\n\ndrop your ETH wallet, spots are really limited",
+     "url": "https://x.com/0xdonchuks/status/2137687317083038039"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -57441,9 +57478,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：钻在OK、Squbits、Axolotlrhd、LayerZ",
+   "今日新上站项目：钻在OK、Squbits、Axolotlrhd、LayerZ、ASC",
    "当前热度最高：Pixel Bonds（指数 24，13 次提及）",
-   "雷达累计追踪 907 个项目、3104 次有效提及（快照 2026-12-29 07:00）"
+   "雷达累计追踪 908 个项目、3105 次有效提及（快照 2026-12-29 07:13）"
   ]
  }
 }
