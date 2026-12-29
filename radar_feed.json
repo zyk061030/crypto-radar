@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-29T08:26:58+08:00",
+ "generated_at_iso": "2026-12-29T09:42:46+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -4275,7 +4275,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x0a2679F3f817C54809Ea6F9Dc74A301d114B084f",
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 4,
    "first_seen_iso": "2026-12-06T22:10:16+08:00",
@@ -47806,7 +47806,7 @@
    "official_handle": "",
    "ticker": "$XMF",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-12-17T09:21:06+08:00",
@@ -48111,7 +48111,7 @@
    "official_handle": "@inkonchain",
    "ticker": "$INK",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 6,
    "first_seen_iso": "2026-12-17T16:45:02+08:00",
@@ -57600,7 +57600,7 @@
   {
    "slug": "runinai",
    "name": "RuninAI",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=RuninAI",
    "official_handle": "",
@@ -57635,6 +57635,44 @@
      "url": "https://x.com/_mlnbro/status/2137704102285242368"
     }
    ]
+  },
+  {
+   "slug": "pink",
+   "name": "Pink",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Pink",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-29T09:38:17+08:00",
+   "last_seen_iso": "2026-12-29T09:38:17+08:00",
+   "summary": "Pink 是 Ink 链（@inkonchain）上的 1111 朵 flowers 收藏，666 个免费名额（333 个白名单免费 + 333 个 Ink 头部钱包免费），白名单表 pinkonink.xyz/whitelist 已开放；官方号见同博主紧随帖 @pinksonink，原帖未给 ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "frank",
+     "id": "@Gunzvzz"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006401",
+     "who_name": "frank",
+     "who_id": "@Gunzvzz",
+     "time": "2026-12-29T09:38:17+08:00",
+     "text_zh": "Pink 是 Ink 链（@inkonchain）上的 1111 朵 flowers 收藏，666 个免费名额（333 个白名单免费 + 333 个 Ink 头部钱包免费），白名单表 pinkonink.xyz/whitelist 已开放；官方号见同博主紧随帖 @pinksonink，原帖未给 ticker 或 CA。",
+     "text_en": "1111 flowers on @inkonchain \n\n333  WL (Free)\n333  top Ink wallets (Free)\n\nWl form: https://pinkonink.xyz/whitelist",
+     "url": "https://x.com/Gunzvzz/status/2137724844590719046"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -57660,9 +57698,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：钻在OK、Squbits、Axolotlrhd、LayerZ、ASC、Inkdrop、RuninAI",
+   "今日新上站项目：钻在OK、Squbits、Axolotlrhd、LayerZ、ASC、Inkdrop、RuninAI、Pink",
    "当前热度最高：Bunker（指数 21，11 次提及）",
-   "雷达累计追踪 911 个项目、3115 次有效提及（快照 2026-12-29 08:26）"
+   "雷达累计追踪 912 个项目、3116 次有效提及（快照 2026-12-29 09:42）"
   ]
  }
 }
