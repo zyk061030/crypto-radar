@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-29T21:18:50+08:00",
+ "generated_at_iso": "2026-12-29T22:01:16+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -33094,12 +33094,12 @@
    "official_handle": "@paboxoxyz",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 8,
+   "score": 3,
+   "mentions": 9,
    "authors": 3,
    "first_seen_iso": "2026-11-09T21:05:41+08:00",
-   "last_seen_iso": "2026-11-21T23:15:24+08:00",
-   "summary": "Paboxo 是新借贷协议：可把 Uniswap 股票 LP 作抵押借 USDG，LP 在借出期间继续赚交易费；已支持 NVDA/USDG（Uniswap v3）与 SPY/USDG（Uniswap v4），更多交易对即将公布。Eli5DeFi（@Eli5defi）11/9 21:05 转推首提挖出（第 1 次提及）。Eli5DeFi 11/13 20:59 第 2 次提及：无需切换到 Uniswap 前端，即可在 Paboxo 上创建 LP 借 USDG，一站式完成；该帖点名官方账号 @paboxoxyz。Eli5DeFi 11/13 23:19 第 3 次提及：新增 $GOOGL/$AMD/$QQQ 股票代币作抵押借 USDG、无需卖出持仓（$GOOGL/$AMD/$QQQ 是股票代码，不是 Paboxo 的 ticker）。无 ticker / CA。Eli5DeFi 11/18 22:31 第 4 次提及（转推）：Tide × Paboxo 杠杆金库 beta 上线，NVDA/USDG LP 头寸作抵押借 USDG、市价下方追加流动性，目标杠杆 1.4 倍、由 Tide 的 agent 管理；Tide 为合作方，不另立项。Cheeezzyyyy（@0xCheeezzyyyy）11/19 07:47 第 5 次提及（新提及者，转推 The Daily Degen 日报）：首次披露新上 DefiLlama、归类为 Robinhood Chain 借贷协议，官方 bio 明示 No token yet（尚无代币）。Eli5DeFi 11/19 22:58 第 6 次提及（转推）：首次披露单任务权限机制——已用 NVDA/USDG LP 头寸抵押借 USDG 的用户，可授权 agent 只做调整 LP 价格区间这一件事、不给更广权限。Eli5DeFi 11/21 20:03 第 7 次提及（转推）：新增 AAPL/USDG、GOOGL/USDG、SPCX/USDG 三组 Uniswap LP 头寸作抵押借 USDG，无需从 Uniswap 撤流动性。Eli5DeFi 11/21 23:15 第 8 次提及（转推）：杠杆 $NVDA 试点在股市休市期间暂停借贷与清算（约周五 20:00 到周日 20:00 ET），因代币化股票有周末缺口、周五看似安全的头寸重开时可能越线，agent 杠杆目标 1.4×、永不超过 1.6×。累计 8 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-29T21:41:05+08:00",
+   "summary": "Paboxo 是新借贷协议：可把 Uniswap 股票 LP 作抵押借 USDG，LP 在借出期间继续赚交易费；已支持 NVDA/USDG（Uniswap v3）与 SPY/USDG（Uniswap v4），更多交易对即将公布。Eli5DeFi（@Eli5defi）11/9 21:05 转推首提挖出（第 1 次提及）。Eli5DeFi 11/13 20:59 第 2 次提及：无需切换到 Uniswap 前端，即可在 Paboxo 上创建 LP 借 USDG，一站式完成；该帖点名官方账号 @paboxoxyz。Eli5DeFi 11/13 23:19 第 3 次提及：新增 $GOOGL/$AMD/$QQQ 股票代币作抵押借 USDG、无需卖出持仓（$GOOGL/$AMD/$QQQ 是股票代码，不是 Paboxo 的 ticker）。无 ticker / CA。Eli5DeFi 11/18 22:31 第 4 次提及（转推）：Tide × Paboxo 杠杆金库 beta 上线，NVDA/USDG LP 头寸作抵押借 USDG、市价下方追加流动性，目标杠杆 1.4 倍、由 Tide 的 agent 管理；Tide 为合作方，不另立项。Cheeezzyyyy（@0xCheeezzyyyy）11/19 07:47 第 5 次提及（新提及者，转推 The Daily Degen 日报）：首次披露新上 DefiLlama、归类为 Robinhood Chain 借贷协议，官方 bio 明示 No token yet（尚无代币）。Eli5DeFi 11/19 22:58 第 6 次提及（转推）：首次披露单任务权限机制——已用 NVDA/USDG LP 头寸抵押借 USDG 的用户，可授权 agent 只做调整 LP 价格区间这一件事、不给更广权限。Eli5DeFi 11/21 20:03 第 7 次提及（转推）：新增 AAPL/USDG、GOOGL/USDG、SPCX/USDG 三组 Uniswap LP 头寸作抵押借 USDG，无需从 Uniswap 撤流动性。Eli5DeFi 11/21 23:15 第 8 次提及（转推）：杠杆 $NVDA 试点在股市休市期间暂停借贷与清算（约周五 20:00 到周日 20:00 ET），因代币化股票有周末缺口、周五看似安全的头寸重开时可能越线，agent 杠杆目标 1.4×、永不超过 1.6×。累计 8 次提及、2 人提及。Paboxo 第 9 次提及：新增 PLTR、GLD、MU、GME 代币及对应 Uniswap LP 头寸作抵押借 USDG，无需卖出代币或撤出 LP。",
    "handles": [
     {
      "name": "Eli5defi",
@@ -33108,6 +33108,10 @@
     {
      "name": "0xCheeezzyyyy",
      "id": ""
+    },
+    {
+     "name": "Eli5DeFi",
+     "id": "@Eli5defi"
     }
    ],
    "tags": [
@@ -33185,6 +33189,15 @@
      "text_zh": "代币化股票有一个 crypto LP 容易忘记的怪癖：周末缺口！\n\n在杠杆 $NVDA 试点中，@paboxoxyz 会在股市休市期间暂停借贷和清算，大致是周五晚上 8 点到周日晚上 8 点（ET）。\n\n一个周五看起来没问题的头寸，重新开盘时可能已经越线了……\n\n这就是为什么 agent 的目标是 1.4×，且永远不会超过 1.6×。\n\nhttps://t.co/LhwNgVdC51",
      "text_en": "Tokenized stocks have one quirk crypto LPs forget: the weekend gap!\n\nOn the leveraged $NVDA pilot, @paboxoxyz pauses borrowing and liquidations while the stock market is closed, roughly Fri 8pm to Sun 8pm ET.\n\nA position that looks fine on Friday can reopen past the line...\n\nThat's why the agent targets 1.4× and never goes above 1.6×\n\nhttps://t.co/LhwNgVdC51",
      "url": "https://x.com/Eli5defi/status/2124159747456680383"
+    },
+    {
+     "id": "tg-978006591",
+     "who_name": "Eli5DeFi",
+     "who_id": "@Eli5defi",
+     "time": "2026-12-29T21:41:05+08:00",
+     "text_zh": "Paboxo 第 9 次提及：新增 PLTR、GLD、MU、GME 代币及对应 Uniswap LP 头寸作抵押借 USDG，无需卖出代币或撤出 LP。",
+     "text_en": "New collateral markets are live on Paboxo!\n\nYou can now use $PLTR, $GLD, $MU, $GME, and Uniswap LP positions in PLTR/USDG, GLD/USDG, MU/USDG, & GME/USDG as collateral to borrow USDG.\n\nNo need to sell your tokens or unwind your LP positions!",
+     "url": "https://x.com/Eli5defi/status/2137906747868373394"
     }
    ]
   },
@@ -33446,12 +33459,12 @@
    "official_handle": "@IThinkItsArt",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 11,
+   "score": 6,
+   "mentions": 12,
    "authors": 5,
    "first_seen_iso": "2026-11-09T14:07:00+08:00",
-   "last_seen_iso": "2026-12-28T15:48:57+08:00",
-   "summary": "IThinkItsArt（@IThinkItsArt）即 ITIA（I Think It's Art）：Genesis 白名单申请还剩 4 天截止（11 月 18 日）；Genesis 总量 1,111、免费 mint、以太坊链、OpenSea，白名单走 ITIAverse 申请。K ∆F I 11/9 14:07 发帖首提挖出（第 1 次提及）：还剩 9 天关闭，已有 620 分。K ∆F I 11/14 14:29 第 2 次提及：只剩 4 天关闭，仍在刷分冲名额（still grinding、still chasing my spot）。K ∆F I（@kafisayz）11/16 14:33 第 3 次提及：Genesis 白名单申请开放（I Think It's OPEN），1111 件、免费 mint、仅限白名单，2026-11-18 截止，经 ITIAverse 申请，入口 https://itiaverse.ithinkitsart.com/drops。官方号 @IThinkItsArt（出自原帖正文）。原帖没给 ticker / CA。lightdyk 11/17 08:34 转推 indak88 第 4 次提及（参与证明）：晒自己的 ITIA 积分、问大家有多少 ITIA Points；Genesis 白名单 11 月 18 日截止、1111 件免费 mint、仅限白名单。K ∆F I（@kafisayz）11/18 12:22 第 5 次提及：ITIAverse Genesis 白名单今天是最后一天申请，1111 件 NFT、无私募、仅限白名单、以太坊免费 mint、将上 OpenSea，入口 https://itiaverse.ithinkitsart.com/drops。lightdyk 12/02 17:08 转推 indak88 第 6 次提及（参与证明）：晒 ITIA 积分与护照兑换经历——积分此前不少，但兑换护照花掉了，自称没兑换能有 800 分、现已不符合资格。LiuXing（@ETH116688）12/02 17:43 第 7 次提及（新提及者）：恭喜中奖的兄弟们；OpenSea mint 细节估计很快公布、已可查资格，总量 11111、先到先得。K ∆F I（@kafisayz）12/02 18:02 第 8 次提及：资格查询器已上线，可查 GTD/FCFS 资格，mint 即将在 OpenSea 上线，总量 11111。Kithe（@kuk47377341）12/02 20:47 第 9 次提及（新提及者）：ITIA NFT 已可查资格，入口 ITIAverse drops（itiaverse.ithinkitsart.com/drops）。累计 9 次提及、4 人提及。IThinkItsArt（ITIA）第 11 次提及：Genesis 铸造剩 1 天，2026-12-29 13:00 UTC（北京时间 21:00）开铸，GTD 761 个、FCFS 239 个名额供 1367 个钱包争夺，地板价未公布。",
+   "last_seen_iso": "2026-12-29T21:52:55+08:00",
+   "summary": "IThinkItsArt（@IThinkItsArt）即 ITIA（I Think It's Art）：Genesis 白名单申请还剩 4 天截止（11 月 18 日）；Genesis 总量 1,111、免费 mint、以太坊链、OpenSea，白名单走 ITIAverse 申请。K ∆F I 11/9 14:07 发帖首提挖出（第 1 次提及）：还剩 9 天关闭，已有 620 分。K ∆F I 11/14 14:29 第 2 次提及：只剩 4 天关闭，仍在刷分冲名额（still grinding、still chasing my spot）。K ∆F I（@kafisayz）11/16 14:33 第 3 次提及：Genesis 白名单申请开放（I Think It's OPEN），1111 件、免费 mint、仅限白名单，2026-11-18 截止，经 ITIAverse 申请，入口 https://itiaverse.ithinkitsart.com/drops。官方号 @IThinkItsArt（出自原帖正文）。原帖没给 ticker / CA。lightdyk 11/17 08:34 转推 indak88 第 4 次提及（参与证明）：晒自己的 ITIA 积分、问大家有多少 ITIA Points；Genesis 白名单 11 月 18 日截止、1111 件免费 mint、仅限白名单。K ∆F I（@kafisayz）11/18 12:22 第 5 次提及：ITIAverse Genesis 白名单今天是最后一天申请，1111 件 NFT、无私募、仅限白名单、以太坊免费 mint、将上 OpenSea，入口 https://itiaverse.ithinkitsart.com/drops。lightdyk 12/02 17:08 转推 indak88 第 6 次提及（参与证明）：晒 ITIA 积分与护照兑换经历——积分此前不少，但兑换护照花掉了，自称没兑换能有 800 分、现已不符合资格。LiuXing（@ETH116688）12/02 17:43 第 7 次提及（新提及者）：恭喜中奖的兄弟们；OpenSea mint 细节估计很快公布、已可查资格，总量 11111、先到先得。K ∆F I（@kafisayz）12/02 18:02 第 8 次提及：资格查询器已上线，可查 GTD/FCFS 资格，mint 即将在 OpenSea 上线，总量 11111。Kithe（@kuk47377341）12/02 20:47 第 9 次提及（新提及者）：ITIA NFT 已可查资格，入口 ITIAverse drops（itiaverse.ithinkitsart.com/drops）。累计 9 次提及、4 人提及。IThinkItsArt（ITIA）第 12 次提及：LiuXing 提醒今晚 OpenSea 上 ITIA Genesis 开铸，博主只有 FCFS 名额；官方号 @IThinkItsArt，无 ticker/CA，铸造前认准官方渠道。",
    "handles": [
     {
      "name": "K ∆F I",
@@ -33578,6 +33591,15 @@
      "text_zh": "IThinkItsArt（ITIA）第 11 次提及：Genesis 铸造剩 1 天，2026-12-29 13:00 UTC（北京时间 21:00）开铸，GTD 761 个、FCFS 239 个名额供 1367 个钱包争夺，地板价未公布。",
      "text_en": "1 day left for ITIA Genesis 👀\n\nGTD 761\nFCFS 239 for 1367 wallets\n\neveryone's asking the same thing\nfp ? 🤔\n\nnobody knows yet, we find out together\nDec 29, 1 PM UTC\n\nyour prediction???",
      "url": "https://x.com/kafisayz/status/2137455745587458111"
+    },
+    {
+     "id": "tg-978006594",
+     "who_name": "LiuXing",
+     "who_id": "@ETH116688",
+     "time": "2026-12-29T21:52:55+08:00",
+     "text_zh": "兄弟们，今晚 @IThinkItsArt 在 OpenSea 上mint\n\nITIA Genesis千万别忘啦！ 我只有FCFS，看有没有机会把",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2137909726528852467"
     }
    ]
   },
@@ -43075,7 +43097,7 @@
   {
    "slug": "index",
    "name": "Index",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Index",
    "official_handle": "",
@@ -55241,7 +55263,7 @@
    "official_handle": "",
    "ticker": "$BUNKER",
    "ca": null,
-   "score": 19,
+   "score": 16,
    "mentions": 12,
    "authors": 9,
    "first_seen_iso": "2026-12-25T06:09:23+08:00",
@@ -58289,7 +58311,7 @@
   {
    "slug": "robineco",
    "name": "RobinEco",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=RobinEco",
    "official_handle": "",
@@ -58322,6 +58344,46 @@
      "url": "https://x.com/Eli5defi/status/2137895443732590965"
     }
    ]
+  },
+  {
+   "slug": "project-923",
+   "name": "量子狗",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=量子狗",
+   "official_handle": "",
+   "ticker": null,
+   "ca": "0x624ef2cda5db6e5c76aafc15ff9f871b57e49999",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-29T21:55:29+08:00",
+   "last_seen_iso": "2026-12-29T21:55:29+08:00",
+   "summary": "高风险：量子狗新项目首提，登陆 X Layer、仅限 OKX 钱包铸造，0.01 OKB 一份、单钱包最大 10 份、满一万份开盘，3% 回购销毁、底池每小时自动燃烧 1%，官网 quantumdog.meme，合约 0x624ef2cda5db6e5c76aafc15ff9f871b57e49999；原帖未给官方号与 ticker，参与前先经官网核对、勿向仿冒页面付款签名。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "vivimoney AI交易分析师 Bluebird🕊️",
+     "id": "@vivimoneya"
+    }
+   ],
+   "tags": [
+    "mint",
+    "CA",
+    "mechanism",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006596",
+     "who_name": "vivimoney AI交易分析师 Bluebird🕊️",
+     "who_id": "@vivimoneya",
+     "time": "2026-12-29T21:55:29+08:00",
+     "text_zh": "#量子狗 #量子猫  \n量子狗今天正式登陆XLayer，我研究完就决定拿一点。仅限OKX钱包铸造，全部铸造产出，是OKX链上的铸造龙一，跟量子猫走同样的后量子时代抗量子路线，属于先锋meme。总量444万亿，0.01OKB一份，单钱包最大10份，满一万份开盘，3%回购销毁，底池每小时自动燃烧1%直到小于66.6万亿。猫狗大战这波来得正是时候，个人强烈推荐有OKX钱包的朋友看看。  \n官网： quantumdog.meme  \n合约：0x624ef2cda5db6e5c76aafc15ff9f871b57e49999",
+     "text_en": "",
+     "url": "https://x.com/vivimoneya/status/2137910374158516596"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -58347,9 +58409,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Index、钻在OK、Squbits、Axolotlrhd、LayerZ、ASC、Inkdrop、RuninAI、Pink、Leadaura、Flashy Chat、2027、MEOWZILLA、Perceptron、GOONS、Vest、F204、FolesterX、RobinEco",
+   "今日新上站项目：Index、钻在OK、Squbits、Axolotlrhd、LayerZ、ASC、Inkdrop、RuninAI、Pink、Leadaura、Flashy Chat、2027、MEOWZILLA、Perceptron、GOONS、Vest、F204、FolesterX、RobinEco、量子狗",
    "当前热度最高：RGBHorse（指数 21，57 次提及）",
-   "雷达累计追踪 923 个项目、3149 次有效提及（快照 2026-12-29 21:18）"
+   "雷达累计追踪 924 个项目、3152 次有效提及（快照 2026-12-29 22:01）"
   ]
  }
 }
