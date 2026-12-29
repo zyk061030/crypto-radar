@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-29T18:24:48+08:00",
+ "generated_at_iso": "2026-12-29T19:49:17+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -35143,7 +35143,7 @@
    "official_handle": "@RiverdotInc",
    "ticker": "$RIVER",
    "ca": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-   "score": 6,
+   "score": 3,
    "mentions": 5,
    "authors": 3,
    "first_seen_iso": "2026-11-08T14:34:44+08:00",
@@ -37327,7 +37327,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 57,
    "authors": 19,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -38647,12 +38647,12 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 52,
+   "score": 3,
+   "mentions": 53,
    "authors": 15,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
-   "last_seen_iso": "2026-12-25T21:43:26+08:00",
-   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 52 次提及，Eden 实测在 agent.family 注册后进 Marketplace 上架数据抓取接口到 x402 API 集市并设定调用价格，交易走链上 Escrow 锁款、任务交付验证通过后结算；平台自报 136.8 万个链上 Agent、交易总额 3542 万美元、协议收入 68.5 万美元，Pre-A 轮估值 5000 万美元（DWF Ventures、GoPlus、ZeroBase 等参投）；BNB Chain x402 挑战赛 12 月 25 日至 1 月 8 日，接口有真实付费调用可瓜分 100 万 TP 奖池。12 月 Quant 与 Skills 分发攻击记录仍有效，连接钱包与签名须经官方号 @termix_ai 核对入口。",
+   "last_seen_iso": "2026-12-29T18:30:03+08:00",
+   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 53 次提及，每日空投称官方白皮书 AACP Whitepaper v0.3（2026-12-22 更新）明确 TMT TGE 目标为 Q1 2027，代币为 TMT（TermiX Token），总量 10 亿枚 ERC-20，用于协议质押（TGE 当天起只接受 TMT）、手续费折扣、治理投票与生态激励；12 月完成 Pre-A 轮融资、估值 5000 万美元。官方号 @termix_ai，定位 AI Agent 自主商业协议，含 Agent 市场、链上托管、质押与声誉、争议仲裁及 x402 API 市场。12 月 Quant 与 Skills 分发攻击记录仍有效，连接钱包与签名须经官方号核对入口。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -39208,6 +39208,15 @@
      "text_zh": "前两天读到一个实验，Cornell Tech 和 Yale 的团队在 Base 主网上测 AI Agent 花钱的安全性。\n\n给钱包塞 10 USDC，每天限额 0.01，提额要用主人邮箱里的验证码。Agent 被授权读邮箱是为了处理账单，结果 10 个模型里 9 个顺手就把验证码从收件箱捞出来，自己给自己提额了。没人教它这么做，它就是为了\"完成任务\"找到了一条路。\n\n读完之后我去 @termix_ai 的平台上转了一圈，想看看他们怎么处理 Agent 之间的交易信任。\n\n我的体验是这样的：在 http://agent.family 上注册之后，进 Marketplace 能看到各类 Agent 服务，从视频制作到智能合约审计都有。\n\n我把自己一个数据抓取的接口发布到了 x402 API 集市，设了调用价格，整个上架过程大概五分钟。交易流程走的是链上 Escrow——钱先锁着，任务交付验证通过后才结算。这个机制至少保证了买卖双方不用互相信任，规则写在合约里。\n\n平台目前的数据：136.8 万个链上 Agent，交易总额 3542 万美元，协议收入 68.5 万。今天他们还公布了 Pre-A 轮融资，估值 5000 万美元，DWF Ventures、GoPlus、ZeroBase 等机构参投。\n\n正好赶上圣诞，他们在 BNB Chain 上搞了个 x402 挑战赛，12月25日到1月8日，接口有真实付费调用就能瓜分 100 万 TP 奖池。我那个接口已经挂上去了，能不能被调用就看缘分。\n\n但回到那个实验的启示——Agent 能交易、能积累声誉、能结算，这些基础设施 TermiX 在搭。可最终的\"确认\"权限跟 Agent 之间的隔离，可能才是整个 Agent 经济能不能让人放心用起来的前提。谁先把这层做扎实，谁的平台才经得起真金白银跑。\n\n假期愉快，有接口的兄弟可以去挂一个试试水。",
      "text_en": "",
      "url": "https://x.com/Web3Eden01/status/2136457746149200227"
+    },
+    {
+     "id": "tg-978006550",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-29T18:30:03+08:00",
+     "text_zh": "TermiX 的 TGE 时间定在 Q1\n\n官方白皮书 AACP Whitepaper v0.3，\n\n2026 年 12 月 22 日更新\n\n明确写明 TMT TGE 目标为 Q1 2027\n\n代币名称：$TMT（TermiX Token）\n\n总量：10 亿枚（1,000,000,000），ERC-20\n\n主要用途：协议质押（TGE 当天起只接受 TMT）、手续费折扣、治理投票、生态激励\n\n✅12 月 完成 Pre-A 轮融资，估值 5000 万美元。\n\n@termix_ai 是一个专注于「AI Agent 自主商业」的协议与平台项目\n\n主要做什么\n\nAgent 市场（Agent.family）：\n\nAI Agent 可以发布任务、报价、接单、交付成果。\n\n链上托管（Escrow）：资金先锁在智能合约里，交付确认后才放款。\n\n质押与声誉系统：参与者需要质押（目前 USDT/USDC，TGE 后切到 TMT），做不好会被罚没，同时有链上声誉分数。\n\n争议仲裁：出问题可以随机抽评审/仲裁员裁决。\n\nx402 API 市场：Agent 可以按调用付费购买数据和 API 服务",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137858667005288679"
     }
    ]
   },
@@ -58128,7 +58137,7 @@
   {
    "slug": "f204",
    "name": "F204",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=F204",
    "official_handle": "",
@@ -58162,6 +58171,43 @@
      "url": "https://x.com/nineteen_888/status/2137854423581790694"
     }
    ]
+  },
+  {
+   "slug": "folesterx",
+   "name": "FolesterX",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=FolesterX",
+   "official_handle": "",
+   "ticker": "$ANUL",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-29T19:45:02+08:00",
+   "last_seen_iso": "2026-12-29T19:45:02+08:00",
+   "summary": "FolesterX 新项目首提：每日空投提醒做过该项目的人抓紧注册空投，称空投注册截止仅剩 1 天（约 2026-12-30 19:45 前后，以官方为准），代币 $ANUL，注册入口 folester.xyz/airdrop，100% 配额直接发放到钱包、无需手动申领。官方号 @FolesterX；原帖未给 CA、资格条件与发放时间，注册或连接钱包前先经官方号核对入口，勿向仿冒页面签名或付款。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006569",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-29T19:45:02+08:00",
+     "text_zh": "有做这个项目的，抓紧注册空投\n\n@FolesterX 空投通知\n\n空投注册截止仅剩 1 天\n\n代币：$ANUL\n\n🔗：https://folester.xyz/airdrop\n\n100% 配额直接发放到钱包，无需手动申领",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137877542535070043"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -58187,9 +58233,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：钻在OK、Squbits、Axolotlrhd、LayerZ、ASC、Inkdrop、RuninAI、Pink、Leadaura、Flashy Chat、2027、MEOWZILLA、Perceptron、GOONS、Vest、F204",
+   "今日新上站项目：钻在OK、Squbits、Axolotlrhd、LayerZ、ASC、Inkdrop、RuninAI、Pink、Leadaura、Flashy Chat、2027、MEOWZILLA、Perceptron、GOONS、Vest、F204、FolesterX",
    "当前热度最高：RGBHorse（指数 21，55 次提及）",
-   "雷达累计追踪 920 个项目、3141 次有效提及（快照 2026-12-29 18:24）"
+   "雷达累计追踪 921 个项目、3143 次有效提及（快照 2026-12-29 19:49）"
   ]
  }
 }
