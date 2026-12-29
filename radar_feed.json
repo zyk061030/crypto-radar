@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-29T16:28:03+08:00",
+ "generated_at_iso": "2026-12-29T18:24:48+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1758,7 +1758,7 @@
    "official_handle": "@Outcomexyz",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 4,
    "authors": 4,
    "first_seen_iso": "2026-12-08T23:54:32+08:00",
@@ -51343,7 +51343,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 11,
+   "score": 8,
    "mentions": 8,
    "authors": 6,
    "first_seen_iso": "2026-12-21T20:01:08+08:00",
@@ -52881,7 +52881,7 @@
    "official_handle": "@Vperp_io",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-23T13:41:35+08:00",
@@ -54879,7 +54879,7 @@
    "official_handle": "",
    "ticker": "$HKT",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-24T16:45:38+08:00",
@@ -55627,12 +55627,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 18,
-   "mentions": 13,
-   "authors": 7,
+   "score": 14,
+   "mentions": 15,
+   "authors": 8,
    "first_seen_iso": "2026-12-25T20:09:14+08:00",
-   "last_seen_iso": "2026-12-28T00:41:46+08:00",
-   "summary": "Pixel Bonds（官方号 @BlockBondETH）第 13 次提及：博主已签署 BLOCKBOND ledger 并晒 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。累计 13 次提及、7 人提及。",
+   "last_seen_iso": "2026-12-29T17:24:43+08:00",
+   "summary": "Pixel Bonds（官方号 @BlockBondETH）第 15 次提及：博主称已帮忙打开 vault、还有第二扇门，mint 定于 12 月 30 日 16:00 UTC（北京时间 12 月 31 日 00:00），入口为 OpenSea 的 blockbond 收藏页；原帖未给 ticker 或 CA。累计 15 次提及、8 人提及。",
    "handles": [
     {
      "name": "lightdyk",
@@ -55661,6 +55661,10 @@
     {
      "name": "0xTenson 美羊羊桑",
      "id": "@Ten1sion"
+    },
+    {
+     "name": "二姐",
+     "id": "@erjie22"
     }
    ],
    "tags": [
@@ -55785,6 +55789,24 @@
      "text_zh": "Pixel Bonds（官方号 @BlockBondETH）第 13 次提及：博主已签署 BLOCKBOND ledger 并晒 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。",
      "text_en": "I signed the BLOCKBOND ledger with @BlockBondETH. Bond code HR8XZ67F\n\n10,000 pixel bonds on Ethereum. Free mint on January 1.\n\nMint page: https://opensea.io/collection/blockbond/overview\nWhitelist: https://blockbond.art/card/owl-bone?ref=BB-TEN1SION",
      "url": "https://x.com/Ten1sion/status/2137227415718096916"
+    },
+    {
+     "id": "tg-978006538",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-29T17:23:27+08:00",
+     "text_zh": "Pixel Bonds（官方号 @BlockBondETH）第 14 次提及：blockbond.art/activity 的 vault 开放至 22:00 UTC，前 200 名得免费 mint 名额、另抽 50 名；原帖未给 ticker 或 CA。",
+     "text_en": "Something is behind this door.\n\nhttps://blockbond.art/activity\n\nThe vault is open until 22:00 UTC. The first 200 get a free mint place, 50 more are drawn.\n\nBuilt by @nikoIaisinclair",
+     "url": "https://x.com/erjie22/status/2137841906579394842"
+    },
+    {
+     "id": "tg-978006539",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-29T17:24:43+08:00",
+     "text_zh": "Pixel Bonds（官方号 @BlockBondETH）第 15 次提及：博主称已帮忙打开 vault、还有第二扇门，mint 定于 12 月 30 日 16:00 UTC（北京时间 12 月 31 日 00:00），入口为 OpenSea 的 blockbond 收藏页；原帖未给 ticker 或 CA。",
+     "text_en": "I helped open the @BlockBondETH vault. There is a second door.\n\nMint: December 30, 16:00 UTC\nhttps://opensea.io/collection/blockbond/overview\n\nBuilt by @nikoIaisinclair",
+     "url": "https://x.com/erjie22/status/2137842235739967866"
     }
    ]
   },
@@ -55797,7 +55819,7 @@
    "official_handle": "",
    "ticker": "$WIRED",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-25T20:57:08+08:00",
@@ -56046,7 +56068,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-26T17:00:08+08:00",
@@ -56083,7 +56105,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-26T17:00:08+08:00",
@@ -56120,7 +56142,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-26T17:00:08+08:00",
@@ -56157,7 +56179,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-26T17:00:08+08:00",
@@ -56195,7 +56217,7 @@
    "official_handle": "",
    "ticker": "$SENTRY",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-26T17:00:08+08:00",
@@ -56232,7 +56254,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-26T17:00:08+08:00",
@@ -56269,7 +56291,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-26T17:19:21+08:00",
@@ -56699,12 +56721,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-27T14:30:03+08:00",
-   "last_seen_iso": "2026-12-27T14:30:03+08:00",
-   "summary": "OndoPerps 新项目首提：第一季领取截止 12 月 28 日，博主提醒别忘记注册领取；原帖未给官方号、ticker、CA 与领取入口，领取前须经官方渠道核对。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-29T16:30:08+08:00",
+   "summary": "OndoPerps 第 2 次提及：年终 30 万 USDC 奖励活动叠加第二季积分，2026-12-29 00:00 UTC 至 2027-01-04 23:59 UTC（北京时间 2027-01-05 07:59 截止）；奖励池拆分流动性 12.5 万、交易量 12.5 万、持仓活跃度 5 万 USDC，活动结束后 48 小时内以 USDC 发放到交易账户；入口为博主邀请链接，原帖未给官方号、ticker、CA，参与前须经官方渠道核对。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -56712,7 +56734,8 @@
     }
    ],
    "tags": [
-    "airdrop"
+    "airdrop",
+    "mechanism"
    ],
    "tweets": [
     {
@@ -56723,6 +56746,15 @@
      "text_zh": "兄弟们，这些别忘记了注册领取\n\nOndoPerps｜第一季领取截止：12 月 28 日\n\nStandX dUSD｜领取截止：12 月 31 日\n\nextendedapp｜12 月 31 日前签署 xten 条款\n\nRiverdotInc｜12 月 31 日前兑换积分\n\npredictdotfun｜1 月 10 日前选择归属方案\n\nJupiterExchange｜质押奖励领取截止：1 月 12 日…",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2137073494789914791"
+    },
+    {
+     "id": "tg-978006516",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-29T16:30:08+08:00",
+     "text_zh": "Ondo Perps 年终 30 万 USDC 奖励活动\n\n叠加第二季积分，本周额外瓜分 300,000 USDC\n\n12 月 29 日 00:00 UTC — 1 月 4 日 23:59 UTC\n\n✅🔗：app.ondoperps.xyz/?ref=62JTUK\n\n奖励池拆分\n\n1. 流动性池｜125,000 USDC\n\n2. 交易量池｜125,000 USDC\n\n3. 持仓活跃度池｜50,000 USDC\n\n活动结束后 48 小时内，以 USDC 发放到交易账户",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137828473120927888"
     }
    ]
   },
@@ -58059,7 +58091,7 @@
   {
    "slug": "vest",
    "name": "Vest",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Vest",
    "official_handle": "",
@@ -58092,6 +58124,44 @@
      "url": "https://x.com/Big_Tea_Rice/status/2137827512713695719"
     }
    ]
+  },
+  {
+   "slug": "f204",
+   "name": "F204",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=F204",
+   "official_handle": "",
+   "ticker": "$F204",
+   "ca": "0x878cd90a89c0608cc05b3df254094f9b50b3f204",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-29T18:13:09+08:00",
+   "last_seen_iso": "2026-12-29T18:13:09+08:00",
+   "summary": "高风险：F204 新项目首提，就叫19 称准备建设 F204，叙事源于官方推文明确提及、每个 CA 尾号均为 f204，并给出 CA 0x878cd90a89c0608cc05b3df254094f9b50b3f204；原帖未给官方号，纯叙事 meme 高波动，交易前须经官方渠道核对 CA、勿买仿冒盘。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "就叫19",
+     "id": "@nineteen_888"
+    }
+   ],
+   "tags": [
+    "CA",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006547",
+     "who_name": "就叫19",
+     "who_id": "@nineteen_888",
+     "time": "2026-12-29T18:13:09+08:00",
+     "text_zh": "看到大家在 X 链上不知道玩啥。\n\n准备建设一下 #F204\n\n这个叙事人尽皆知了，不用讲了。\n\n我觉得我们的机会有两个：\n1、天花板打开\n量子猫在不断突破新高。\n2、正统性\nF204 是官方推文中明确提到的，并且在每个 CA 中都能看到。\n3、期望值\n我相信推文以后一定会提到无数次，只不过现在可能他们在集中精力干龙一。\n\n最后就是之前散户太多了，现在我觉得跌无可跌了。如果你想玩的话，希望你当一个钻石手。\n\n500K 探探路\n\n0x878cd90a89c0608cc05b3df254094f9b50b3f204",
+     "text_en": "",
+     "url": "https://x.com/nineteen_888/status/2137854423581790694"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -58107,19 +58177,19 @@
     "slug": "pixel-bonds",
     "name": "Pixel Bonds",
     "archetype": "mint · whitelist",
-    "focus_question": "Pixel Bonds（官方号 @BlockBondETH）第 13 次提及：博主已签署 BLOCKBOND ledger 并晒 bond code，10,000 个像素债券在以太坊上、1 月 1 日免费 mint，OpenSea mint 页与 blockbond.art 白名单入口已给出；原帖未给 ticker 或 CA。"
+    "focus_question": "Pixel Bonds（官方号 @BlockBondETH）第 15 次提及：博主称已帮忙打开 vault、还有第二扇门，mint 定于 12 月 30 日 16:00 UTC（北京时间 12 月 31 日 00:00），入口为 OpenSea 的 blockbond 收藏页；原帖未给 ticker 或 CA。"
    },
    {
-    "slug": "scrapcage",
-    "name": "ScrapCage",
-    "archetype": "testnet · mechanism",
-    "focus_question": "ScrapCage 第 8 次提及：AKAKAY.eth 称 @ScrapCage 已在 Ink 测试网上开卡包，只需免费测试 ETH 即可参与并做每日任务，入口 scrapcage.com（带博主邀请参数）；博主称用其链接注册的前 100 个评论地址每人给一个 eth，尚无代币、scrapINK 为积分。"
+    "slug": "eggs",
+    "name": "Eggs",
+    "archetype": "mint · mechanism",
+    "focus_question": "Eggs 第 4 次提及（jonze. 转推）：钱包特征会影响孵化，包括钱包内 crawlers 的数量、腿数与速度、即将到来的体型特征，钱包内其他蛋也可能有影响；原帖未给入口、ticker 或 CA，参与前须经创作者 @rybinfx 渠道核对。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：钻在OK、Squbits、Axolotlrhd、LayerZ、ASC、Inkdrop、RuninAI、Pink、Leadaura、Flashy Chat、2027、MEOWZILLA、Perceptron、GOONS、Vest",
+   "今日新上站项目：钻在OK、Squbits、Axolotlrhd、LayerZ、ASC、Inkdrop、RuninAI、Pink、Leadaura、Flashy Chat、2027、MEOWZILLA、Perceptron、GOONS、Vest、F204",
    "当前热度最高：RGBHorse（指数 21，55 次提及）",
-   "雷达累计追踪 919 个项目、3137 次有效提及（快照 2026-12-29 16:28）"
+   "雷达累计追踪 920 个项目、3141 次有效提及（快照 2026-12-29 18:24）"
   ]
  }
 }
