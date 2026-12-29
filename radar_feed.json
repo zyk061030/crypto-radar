@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-29T13:25:53+08:00",
+ "generated_at_iso": "2026-12-29T16:28:03+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -11210,12 +11210,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 33,
+   "score": 3,
+   "mentions": 34,
    "authors": 19,
    "first_seen_iso": "2026-12-01T00:13:17+08:00",
-   "last_seen_iso": "2026-12-22T22:13:08+08:00",
-   "summary": "流星（@0xliuxing）12/10 15:56 第 27 次提及：汇总首发 meme 规则——配套 MEME-NFT 3000 张（白名单 2500、公开 500）提前 3 天铸造、持 NFT 进 Bonding Curve 优先轮，初始/毕业市值 4.2 万/66.6 万美元，优先与公开轮间隔 1 小时、单钱包限购 0.2%，交易税内盘 10%、毕业后 2% 用于回购销毁与慈善，NFT 铸造收入进托管合约、毕业后每 10 秒 300 美元回购销毁；并重申与 Four 联名 NFT 权益（首发 meme 白名单加 45% LOOP 挖矿权），预注册入口 join.looplabs.meme/zh。机制参数与第 24/25/26 次一致。累计 27 次提及、17 人提及。LOOP 第 26 次提及：yujuhao（@yujuhao）12/10 09:15 汇总 MEME-NFT 铸造、白名单 2500 名额分配与首发 MEME 上线机制并附注册链接求白名单，入口 join.looplabs.meme，评估截止 12 月 15 日；机制参数与第 24/25 次一致。首个 MEME 发射规则：配套 MEME-NFT 共 3000 张（白名单 2500 张、公开 500 张）、铸造价 300 美元、会在 MEME 发射前 3 天开铸，持有 NFT 可参加优先轮；初始市值 42000 美元、毕业市值 666000 美元，优先轮与公开轮间隔 1 小时、曲线阶段每个钱包买入上限 0.2%；曲线阶段交易税 10%、毕业后 2%，税收 20% 与币安慈善一起做社区公益、80% 回购销毁 LOOP；NFT 铸造费全部进入托管合约，MEME 毕业后合约每 10 秒用 300 美元回购并销毁该 MEME 直到用完，首个 MEME 市值到 6600 万美元前不开放下一个 MEME 申请。AKAKAY.eth（@AKAKAY04）12/09 16:59 第 25 次提及：现在注册仍可拿白名单；新增与 Four 合作联名 NFT，权益包括首发 meme 白名单、45% 的 LOOP 挖矿权及 Four 线上线下福利。LOOP 第33次提及：每日空投提醒LOOP积分还没兑换的速度兑换，称明天早上八点就结束（即2026-12-23 08:00，与此前公布的2026-12-22 23:59截止冲突，待官方核对），兑换页面 join.looplabs.meme/zh/rewards，他已把积分全部兑换成代币。官方号 @looplabsmeme，无ticker/CA。",
+   "last_seen_iso": "2026-12-29T14:16:48+08:00",
+   "summary": "流星（@0xliuxing）12/10 15:56 第 27 次提及：汇总首发 meme 规则——配套 MEME-NFT 3000 张（白名单 2500、公开 500）提前 3 天铸造、持 NFT 进 Bonding Curve 优先轮，初始/毕业市值 4.2 万/66.6 万美元，优先与公开轮间隔 1 小时、单钱包限购 0.2%，交易税内盘 10%、毕业后 2% 用于回购销毁与慈善，NFT 铸造收入进托管合约、毕业后每 10 秒 300 美元回购销毁；并重申与 Four 联名 NFT 权益（首发 meme 白名单加 45% LOOP 挖矿权），预注册入口 join.looplabs.meme/zh。机制参数与第 24/25/26 次一致。累计 27 次提及、17 人提及。LOOP 第 26 次提及：yujuhao（@yujuhao）12/10 09:15 汇总 MEME-NFT 铸造、白名单 2500 名额分配与首发 MEME 上线机制并附注册链接求白名单，入口 join.looplabs.meme，评估截止 12 月 15 日；机制参数与第 24/25 次一致。首个 MEME 发射规则：配套 MEME-NFT 共 3000 张（白名单 2500 张、公开 500 张）、铸造价 300 美元、会在 MEME 发射前 3 天开铸，持有 NFT 可参加优先轮；初始市值 42000 美元、毕业市值 666000 美元，优先轮与公开轮间隔 1 小时、曲线阶段每个钱包买入上限 0.2%；曲线阶段交易税 10%、毕业后 2%，税收 20% 与币安慈善一起做社区公益、80% 回购销毁 LOOP；NFT 铸造费全部进入托管合约，MEME 毕业后合约每 10 秒用 300 美元回购并销毁该 MEME 直到用完，首个 MEME 市值到 6600 万美元前不开放下一个 MEME 申请。AKAKAY.eth（@AKAKAY04）12/09 16:59 第 25 次提及：现在注册仍可拿白名单；新增与 Four 合作联名 NFT，权益包括首发 meme 白名单、45% 的 LOOP 挖矿权及 Four 线上线下福利。LOOP 第34次提及：白名单铸造今晚（2026-12-29）20:00 开始，入口 join.looplabs.meme/zh/whitelist，官方号 @looplabsmeme，无 ticker/CA。",
    "handles": [
     {
      "name": "zx23884486",
@@ -11601,6 +11601,15 @@
      "text_zh": "LOOP 积分还没有兑换的速度了\n\n明天早上八点就结束了\n\n兑换页面：https://join.looplabs.meme/zh/rewards\n\n我的积分全部兑换了代币\n\n一顿猪脚饭有的吧 @looplabsmeme",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2135378099055583466"
+    },
+    {
+     "id": "tg-978006485",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-29T14:16:48+08:00",
+     "text_zh": "今天两个项目的 Mint 事件\n\n1. @looplabsmeme （白名单铸造）\n\n🔗：https://join.looplabs.meme/zh/whitelist\n\n时间：今晚 8 点\n\n2. @BunkerPQC （预售）\n\n时间：今晚 11 点\n\n🔗：https://www.solrocket.io/",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137794934845632721"
     }
    ]
   },
@@ -40067,12 +40076,12 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 17,
-   "mentions": 53,
+   "score": 21,
+   "mentions": 55,
    "authors": 15,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
-   "last_seen_iso": "2026-12-29T12:28:33+08:00",
-   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。高风险：RGBHorse 第53次提及，博主称 RGB 黑马（平头哥）预售热度大起、已打入约4M预售，并质疑现在打100U能分到多少份额；此前记录显示 $BADGER 预售严重超募、实际分配比例极低，官方号 @RGBHorse，无 ticker/CA，参与前认准官方渠道。",
+   "last_seen_iso": "2026-12-29T15:25:34+08:00",
+   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。高风险：RGBHorse 第55次提及，DarkHorse 发射台首个项目 $BADGER 预售超募1669倍、48小时承诺1220万美元（250+ BTC）、7342人参与，交易于北京时间2026-12-29 20:30开启；持有300+马蹄铁的矿工分得 $BADGER 总供应3%，Unseen NFT 持有人各得1000枚。官方号 @RGBHorse，无 ticker/CA，超募倍数极高、分配比例极低，参与前认准官方渠道。",
    "handles": [
     {
      "name": "aFangYuan",
@@ -40149,6 +40158,10 @@
     {
      "name": "Crypto 黑（定投BTC）",
      "id": "@Crypto0xhei"
+    },
+    {
+     "name": "jonze.",
+     "id": "@jonze100"
     }
    ],
    "tags": [
@@ -40632,6 +40645,24 @@
      "text_zh": "RGB黑马这个平头哥这次是起大热度了，打了4M预售的了。好久meme没看到这么离谱的了，打100u进去现在能分到1%吗？\n之前我记得白嫖过这个项目方的，领了几百个，看看后续咋样把。",
      "text_en": "",
      "url": "https://x.com/Crypto0xhei/status/2137767698855510186"
+    },
+    {
+     "id": "tg-978006470",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-29T13:35:55+08:00",
+     "text_zh": "感觉黑马特别会营销，当时定价定个0.15BTC。\n\n0.15BTC约7000多u，为啥不定高点呢？10万u或者20万u呢？\n\n7000多u，市值1.4万，说白了，我感觉它就是想通过这个代币来个百倍币，千倍币。这样让黑马出圈，爆火。\n\n用了最小的资金，制造出这么的大的轰动。黑马真的太会营销了。\n\n现在超募约 874 倍了，有个群的大户想明白了，觉得是百倍币，现在杠杠的几千刀往里砸了。\n\n据说这个群里都是不缺钱的大户！\n\n@RGBHorse",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2137784646377361606"
+    },
+    {
+     "id": "tg-978006498",
+     "who_name": "jonze.",
+     "who_id": "@jonze100",
+     "time": "2026-12-29T15:25:34+08:00",
+     "text_zh": "高风险：RGBHorse 第55次提及，DarkHorse 发射台首个项目 $BADGER 预售超募1669倍、48小时承诺1220万美元（250+ BTC）、7342人参与，交易于北京时间2026-12-29 20:30开启；持有300+马蹄铁的矿工分得 $BADGER 总供应3%，Unseen NFT 持有人各得1000枚。官方号 @RGBHorse，无 ticker/CA，超募倍数极高、分配比例极低，参与前认准官方渠道。",
+     "text_en": "the first sale on @RGBHorse launchpad is 1,669x oversubscribed!!\n\n@BadgerRGB raised some serious attention with its presale on darkhorse:\n\n- $12.2m (250+ BTC) committed in just 48 hours\n- 7,342 participants\n\nthere’s also an airdrop for the community:\n\n- horseshoe miners holding 300+ will receive 3% of the total supply. i hold 12,600 horseshoes, which means i’ll receive 3,780 $badger\n- unseen nft holders also received 1,000 tokens each\n\ntrading goes live today at 12:30 utc.\n\ni shared this project months ago and even gave out free unseen WL spots. now we're already getting airdrops.\n\n@RGBHorse is still undervalued imo. check the first comment to get started.",
+     "url": "https://x.com/jonze100/status/2137812246906462380"
     }
    ]
   },
@@ -43872,7 +43903,7 @@
    "official_handle": "@XLayerOfficial",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 6,
    "mentions": 5,
    "authors": 3,
    "first_seen_iso": "2026-12-12T12:15:29+08:00",
@@ -47438,7 +47469,7 @@
    "official_handle": "@blinktrade",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-16T15:44:11+08:00",
@@ -51964,12 +51995,12 @@
    "official_handle": "@BadgerRGB",
    "ticker": null,
    "ca": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
-   "score": 14,
-   "mentions": 19,
-   "authors": 10,
+   "score": 17,
+   "mentions": 20,
+   "authors": 11,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
-   "last_seen_iso": "2026-12-29T11:55:05+08:00",
-   "summary": "高风险：BadgerBTC 第19次提及，$BADGER 预售退款规则变更——多余的 $BTC 不再自动退回原地址，预售结束后须自己到黑马 DarkHorse 领取（余款结算后到预售详情页领，或开盘后与已解锁代币一起领，领到的 $BTC 回到黑马账户）；本条写预售今日 14:30 截止（与今晨日报 15:00 说法冲突、两个时间都保留），认购已超过 200 万美元，官方号 @BadgerRGB，历史 ticker 为 null、CA 沿用历史记录。累计 19 次提及、10 人提及。",
+   "last_seen_iso": "2026-12-29T15:25:34+08:00",
+   "summary": "高风险：BadgerBTC 第20次提及，$BADGER 预售最终超募1669倍，48小时承诺1220万美元（250+ BTC）、7342人参与，交易于北京时间2026-12-29 20:30（12:30 UTC）开启；社区空投为持有300+马蹄铁的矿工分得总供应3%（博主称持12600马蹄铁得3780枚 $badger），Unseen NFT 持有人各得1000枚。官方号 @BadgerRGB，历史 ticker 为 null、CA 沿用历史记录，超募倍数极高、实际分配与开盘波动风险大，认准官方渠道。累计 20 次提及、11 人提及。",
    "handles": [
     {
      "name": "RK_Rocky",
@@ -52010,6 +52041,10 @@
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
      "id": "@_mlnbro"
+    },
+    {
+     "name": "jonze.",
+     "id": "@jonze100"
     }
    ],
    "tags": [
@@ -52191,6 +52226,15 @@
      "text_zh": "补充一下 $BADGER 的退款。\n\n昨天这篇写的是多余的 $BTC 会在预售结束后自动退回，黑马 DarkHorse @RGBHorse 12月27日和平头哥 Honey Badger @BadgerRGB 12月28日的公告也是这么说的。\n\n平头哥 Honey Badger @BadgerRGB 今天09:38改了说法，预售结束后要马上自己领取多出来的 $BTC 。黑马页面也写着，余款结算后到预售详情页领取，或者开盘后和已经解锁的代币一起领取。评论区有人问领到的 $BTC 是不是回到黑马账户里，平头哥回复确认了。\n\n预售今天14:30截止，平头哥说目前认购已经超过200万美元。多余的 $BTC 不会自动打回原地址，截止后记得去黑马领取😼 x.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2137759273002373416"
+    },
+    {
+     "id": "tg-978006498",
+     "who_name": "jonze.",
+     "who_id": "@jonze100",
+     "time": "2026-12-29T15:25:34+08:00",
+     "text_zh": "高风险：BadgerBTC 第20次提及，$BADGER 预售最终超募1669倍，48小时承诺1220万美元（250+ BTC）、7342人参与，交易于北京时间2026-12-29 20:30（12:30 UTC）开启；社区空投为持有300+马蹄铁的矿工分得总供应3%（博主称持12600马蹄铁得3780枚 $badger），Unseen NFT 持有人各得1000枚。官方号 @BadgerRGB，历史 ticker 为 null、CA 沿用历史记录，超募倍数极高、实际分配与开盘波动风险大，认准官方渠道。",
+     "text_en": "the first sale on @RGBHorse launchpad is 1,669x oversubscribed!!\n\n@BadgerRGB raised some serious attention with its presale on darkhorse:\n\n- $12.2m (250+ BTC) committed in just 48 hours\n- 7,342 participants\n\nthere’s also an airdrop for the community:\n\n- horseshoe miners holding 300+ will receive 3% of the total supply. i hold 12,600 horseshoes, which means i’ll receive 3,780 $badger\n- unseen nft holders also received 1,000 tokens each\n\ntrading goes live today at 12:30 utc.\n\ni shared this project months ago and even gave out free unseen WL spots. now we're already getting airdrops.\n\n@RGBHorse is still undervalued imo. check the first comment to get started.",
+     "url": "https://x.com/jonze100/status/2137812246906462380"
     }
    ]
   },
@@ -54996,7 +55040,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 7,
    "first_seen_iso": "2026-12-25T03:35:50+08:00",
@@ -55111,12 +55155,12 @@
    "official_handle": "",
    "ticker": "$BUNKER",
    "ca": null,
-   "score": 21,
-   "mentions": 11,
+   "score": 19,
+   "mentions": 12,
    "authors": 9,
    "first_seen_iso": "2026-12-25T06:09:23+08:00",
-   "last_seen_iso": "2026-12-28T21:30:04+08:00",
-   "summary": "Bunker 第11次提及：Solana 抗量子加密发射平台 @BunkerPQC，发币可用 IBM 等真实量子计算机生成随机种子，并以 Falcon-512、ML-DSA 等后量子签名保护创建者权限与手续费收益，每次发行带可查种子来源与设备信息的凭证，另做量子 NFT 与可用 SOL 付费的量子计算服务；$BUNKER 接下来在 @SolRocketPad 预售（入口 solrocket.io，本帖未给日期），官方尚未发币、链上已有同名币注意别买错，未给 CA。累计 11 次提及、9 人提及。",
+   "last_seen_iso": "2026-12-29T14:16:48+08:00",
+   "summary": "Bunker 第12次提及：@BunkerPQC 预售今晚（2026-12-29）23:00 开始，入口 solrocket.io，ticker $BUNKER，未给 CA。累计 12 次提及、9 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -55260,6 +55304,15 @@
      "text_zh": "Solana 上又出了一个做抗量子加密的发射平台 @BunkerPQC\n\n简单看了下他们的技术 跟普通的发射平台有点区别\n\n发币的时候可以用 IBM 等真实量子计算机生成随机种子 同时引入 Falcon-512、ML-DSA 等后量子签名算法来保护创建者的权限和手续费收益\n\n每次发行还有对应的凭证 可以查看随机种子的来源和设备信息\n\n除了发币还在做量子 NFT 和量子计算服务 可以直接用 SOL 支付算力费用\n\n接下来 $BUNKER 会在 @SolRocketPad 进行预售\n\n目前官方还没发币 链上已经有同名的了 注意别买错\n\nsolrocket.io",
      "text_en": "",
      "url": "https://x.com/0xliuxing/status/2137541587500732559"
+    },
+    {
+     "id": "tg-978006485",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-29T14:16:48+08:00",
+     "text_zh": "今天两个项目的 Mint 事件\n\n1. @looplabsmeme （白名单铸造）\n\n🔗：https://join.looplabs.meme/zh/whitelist\n\n时间：今晚 8 点\n\n2. @BunkerPQC （预售）\n\n时间：今晚 11 点\n\n🔗：https://www.solrocket.io/",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2137794934845632721"
     }
    ]
   },
@@ -55956,7 +56009,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-26T14:09:43+08:00",
@@ -57968,7 +58021,7 @@
   {
    "slug": "goons",
    "name": "GOONS",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=GOONS",
    "official_handle": "",
@@ -58002,6 +58055,43 @@
      "url": "https://x.com/indak88/status/2137781593259524370"
     }
    ]
+  },
+  {
+   "slug": "vest",
+   "name": "Vest",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Vest",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-29T16:26:13+08:00",
+   "last_seen_iso": "2026-12-29T16:26:13+08:00",
+   "summary": "Vest 新项目首提：Prop Firm 资助交易模式，考核模式账户 1000–100000 美元、盈利目标 5%/10%/15%/20%、固定最大回撤 6%/7%/8%（触线账户结束、不随盈利上移）、通过后分润 70%–95%；免考直通付费进入实盘、分润固定 95%；支持股票、股指、加密货币、商品与外汇共用保证金，开仓图表显示 Fail Price 标示回撤失效价；博主自述考核失败，入口为博主邀请链接、参与付费前先经官方号 @Vest 核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "SuperLeo",
+     "id": "@Big_Tea_Rice"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006515",
+     "who_name": "SuperLeo",
+     "who_id": "@Big_Tea_Rice",
+     "time": "2026-12-29T16:26:13+08:00",
+     "text_zh": "小资金也有机会玩上大仓位！\n\n直达入口：next.vestmarkets.com/r/gzsuper\n\nVest @Vest  的 Get Funded这个模式挺适合我的\n\n最高可以选择 10 万美元的交易账户\n不只是加密货币，股票、股指、商品、外汇也都支持\n\n其实就是通过 Prop Firm（交易员资助计划）的模式\n参与平台提供的交易账户\n按照规则完成考核或者选择免考方案\n后续再按约定比例分润\n\n目前主要有两种参与方式：\n\n第一种：考核模式\n\n账户规模从 1,000 美元到 100,000 美元不等\n可以根据自己的需求选择\n\n盈利目标有 5%、10%、15%、20% 四档\n最大回撤则有 6%、7%、8% 三档\n\n达到自己选择的盈利目标\n同时没有触碰最大回撤限制就能通过考核\n\n通过之后盈利分润按照购买时选定的比例计算\n范围是 70%～95%\n\n这里有个细节需要特别注意：\n最大回撤线是固定的\n不会随着账户盈利增加而上移\n一旦触碰限制账户就会结束\n\n第二种：免考直通\n\n如果不想花时间参加考核\n也可以选择直接付费进入实盘阶段\n\n不需要完成前面的盈利目标\n盈利分润固定为 95%\n\n两种方式各有特点\n一个需要先通过考核\n一个可以直接进入实盘\n具体怎么选还是看自己的交易习惯。\n\nVest 支持股票、股指、加密货币、商品和外汇\n而且不同品种共用保证金\n其实~拿来对冲是不错滴~嘿嘿嘿\n\n还有一个细节是开仓之后\n图表上会显示一条 Fail Price\n\n它对应的是触及账户回撤限制时的价格\n可以直接看到当前仓位距离账户失效还有多远\n\n这个设计很直观\n持仓的时候能更清楚地掌握自己的风险边界\n\n我自己已经去参加过考核了\n结果嘛……失败了.....哈哈哈\n\n所以这类账户并不是额度越大越好\n尤其是固定回撤限制\n对仓位管理和交易纪律都有一定要求\n\n如果平时就有自己的交易策略\n可以去了解一下 Vest 的 Get Funded",
+     "text_en": "",
+     "url": "https://x.com/Big_Tea_Rice/status/2137827512713695719"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -58011,7 +58101,7 @@
     "slug": "bunker",
     "name": "Bunker",
     "archetype": "whitelist · early",
-    "focus_question": "Bunker 第11次提及：Solana 抗量子加密发射平台 @BunkerPQC，发币可用 IBM 等真实量子计算机生成随机种子，并以 Falcon-512、ML-DSA 等后量子签名保护创建者权限与手续费收益，每次发行带可查种子来源与设备信息的凭证，另做量子 NFT 与可用 SOL 付费的量子计算服务；$BUNKER 接下来在 @SolRocketPad 预售（入口 solrocket.io，本帖未给日期），官方尚未发币、链上已有同名币注意别买错，未给 CA。"
+    "focus_question": "Bunker 第12次提及：@BunkerPQC 预售今晚（2026-12-29）23:00 开始，入口 solrocket.io，ticker $BUNKER，未给 CA。"
    },
    {
     "slug": "pixel-bonds",
@@ -58027,9 +58117,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：钻在OK、Squbits、Axolotlrhd、LayerZ、ASC、Inkdrop、RuninAI、Pink、Leadaura、Flashy Chat、2027、MEOWZILLA、Perceptron、GOONS",
-   "当前热度最高：Bunker（指数 21，11 次提及）",
-   "雷达累计追踪 918 个项目、3131 次有效提及（快照 2026-12-29 13:25）"
+   "今日新上站项目：钻在OK、Squbits、Axolotlrhd、LayerZ、ASC、Inkdrop、RuninAI、Pink、Leadaura、Flashy Chat、2027、MEOWZILLA、Perceptron、GOONS、Vest",
+   "当前热度最高：RGBHorse（指数 21，55 次提及）",
+   "雷达累计追踪 919 个项目、3137 次有效提及（快照 2026-12-29 16:28）"
   ]
  }
 }
