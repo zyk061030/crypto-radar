@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-29T09:42:46+08:00",
+ "generated_at_iso": "2026-12-29T09:45:20+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -57673,6 +57673,44 @@
      "url": "https://x.com/Gunzvzz/status/2137724844590719046"
     }
    ]
+  },
+  {
+   "slug": "leadaura",
+   "name": "Leadaura",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Leadaura",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-29T09:40:21+08:00",
+   "last_seen_iso": "2026-12-29T09:40:21+08:00",
+   "summary": "Leadaura 是 Base 链上 1,000 个 King Robots NFT 收藏，铸造时随机决定稀有度，白名单已开放（入口 leadaura.xyz），mint 时间待公布；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "frank",
+     "id": "@Gunzvzz"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006403",
+     "who_name": "frank",
+     "who_id": "@Gunzvzz",
+     "time": "2026-12-29T09:40:21+08:00",
+     "text_zh": "Leadaura 是 Base 链上 1,000 个 King Robots NFT 收藏，铸造时随机决定稀有度，白名单已开放（入口 leadaura.xyz），mint 时间待公布；原帖未给官方号、ticker 或 CA。",
+     "text_en": "👑 The Kings are coming.\n\n1,000 King Robots. One crown.\nMinted at random — your rarity is decided in the mint.\n\nWhitelist is OPEN: https://leadaura.xyz\nMint: TBA\n\nAre you ready to rule?\n\n#Leadaura #KingRobots #NFT #Base #NFTCommunity #Web3",
+     "url": "https://x.com/Gunzvzz/status/2137725345587695850"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -57698,9 +57736,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：钻在OK、Squbits、Axolotlrhd、LayerZ、ASC、Inkdrop、RuninAI、Pink",
+   "今日新上站项目：钻在OK、Squbits、Axolotlrhd、LayerZ、ASC、Inkdrop、RuninAI、Pink、Leadaura",
    "当前热度最高：Bunker（指数 21，11 次提及）",
-   "雷达累计追踪 912 个项目、3116 次有效提及（快照 2026-12-29 09:42）"
+   "雷达累计追踪 913 个项目、3117 次有效提及（快照 2026-12-29 09:45）"
   ]
  }
 }
