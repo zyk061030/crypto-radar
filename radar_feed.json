@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-29T22:23:21+08:00",
+ "generated_at_iso": "2026-12-30T01:30:07+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -11210,12 +11210,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 34,
+   "score": 6,
+   "mentions": 35,
    "authors": 19,
    "first_seen_iso": "2026-12-01T00:13:17+08:00",
-   "last_seen_iso": "2026-12-29T14:16:48+08:00",
-   "summary": "流星（@0xliuxing）12/10 15:56 第 27 次提及：汇总首发 meme 规则——配套 MEME-NFT 3000 张（白名单 2500、公开 500）提前 3 天铸造、持 NFT 进 Bonding Curve 优先轮，初始/毕业市值 4.2 万/66.6 万美元，优先与公开轮间隔 1 小时、单钱包限购 0.2%，交易税内盘 10%、毕业后 2% 用于回购销毁与慈善，NFT 铸造收入进托管合约、毕业后每 10 秒 300 美元回购销毁；并重申与 Four 联名 NFT 权益（首发 meme 白名单加 45% LOOP 挖矿权），预注册入口 join.looplabs.meme/zh。机制参数与第 24/25/26 次一致。累计 27 次提及、17 人提及。LOOP 第 26 次提及：yujuhao（@yujuhao）12/10 09:15 汇总 MEME-NFT 铸造、白名单 2500 名额分配与首发 MEME 上线机制并附注册链接求白名单，入口 join.looplabs.meme，评估截止 12 月 15 日；机制参数与第 24/25 次一致。首个 MEME 发射规则：配套 MEME-NFT 共 3000 张（白名单 2500 张、公开 500 张）、铸造价 300 美元、会在 MEME 发射前 3 天开铸，持有 NFT 可参加优先轮；初始市值 42000 美元、毕业市值 666000 美元，优先轮与公开轮间隔 1 小时、曲线阶段每个钱包买入上限 0.2%；曲线阶段交易税 10%、毕业后 2%，税收 20% 与币安慈善一起做社区公益、80% 回购销毁 LOOP；NFT 铸造费全部进入托管合约，MEME 毕业后合约每 10 秒用 300 美元回购并销毁该 MEME 直到用完，首个 MEME 市值到 6600 万美元前不开放下一个 MEME 申请。AKAKAY.eth（@AKAKAY04）12/09 16:59 第 25 次提及：现在注册仍可拿白名单；新增与 Four 合作联名 NFT，权益包括首发 meme 白名单、45% 的 LOOP 挖矿权及 Four 线上线下福利。LOOP 第34次提及：白名单铸造今晚（2026-12-29）20:00 开始，入口 join.looplabs.meme/zh/whitelist，官方号 @looplabsmeme，无 ticker/CA。",
+   "last_seen_iso": "2026-12-30T00:26:23+08:00",
+   "summary": "流星（@0xliuxing）12/10 15:56 第 27 次提及：汇总首发 meme 规则——配套 MEME-NFT 3000 张（白名单 2500、公开 500）提前 3 天铸造、持 NFT 进 Bonding Curve 优先轮，初始/毕业市值 4.2 万/66.6 万美元，优先与公开轮间隔 1 小时、单钱包限购 0.2%，交易税内盘 10%、毕业后 2% 用于回购销毁与慈善，NFT 铸造收入进托管合约、毕业后每 10 秒 300 美元回购销毁；并重申与 Four 联名 NFT 权益（首发 meme 白名单加 45% LOOP 挖矿权），预注册入口 join.looplabs.meme/zh。机制参数与第 24/25/26 次一致。累计 27 次提及、17 人提及。LOOP 第 26 次提及：yujuhao（@yujuhao）12/10 09:15 汇总 MEME-NFT 铸造、白名单 2500 名额分配与首发 MEME 上线机制并附注册链接求白名单，入口 join.looplabs.meme，评估截止 12 月 15 日；机制参数与第 24/25 次一致。首个 MEME 发射规则：配套 MEME-NFT 共 3000 张（白名单 2500 张、公开 500 张）、铸造价 300 美元、会在 MEME 发射前 3 天开铸，持有 NFT 可参加优先轮；初始市值 42000 美元、毕业市值 666000 美元，优先轮与公开轮间隔 1 小时、曲线阶段每个钱包买入上限 0.2%；曲线阶段交易税 10%、毕业后 2%，税收 20% 与币安慈善一起做社区公益、80% 回购销毁 LOOP；NFT 铸造费全部进入托管合约，MEME 毕业后合约每 10 秒用 300 美元回购并销毁该 MEME 直到用完，首个 MEME 市值到 6600 万美元前不开放下一个 MEME 申请。AKAKAY.eth（@AKAKAY04）12/09 16:59 第 25 次提及：现在注册仍可拿白名单；新增与 Four 合作联名 NFT，权益包括首发 meme 白名单、45% 的 LOOP 挖矿权及 Four 线上线下福利。LOOP 第35次提及：币胜客称LOOP白名单NFT铸造突然公告须用手机下载APP去mint，自己原已调好闹钟但暂缓、打算明天再打，并称进度不快、原帖称有3天时间（未给确切截止钟点）；官方号 @looplabsmeme，无ticker/CA，下载APP前先经官方渠道核对链接，勿下仿冒APP。",
    "handles": [
     {
      "name": "zx23884486",
@@ -11610,6 +11610,15 @@
      "text_zh": "今天两个项目的 Mint 事件\n\n1. @looplabsmeme （白名单铸造）\n\n🔗：https://join.looplabs.meme/zh/whitelist\n\n时间：今晚 8 点\n\n2. @BunkerPQC （预售）\n\n时间：今晚 11 点\n\n🔗：https://www.solrocket.io/",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2137794934845632721"
+    },
+    {
+     "id": "tg-978006638",
+     "who_name": "币胜客",
+     "who_id": "@Feng_btc",
+     "time": "2026-12-30T00:26:23+08:00",
+     "text_zh": "累了，今晚三个打新，就平头哥吃到了\n\n斥巨资30U下楼吃顿烧烤，换成RMB去花是真香！\n\n1⃣平头哥 @BadgerRGB 打了2个号，赚300U，这波主要应该还是RGB拉盘热度带飞，而且黑马挖矿平台那边本来就积累了不少用户\n\n2⃣下午发的继BB84之后的Sol量子发射台\n打之前看了下热度不高，这行情没下得去手，放弃了\n\n3⃣loop白名单本来调好闹钟打NFT的\n但是突然公告要手机下载APP去mint..... 目前进度好像也不怎么快，不知道是不是都在观看，3天时间，我明天再打吧",
+     "text_en": "",
+     "url": "https://x.com/Feng_btc/status/2137948349391401053"
     }
    ]
   },
@@ -40130,11 +40139,11 @@
    "ticker": null,
    "ca": null,
    "score": 21,
-   "mentions": 57,
+   "mentions": 58,
    "authors": 15,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
-   "last_seen_iso": "2026-12-29T21:03:16+08:00",
-   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。高风险：RGBHorse 第57次提及，黑马 DarkHorse 上平头哥的空投挖矿池满 1000 人即关闭，须登录钱包进入，入口 dhorse.fun/airdrop-pool/100；官方号 @RGBHorse，无 ticker/CA，参与前认准官方渠道、勿向仿冒页面付款签名。",
+   "last_seen_iso": "2026-12-29T23:53:20+08:00",
+   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。高风险：RGBHorse 第58次提及，黑马DarkHorse首个创世meme $BADGER 于2026-12-29 20:30开放交易，开盘最高约217倍、23:45约89倍，成交约18.74 BTC、初始流动性已永久销毁，社区空投22:39开放领取；官方号 @RGBHorse，无ticker/CA，波动极高。",
    "handles": [
     {
      "name": "aFangYuan",
@@ -40734,6 +40743,15 @@
      "text_zh": "黑马上的平头哥 $BADGER 的空投挖矿池，满 1,000 人就进不去了。\n\n赶紧进，邮箱进不去，登录钱包赶紧的。\n\nhttps://dhorse.fun/airdrop-pool/100",
      "text_en": "",
      "url": "https://x.com/erjie22/status/2137897229952471486"
+    },
+    {
+     "id": "tg-978006632",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-29T23:53:20+08:00",
+     "text_zh": "$BADGER 今晚20:30刚开盘就拉疯了，不到1分钟最高冲到预售价的217倍，洗了一轮之后现在还站在大约89倍。\n\n平头哥 Honey Badger @BadgerRGB 和黑马 DarkHorse @RGBHorse 都在20:30宣布交易开放，开盘价就是预售价。黑马成交记录里，20:30:57这一笔把价格打到了217倍，按现在 $BTC 大约48150美元折算，市值一度到大约314万美元。平头哥在开盘13分钟时自己写的是最高210倍以上、市值超过310万美元，和这笔成交对得上。\n\n冲高以后并没有直接趴下。22:06左右最低回到大约49倍，随后又被买盘拉回来。截至23:45，价格大约是预售价的89倍，市值大约129万美元，开盘以来成交18.74个 $BTC ，折合约90万美元，一共3676笔，持有地址9593个，池子里的 $BTC 储备大约1.30个 $BTC ，初始流动性也已经按官方说法永久销毁。\n\n预售时7342个人打进了1226万美元，超募1669倍，真正分到的筹码很少，外面没打到的买盘只能开盘后来接。评论区已经有人晒出2u变成213u，也有人说打中的预售份额差不多赚了100倍，就是每个人分到的不多。22:39社区空投也开放领取了，开盘这波热度还在往空投那边延续。\n\n我看这波最硬的就是开盘那一分钟直接打出200倍以上，回撤一轮还能站在八九十倍，黑马第一个创世meme这一枪打得够响😼 x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2137940029226021063"
     }
    ]
   },
@@ -41318,12 +41336,12 @@
    "official_handle": "@kalosfun",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 18,
+   "score": 4,
+   "mentions": 19,
    "authors": 3,
    "first_seen_iso": "2026-11-07T06:02:50+08:00",
-   "last_seen_iso": "2026-12-27T14:42:07+08:00",
-   "summary": "Kalos（@kalosfun）测试网今日收官，最终季积分已更新：真实用户的测试网积分转为 Mainnet 积分，刷量 / 机器人积分被削减并重新分配，帖子还带了排名信息。sanyi.eth 11/8 16:15 第 2 次提及：前几天开了 NFT 的 MINT，主网开后 Season 1 就开始，过去测试网上的所有数据都会分别计积分算到 S1 里面，等 S1 结束之后就发币。Cloris牛输记（@CLORIS88888）11/9 20:30 第 3 次提及：在 Elysium 链 21 点上线值得盯的项目整理里称 Kalos 是生态内最主要的 NFT 平台，被选为官方孵化器第一个项目，是未上线台子里热度爬升最明显的一个。Chuk$（@0xdonchuks）11/15 12:18 第 4 次提及（转推）：Kalos（@kalosfun）在 Elysium（@Enter_Elysium）上推出新的 Uniswap V4 Hook——按需动态选费、单资产收手续费（$USDC / $HYPE / $KNTQ，均为手续费资产、不是 Kalos 的 ticker）、提供流动性更简单，Discord 随后公开。Chuk$（@0xdonchuks）11/16 20:37 第 5 次提及：NFT 质押新机制——只有质押者才能靠持有 NFT 赚积分，质押 3 张以上每小时分 Kalos NFT 收入，已有 200+ 质押、在售仅 100+。Chuk$（@0xdonchuks）12/01 06:30 第 6 次提及：Elysium 链 HYPE/USDC 池约 558% APR、做市赚空投积分。Chuk$（@0xdonchuks）12/01 18:23 第 7 次提及（转推）：Kalos NFT 供应小、已做碎片化，现可分数交易，附 Dexscreener 链接（Elysium 链）。Chuk$（@0xdonchuks）12/07 06:13 第 8 次提及（转推）：为 Kalos 打磨两周的新收入产品已就绪、本周上线，收入大头回流用户与持有人，可能加快积分季并让 $KALOS 更早推出，另抽一部分收入在 Elysium 上回购 $KNTQ。Chuk$（@0xdonchuks）12/10 04:45 第 9 次提及（转推）：全链发射台已上线，入口 kalos.fun/launch，可在多达 5 条链同步发射；称系赚 Season 1 积分最后机会，截止未公布。Chuk$（@0xdonchuks）12/10 17:21 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币，帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。累计 10 次提及、3 人提及。无 ticker / CA（$KALOS、$KNTQ 仅为推文提及的未来代币与回购对象，不是卡片 ticker）。Kalos 第 18 次提及：Chuk$ 转推称选择 45 天归属（vest）代币者已收到全部空投分配，提醒查钱包；原帖未给入口、官方号或 CA（官方号 @kalosfun 见历史提及），核对到账时谨防仿冒页面。",
+   "last_seen_iso": "2026-12-30T01:04:13+08:00",
+   "summary": "Kalos（@kalosfun）测试网今日收官，最终季积分已更新：真实用户的测试网积分转为 Mainnet 积分，刷量 / 机器人积分被削减并重新分配，帖子还带了排名信息。sanyi.eth 11/8 16:15 第 2 次提及：前几天开了 NFT 的 MINT，主网开后 Season 1 就开始，过去测试网上的所有数据都会分别计积分算到 S1 里面，等 S1 结束之后就发币。Cloris牛输记（@CLORIS88888）11/9 20:30 第 3 次提及：在 Elysium 链 21 点上线值得盯的项目整理里称 Kalos 是生态内最主要的 NFT 平台，被选为官方孵化器第一个项目，是未上线台子里热度爬升最明显的一个。Chuk$（@0xdonchuks）11/15 12:18 第 4 次提及（转推）：Kalos（@kalosfun）在 Elysium（@Enter_Elysium）上推出新的 Uniswap V4 Hook——按需动态选费、单资产收手续费（$USDC / $HYPE / $KNTQ，均为手续费资产、不是 Kalos 的 ticker）、提供流动性更简单，Discord 随后公开。Chuk$（@0xdonchuks）11/16 20:37 第 5 次提及：NFT 质押新机制——只有质押者才能靠持有 NFT 赚积分，质押 3 张以上每小时分 Kalos NFT 收入，已有 200+ 质押、在售仅 100+。Chuk$（@0xdonchuks）12/01 06:30 第 6 次提及：Elysium 链 HYPE/USDC 池约 558% APR、做市赚空投积分。Chuk$（@0xdonchuks）12/01 18:23 第 7 次提及（转推）：Kalos NFT 供应小、已做碎片化，现可分数交易，附 Dexscreener 链接（Elysium 链）。Chuk$（@0xdonchuks）12/07 06:13 第 8 次提及（转推）：为 Kalos 打磨两周的新收入产品已就绪、本周上线，收入大头回流用户与持有人，可能加快积分季并让 $KALOS 更早推出，另抽一部分收入在 Elysium 上回购 $KNTQ。Chuk$（@0xdonchuks）12/10 04:45 第 9 次提及（转推）：全链发射台已上线，入口 kalos.fun/launch，可在多达 5 条链同步发射；称系赚 Season 1 积分最后机会，截止未公布。Chuk$（@0xdonchuks）12/10 17:21 第 10 次提及：Kalos Strategy 已与 @TradeEvermor 合作上线，入口 kalos.fun/strategy；机制为交易收 5% 手续费、手续费买入 KALOS NFT、NFT 以 1.2 倍挂单出售、售出收入回购并销毁 Strategy 代币，帖子给出该 Strategy 代币合约 0x4F21ffd418066Dfb01E064fe7988dF4Ddf8229df。累计 10 次提及、3 人提及。无 ticker / CA（$KALOS、$KNTQ 仅为推文提及的未来代币与回购对象，不是卡片 ticker）。Kalos 第 19 次提及：12 月 26 日已完成 20% $KALOS 空投的最终分配，接下来转向做能产生收入并回流 $KALOS 的可持续协议，正在开发两款新产品（一款社区体验产品、一款用 Elysium 预编译的产品）；未给入口，官方号 @kalosfun 见历史提及。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -41515,6 +41533,15 @@
      "text_zh": "Kalos 第 18 次提及：Chuk$ 转推称选择 45 天归属（vest）代币者已收到全部空投分配，提醒查钱包；原帖未给入口、官方号或 CA（官方号 @kalosfun 见历史提及），核对到账时谨防仿冒页面。",
      "text_en": "Check your wallets.\n\nThose who chose to vest their tokens over 45 days, were just airdropped their entire allocation.\n\nKalos mode.",
      "url": "https://x.com/0xdonchuks/status/2137076533269348481"
+    },
+    {
+     "id": "tg-978006646",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-30T01:04:13+08:00",
+     "text_zh": "Kalos 第 19 次提及：12 月 26 日已完成 20% $KALOS 空投的最终分配，接下来转向做能产生收入并回流 $KALOS 的可持续协议，正在开发两款新产品（一款社区体验产品、一款用 Elysium 预编译的产品）；未给入口，官方号 @kalosfun 见历史提及。",
+     "text_en": "Kalos Updates\n\nOn December 26th, we finalized the 20% $KALOS airdrop.\n\nOur focus now shifts toward building a sustainable protocol that generates revenue and drives value back to $KALOS.\n\nWe're currently developing two new products:\n\n• A fun, engaging experience for our community.\n• A product leveraging Elysium's precompiles.\n\nBoth are designed with one goal in mind: strengthening the $KALOS ecosystem for the long term.",
+     "url": "https://x.com/0xdonchuks/status/2137957867747500046"
     }
    ]
   },
@@ -44024,7 +44051,7 @@
    "official_handle": "@XLayerOfficial",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 5,
    "authors": 3,
    "first_seen_iso": "2026-12-12T12:15:29+08:00",
@@ -52116,12 +52143,12 @@
    "official_handle": "@BadgerRGB",
    "ticker": null,
    "ca": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
-   "score": 18,
-   "mentions": 21,
-   "authors": 11,
+   "score": 21,
+   "mentions": 23,
+   "authors": 12,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
-   "last_seen_iso": "2026-12-29T21:03:16+08:00",
-   "summary": "高风险：BadgerBTC 第21次提及，二姐称黑马上的平头哥空投挖矿池满 1000 人就进不去了，催促登录钱包进入（邮箱进不去），入口 dhorse.fun/airdrop-pool/100；官方号 @BadgerRGB，历史 ticker 为 null，参与前先经官方渠道核对入口、勿向仿冒页面付款签名。累计 21 次提及、11 人提及。",
+   "last_seen_iso": "2026-12-30T00:26:23+08:00",
+   "summary": "高风险：BadgerBTC 第23次提及，币胜客称今晚三个打新中只有平头哥吃到，自己打了2个号赚300U，归因于RGB热度与黑马挖矿平台积累的用户；官方号 @BadgerRGB，历史ticker为null、CA沿用历史记录，开盘后波动极高、个人收益不代表后续机会，勿追高。累计 23 次提及、12 人提及。",
    "handles": [
     {
      "name": "RK_Rocky",
@@ -52166,6 +52193,10 @@
     {
      "name": "jonze.",
      "id": "@jonze100"
+    },
+    {
+     "name": "币胜客",
+     "id": "@Feng_btc"
     }
    ],
    "tags": [
@@ -52365,6 +52396,24 @@
      "text_zh": "黑马上的平头哥 $BADGER 的空投挖矿池，满 1,000 人就进不去了。\n\n赶紧进，邮箱进不去，登录钱包赶紧的。\n\nhttps://dhorse.fun/airdrop-pool/100",
      "text_en": "",
      "url": "https://x.com/erjie22/status/2137897229952471486"
+    },
+    {
+     "id": "tg-978006632",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-29T23:53:20+08:00",
+     "text_zh": "$BADGER 今晚20:30刚开盘就拉疯了，不到1分钟最高冲到预售价的217倍，洗了一轮之后现在还站在大约89倍。\n\n平头哥 Honey Badger @BadgerRGB 和黑马 DarkHorse @RGBHorse 都在20:30宣布交易开放，开盘价就是预售价。黑马成交记录里，20:30:57这一笔把价格打到了217倍，按现在 $BTC 大约48150美元折算，市值一度到大约314万美元。平头哥在开盘13分钟时自己写的是最高210倍以上、市值超过310万美元，和这笔成交对得上。\n\n冲高以后并没有直接趴下。22:06左右最低回到大约49倍，随后又被买盘拉回来。截至23:45，价格大约是预售价的89倍，市值大约129万美元，开盘以来成交18.74个 $BTC ，折合约90万美元，一共3676笔，持有地址9593个，池子里的 $BTC 储备大约1.30个 $BTC ，初始流动性也已经按官方说法永久销毁。\n\n预售时7342个人打进了1226万美元，超募1669倍，真正分到的筹码很少，外面没打到的买盘只能开盘后来接。评论区已经有人晒出2u变成213u，也有人说打中的预售份额差不多赚了100倍，就是每个人分到的不多。22:39社区空投也开放领取了，开盘这波热度还在往空投那边延续。\n\n我看这波最硬的就是开盘那一分钟直接打出200倍以上，回撤一轮还能站在八九十倍，黑马第一个创世meme这一枪打得够响😼 x.com/_mlnbro/status…",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2137940029226021063"
+    },
+    {
+     "id": "tg-978006638",
+     "who_name": "币胜客",
+     "who_id": "@Feng_btc",
+     "time": "2026-12-30T00:26:23+08:00",
+     "text_zh": "累了，今晚三个打新，就平头哥吃到了\n\n斥巨资30U下楼吃顿烧烤，换成RMB去花是真香！\n\n1⃣平头哥 @BadgerRGB 打了2个号，赚300U，这波主要应该还是RGB拉盘热度带飞，而且黑马挖矿平台那边本来就积累了不少用户\n\n2⃣下午发的继BB84之后的Sol量子发射台\n打之前看了下热度不高，这行情没下得去手，放弃了\n\n3⃣loop白名单本来调好闹钟打NFT的\n但是突然公告要手机下载APP去mint..... 目前进度好像也不怎么快，不知道是不是都在观看，3天时间，我明天再打吧",
+     "text_en": "",
+     "url": "https://x.com/Feng_btc/status/2137948349391401053"
     }
    ]
   },
@@ -54795,7 +54844,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 6,
    "mentions": 6,
    "authors": 3,
    "first_seen_iso": "2026-12-24T10:44:38+08:00",
@@ -55285,7 +55334,7 @@
    "official_handle": "",
    "ticker": "$BUNKER",
    "ca": null,
-   "score": 16,
+   "score": 12,
    "mentions": 12,
    "authors": 9,
    "first_seen_iso": "2026-12-25T06:09:23+08:00",
@@ -55770,7 +55819,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 14,
+   "score": 13,
    "mentions": 15,
    "authors": 8,
    "first_seen_iso": "2026-12-25T20:09:14+08:00",
@@ -56008,7 +56057,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb",
-   "score": 9,
+   "score": 6,
    "mentions": 4,
    "authors": 3,
    "first_seen_iso": "2026-12-25T21:18:01+08:00",
@@ -56510,7 +56559,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 10,
+   "score": 7,
    "mentions": 4,
    "authors": 3,
    "first_seen_iso": "2026-12-27T00:07:53+08:00",
@@ -56584,7 +56633,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-27T00:24:28+08:00",
@@ -56621,7 +56670,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-27T00:31:25+08:00",
@@ -58432,7 +58481,7 @@
   {
    "slug": "token-book",
    "name": "Token Book",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Token%20Book",
    "official_handle": "",
@@ -58465,16 +58514,63 @@
      "url": "https://x.com/Hovz0217/status/2137913922313412941"
     }
    ]
+  },
+  {
+   "slug": "inkidents",
+   "name": "Inkidents",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Inkidents",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 4,
+   "mentions": 2,
+   "authors": 1,
+   "first_seen_iso": "2026-12-30T01:02:59+08:00",
+   "last_seen_iso": "2026-12-30T01:10:13+08:00",
+   "summary": "Inkidents 第 2 次提及：Chuk$ 称已完成 Trial of Ink 并上榜、编号 #24694，项目共 1,111 名居民，申请入口 inkidents.xyz/apply，官方号 @inkidents；未给 ticker/CA。累计 2 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006644",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-30T01:02:59+08:00",
+     "text_zh": "新项目 Inkidents：1,111 枚在 Ink 链（@inkonchain）经 OpenSea 发行，官网 inkidents.xyz 开放 GTD 抢位、窗口 24 小时；未给 ticker/CA，官方号 @inkidents 见同批第 2 次提及，参与前经官方号核对入口。",
+     "text_en": "1,111 Inkidents on @inkonchain via @opensea \n\nGrab GTD: \nhttps://inkidents.xyz/\n\n24hrs.",
+     "url": "https://x.com/0xdonchuks/status/2137957560602767533"
+    },
+    {
+     "id": "tg-978006648",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-30T01:10:13+08:00",
+     "text_zh": "Inkidents 第 2 次提及：Chuk$ 称已完成 Trial of Ink 并上榜、编号 #24694，项目共 1,111 名居民，申请入口 inkidents.xyz/apply，官方号 @inkidents；未给 ticker/CA。",
+     "text_en": "I took the Trial of Ink and my name is on the ledger. Entry #24694.\n\n1,111 residents. The storm is brewing. @inkidents https://inkidents.xyz/apply",
+     "url": "https://x.com/0xdonchuks/status/2137959379970183210"
+    }
+   ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/29",
+  "date": "2026/12/30",
   "top3_focus": [
    {
-    "slug": "bunker",
-    "name": "Bunker",
-    "archetype": "whitelist · early",
-    "focus_question": "Bunker 第12次提及：@BunkerPQC 预售今晚（2026-12-29）23:00 开始，入口 solrocket.io，ticker $BUNKER，未给 CA。"
+    "slug": "ithinkitsart",
+    "name": "IThinkItsArt",
+    "archetype": "whitelist · mint",
+    "focus_question": "IThinkItsArt（@IThinkItsArt）即 ITIA（I Think It's Art）：Genesis 白名单申请还剩 4 天截止（11 月 18 日）；Genesis 总量 1,111、免费 mint、以太坊链、OpenSea，白名单走 ITIAverse 申请。"
    },
    {
     "slug": "pixel-bonds",
@@ -58483,16 +58579,16 @@
     "focus_question": "Pixel Bonds（官方号 @BlockBondETH）第 15 次提及：博主称已帮忙打开 vault、还有第二扇门，mint 定于 12 月 30 日 16:00 UTC（北京时间 12 月 31 日 00:00），入口为 OpenSea 的 blockbond 收藏页；原帖未给 ticker 或 CA。"
    },
    {
-    "slug": "ithinkitsart",
-    "name": "IThinkItsArt",
-    "archetype": "whitelist · mint",
-    "focus_question": "IThinkItsArt（@IThinkItsArt）即 ITIA（I Think It's Art）：Genesis 白名单申请还剩 4 天截止（11 月 18 日）；Genesis 总量 1,111、免费 mint、以太坊链、OpenSea，白名单走 ITIAverse 申请。"
+    "slug": "bunker",
+    "name": "Bunker",
+    "archetype": "whitelist · early",
+    "focus_question": "Bunker 第12次提及：@BunkerPQC 预售今晚（2026-12-29）23:00 开始，入口 solrocket.io，ticker $BUNKER，未给 CA。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Index、钻在OK、Squbits、Axolotlrhd、LayerZ、ASC、Inkdrop、RuninAI、Pink、Leadaura、Flashy Chat、2027、MEOWZILLA、Perceptron、GOONS、Vest、F204、FolesterX、RobinEco、量子狗、Token Book",
-   "当前热度最高：RGBHorse（指数 21，57 次提及）",
-   "雷达累计追踪 925 个项目、3157 次有效提及（快照 2026-12-29 22:23）"
+   "今日新上站项目：Inkidents",
+   "当前热度最高：RGBHorse（指数 21，58 次提及）",
+   "雷达累计追踪 926 个项目、3164 次有效提及（快照 2026-12-30 01:30）"
   ]
  }
 }
