@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-30T17:46:21+08:00",
+ "generated_at_iso": "2026-12-30T18:15:45+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -56011,7 +56011,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 13,
+   "score": 10,
    "mentions": 15,
    "authors": 8,
    "first_seen_iso": "2026-12-25T20:09:14+08:00",
@@ -59176,7 +59176,7 @@
   {
    "slug": "satrush",
    "name": "SatRush",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=SatRush",
    "official_handle": "",
@@ -59209,6 +59209,80 @@
      "url": "https://x.com/congge918/status/2138207033346396240"
     }
    ]
+  },
+  {
+   "slug": "manic",
+   "name": "Manic",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Manic",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-30T18:06:55+08:00",
+   "last_seen_iso": "2026-12-30T18:06:55+08:00",
+   "summary": "Manic 新项目首提：REPLAY 2026 活动，以 10 条真实头条做 10 笔交易挑战，发布交易人格帖可领最高 30 美元 credits，入口 app.manic.trade/2026（带推广参数）；原帖未给官方号、ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@Feng_btc"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006878",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@Feng_btc",
+     "time": "2026-12-30T18:06:55+08:00",
+     "text_zh": "Manic 新项目首提：REPLAY 2026 活动，以 10 条真实头条做 10 笔交易挑战，发布交易人格帖可领最高 30 美元 credits，入口 app.manic.trade/2026（带推广参数）；原帖未给官方号、ticker 或 CA。",
+     "text_en": "INTRODUCING REPLAY 2026: Can you turn $10 into $10M in 10 Trades\n\nCall bitcoin:native's next min on 10 real headlines\nGo 0 for 10 & you’re the Exit Liquidity\nGo 10 for 10 & you’re a Trench Lord\n\nPost your trader personality & claim up to $30 in credits on Manic👇\nhttps://app.manic.trade/2026?utm_source=replay2026&utm_campaign=x",
+     "url": "https://x.com/Feng_btc/status/2138215240651460955"
+    }
+   ]
+  },
+  {
+   "slug": "xlayer-meme",
+   "name": "xlayer_meme",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=xlayer_meme",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-30T18:12:21+08:00",
+   "last_seen_iso": "2026-12-30T18:12:21+08:00",
+   "summary": "xlayer_meme 新项目：X Layer 链发射台免费 mint SBT NFT，入口 xlayer.meme/mint/#collection，现已暂停等重开；全网约每 9 到 10 秒放出 1 个、同区块最多 1 个、同编号先成功上链者得、失败回滚也可能扣 gas，官方号 @xlayer_meme，无 ticker/CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@Ten1sion"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006879",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@Ten1sion",
+     "time": "2026-12-30T18:12:21+08:00",
+     "text_zh": "免费mint的 sbt NFT \n\nxlayer链上的发射台 @xlayer_meme\n\nhttps://xlayer.meme/mint/#collection \n\n现在暂停了 等开吧\n\n全网大约每 9 到 10 秒只放出 1 个，同一个区块最多 1 个，同一个编号谁先成功上链谁拿到，失败回滚也可能扣 gas",
+     "text_en": "",
+     "url": "https://x.com/Ten1sion/status/2138216606195192242"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -59221,22 +59295,22 @@
     "focus_question": "IThinkItsArt（@IThinkItsArt）即 ITIA（I Think It's Art）：Genesis 白名单申请还剩 4 天截止（11 月 18 日）；Genesis 总量 1,111、免费 mint、以太坊链、OpenSea，白名单走 ITIAverse 申请。"
    },
    {
-    "slug": "pixel-bonds",
-    "name": "Pixel Bonds",
-    "archetype": "mint · whitelist",
-    "focus_question": "Pixel Bonds（官方号 @BlockBondETH）第 15 次提及：博主称已帮忙打开 vault、还有第二扇门，mint 定于 12 月 30 日 16:00 UTC（北京时间 12 月 31 日 00:00），入口为 OpenSea 的 blockbond 收藏页；原帖未给 ticker 或 CA。"
-   },
-   {
     "slug": "bunker",
     "name": "Bunker",
     "archetype": "whitelist · early",
     "focus_question": "Bunker 第12次提及：@BunkerPQC 预售今晚（2026-12-29）23:00 开始，入口 solrocket.io，ticker $BUNKER，未给 CA。"
+   },
+   {
+    "slug": "redseal",
+    "name": "RedSeal",
+    "archetype": "early · whitelist",
+    "focus_question": "RedSeal 第 4 次提及：迪尔Dir. @gn_zebraleyuan 称刚看到白名单准备申请，关注原因是贴合一月份 BTC RGB 叙事；本条未给新的铸造时间或入口，官方号 @RedSealBTC，ticker 沿历史 null。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Inkidents、RedSeal、BIRC20、Binagun、Wizart、Siphons、Quotrons404、BLOOPhq、otomate_trade、Wirehouse、SatRush",
+   "今日新上站项目：Inkidents、RedSeal、BIRC20、Binagun、Wizart、Siphons、Quotrons404、BLOOPhq、otomate_trade、Wirehouse、SatRush、Manic、xlayer_meme",
    "当前热度最高：RGBHorse（指数 21，60 次提及）",
-   "雷达累计追踪 936 个项目、3202 次有效提及（快照 2026-12-30 17:46）"
+   "雷达累计追踪 938 个项目、3204 次有效提及（快照 2026-12-30 18:15）"
   ]
  }
 }
