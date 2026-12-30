@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-30T19:41:23+08:00",
+ "generated_at_iso": "2026-12-30T20:26:46+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1776,7 +1776,7 @@
    "official_handle": "@Outcomexyz",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 4,
    "authors": 4,
    "first_seen_iso": "2026-12-08T23:54:32+08:00",
@@ -6595,7 +6595,7 @@
    "official_handle": "@Nylum_xyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 2,
    "first_seen_iso": "2026-12-05T06:56:16+08:00",
@@ -33960,12 +33960,12 @@
    "official_handle": "@Bullshot911",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 27,
+   "score": 6,
+   "mentions": 28,
    "authors": 5,
    "first_seen_iso": "2026-11-09T13:16:30+08:00",
-   "last_seen_iso": "2026-12-28T15:03:23+08:00",
-   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 第 27 次提及：Joeyyy 又一周在 Bull GEM 矿场堆叠 GEMS、升级矿工，称其为 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io（博主邀请链接），官方号 @Bullshot911。",
+   "last_seen_iso": "2026-12-30T20:02:01+08:00",
+   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 第 28 次提及：每日空投（yujuhao）称 Bullshot 新增每日转盘，完成每日两个社交任务后可转盘、在我的奖励查看所得物品，并新增人机验证码；入口 gem.bullshot.io/r/0xdcd03703 为博主邀请链接，官方号 @Bullshot911，博主称其融资 750 万美元、为 BNB Chain 上 AI 驱动 meme 代币一键发行平台。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -34235,6 +34235,15 @@
      "text_zh": "Bullshot 第 27 次提及：Joeyyy 又一周在 Bull GEM 矿场堆叠 GEMS、升级矿工，称其为 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io（博主邀请链接），官方号 @Bullshot911。",
      "text_en": "Another solid week stacking GEMS and upgrading miners on @Bullshot911! ⚒️🔥\n\nBull GEM on Base is easily the smoothest idle miner right now. Check it out: https://gem.bullshot.io/r/0xa5509bf9\n\n#Bullshot #BullGems #BaseChain",
      "url": "https://x.com/0xLittlejoey/status/2137444275789160544"
+    },
+    {
+     "id": "tg-978006920",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@yujuhao",
+     "time": "2026-12-30T20:02:01+08:00",
+     "text_zh": "Bullshot 也出了个每日转盘\n\n🔗：https://gem.bullshot.io/r/0xdcd03703\n\n1. 点击奖励\n\n2. 完成每日两个社交任务\n\n3. 点击开始转盘\n\n4. 我的奖励查看获得得物品\n\n另外，增加了人机验证码，防机器人吧\n\n@Bullshot911 融资750万美元，是基于 BNB Chain 的 AI 驱动 meme 代币一键发行平台",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2138244207685030027"
     }
    ]
   },
@@ -51665,7 +51674,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 8,
    "authors": 6,
    "first_seen_iso": "2026-12-21T20:01:08+08:00",
@@ -58831,12 +58840,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 11,
-   "mentions": 4,
-   "authors": 2,
+   "score": 19,
+   "mentions": 7,
+   "authors": 3,
    "first_seen_iso": "2026-12-30T07:02:04+08:00",
-   "last_seen_iso": "2026-12-30T13:37:23+08:00",
-   "summary": "RedSeal 第 4 次提及：迪尔Dir. @gn_zebraleyuan 称刚看到白名单准备申请，关注原因是贴合一月份 BTC RGB 叙事；本条未给新的铸造时间或入口，官方号 @RedSealBTC，ticker 沿历史 null。累计 4 次提及、2 人提及。",
+   "last_seen_iso": "2026-12-30T19:48:08+08:00",
+   "summary": "RedSeal 第 7 次提及：Chuk$ @0xdonchuks 称刚申请了 @RedSealBTC 在 Bitcoin RGB 上的免费 mint，红包内含礼物，并给出 redseal.live 邀请链接；官方号 @RedSealBTC，ticker 沿历史 null。累计 7 次提及、3 人提及。",
    "handles": [
     {
      "name": "观心☯️",
@@ -58845,6 +58854,10 @@
     {
      "name": "zsygtbbbbot",
      "id": "@gn_zebraleyuan"
+    },
+    {
+     "name": "zsygtbbbbot",
+     "id": "@0xdonchuks"
     }
    ],
    "tags": [
@@ -58889,6 +58902,33 @@
      "text_zh": "刚看到这个白名单就准备申请一下，因为链上太安静了@RedSealBTC\n关注原因是贴合一月份的BTC Rgb叙事。\n\n然后我还看到了 @Wizart_INK\n免费Mint，单钱包限2枚\n\n1月3日开始薄荷，白名单 1月2日截止，关注的理由是被 @inkonchain 官推关注。\n\n上面这两个都是免费，目前还不知道好不好拿白",
      "text_en": "",
      "url": "https://x.com/gn_zebraleyuan/status/2138147411163775482"
+    },
+    {
+     "id": "tg-978006912",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-30T19:47:22+08:00",
+     "text_zh": "RedSeal 第 5 次提及：Chuk$ @0xdonchuks 转推称封存在比特币上、RGB 客户端验证，对选定用户与 OG BTC 社区免费，白名单已开启；与第 2 次为同一官方文案、不同博主转推，官方号 @RedSealBTC，ticker 沿历史 null。",
+     "text_en": "Sealed on Bitcoin. Client-side on RGB.\nFree for the chosen & OG BTC community.\n\nThe whitelist is open:\nhttps://t.co/Lw2TYAWgk6\n\n#RGB #BTC",
+     "url": "https://x.com/0xdonchuks/status/2138240519771672914"
+    },
+    {
+     "id": "tg-978006913",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-30T19:47:28+08:00",
+     "text_zh": "RedSeal 第 6 次提及：Chuk$ @0xdonchuks 转推马年许愿封存活动，写下愿望后像 RGB 一样封存、外界只见封印、铸造时揭晓；与第 3 次为同一官方文案、不同博主转推，官方号 @RedSealBTC，ticker 沿历史 null。",
+     "text_en": "Seal a wish for the Year of the Horse 🧧\n\nWrite it. We seal it like RGB: the world sees only the seal, you keep the wish.\n\nReveal it at mint.\n\nhttps://t.co/9wyv31eBoU\n\n#RGB #BTC #ordinals",
+     "url": "https://x.com/0xdonchuks/status/2138240543251451999"
+    },
+    {
+     "id": "tg-978006914",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-30T19:48:08+08:00",
+     "text_zh": "RedSeal 第 7 次提及：Chuk$ @0xdonchuks 称刚申请了 @RedSealBTC 在 Bitcoin RGB 上的免费 mint，红包内含礼物，并给出 redseal.live 邀请链接；官方号 @RedSealBTC，ticker 沿历史 null。",
+     "text_en": "I just applied for the @RedSealBTC free mint on Bitcoin RGB, red packets filled with gifts 🧧\n\nhttps://redseal.live/i/7y6mgm8n",
+     "url": "https://x.com/0xdonchuks/status/2138240713699787234"
     }
    ]
   },
@@ -59356,18 +59396,18 @@
   {
    "slug": "project-939",
    "name": "量子蛙",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=量子蛙",
    "official_handle": "",
    "ticker": null,
-   "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "ca": "0x0ff80bD377b89906Ca4334218E2A22a21AaAF204",
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-30T19:32:32+08:00",
-   "last_seen_iso": "2026-12-30T19:32:32+08:00",
-   "summary": "高风险：量子蛙新项目首提，称 X Layer 已登陆 @fomo、量子蛙即将登陆 X Layer，转发点赞并在评论区留 X Layer 地址，前 500 名瓜分一亿枚量子蛙代币；原帖未给官方号、ticker、CA 或入口，参与前先核对官方渠道、勿向仿冒页面签名付款。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-30T19:49:00+08:00",
+   "summary": "高风险：量子蛙第 2 次提及，Chuk$ 转推称量子蛙即将毕业、毕业后统一快照空投，已收集 673 个钱包地址，点赞转发并在评论区留 X Layer 钱包地址参与；帖中首次给出 CA 0x0ff80bD377b89906Ca4334218E2A22a21AaAF204（博主所给、未经官方核对），未给官方号与 ticker，参与前先核对官方渠道、勿向仿冒页面签名付款。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "zsygtbbbbot",
@@ -59377,7 +59417,8 @@
    "tags": [
     "airdrop",
     "early",
-    "high-risk"
+    "high-risk",
+    "CA"
    ],
    "tweets": [
     {
@@ -59388,6 +59429,201 @@
      "text_zh": "X Layer 刚刚登陆 @fomo。\n#量子蛙 即将登陆Xlayer。\n更多交易者可以在 https://t.co/nP0dQCG9bR 上看到新动向！\n🔹 转发点赞\n🔹 评论区留下Xlayer地址。\n前500名用户瓜分一亿枚 #量子蛙 代币！",
      "text_en": "",
      "url": "https://x.com/0xdonchuks/status/2138236785784488218"
+    },
+    {
+     "id": "tg-978006915",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-30T19:49:00+08:00",
+     "text_zh": "🎓 量子蛙即将毕业！\n\n毕业后统一快照空投！\n\n目前已收集 673 个钱包地址，今晚冲击 10X！🔥\n\n🔹 点赞 + 转发\n🔹 评论区留下 X Layer 钱包地址\n\n点燃 X Layer，让量子蛙社区出圈！🐸\n\nCA：\n\"0x0ff80bD377b89906Ca4334218E2A22a21AaAF204\"",
+     "text_en": "",
+     "url": "https://x.com/0xdonchuks/status/2138240929219981697"
+    }
+   ]
+  },
+  {
+   "slug": "xons",
+   "name": "Xons",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Xons",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-30T20:20:14+08:00",
+   "last_seen_iso": "2026-12-30T20:20:14+08:00",
+   "summary": "Xons 新项目首提：建在 X Layer 上的无许可代币发射与交易平台，每个代币直接上线自有 Uniswap 池、流动性永久锁定且可即时交易，无 bonding curve/毕业等待，代币创建者可终身分得交易费份额；原帖喊留 EVM 地址，未给官方号/ticker/CA/入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@indak88"
+    }
+   ],
+   "tags": [
+    "mechanism",
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006925",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@indak88",
+     "time": "2026-12-30T20:20:14+08:00",
+     "text_zh": "Xons 新项目首提：建在 X Layer 上的无许可代币发射与交易平台，每个代币直接上线自有 Uniswap 池、流动性永久锁定且可即时交易，无 bonding curve/毕业等待，代币创建者可终身分得交易费份额；原帖喊留 EVM 地址，未给官方号/ticker/CA/入口。",
+     "text_en": "Introducing Xons\n\nA permissionless token launchpad and trading platform built on X Layer. Every token launches directly into its own Uniswap pool with permanently locked liquidity and instant trading.\n\nDROP YOUR (EVM) ADDRESS\n\nLaunch - Create your token and deploy its liquidity pool in a single transaction.\n\nTrade - Buy and sell from the very first block. No bonding curves, no graduation, no waiting.\n\nEarn - Receive a share of trading fees for the lifetime of your token.",
+     "url": "https://x.com/indak88/status/2138248792239456636"
+    }
+   ]
+  },
+  {
+   "slug": "ink-owls",
+   "name": "Ink Owls",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Ink%20Owls",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-30T20:23:35+08:00",
+   "last_seen_iso": "2026-12-30T20:23:35+08:00",
+   "summary": "Ink Owls 新项目首提：二姐称今晚四个能打的 mint 里最值得打，北京时间 2026-12-30 22:00 开打、单钱包最多 5 个，到点去抢；原帖未给官方号/ticker/CA/入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@erjie22"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006929",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@erjie22",
+     "time": "2026-12-30T20:23:35+08:00",
+     "text_zh": "今天晚上一共四个能打，盯着吧！\n\n感觉最值得打的就是Ink Owls，今晚 22:00 就开了，一个钱包最多 5 个，到点去抢。\n\nThe Native Stack，这个可以试试，免费，打了不亏。公开阶段只有一小时，抢不到也正常。\n\nOmnivein，这个我感觉一般，有空再打。而且要自己出约 0.00004 BTC 的网络费，算是花小钱买个纪念品。\n\nDustink 它的话，官推粉丝很少，回报很不确定，花时间感觉不是不划算。\n\n一句话：今晚重点就是 Ink Owls，Native Stack 顺手打，剩下两个自己看着办。",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2138249634787344556"
+    }
+   ]
+  },
+  {
+   "slug": "the-native-stack",
+   "name": "The Native Stack",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=The%20Native%20Stack",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-30T20:23:35+08:00",
+   "last_seen_iso": "2026-12-30T20:23:35+08:00",
+   "summary": "The Native Stack 新项目首提：二姐称今晚可顺手打的免费 mint，公开阶段只有一小时，抢不到也正常；原帖未给官方号/ticker/CA/入口与确切钟点。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@erjie22"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006929",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@erjie22",
+     "time": "2026-12-30T20:23:35+08:00",
+     "text_zh": "今天晚上一共四个能打，盯着吧！\n\n感觉最值得打的就是Ink Owls，今晚 22:00 就开了，一个钱包最多 5 个，到点去抢。\n\nThe Native Stack，这个可以试试，免费，打了不亏。公开阶段只有一小时，抢不到也正常。\n\nOmnivein，这个我感觉一般，有空再打。而且要自己出约 0.00004 BTC 的网络费，算是花小钱买个纪念品。\n\nDustink 它的话，官推粉丝很少，回报很不确定，花时间感觉不是不划算。\n\n一句话：今晚重点就是 Ink Owls，Native Stack 顺手打，剩下两个自己看着办。",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2138249634787344556"
+    }
+   ]
+  },
+  {
+   "slug": "omnivein",
+   "name": "Omnivein",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Omnivein",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-30T20:23:35+08:00",
+   "last_seen_iso": "2026-12-30T20:23:35+08:00",
+   "summary": "Omnivein 新项目首提：二姐称今晚四个 mint 之一、感觉一般有空再打，需自付约 0.00004 BTC 网络费；原帖未给官方号/ticker/CA/入口与确切钟点。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@erjie22"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006929",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@erjie22",
+     "time": "2026-12-30T20:23:35+08:00",
+     "text_zh": "今天晚上一共四个能打，盯着吧！\n\n感觉最值得打的就是Ink Owls，今晚 22:00 就开了，一个钱包最多 5 个，到点去抢。\n\nThe Native Stack，这个可以试试，免费，打了不亏。公开阶段只有一小时，抢不到也正常。\n\nOmnivein，这个我感觉一般，有空再打。而且要自己出约 0.00004 BTC 的网络费，算是花小钱买个纪念品。\n\nDustink 它的话，官推粉丝很少，回报很不确定，花时间感觉不是不划算。\n\n一句话：今晚重点就是 Ink Owls，Native Stack 顺手打，剩下两个自己看着办。",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2138249634787344556"
+    }
+   ]
+  },
+  {
+   "slug": "dustink",
+   "name": "Dustink",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Dustink",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-30T20:23:35+08:00",
+   "last_seen_iso": "2026-12-30T20:23:35+08:00",
+   "summary": "Dustink 新项目首提：二姐称今晚四个 mint 之一，官推粉丝很少、回报很不确定；原帖未给官方号/ticker/CA/入口与确切钟点，参与前须先核对官方渠道。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@erjie22"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006929",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@erjie22",
+     "time": "2026-12-30T20:23:35+08:00",
+     "text_zh": "今天晚上一共四个能打，盯着吧！\n\n感觉最值得打的就是Ink Owls，今晚 22:00 就开了，一个钱包最多 5 个，到点去抢。\n\nThe Native Stack，这个可以试试，免费，打了不亏。公开阶段只有一小时，抢不到也正常。\n\nOmnivein，这个我感觉一般，有空再打。而且要自己出约 0.00004 BTC 的网络费，算是花小钱买个纪念品。\n\nDustink 它的话，官推粉丝很少，回报很不确定，花时间感觉不是不划算。\n\n一句话：今晚重点就是 Ink Owls，Native Stack 顺手打，剩下两个自己看着办。",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2138249634787344556"
     }
    ]
   }
@@ -59395,6 +59631,12 @@
  "morning_brief": {
   "date": "2026/12/30",
   "top3_focus": [
+   {
+    "slug": "redseal",
+    "name": "RedSeal",
+    "archetype": "early · whitelist",
+    "focus_question": "RedSeal 第 7 次提及：Chuk$ @0xdonchuks 称刚申请了 @RedSealBTC 在 Bitcoin RGB 上的免费 mint，红包内含礼物，并给出 redseal.live 邀请链接；官方号 @RedSealBTC，ticker 沿历史 null。"
+   },
    {
     "slug": "ithinkitsart",
     "name": "IThinkItsArt",
@@ -59406,18 +59648,12 @@
     "name": "Bunker",
     "archetype": "whitelist · early",
     "focus_question": "Bunker 第12次提及：@BunkerPQC 预售今晚（2026-12-29）23:00 开始，入口 solrocket.io，ticker $BUNKER，未给 CA。"
-   },
-   {
-    "slug": "redseal",
-    "name": "RedSeal",
-    "archetype": "early · whitelist",
-    "focus_question": "RedSeal 第 4 次提及：迪尔Dir. @gn_zebraleyuan 称刚看到白名单准备申请，关注原因是贴合一月份 BTC RGB 叙事；本条未给新的铸造时间或入口，官方号 @RedSealBTC，ticker 沿历史 null。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Inkidents、RedSeal、BIRC20、Binagun、Wizart、Siphons、Quotrons404、BLOOPhq、otomate_trade、Wirehouse、SatRush、Manic、xlayer_meme、The Shonen Saga、量子蛙",
+   "今日新上站项目：Inkidents、RedSeal、BIRC20、Binagun、Wizart、Siphons、Quotrons404、BLOOPhq、otomate_trade、Wirehouse、SatRush、Manic、xlayer_meme、The Shonen Saga、量子蛙、Xons、Ink Owls、The Native Stack、Omnivein、Dustink",
    "当前热度最高：RGBHorse（指数 21，60 次提及）",
-   "雷达累计追踪 940 个项目、3209 次有效提及（快照 2026-12-30 19:41）"
+   "雷达累计追踪 945 个项目、3219 次有效提及（快照 2026-12-30 20:26）"
   ]
  }
 }
