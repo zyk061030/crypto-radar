@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-31T02:25:47+08:00",
+ "generated_at_iso": "2026-12-31T02:39:25+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -59884,7 +59884,7 @@
   {
    "slug": "bittensor",
    "name": "Bittensor",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=Bittensor",
    "official_handle": "",
@@ -59916,6 +59916,43 @@
      "url": "https://x.com/zx23884486/status/2138338829153235194"
     }
    ]
+  },
+  {
+   "slug": "xenodotcash",
+   "name": "XenoDotCash",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=XenoDotCash",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-31T02:34:56+08:00",
+   "last_seen_iso": "2026-12-31T02:34:56+08:00",
+   "summary": "高风险：XenoDotCash 新项目首提，X Layer 上新发射台（官方号 @XenoDotCash），博主称目前还很早期、龙一从零策划拉了 2 倍至约 200 万市值、台子市值很低；原帖未给 ticker、CA 与入口，meme 发射台波动大，参与前先核对官方号、勿追高。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "RK_Rocky",
+     "id": "@RK_Bitcoin"
+    }
+   ],
+   "tags": [
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007028",
+     "who_name": "RK_Rocky",
+     "who_id": "@RK_Bitcoin",
+     "time": "2026-12-31T02:34:56+08:00",
+     "text_zh": "X Layer 上新的发射台 @XenoDotCash \n\n目前还很早期 龙一开始异动了\n\n龙一从零策划到现在 拉了2X 目前 2M\n\n可以关注一下新台子 目前市值很低 可以看看\n\n@XLayerOfficial @okxchinese @zakk_okx \n\n你们发现了这个新的发射台了吗？",
+     "text_en": "",
+     "url": "https://x.com/RK_Bitcoin/status/2138343086208254294"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -59941,9 +59978,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Bittensor",
+   "今日新上站项目：Bittensor、XenoDotCash",
    "当前热度最高：RGBHorse（指数 21，60 次提及）",
-   "雷达累计追踪 951 个项目、3231 次有效提及（快照 2026-12-31 02:25）"
+   "雷达累计追踪 952 个项目、3232 次有效提及（快照 2026-12-31 02:39）"
   ]
  }
 }
