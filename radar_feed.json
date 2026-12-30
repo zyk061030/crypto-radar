@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-30T07:07:01+08:00",
+ "generated_at_iso": "2026-12-30T08:25:33+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -101,7 +101,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 6,
    "authors": 2,
    "first_seen_iso": "2026-12-10T21:06:39+08:00",
@@ -45526,7 +45526,7 @@
    "official_handle": "@EtchydotFun",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 6,
    "authors": 2,
    "first_seen_iso": "2026-12-14T05:56:20+08:00",
@@ -58698,7 +58698,7 @@
   "overnight_changes": [
    "今日新上站项目：Inkidents、RedSeal",
    "当前热度最高：RGBHorse（指数 21，59 次提及）",
-   "雷达累计追踪 927 个项目、3173 次有效提及（快照 2026-12-30 07:07）"
+   "雷达累计追踪 927 个项目、3173 次有效提及（快照 2026-12-30 08:25）"
   ]
  }
 }
