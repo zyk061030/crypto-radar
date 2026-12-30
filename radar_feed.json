@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-30T23:49:13+08:00",
+ "generated_at_iso": "2026-12-31T02:25:47+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -11246,12 +11246,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 35,
+   "score": 7,
+   "mentions": 36,
    "authors": 19,
    "first_seen_iso": "2026-12-01T00:13:17+08:00",
-   "last_seen_iso": "2026-12-30T00:26:23+08:00",
-   "summary": "流星（@0xliuxing）12/10 15:56 第 27 次提及：汇总首发 meme 规则——配套 MEME-NFT 3000 张（白名单 2500、公开 500）提前 3 天铸造、持 NFT 进 Bonding Curve 优先轮，初始/毕业市值 4.2 万/66.6 万美元，优先与公开轮间隔 1 小时、单钱包限购 0.2%，交易税内盘 10%、毕业后 2% 用于回购销毁与慈善，NFT 铸造收入进托管合约、毕业后每 10 秒 300 美元回购销毁；并重申与 Four 联名 NFT 权益（首发 meme 白名单加 45% LOOP 挖矿权），预注册入口 join.looplabs.meme/zh。机制参数与第 24/25/26 次一致。累计 27 次提及、17 人提及。LOOP 第 26 次提及：yujuhao（@yujuhao）12/10 09:15 汇总 MEME-NFT 铸造、白名单 2500 名额分配与首发 MEME 上线机制并附注册链接求白名单，入口 join.looplabs.meme，评估截止 12 月 15 日；机制参数与第 24/25 次一致。首个 MEME 发射规则：配套 MEME-NFT 共 3000 张（白名单 2500 张、公开 500 张）、铸造价 300 美元、会在 MEME 发射前 3 天开铸，持有 NFT 可参加优先轮；初始市值 42000 美元、毕业市值 666000 美元，优先轮与公开轮间隔 1 小时、曲线阶段每个钱包买入上限 0.2%；曲线阶段交易税 10%、毕业后 2%，税收 20% 与币安慈善一起做社区公益、80% 回购销毁 LOOP；NFT 铸造费全部进入托管合约，MEME 毕业后合约每 10 秒用 300 美元回购并销毁该 MEME 直到用完，首个 MEME 市值到 6600 万美元前不开放下一个 MEME 申请。AKAKAY.eth（@AKAKAY04）12/09 16:59 第 25 次提及：现在注册仍可拿白名单；新增与 Four 合作联名 NFT，权益包括首发 meme 白名单、45% 的 LOOP 挖矿权及 Four 线上线下福利。LOOP 第35次提及：币胜客称LOOP白名单NFT铸造突然公告须用手机下载APP去mint，自己原已调好闹钟但暂缓、打算明天再打，并称进度不快、原帖称有3天时间（未给确切截止钟点）；官方号 @looplabsmeme，无ticker/CA，下载APP前先经官方渠道核对链接，勿下仿冒APP。",
+   "last_seen_iso": "2026-12-30T23:35:59+08:00",
+   "summary": "流星（@0xliuxing）12/10 15:56 第 27 次提及：汇总首发 meme 规则——配套 MEME-NFT 3000 张（白名单 2500、公开 500）提前 3 天铸造、持 NFT 进 Bonding Curve 优先轮，初始/毕业市值 4.2 万/66.6 万美元，优先与公开轮间隔 1 小时、单钱包限购 0.2%，交易税内盘 10%、毕业后 2% 用于回购销毁与慈善，NFT 铸造收入进托管合约、毕业后每 10 秒 300 美元回购销毁；并重申与 Four 联名 NFT 权益（首发 meme 白名单加 45% LOOP 挖矿权），预注册入口 join.looplabs.meme/zh。机制参数与第 24/25/26 次一致。累计 27 次提及、17 人提及。LOOP 第 26 次提及：yujuhao（@yujuhao）12/10 09:15 汇总 MEME-NFT 铸造、白名单 2500 名额分配与首发 MEME 上线机制并附注册链接求白名单，入口 join.looplabs.meme，评估截止 12 月 15 日；机制参数与第 24/25 次一致。首个 MEME 发射规则：配套 MEME-NFT 共 3000 张（白名单 2500 张、公开 500 张）、铸造价 300 美元、会在 MEME 发射前 3 天开铸，持有 NFT 可参加优先轮；初始市值 42000 美元、毕业市值 666000 美元，优先轮与公开轮间隔 1 小时、曲线阶段每个钱包买入上限 0.2%；曲线阶段交易税 10%、毕业后 2%，税收 20% 与币安慈善一起做社区公益、80% 回购销毁 LOOP；NFT 铸造费全部进入托管合约，MEME 毕业后合约每 10 秒用 300 美元回购并销毁该 MEME 直到用完，首个 MEME 市值到 6600 万美元前不开放下一个 MEME 申请。AKAKAY.eth（@AKAKAY04）12/09 16:59 第 25 次提及：现在注册仍可拿白名单；新增与 Four 合作联名 NFT，权益包括首发 meme 白名单、45% 的 LOOP 挖矿权及 Four 线上线下福利。高风险：LOOP 第36次提及，币胜客称有人打 LOOP 白名单 NFT 多充了钱、提现不了，内置钱包走 Privy 创建，可去 home.privy.io/login 用邮箱登录导出私钥自救（导出私钥极敏感，只认官方域名、切勿向任何人泄露或在陌生页面输入）；白名单 NFT 已打 250 个，他已打一发，称 Four 与 Ave 都有合作；历史官方号 @looplabsmeme，无 ticker/CA。",
    "handles": [
     {
      "name": "zx23884486",
@@ -11655,6 +11655,15 @@
      "text_zh": "累了，今晚三个打新，就平头哥吃到了\n\n斥巨资30U下楼吃顿烧烤，换成RMB去花是真香！\n\n1⃣平头哥 @BadgerRGB 打了2个号，赚300U，这波主要应该还是RGB拉盘热度带飞，而且黑马挖矿平台那边本来就积累了不少用户\n\n2⃣下午发的继BB84之后的Sol量子发射台\n打之前看了下热度不高，这行情没下得去手，放弃了\n\n3⃣loop白名单本来调好闹钟打NFT的\n但是突然公告要手机下载APP去mint..... 目前进度好像也不怎么快，不知道是不是都在观看，3天时间，我明天再打吧",
      "text_en": "",
      "url": "https://x.com/Feng_btc/status/2137948349391401053"
+    },
+    {
+     "id": "tg-978006995",
+     "who_name": "币胜客",
+     "who_id": "@Feng_btc",
+     "time": "2026-12-30T23:35:59+08:00",
+     "text_zh": "看到有些兄弟说打了loop的NFT多冲了钱，提现不了\n\n他们的内置钱包其实是走的Privy创建，Pumpfun 和hype用的都是这家钱包服务商\n\n去官网用邮箱登录就能导出自己的私钥：home.privy.io/login\n\n以前大家撸毛经常连接邮箱后就创建了内置钱包的大多数都是走这家，没事也可以去查查上面还有没有哪个撸过的项目有钱没提\n\n目前白名单NFT进度打了250个，我塞了一发，four和ave都有合作的项目应该不至于亏钱吧",
+     "text_en": "",
+     "url": "https://x.com/Feng_btc/status/2138298054038221194"
     }
    ]
   },
@@ -30131,12 +30140,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 14,
-   "authors": 6,
+   "score": 6,
+   "mentions": 16,
+   "authors": 7,
    "first_seen_iso": "2026-11-12T22:34:54+08:00",
-   "last_seen_iso": "2026-12-21T18:00:00+08:00",
-   "summary": "Polyester 第 13 次提及：测试网新一轮开奖，可登录 testnet.polyester.com 账户页查看是否中奖，奖品为价值 20 美元的 Solana 代币；博主称本轮感觉比此前更难中奖。累计 13 次提及、9 人提及。Polyester 第 14 次提及：检查点 3 已开放，点击侧边栏中的检查点可查看统计数据；目前为测试网交易，每天领水买卖，偶尔有官方抽奖活动，中奖 20U。",
+   "last_seen_iso": "2026-12-31T01:41:06+08:00",
+   "summary": "Polyester 第 13 次提及：测试网新一轮开奖，可登录 testnet.polyester.com 账户页查看是否中奖，奖品为价值 20 美元的 Solana 代币；博主称本轮感觉比此前更难中奖。累计 13 次提及、9 人提及。Polyester 第 16 次提及：官方称向测试网用户送出价值 10000 美元的 bitcoin:native，参与需点赞转发、登录 Polyester 测试网交易任意币对，并回复自己的 Polyester 用户名。",
    "handles": [
     {
      "name": "yujuhao",
@@ -30173,6 +30182,14 @@
     {
      "name": "kuk47377341",
      "id": "@kuk47377341"
+    },
+    {
+     "name": "Chuk$",
+     "id": "@0xdonchuks"
+    },
+    {
+     "name": "KunKun空投导师 🟨",
+     "id": "@knknzi0001"
     }
    ],
    "tags": [
@@ -30306,6 +30323,24 @@
      "text_zh": "Polyester 检查点 3 已开放\n\n点击侧边栏中的检查点，即可查看你的统计数据\n\n🔗：https://testnet.polyester.com/account/checkpoints/3\n\n@polyester 是一个去中心化交易平台\n\n目前测试网交易，每天领水买卖\n\n偶尔官方有抽奖活动进行，中奖 20U",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2134952009015111880"
+    },
+    {
+     "id": "tg-978007018",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-31T01:28:25+08:00",
+     "text_zh": "Polyester 第 15 次提及：官方称向测试网用户送出价值 10000 美元的 bitcoin:native，参与需点赞转发、登录 Polyester 测试网交易任意币对，并回复自己的 Polyester 用户名。",
+     "text_en": "Polyester 🧡 Bitcoin\n\nWe are giving away $10,000 in bitcoin:native to our Testnet users!\n\nTo enter:\n\n• Like + repost this post\n• Login to Polyester Testnet and trade any pair\n• Reply with your Polyester username\n\nGood luck!",
+     "url": "https://x.com/0xdonchuks/status/2138326347978293441"
+    },
+    {
+     "id": "tg-978007020",
+     "who_name": "KunKun空投导师 🟨",
+     "who_id": "@knknzi0001",
+     "time": "2026-12-31T01:41:06+08:00",
+     "text_zh": "Polyester 第 16 次提及：官方称向测试网用户送出价值 10000 美元的 bitcoin:native，参与需点赞转发、登录 Polyester 测试网交易任意币对，并回复自己的 Polyester 用户名。",
+     "text_en": "Polyester 🧡 Bitcoin\n\nWe are giving away $10,000 in bitcoin:native to our Testnet users!\n\nTo enter:\n\n• Like + repost this post\n• Login to Polyester Testnet and trade any pair\n• Reply with your Polyester username\n\nGood luck!",
+     "url": "https://x.com/knknzi0001/status/2138329542129508359"
     }
    ]
   },
@@ -56060,7 +56095,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 16,
    "authors": 8,
    "first_seen_iso": "2026-12-25T20:09:14+08:00",
@@ -57446,7 +57481,7 @@
    "official_handle": "",
    "ticker": "$meow",
    "ca": "0x7c5b059798d150ff22264d35a161299491810196",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-28T00:34:48+08:00",
@@ -57484,7 +57519,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-28T01:20:40+08:00",
@@ -59812,7 +59847,7 @@
   {
    "slug": "hustleonink",
    "name": "Hustleonink",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Hustleonink",
    "official_handle": "",
@@ -59845,10 +59880,46 @@
      "url": "https://x.com/indak88/status/2138297248740155610"
     }
    ]
+  },
+  {
+   "slug": "bittensor",
+   "name": "Bittensor",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=Bittensor",
+   "official_handle": "",
+   "ticker": "$TAO",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-31T02:18:01+08:00",
+   "last_seen_iso": "2026-12-31T02:18:01+08:00",
+   "summary": "高风险：Bittensor 遭 RISC Zero 上游漏洞攻击致钱包层资金被转移，创始人 Const 称漏洞已修复、部分资金已追回返还、未追回部分承诺以 TAO 补还，链防护已解除；受影响者认准官方渠道 inquiry@bittensor.com，勿点仿冒赔付链接。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Asahi |🚢EarnList OG",
+     "id": "@zx23884486"
+    }
+   ],
+   "tags": [
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007026",
+     "who_name": "Asahi |🚢EarnList OG",
+     "who_id": "@zx23884486",
+     "time": "2026-12-31T02:18:01+08:00",
+     "text_zh": "TAO创始人Const在DC发文已经修复并且全额补还损失者   \nConst:目前地面情况进展迅速，但局势已得到控制，漏洞也已修复。为确保顺利恢复运营，链将于2026年12月30日(星期三)晚上8:49\n解除防护。\n当然，发生的事情令人非常遗憾:我们遭到了一个最近被发现的RISCZero上游漏洞攻击，该漏洞并非源自Bittensor核心代码，且在\n该软件包进入我们的节点时，这一漏洞尚不为人所知。\n尽管如此，一旦发现该漏洞，攻击者便利用这一漏洞对Bittensor的钱包层发起攻击，并从未经授权的账户转移资金。\n技术证据强烈指向该漏洞的来源:\nhttps://github.com/risc0/risc0/security/advisories/GHSA-2hwm-f3w3-mgh4\nhttp://github.com/risc0/risc0/.../GHSA-2hwm-f3w3-mqh4\n此次攻击针对的是Bitensor的部分最大账户，我们估计约有23万个TA0被转移。截至目前，总资金中约三分之一的91万个TA0\n已被追回并返还。其余15.9万个已丢失的TA0已离开链上。\n至于无法挽回的剩余部分，特别是那些通过桥接被转移的资金，正如过去在Bitensor上发生的情况一样，我本人已承诺采\n取措施，确保所有受影响的用户在未来几周内以TA0为单位获得免费返还。\n随着A技术的不断进步和渗透，此类事件很可能将在整个行业中大规模发生。这表明，即使我们的核心区块链本身是安全的，只要审计深度未能延伸至不断变化的外部生态系统，我们仍无法完全保障自身安全。因此，我们已开始与合作伙伴展开合作，以增强该领域的安全防护能力。\n一如既往，本周我们将就Novelty Search展开更多技术细节和讨论。对于直接受影响的用户，请通过inquiry@bittensor.com",
+     "text_en": "",
+     "url": "https://x.com/zx23884486/status/2138338829153235194"
+    }
+   ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/30",
+  "date": "2026/12/31",
   "top3_focus": [
    {
     "slug": "redseal",
@@ -59870,9 +59941,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Inkidents、RedSeal、BIRC20、Binagun、Wizart、Siphons、Quotrons404、BLOOPhq、otomate_trade、Wirehouse、SatRush、Manic、xlayer_meme、The Shonen Saga、量子蛙、Xons、Ink Owls、The Native Stack、Omnivein、Dustink、Hashheads、NEIRO、RealFin、AllScale、Hustleonink",
+   "今日新上站项目：Bittensor",
    "当前热度最高：RGBHorse（指数 21，60 次提及）",
-   "雷达累计追踪 950 个项目、3227 次有效提及（快照 2026-12-30 23:49）"
+   "雷达累计追踪 951 个项目、3231 次有效提及（快照 2026-12-31 02:25）"
   ]
  }
 }
