@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-30T23:12:12+08:00",
+ "generated_at_iso": "2026-12-30T23:49:13+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -42377,7 +42377,7 @@
    "official_handle": "@predictdotfun",
    "ticker": "$predict",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 52,
    "authors": 8,
    "first_seen_iso": "2026-11-06T16:26:23+08:00",
@@ -55566,7 +55566,7 @@
    "official_handle": "",
    "ticker": "$BUNKER",
    "ca": null,
-   "score": 12,
+   "score": 9,
    "mentions": 12,
    "authors": 9,
    "first_seen_iso": "2026-12-25T06:09:23+08:00",
@@ -59775,7 +59775,7 @@
   {
    "slug": "allscale",
    "name": "AllScale",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=AllScale",
    "official_handle": "",
@@ -59808,6 +59808,43 @@
      "url": "https://x.com/yujuhao/status/2138290187759456583"
     }
    ]
+  },
+  {
+   "slug": "hustleonink",
+   "name": "Hustleonink",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Hustleonink",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-30T23:32:47+08:00",
+   "last_seen_iso": "2026-12-30T23:32:47+08:00",
+   "summary": "Hustleonink 新项目首提：Ink 链上 1500 个 living NFTs 共享一座岛、无人控制，开放 100 个 first access 名额，关注 @Hustleonink、点赞转发并留言 Ink 钱包申请，人工审核去除机器人与重复、留言不保证名额；官方号 @Hustleonink，无 ticker/CA，勿向陌生私信交私钥或助记词。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "lightdyk",
+     "id": "@indak88"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006991",
+     "who_name": "lightdyk",
+     "who_id": "@indak88",
+     "time": "2026-12-30T23:32:47+08:00",
+     "text_zh": "Hustleonink 新项目首提：Ink 链上 1500 个 living NFTs 共享一座岛、无人控制，开放 100 个 first access 名额，关注 @Hustleonink、点赞转发并留言 Ink 钱包申请，人工审核去除机器人与重复、留言不保证名额；官方号 @Hustleonink，无 ticker/CA，勿向陌生私信交私钥或助记词。",
+     "text_en": "Something is landing on @inkonchain \n1,500 living NFTs. One shared island. Nobody controls them, not even you\n\nWant a first access spot?\n1. Follow @Hustleonink\n2. Like + RT this post\n3. Drop your Ink wallet below 👇\n\n100 first access spots Dropping your wallet puts you in the list. It does not guarantee a spot. We review every entry by hand and remove bots and duplicates.\n\nLet the experiment begin 🛸",
+     "url": "https://x.com/indak88/status/2138297248740155610"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -59826,16 +59863,16 @@
     "focus_question": "IThinkItsArt（@IThinkItsArt）即 ITIA（I Think It's Art）：Genesis 白名单申请还剩 4 天截止（11 月 18 日）；Genesis 总量 1,111、免费 mint、以太坊链、OpenSea，白名单走 ITIAverse 申请。"
    },
    {
-    "slug": "bunker",
-    "name": "Bunker",
-    "archetype": "whitelist · early",
-    "focus_question": "Bunker 第12次提及：@BunkerPQC 预售今晚（2026-12-29）23:00 开始，入口 solrocket.io，ticker $BUNKER，未给 CA。"
+    "slug": "bullshot",
+    "name": "Bullshot",
+    "archetype": "early · mechanism",
+    "focus_question": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Inkidents、RedSeal、BIRC20、Binagun、Wizart、Siphons、Quotrons404、BLOOPhq、otomate_trade、Wirehouse、SatRush、Manic、xlayer_meme、The Shonen Saga、量子蛙、Xons、Ink Owls、The Native Stack、Omnivein、Dustink、Hashheads、NEIRO、RealFin、AllScale",
+   "今日新上站项目：Inkidents、RedSeal、BIRC20、Binagun、Wizart、Siphons、Quotrons404、BLOOPhq、otomate_trade、Wirehouse、SatRush、Manic、xlayer_meme、The Shonen Saga、量子蛙、Xons、Ink Owls、The Native Stack、Omnivein、Dustink、Hashheads、NEIRO、RealFin、AllScale、Hustleonink",
    "当前热度最高：RGBHorse（指数 21，60 次提及）",
-   "雷达累计追踪 949 个项目、3226 次有效提及（快照 2026-12-30 23:12）"
+   "雷达累计追踪 950 个项目、3227 次有效提及（快照 2026-12-30 23:49）"
   ]
  }
 }
