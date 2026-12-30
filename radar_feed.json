@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-30T13:27:55+08:00",
+ "generated_at_iso": "2026-12-30T13:41:52+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -58769,22 +58769,27 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 11,
+   "mentions": 4,
+   "authors": 2,
    "first_seen_iso": "2026-12-30T07:02:04+08:00",
-   "last_seen_iso": "2026-12-30T07:02:04+08:00",
-   "summary": "RedSeal 新项目首提：已上线Seal Check，可在浏览器核对RGB付款请求；白名单已经开启，铸造平台和时间还没定、还没开铸。官方号 @RedSealBTC，原帖未给ticker/CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-30T13:37:23+08:00",
+   "summary": "RedSeal 第 4 次提及：迪尔Dir. @gn_zebraleyuan 称刚看到白名单准备申请，关注原因是贴合一月份 BTC RGB 叙事；本条未给新的铸造时间或入口，官方号 @RedSealBTC，ticker 沿历史 null。累计 4 次提及、2 人提及。",
    "handles": [
     {
      "name": "观心☯️",
      "id": "@8x8x8_x"
+    },
+    {
+     "name": "zsygtbbbbot",
+     "id": "@gn_zebraleyuan"
     }
    ],
    "tags": [
     "early",
     "whitelist",
-    "mint"
+    "mint",
+    "mechanism"
    ],
    "tweets": [
     {
@@ -58795,13 +58800,40 @@
      "text_zh": "BTC 生态日报 No.091｜12.30\n\n1⃣ $BADGER 开盘了，预售超募 1,669 倍 @BadgerRGB @RGBHorse ⭐⭐⭐⭐\n预售共 7,342 个钱包参与，承诺 1,226 万美元，超募 1,669 倍。北京 12/29 20:30 在 DarkHorse 开交易，官方说开盘最高到预售价的 210 倍以上，13 分钟后又回落到约 94 倍。空投领取中途出过配置问题，北京 12/30 00:48 官方说两个空投池都开了。\n\n2⃣ $WIZ 领取开了，不到 8 小时领走 527.97 万枚 @secretwiz_rgb ⭐⭐⭐\n北京 12/29 21:00 在 MASKED 开领。北京 12/30 04:47 官方说已领 5,279,681 枚，441 个钱包，占本次领取额度的 33.98%。截止北京 2027/1/1 09:00，没领的退回公募。\n\n3⃣ UniHexa 一次上了 15 个资产，又补了下架规则 @Uni_Hexa ⭐⭐⭐\n北京 12/29 11:37 上线符文 DECENTRALIZED 和 14 个 BRC-20，都能对 BTC 交易。同日北京 22:00 又说，已上架资产如果有明确欺诈证据，也会下架。平台说只审技术条件，不背书项目。\n\n4⃣ Bitcoin Core 发布 32.2、31.4、30.6 ⭐⭐⭐\n北京 12/29 从下午到晚上，三个维护版本先后发布，主要修 bug、改进性能和更新翻译。\n\n5⃣ MASK/OFF 白名单网站推迟了 @MaskOff_BTC ⭐⭐\n原定北京 12/29 晚上开官网白名单，官方同日 18:22 说还在修 bug，要稍作推迟，交稿时还没给新时间。\n\n📡 雷达\n· Tolly Fast（@TollyLabs）：Signet 测试里 BTC/USDT 兑换最快 1.7 秒，还在收尾测试，没给主网日期。\n· RedSeal（@RedSealBTC）：上线了 Seal Check，可以在浏览器里核对 RGB 付款请求。白名单已经开了，铸造平台和时间还没定，还没开铸。\n· Ordcraft 二级（@Ordcraft_World）：ord.net 累计成交从上一期约 0.00027 BTC 涨到约 0.0059 BTC，挂单 110，持有人 327。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2138047922684277121"
+    },
+    {
+     "id": "tg-978006780",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@gn_zebraleyuan",
+     "time": "2026-12-30T13:32:54+08:00",
+     "text_zh": "RedSeal 第 2 次提及：迪尔Dir. @gn_zebraleyuan 转推称封存在比特币上、RGB 客户端验证，对选定用户与 OG BTC 社区免费，白名单已开启；转推内 t.co 链接经核实指向 RedSeal 官网 redseal.live，白名单页称总量 4999 个封存红包、每个含一枚 Horse NFT 与幸运礼物（含 sats 与官网所称 $RSEAL），OG 持有人保底免费铸、其余申请审核，邀请 10 人保底免费铸。官方号 @RedSealBTC，ticker 沿历史 null。",
+     "text_en": "Sealed on Bitcoin. Client-side on RGB.\nFree for the chosen & OG BTC community.\n\nThe whitelist is open:\nhttps://t.co/Lw2TYAWgk6\n\n#RGB #BTC",
+     "url": "https://x.com/gn_zebraleyuan/status/2138146281939960141"
+    },
+    {
+     "id": "tg-978006781",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@gn_zebraleyuan",
+     "time": "2026-12-30T13:33:12+08:00",
+     "text_zh": "RedSeal 第 3 次提及：迪尔Dir. @gn_zebraleyuan 转推马年许愿封存活动，写下愿望后像 RGB 一样封存、外界只见封印、铸造时揭晓；转推内 t.co 链接经核实指向 RedSeal 官网 Seal a Wish 页，愿望在浏览器本地以 SHA-256 承诺封存、不发送给项目方，可选填 X handle 关联白名单名额，总量仍为 4999 个封存红包。官方号 @RedSealBTC，ticker 沿历史 null。",
+     "text_en": "Seal a wish for the Year of the Horse 🧧\n\nWrite it. We seal it like RGB: the world sees only the seal, you keep the wish.\n\nReveal it at mint.\n\nhttps://t.co/9wyv31eBoU\n\n#RGB #BTC #ordinals",
+     "url": "https://x.com/gn_zebraleyuan/status/2138146357898867069"
+    },
+    {
+     "id": "tg-978006783",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@gn_zebraleyuan",
+     "time": "2026-12-30T13:37:23+08:00",
+     "text_zh": "刚看到这个白名单就准备申请一下，因为链上太安静了@RedSealBTC\n关注原因是贴合一月份的BTC Rgb叙事。\n\n然后我还看到了 @Wizart_INK\n免费Mint，单钱包限2枚\n\n1月3日开始薄荷，白名单 1月2日截止，关注的理由是被 @inkonchain 官推关注。\n\n上面这两个都是免费，目前还不知道好不好拿白",
+     "text_en": "",
+     "url": "https://x.com/gn_zebraleyuan/status/2138147411163775482"
     }
    ]
   },
   {
    "slug": "birc20",
    "name": "BIRC20",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=BIRC20",
    "official_handle": "",
@@ -58840,7 +58872,7 @@
   {
    "slug": "binagun",
    "name": "Binagun",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Binagun",
    "official_handle": "",
@@ -58873,6 +58905,44 @@
      "url": "https://x.com/_mlnbro/status/2138142913238552639"
     }
    ]
+  },
+  {
+   "slug": "wizart",
+   "name": "Wizart",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Wizart",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-30T13:37:23+08:00",
+   "last_seen_iso": "2026-12-30T13:37:23+08:00",
+   "summary": "Wizart 新项目首提：迪尔Dir. @gn_zebraleyuan 称其免费 mint、单钱包限 2 枚，1 月 3 日开始铸造、白名单 1 月 2 日截止，关注理由是被 Ink 官推 @inkonchain 关注；官方号 @Wizart_INK，原帖未给 ticker、CA 与白名单入口，钟点未公布。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@gn_zebraleyuan"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006783",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@gn_zebraleyuan",
+     "time": "2026-12-30T13:37:23+08:00",
+     "text_zh": "刚看到这个白名单就准备申请一下，因为链上太安静了@RedSealBTC\n关注原因是贴合一月份的BTC Rgb叙事。\n\n然后我还看到了 @Wizart_INK\n免费Mint，单钱包限2枚\n\n1月3日开始薄荷，白名单 1月2日截止，关注的理由是被 @inkonchain 官推关注。\n\n上面这两个都是免费，目前还不知道好不好拿白",
+     "text_en": "",
+     "url": "https://x.com/gn_zebraleyuan/status/2138147411163775482"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -58898,9 +58968,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Inkidents、RedSeal、BIRC20、Binagun",
+   "今日新上站项目：Inkidents、RedSeal、BIRC20、Binagun、Wizart",
    "当前热度最高：RGBHorse（指数 21，60 次提及）",
-   "雷达累计追踪 929 个项目、3188 次有效提及（快照 2026-12-30 13:27）"
+   "雷达累计追踪 930 个项目、3192 次有效提及（快照 2026-12-30 13:41）"
   ]
  }
 }
