@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-31T02:39:25+08:00",
+ "generated_at_iso": "2026-12-31T07:20:40+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -1642,11 +1642,11 @@
    "ticker": null,
    "ca": null,
    "score": 4,
-   "mentions": 10,
+   "mentions": 11,
    "authors": 4,
    "first_seen_iso": "2026-12-09T00:35:10+08:00",
-   "last_seen_iso": "2026-12-30T07:02:04+08:00",
-   "summary": "MASK/OFF 新项目首提：比特币 RGB 上首个街头文化 PFP 系列 Night City 即将开放，五大街区面具主题、隐藏身份仅持有者可揭晓；现送出 5 个免费 mint 白名单名额，评论区留 Taproot 钱包并点赞转发参与；官网 maskoff.cc，铸造日期与总供应未公布。LiuXing 12/10 11:32 第 2 次提及：比特币隐私头像 NFT 系列，5 个霓虹街区共 8,914 枚，链上戴面具、仅持有者能摘面具看真容；现抽 8 个四折折扣白与 2 个免费白，关注 @MaskOff_BTC 与 @ETH116688、点赞转发置顶帖并留 bc1p 地址参与，约 2026-12-11 11:32 开奖，价格与 mint 日期未公布。累计 2 次提及、2 人提及。MASK/OFF 第10次提及：白名单网站推迟，原定北京时间2026-12-29晚上开官网白名单，官方同日18:22称还在修bug、稍作推迟，交稿时未给新时间。官方号 @MaskOff_BTC，无ticker/CA。",
+   "last_seen_iso": "2026-12-31T07:08:55+08:00",
+   "summary": "MASK/OFF 新项目首提：比特币 RGB 上首个街头文化 PFP 系列 Night City 即将开放，五大街区面具主题、隐藏身份仅持有者可揭晓；现送出 5 个免费 mint 白名单名额，评论区留 Taproot 钱包并点赞转发参与；官网 maskoff.cc，铸造日期与总供应未公布。LiuXing 12/10 11:32 第 2 次提及：比特币隐私头像 NFT 系列，5 个霓虹街区共 8,914 枚，链上戴面具、仅持有者能摘面具看真容；现抽 8 个四折折扣白与 2 个免费白，关注 @MaskOff_BTC 与 @ETH116688、点赞转发置顶帖并留 bc1p 地址参与，约 2026-12-11 11:32 开奖，价格与 mint 日期未公布。累计 2 次提及、2 人提及。MASK/OFF 第11次提及（观心日报 No.092雷达栏）：第一轮白名单北京时间2026-12-30 20:00已开，做完5项社交任务可申请免费铸造名额，目前不用连钱包，铸造日期未公布。官方号 @MaskOff_BTC，无ticker/CA。",
    "handles": [
     {
      "name": "indak88",
@@ -1764,6 +1764,15 @@
      "text_zh": "BTC 生态日报 No.091｜12.30\n\n1⃣ $BADGER 开盘了，预售超募 1,669 倍 @BadgerRGB @RGBHorse ⭐⭐⭐⭐\n预售共 7,342 个钱包参与，承诺 1,226 万美元，超募 1,669 倍。北京 12/29 20:30 在 DarkHorse 开交易，官方说开盘最高到预售价的 210 倍以上，13 分钟后又回落到约 94 倍。空投领取中途出过配置问题，北京 12/30 00:48 官方说两个空投池都开了。\n\n2⃣ $WIZ 领取开了，不到 8 小时领走 527.97 万枚 @secretwiz_rgb ⭐⭐⭐\n北京 12/29 21:00 在 MASKED 开领。北京 12/30 04:47 官方说已领 5,279,681 枚，441 个钱包，占本次领取额度的 33.98%。截止北京 2027/1/1 09:00，没领的退回公募。\n\n3⃣ UniHexa 一次上了 15 个资产，又补了下架规则 @Uni_Hexa ⭐⭐⭐\n北京 12/29 11:37 上线符文 DECENTRALIZED 和 14 个 BRC-20，都能对 BTC 交易。同日北京 22:00 又说，已上架资产如果有明确欺诈证据，也会下架。平台说只审技术条件，不背书项目。\n\n4⃣ Bitcoin Core 发布 32.2、31.4、30.6 ⭐⭐⭐\n北京 12/29 从下午到晚上，三个维护版本先后发布，主要修 bug、改进性能和更新翻译。\n\n5⃣ MASK/OFF 白名单网站推迟了 @MaskOff_BTC ⭐⭐\n原定北京 12/29 晚上开官网白名单，官方同日 18:22 说还在修 bug，要稍作推迟，交稿时还没给新时间。\n\n📡 雷达\n· Tolly Fast（@TollyLabs）：Signet 测试里 BTC/USDT 兑换最快 1.7 秒，还在收尾测试，没给主网日期。\n· RedSeal（@RedSealBTC）：上线了 Seal Check，可以在浏览器里核对 RGB 付款请求。白名单已经开了，铸造平台和时间还没定，还没开铸。\n· Ordcraft 二级（@Ordcraft_World）：ord.net 累计成交从上一期约 0.00027 BTC 涨到约 0.0059 BTC，挂单 110，持有人 327。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2138047922684277121"
+    },
+    {
+     "id": "tg-978007055",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-31T07:08:55+08:00",
+     "text_zh": "BTC 生态日报 No.092｜12.31\n\n1⃣ $BADGER 持有人到 19,900，价格 24 小时跌了约 24.5% @BadgerRGB ⭐⭐⭐\n北京 12/31 05:40，官网显示价格约 $0.001144，完全稀释估值约 114.4 万美元，DarkHorse 上有 19,900 个持有人。官方 12/30 回复说，网站空投选即时领取只拿 30%，另外 70% 销毁；选 30 天解锁才能拿满。\n\n2⃣ RGBVOX 早鸟可以登记补领 VOX 了 @RGBVOX ⭐⭐⭐\n北京 12/30 20:26 开放登记，早先铸了 RGBVOX 但没拿到 VOX 的，可以连 MASKED 登记，每张符合条件的 NFT 对应 2,520 个 VOX。截止北京 2027/1/1 20:16，现在只能登记，领取要等 MASKED 开放。\n\n3⃣ Xverse 第五轮比特币质押开放了 @xverse ⭐⭐⭐\n北京 12/30 19:56 官方宣布第五轮向所有人开放，用 sBTC 搭配 STX 质押，每两周发一次 sBTC 奖励。上一轮 3 天就满了，这轮名额也有限。\n\n4⃣ UniHexa 开始征集要支持的资产协议 @Uni_Hexa ⭐⭐\n北京 12/30 22:00 官方说，如果你想上架的资产用的协议还没接入，可以连钱包，在 UniHexa 网站提交想加的协议。UniHexa 会按社区需求排优先级。\n\n5⃣ OrdiLink 发射台上线，创作者可自定手续费 @OrdiLinkTrade ⭐⭐⭐\n北京 12/31 02:55 官方宣布发射台上线，创作者可以决定手续费给谁、怎么分，以及合集售完后手续费怎么处理。首批只接少量合集，要先私信官方。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：第一轮白名单北京 12/30 20:00 开了，做完 5 项社交任务可申请免费铸造名额，目前不用连钱包。还没看到铸造日期。\n· inBRC（@in_BRC）：北京 12/31 03:18 宣布发射台上线，把 Fractal 上的铭文、Runes 和 BRC-20 按 1:1 映射成 BNB Chain 代币，网站显示二级市场还没上线。\n· MASKED（@ratsonchain）：RGB 的两种联合曲线交易都在 Signet 上跑了，开发者还在收意见。一种每笔走比特币交易，约 10 分钟；另一种即时成交，但余额记在服务器上。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2138412036048785586"
     }
    ]
   },
@@ -2641,12 +2650,12 @@
    "official_handle": "@xverse",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 3,
+   "score": 3,
+   "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-08T07:30:03+08:00",
-   "last_seen_iso": "2026-12-23T06:31:18+08:00",
-   "summary": "Xverse 新项目首提：第 5 轮比特币质押预登记已开启，先预约额度再质押 sBTC，奖励每两周以 sBTC 发放；上轮 3 天填满、本轮填充亦快，入口 portfolio.xverse.app/earn/stake-bit…（原文链接截断）；目前只是预登记、非今日直接质押进账，博主未实测，官方号 @xverse。观心☯️（@8x8x8_x）12/08 07:30 发帖挖出（第 1 次提及，雷达首次收录）。累计 1 次提及、1 人提及。Xverse 第3次提及：第 5 轮 sBTC 质押预登记已开放，双周发放 BTC 奖励，目标年化约 3%，官方号 @xverse，无 ticker/CA。",
+   "last_seen_iso": "2026-12-31T07:08:55+08:00",
+   "summary": "Xverse 新项目首提：第 5 轮比特币质押预登记已开启，先预约额度再质押 sBTC，奖励每两周以 sBTC 发放；上轮 3 天填满、本轮填充亦快，入口 portfolio.xverse.app/earn/stake-bit…（原文链接截断）；目前只是预登记、非今日直接质押进账，博主未实测，官方号 @xverse。观心☯️（@8x8x8_x）12/08 07:30 发帖挖出（第 1 次提及，雷达首次收录）。累计 1 次提及、1 人提及。Xverse 第4次提及（观心日报 No.092）：第五轮比特币质押已向所有人开放，用sBTC搭配STX质押、每两周发一次sBTC奖励，上一轮3天满额、本轮名额有限。官方号 @xverse，无ticker/CA。",
    "handles": [
     {
      "name": "8x8x8_x",
@@ -2687,6 +2696,15 @@
      "text_zh": "BTC 生态日报 No.084｜12.23\n\n1⃣ UniHexa 二期上线免金库开市 @Uni_Hexa ⭐⭐⭐⭐\n半自动上币推出后，二期接着落地。现在申请开现货市场不用建流动性金库，也不用先押做市资金，零上币费，靠买卖盘挂单起步。想首日做市，仍可自选金库和内置机器人。同时开放新协议支持申请，目前支持 BRC-20 和 Runes，社区可以直接提下一个接什么。\n\n2⃣ Blockstream 部署企业级非托管原子互换 @Blockstream ⭐⭐⭐⭐\nEnterprise Swaps 开始面向首批企业客户部署，支持比特币主链和闪电网络双向非托管互换，不经过中间托管方。每笔互换自带退款路径，没跑完资金能拿回。LQWD Technologies 是首批试点企业之一。\n\n3⃣ DarkHorse 创世 Meme 投票开跑，首批 8 个项目入围 @RGBHorse ⭐⭐⭐\n从 300 多个报名里筛出首批 8 家：Alpaca、Bitcat、DARKRIDER、ENDEXE、Honey Badger、Sir Ginger、SIR NEIGH、UNEXPECTED。马蹄铁持有人 1 枚 1 票，截止北京 12/24 20:00。冠军拿 3,000 美元加主网首个发射席位，走低硬顶公平超募，按比例分配，多出的 BTC 自动退回。项目方承诺的硬顶和空投，由平台在发射时锁死执行。后面几天合格项目还能补进投票池。\n\n4⃣ SecretWiz 定档 $WIZ 领取窗口，12/29 晚 9 点开领 @secretwiz_rgb ⭐⭐⭐\n领取窗口一共 60 小时，北京时间 12/29 21:00 到 1/1 09:00，在 MASKED 领。公募奖励会自动合并进额度，逾期未领的并入公募，用来给 WIZ/USDT 补流动性。开领前会再做一次最终快照，期间转移或卖掉的巫师不计入原钱包额度。目前公募已认购约 200.26 万枚，57 人，约占 47.7%。\n\n5⃣ Shielded Nakas 宣布以后不再发免费空投 @ShieldedNaka ⭐⭐⭐\n1,314 枚 ORDOK Kageshima 在 12/21 下午发完。北京 12/23 凌晨，项目方说有少数人因为资产被转移或挂单没领到，事后又来抱怨，于是决定以后不再发免费空投。Obi-Wan 说链上 AI 这一轮更新是他在这块的最后一次。Ord Dropz 最近几笔成交在 5.5 万到 8 万聪（约 0.00055–0.0008 BTC）。\n\n📡 雷达\n· Stacks / Xverse（@Stacks / @xverse）：12/22 公布 sBTC 签名方过去一周新添 5 家，包括 Republic、Meria Finance 等。Xverse 开放第 5 轮 sBTC 质押预登记，双周发 BTC 奖励，目标年化约 3%。\n· MASKED / SatSea（@ratsonchain / @thesatsea）：MASKED 在 Signet 上线 ORDI 联合曲线，目前按聪计价，等 RGB 版 USDT 出来再接。SatSea 上线项目方自助导出持有人快照。SatSea：satsea.xyz/?ref=TBUPG\n· Honey Badger（@BadgerRGB）：DarkHorse 首批入围项目，官网开了 5,000 万枚免费预领，覆盖 BTC、符文、铭文、BRC-20 和跨链亏损地址。马蹄铁持有人另有 3,000 万枚独立池，发射时在 DarkHorse 领。跨链那部分要把自托管 BTC 地址绑上，用一次免费的链下签名。\n· 跟进：Ordcraft（@Ordcraft_World）免费公铸到 991 枚，说到 1,111 枚时公布最终数量，并写了不一定 3,333 枚都会出来。$RGB 水龙头已领 99.24%，13.35 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2135503465027957119"
+    },
+    {
+     "id": "tg-978007055",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-31T07:08:55+08:00",
+     "text_zh": "BTC 生态日报 No.092｜12.31\n\n1⃣ $BADGER 持有人到 19,900，价格 24 小时跌了约 24.5% @BadgerRGB ⭐⭐⭐\n北京 12/31 05:40，官网显示价格约 $0.001144，完全稀释估值约 114.4 万美元，DarkHorse 上有 19,900 个持有人。官方 12/30 回复说，网站空投选即时领取只拿 30%，另外 70% 销毁；选 30 天解锁才能拿满。\n\n2⃣ RGBVOX 早鸟可以登记补领 VOX 了 @RGBVOX ⭐⭐⭐\n北京 12/30 20:26 开放登记，早先铸了 RGBVOX 但没拿到 VOX 的，可以连 MASKED 登记，每张符合条件的 NFT 对应 2,520 个 VOX。截止北京 2027/1/1 20:16，现在只能登记，领取要等 MASKED 开放。\n\n3⃣ Xverse 第五轮比特币质押开放了 @xverse ⭐⭐⭐\n北京 12/30 19:56 官方宣布第五轮向所有人开放，用 sBTC 搭配 STX 质押，每两周发一次 sBTC 奖励。上一轮 3 天就满了，这轮名额也有限。\n\n4⃣ UniHexa 开始征集要支持的资产协议 @Uni_Hexa ⭐⭐\n北京 12/30 22:00 官方说，如果你想上架的资产用的协议还没接入，可以连钱包，在 UniHexa 网站提交想加的协议。UniHexa 会按社区需求排优先级。\n\n5⃣ OrdiLink 发射台上线，创作者可自定手续费 @OrdiLinkTrade ⭐⭐⭐\n北京 12/31 02:55 官方宣布发射台上线，创作者可以决定手续费给谁、怎么分，以及合集售完后手续费怎么处理。首批只接少量合集，要先私信官方。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：第一轮白名单北京 12/30 20:00 开了，做完 5 项社交任务可申请免费铸造名额，目前不用连钱包。还没看到铸造日期。\n· inBRC（@in_BRC）：北京 12/31 03:18 宣布发射台上线，把 Fractal 上的铭文、Runes 和 BRC-20 按 1:1 映射成 BNB Chain 代币，网站显示二级市场还没上线。\n· MASKED（@ratsonchain）：RGB 的两种联合曲线交易都在 Signet 上跑了，开发者还在收意见。一种每笔走比特币交易，约 10 分钟；另一种即时成交，但余额记在服务器上。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2138412036048785586"
     }
    ]
   },
@@ -3808,12 +3826,12 @@
    "official_handle": "@RGBVOX",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 16,
+   "score": 3,
+   "mentions": 17,
    "authors": 9,
    "first_seen_iso": "2026-12-07T07:03:32+08:00",
-   "last_seen_iso": "2026-12-19T07:48:50+08:00",
-   "summary": "RGBVOX 第 9 次提及：二姐称已拿到 20 个 GTD 名额，参与需关注 @RGBVOX 与 @erjie22 并在评论区留 bc1p 开头的 BTC 地址；项目为比特币 RGB UDA 像素风头像 NFT，总量 6,666 个、300 种特征、80 个 1/1，白单基本免费（约 1.6 美元封装费），Decode the Vox 猜特征玩法在 mint 当天抽 20 个荣誉版 1/1；二姐同时提醒拿到白单的 KOL 较多、每人约 10-20 个名额，个人担心热度被稀释（自称无实质证据）。累计 9 次提及、8 人提及。风险警示：RGBVOX 第16次提及，早鸟 VOX 已预留，MASKED 正在做领取页，目前已铸1,329/6,666；开发者另演示 Signet 上的递归 RGB。领取页未开前不要点陌生链接、不要交助记词，官方号 @RGBVOX。无 ticker/CA。",
+   "last_seen_iso": "2026-12-31T07:08:55+08:00",
+   "summary": "RGBVOX 第 9 次提及：二姐称已拿到 20 个 GTD 名额，参与需关注 @RGBVOX 与 @erjie22 并在评论区留 bc1p 开头的 BTC 地址；项目为比特币 RGB UDA 像素风头像 NFT，总量 6,666 个、300 种特征、80 个 1/1，白单基本免费（约 1.6 美元封装费），Decode the Vox 猜特征玩法在 mint 当天抽 20 个荣誉版 1/1；二姐同时提醒拿到白单的 KOL 较多、每人约 10-20 个名额，个人担心热度被稀释（自称无实质证据）。累计 9 次提及、8 人提及。高风险：RGBVOX 第17次提及（观心日报 No.092），早鸟可登记补领VOX：早先铸了RGBVOX但没拿到VOX者连MASKED登记，每张符合条件NFT对应2,520个VOX，登记截止北京时间2027-01-01 20:16，现在只能登记、领取等MASKED开放。官方号 @RGBVOX，无ticker/CA，登记前经官方渠道核对、勿交助记词。",
    "handles": [
     {
      "name": "hai39474390",
@@ -4009,6 +4027,15 @@
      "text_zh": "BTC 生态日报 No.080｜12.19\n\n1⃣ UniHexa 上线半自动上币 @Uni_Hexa ⭐⭐⭐⭐\n首批支持 BRC-20 和 Runes。项目方自备初始 BTC 和代币，UniHexa 免费提供金库和做市机器人，0 上币费、不抽做市收益，随时可停。现阶段还要人工审核，免抵押上币下个版本才上。\n\n2⃣ LND 发 v0.22-beta 安全升级 @lightning…",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2134073412029166039"
+    },
+    {
+     "id": "tg-978007055",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-31T07:08:55+08:00",
+     "text_zh": "BTC 生态日报 No.092｜12.31\n\n1⃣ $BADGER 持有人到 19,900，价格 24 小时跌了约 24.5% @BadgerRGB ⭐⭐⭐\n北京 12/31 05:40，官网显示价格约 $0.001144，完全稀释估值约 114.4 万美元，DarkHorse 上有 19,900 个持有人。官方 12/30 回复说，网站空投选即时领取只拿 30%，另外 70% 销毁；选 30 天解锁才能拿满。\n\n2⃣ RGBVOX 早鸟可以登记补领 VOX 了 @RGBVOX ⭐⭐⭐\n北京 12/30 20:26 开放登记，早先铸了 RGBVOX 但没拿到 VOX 的，可以连 MASKED 登记，每张符合条件的 NFT 对应 2,520 个 VOX。截止北京 2027/1/1 20:16，现在只能登记，领取要等 MASKED 开放。\n\n3⃣ Xverse 第五轮比特币质押开放了 @xverse ⭐⭐⭐\n北京 12/30 19:56 官方宣布第五轮向所有人开放，用 sBTC 搭配 STX 质押，每两周发一次 sBTC 奖励。上一轮 3 天就满了，这轮名额也有限。\n\n4⃣ UniHexa 开始征集要支持的资产协议 @Uni_Hexa ⭐⭐\n北京 12/30 22:00 官方说，如果你想上架的资产用的协议还没接入，可以连钱包，在 UniHexa 网站提交想加的协议。UniHexa 会按社区需求排优先级。\n\n5⃣ OrdiLink 发射台上线，创作者可自定手续费 @OrdiLinkTrade ⭐⭐⭐\n北京 12/31 02:55 官方宣布发射台上线，创作者可以决定手续费给谁、怎么分，以及合集售完后手续费怎么处理。首批只接少量合集，要先私信官方。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：第一轮白名单北京 12/30 20:00 开了，做完 5 项社交任务可申请免费铸造名额，目前不用连钱包。还没看到铸造日期。\n· inBRC（@in_BRC）：北京 12/31 03:18 宣布发射台上线，把 Fractal 上的铭文、Runes 和 BRC-20 按 1:1 映射成 BNB Chain 代币，网站显示二级市场还没上线。\n· MASKED（@ratsonchain）：RGB 的两种联合曲线交易都在 Signet 上跑了，开发者还在收意见。一种每笔走比特币交易，约 10 分钟；另一种即时成交，但余额记在服务器上。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2138412036048785586"
     }
    ]
   },
@@ -8113,12 +8140,12 @@
    "official_handle": "@Uni_Hexa",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 7,
+   "score": 4,
+   "mentions": 8,
    "authors": 1,
    "first_seen_iso": "2026-12-04T07:11:02+08:00",
-   "last_seen_iso": "2026-12-30T07:02:04+08:00",
-   "summary": "UniHexa 是新项目：12 月可申请为 brc-20 或 Runes 开现货市场，半自动上架系统在做最后测试。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里发帖挖出（第 1 次提及，雷达首次收录）：带流动性金库开市场——用 BTC 与代币注资，平台提供按设定下单的机器人、资金仍归申请人；同月还计划推出不交初始流动性也能申请，2027 年一季度目标同一交易对允许多人申请金库。官方账号 @Uni_Hexa（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。UniHexa 第7次提及：一次上架15个资产，北京时间2026-12-29 11:37上线符文DECENTRALIZED和14个BRC-20，均可对BTC交易；同日22:00补充下架规则，已上架资产有明确欺诈证据也会下架，平台只审技术条件、不背书项目。官方号 @Uni_Hexa，无ticker/CA。",
+   "last_seen_iso": "2026-12-31T07:08:55+08:00",
+   "summary": "UniHexa 是新项目：12 月可申请为 brc-20 或 Runes 开现货市场，半自动上架系统在做最后测试。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里发帖挖出（第 1 次提及，雷达首次收录）：带流动性金库开市场——用 BTC 与代币注资，平台提供按设定下单的机器人、资金仍归申请人；同月还计划推出不交初始流动性也能申请，2027 年一季度目标同一交易对允许多人申请金库。官方账号 @Uni_Hexa（原帖点名），卡片链接直链官方号。无 ticker / CA。累计 1 次提及、1 人提及。UniHexa 第8次提及（观心日报 No.092）：开始征集要支持的资产协议，想上架资产所用协议尚未接入者可连钱包在UniHexa网站提交，平台按社区需求排优先级。官方号 @Uni_Hexa，无ticker/CA。",
    "handles": [
     {
      "name": "8x8x8_x",
@@ -8196,6 +8223,15 @@
      "text_zh": "BTC 生态日报 No.091｜12.30\n\n1⃣ $BADGER 开盘了，预售超募 1,669 倍 @BadgerRGB @RGBHorse ⭐⭐⭐⭐\n预售共 7,342 个钱包参与，承诺 1,226 万美元，超募 1,669 倍。北京 12/29 20:30 在 DarkHorse 开交易，官方说开盘最高到预售价的 210 倍以上，13 分钟后又回落到约 94 倍。空投领取中途出过配置问题，北京 12/30 00:48 官方说两个空投池都开了。\n\n2⃣ $WIZ 领取开了，不到 8 小时领走 527.97 万枚 @secretwiz_rgb ⭐⭐⭐\n北京 12/29 21:00 在 MASKED 开领。北京 12/30 04:47 官方说已领 5,279,681 枚，441 个钱包，占本次领取额度的 33.98%。截止北京 2027/1/1 09:00，没领的退回公募。\n\n3⃣ UniHexa 一次上了 15 个资产，又补了下架规则 @Uni_Hexa ⭐⭐⭐\n北京 12/29 11:37 上线符文 DECENTRALIZED 和 14 个 BRC-20，都能对 BTC 交易。同日北京 22:00 又说，已上架资产如果有明确欺诈证据，也会下架。平台说只审技术条件，不背书项目。\n\n4⃣ Bitcoin Core 发布 32.2、31.4、30.6 ⭐⭐⭐\n北京 12/29 从下午到晚上，三个维护版本先后发布，主要修 bug、改进性能和更新翻译。\n\n5⃣ MASK/OFF 白名单网站推迟了 @MaskOff_BTC ⭐⭐\n原定北京 12/29 晚上开官网白名单，官方同日 18:22 说还在修 bug，要稍作推迟，交稿时还没给新时间。\n\n📡 雷达\n· Tolly Fast（@TollyLabs）：Signet 测试里 BTC/USDT 兑换最快 1.7 秒，还在收尾测试，没给主网日期。\n· RedSeal（@RedSealBTC）：上线了 Seal Check，可以在浏览器里核对 RGB 付款请求。白名单已经开了，铸造平台和时间还没定，还没开铸。\n· Ordcraft 二级（@Ordcraft_World）：ord.net 累计成交从上一期约 0.00027 BTC 涨到约 0.0059 BTC，挂单 110，持有人 327。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2138047922684277121"
+    },
+    {
+     "id": "tg-978007055",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-31T07:08:55+08:00",
+     "text_zh": "BTC 生态日报 No.092｜12.31\n\n1⃣ $BADGER 持有人到 19,900，价格 24 小时跌了约 24.5% @BadgerRGB ⭐⭐⭐\n北京 12/31 05:40，官网显示价格约 $0.001144，完全稀释估值约 114.4 万美元，DarkHorse 上有 19,900 个持有人。官方 12/30 回复说，网站空投选即时领取只拿 30%，另外 70% 销毁；选 30 天解锁才能拿满。\n\n2⃣ RGBVOX 早鸟可以登记补领 VOX 了 @RGBVOX ⭐⭐⭐\n北京 12/30 20:26 开放登记，早先铸了 RGBVOX 但没拿到 VOX 的，可以连 MASKED 登记，每张符合条件的 NFT 对应 2,520 个 VOX。截止北京 2027/1/1 20:16，现在只能登记，领取要等 MASKED 开放。\n\n3⃣ Xverse 第五轮比特币质押开放了 @xverse ⭐⭐⭐\n北京 12/30 19:56 官方宣布第五轮向所有人开放，用 sBTC 搭配 STX 质押，每两周发一次 sBTC 奖励。上一轮 3 天就满了，这轮名额也有限。\n\n4⃣ UniHexa 开始征集要支持的资产协议 @Uni_Hexa ⭐⭐\n北京 12/30 22:00 官方说，如果你想上架的资产用的协议还没接入，可以连钱包，在 UniHexa 网站提交想加的协议。UniHexa 会按社区需求排优先级。\n\n5⃣ OrdiLink 发射台上线，创作者可自定手续费 @OrdiLinkTrade ⭐⭐⭐\n北京 12/31 02:55 官方宣布发射台上线，创作者可以决定手续费给谁、怎么分，以及合集售完后手续费怎么处理。首批只接少量合集，要先私信官方。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：第一轮白名单北京 12/30 20:00 开了，做完 5 项社交任务可申请免费铸造名额，目前不用连钱包。还没看到铸造日期。\n· inBRC（@in_BRC）：北京 12/31 03:18 宣布发射台上线，把 Fractal 上的铭文、Runes 和 BRC-20 按 1:1 映射成 BNB Chain 代币，网站显示二级市场还没上线。\n· MASKED（@ratsonchain）：RGB 的两种联合曲线交易都在 Signet 上跑了，开发者还在收意见。一种每笔走比特币交易，约 10 分钟；另一种即时成交，但余额记在服务器上。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2138412036048785586"
     }
    ]
   },
@@ -14854,7 +14890,7 @@
    "official_handle": "@secretwiz_rgb",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 21,
    "authors": 4,
    "first_seen_iso": "2026-11-26T05:54:09+08:00",
@@ -24830,12 +24866,12 @@
    "official_handle": "@masked_wallet",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 7,
+   "score": 3,
+   "mentions": 8,
    "authors": 1,
    "first_seen_iso": "2026-11-15T07:56:11+08:00",
-   "last_seen_iso": "2026-12-23T06:31:18+08:00",
-   "summary": "MASKED 是新项目：独立开源自托管钱包。观心☯️（@8x8x8_x）11/15 07:56 在 BTC 生态日报 No.046 里发帖挖出（第 1 次提及，雷达首次收录）：@masked_wallet 发布首个 Android 版（v2.29.14），与现有 Chrome 扩展是同一套钱包：公开地址和静默收款、BRC-20、铭文，也接 RGB；应用里已有 RGB 市场和发射台，目前是在 Signet 测试网，每一步都要自己确认；还没上 Google Play，要去官方 GitHub 发版页下 APK，并核对给出的 SHA-256。这不是 BitMask，也不是 UniSat 官方钱包。$SPPT 是在其市场挂单的另一代币，不是本项目 ticker。官方账号 @masked_wallet（原帖给出），卡片链接直链官方号。无卡片入口链接：原帖给出的 GitHub 链接在原帖转发里被截断（只剩 github.com/buildOrDie/mas…），不猜测补全。无 ticker / CA。观心☯️ 11/30 在 BTC 生态日报 No.061 里第 2 次提及。累计 2 次提及、1 人提及。MASKED 第7次提及：已在 Signet 测试网上线 ORDI 联合曲线，目前按聪计价，等 RGB 版 USDT 出来再接入，帖中点名 @ratsonchain，未给官方号，ticker 按历史为 null、无 CA。",
+   "last_seen_iso": "2026-12-31T07:08:55+08:00",
+   "summary": "MASKED 是新项目：独立开源自托管钱包。观心☯️（@8x8x8_x）11/15 07:56 在 BTC 生态日报 No.046 里发帖挖出（第 1 次提及，雷达首次收录）：@masked_wallet 发布首个 Android 版（v2.29.14），与现有 Chrome 扩展是同一套钱包：公开地址和静默收款、BRC-20、铭文，也接 RGB；应用里已有 RGB 市场和发射台，目前是在 Signet 测试网，每一步都要自己确认；还没上 Google Play，要去官方 GitHub 发版页下 APK，并核对给出的 SHA-256。这不是 BitMask，也不是 UniSat 官方钱包。$SPPT 是在其市场挂单的另一代币，不是本项目 ticker。官方账号 @masked_wallet（原帖给出），卡片链接直链官方号。无卡片入口链接：原帖给出的 GitHub 链接在原帖转发里被截断（只剩 github.com/buildOrDie/mas…），不猜测补全。无 ticker / CA。观心☯️ 11/30 在 BTC 生态日报 No.061 里第 2 次提及。累计 2 次提及、1 人提及。MASKED 第8次提及（观心日报 No.092雷达栏）：RGB两种联合曲线交易都在Signet上跑，开发者还在收意见；一种每笔走比特币交易约10分钟，另一种即时成交但余额记在服务器上。帖中点名 @ratsonchain，ticker按历史为null、无CA。",
    "handles": [
     {
      "name": "8x8x8_x",
@@ -24913,6 +24949,15 @@
      "text_zh": "BTC 生态日报 No.084｜12.23\n\n1⃣ UniHexa 二期上线免金库开市 @Uni_Hexa ⭐⭐⭐⭐\n半自动上币推出后，二期接着落地。现在申请开现货市场不用建流动性金库，也不用先押做市资金，零上币费，靠买卖盘挂单起步。想首日做市，仍可自选金库和内置机器人。同时开放新协议支持申请，目前支持 BRC-20 和 Runes，社区可以直接提下一个接什么。\n\n2⃣ Blockstream 部署企业级非托管原子互换 @Blockstream ⭐⭐⭐⭐\nEnterprise Swaps 开始面向首批企业客户部署，支持比特币主链和闪电网络双向非托管互换，不经过中间托管方。每笔互换自带退款路径，没跑完资金能拿回。LQWD Technologies 是首批试点企业之一。\n\n3⃣ DarkHorse 创世 Meme 投票开跑，首批 8 个项目入围 @RGBHorse ⭐⭐⭐\n从 300 多个报名里筛出首批 8 家：Alpaca、Bitcat、DARKRIDER、ENDEXE、Honey Badger、Sir Ginger、SIR NEIGH、UNEXPECTED。马蹄铁持有人 1 枚 1 票，截止北京 12/24 20:00。冠军拿 3,000 美元加主网首个发射席位，走低硬顶公平超募，按比例分配，多出的 BTC 自动退回。项目方承诺的硬顶和空投，由平台在发射时锁死执行。后面几天合格项目还能补进投票池。\n\n4⃣ SecretWiz 定档 $WIZ 领取窗口，12/29 晚 9 点开领 @secretwiz_rgb ⭐⭐⭐\n领取窗口一共 60 小时，北京时间 12/29 21:00 到 1/1 09:00，在 MASKED 领。公募奖励会自动合并进额度，逾期未领的并入公募，用来给 WIZ/USDT 补流动性。开领前会再做一次最终快照，期间转移或卖掉的巫师不计入原钱包额度。目前公募已认购约 200.26 万枚，57 人，约占 47.7%。\n\n5⃣ Shielded Nakas 宣布以后不再发免费空投 @ShieldedNaka ⭐⭐⭐\n1,314 枚 ORDOK Kageshima 在 12/21 下午发完。北京 12/23 凌晨，项目方说有少数人因为资产被转移或挂单没领到，事后又来抱怨，于是决定以后不再发免费空投。Obi-Wan 说链上 AI 这一轮更新是他在这块的最后一次。Ord Dropz 最近几笔成交在 5.5 万到 8 万聪（约 0.00055–0.0008 BTC）。\n\n📡 雷达\n· Stacks / Xverse（@Stacks / @xverse）：12/22 公布 sBTC 签名方过去一周新添 5 家，包括 Republic、Meria Finance 等。Xverse 开放第 5 轮 sBTC 质押预登记，双周发 BTC 奖励，目标年化约 3%。\n· MASKED / SatSea（@ratsonchain / @thesatsea）：MASKED 在 Signet 上线 ORDI 联合曲线，目前按聪计价，等 RGB 版 USDT 出来再接。SatSea 上线项目方自助导出持有人快照。SatSea：satsea.xyz/?ref=TBUPG\n· Honey Badger（@BadgerRGB）：DarkHorse 首批入围项目，官网开了 5,000 万枚免费预领，覆盖 BTC、符文、铭文、BRC-20 和跨链亏损地址。马蹄铁持有人另有 3,000 万枚独立池，发射时在 DarkHorse 领。跨链那部分要把自托管 BTC 地址绑上，用一次免费的链下签名。\n· 跟进：Ordcraft（@Ordcraft_World）免费公铸到 991 枚，说到 1,111 枚时公布最终数量，并写了不一定 3,333 枚都会出来。$RGB 水龙头已领 99.24%，13.35 万人，12/25 12:00 结束。RGB水龙头：rgb.dhorse.fun/?ref=DHORSE-HW…\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2135503465027957119"
+    },
+    {
+     "id": "tg-978007055",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-31T07:08:55+08:00",
+     "text_zh": "BTC 生态日报 No.092｜12.31\n\n1⃣ $BADGER 持有人到 19,900，价格 24 小时跌了约 24.5% @BadgerRGB ⭐⭐⭐\n北京 12/31 05:40，官网显示价格约 $0.001144，完全稀释估值约 114.4 万美元，DarkHorse 上有 19,900 个持有人。官方 12/30 回复说，网站空投选即时领取只拿 30%，另外 70% 销毁；选 30 天解锁才能拿满。\n\n2⃣ RGBVOX 早鸟可以登记补领 VOX 了 @RGBVOX ⭐⭐⭐\n北京 12/30 20:26 开放登记，早先铸了 RGBVOX 但没拿到 VOX 的，可以连 MASKED 登记，每张符合条件的 NFT 对应 2,520 个 VOX。截止北京 2027/1/1 20:16，现在只能登记，领取要等 MASKED 开放。\n\n3⃣ Xverse 第五轮比特币质押开放了 @xverse ⭐⭐⭐\n北京 12/30 19:56 官方宣布第五轮向所有人开放，用 sBTC 搭配 STX 质押，每两周发一次 sBTC 奖励。上一轮 3 天就满了，这轮名额也有限。\n\n4⃣ UniHexa 开始征集要支持的资产协议 @Uni_Hexa ⭐⭐\n北京 12/30 22:00 官方说，如果你想上架的资产用的协议还没接入，可以连钱包，在 UniHexa 网站提交想加的协议。UniHexa 会按社区需求排优先级。\n\n5⃣ OrdiLink 发射台上线，创作者可自定手续费 @OrdiLinkTrade ⭐⭐⭐\n北京 12/31 02:55 官方宣布发射台上线，创作者可以决定手续费给谁、怎么分，以及合集售完后手续费怎么处理。首批只接少量合集，要先私信官方。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：第一轮白名单北京 12/30 20:00 开了，做完 5 项社交任务可申请免费铸造名额，目前不用连钱包。还没看到铸造日期。\n· inBRC（@in_BRC）：北京 12/31 03:18 宣布发射台上线，把 Fractal 上的铭文、Runes 和 BRC-20 按 1:1 映射成 BNB Chain 代币，网站显示二级市场还没上线。\n· MASKED（@ratsonchain）：RGB 的两种联合曲线交易都在 Signet 上跑了，开发者还在收意见。一种每笔走比特币交易，约 10 分钟；另一种即时成交，但余额记在服务器上。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2138412036048785586"
     }
    ]
   },
@@ -44997,12 +45042,12 @@
    "official_handle": "@OrdiLinkTrade",
    "ticker": "$ORDILINK",
    "ca": null,
-   "score": 0,
-   "mentions": 4,
+   "score": 3,
+   "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-13T07:38:53+08:00",
-   "last_seen_iso": "2026-12-19T07:48:50+08:00",
-   "summary": "OrdiLink 第4次提及：已做好 BRC-20 托管模式（用 SOL 买入后先存金库、以后再提 BTC），但尚未开放。官方号 @OrdiLinkTrade，ticker按历史为 ORDILINK、无CA。累计 4 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-31T07:08:55+08:00",
+   "summary": "OrdiLink 第5次提及（观心日报 No.092）：发射台已上线，创作者可自定手续费给谁、怎么分及合集售完后手续费处理方式；首批只接少量合集、需先私信官方。官方号 @OrdiLinkTrade，ticker按历史为ORDILINK、无CA。累计 5 次提及、1 人提及。",
    "handles": [
     {
      "name": "观心☯️",
@@ -45011,7 +45056,8 @@
    ],
    "tags": [
     "mechanism",
-    "early"
+    "early",
+    "agent-launch"
    ],
    "tweets": [
     {
@@ -45049,6 +45095,15 @@
      "text_zh": "BTC 生态日报 No.080｜12.19\n\n1⃣ UniHexa 上线半自动上币 @Uni_Hexa ⭐⭐⭐⭐\n首批支持 BRC-20 和 Runes。项目方自备初始 BTC 和代币，UniHexa 免费提供金库和做市机器人，0 上币费、不抽做市收益，随时可停。现阶段还要人工审核，免抵押上币下个版本才上。\n\n2⃣ LND 发 v0.22-beta 安全升级 @lightning…",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2134073412029166039"
+    },
+    {
+     "id": "tg-978007055",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-31T07:08:55+08:00",
+     "text_zh": "BTC 生态日报 No.092｜12.31\n\n1⃣ $BADGER 持有人到 19,900，价格 24 小时跌了约 24.5% @BadgerRGB ⭐⭐⭐\n北京 12/31 05:40，官网显示价格约 $0.001144，完全稀释估值约 114.4 万美元，DarkHorse 上有 19,900 个持有人。官方 12/30 回复说，网站空投选即时领取只拿 30%，另外 70% 销毁；选 30 天解锁才能拿满。\n\n2⃣ RGBVOX 早鸟可以登记补领 VOX 了 @RGBVOX ⭐⭐⭐\n北京 12/30 20:26 开放登记，早先铸了 RGBVOX 但没拿到 VOX 的，可以连 MASKED 登记，每张符合条件的 NFT 对应 2,520 个 VOX。截止北京 2027/1/1 20:16，现在只能登记，领取要等 MASKED 开放。\n\n3⃣ Xverse 第五轮比特币质押开放了 @xverse ⭐⭐⭐\n北京 12/30 19:56 官方宣布第五轮向所有人开放，用 sBTC 搭配 STX 质押，每两周发一次 sBTC 奖励。上一轮 3 天就满了，这轮名额也有限。\n\n4⃣ UniHexa 开始征集要支持的资产协议 @Uni_Hexa ⭐⭐\n北京 12/30 22:00 官方说，如果你想上架的资产用的协议还没接入，可以连钱包，在 UniHexa 网站提交想加的协议。UniHexa 会按社区需求排优先级。\n\n5⃣ OrdiLink 发射台上线，创作者可自定手续费 @OrdiLinkTrade ⭐⭐⭐\n北京 12/31 02:55 官方宣布发射台上线，创作者可以决定手续费给谁、怎么分，以及合集售完后手续费怎么处理。首批只接少量合集，要先私信官方。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：第一轮白名单北京 12/30 20:00 开了，做完 5 项社交任务可申请免费铸造名额，目前不用连钱包。还没看到铸造日期。\n· inBRC（@in_BRC）：北京 12/31 03:18 宣布发射台上线，把 Fractal 上的铭文、Runes 和 BRC-20 按 1:1 映射成 BNB Chain 代币，网站显示二级市场还没上线。\n· MASKED（@ratsonchain）：RGB 的两种联合曲线交易都在 Signet 上跑了，开发者还在收意见。一种每笔走比特币交易，约 10 分钟；另一种即时成交，但余额记在服务器上。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2138412036048785586"
     }
    ]
   },
@@ -49007,7 +49062,7 @@
    "official_handle": "@BitlightLabs",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-18T06:00:17+08:00",
@@ -52393,11 +52448,11 @@
    "ticker": null,
    "ca": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
    "score": 18,
-   "mentions": 25,
+   "mentions": 26,
    "authors": 12,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
-   "last_seen_iso": "2026-12-30T09:36:51+08:00",
-   "summary": "高风险：BadgerBTC 第25次提及，二姐称其黑马账号可领5,996.1个 $BADGER（按当时价格约8.48美元），领取分30天、每天约199.87个；若选择即时全部领取只能拿到30%、剩余70%直接销毁，按日领取30天可拿到100%，领取前务必确认选项、勿误选即时领取。官方号 @BadgerRGB，历史ticker为null、CA沿用历史记录，波动极高、勿追高。累计 25 次提及、12 人提及。",
+   "last_seen_iso": "2026-12-31T07:08:55+08:00",
+   "summary": "高风险：BadgerBTC 第26次提及（观心日报 No.092），持有人达19,900，价格24小时跌约24.5%至约0.001144美元、完全稀释估值约114.4万美元；官方称网站空投选即时领取只拿30%、其余70%销毁，选30天解锁才能拿满。官方号 @BadgerRGB，ticker按历史为null。累计 26 次提及、12 人提及。",
    "handles": [
     {
      "name": "RK_Rocky",
@@ -52681,6 +52736,15 @@
      "text_zh": "我黑马账号一共能领 5,996.1 个 $BADGER，按现在的价格也就值个 8.48 美元。分 30 天发，每天约 199.87 个。\n\n我石头的号每个直接领了1000个到手，到黑马这里待遇就不一样了。\n\n即时全部领完只能领取30%，剩下 70% 直接销毁。还有个方案每天领，30 天内慢慢拿到 100%。\n\n有点伤心了，就这么点，还不一次给完。这对黑马用户有点过于严苛了。\n\n@RGBHorse",
      "text_en": "",
      "url": "https://x.com/erjie22/status/2138086878238958036"
+    },
+    {
+     "id": "tg-978007055",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-31T07:08:55+08:00",
+     "text_zh": "BTC 生态日报 No.092｜12.31\n\n1⃣ $BADGER 持有人到 19,900，价格 24 小时跌了约 24.5% @BadgerRGB ⭐⭐⭐\n北京 12/31 05:40，官网显示价格约 $0.001144，完全稀释估值约 114.4 万美元，DarkHorse 上有 19,900 个持有人。官方 12/30 回复说，网站空投选即时领取只拿 30%，另外 70% 销毁；选 30 天解锁才能拿满。\n\n2⃣ RGBVOX 早鸟可以登记补领 VOX 了 @RGBVOX ⭐⭐⭐\n北京 12/30 20:26 开放登记，早先铸了 RGBVOX 但没拿到 VOX 的，可以连 MASKED 登记，每张符合条件的 NFT 对应 2,520 个 VOX。截止北京 2027/1/1 20:16，现在只能登记，领取要等 MASKED 开放。\n\n3⃣ Xverse 第五轮比特币质押开放了 @xverse ⭐⭐⭐\n北京 12/30 19:56 官方宣布第五轮向所有人开放，用 sBTC 搭配 STX 质押，每两周发一次 sBTC 奖励。上一轮 3 天就满了，这轮名额也有限。\n\n4⃣ UniHexa 开始征集要支持的资产协议 @Uni_Hexa ⭐⭐\n北京 12/30 22:00 官方说，如果你想上架的资产用的协议还没接入，可以连钱包，在 UniHexa 网站提交想加的协议。UniHexa 会按社区需求排优先级。\n\n5⃣ OrdiLink 发射台上线，创作者可自定手续费 @OrdiLinkTrade ⭐⭐⭐\n北京 12/31 02:55 官方宣布发射台上线，创作者可以决定手续费给谁、怎么分，以及合集售完后手续费怎么处理。首批只接少量合集，要先私信官方。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：第一轮白名单北京 12/30 20:00 开了，做完 5 项社交任务可申请免费铸造名额，目前不用连钱包。还没看到铸造日期。\n· inBRC（@in_BRC）：北京 12/31 03:18 宣布发射台上线，把 Fractal 上的铭文、Runes 和 BRC-20 按 1:1 映射成 BNB Chain 代币，网站显示二级市场还没上线。\n· MASKED（@ratsonchain）：RGB 的两种联合曲线交易都在 Signet 上跑了，开发者还在收意见。一种每笔走比特币交易，约 10 分钟；另一种即时成交，但余额记在服务器上。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2138412036048785586"
     }
    ]
   },
@@ -56424,7 +56488,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-26T08:08:29+08:00",
@@ -57570,7 +57634,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-28T03:05:59+08:00",
@@ -59920,7 +59984,7 @@
   {
    "slug": "xenodotcash",
    "name": "XenoDotCash",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=XenoDotCash",
    "official_handle": "",
@@ -59953,6 +60017,44 @@
      "url": "https://x.com/RK_Bitcoin/status/2138343086208254294"
     }
    ]
+  },
+  {
+   "slug": "inbrc",
+   "name": "inBRC",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=inBRC",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-31T07:08:55+08:00",
+   "last_seen_iso": "2026-12-31T07:08:55+08:00",
+   "summary": "inBRC 新项目首提（观心日报 No.092雷达栏）：发射台已上线，把Fractal上的铭文、Runes和BRC-20按1:1映射成BNB Chain代币，网站显示二级市场还没上线。官方号 @in_BRC，原帖未给ticker/CA/入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "观心☯️",
+     "id": "@8x8x8_x"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism",
+    "agent-launch"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007055",
+     "who_name": "观心☯️",
+     "who_id": "@8x8x8_x",
+     "time": "2026-12-31T07:08:55+08:00",
+     "text_zh": "BTC 生态日报 No.092｜12.31\n\n1⃣ $BADGER 持有人到 19,900，价格 24 小时跌了约 24.5% @BadgerRGB ⭐⭐⭐\n北京 12/31 05:40，官网显示价格约 $0.001144，完全稀释估值约 114.4 万美元，DarkHorse 上有 19,900 个持有人。官方 12/30 回复说，网站空投选即时领取只拿 30%，另外 70% 销毁；选 30 天解锁才能拿满。\n\n2⃣ RGBVOX 早鸟可以登记补领 VOX 了 @RGBVOX ⭐⭐⭐\n北京 12/30 20:26 开放登记，早先铸了 RGBVOX 但没拿到 VOX 的，可以连 MASKED 登记，每张符合条件的 NFT 对应 2,520 个 VOX。截止北京 2027/1/1 20:16，现在只能登记，领取要等 MASKED 开放。\n\n3⃣ Xverse 第五轮比特币质押开放了 @xverse ⭐⭐⭐\n北京 12/30 19:56 官方宣布第五轮向所有人开放，用 sBTC 搭配 STX 质押，每两周发一次 sBTC 奖励。上一轮 3 天就满了，这轮名额也有限。\n\n4⃣ UniHexa 开始征集要支持的资产协议 @Uni_Hexa ⭐⭐\n北京 12/30 22:00 官方说，如果你想上架的资产用的协议还没接入，可以连钱包，在 UniHexa 网站提交想加的协议。UniHexa 会按社区需求排优先级。\n\n5⃣ OrdiLink 发射台上线，创作者可自定手续费 @OrdiLinkTrade ⭐⭐⭐\n北京 12/31 02:55 官方宣布发射台上线，创作者可以决定手续费给谁、怎么分，以及合集售完后手续费怎么处理。首批只接少量合集，要先私信官方。\n\n📡 雷达\n· MASK/OFF（@MaskOff_BTC）：第一轮白名单北京 12/30 20:00 开了，做完 5 项社交任务可申请免费铸造名额，目前不用连钱包。还没看到铸造日期。\n· inBRC（@in_BRC）：北京 12/31 03:18 宣布发射台上线，把 Fractal 上的铭文、Runes 和 BRC-20 按 1:1 映射成 BNB Chain 代币，网站显示二级市场还没上线。\n· MASKED（@ratsonchain）：RGB 的两种联合曲线交易都在 Signet 上跑了，开发者还在收意见。一种每笔走比特币交易，约 10 分钟；另一种即时成交，但余额记在服务器上。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
+     "text_en": "",
+     "url": "https://x.com/8x8x8_x/status/2138412036048785586"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -59978,9 +60080,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Bittensor、XenoDotCash",
+   "今日新上站项目：Bittensor、XenoDotCash、inBRC",
    "当前热度最高：RGBHorse（指数 21，60 次提及）",
-   "雷达累计追踪 952 个项目、3232 次有效提及（快照 2026-12-31 02:39）"
+   "雷达累计追踪 953 个项目、3240 次有效提及（快照 2026-12-31 07:20）"
   ]
  }
 }
