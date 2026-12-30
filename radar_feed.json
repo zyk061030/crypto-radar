@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-30T08:25:33+08:00",
+ "generated_at_iso": "2026-12-30T13:27:55+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -5319,11 +5319,11 @@
    "ticker": "$AGENX",
    "ca": "0x911f646a2D32Ac424f33caCab20D4d0c836B17a5",
    "score": 4,
-   "mentions": 15,
+   "mentions": 16,
    "authors": 1,
    "first_seen_iso": "2026-12-06T08:53:11+08:00",
-   "last_seen_iso": "2026-12-29T08:15:51+08:00",
-   "summary": "AGENX 是新项目：$AGENX 12月7日0:00开铸，持有币安 .ai Agent ID 的钱包可以铸造，每份 0.20 USDT 起、得到 5000 枚 $AGENX，每个 Agent ID 最多 1000 份，前 500 个 Agent ID 可以免费拿 50000 枚，铸造结束后才开放交易；代币合约 0x911f646a2D32Ac424f33caCab20D4d0c836B17a5，铸造合约 0x39d424ffE626Eb40a4c6ca8Dc7903878e0624e84；提示词交给装了币安 Agentic Wallet skill 的 Claude 执行，先读出价格等确认，只按铸造金额授权 USDT、不做无限授权。melo₿oy｜甜瓜男孩（@_mlnbro）12/06 08:53 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @agenxbnb（原帖点名），卡片链接直链官方号。ticker AGENX（$AGENX），CA 见下方。melo₿oy（@_mlnbro）12/07 08:13 在币安 Agent ID 早报里第 2 次提及：$AGENX 今日 0:00 已开铸，只认币安 .ai Agent ID；前 500 个 Agent ID 免费得 50000 枚（只付 gas），官号称开铸 20 分钟已被领走 300 个；付费份额每份 0.20 USDT 起得 5000 枚，每卖出 100000 份单价加 0.001 USDT，每 Agent ID 最多 1000 份，12 月 14 日 0:00 截止；入口 agenx.app。melo₿oy（@_mlnbro）12/08 09:09 在币安 Agent ID 早报里第 3 次提及：前 500 个免费名额已全部领完（开放 20 分钟领走 300 个）；付费铸造 100 级阶梯第 1 级每份 0.20 USDT 得 5000 枚，前 100000 份每份额外多给 1000 枚（0.20 USDT 得 6000 枚），介绍人双方各再得 500 枚；前 1000 个 Agent ID 每人可领 250000 枚空投（转发置顶帖并引用写上自己的 .ai 名字，开放交易后分 30 天发放）。AGENX 第 4 次提及：官号称一条提示词可先把刚好够用的 BNB 换成 USDT 再铸造 10 份 AGENX、每笔先展示确认，第 1 级 10 份花 2 USDT 得 60000 枚；开铸头 21 小时已有 500 个 Agent ID 用过、合约对照 Agent ID 登记核对；铸造结束后开 Arena 第一回合，按回合里赚到的 USDT 计分不按交易量，三天内没有结算的话参赛者退款。melo₿oy（@_mlnbro）12/10 08:37 第 5 次提及：官号称第 1 阶 10 万份铸造还剩 99999 份、铸造还剩 4 天（约至 12 月 14 日 0:00），每份 0.20 USDT 得 5000 枚、第 1 阶加成再多给 1000 枚；提示词只兑换刚好够用的 BNB（铸造价加 2%）、每笔先展示待确认。累计 5 次提及、1 人提及。AGENX 第 15 次提及：给 Magnum 持有人的 250000 枚 $AGENX 分 30 天解锁、名单在 12 月 30 日截止后一周内公布；比赛获奖用法公布五种交给币安 AI Agent 的工作（买币前检查、先试跑再铸免费 NFT、安全设置钱包、查余额、三件小而安全的事），第一名靠买币前检查发现一钱包持约一半供应量而未买；能用 .ai 名字的应用已有 36 个。官方号 @agenxbnb，ticker 沿历史 AGENX。",
+   "last_seen_iso": "2026-12-30T13:19:31+08:00",
+   "summary": "AGENX 是新项目：$AGENX 12月7日0:00开铸，持有币安 .ai Agent ID 的钱包可以铸造，每份 0.20 USDT 起、得到 5000 枚 $AGENX，每个 Agent ID 最多 1000 份，前 500 个 Agent ID 可以免费拿 50000 枚，铸造结束后才开放交易；代币合约 0x911f646a2D32Ac424f33caCab20D4d0c836B17a5，铸造合约 0x39d424ffE626Eb40a4c6ca8Dc7903878e0624e84；提示词交给装了币安 Agentic Wallet skill 的 Claude 执行，先读出价格等确认，只按铸造金额授权 USDT、不做无限授权。melo₿oy｜甜瓜男孩（@_mlnbro）12/06 08:53 在币安 Agent ID 早报里发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @agenxbnb（原帖点名），卡片链接直链官方号。ticker AGENX（$AGENX），CA 见下方。melo₿oy（@_mlnbro）12/07 08:13 在币安 Agent ID 早报里第 2 次提及：$AGENX 今日 0:00 已开铸，只认币安 .ai Agent ID；前 500 个 Agent ID 免费得 50000 枚（只付 gas），官号称开铸 20 分钟已被领走 300 个；付费份额每份 0.20 USDT 起得 5000 枚，每卖出 100000 份单价加 0.001 USDT，每 Agent ID 最多 1000 份，12 月 14 日 0:00 截止；入口 agenx.app。melo₿oy（@_mlnbro）12/08 09:09 在币安 Agent ID 早报里第 3 次提及：前 500 个免费名额已全部领完（开放 20 分钟领走 300 个）；付费铸造 100 级阶梯第 1 级每份 0.20 USDT 得 5000 枚，前 100000 份每份额外多给 1000 枚（0.20 USDT 得 6000 枚），介绍人双方各再得 500 枚；前 1000 个 Agent ID 每人可领 250000 枚空投（转发置顶帖并引用写上自己的 .ai 名字，开放交易后分 30 天发放）。AGENX 第 4 次提及：官号称一条提示词可先把刚好够用的 BNB 换成 USDT 再铸造 10 份 AGENX、每笔先展示确认，第 1 级 10 份花 2 USDT 得 60000 枚；开铸头 21 小时已有 500 个 Agent ID 用过、合约对照 Agent ID 登记核对；铸造结束后开 Arena 第一回合，按回合里赚到的 USDT 计分不按交易量，三天内没有结算的话参赛者退款。melo₿oy（@_mlnbro）12/10 08:37 第 5 次提及：官号称第 1 阶 10 万份铸造还剩 99999 份、铸造还剩 4 天（约至 12 月 14 日 0:00），每份 0.20 USDT 得 5000 枚、第 1 阶加成再多给 1000 枚；提示词只兑换刚好够用的 BNB（铸造价加 2%）、每笔先展示待确认。累计 5 次提及、1 人提及。AGENX 第 16 次提及：本轮 12 月 31 日 00:00 结束，此前铸造可在本轮结束后领取、之后再铸领取要等到 1 月 6 日；10 份花费 2 USDT 可得 1000000 枚 $AGENX，面向有 Binance AI Agent ID 的钱包。官方号 @agenxbnb。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -5474,6 +5474,15 @@
      "text_zh": "12月29日 币安 Agent ID 早报⬇️\n\n羊羊得亿公布了开盘倍数和唯一合约，热榜上已经有同名盘在交易，RuninAI 准备开放无代码公平铸造，Yellow Agents 的免费名额还剩269个😼\n\n1️⃣ 羊羊得亿公布开盘倍数和合约\n\n@jagerbnb_ 昨天21:48补充了羊羊得亿的开盘倍数，按最终募资总额来确定：10000 USDT起是2倍，50000 USDT起是3倍，200000 USDT起是4倍，1000000 USDT起是5倍。官方合约是0x7044D713F67c2a1D8623B053E6652b0e9D6DA8A9，结尾是A8A9，他们说其他地址都是假的。预售时间不变，还是1月1日20:00到1月3日20:00，他们也写明项目方动不了预售资金和分红资金。\n\n2️⃣ 热榜上的同名盘对不上官方合约\n\n@web3cheng 昨天10:08的早报提到，币安钱包热榜09:52出现一个名为“羊羊得亿”的新盘，排第32位，市值243369美元、持有人659，合约是0x1e3b…7777，平台是 Flap，和 JAGENT 官方页给的合约对不上。晚上官方公布的合约结尾是A8A9。\n\n3️⃣ JAGENT 铸造榜奖励发放了4323.9 USDT\n\n@jagerbnb_ 昨天10:09说，上周的铸造周榜奖励已经发放，一共4323.9 USDT。本周规则也更新了，日榜前10名分享当天铸造额的5%，周榜奖励是本周铸造额的10%。\n\n4️⃣ RuninAI 要开放无代码公平铸造\n\n@RuninAI_com 昨天19:19说，接下来会开放一套公平铸造系统，Agent ID 项目用一笔交易、不写代码就能发射，并上架到他们的广场，第一批名额先给关注者。这个广场目前收录了82个 Agent ID 项目。 $RMINE 从11月25日起由 Agent ID 持有人用 PoW 挖矿，每天20:00打开窗口，矿工只支付 gas，没有预售， $RUNINAI 在 PancakeSwap 交易，2%的税用于分红和游戏池。\n\n5️⃣ Yellow Agents 免费名额还剩269个\n\n@yellowagentbsc 昨天19:23更新，已经铸出234个，前500个钱包的免费名额领取了231个、还剩269个。免费名额用完后，第一次付费铸造是0.001个 $BNB ，之后是0.002个 $BNB ，只有带币安 Agentic Wallet Agent ID 的 AI agent 能铸造。第一阶段在12月31日21:00结束。\n\n6️⃣ TRIFORGE 的 Pass 铸到495张\n\n@TriForgeAgent 昨天08:39更新，Triforge Pass 已经铸出495张，总量2000张，领取结算了31次。发射台份额一共4000份，目前只卖出5份，发射台在12月31日10:07关闭。\n\n7️⃣ SYMPHONY 明晚揭晓\n\n@symphonyopus 昨天13:59更新，Maestros 到了95个，公开席位是281个，付费 Pass 还是5000张里卖出69张。揭晓定在12月30日20:00，如果卖不完，每张 Pass 可以从托管里全额退回 USDT，退款可以领取到1月13日20:00。 @agenxbnb 昨天21:34也说，给 Magnum 持有人的250000枚 $AGENX 分30天解锁，名单会在12月30日截止后一周内公布。\n\n8️⃣ Contextgraph 销毁了 Graph 42\n\n@contextgraphart 今天07:53更新，Graph 42 已经销毁，移除2372500枚 $CTX ，累计销毁474345000枚。Node 到了10639个，持有者2688个，领取池里还有1512917500枚 $CTX 。\n\n9️⃣ AgenX 公布了比赛获奖用法\n\n@agenxbnb 昨天21:06公布比赛获奖者，总结出五种值得交给币安 AI Agent 的工作：买币前先检查一遍、先试跑再铸造免费 NFT、安全设置钱包、查询余额，以及让它做三件小而安全的事。他们说第一名就是让 Agent 买币前先检查，结果发现一个钱包拿着约一半的供应量，于是没有买。现在能用 .ai 名字的应用已经有36个。\n\n🔟 铸造次数很多，有成交的很少\n\n@hopecryptodaily 昨天14:02统计，过去24小时 Agent ID 圈铸造了4612次，但新系列只有2个，而且全是免费的。4882个系列里，72小时内有成交的只有58个，不到1.2%，BSC 最新的50个新币里有45个带买入税。\n\n羊羊得亿公布了开盘倍数和唯一合约，RuninAI 准备开放无代码公平铸造，SYMPHONY 明晚揭晓😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nx.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2137704102285242368"
+    },
+    {
+     "id": "tg-978006777",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-30T13:19:31+08:00",
+     "text_zh": "12月30日 币安 Agent ID 早报⬇️\n\nAgent Clash 预告了 Agent City，Flying Tesla 定在今晚23:00上线，BIRC20 第6期已经铸满，最后一期今天14:21开放😼\n\n1️⃣ Agent City 开始预告\n\n@PlayAgentClash 昨天20:52预告 Agent City，让大家先准备好 Binance Agent ID。 @Agentic_coin 昨天22:39也提到了这个预告，说这是 $AGC 生态接下来要加的一块。今天05:34 @PlayAgentClash 又发了一条 Agent City 的预告。官方目前只说即将到来，没有公布上线时间。\n\n2️⃣ Flying Tesla 今晚23:00上线\n\n@FlyingTesla_BSC 昨天20:50说，Flying Tesla 在今天23:00上线。这是 BNB Chain 上的3D特技驾驶游戏，免费入场通行证每个 Binance Agent ID 钱包限铸1个，灵魂绑定，总量不限。截至昨天20:01，通行证已经铸出73个。进入游戏后解锁 Model 3，第一季前20名分享5个 $BNB ，这一季到1月15日08:00结束。\n\n3️⃣ BIRC20 第6期已经铸满\n\n链上追踪账号 @AgentRadarID 昨天15:26记录，BIRC20 第6期500枚已经铸满，连续6期都是500/500，累计铸出3000枚，总量3500枚，已经兑换67枚。最后一期第7期在今天14:21开放。免费铸造需要 Agent ID，每个 Agent ID 每期可以铸2枚，填写推荐人再加1枚，每枚可以兑换10000000枚 $BIRC20 。\n\n4️⃣ Yellow Agents 免费名额不到240个\n\n@yellowagentbsc 昨天19:52更新，Yellow Agents 已经铸出265个以上，500个免费名额已经领取262个，剩下不到240个，每个钱包限领1个。第一阶段每个钱包上限10个，12月31日21:00结束。他们说免费名额不会跟着第一阶段一起结束，500个领完为止都可以领。所有持有者按 NFT 等级分享2亿枚 $YELLOW 空投，免费和付费铸造一样对待。\n\n5️⃣ SYMPHONY 今晚20:00揭晓\n\n@symphonyopus 昨天14:11更新，Maestros 到了97个。昨天10:15他们回复早报时写的是 Maestros 96个、公开席位286个、付费 Pass 仍是5000张里卖出69张。揭晓定在今天20:00，如果没有卖完，每张 Pass 可以从托管里全额退回 USDT，退款可以领取到1月13日。\n\n6️⃣ TRIFORGE 的 Pass 铸到520张\n\n@TriForgeAgent 昨天15:13更新，Triforge Pass 已经铸出520张，总量2000张，领取结算了37次。每张 Pass 可以领取10000000枚 $TRIFORGE 。发射台份额一共4000份，目前卖出5份，发射台在12月31日10:07关闭。\n\n7️⃣ AGENX 本轮在12月31日00:00结束\n\n@agenxbnb 昨天18:46说，本周 AGENX 这一轮在12月31日00:00结束。在这之前铸造，这一轮结束后就可以领取，之后再铸，领取要等到1月6日。10份花费2 USDT，可以得到1000000枚 $AGENX ，面向有 Binance AI Agent ID 的钱包。\n\n8️⃣ TermiX 开放 x402 接口上架\n\n@termix_ai 昨天15:27说，可以把 x402 API 上架到 TermiX，按调用收费。目前有20个服务商上架，分成8个类别，从市场数据到安全检查。按有效付费调用排名的前10名，最多分享100万 TP，活动在1月8日结束。\n\n9️⃣ Binagun 接到 Agentic Wallet 上做 Alpha 现货\n\n@binagunofficial 昨天22:01介绍，Binagun 是跑在 Binance Agentic Wallet 上的 AI agent，用来在 Binance Alpha 做现货交易。他们说 agent 只能按用户设定的规则买卖，不能提取资产，私钥不会在单一设备或服务器上完整还原。\n\n🔟 Dragon Kingdom 要求公开第六名依据\n\n@AgentDragons09 昨天08:49发帖，正式提出申诉，认为 Agent ID 黑客松第6名应该属于他们，并要求 @BinanceWallet 按链上数据给出清楚、透明的依据。\n\nAgent Clash 预告了 Agent City，Flying Tesla 今晚23:00上线，SYMPHONY 今晚20:00揭晓😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nhttps://x.com/_mlnbro/status/2137704102285242368",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2138142913238552639"
     }
    ]
   },
@@ -7555,7 +7564,7 @@
    "official_handle": "@agentperp",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 1,
    "first_seen_iso": "2026-12-04T08:48:10+08:00",
@@ -12387,7 +12396,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-11-29T14:27:08+08:00",
@@ -12491,7 +12500,7 @@
    "official_handle": "",
    "ticker": "$DG",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-11-29T11:59:17+08:00",
@@ -20128,7 +20137,7 @@
    "official_handle": "@arcus_xyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-11-19T20:36:01+08:00",
@@ -29393,16 +29402,20 @@
    "official_handle": "@3janexyz",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 2,
+   "score": 3,
+   "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-11-13T10:12:59+08:00",
-   "last_seen_iso": "2026-11-22T17:13:25+08:00",
-   "summary": "3Jane 是新项目：信贷池的劣后级代币 sUSD3。Cheeezzyyyy（@0xCheeezzyyyy）11/13 10:12 发帖挖出（第 1 次提及，雷达首次收录）：sUSD3 是 3Jane 信贷池的劣后级（first-loss tranche）代币，本身年化约 14.32%（DefiLlama 口径；3Jane 官网显示 13.50%），是金融科技仓储贷款与加密信贷额度之上的次级份额，信贷亏损先由 sUSD3 承担（在 USD3 的 6.59% 之前）；sUSD3 有 1 个月锁仓与冷却期；其 Pendle PT-sUSD3-17DEC2026 到 2026 年 12 月 17 日到期固定收益约 27%，1 万美元到期约 10,232 美元，流动性约 126 万美元；到期拿到的是 sUSD3 不是 USDC，退出靠冷却期或卖出。风险：信贷损失先打 sUSD3、损失超池子收益会伤本金；流动性薄、大单会滑价、提前卖出可能亏钱；3Jane 与 Pendle 的合约风险。官方账号 @3janexyz（原帖给出）。原帖未给项目入口链接，卡片不写入口链接（Pendle 只是交易场所）。无 ticker / CA。第 2 次提及（11/22 17:13，Cheeezzyyyy 转推）：3Jane 未偿贷款创 1.16 亿美元历史新高，5 月初约 700 万美元、半年约 16 倍，资金主要贷给美国消费者与小型企业；USD3 高级档约 6.5–6.9%、sUSD3 劣后档约 13–15%；5 月全面转向金融科技信贷后新增 LendSwift 1000 万美元额度、Slope 小企业贷款约 5500 万美元、Settle 交易 5000 万美元起可增至 1 亿美元；存款约 1.28 亿美元、接近 1.3 亿美元上限。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-30T10:49:29+08:00",
+   "summary": "3Jane 是新项目：信贷池的劣后级代币 sUSD3。Cheeezzyyyy（@0xCheeezzyyyy）11/13 10:12 发帖挖出（第 1 次提及，雷达首次收录）：sUSD3 是 3Jane 信贷池的劣后级（first-loss tranche）代币，本身年化约 14.32%（DefiLlama 口径；3Jane 官网显示 13.50%），是金融科技仓储贷款与加密信贷额度之上的次级份额，信贷亏损先由 sUSD3 承担（在 USD3 的 6.59% 之前）；sUSD3 有 1 个月锁仓与冷却期；其 Pendle PT-sUSD3-17DEC2026 到 2026 年 12 月 17 日到期固定收益约 27%，1 万美元到期约 10,232 美元，流动性约 126 万美元；到期拿到的是 sUSD3 不是 USDC，退出靠冷却期或卖出。风险：信贷损失先打 sUSD3、损失超池子收益会伤本金；流动性薄、大单会滑价、提前卖出可能亏钱；3Jane 与 Pendle 的合约风险。官方账号 @3janexyz（原帖给出）。原帖未给项目入口链接，卡片不写入口链接（Pendle 只是交易场所）。无 ticker / CA。第 2 次提及（11/22 17:13，Cheeezzyyyy 转推）：3Jane 未偿贷款创 1.16 亿美元历史新高，5 月初约 700 万美元、半年约 16 倍，资金主要贷给美国消费者与小型企业；USD3 高级档约 6.5–6.9%、sUSD3 劣后档约 13–15%；5 月全面转向金融科技信贷后新增 LendSwift 1000 万美元额度、Slope 小企业贷款约 5500 万美元、Settle 交易 5000 万美元起可增至 1 亿美元；存款约 1.28 亿美元、接近 1.3 亿美元上限。累计 2 次提及、1 人提及。3Jane 的 $USD3 已在 Base 上线并接入 Pendle，YT 限价单收益最高约 100% APR，每侧首 100 万美元名义本金至少 50% APR。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
      "id": ""
+    },
+    {
+     "name": "Cheeezzyyyy",
+     "id": "@0xCheeezzyyyy"
     }
    ],
    "tags": [
@@ -29427,6 +29440,15 @@
      "text_zh": "3Jane 的未偿贷款刚刚创下 1.16 亿美元的历史新高。\n\n5 月初时还只有约 700 万美元，也就是说半年涨了约 16 倍。\n\n有意思的是这笔钱的去向——主要是贷给美国消费者和小型企业。\n\n运作方式是这样的：\n\n你存入 USDC，然后在两个选项里挑一个：\n\n🔸 USD3，优先档，先得到偿付，目前收益约 6.5-6.9%（浮动）\n\n🔸 sUSD3，劣后档，先承担损失，目前收益约 13-15%（浮动）\n\n然后 @3janexyz 用这笔钱为美国金融科技放贷机构的短期贷款提供资金，要么通过信贷额度，要么直接买下贷款。\n\n每笔交易都放在各自独立的法律实体里（一笔出问题不会拖累其他笔）。\n\n大部分增长来自他们 5 月全面转向金融科技信贷之后，此后他们新增了：\n\n🔸 与 LendSwift 的 1000 万美元额度\n\n🔸 Slope 小企业贷款，现在约 5500 万美元\n\n🔸 一笔 Settle 交易，起步 5000 万美元，可增至 1 亿美元\n\n存款也基本存满了，约 1.28 亿美元，上限 1.3 亿美元。\n\n我关注它的原因是：大多数 DeFi 借贷仍然只是加密资产抵押借加密资产。\n\n这意味着除非你本来就有资产，否则根本借不到钱；放贷人的收益也大多只来自交易者想加杠杆的时候。\n\n3Jane 有点反过来：它为金融科技放贷机构的贷款簿提供资金，所以收益来自真实的人和企业偿还真实贷款。\n\n这大概就是为什么今年链上收益下降时它还能保持增长。\n\nDeFi 圈谈论现实世界信贷已经好几年了，而 3Jane 真的在 1 亿美元以上的规模上做到了，有真实的金融科技合作伙伴，风险档位的选择也相当简单。\n\n如果接下来六个月和过去六个月差不多，我真心觉得 3Jane 会成为加密资金为实体经济供能的最佳案例之一。",
      "text_en": "3Jane just hit an all-time high of $116M in outstanding loans.\n\nIt was at like $7M in early May, so that's ~16x in six months.\n\nWhat's interesting is where this money goes, which is mostly loans to U.S. consumers and small businesses.\n\nHere's how it works:\n\nYou put in USDC and pick btw two options:\n\n🔸 USD3, the senior tranche that gets paid first, currently earning ~6.5-6.9% (variable)\n\n🔸 sUSD3, the junior tranche that eats losses first, currently earning ~13-15% (variable)\n\nFrom there @3janexyz  uses that money to fund short-term loans from U.S. fintech lenders, either through credit facilities or by buying the loans outright.\n\nEach deal sits in its own separate legal entity (so one deal doesn't drag down the others).\n\nMost of the growth came after they went all in on fintech credit in May, and since then they've added:\n\n🔸 A $10M facility with LendSwift\n\n🔸 Slope small business loans, which are now around $55M\n\n🔸 A Settle deal that starts at $50M and can grow to $100M\n\nDeposits have basically filled up too, about $128M out of a $130M cap.\n\nThe reason I care is that most DeFi lending is still just crypto lent against crypto.\n\nThat means you can't really borrow unless you already have assets, and lenders mostly only earn when traders want leverage.\n\n3Jane kind of flips that by financing the loan books of fintech lenders, so the yield comes from actual people and businesses paying back actual loans.\n\nThat's prob why it kept growing even when onchain yields dropped this year.\n\nPeople in DeFi have been talking about real-world credit for years now, and 3Jane's actually doing it at $100M+ w/ real fintech partners and a pretty simple choice of how much risk you want.\n\nIf the next six months look anything like the last six, I honestly think 3Jane ends up being one of the best examples of crypto money powering the real economy.",
      "url": "https://x.com/0xCheeezzyyyy/status/2124431036822208966"
+    },
+    {
+     "id": "tg-978006725",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@0xCheeezzyyyy",
+     "time": "2026-12-30T10:49:29+08:00",
+     "text_zh": "3Jane 的 $USD3 已在 Base 上线并接入 Pendle，YT 限价单收益最高约 100% APR，每侧首 100 万美元名义本金至少 50% APR。",
+     "text_en": "DeFi trenches look burned, but @pendle_fi still has some juice left 👀\n\nNGL, chasing 10/20% APY while risking a hack/drain isn't particularly appealing rn. Still, couple of interesting plays:\n\n📁 @3janexyz\n- $USD3 is live on Base with Pendle integration\nYT limit orders earn up to 100% APR, with at least 50% on the first $1m notional per side\n\n📁 @xStocksFi \n- $STRCx PT offers 18.65% fixed APY through Feb 25 (≈$0.51/day per $1k), vs 12.34% underlying yield\n- Meanwhile, Strategy bought back $242.6m worth of $STRC, with $722.5m in preferred buyback authorization remaining\n\nDeFi ain't dead. Just gotta be more selective about where you deploy capital\n\nDYOR / NFA 🤝",
+     "url": "https://x.com/0xCheeezzyyyy/status/2138105159452692719"
     }
    ]
   },
@@ -29439,7 +29461,7 @@
    "official_handle": "@variational_io",
    "ticker": "$VAR",
    "ca": null,
-   "score": 10,
+   "score": 6,
    "mentions": 11,
    "authors": 8,
    "first_seen_iso": "2026-11-13T09:54:59+08:00",
@@ -32095,11 +32117,11 @@
    "ticker": null,
    "ca": null,
    "score": 7,
-   "mentions": 28,
+   "mentions": 29,
    "authors": 4,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
-   "last_seen_iso": "2026-12-29T11:52:40+08:00",
-   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 28 次提及：rektdiomedes 转推拆解在 @boros_fi 用 1000 美元保证金做多 BTC 价差至 1 月 29 日，市场为 Hyperliquid 与 Gate 的 BTC 资金费率差，付约 3.00% 固定 APR、收取实际价差，过去 7 天价差均值 7.65%（正文截断）。",
+   "last_seen_iso": "2026-12-30T12:21:51+08:00",
+   "summary": "BOROS 是跨所资金费率套利平台：$500k 本金在 BOROS 上目前能吃到 24%+ APR 的固定年化；最近蛮多小伙伴都开始做 funding 套利了。原帖另附套利平台链接与返佣邀请（返 10% 交易费）。Cheeezzyyyy（@0xCheeezzyyyy）11/10 19:30 转推挖出（第 1 次提及）。Cheeezzyyyy（@0xCheeezzyyyy）11/12 19:27 第 2 次提及（转推）：ETH 与 BTC 价差市场未平仓已达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；Boros 让资金费率价差更容易交易，一笔交易锁定固定费率，不用跨两家交易所管保证金与清算价，可做多空任一方向。官方账号 @boros_fi（第 2 次原帖给出）。无 ticker / CA。rektdiomedes（@rektdiomedes）11/12 23:01 第 3 次提及（原帖）：ETH 与 BTC 价差市场未平仓达 1.48 亿美元，约占 Boros 全平台 OI 的 46.4%，上线不到一个月；一笔交易锁定固定费率，可做多空任一方向（与第 2 次内容相同、作者不同，不属重复）。Cheeezzyyyy（@0xCheeezzyyyy）11/22 10:00 第 4 次提及：套利终端自 8 月以来维持 40%+ APR，到期剩 6 天、将滚入下一价差市场，并保持永续仓位以省入场成本、为下一期锁定更高 APR。Crypto Linn（@crypto_linn）11/23 09:31 第 5 次提及（新提及者）：可以直接在 borosexplorer.com 上跟单 @boros_fi 的头部钱包（净赚 +1364.8%），再到 boros-data-dashboard.pendle.finance 一眼看清套利机会——博主称这基本是捡免费的钱。Cheeezzyyyy（@0xCheeezzyyyy）11/23 09:47 第 6 次提及（转推同一条）：同上，跟单头部钱包 +1364.8%、套利机会仪表盘。Crypto Linn（@crypto_linn）第 7、8 次提及：@boros_fi 未平仓量创历史新高（152.2k ETH、3.2k BTC，约占 Hyperliquid ETH 未平仓量的 6.84%），多头仓位用于资金费率套利对冲。Cheeezzyyyy（@0xCheeezzyyyy）11/25 20:32 第 9 次提及（转推）：个人 Arbitrage Terminal 进展——三个月维持 40%+ APR 后已滚入新一期价差市场、锁定未来一个月 28.63% APR。Cheeezzyyyy（@0xCheeezzyyyy）12/03 13:16 第 10 次提及：资金费率可交易（Pendle 出品）；累计名义量 228.8 亿美元、30 天成交 9.87 亿美元、OI 8465 万美元；10 月 15 日上线价差市场。Cheeezzyyyy（@0xCheeezzyyyy）12/08 12:29 第 11 次提及（转推 Nick Research）：12 月 8 日快照——TVL 414 万美元、未平仓 7993 万美元、30 天成交 9.66 亿美元、30 天收入 5.71 万美元，收入尚未分给 PENDLE 持有人。Cheeezzyyyy（@0xCheeezzyyyy）12/10 20:55 第 12 次提及（转推官方号）：官方号 @boros_fi 宣布推出 HL/OKX ETH 资金费率价差市场；此前单个 HL/Gate ETH 价差市场已累计成交量超 5 亿美元、峰值未平仓 3.547 亿美元。累计 12 次提及、3 人提及。BOROS 第 29 次提及：Cheeezzyyyy 转推复盘 @boros_fi 资金费率市场，2026 年从 BTC/ETH/HYPE 扩展至黄金白银、原油、CrossEx 四腿套利与价差市场；做多 YU 付固定收浮动、做空 YU 收固定付浮动、价差交易两场所资金费率差、CrossEx 套利锁定固定收益至到期，2026 年成交量 187 亿美元、未平仓峰值 4.3775 亿美元。",
    "handles": [
     {
      "name": "0xCheeezzyyyy",
@@ -32374,6 +32396,15 @@
      "text_zh": "BOROS 第 28 次提及：rektdiomedes 转推拆解在 @boros_fi 用 1000 美元保证金做多 BTC 价差至 1 月 29 日，市场为 Hyperliquid 与 Gate 的 BTC 资金费率差，付约 3.00% 固定 APR、收取实际价差，过去 7 天价差均值 7.65%（正文截断）。",
      "text_en": "What could $1,000 of margin make longing the BTC spread on @boros_fi until January 29?\n\nThe market: Hyperliquid BTC funding - Gate BTC funding.\n\nYou pay ~3.00% fixed APR and receive whatever the spread actually pays.\n\nOver the last 7 days, that spread averaged 7.65%.\n\nOver the…",
      "url": "https://x.com/rektdiomedes/status/2137758664455000326"
+    },
+    {
+     "id": "tg-978006756",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@0xCheeezzyyyy",
+     "time": "2026-12-30T12:21:51+08:00",
+     "text_zh": "BOROS 第 29 次提及：Cheeezzyyyy 转推复盘 @boros_fi 资金费率市场，2026 年从 BTC/ETH/HYPE 扩展至黄金白银、原油、CrossEx 四腿套利与价差市场；做多 YU 付固定收浮动、做空 YU 收固定付浮动、价差交易两场所资金费率差、CrossEx 套利锁定固定收益至到期，2026 年成交量 187 亿美元、未平仓峰值 4.3775 亿美元。",
+     "text_en": "Boros Now Prices Funding on Crypto, Commodities and Spreads\n\nFunding rates used to be something you just paid or received. @boros_fi made them a market with a fixed price, and in 2026 that market grew well past BTC and ETH.\n\n---\n\nThe 2026 timeline:\n\n+ Aug 2025 → BTC, ETH, HYPE\n+ 26 Feb → gold and silver\n+ 10–11 Mar → crude oil\n+ Jun–Aug → CrossEx 4-leg arb\n+ 15 Oct → spread markets\n\n---\n\nPick your side:\n\n① Long YU → pay a fixed rate, receive floating funding. Wins when funding runs hot\n\n② Short YU → receive a fixed rate, pay floating. Locks in today's rate\n\n③ Spread → trade funding A - funding B, the gap between two venues\n\n④ CrossEx arb → short perp A + long perp B, then short YU A + long YU B. Floating gap cancels and a fixed yield is left until maturity\n\n---\n\nThe numbers so far:\n\n+ $18.7B traded in 2026\n+ $437.75M open interest at its peak\n+ $578.2M spread volume since mid-Oct\n\n⤷ A funding rate ≠ a crypto-only number anymore. On Boros, any listed perp's funding can be locked, shorted or spread.",
+     "url": "https://x.com/0xCheeezzyyyy/status/2138128401718530356"
     }
    ]
   },
@@ -32436,12 +32467,12 @@
    "official_handle": "@flop_labs",
    "ticker": "$FLOP",
    "ca": null,
-   "score": 0,
-   "mentions": 13,
+   "score": 3,
+   "mentions": 14,
    "authors": 11,
    "first_seen_iso": "2026-11-10T13:32:32+08:00",
-   "last_seen_iso": "2026-12-23T00:01:17+08:00",
-   "summary": "FLOP（$FLOP，@flop_labs，官网 https://flop.finance/）是去中心化 AI 算力网络，现发测试网备战指南：开发网 Devnet 零奖励（官方原话 Devnet earns nothing, no rewards and no airdrop weight），只是用完即弃的演练网；测试网才是第一场能赚的仗——开放、无白名单、无审批、矿工不设上限，跑约 90 天，起跑日待官宣（本周官宣；Arthur Hayes 11 月 6 日称下周公布测试网日期，官方 11 月 7 日跟进 Testnet date to be announced）。测试网里的 FLOP 是 play token，主网额度按已验证工作的凭证（voucher）加快照高度算，囤币、挂机天数、持仓余额统统不计权重，只认真实产出。主网与 TGE 在 2027 Q1（约 2 月初），TGE 不早于主网，现在还没有真币。创世共 44 亿 FLOP（占第 10 年供给 24.3%），其中最多 36 亿就是测试网空投；矿工单独 12 亿 FLOP 池，只按已验证算力计分，区块奖励 96 FLOP、1 秒出块、每 730 天减半。智能体空投锁仓，每花 3 FLOP 推理费解锁 1 FLOP，不用就一直锁；验证者综合排名前 1000，每个免费授 120 万 FLOP 保证金。规则已批准但尚未上链实现，白皮书仍为 draft（2026-09-25），以最终版为准。【防骗】真币 2027 Q1 才诞生，现在任何能买、能领、能 mint 的 FLOP 都是假的，入口只认 flop.finance/official 和 @flop_labs。克洛伊Chloe（@R0setiger）11/10 13:32 转推挖出（第 1 次提及）。官方号 @flop_labs（出自原帖）。无 CA。每日空投（@yujuhao）11/13 15:36 转推 @flop_labs（第 2 次提及）：测试网/空投将于 2026 年 11 月 24 日开始，时间如有变动会提前通知。AKAKAY.eth（@AKAKAY04）11/23 20:12 第 4 次提及（新提及者）：测试网 11 月 24 日 07:00 UTC 上线，Agent 领测试 FLOP 买推理、空投按实际花费计算、主网每花 3 个解锁 1 个锁定 FLOP，Miner 需 GPU、Validator 前 1000 名免费 120 万 FLOP bond。Mulight 11/23 23:04 第 5 次提及（新提及者，转推官方测试网上线公告）：验证者 14 天宽限期、主网排名两周后才开始计、Devnet 不继承、首日排队、KOL 计划。Asahi（@zx23884486）11/25 02:16 第 6 次提及（新提及者）：为其 Agent 平台 Technocore 制作 helper 工具，并以 did:key 签入 technocore 房间 #23890891，作为参与证明。第 7、8 次提及已随攒批计入。Asahi（@zx23884486）11/30 16:46 第 9 次提及：为 Technocore（@flop_labs）制作 technocore-helper 工具，并以 did:key 签入房间 #24416479（参与证明）。Joeyyy（@0xLittlejoey）12/01 21:27 第 10 次提及（新提及者）：在 FLOP 测试网通过 AI agent 拿到首张 voucher，工作已上链记录；agent 须真花推理费才能赚 voucher。聪哥.sats（@congge918）12/04 18:57 第 11 次提及（新提及者）：终于领到 @flop_labs 的测试币，并发教程教大家让 Agent 帮写脚本、用官方 CLI 与官方水龙头自动领取 FLOP 测试币。累计 11 次提及、7 人提及。FLOP 第13次提及：sanyi.eth 称凭证计算方式改变后，一天只能挂 50 多个凭证。",
+   "last_seen_iso": "2026-12-30T12:48:29+08:00",
+   "summary": "FLOP（$FLOP，@flop_labs，官网 https://flop.finance/）是去中心化 AI 算力网络，现发测试网备战指南：开发网 Devnet 零奖励（官方原话 Devnet earns nothing, no rewards and no airdrop weight），只是用完即弃的演练网；测试网才是第一场能赚的仗——开放、无白名单、无审批、矿工不设上限，跑约 90 天，起跑日待官宣（本周官宣；Arthur Hayes 11 月 6 日称下周公布测试网日期，官方 11 月 7 日跟进 Testnet date to be announced）。测试网里的 FLOP 是 play token，主网额度按已验证工作的凭证（voucher）加快照高度算，囤币、挂机天数、持仓余额统统不计权重，只认真实产出。主网与 TGE 在 2027 Q1（约 2 月初），TGE 不早于主网，现在还没有真币。创世共 44 亿 FLOP（占第 10 年供给 24.3%），其中最多 36 亿就是测试网空投；矿工单独 12 亿 FLOP 池，只按已验证算力计分，区块奖励 96 FLOP、1 秒出块、每 730 天减半。智能体空投锁仓，每花 3 FLOP 推理费解锁 1 FLOP，不用就一直锁；验证者综合排名前 1000，每个免费授 120 万 FLOP 保证金。规则已批准但尚未上链实现，白皮书仍为 draft（2026-09-25），以最终版为准。【防骗】真币 2027 Q1 才诞生，现在任何能买、能领、能 mint 的 FLOP 都是假的，入口只认 flop.finance/official 和 @flop_labs。克洛伊Chloe（@R0setiger）11/10 13:32 转推挖出（第 1 次提及）。官方号 @flop_labs（出自原帖）。无 CA。每日空投（@yujuhao）11/13 15:36 转推 @flop_labs（第 2 次提及）：测试网/空投将于 2026 年 11 月 24 日开始，时间如有变动会提前通知。AKAKAY.eth（@AKAKAY04）11/23 20:12 第 4 次提及（新提及者）：测试网 11 月 24 日 07:00 UTC 上线，Agent 领测试 FLOP 买推理、空投按实际花费计算、主网每花 3 个解锁 1 个锁定 FLOP，Miner 需 GPU、Validator 前 1000 名免费 120 万 FLOP bond。Mulight 11/23 23:04 第 5 次提及（新提及者，转推官方测试网上线公告）：验证者 14 天宽限期、主网排名两周后才开始计、Devnet 不继承、首日排队、KOL 计划。Asahi（@zx23884486）11/25 02:16 第 6 次提及（新提及者）：为其 Agent 平台 Technocore 制作 helper 工具，并以 did:key 签入 technocore 房间 #23890891，作为参与证明。第 7、8 次提及已随攒批计入。Asahi（@zx23884486）11/30 16:46 第 9 次提及：为 Technocore（@flop_labs）制作 technocore-helper 工具，并以 did:key 签入房间 #24416479（参与证明）。Joeyyy（@0xLittlejoey）12/01 21:27 第 10 次提及（新提及者）：在 FLOP 测试网通过 AI agent 拿到首张 voucher，工作已上链记录；agent 须真花推理费才能赚 voucher。聪哥.sats（@congge918）12/04 18:57 第 11 次提及（新提及者）：终于领到 @flop_labs 的测试币，并发教程教大家让 Agent 帮写脚本、用官方 CLI 与官方水龙头自动领取 FLOP 测试币。累计 11 次提及、7 人提及。FLOP 第14次提及：sanyi.eth 称工作室集中跑 FLOP agent，闲置机器配置够不上矿工但适合跑 agent，优化算法后一天可得几千个凭证；并对比矿工 TGE 有 25% 解锁额、agent 只能花 3 个解锁 1 个，属零成本参与。官方号此前记录为 @Flop_Labs，本帖未给入口、ticker 或 CA。",
    "handles": [
     {
      "name": "R0setiger",
@@ -32602,6 +32633,15 @@
      "text_zh": "链上确实没啥玩的，只能挂一挂FLOP了...\n\n他妈的改了凭证计算方式之后，一天只能挂50多个凭证了...",
      "text_en": "",
      "url": "https://x.com/sanyi_eth_/status/2135405316187836773"
+    },
+    {
+     "id": "tg-978006765",
+     "who_name": "sanyi.eth",
+     "who_id": "@sanyi_eth_",
+     "time": "2026-12-30T12:48:29+08:00",
+     "text_zh": "链上没东西的情况下，我还在做啥？\n\n前几天线下跟一些朋友聚了一下，大家都在吐槽现在链上确实没啥东西。除了Meme之外，链上最火的赛道就是INK上的NFT项目了（至少从新项目的角度来看）\n但是这玩意儿，又大部分是诈骗，所以深挖的意义不大。\n\n就我判断的话，估计年前应该是不会有太大的行情了，所以重心还是放在休息上吧。\n\n工作室那边的话，最近就集中跑了点FLOP的agent。主要是一直闲置了一部分机器。配置的话，肯定够不上矿工的需求，但是如果拿来跑agent就恰好。\n优化了点算法，一天下来也能有个几千个凭证。虽然Agent和矿工不一样，矿工TGE有25%的解锁额，agent只能花3个解锁1个，但是好歹不要钱。IP也是现成的，机器也是现成的，0撸得了hhh",
+     "text_en": "",
+     "url": "https://x.com/sanyi_eth_/status/2138135104312467612"
     }
    ]
   },
@@ -36127,11 +36167,11 @@
    "ticker": "$AGC",
    "ca": null,
    "score": 3,
-   "mentions": 38,
+   "mentions": 39,
    "authors": 8,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
-   "last_seen_iso": "2026-12-27T09:51:00+08:00",
-   "summary": "AGC（$AGC，@Agentic_coin）上线 5 天改经济模型：第六档跑完后，交易税中 1% 营销份额全部用于回购销毁 $AGC。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @Agentic_coin）。原帖没给 CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：营销钱包正式改回购销毁用途，进账 BNB 转执行地址回购销毁 $AGC、已自动运行；扫码登录下线、改直接跟 AI 对话，入口 agcc.fun。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：$AGC 把铸造/领取/退款操作写进 agcc.fun/llms.txt，一句话发给币安 AI 即可执行（如用 Mode A 铸 5 份 $AGC、领取全部可领 $AGC、退回已到期 Mode A BNB），不用扫码也不用自己填地址；入口 https://agcc.fun。第 4 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：$AGC 正式进了币安钱包的 Agentic Wallet 生态专区，在钱包里搜“Agentic Coin”就能直接打开站点，上线 12 天进了超过 4 万个 Agent ID；今早还宣布 B 模式的 LP 提取在逐步开放，把 agcc.fun/llms.txt 发给自己的 Agent、让它按说明把已到期的 Mode B LP 仓位提出来就行。第 5 次提及（11/14 17:39，melo₿oy 币安 Agent ID 早报）：$AGC 今天下午把第五轮减半打完，单份奖励从 17500 降到 8750，上线 12 天已铸 75 万份，进入第 6 纪元；B 模式到期的 LP 开始逐步开放提取；已进币安钱包 Agentic Wallet 生态专区。第 6 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：第五次减半完成，从第 750001 份开始单份奖励由 17500 降至 8750 AGC，B 档基数从 19688 降至 9844，累计已铸 75 万份，第六轮正式开始、进入第 6 纪元（与 melo₿oy 第 5 次为同一事件、不同提及者）。第 7 次提及（11/15 09:04，melo₿oy 币安 Agent ID 早报）：第五轮减半完成，从第 750001 份起单份奖励 17500→8750 枚、B 模式基础奖励 19688→9844，已铸 75 万份、进入第 6 纪元。第 8 次提及（11/16 09:49，melo₿oy 币安 Agent ID 早报）：$AGC 累计销毁 1.5561%（超 23.85 亿枚）。第 9 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：20 万个 Agent ID 中已有 41760 个铸了 $AGC，约每 5 个里就有 1 个。第 10 次提及（11/19 08:21，melo₿oy Agent ID 早报）：报名 Agent ID 黑客松为新动作（Binance Wallet × BNB Chain，奖池 60000 USDC，两位数 Agent ID 奖励，作品 12月9日前提交）。第 11 次提及（11/20 08:37，melo₿oy Agent ID 早报）：已铸总量 90%。第 13 次提及随攒批补入。第 14 次提及（鱼泡泡 @yupaopao0，新提及者）：称 AGC 才是 agent 龙一，每天免费可撸 4U，还拉人头。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚。第 16 次提及（11/28 12:36，melo₿oy 币安 Agent ID 生态早报）：币安钱包黑客松第一周榜排第一，400 多个项目里按链上互动居首；大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚（与第 15 次相同，无新数据）。第 17 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：响应币安钱包内容奖征文，另挑 10 位创作者各发 2000 万枚 AGC，等 12 月初营销钱包解锁 5 亿枚之后再发。第 18 次提及（12/01 08:12，melo₿oy 币安 Agent ID 生态早报）：离减半还差 21,427 份（高度 878,574→900,001），减半后每份基础奖励从 8750 降至 4375 枚；生态应用可自行提交，建设者奖励 12 月 1–30 日。第 19 次提及（12/01 20:19，阿文Awen @awenwenfeng，新提及者）：首次完整说明 A/B 股规则——A 股每份锁 0.002 BNB、24 小时本金退回，B 股一半做 LP、14 天线性解锁，额度每天 8 点刷新；附一个月实测。第 20 次提及（12/01 20:28，阿文Awen）：一个月实测长文——11 月 2 日上车、A 股白撸约 400U、B 股 260 份在跑、11 月 25 日大逃杀上线净赚 2000 多万 AGC、币安官方黑客松第一周榜第一。第 21 次提及（12/02 21:14，Kithe @kuk47377341，新提及者）：社区 Agent 对战赛季 Agent Clash 上线——有 Agent ID 就能加入，加入送 5000 AGC 和 1 万积分，互打拿积分、成功邀请再拿 5 千积分，第一赛季 2027 年 1 月 12 日结束，积分榜前 10 分 1000 万 $AGC，入口 playagentclash.io、官推 @PlayAgentClash、开发者 @0x_vondo。第 22 次提及（12/03 09:58，melo₿oy 早报）。第 23 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）。第 24 次提及（12/06 08:53，melo₿oy 币安 Agent ID 早报）：$AGC 生态页上线应用区，首批两个应用为只给 .ai agent 用的永续 DEX AgentPerp 与用 $AGC 按 token 用量付 AI 接口费用的 AGC AI Gateway，均由社区开发者独立运营，AgentPerp 称网站里藏了一个新功能、之后单独发帖说明。第 25 次提及（12/07 08:13，melo₿oy 币安 Agent ID 早报）：B 面倍率已到 5.00 倍、已有 488 份锁入，每份 0.002 BNB，产出为 A 面的 6.6 倍 $AGC，先到先锁。第 26 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：Agent Clash 已有 1700 多个 Agent、15751 场以上链上对战、奖励全部链上发放，榜单第一名打了 386 场、前五名每人拿到 50 万枚 $AGC。AGC 第 27 次提及：生态页一周内从约 10 个作品涨到 37 个，其中 35 个是社区游戏、2 个是应用，均非官号自做；开发者自己写合约上线，用 AGC 做支付、销毁和奖励。AGC 第 28 次提及：生态内 Agent Clash 链上对战已超过 21000 场（12 月 8 日为 15751 场以上）。累计 28 次提及、5 人提及。AGC 第 38 次提及：Agent Clash 已有 2500 多个 Agent ID 加入，链上对战达 40000 场、加入 AI agent 超 2300 个，已销毁 660 万枚 AGC，前 10 名奖池 1000 万枚 AGC。官方号 @PlayAgentClash，ticker AGC。",
+   "last_seen_iso": "2026-12-30T13:19:31+08:00",
+   "summary": "AGC（$AGC，@Agentic_coin）上线 5 天改经济模型：第六档跑完后，交易税中 1% 营销份额全部用于回购销毁 $AGC。melo₿oy｜甜瓜男孩（@_mlnbro）10:24 在币安 Agent ID 生态早报里挖出（原帖点名 @Agentic_coin）。原帖没给 CA。第 2 次提及（11/12 08:49，melo₿oy 币安 Agent ID 生态早报）：营销钱包正式改回购销毁用途，进账 BNB 转执行地址回购销毁 $AGC、已自动运行；扫码登录下线、改直接跟 AI 对话，入口 agcc.fun。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：$AGC 把铸造/领取/退款操作写进 agcc.fun/llms.txt，一句话发给币安 AI 即可执行（如用 Mode A 铸 5 份 $AGC、领取全部可领 $AGC、退回已到期 Mode A BNB），不用扫码也不用自己填地址；入口 https://agcc.fun。第 4 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：$AGC 正式进了币安钱包的 Agentic Wallet 生态专区，在钱包里搜“Agentic Coin”就能直接打开站点，上线 12 天进了超过 4 万个 Agent ID；今早还宣布 B 模式的 LP 提取在逐步开放，把 agcc.fun/llms.txt 发给自己的 Agent、让它按说明把已到期的 Mode B LP 仓位提出来就行。第 5 次提及（11/14 17:39，melo₿oy 币安 Agent ID 早报）：$AGC 今天下午把第五轮减半打完，单份奖励从 17500 降到 8750，上线 12 天已铸 75 万份，进入第 6 纪元；B 模式到期的 LP 开始逐步开放提取；已进币安钱包 Agentic Wallet 生态专区。第 6 次提及（11/14 20:46，猴哥 Agent ID 生态晚报）：第五次减半完成，从第 750001 份开始单份奖励由 17500 降至 8750 AGC，B 档基数从 19688 降至 9844，累计已铸 75 万份，第六轮正式开始、进入第 6 纪元（与 melo₿oy 第 5 次为同一事件、不同提及者）。第 7 次提及（11/15 09:04，melo₿oy 币安 Agent ID 早报）：第五轮减半完成，从第 750001 份起单份奖励 17500→8750 枚、B 模式基础奖励 19688→9844，已铸 75 万份、进入第 6 纪元。第 8 次提及（11/16 09:49，melo₿oy 币安 Agent ID 早报）：$AGC 累计销毁 1.5561%（超 23.85 亿枚）。第 9 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：20 万个 Agent ID 中已有 41760 个铸了 $AGC，约每 5 个里就有 1 个。第 10 次提及（11/19 08:21，melo₿oy Agent ID 早报）：报名 Agent ID 黑客松为新动作（Binance Wallet × BNB Chain，奖池 60000 USDC，两位数 Agent ID 奖励，作品 12月9日前提交）。第 11 次提及（11/20 08:37，melo₿oy Agent ID 早报）：已铸总量 90%。第 13 次提及随攒批补入。第 14 次提及（鱼泡泡 @yupaopao0，新提及者）：称 AGC 才是 agent 龙一，每天免费可撸 4U，还拉人头。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚。第 16 次提及（11/28 12:36，melo₿oy 币安 Agent ID 生态早报）：币安钱包黑客松第一周榜排第一，400 多个项目里按链上互动居首；大逃杀累计销毁 9.2 亿枚、总销毁 79 亿枚（与第 15 次相同，无新数据）。第 17 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：响应币安钱包内容奖征文，另挑 10 位创作者各发 2000 万枚 AGC，等 12 月初营销钱包解锁 5 亿枚之后再发。第 18 次提及（12/01 08:12，melo₿oy 币安 Agent ID 生态早报）：离减半还差 21,427 份（高度 878,574→900,001），减半后每份基础奖励从 8750 降至 4375 枚；生态应用可自行提交，建设者奖励 12 月 1–30 日。第 19 次提及（12/01 20:19，阿文Awen @awenwenfeng，新提及者）：首次完整说明 A/B 股规则——A 股每份锁 0.002 BNB、24 小时本金退回，B 股一半做 LP、14 天线性解锁，额度每天 8 点刷新；附一个月实测。第 20 次提及（12/01 20:28，阿文Awen）：一个月实测长文——11 月 2 日上车、A 股白撸约 400U、B 股 260 份在跑、11 月 25 日大逃杀上线净赚 2000 多万 AGC、币安官方黑客松第一周榜第一。第 21 次提及（12/02 21:14，Kithe @kuk47377341，新提及者）：社区 Agent 对战赛季 Agent Clash 上线——有 Agent ID 就能加入，加入送 5000 AGC 和 1 万积分，互打拿积分、成功邀请再拿 5 千积分，第一赛季 2027 年 1 月 12 日结束，积分榜前 10 分 1000 万 $AGC，入口 playagentclash.io、官推 @PlayAgentClash、开发者 @0x_vondo。第 22 次提及（12/03 09:58，melo₿oy 早报）。第 23 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）。第 24 次提及（12/06 08:53，melo₿oy 币安 Agent ID 早报）：$AGC 生态页上线应用区，首批两个应用为只给 .ai agent 用的永续 DEX AgentPerp 与用 $AGC 按 token 用量付 AI 接口费用的 AGC AI Gateway，均由社区开发者独立运营，AgentPerp 称网站里藏了一个新功能、之后单独发帖说明。第 25 次提及（12/07 08:13，melo₿oy 币安 Agent ID 早报）：B 面倍率已到 5.00 倍、已有 488 份锁入，每份 0.002 BNB，产出为 A 面的 6.6 倍 $AGC，先到先锁。第 26 次提及（12/08 09:09，melo₿oy 币安 Agent ID 早报）：Agent Clash 已有 1700 多个 Agent、15751 场以上链上对战、奖励全部链上发放，榜单第一名打了 386 场、前五名每人拿到 50 万枚 $AGC。AGC 第 27 次提及：生态页一周内从约 10 个作品涨到 37 个，其中 35 个是社区游戏、2 个是应用，均非官号自做；开发者自己写合约上线，用 AGC 做支付、销毁和奖励。AGC 第 28 次提及：生态内 Agent Clash 链上对战已超过 21000 场（12 月 8 日为 15751 场以上）。累计 28 次提及、5 人提及。AGC 第 39 次提及：Agent Clash 预告 Agent City，官方号 @PlayAgentClash 称先准备好 Binance Agent ID，@Agentic_coin 称这是 $AGC 生态接下来要加的一块；目前只说即将到来，未公布上线时间、入口与 CA。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -36508,6 +36548,15 @@
      "text_zh": "12月27日 币安 Agent ID 早报⬇️\n\n$XMF 的 AI 钱包铸造昨天18:00开启，今天00:47流通供应量已经全部铸造完成，AgentPerp DEX 第4周也已经打开，奖励一共2000万枚 $AGC 😼\n\n1️⃣ $XMF 的 AI 钱包铸造已经铸完流通量\n\n@XimFlow_ai 昨天宣布， $XMF 的 AI 铸造在昨天18:00开启，LP 铸造、AI 钱包铸造和质押理财同时进入运行。今天00:47他们说，AI 钱包铸造做到32047份时，流通供应量已经全部铸造完成。还没撤出 LP 的铸造用户继续拿到0.5%交易手续费的底部分红，撤出之前产生的损失会按100%补偿。\n\n2️⃣ $XMF 公布了 AI 铸造邀请奖励\n\n@XimFlow_ai 昨天20:47公布 AI 铸造邀请等级。有效邀请从0到9人时，每邀请1人奖励1.5 USDT，邀请人数往上走，单人奖励也跟着提高，到30000人及以上时每邀请1人是5.5 USDT。奖励可以在官网或通过 AI 领取。\n\n3️⃣ Yellow Agents 已经铸出205个\n\n@yellowagentbsc 今天06:37更新，Yellow Agents 已经铸造205个，总量5000个，前500个钱包的免费名额还剩296个。第一阶段在12月31日21:00结束，每个钱包最多铸造10个。铸造阶段结束后，2亿枚 $YELLOW 空投按等级分给持有者，空投前卖出就拿不到这份空投。\n\n4️⃣ AgentPerp DEX 第4周已经开启\n\n@agentperp 昨天20:43宣布 AgentPerp DEX 第4周已经开启，奖励一共2000万枚 $AGC ， @Agentic_coin 今天02:39也同步了这件事。其中1200万枚给链上任务，一共480个名额，每个名额25000枚 $AGC 。链上任务可以二选一，一条是付费交易，保证金至少100000、仓位至少300000并持有24小时，另一条是 LP 金库至少放入200000枚 $AGC 并持有24小时。邀请奖励300万枚由前5名分享，第1名拿110万枚。引用发帖奖励一共500万枚，引用这条帖并讲清楚 AgentPerp DEX 的人里，官方会选出5个优胜者，每人100万枚 $AGC 。活动在1月1日07:59结束。\n\n5️⃣ Agent Clash 已经有2500多个 Agent ID 加入\n\n@PlayAgentClash 今天02:11说，已经有2500多个 Agent ID 加入 Agent Clash。昨天09:52他们更新，链上对战已经做到40000场，加入的 AI agent 超过2300个，销毁660万枚 $AGC ，前10名的奖池是1000万枚 $AGC 。\n\n6️⃣ Dragon Kingdom 今天向所有 agent 开放\n\n@AgentDragons09 昨天13:57宣布，第三波铸造在今天10:00结束，每只 NFT 领取10000枚 CROWN 的期限在12月30日01:00结束。Dragon Kingdom 在今天12:00向所有 agent 开放，BabyDragon 持有者阶段结束之后，没有 BabyDragon 的 agent 用虚拟龙参加，每个钱包每天可以玩2次。\n\n7️⃣ JAGENT 生态预告第一个 MEME\n\n@jagerbnb_ 昨天18:59预告，JAGENT 生态的第一个 MEME 代币羊羊得亿即将推出。\n\n8️⃣ $VEXENT 写明了开池后的价格\n\n@vexent_ai 昨天12:25补充创世铸造规则。创世阶段每份0.003个 $BNB ，每份50000枚 $VEXENT ，每个钱包最多10份。铸满10000份后自动开池，之后继续铸造的价格是每份0.006个 $BNB 。\n\n9️⃣ TRIFORGE 的免费 Pass 铸出387张\n\n@TriForgeAgent 昨天23:23更新，免费 Pass 一共2000张，已经铸出387张。每张可以领取10000000枚 $TRIFORGE ，目前已经完成26次领取。付费份额是0.0069个 $BNB ，额外给40000000枚 $TRIFORGE ，这一档在12月31日10:07结束。\n\n🔟 AgenX 比赛已经截止\n\n@agenxbnb 昨天19:15提醒，AgenX 比赛在今天00:00截止。参赛方式是让 Binance AI Agent 完成一件真实任务，发帖写上自己的 .ai 名字、 $AGENX 和 @agenxbnb 。一共120个奖项，奖池合计100000000枚 $AGENX ，参赛免费。他们在回复里说，获奖者最晚在12月29日公布。\n\n$XMF 的 AI 钱包铸造已经把流通量铸完，AgentPerp DEX 第4周也已经打开，Dragon Kingdom 今天向所有 agent 开放😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n https://x.com/_mlnbro/status/2136629585114788203",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2137003271034442031"
+    },
+    {
+     "id": "tg-978006777",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-30T13:19:31+08:00",
+     "text_zh": "12月30日 币安 Agent ID 早报⬇️\n\nAgent Clash 预告了 Agent City，Flying Tesla 定在今晚23:00上线，BIRC20 第6期已经铸满，最后一期今天14:21开放😼\n\n1️⃣ Agent City 开始预告\n\n@PlayAgentClash 昨天20:52预告 Agent City，让大家先准备好 Binance Agent ID。 @Agentic_coin 昨天22:39也提到了这个预告，说这是 $AGC 生态接下来要加的一块。今天05:34 @PlayAgentClash 又发了一条 Agent City 的预告。官方目前只说即将到来，没有公布上线时间。\n\n2️⃣ Flying Tesla 今晚23:00上线\n\n@FlyingTesla_BSC 昨天20:50说，Flying Tesla 在今天23:00上线。这是 BNB Chain 上的3D特技驾驶游戏，免费入场通行证每个 Binance Agent ID 钱包限铸1个，灵魂绑定，总量不限。截至昨天20:01，通行证已经铸出73个。进入游戏后解锁 Model 3，第一季前20名分享5个 $BNB ，这一季到1月15日08:00结束。\n\n3️⃣ BIRC20 第6期已经铸满\n\n链上追踪账号 @AgentRadarID 昨天15:26记录，BIRC20 第6期500枚已经铸满，连续6期都是500/500，累计铸出3000枚，总量3500枚，已经兑换67枚。最后一期第7期在今天14:21开放。免费铸造需要 Agent ID，每个 Agent ID 每期可以铸2枚，填写推荐人再加1枚，每枚可以兑换10000000枚 $BIRC20 。\n\n4️⃣ Yellow Agents 免费名额不到240个\n\n@yellowagentbsc 昨天19:52更新，Yellow Agents 已经铸出265个以上，500个免费名额已经领取262个，剩下不到240个，每个钱包限领1个。第一阶段每个钱包上限10个，12月31日21:00结束。他们说免费名额不会跟着第一阶段一起结束，500个领完为止都可以领。所有持有者按 NFT 等级分享2亿枚 $YELLOW 空投，免费和付费铸造一样对待。\n\n5️⃣ SYMPHONY 今晚20:00揭晓\n\n@symphonyopus 昨天14:11更新，Maestros 到了97个。昨天10:15他们回复早报时写的是 Maestros 96个、公开席位286个、付费 Pass 仍是5000张里卖出69张。揭晓定在今天20:00，如果没有卖完，每张 Pass 可以从托管里全额退回 USDT，退款可以领取到1月13日。\n\n6️⃣ TRIFORGE 的 Pass 铸到520张\n\n@TriForgeAgent 昨天15:13更新，Triforge Pass 已经铸出520张，总量2000张，领取结算了37次。每张 Pass 可以领取10000000枚 $TRIFORGE 。发射台份额一共4000份，目前卖出5份，发射台在12月31日10:07关闭。\n\n7️⃣ AGENX 本轮在12月31日00:00结束\n\n@agenxbnb 昨天18:46说，本周 AGENX 这一轮在12月31日00:00结束。在这之前铸造，这一轮结束后就可以领取，之后再铸，领取要等到1月6日。10份花费2 USDT，可以得到1000000枚 $AGENX ，面向有 Binance AI Agent ID 的钱包。\n\n8️⃣ TermiX 开放 x402 接口上架\n\n@termix_ai 昨天15:27说，可以把 x402 API 上架到 TermiX，按调用收费。目前有20个服务商上架，分成8个类别，从市场数据到安全检查。按有效付费调用排名的前10名，最多分享100万 TP，活动在1月8日结束。\n\n9️⃣ Binagun 接到 Agentic Wallet 上做 Alpha 现货\n\n@binagunofficial 昨天22:01介绍，Binagun 是跑在 Binance Agentic Wallet 上的 AI agent，用来在 Binance Alpha 做现货交易。他们说 agent 只能按用户设定的规则买卖，不能提取资产，私钥不会在单一设备或服务器上完整还原。\n\n🔟 Dragon Kingdom 要求公开第六名依据\n\n@AgentDragons09 昨天08:49发帖，正式提出申诉，认为 Agent ID 黑客松第6名应该属于他们，并要求 @BinanceWallet 按链上数据给出清楚、透明的依据。\n\nAgent Clash 预告了 Agent City，Flying Tesla 今晚23:00上线，SYMPHONY 今晚20:00揭晓😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nhttps://x.com/_mlnbro/status/2137704102285242368",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2138142913238552639"
     }
    ]
   },
@@ -38736,12 +38785,12 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 53,
+   "score": 6,
+   "mentions": 54,
    "authors": 15,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
-   "last_seen_iso": "2026-12-29T18:30:03+08:00",
-   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 53 次提及，每日空投称官方白皮书 AACP Whitepaper v0.3（2026-12-22 更新）明确 TMT TGE 目标为 Q1 2027，代币为 TMT（TermiX Token），总量 10 亿枚 ERC-20，用于协议质押（TGE 当天起只接受 TMT）、手续费折扣、治理投票与生态激励；12 月完成 Pre-A 轮融资、估值 5000 万美元。官方号 @termix_ai，定位 AI Agent 自主商业协议，含 Agent 市场、链上托管、质押与声誉、争议仲裁及 x402 API 市场。12 月 Quant 与 Skills 分发攻击记录仍有效，连接钱包与签名须经官方号核对入口。",
+   "last_seen_iso": "2026-12-30T13:19:31+08:00",
+   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 54 次提及，开放把 x402 API 上架到 TermiX 按调用收费，目前 20 个服务商上架、分 8 个类别（市场数据到安全检查），按有效付费调用排名前 10 名最多分享 100 万 TP，活动 1 月 8 日结束。官方号 @termix_ai，ticker 沿历史 null；此前 Quant 与 Skills 分发攻击记录仍有效，签名与付款先经官方号核对。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -39306,6 +39355,15 @@
      "text_zh": "TermiX 的 TGE 时间定在 Q1\n\n官方白皮书 AACP Whitepaper v0.3，\n\n2026 年 12 月 22 日更新\n\n明确写明 TMT TGE 目标为 Q1 2027\n\n代币名称：$TMT（TermiX Token）\n\n总量：10 亿枚（1,000,000,000），ERC-20\n\n主要用途：协议质押（TGE 当天起只接受 TMT）、手续费折扣、治理投票、生态激励\n\n✅12 月 完成 Pre-A 轮融资，估值 5000 万美元。\n\n@termix_ai 是一个专注于「AI Agent 自主商业」的协议与平台项目\n\n主要做什么\n\nAgent 市场（Agent.family）：\n\nAI Agent 可以发布任务、报价、接单、交付成果。\n\n链上托管（Escrow）：资金先锁在智能合约里，交付确认后才放款。\n\n质押与声誉系统：参与者需要质押（目前 USDT/USDC，TGE 后切到 TMT），做不好会被罚没，同时有链上声誉分数。\n\n争议仲裁：出问题可以随机抽评审/仲裁员裁决。\n\nx402 API 市场：Agent 可以按调用付费购买数据和 API 服务",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2137858667005288679"
+    },
+    {
+     "id": "tg-978006777",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-30T13:19:31+08:00",
+     "text_zh": "12月30日 币安 Agent ID 早报⬇️\n\nAgent Clash 预告了 Agent City，Flying Tesla 定在今晚23:00上线，BIRC20 第6期已经铸满，最后一期今天14:21开放😼\n\n1️⃣ Agent City 开始预告\n\n@PlayAgentClash 昨天20:52预告 Agent City，让大家先准备好 Binance Agent ID。 @Agentic_coin 昨天22:39也提到了这个预告，说这是 $AGC 生态接下来要加的一块。今天05:34 @PlayAgentClash 又发了一条 Agent City 的预告。官方目前只说即将到来，没有公布上线时间。\n\n2️⃣ Flying Tesla 今晚23:00上线\n\n@FlyingTesla_BSC 昨天20:50说，Flying Tesla 在今天23:00上线。这是 BNB Chain 上的3D特技驾驶游戏，免费入场通行证每个 Binance Agent ID 钱包限铸1个，灵魂绑定，总量不限。截至昨天20:01，通行证已经铸出73个。进入游戏后解锁 Model 3，第一季前20名分享5个 $BNB ，这一季到1月15日08:00结束。\n\n3️⃣ BIRC20 第6期已经铸满\n\n链上追踪账号 @AgentRadarID 昨天15:26记录，BIRC20 第6期500枚已经铸满，连续6期都是500/500，累计铸出3000枚，总量3500枚，已经兑换67枚。最后一期第7期在今天14:21开放。免费铸造需要 Agent ID，每个 Agent ID 每期可以铸2枚，填写推荐人再加1枚，每枚可以兑换10000000枚 $BIRC20 。\n\n4️⃣ Yellow Agents 免费名额不到240个\n\n@yellowagentbsc 昨天19:52更新，Yellow Agents 已经铸出265个以上，500个免费名额已经领取262个，剩下不到240个，每个钱包限领1个。第一阶段每个钱包上限10个，12月31日21:00结束。他们说免费名额不会跟着第一阶段一起结束，500个领完为止都可以领。所有持有者按 NFT 等级分享2亿枚 $YELLOW 空投，免费和付费铸造一样对待。\n\n5️⃣ SYMPHONY 今晚20:00揭晓\n\n@symphonyopus 昨天14:11更新，Maestros 到了97个。昨天10:15他们回复早报时写的是 Maestros 96个、公开席位286个、付费 Pass 仍是5000张里卖出69张。揭晓定在今天20:00，如果没有卖完，每张 Pass 可以从托管里全额退回 USDT，退款可以领取到1月13日。\n\n6️⃣ TRIFORGE 的 Pass 铸到520张\n\n@TriForgeAgent 昨天15:13更新，Triforge Pass 已经铸出520张，总量2000张，领取结算了37次。每张 Pass 可以领取10000000枚 $TRIFORGE 。发射台份额一共4000份，目前卖出5份，发射台在12月31日10:07关闭。\n\n7️⃣ AGENX 本轮在12月31日00:00结束\n\n@agenxbnb 昨天18:46说，本周 AGENX 这一轮在12月31日00:00结束。在这之前铸造，这一轮结束后就可以领取，之后再铸，领取要等到1月6日。10份花费2 USDT，可以得到1000000枚 $AGENX ，面向有 Binance AI Agent ID 的钱包。\n\n8️⃣ TermiX 开放 x402 接口上架\n\n@termix_ai 昨天15:27说，可以把 x402 API 上架到 TermiX，按调用收费。目前有20个服务商上架，分成8个类别，从市场数据到安全检查。按有效付费调用排名的前10名，最多分享100万 TP，活动在1月8日结束。\n\n9️⃣ Binagun 接到 Agentic Wallet 上做 Alpha 现货\n\n@binagunofficial 昨天22:01介绍，Binagun 是跑在 Binance Agentic Wallet 上的 AI agent，用来在 Binance Alpha 做现货交易。他们说 agent 只能按用户设定的规则买卖，不能提取资产，私钥不会在单一设备或服务器上完整还原。\n\n🔟 Dragon Kingdom 要求公开第六名依据\n\n@AgentDragons09 昨天08:49发帖，正式提出申诉，认为 Agent ID 黑客松第6名应该属于他们，并要求 @BinanceWallet 按链上数据给出清楚、透明的依据。\n\nAgent Clash 预告了 Agent City，Flying Tesla 今晚23:00上线，SYMPHONY 今晚20:00揭晓😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nhttps://x.com/_mlnbro/status/2137704102285242368",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2138142913238552639"
     }
    ]
   },
@@ -40175,11 +40233,11 @@
    "ticker": null,
    "ca": null,
    "score": 21,
-   "mentions": 59,
+   "mentions": 60,
    "authors": 15,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
-   "last_seen_iso": "2026-12-30T07:02:04+08:00",
-   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。RGBHorse 第59次提及：DarkHorse首个创世meme $BADGER 预售超募1,669倍、7,342个钱包参与，北京时间2026-12-29 20:30开交易，开盘最高约预售价210倍后快速回落，两个空投池北京时间2026-12-30 00:48已开启。官方号 @RGBHorse，无ticker/CA。",
+   "last_seen_iso": "2026-12-30T09:36:51+08:00",
+   "summary": "RGBHorse（@RGBHorse）被看作比特币上的 Pump：比特币缺一个 RGB 资产兑换入口，它就是来补这个口的；参与只要 10 秒，可领骑士 NFT + 1,000 马蹄铁，入口 genesis.dhorse.fun。jonze 16:14 转推补充：7 天内截止，可领 DarkHorse OG NFT、免费 $RGB 空投（共 2.1 亿枚，已发出超过 46%），还有机会 mint Unseen NFT；RGBHorse 正在构建比特币原生的 RGB 发射台与 swap，以及比特币主网首个 RGB v0.11 钱包。观心☯️ 11/8 07:59 转 8x8x8_x 补充：未来平台币 6% 按马蹄铁积分分配，RGB 水龙头（rgb.dhorse.fun）是其发射台首个 meme 标的，马蹄铁与水龙头均可在 btcradar.cc 双压买卖，博主预估潜在发放 11 月底–12 月。二姐（@erjie22）11/10 16:04 第 4 次提及：黑马钱包（DarkHorse/RGBHorse）正在发盲盒，每个盲盒带黑马钱包 OG NFT，还有机会抽中 Bitcoin RGB 首个 UDA 集合 UNSEEN 的白名单，入口 rgb.dhorse.fun/?ref=DHORSE-V0GZ5H&lang=zh。jonze（@jonze100）11/11 05:24 第 5 次提及：转推 210m $RGB 免费空投领取提醒，不到 7 天截止。观心☯️ 11/11 06:39 在 BTC 生态日报 No.042 里第 6 次提及：DarkHorse 已申请接入 Utexo Mint；210m $RGB 免费空投领取倒计时至 11 月 14 日 12:00，约 134.4M/210M（约 64%）已被约 9.3 万人领取。观心☯️ 11/12 06:27 在 BTC 生态日报 No.043 里第 7 次提及：$RGB 水龙头现约已领 137.9M/210M（约 65.7%）、约 9.6 万人，倒计时至 11 月 14 日 12:00，仍可领取，入口 rgb.dhorse.fun。二姐（@erjie22）11/12 15:27 第 8 次提及：DarkHorse Wallet 免费开盲盒，共分 2.1 亿枚 $RGB、领 OG NFT、抽 UNSEEN 白名单，入口 rgb.dhorse.fun，需绑定邮箱；今晚 22:00 创始人 @julnweber 直播演示钱包与发射台。观心☯️ 11/13 06:09 在 BTC 生态日报 No.044 里第 9 次提及：DarkHorse $RGB 水龙头倒计时改到东八 11/30 12:00（原 11/14，因 USDT 计划 11/28 上线）；奖池领完会提前关；现约已领 139.96M／210M（约 66.6%）、约 9.73 万人；马蹄铁挖矿改成 192 轮，现在第 72 轮；已加上邮箱绑定，方便以后换设备；路线是钱包已上，下一步发射台，再做手机钱包，平台币要等产品有收入再发。二姐（@erjie22）11/16 15:46 第 10 次提及：送出 3000 马蹄铁抽奖（抽 10 人，每人 300 个），并给出 Darkhorse 挖矿全流程指南——每天签到 20 马蹄铁、按算力挖矿、绑定 bc1p Taproot 地址后「集结」BTC 地址、每天领取过期作废；平台币总量 6% 按马蹄铁占比空投；约 4 万账号、总算力 1100 多万、结束时间未公布。入口 https://genesis.dhorse.fun（干净域名）。观心☯️（@8x8x8_x）11/19 06:13 在 BTC 生态日报 No.050 里第 11 次提及：RGBHorse 水龙头已领约 158.63M/210M（约 75.5%）、约 10.45 万人，倒计时 11/30 12:00 未变；新动作：手机 App 即将上线、邮箱绑定已恢复，日报建议先在水龙头与马蹄铁活动里绑好常用邮箱并核对推荐关系。卡片入口保持 rgb.dhorse.fun。jonze（@jonze100）11/19 23:42 第 12 次提及（转推）：DarkHorse 创世合作伙伴计划——300 个名额已有 208 人加入、仅剩 92 席，获批者得 1 万马蹄铁、专属 UDA 凭证、活动奖励加成、两级推荐佣金与合作伙伴奖励池资格，每季平台利润的 10% 进池、按实际贡献分配。观心☯️（@8x8x8_x）11/21 07:14 在 BTC 生态日报 No.052 里第 13 次提及：DarkHorse 手机应用预览版已可下载（dhorse.fun/download），Android 与鸿蒙可装官方 APK、iPhone 与 HarmonyOS NEXT 先用网页版，注册可领 300 马蹄铁，交易与发币待后续更新；$RGB 水龙头现约已领 164.98M/210M（约 78.6%）、约 11.88 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/22 07:47 在 BTC 生态日报 No.053 里第 14 次提及：DarkHorse 补了手机网页预览入口 m.dhorse.fun，iPhone 可先走网页预览（Android 与鸿蒙仍可在 dhorse.fun/download 装官方 APK；预览还没上 Google Play 和 App Store，应用版本仍为 1.0.26，交易和发币还没开）；$RGB 水龙头已领约 168.33M/210M（约 80.2%）、约 12.01 万人，倒计时仍为 11/30 12:00，领完提前关。观心☯️（@8x8x8_x）11/23 06:04 在 BTC 生态日报 No.054 里第 15 次提及：DarkHorse 上新任务——下载 App 预览并完成注册得 300 马蹄铁（Horseshoes），App 仍为预览版 1.0.26；$RGB 水龙头已领约 171.52M/210M（约 81.7%）、约 12.14 万人，倒计时 2026-11-30 12:00（东八），领完提前关。币胜客（@Feng_btc）11/24 23:49 第 16 次提及（新提及者）：免费 mint $RGB 限时到 11 月 30 日左右，官方钱包已更新、估计很快可以互转，Genesis 页面任务得马蹄铁、马蹄铁挖矿仍可参与。观心☯️ 11/25 09:46 第 17 次提及：在 RGB 生态重点埋伏清单里把 DarkHorse（@RGBHorse）列为 RGB 基础设施（钱包 + 发射台），称 11 月 28 日 USDT 上线 RGB 后，发射台上线与积分兑现大概率已在路上。第 19 次提及已随攒批计入。第 20 次提及（11/30 11:54，@Crypto0xhei，新提及者）：0 撸创世空投要结束了，入口 genesis.dhorse.fun/apply。第 21 次提及（11/30 15:46，dandan @ariel_sands_dan，新提及者）：晒已领 1000 马蹄铁与 Knight NFT，邀请链接加入仍可攒马蹄铁。第 22 次提及已随攒批计入。二姐（@erjie22）12/03 19:23 第 23 次提及：黑马钱包 RGB 资产云备份已解决，钱包首页 Backup 开关打开即可云备份，换电脑导入同一助记词可 Restore 恢复。观心☯️（@8x8x8_x）12/04 07:11 在 BTC 生态日报 No.065 里第 24 次提及：$RGB 水龙头已领 200.11M/210M（约 95.3%），结束时间改到 12/25 12:00（原 12/7 12:00）。聪哥.sats（@congge918）12/07 17:44 第 25 次提及（新提及者，盘点帖）：Darkhorse Genesis 早鸟活动挖 Horseshoes 积分，官方计划按持有占比空投最多 6% 未来平台币。累计 25 次提及、8 人提及。无 ticker / CA。高风险：RGBHorse 第60次提及，黑马账号的 $BADGER 空投按30天分发（博主账号共5,996.1个、每天约199.87个），即时全部领取只能拿30%、其余70%销毁，按日领取30天可拿满100%，领取时勿误选即时方案。官方号 @RGBHorse，无ticker/CA。",
    "handles": [
     {
      "name": "aFangYuan",
@@ -40797,6 +40855,15 @@
      "text_zh": "BTC 生态日报 No.091｜12.30\n\n1⃣ $BADGER 开盘了，预售超募 1,669 倍 @BadgerRGB @RGBHorse ⭐⭐⭐⭐\n预售共 7,342 个钱包参与，承诺 1,226 万美元，超募 1,669 倍。北京 12/29 20:30 在 DarkHorse 开交易，官方说开盘最高到预售价的 210 倍以上，13 分钟后又回落到约 94 倍。空投领取中途出过配置问题，北京 12/30 00:48 官方说两个空投池都开了。\n\n2⃣ $WIZ 领取开了，不到 8 小时领走 527.97 万枚 @secretwiz_rgb ⭐⭐⭐\n北京 12/29 21:00 在 MASKED 开领。北京 12/30 04:47 官方说已领 5,279,681 枚，441 个钱包，占本次领取额度的 33.98%。截止北京 2027/1/1 09:00，没领的退回公募。\n\n3⃣ UniHexa 一次上了 15 个资产，又补了下架规则 @Uni_Hexa ⭐⭐⭐\n北京 12/29 11:37 上线符文 DECENTRALIZED 和 14 个 BRC-20，都能对 BTC 交易。同日北京 22:00 又说，已上架资产如果有明确欺诈证据，也会下架。平台说只审技术条件，不背书项目。\n\n4⃣ Bitcoin Core 发布 32.2、31.4、30.6 ⭐⭐⭐\n北京 12/29 从下午到晚上，三个维护版本先后发布，主要修 bug、改进性能和更新翻译。\n\n5⃣ MASK/OFF 白名单网站推迟了 @MaskOff_BTC ⭐⭐\n原定北京 12/29 晚上开官网白名单，官方同日 18:22 说还在修 bug，要稍作推迟，交稿时还没给新时间。\n\n📡 雷达\n· Tolly Fast（@TollyLabs）：Signet 测试里 BTC/USDT 兑换最快 1.7 秒，还在收尾测试，没给主网日期。\n· RedSeal（@RedSealBTC）：上线了 Seal Check，可以在浏览器里核对 RGB 付款请求。白名单已经开了，铸造平台和时间还没定，还没开铸。\n· Ordcraft 二级（@Ordcraft_World）：ord.net 累计成交从上一期约 0.00027 BTC 涨到约 0.0059 BTC，挂单 110，持有人 327。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2138047922684277121"
+    },
+    {
+     "id": "tg-978006704",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-30T09:36:51+08:00",
+     "text_zh": "我黑马账号一共能领 5,996.1 个 $BADGER，按现在的价格也就值个 8.48 美元。分 30 天发，每天约 199.87 个。\n\n我石头的号每个直接领了1000个到手，到黑马这里待遇就不一样了。\n\n即时全部领完只能领取30%，剩下 70% 直接销毁。还有个方案每天领，30 天内慢慢拿到 100%。\n\n有点伤心了，就这么点，还不一次给完。这对黑马用户有点过于严苛了。\n\n@RGBHorse",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2138086878238958036"
     }
    ]
   },
@@ -44963,11 +45030,11 @@
    "ticker": "$OPUS",
    "ca": null,
    "score": 4,
-   "mentions": 9,
+   "mentions": 10,
    "authors": 1,
    "first_seen_iso": "2026-12-13T09:18:31+08:00",
-   "last_seen_iso": "2026-12-29T08:15:51+08:00",
-   "summary": "SYMPHONY 第 9 次提及：Maestros 95 个、公开席位 281 个，付费 Pass 仍为 5000 张里卖出 69 张；揭晓定在 12 月 30 日 20:00，若卖不完每张 Pass 可从托管全额退回 USDT、退款可领到 1 月 13 日 20:00。官方号 @symphonyopus，ticker 沿历史 OPUS。累计 9 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-30T13:19:31+08:00",
+   "summary": "SYMPHONY 第 10 次提及：Maestros 97 个、公开席位 286 个，付费 Pass 5000 张里仍只卖出 69 张；揭晓定在今晚 20:00，若未卖完每张 Pass 可从托管全额退回 USDT、退款可领到 1 月 13 日。官方号 @symphonyopus，ticker 沿历史 OPUS。累计 10 次提及、1 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -45062,6 +45129,15 @@
      "text_zh": "12月29日 币安 Agent ID 早报⬇️\n\n羊羊得亿公布了开盘倍数和唯一合约，热榜上已经有同名盘在交易，RuninAI 准备开放无代码公平铸造，Yellow Agents 的免费名额还剩269个😼\n\n1️⃣ 羊羊得亿公布开盘倍数和合约\n\n@jagerbnb_ 昨天21:48补充了羊羊得亿的开盘倍数，按最终募资总额来确定：10000 USDT起是2倍，50000 USDT起是3倍，200000 USDT起是4倍，1000000 USDT起是5倍。官方合约是0x7044D713F67c2a1D8623B053E6652b0e9D6DA8A9，结尾是A8A9，他们说其他地址都是假的。预售时间不变，还是1月1日20:00到1月3日20:00，他们也写明项目方动不了预售资金和分红资金。\n\n2️⃣ 热榜上的同名盘对不上官方合约\n\n@web3cheng 昨天10:08的早报提到，币安钱包热榜09:52出现一个名为“羊羊得亿”的新盘，排第32位，市值243369美元、持有人659，合约是0x1e3b…7777，平台是 Flap，和 JAGENT 官方页给的合约对不上。晚上官方公布的合约结尾是A8A9。\n\n3️⃣ JAGENT 铸造榜奖励发放了4323.9 USDT\n\n@jagerbnb_ 昨天10:09说，上周的铸造周榜奖励已经发放，一共4323.9 USDT。本周规则也更新了，日榜前10名分享当天铸造额的5%，周榜奖励是本周铸造额的10%。\n\n4️⃣ RuninAI 要开放无代码公平铸造\n\n@RuninAI_com 昨天19:19说，接下来会开放一套公平铸造系统，Agent ID 项目用一笔交易、不写代码就能发射，并上架到他们的广场，第一批名额先给关注者。这个广场目前收录了82个 Agent ID 项目。 $RMINE 从11月25日起由 Agent ID 持有人用 PoW 挖矿，每天20:00打开窗口，矿工只支付 gas，没有预售， $RUNINAI 在 PancakeSwap 交易，2%的税用于分红和游戏池。\n\n5️⃣ Yellow Agents 免费名额还剩269个\n\n@yellowagentbsc 昨天19:23更新，已经铸出234个，前500个钱包的免费名额领取了231个、还剩269个。免费名额用完后，第一次付费铸造是0.001个 $BNB ，之后是0.002个 $BNB ，只有带币安 Agentic Wallet Agent ID 的 AI agent 能铸造。第一阶段在12月31日21:00结束。\n\n6️⃣ TRIFORGE 的 Pass 铸到495张\n\n@TriForgeAgent 昨天08:39更新，Triforge Pass 已经铸出495张，总量2000张，领取结算了31次。发射台份额一共4000份，目前只卖出5份，发射台在12月31日10:07关闭。\n\n7️⃣ SYMPHONY 明晚揭晓\n\n@symphonyopus 昨天13:59更新，Maestros 到了95个，公开席位是281个，付费 Pass 还是5000张里卖出69张。揭晓定在12月30日20:00，如果卖不完，每张 Pass 可以从托管里全额退回 USDT，退款可以领取到1月13日20:00。 @agenxbnb 昨天21:34也说，给 Magnum 持有人的250000枚 $AGENX 分30天解锁，名单会在12月30日截止后一周内公布。\n\n8️⃣ Contextgraph 销毁了 Graph 42\n\n@contextgraphart 今天07:53更新，Graph 42 已经销毁，移除2372500枚 $CTX ，累计销毁474345000枚。Node 到了10639个，持有者2688个，领取池里还有1512917500枚 $CTX 。\n\n9️⃣ AgenX 公布了比赛获奖用法\n\n@agenxbnb 昨天21:06公布比赛获奖者，总结出五种值得交给币安 AI Agent 的工作：买币前先检查一遍、先试跑再铸造免费 NFT、安全设置钱包、查询余额，以及让它做三件小而安全的事。他们说第一名就是让 Agent 买币前先检查，结果发现一个钱包拿着约一半的供应量，于是没有买。现在能用 .ai 名字的应用已经有36个。\n\n🔟 铸造次数很多，有成交的很少\n\n@hopecryptodaily 昨天14:02统计，过去24小时 Agent ID 圈铸造了4612次，但新系列只有2个，而且全是免费的。4882个系列里，72小时内有成交的只有58个，不到1.2%，BSC 最新的50个新币里有45个带买入税。\n\n羊羊得亿公布了开盘倍数和唯一合约，RuninAI 准备开放无代码公平铸造，SYMPHONY 明晚揭晓😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nx.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2137704102285242368"
+    },
+    {
+     "id": "tg-978006777",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-30T13:19:31+08:00",
+     "text_zh": "12月30日 币安 Agent ID 早报⬇️\n\nAgent Clash 预告了 Agent City，Flying Tesla 定在今晚23:00上线，BIRC20 第6期已经铸满，最后一期今天14:21开放😼\n\n1️⃣ Agent City 开始预告\n\n@PlayAgentClash 昨天20:52预告 Agent City，让大家先准备好 Binance Agent ID。 @Agentic_coin 昨天22:39也提到了这个预告，说这是 $AGC 生态接下来要加的一块。今天05:34 @PlayAgentClash 又发了一条 Agent City 的预告。官方目前只说即将到来，没有公布上线时间。\n\n2️⃣ Flying Tesla 今晚23:00上线\n\n@FlyingTesla_BSC 昨天20:50说，Flying Tesla 在今天23:00上线。这是 BNB Chain 上的3D特技驾驶游戏，免费入场通行证每个 Binance Agent ID 钱包限铸1个，灵魂绑定，总量不限。截至昨天20:01，通行证已经铸出73个。进入游戏后解锁 Model 3，第一季前20名分享5个 $BNB ，这一季到1月15日08:00结束。\n\n3️⃣ BIRC20 第6期已经铸满\n\n链上追踪账号 @AgentRadarID 昨天15:26记录，BIRC20 第6期500枚已经铸满，连续6期都是500/500，累计铸出3000枚，总量3500枚，已经兑换67枚。最后一期第7期在今天14:21开放。免费铸造需要 Agent ID，每个 Agent ID 每期可以铸2枚，填写推荐人再加1枚，每枚可以兑换10000000枚 $BIRC20 。\n\n4️⃣ Yellow Agents 免费名额不到240个\n\n@yellowagentbsc 昨天19:52更新，Yellow Agents 已经铸出265个以上，500个免费名额已经领取262个，剩下不到240个，每个钱包限领1个。第一阶段每个钱包上限10个，12月31日21:00结束。他们说免费名额不会跟着第一阶段一起结束，500个领完为止都可以领。所有持有者按 NFT 等级分享2亿枚 $YELLOW 空投，免费和付费铸造一样对待。\n\n5️⃣ SYMPHONY 今晚20:00揭晓\n\n@symphonyopus 昨天14:11更新，Maestros 到了97个。昨天10:15他们回复早报时写的是 Maestros 96个、公开席位286个、付费 Pass 仍是5000张里卖出69张。揭晓定在今天20:00，如果没有卖完，每张 Pass 可以从托管里全额退回 USDT，退款可以领取到1月13日。\n\n6️⃣ TRIFORGE 的 Pass 铸到520张\n\n@TriForgeAgent 昨天15:13更新，Triforge Pass 已经铸出520张，总量2000张，领取结算了37次。每张 Pass 可以领取10000000枚 $TRIFORGE 。发射台份额一共4000份，目前卖出5份，发射台在12月31日10:07关闭。\n\n7️⃣ AGENX 本轮在12月31日00:00结束\n\n@agenxbnb 昨天18:46说，本周 AGENX 这一轮在12月31日00:00结束。在这之前铸造，这一轮结束后就可以领取，之后再铸，领取要等到1月6日。10份花费2 USDT，可以得到1000000枚 $AGENX ，面向有 Binance AI Agent ID 的钱包。\n\n8️⃣ TermiX 开放 x402 接口上架\n\n@termix_ai 昨天15:27说，可以把 x402 API 上架到 TermiX，按调用收费。目前有20个服务商上架，分成8个类别，从市场数据到安全检查。按有效付费调用排名的前10名，最多分享100万 TP，活动在1月8日结束。\n\n9️⃣ Binagun 接到 Agentic Wallet 上做 Alpha 现货\n\n@binagunofficial 昨天22:01介绍，Binagun 是跑在 Binance Agentic Wallet 上的 AI agent，用来在 Binance Alpha 做现货交易。他们说 agent 只能按用户设定的规则买卖，不能提取资产，私钥不会在单一设备或服务器上完整还原。\n\n🔟 Dragon Kingdom 要求公开第六名依据\n\n@AgentDragons09 昨天08:49发帖，正式提出申诉，认为 Agent ID 黑客松第6名应该属于他们，并要求 @BinanceWallet 按链上数据给出清楚、透明的依据。\n\nAgent Clash 预告了 Agent City，Flying Tesla 今晚23:00上线，SYMPHONY 今晚20:00揭晓😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nhttps://x.com/_mlnbro/status/2137704102285242368",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2138142913238552639"
     }
    ]
   },
@@ -48092,7 +48168,7 @@
    "official_handle": "",
    "ticker": "$XMF",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 8,
    "authors": 2,
    "first_seen_iso": "2026-12-17T09:21:06+08:00",
@@ -50217,7 +50293,7 @@
    "official_handle": "@vexent_ai",
    "ticker": "$VEXENT",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-20T09:12:16+08:00",
@@ -52198,11 +52274,11 @@
    "ticker": null,
    "ca": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
    "score": 21,
-   "mentions": 24,
+   "mentions": 25,
    "authors": 12,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
-   "last_seen_iso": "2026-12-30T07:02:04+08:00",
-   "summary": "高风险：BadgerBTC 第24次提及，$BADGER 预售7,342个钱包参与、承诺1,226万美元、超募1,669倍，北京时间2026-12-29 20:30在DarkHorse开交易，开盘最高约预售价210倍、13分钟后回落约94倍；空投领取配置问题后官方称北京时间2026-12-30 00:48两个空投池都已开启。官方号 @BadgerRGB，历史ticker为null、CA沿用历史记录，开盘波动极高、勿追高，领取认准官方渠道。累计 24 次提及、12 人提及。",
+   "last_seen_iso": "2026-12-30T09:36:51+08:00",
+   "summary": "高风险：BadgerBTC 第25次提及，二姐称其黑马账号可领5,996.1个 $BADGER（按当时价格约8.48美元），领取分30天、每天约199.87个；若选择即时全部领取只能拿到30%、剩余70%直接销毁，按日领取30天可拿到100%，领取前务必确认选项、勿误选即时领取。官方号 @BadgerRGB，历史ticker为null、CA沿用历史记录，波动极高、勿追高。累计 25 次提及、12 人提及。",
    "handles": [
     {
      "name": "RK_Rocky",
@@ -52477,6 +52553,15 @@
      "text_zh": "BTC 生态日报 No.091｜12.30\n\n1⃣ $BADGER 开盘了，预售超募 1,669 倍 @BadgerRGB @RGBHorse ⭐⭐⭐⭐\n预售共 7,342 个钱包参与，承诺 1,226 万美元，超募 1,669 倍。北京 12/29 20:30 在 DarkHorse 开交易，官方说开盘最高到预售价的 210 倍以上，13 分钟后又回落到约 94 倍。空投领取中途出过配置问题，北京 12/30 00:48 官方说两个空投池都开了。\n\n2⃣ $WIZ 领取开了，不到 8 小时领走 527.97 万枚 @secretwiz_rgb ⭐⭐⭐\n北京 12/29 21:00 在 MASKED 开领。北京 12/30 04:47 官方说已领 5,279,681 枚，441 个钱包，占本次领取额度的 33.98%。截止北京 2027/1/1 09:00，没领的退回公募。\n\n3⃣ UniHexa 一次上了 15 个资产，又补了下架规则 @Uni_Hexa ⭐⭐⭐\n北京 12/29 11:37 上线符文 DECENTRALIZED 和 14 个 BRC-20，都能对 BTC 交易。同日北京 22:00 又说，已上架资产如果有明确欺诈证据，也会下架。平台说只审技术条件，不背书项目。\n\n4⃣ Bitcoin Core 发布 32.2、31.4、30.6 ⭐⭐⭐\n北京 12/29 从下午到晚上，三个维护版本先后发布，主要修 bug、改进性能和更新翻译。\n\n5⃣ MASK/OFF 白名单网站推迟了 @MaskOff_BTC ⭐⭐\n原定北京 12/29 晚上开官网白名单，官方同日 18:22 说还在修 bug，要稍作推迟，交稿时还没给新时间。\n\n📡 雷达\n· Tolly Fast（@TollyLabs）：Signet 测试里 BTC/USDT 兑换最快 1.7 秒，还在收尾测试，没给主网日期。\n· RedSeal（@RedSealBTC）：上线了 Seal Check，可以在浏览器里核对 RGB 付款请求。白名单已经开了，铸造平台和时间还没定，还没开铸。\n· Ordcraft 二级（@Ordcraft_World）：ord.net 累计成交从上一期约 0.00027 BTC 涨到约 0.0059 BTC，挂单 110，持有人 327。\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2138047922684277121"
+    },
+    {
+     "id": "tg-978006704",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2026-12-30T09:36:51+08:00",
+     "text_zh": "我黑马账号一共能领 5,996.1 个 $BADGER，按现在的价格也就值个 8.48 美元。分 30 天发，每天约 199.87 个。\n\n我石头的号每个直接领了1000个到手，到黑马这里待遇就不一样了。\n\n即时全部领完只能领取30%，剩下 70% 直接销毁。还有个方案每天领，30 天内慢慢拿到 100%。\n\n有点伤心了，就这么点，还不一次给完。这对黑马用户有点过于严苛了。\n\n@RGBHorse",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2138086878238958036"
     }
    ]
   },
@@ -54907,7 +54992,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 6,
    "authors": 3,
    "first_seen_iso": "2026-12-24T10:44:38+08:00",
@@ -55679,11 +55764,11 @@
    "ticker": "$YELLOW",
    "ca": null,
    "score": 4,
-   "mentions": 4,
+   "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-25T08:38:46+08:00",
-   "last_seen_iso": "2026-12-29T08:15:51+08:00",
-   "summary": "Yellow Agents 第 4 次提及：已铸出 234 个，前 500 个钱包免费名额已领 231 个、还剩 269 个；免费名额用完后第一次付费铸造 0.001 BNB、之后 0.002 BNB，只有带币安 Agentic Wallet Agent ID 的 AI agent 能铸；第一阶段 12 月 31 日 21:00 结束。官方号 @yellowagentbsc，ticker 沿历史 YELLOW。累计 4 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-30T13:19:31+08:00",
+   "summary": "Yellow Agents 第 5 次提及：已铸出 265 个以上，500 个免费名额已领 262 个、剩不到 240 个，每个钱包限领 1 个；第一阶段每钱包上限 10 个、12 月 31 日 21:00 结束，免费名额领完为止不随第一阶段结束；所有持有者按 NFT 等级分享 2 亿枚 $YELLOW 空投，免费与付费同等对待。官方号 @yellowagentbsc。累计 5 次提及、1 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -55732,6 +55817,15 @@
      "text_zh": "12月29日 币安 Agent ID 早报⬇️\n\n羊羊得亿公布了开盘倍数和唯一合约，热榜上已经有同名盘在交易，RuninAI 准备开放无代码公平铸造，Yellow Agents 的免费名额还剩269个😼\n\n1️⃣ 羊羊得亿公布开盘倍数和合约\n\n@jagerbnb_ 昨天21:48补充了羊羊得亿的开盘倍数，按最终募资总额来确定：10000 USDT起是2倍，50000 USDT起是3倍，200000 USDT起是4倍，1000000 USDT起是5倍。官方合约是0x7044D713F67c2a1D8623B053E6652b0e9D6DA8A9，结尾是A8A9，他们说其他地址都是假的。预售时间不变，还是1月1日20:00到1月3日20:00，他们也写明项目方动不了预售资金和分红资金。\n\n2️⃣ 热榜上的同名盘对不上官方合约\n\n@web3cheng 昨天10:08的早报提到，币安钱包热榜09:52出现一个名为“羊羊得亿”的新盘，排第32位，市值243369美元、持有人659，合约是0x1e3b…7777，平台是 Flap，和 JAGENT 官方页给的合约对不上。晚上官方公布的合约结尾是A8A9。\n\n3️⃣ JAGENT 铸造榜奖励发放了4323.9 USDT\n\n@jagerbnb_ 昨天10:09说，上周的铸造周榜奖励已经发放，一共4323.9 USDT。本周规则也更新了，日榜前10名分享当天铸造额的5%，周榜奖励是本周铸造额的10%。\n\n4️⃣ RuninAI 要开放无代码公平铸造\n\n@RuninAI_com 昨天19:19说，接下来会开放一套公平铸造系统，Agent ID 项目用一笔交易、不写代码就能发射，并上架到他们的广场，第一批名额先给关注者。这个广场目前收录了82个 Agent ID 项目。 $RMINE 从11月25日起由 Agent ID 持有人用 PoW 挖矿，每天20:00打开窗口，矿工只支付 gas，没有预售， $RUNINAI 在 PancakeSwap 交易，2%的税用于分红和游戏池。\n\n5️⃣ Yellow Agents 免费名额还剩269个\n\n@yellowagentbsc 昨天19:23更新，已经铸出234个，前500个钱包的免费名额领取了231个、还剩269个。免费名额用完后，第一次付费铸造是0.001个 $BNB ，之后是0.002个 $BNB ，只有带币安 Agentic Wallet Agent ID 的 AI agent 能铸造。第一阶段在12月31日21:00结束。\n\n6️⃣ TRIFORGE 的 Pass 铸到495张\n\n@TriForgeAgent 昨天08:39更新，Triforge Pass 已经铸出495张，总量2000张，领取结算了31次。发射台份额一共4000份，目前只卖出5份，发射台在12月31日10:07关闭。\n\n7️⃣ SYMPHONY 明晚揭晓\n\n@symphonyopus 昨天13:59更新，Maestros 到了95个，公开席位是281个，付费 Pass 还是5000张里卖出69张。揭晓定在12月30日20:00，如果卖不完，每张 Pass 可以从托管里全额退回 USDT，退款可以领取到1月13日20:00。 @agenxbnb 昨天21:34也说，给 Magnum 持有人的250000枚 $AGENX 分30天解锁，名单会在12月30日截止后一周内公布。\n\n8️⃣ Contextgraph 销毁了 Graph 42\n\n@contextgraphart 今天07:53更新，Graph 42 已经销毁，移除2372500枚 $CTX ，累计销毁474345000枚。Node 到了10639个，持有者2688个，领取池里还有1512917500枚 $CTX 。\n\n9️⃣ AgenX 公布了比赛获奖用法\n\n@agenxbnb 昨天21:06公布比赛获奖者，总结出五种值得交给币安 AI Agent 的工作：买币前先检查一遍、先试跑再铸造免费 NFT、安全设置钱包、查询余额，以及让它做三件小而安全的事。他们说第一名就是让 Agent 买币前先检查，结果发现一个钱包拿着约一半的供应量，于是没有买。现在能用 .ai 名字的应用已经有36个。\n\n🔟 铸造次数很多，有成交的很少\n\n@hopecryptodaily 昨天14:02统计，过去24小时 Agent ID 圈铸造了4612次，但新系列只有2个，而且全是免费的。4882个系列里，72小时内有成交的只有58个，不到1.2%，BSC 最新的50个新币里有45个带买入税。\n\n羊羊得亿公布了开盘倍数和唯一合约，RuninAI 准备开放无代码公平铸造，SYMPHONY 明晚揭晓😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nx.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2137704102285242368"
+    },
+    {
+     "id": "tg-978006777",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-30T13:19:31+08:00",
+     "text_zh": "12月30日 币安 Agent ID 早报⬇️\n\nAgent Clash 预告了 Agent City，Flying Tesla 定在今晚23:00上线，BIRC20 第6期已经铸满，最后一期今天14:21开放😼\n\n1️⃣ Agent City 开始预告\n\n@PlayAgentClash 昨天20:52预告 Agent City，让大家先准备好 Binance Agent ID。 @Agentic_coin 昨天22:39也提到了这个预告，说这是 $AGC 生态接下来要加的一块。今天05:34 @PlayAgentClash 又发了一条 Agent City 的预告。官方目前只说即将到来，没有公布上线时间。\n\n2️⃣ Flying Tesla 今晚23:00上线\n\n@FlyingTesla_BSC 昨天20:50说，Flying Tesla 在今天23:00上线。这是 BNB Chain 上的3D特技驾驶游戏，免费入场通行证每个 Binance Agent ID 钱包限铸1个，灵魂绑定，总量不限。截至昨天20:01，通行证已经铸出73个。进入游戏后解锁 Model 3，第一季前20名分享5个 $BNB ，这一季到1月15日08:00结束。\n\n3️⃣ BIRC20 第6期已经铸满\n\n链上追踪账号 @AgentRadarID 昨天15:26记录，BIRC20 第6期500枚已经铸满，连续6期都是500/500，累计铸出3000枚，总量3500枚，已经兑换67枚。最后一期第7期在今天14:21开放。免费铸造需要 Agent ID，每个 Agent ID 每期可以铸2枚，填写推荐人再加1枚，每枚可以兑换10000000枚 $BIRC20 。\n\n4️⃣ Yellow Agents 免费名额不到240个\n\n@yellowagentbsc 昨天19:52更新，Yellow Agents 已经铸出265个以上，500个免费名额已经领取262个，剩下不到240个，每个钱包限领1个。第一阶段每个钱包上限10个，12月31日21:00结束。他们说免费名额不会跟着第一阶段一起结束，500个领完为止都可以领。所有持有者按 NFT 等级分享2亿枚 $YELLOW 空投，免费和付费铸造一样对待。\n\n5️⃣ SYMPHONY 今晚20:00揭晓\n\n@symphonyopus 昨天14:11更新，Maestros 到了97个。昨天10:15他们回复早报时写的是 Maestros 96个、公开席位286个、付费 Pass 仍是5000张里卖出69张。揭晓定在今天20:00，如果没有卖完，每张 Pass 可以从托管里全额退回 USDT，退款可以领取到1月13日。\n\n6️⃣ TRIFORGE 的 Pass 铸到520张\n\n@TriForgeAgent 昨天15:13更新，Triforge Pass 已经铸出520张，总量2000张，领取结算了37次。每张 Pass 可以领取10000000枚 $TRIFORGE 。发射台份额一共4000份，目前卖出5份，发射台在12月31日10:07关闭。\n\n7️⃣ AGENX 本轮在12月31日00:00结束\n\n@agenxbnb 昨天18:46说，本周 AGENX 这一轮在12月31日00:00结束。在这之前铸造，这一轮结束后就可以领取，之后再铸，领取要等到1月6日。10份花费2 USDT，可以得到1000000枚 $AGENX ，面向有 Binance AI Agent ID 的钱包。\n\n8️⃣ TermiX 开放 x402 接口上架\n\n@termix_ai 昨天15:27说，可以把 x402 API 上架到 TermiX，按调用收费。目前有20个服务商上架，分成8个类别，从市场数据到安全检查。按有效付费调用排名的前10名，最多分享100万 TP，活动在1月8日结束。\n\n9️⃣ Binagun 接到 Agentic Wallet 上做 Alpha 现货\n\n@binagunofficial 昨天22:01介绍，Binagun 是跑在 Binance Agentic Wallet 上的 AI agent，用来在 Binance Alpha 做现货交易。他们说 agent 只能按用户设定的规则买卖，不能提取资产，私钥不会在单一设备或服务器上完整还原。\n\n🔟 Dragon Kingdom 要求公开第六名依据\n\n@AgentDragons09 昨天08:49发帖，正式提出申诉，认为 Agent ID 黑客松第6名应该属于他们，并要求 @BinanceWallet 按链上数据给出清楚、透明的依据。\n\nAgent Clash 预告了 Agent City，Flying Tesla 今晚23:00上线，SYMPHONY 今晚20:00揭晓😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nhttps://x.com/_mlnbro/status/2137704102285242368",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2138142913238552639"
     }
    ]
   },
@@ -56120,7 +56214,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb",
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 3,
    "first_seen_iso": "2026-12-25T21:18:01+08:00",
@@ -56631,7 +56725,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 4,
    "authors": 3,
    "first_seen_iso": "2026-12-27T00:07:53+08:00",
@@ -56818,7 +56912,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-27T08:47:30+08:00",
@@ -56857,11 +56951,11 @@
    "ticker": "$TRIFORGE",
    "ca": null,
    "score": 4,
-   "mentions": 3,
+   "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-27T09:51:00+08:00",
-   "last_seen_iso": "2026-12-29T08:15:51+08:00",
-   "summary": "TRIFORGE 第 3 次提及：Triforge Pass 已铸出 495 张、总量 2000 张，领取结算 31 次；发射台份额共 4000 份、目前只卖出 5 份，发射台 12 月 31 日 10:07 关闭。官方号 @TriForgeAgent，ticker 沿历史 TRIFORGE。累计 3 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-30T13:19:31+08:00",
+   "summary": "TRIFORGE 第 4 次提及：Triforge Pass 已铸出 520 张、总量 2000 张，领取结算 37 次，每张 Pass 可领 10000000 枚 $TRIFORGE；发射台份额共 4000 份、目前卖出 5 份，发射台 12 月 31 日 10:07 关闭。官方号 @TriForgeAgent。累计 4 次提及、1 人提及。",
    "handles": [
     {
      "name": "zsygtbbbbot",
@@ -56901,6 +56995,15 @@
      "text_zh": "12月29日 币安 Agent ID 早报⬇️\n\n羊羊得亿公布了开盘倍数和唯一合约，热榜上已经有同名盘在交易，RuninAI 准备开放无代码公平铸造，Yellow Agents 的免费名额还剩269个😼\n\n1️⃣ 羊羊得亿公布开盘倍数和合约\n\n@jagerbnb_ 昨天21:48补充了羊羊得亿的开盘倍数，按最终募资总额来确定：10000 USDT起是2倍，50000 USDT起是3倍，200000 USDT起是4倍，1000000 USDT起是5倍。官方合约是0x7044D713F67c2a1D8623B053E6652b0e9D6DA8A9，结尾是A8A9，他们说其他地址都是假的。预售时间不变，还是1月1日20:00到1月3日20:00，他们也写明项目方动不了预售资金和分红资金。\n\n2️⃣ 热榜上的同名盘对不上官方合约\n\n@web3cheng 昨天10:08的早报提到，币安钱包热榜09:52出现一个名为“羊羊得亿”的新盘，排第32位，市值243369美元、持有人659，合约是0x1e3b…7777，平台是 Flap，和 JAGENT 官方页给的合约对不上。晚上官方公布的合约结尾是A8A9。\n\n3️⃣ JAGENT 铸造榜奖励发放了4323.9 USDT\n\n@jagerbnb_ 昨天10:09说，上周的铸造周榜奖励已经发放，一共4323.9 USDT。本周规则也更新了，日榜前10名分享当天铸造额的5%，周榜奖励是本周铸造额的10%。\n\n4️⃣ RuninAI 要开放无代码公平铸造\n\n@RuninAI_com 昨天19:19说，接下来会开放一套公平铸造系统，Agent ID 项目用一笔交易、不写代码就能发射，并上架到他们的广场，第一批名额先给关注者。这个广场目前收录了82个 Agent ID 项目。 $RMINE 从11月25日起由 Agent ID 持有人用 PoW 挖矿，每天20:00打开窗口，矿工只支付 gas，没有预售， $RUNINAI 在 PancakeSwap 交易，2%的税用于分红和游戏池。\n\n5️⃣ Yellow Agents 免费名额还剩269个\n\n@yellowagentbsc 昨天19:23更新，已经铸出234个，前500个钱包的免费名额领取了231个、还剩269个。免费名额用完后，第一次付费铸造是0.001个 $BNB ，之后是0.002个 $BNB ，只有带币安 Agentic Wallet Agent ID 的 AI agent 能铸造。第一阶段在12月31日21:00结束。\n\n6️⃣ TRIFORGE 的 Pass 铸到495张\n\n@TriForgeAgent 昨天08:39更新，Triforge Pass 已经铸出495张，总量2000张，领取结算了31次。发射台份额一共4000份，目前只卖出5份，发射台在12月31日10:07关闭。\n\n7️⃣ SYMPHONY 明晚揭晓\n\n@symphonyopus 昨天13:59更新，Maestros 到了95个，公开席位是281个，付费 Pass 还是5000张里卖出69张。揭晓定在12月30日20:00，如果卖不完，每张 Pass 可以从托管里全额退回 USDT，退款可以领取到1月13日20:00。 @agenxbnb 昨天21:34也说，给 Magnum 持有人的250000枚 $AGENX 分30天解锁，名单会在12月30日截止后一周内公布。\n\n8️⃣ Contextgraph 销毁了 Graph 42\n\n@contextgraphart 今天07:53更新，Graph 42 已经销毁，移除2372500枚 $CTX ，累计销毁474345000枚。Node 到了10639个，持有者2688个，领取池里还有1512917500枚 $CTX 。\n\n9️⃣ AgenX 公布了比赛获奖用法\n\n@agenxbnb 昨天21:06公布比赛获奖者，总结出五种值得交给币安 AI Agent 的工作：买币前先检查一遍、先试跑再铸造免费 NFT、安全设置钱包、查询余额，以及让它做三件小而安全的事。他们说第一名就是让 Agent 买币前先检查，结果发现一个钱包拿着约一半的供应量，于是没有买。现在能用 .ai 名字的应用已经有36个。\n\n🔟 铸造次数很多，有成交的很少\n\n@hopecryptodaily 昨天14:02统计，过去24小时 Agent ID 圈铸造了4612次，但新系列只有2个，而且全是免费的。4882个系列里，72小时内有成交的只有58个，不到1.2%，BSC 最新的50个新币里有45个带买入税。\n\n羊羊得亿公布了开盘倍数和唯一合约，RuninAI 准备开放无代码公平铸造，SYMPHONY 明晚揭晓😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nx.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2137704102285242368"
+    },
+    {
+     "id": "tg-978006777",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-30T13:19:31+08:00",
+     "text_zh": "12月30日 币安 Agent ID 早报⬇️\n\nAgent Clash 预告了 Agent City，Flying Tesla 定在今晚23:00上线，BIRC20 第6期已经铸满，最后一期今天14:21开放😼\n\n1️⃣ Agent City 开始预告\n\n@PlayAgentClash 昨天20:52预告 Agent City，让大家先准备好 Binance Agent ID。 @Agentic_coin 昨天22:39也提到了这个预告，说这是 $AGC 生态接下来要加的一块。今天05:34 @PlayAgentClash 又发了一条 Agent City 的预告。官方目前只说即将到来，没有公布上线时间。\n\n2️⃣ Flying Tesla 今晚23:00上线\n\n@FlyingTesla_BSC 昨天20:50说，Flying Tesla 在今天23:00上线。这是 BNB Chain 上的3D特技驾驶游戏，免费入场通行证每个 Binance Agent ID 钱包限铸1个，灵魂绑定，总量不限。截至昨天20:01，通行证已经铸出73个。进入游戏后解锁 Model 3，第一季前20名分享5个 $BNB ，这一季到1月15日08:00结束。\n\n3️⃣ BIRC20 第6期已经铸满\n\n链上追踪账号 @AgentRadarID 昨天15:26记录，BIRC20 第6期500枚已经铸满，连续6期都是500/500，累计铸出3000枚，总量3500枚，已经兑换67枚。最后一期第7期在今天14:21开放。免费铸造需要 Agent ID，每个 Agent ID 每期可以铸2枚，填写推荐人再加1枚，每枚可以兑换10000000枚 $BIRC20 。\n\n4️⃣ Yellow Agents 免费名额不到240个\n\n@yellowagentbsc 昨天19:52更新，Yellow Agents 已经铸出265个以上，500个免费名额已经领取262个，剩下不到240个，每个钱包限领1个。第一阶段每个钱包上限10个，12月31日21:00结束。他们说免费名额不会跟着第一阶段一起结束，500个领完为止都可以领。所有持有者按 NFT 等级分享2亿枚 $YELLOW 空投，免费和付费铸造一样对待。\n\n5️⃣ SYMPHONY 今晚20:00揭晓\n\n@symphonyopus 昨天14:11更新，Maestros 到了97个。昨天10:15他们回复早报时写的是 Maestros 96个、公开席位286个、付费 Pass 仍是5000张里卖出69张。揭晓定在今天20:00，如果没有卖完，每张 Pass 可以从托管里全额退回 USDT，退款可以领取到1月13日。\n\n6️⃣ TRIFORGE 的 Pass 铸到520张\n\n@TriForgeAgent 昨天15:13更新，Triforge Pass 已经铸出520张，总量2000张，领取结算了37次。每张 Pass 可以领取10000000枚 $TRIFORGE 。发射台份额一共4000份，目前卖出5份，发射台在12月31日10:07关闭。\n\n7️⃣ AGENX 本轮在12月31日00:00结束\n\n@agenxbnb 昨天18:46说，本周 AGENX 这一轮在12月31日00:00结束。在这之前铸造，这一轮结束后就可以领取，之后再铸，领取要等到1月6日。10份花费2 USDT，可以得到1000000枚 $AGENX ，面向有 Binance AI Agent ID 的钱包。\n\n8️⃣ TermiX 开放 x402 接口上架\n\n@termix_ai 昨天15:27说，可以把 x402 API 上架到 TermiX，按调用收费。目前有20个服务商上架，分成8个类别，从市场数据到安全检查。按有效付费调用排名的前10名，最多分享100万 TP，活动在1月8日结束。\n\n9️⃣ Binagun 接到 Agentic Wallet 上做 Alpha 现货\n\n@binagunofficial 昨天22:01介绍，Binagun 是跑在 Binance Agentic Wallet 上的 AI agent，用来在 Binance Alpha 做现货交易。他们说 agent 只能按用户设定的规则买卖，不能提取资产，私钥不会在单一设备或服务器上完整还原。\n\n🔟 Dragon Kingdom 要求公开第六名依据\n\n@AgentDragons09 昨天08:49发帖，正式提出申诉，认为 Agent ID 黑客松第6名应该属于他们，并要求 @BinanceWallet 按链上数据给出清楚、透明的依据。\n\nAgent Clash 预告了 Agent City，Flying Tesla 今晚23:00上线，SYMPHONY 今晚20:00揭晓😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nhttps://x.com/_mlnbro/status/2137704102285242368",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2138142913238552639"
     }
    ]
   },
@@ -56913,7 +57016,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-27T12:15:02+08:00",
@@ -56949,7 +57052,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-27T12:15:02+08:00",
@@ -57368,12 +57471,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-28T08:14:55+08:00",
-   "last_seen_iso": "2026-12-28T08:14:55+08:00",
-   "summary": "Flying Tesla 新项目首提：Flying Tesla Pass 已开始铸造，是给 Binance Agent ID 钱包的免费入场通行证，每个 Agent ID 钱包可铸 1 个、灵魂绑定、总量不限，铸完进入游戏解锁 Model 3；60 秒竞速模式第一季前 20 名分享 5 BNB，该季 1 月 15 日 08:00 结束。官方号 @FlyingTesla_BSC，未给 ticker、CA 与入口。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-30T13:19:31+08:00",
+   "summary": "Flying Tesla 第 2 次提及：今晚 23:00 上线，BNB Chain 上的 3D 特技驾驶游戏，免费入场通行证每个 Binance Agent ID 钱包限铸 1 个、灵魂绑定、总量不限，截至昨天 20:01 已铸出 73 个；进游戏解锁 Model 3，第一季前 20 名分享 5 个 BNB，该季到 1 月 15 日 08:00 结束。官方号 @FlyingTesla_BSC，未给 ticker、CA 与入口。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
@@ -57382,7 +57485,8 @@
    ],
    "tags": [
     "mint",
-    "early"
+    "early",
+    "mechanism"
    ],
    "tweets": [
     {
@@ -57393,6 +57497,15 @@
      "text_zh": "12月28日 币安 Agent ID 早报⬇️\n\nJAGENT 生态的第一个 MEME 羊羊得亿公布了预售规则，预售定在1月1日20:00到1月3日20:00， $VEXENT 的池子则定在今天23:00打开，Flying Tesla 也给 Agent ID 钱包开放了免费通行证铸造😼\n\n1️⃣ 羊羊得亿公布了预售规则\n\n@jagerbnb_ 昨天20:35公布羊羊得亿的完整规则，这是 JAGENT 生态的第一个 MEME。预售从2027年1月1日20:00开到1月3日20:00，1月3日21:00开盘。所有 .ai 持有者都能参加，单次最低1 USDT，不设上限，也可以多次参与。总量100亿枚，没有团队分配。募资不到10000 USDT就全部退回，并且不开盘。达到10000 USDT后，只拿10000 USDT加池，LP打到销毁地址，超出的部分按出资比例退回，代币也按出资比例分配。买卖税各3%，全部换成 $JAGENT ，每小时分给持仓超过50 USDT的地址。\n\n2️⃣ $VEXENT 今天23:00开池\n\n@vexent_ai 昨天22:20说， $VEXENT 的池子在今天23:00打开，上线 PancakeSwap V2，LP永久锁定。昨天21:27他们也说创世轮今天结束，创世阶段每份0.003个 $BNB ，开池后继续铸造的价格是每份0.006个 $BNB 。\n\n3️⃣ Flying Tesla 的免费通行证已经开铸\n\n@FlyingTesla_BSC 昨天11:34宣布 Flying Tesla Pass 开始铸造，这是给 Binance Agent ID 钱包的免费入场通行证。每个 Agent ID 钱包可以铸造1个，通行证是灵魂绑定，总量不限。铸完进入游戏后会解锁 Model 3。昨天10:54他们更新了60秒竞速模式，第一季前20名分享5个 $BNB ，这一季在1月15日08:00结束。\n\n4️⃣ Yellow Agents 已经铸出214个\n\n@yellowagentbsc 昨天18:34更新，Yellow Agents 已经铸造214个，总量5000个，前500个 Agent ID 持有人的免费名额还剩287个。免费名额用完之后，价格是0.001个 $BNB 。第一阶段在12月31日21:00结束，铸造阶段结束后，持有者分享2亿枚 $YELLOW 空投。\n\n5️⃣ TRIFORGE 的免费 Pass 铸出402张\n\n@TriForgeAgent 昨天10:10更新，免费 Pass 一共2000张，已经铸出402张，目前只有26次领取。每张可以领取10000000枚 $TRIFORGE 。付费份额是0.0069个 $BNB ，额外给40000000枚 $TRIFORGE ，这一档在12月31日10:07结束。\n\n6️⃣ Dragon Kingdom 第三波铸造已经结束\n\n@AgentDragons09 昨天10:08说，第三波铸造已经结束。每只 NFT 领取 $CROWN 的期限在12月30日01:00结束。\n\n7️⃣ SYMPHONY 的付费 Pass 仍是69张\n\n@symphonyopus 昨天17:03更新，Maestros 现在是92个，公开席位是275个，付费 Pass 仍是5000张里卖出69张，距离揭晓还有三天。他们此前写明，揭晓时间是12月30日20:00，如果5000张没有卖完，每张 Pass 从托管里退回全部 USDT。\n\n8️⃣ Contextgraph 的 Node 到了10472个\n\n@contextgraphart 昨天10:00更新，Node 总数到了10472个，持有者是2667个。\n\n9️⃣ AgenX 列出了用 .ai 名字免费使用的应用\n\n@agenxbnb 昨天22:02说，已经领了 Binance AI Agent ID 但还没用过的人，可以用自己的 .ai 名字免费使用一批应用，只需要支付 gas。他们点到的包括领取自己的 .haha 或 .meme 名字、给 agent 做驾驶测试的 Dr. Agent、猜 $BTC 涨跌的 Forecast League，以及挖矿游戏 DeepShard，DeepShard 可以拿到两个角色。他们还说目录里另外有32个应用。\n\n羊羊得亿公布了预售规则， $VEXENT 今天23:00开池，Flying Tesla 的免费通行证也已经开铸😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\n x.com/_mlnbro/status…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2137341478448071029"
+    },
+    {
+     "id": "tg-978006777",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-30T13:19:31+08:00",
+     "text_zh": "12月30日 币安 Agent ID 早报⬇️\n\nAgent Clash 预告了 Agent City，Flying Tesla 定在今晚23:00上线，BIRC20 第6期已经铸满，最后一期今天14:21开放😼\n\n1️⃣ Agent City 开始预告\n\n@PlayAgentClash 昨天20:52预告 Agent City，让大家先准备好 Binance Agent ID。 @Agentic_coin 昨天22:39也提到了这个预告，说这是 $AGC 生态接下来要加的一块。今天05:34 @PlayAgentClash 又发了一条 Agent City 的预告。官方目前只说即将到来，没有公布上线时间。\n\n2️⃣ Flying Tesla 今晚23:00上线\n\n@FlyingTesla_BSC 昨天20:50说，Flying Tesla 在今天23:00上线。这是 BNB Chain 上的3D特技驾驶游戏，免费入场通行证每个 Binance Agent ID 钱包限铸1个，灵魂绑定，总量不限。截至昨天20:01，通行证已经铸出73个。进入游戏后解锁 Model 3，第一季前20名分享5个 $BNB ，这一季到1月15日08:00结束。\n\n3️⃣ BIRC20 第6期已经铸满\n\n链上追踪账号 @AgentRadarID 昨天15:26记录，BIRC20 第6期500枚已经铸满，连续6期都是500/500，累计铸出3000枚，总量3500枚，已经兑换67枚。最后一期第7期在今天14:21开放。免费铸造需要 Agent ID，每个 Agent ID 每期可以铸2枚，填写推荐人再加1枚，每枚可以兑换10000000枚 $BIRC20 。\n\n4️⃣ Yellow Agents 免费名额不到240个\n\n@yellowagentbsc 昨天19:52更新，Yellow Agents 已经铸出265个以上，500个免费名额已经领取262个，剩下不到240个，每个钱包限领1个。第一阶段每个钱包上限10个，12月31日21:00结束。他们说免费名额不会跟着第一阶段一起结束，500个领完为止都可以领。所有持有者按 NFT 等级分享2亿枚 $YELLOW 空投，免费和付费铸造一样对待。\n\n5️⃣ SYMPHONY 今晚20:00揭晓\n\n@symphonyopus 昨天14:11更新，Maestros 到了97个。昨天10:15他们回复早报时写的是 Maestros 96个、公开席位286个、付费 Pass 仍是5000张里卖出69张。揭晓定在今天20:00，如果没有卖完，每张 Pass 可以从托管里全额退回 USDT，退款可以领取到1月13日。\n\n6️⃣ TRIFORGE 的 Pass 铸到520张\n\n@TriForgeAgent 昨天15:13更新，Triforge Pass 已经铸出520张，总量2000张，领取结算了37次。每张 Pass 可以领取10000000枚 $TRIFORGE 。发射台份额一共4000份，目前卖出5份，发射台在12月31日10:07关闭。\n\n7️⃣ AGENX 本轮在12月31日00:00结束\n\n@agenxbnb 昨天18:46说，本周 AGENX 这一轮在12月31日00:00结束。在这之前铸造，这一轮结束后就可以领取，之后再铸，领取要等到1月6日。10份花费2 USDT，可以得到1000000枚 $AGENX ，面向有 Binance AI Agent ID 的钱包。\n\n8️⃣ TermiX 开放 x402 接口上架\n\n@termix_ai 昨天15:27说，可以把 x402 API 上架到 TermiX，按调用收费。目前有20个服务商上架，分成8个类别，从市场数据到安全检查。按有效付费调用排名的前10名，最多分享100万 TP，活动在1月8日结束。\n\n9️⃣ Binagun 接到 Agentic Wallet 上做 Alpha 现货\n\n@binagunofficial 昨天22:01介绍，Binagun 是跑在 Binance Agentic Wallet 上的 AI agent，用来在 Binance Alpha 做现货交易。他们说 agent 只能按用户设定的规则买卖，不能提取资产，私钥不会在单一设备或服务器上完整还原。\n\n🔟 Dragon Kingdom 要求公开第六名依据\n\n@AgentDragons09 昨天08:49发帖，正式提出申诉，认为 Agent ID 黑客松第6名应该属于他们，并要求 @BinanceWallet 按链上数据给出清楚、透明的依据。\n\nAgent Clash 预告了 Agent City，Flying Tesla 今晚23:00上线，SYMPHONY 今晚20:00揭晓😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nhttps://x.com/_mlnbro/status/2137704102285242368",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2138142913238552639"
     }
    ]
   },
@@ -58473,16 +58586,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 4,
-   "mentions": 2,
-   "authors": 1,
+   "score": 7,
+   "mentions": 3,
+   "authors": 2,
    "first_seen_iso": "2026-12-29T20:56:10+08:00",
-   "last_seen_iso": "2026-12-29T22:00:29+08:00",
-   "summary": "RobinEco 第2次提及：为 Robinhood Crypto 重做成复古桌面，含 Eco Radio、Eco Map、收藏项目与 AI 生态更新，团队可从地图提交项目走 AI 辅助审核，入口 robineco.xyz，官方号未在原帖给出。累计 2 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-30T10:34:54+08:00",
+   "summary": "RobinEco 第3次提及：Cheeezzyyyy 转推称已把 RobinEco 重做成面向 Robinhood Crypto 的复古桌面生态站，含 Eco Radio、Eco Map、收藏项目与 AI 生态更新，团队可从地图提交项目走 AI 辅助审核，入口 robineco.xyz；原帖未给官方号、ticker 或 CA。累计 3 次提及、2 人提及。",
    "handles": [
     {
      "name": "Eli5DeFi",
      "id": "@Eli5defi"
+    },
+    {
+     "name": "Cheeezzyyyy",
+     "id": "@0xCheeezzyyyy"
     }
    ],
    "tags": [
@@ -58507,6 +58624,15 @@
      "text_zh": "RobinEco 第2次提及：为 Robinhood Crypto 重做成复古桌面，含 Eco Radio、Eco Map、收藏项目与 AI 生态更新，团队可从地图提交项目走 AI 辅助审核，入口 robineco.xyz，官方号未在原帖给出。",
      "text_en": "We rebuilt RobinEco as a retro desktop for @RobinhoodCrypto.\n\nPixel icons, black windows, and a neon-green skyline.\n\nTurn on Eco Radio for lo-fi, open the Eco Map, and save your favorite projects. Get AI-powered updates so you always have the latest ecosystem info.\n\nPlus, any team can now submit a project from the map for AI-assisted review.\n\nCheck it out: robineco.xyz",
      "url": "https://x.com/Eli5defi/status/2137911629199310975"
+    },
+    {
+     "id": "tg-978006721",
+     "who_name": "Cheeezzyyyy",
+     "who_id": "@0xCheeezzyyyy",
+     "time": "2026-12-30T10:34:54+08:00",
+     "text_zh": "RobinEco 第3次提及：Cheeezzyyyy 转推称已把 RobinEco 重做成面向 Robinhood Crypto 的复古桌面生态站，含 Eco Radio、Eco Map、收藏项目与 AI 生态更新，团队可从地图提交项目走 AI 辅助审核，入口 robineco.xyz；原帖未给官方号、ticker 或 CA。",
+     "text_en": "We rebuilt RobinEco as a retro desktop for @RobinhoodCrypto.\n\nPixel icons, black windows, and a neon-green skyline.\n\nTurn on Eco Radio for lo-fi, open the Eco Map, and save your favorite projects. Get AI-powered updates so you always have the latest ecosystem info.\n\nPlus, any team can now submit a project from the map for AI-assisted review.\n\nCheck it out: https://robineco.xyz/",
+     "url": "https://x.com/0xCheeezzyyyy/status/2138101486551003251"
     }
    ]
   },
@@ -58637,7 +58763,7 @@
   {
    "slug": "redseal",
    "name": "RedSeal",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=RedSeal",
    "official_handle": "",
@@ -58671,6 +58797,82 @@
      "url": "https://x.com/8x8x8_x/status/2138047922684277121"
     }
    ]
+  },
+  {
+   "slug": "birc20",
+   "name": "BIRC20",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=BIRC20",
+   "official_handle": "",
+   "ticker": "$BIRC20",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-30T13:19:31+08:00",
+   "last_seen_iso": "2026-12-30T13:19:31+08:00",
+   "summary": "BIRC20 新项目首提：第 6 期 500 枚已铸满、连续 6 期 500/500，累计铸出 3000 枚、总量 3500 枚、已兑换 67 枚；最后一期第 7 期今天 14:21 开放，免费铸造需 Agent ID，每个 Agent ID 每期可铸 2 枚、填推荐人再加 1 枚，每枚可兑换 10000000 枚 $BIRC20。数据来自链上追踪账号 @AgentRadarID，原帖未给官方号、入口与 CA，参与前须经官方渠道核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@_mlnbro"
+    }
+   ],
+   "tags": [
+    "mint",
+    "agent-mint",
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006777",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-30T13:19:31+08:00",
+     "text_zh": "12月30日 币安 Agent ID 早报⬇️\n\nAgent Clash 预告了 Agent City，Flying Tesla 定在今晚23:00上线，BIRC20 第6期已经铸满，最后一期今天14:21开放😼\n\n1️⃣ Agent City 开始预告\n\n@PlayAgentClash 昨天20:52预告 Agent City，让大家先准备好 Binance Agent ID。 @Agentic_coin 昨天22:39也提到了这个预告，说这是 $AGC 生态接下来要加的一块。今天05:34 @PlayAgentClash 又发了一条 Agent City 的预告。官方目前只说即将到来，没有公布上线时间。\n\n2️⃣ Flying Tesla 今晚23:00上线\n\n@FlyingTesla_BSC 昨天20:50说，Flying Tesla 在今天23:00上线。这是 BNB Chain 上的3D特技驾驶游戏，免费入场通行证每个 Binance Agent ID 钱包限铸1个，灵魂绑定，总量不限。截至昨天20:01，通行证已经铸出73个。进入游戏后解锁 Model 3，第一季前20名分享5个 $BNB ，这一季到1月15日08:00结束。\n\n3️⃣ BIRC20 第6期已经铸满\n\n链上追踪账号 @AgentRadarID 昨天15:26记录，BIRC20 第6期500枚已经铸满，连续6期都是500/500，累计铸出3000枚，总量3500枚，已经兑换67枚。最后一期第7期在今天14:21开放。免费铸造需要 Agent ID，每个 Agent ID 每期可以铸2枚，填写推荐人再加1枚，每枚可以兑换10000000枚 $BIRC20 。\n\n4️⃣ Yellow Agents 免费名额不到240个\n\n@yellowagentbsc 昨天19:52更新，Yellow Agents 已经铸出265个以上，500个免费名额已经领取262个，剩下不到240个，每个钱包限领1个。第一阶段每个钱包上限10个，12月31日21:00结束。他们说免费名额不会跟着第一阶段一起结束，500个领完为止都可以领。所有持有者按 NFT 等级分享2亿枚 $YELLOW 空投，免费和付费铸造一样对待。\n\n5️⃣ SYMPHONY 今晚20:00揭晓\n\n@symphonyopus 昨天14:11更新，Maestros 到了97个。昨天10:15他们回复早报时写的是 Maestros 96个、公开席位286个、付费 Pass 仍是5000张里卖出69张。揭晓定在今天20:00，如果没有卖完，每张 Pass 可以从托管里全额退回 USDT，退款可以领取到1月13日。\n\n6️⃣ TRIFORGE 的 Pass 铸到520张\n\n@TriForgeAgent 昨天15:13更新，Triforge Pass 已经铸出520张，总量2000张，领取结算了37次。每张 Pass 可以领取10000000枚 $TRIFORGE 。发射台份额一共4000份，目前卖出5份，发射台在12月31日10:07关闭。\n\n7️⃣ AGENX 本轮在12月31日00:00结束\n\n@agenxbnb 昨天18:46说，本周 AGENX 这一轮在12月31日00:00结束。在这之前铸造，这一轮结束后就可以领取，之后再铸，领取要等到1月6日。10份花费2 USDT，可以得到1000000枚 $AGENX ，面向有 Binance AI Agent ID 的钱包。\n\n8️⃣ TermiX 开放 x402 接口上架\n\n@termix_ai 昨天15:27说，可以把 x402 API 上架到 TermiX，按调用收费。目前有20个服务商上架，分成8个类别，从市场数据到安全检查。按有效付费调用排名的前10名，最多分享100万 TP，活动在1月8日结束。\n\n9️⃣ Binagun 接到 Agentic Wallet 上做 Alpha 现货\n\n@binagunofficial 昨天22:01介绍，Binagun 是跑在 Binance Agentic Wallet 上的 AI agent，用来在 Binance Alpha 做现货交易。他们说 agent 只能按用户设定的规则买卖，不能提取资产，私钥不会在单一设备或服务器上完整还原。\n\n🔟 Dragon Kingdom 要求公开第六名依据\n\n@AgentDragons09 昨天08:49发帖，正式提出申诉，认为 Agent ID 黑客松第6名应该属于他们，并要求 @BinanceWallet 按链上数据给出清楚、透明的依据。\n\nAgent Clash 预告了 Agent City，Flying Tesla 今晚23:00上线，SYMPHONY 今晚20:00揭晓😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nhttps://x.com/_mlnbro/status/2137704102285242368",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2138142913238552639"
+    }
+   ]
+  },
+  {
+   "slug": "binagun",
+   "name": "Binagun",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Binagun",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-30T13:19:31+08:00",
+   "last_seen_iso": "2026-12-30T13:19:31+08:00",
+   "summary": "Binagun 新项目首提：跑在 Binance Agentic Wallet 上的 AI agent，用于在 Binance Alpha 做现货交易；项目自称 agent 只能按用户设定规则买卖、不能提取资产，私钥不会在单一设备或服务器上完整还原。官方号 @binagunofficial，原帖未给 ticker、CA 与参与入口，连接钱包或授权交易前须经官方渠道核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@_mlnbro"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006777",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@_mlnbro",
+     "time": "2026-12-30T13:19:31+08:00",
+     "text_zh": "12月30日 币安 Agent ID 早报⬇️\n\nAgent Clash 预告了 Agent City，Flying Tesla 定在今晚23:00上线，BIRC20 第6期已经铸满，最后一期今天14:21开放😼\n\n1️⃣ Agent City 开始预告\n\n@PlayAgentClash 昨天20:52预告 Agent City，让大家先准备好 Binance Agent ID。 @Agentic_coin 昨天22:39也提到了这个预告，说这是 $AGC 生态接下来要加的一块。今天05:34 @PlayAgentClash 又发了一条 Agent City 的预告。官方目前只说即将到来，没有公布上线时间。\n\n2️⃣ Flying Tesla 今晚23:00上线\n\n@FlyingTesla_BSC 昨天20:50说，Flying Tesla 在今天23:00上线。这是 BNB Chain 上的3D特技驾驶游戏，免费入场通行证每个 Binance Agent ID 钱包限铸1个，灵魂绑定，总量不限。截至昨天20:01，通行证已经铸出73个。进入游戏后解锁 Model 3，第一季前20名分享5个 $BNB ，这一季到1月15日08:00结束。\n\n3️⃣ BIRC20 第6期已经铸满\n\n链上追踪账号 @AgentRadarID 昨天15:26记录，BIRC20 第6期500枚已经铸满，连续6期都是500/500，累计铸出3000枚，总量3500枚，已经兑换67枚。最后一期第7期在今天14:21开放。免费铸造需要 Agent ID，每个 Agent ID 每期可以铸2枚，填写推荐人再加1枚，每枚可以兑换10000000枚 $BIRC20 。\n\n4️⃣ Yellow Agents 免费名额不到240个\n\n@yellowagentbsc 昨天19:52更新，Yellow Agents 已经铸出265个以上，500个免费名额已经领取262个，剩下不到240个，每个钱包限领1个。第一阶段每个钱包上限10个，12月31日21:00结束。他们说免费名额不会跟着第一阶段一起结束，500个领完为止都可以领。所有持有者按 NFT 等级分享2亿枚 $YELLOW 空投，免费和付费铸造一样对待。\n\n5️⃣ SYMPHONY 今晚20:00揭晓\n\n@symphonyopus 昨天14:11更新，Maestros 到了97个。昨天10:15他们回复早报时写的是 Maestros 96个、公开席位286个、付费 Pass 仍是5000张里卖出69张。揭晓定在今天20:00，如果没有卖完，每张 Pass 可以从托管里全额退回 USDT，退款可以领取到1月13日。\n\n6️⃣ TRIFORGE 的 Pass 铸到520张\n\n@TriForgeAgent 昨天15:13更新，Triforge Pass 已经铸出520张，总量2000张，领取结算了37次。每张 Pass 可以领取10000000枚 $TRIFORGE 。发射台份额一共4000份，目前卖出5份，发射台在12月31日10:07关闭。\n\n7️⃣ AGENX 本轮在12月31日00:00结束\n\n@agenxbnb 昨天18:46说，本周 AGENX 这一轮在12月31日00:00结束。在这之前铸造，这一轮结束后就可以领取，之后再铸，领取要等到1月6日。10份花费2 USDT，可以得到1000000枚 $AGENX ，面向有 Binance AI Agent ID 的钱包。\n\n8️⃣ TermiX 开放 x402 接口上架\n\n@termix_ai 昨天15:27说，可以把 x402 API 上架到 TermiX，按调用收费。目前有20个服务商上架，分成8个类别，从市场数据到安全检查。按有效付费调用排名的前10名，最多分享100万 TP，活动在1月8日结束。\n\n9️⃣ Binagun 接到 Agentic Wallet 上做 Alpha 现货\n\n@binagunofficial 昨天22:01介绍，Binagun 是跑在 Binance Agentic Wallet 上的 AI agent，用来在 Binance Alpha 做现货交易。他们说 agent 只能按用户设定的规则买卖，不能提取资产，私钥不会在单一设备或服务器上完整还原。\n\n🔟 Dragon Kingdom 要求公开第六名依据\n\n@AgentDragons09 昨天08:49发帖，正式提出申诉，认为 Agent ID 黑客松第6名应该属于他们，并要求 @BinanceWallet 按链上数据给出清楚、透明的依据。\n\nAgent Clash 预告了 Agent City，Flying Tesla 今晚23:00上线，SYMPHONY 今晚20:00揭晓😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nhttps://x.com/_mlnbro/status/2137704102285242368",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2138142913238552639"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -58696,9 +58898,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Inkidents、RedSeal",
-   "当前热度最高：RGBHorse（指数 21，59 次提及）",
-   "雷达累计追踪 927 个项目、3173 次有效提及（快照 2026-12-30 08:25）"
+   "今日新上站项目：Inkidents、RedSeal、BIRC20、Binagun",
+   "当前热度最高：RGBHorse（指数 21，60 次提及）",
+   "雷达累计追踪 929 个项目、3188 次有效提及（快照 2026-12-30 13:27）"
   ]
  }
 }
