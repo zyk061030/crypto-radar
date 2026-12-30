@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-30T22:41:14+08:00",
+ "generated_at_iso": "2026-12-30T23:12:12+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -33973,12 +33973,12 @@
    "official_handle": "@Bullshot911",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 28,
+   "score": 9,
+   "mentions": 29,
    "authors": 5,
    "first_seen_iso": "2026-11-09T13:16:30+08:00",
-   "last_seen_iso": "2026-12-30T20:02:01+08:00",
-   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 第 28 次提及：每日空投（yujuhao）称 Bullshot 新增每日转盘，完成每日两个社交任务后可转盘、在我的奖励查看所得物品，并新增人机验证码；入口 gem.bullshot.io/r/0xdcd03703 为博主邀请链接，官方号 @Bullshot911，博主称其融资 750 万美元、为 BNB Chain 上 AI 驱动 meme 代币一键发行平台。",
+   "last_seen_iso": "2026-12-30T22:41:25+08:00",
+   "summary": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。Joeyyy（@Joeyyy）11/9 13:16 发帖首提挖出（第 1 次提及）。官方号 @Bullshot911（出自原帖正文）。原帖没给 ticker / CA。第 2 次提及（11/9 16:56）：Asahi（@zx23884486）连续一周在 Bullshot 上堆叠 GEM、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏，入口 gem.bullshot.io/r/0xb6656bcd。第 3 次提及（11/14 21:49）：Joeyyy 再提挖矿，称自己正在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 4 次提及（11/15 19:22）：Asahi（@zx23884486）再提——在 Bull Gems 矿场深挖，提醒别错过 Base 上的 Bull Gems，入口 gem.bullshot.io。第 5 次提及（11/16 16:35）：Joeyyy（@0xLittlejoey）再提——又一周在 Bullshot 上堆叠 GEMS、升级矿工，称 Bull GEM 是 Base 上最顺滑的放置挖矿游戏（参与证明，与第 2/3/4 次同类）。第 6 次提及（11/16 16:35，距第 5 次仅 34 秒、文案与链接均不同，各计一次）：Joeyyy 再提——在矿场深处挖矿，提醒别错过 Base 上的 Bull Gems。卡片入口保持 gem.bullshot.io（原帖个人 ref 链接只留原文）。第 7 次提及（11/18 01:15）：Asahi（@zx23884486）再提——又一周在 Bull Gems 矿场堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 8 次提及（11/18 01:16）：Asahi 再提——在 Bull Gems 矿场深挖，入口 gem.bullshot.io。卡片入口保持 gem.bullshot.io。第 9 次提及、第 10 次提及已计入。第 11、12 次提及已随攒批计入。第 13 次提及（11/30 17:16）：Joeyyy（@0xLittlejoey）再提——堆叠 GEMS、升级矿工，入口 gem.bullshot.io。第 14 次提及（11/30 17:16，距第 13 次仅 17 秒、文案不同，各计一次）：Joeyyy 再提——Bull Gems 矿场深挖，入口 gem.bullshot.io。第 15 次提及（12/07 17:30）：Joeyyy（@0xLittlejoey）再提 Bullshot 挖矿，入口 gem.bullshot.io。第 16 次提及（12/07 17:30，距第 15 次仅 16 秒）：Joeyyy 再提 Bullshot 挖矿，入口 gem.bullshot.io。累计 16 次提及、2 人提及。Bullshot 第 29 次提及：博主称其融资 750 万美元的挖矿项目已上线每日转盘与人机验证，官方明确挖到的宝石可换代币；博主当日转盘中 0.25U，但称满 10U 才可提现，质疑其提现门槛，入口 gem.bullshot.io/r/0x3b9325ba 为博主邀请链接，官方号 @Bullshot911，原帖未给 ticker 与 CA。",
    "handles": [
     {
      "name": "Joeyyy",
@@ -34257,6 +34257,15 @@
      "text_zh": "Bullshot 也出了个每日转盘\n\n🔗：https://gem.bullshot.io/r/0xdcd03703\n\n1. 点击奖励\n\n2. 完成每日两个社交任务\n\n3. 点击开始转盘\n\n4. 我的奖励查看获得得物品\n\n另外，增加了人机验证码，防机器人吧\n\n@Bullshot911 融资750万美元，是基于 BNB Chain 的 AI 驱动 meme 代币一键发行平台",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2138244207685030027"
+    },
+    {
+     "id": "tg-978006974",
+     "who_name": "LiuXing",
+     "who_id": "@ETH116688",
+     "time": "2026-12-30T22:41:25+08:00",
+     "text_zh": "融资750万美元  挖矿项目@Bullshot911 \n\n上线了每日转盘和人机验证，官方明确说挖的宝石换代币\n\n我今天中了0.25U,可惜要满10u才可以提现，又是拼多多模式吗？\n\n入口：https://gem.bullshot.io/r/0x3b9325ba",
+     "text_en": "",
+     "url": "https://x.com/ETH116688/status/2138284322335707422"
     }
    ]
   },
@@ -59689,7 +59698,7 @@
   {
    "slug": "neiro",
    "name": "NEIRO",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=NEIRO",
    "official_handle": "",
@@ -59728,7 +59737,7 @@
   {
    "slug": "realfin",
    "name": "RealFin",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=RealFin",
    "official_handle": "",
@@ -59762,6 +59771,43 @@
      "url": "https://x.com/yujuhao/status/2138281459953901631"
     }
    ]
+  },
+  {
+   "slug": "allscale",
+   "name": "AllScale",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=AllScale",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-30T23:04:44+08:00",
+   "last_seen_iso": "2026-12-30T23:04:44+08:00",
+   "summary": "高风险：AllScale 宣布不发币，此前做号交互的博主称不再继续交互、以后发不发币随缘；原帖未给官方号、ticker、CA 与入口，已交互者勿再投入。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "每日空投/New Airdrop🪂",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006987",
+     "who_name": "每日空投/New Airdrop🪂",
+     "who_id": "@yujuhao",
+     "time": "2026-12-30T23:04:44+08:00",
+     "text_zh": "AllScale 说不发币了\n\n之前也是做了一些号\n\n反正就这样了，交互不会在交互了\n\n以后发不发币随缘了\n\n今年白忙活的项目真的是太多了",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2138290187759456583"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -59787,9 +59833,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Inkidents、RedSeal、BIRC20、Binagun、Wizart、Siphons、Quotrons404、BLOOPhq、otomate_trade、Wirehouse、SatRush、Manic、xlayer_meme、The Shonen Saga、量子蛙、Xons、Ink Owls、The Native Stack、Omnivein、Dustink、Hashheads、NEIRO、RealFin",
+   "今日新上站项目：Inkidents、RedSeal、BIRC20、Binagun、Wizart、Siphons、Quotrons404、BLOOPhq、otomate_trade、Wirehouse、SatRush、Manic、xlayer_meme、The Shonen Saga、量子蛙、Xons、Ink Owls、The Native Stack、Omnivein、Dustink、Hashheads、NEIRO、RealFin、AllScale",
    "当前热度最高：RGBHorse（指数 21，60 次提及）",
-   "雷达累计追踪 948 个项目、3224 次有效提及（快照 2026-12-30 22:41）"
+   "雷达累计追踪 949 个项目、3226 次有效提及（快照 2026-12-30 23:12）"
   ]
  }
 }
