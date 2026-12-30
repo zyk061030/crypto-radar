@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-30T18:38:14+08:00",
+ "generated_at_iso": "2026-12-30T19:41:23+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -34440,12 +34440,12 @@
    "official_handle": "@42space",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 33,
+   "score": 6,
+   "mentions": 34,
    "authors": 8,
    "first_seen_iso": "2026-11-09T08:43:39+08:00",
-   "last_seen_iso": "2026-12-30T15:12:44+08:00",
-   "summary": "42space（@42space）已开启新积分季，旧 Tickets 1:1 转 Points，核心玩法是让 AI Agent 帮做链上交互和交易任务，同时踩 AI Agent + 预测市场 + 链上交易三个叙事；入口 42.space/join/grLQ55NR，今天能做：查 Points、确认旧 Tickets 是否到账，再评估 Agent 跑分成本，不要为了积分硬刷高磨损任务。币天天（@xiaofeilong99）11/9 08:43 在 Alpha 日报里首提挖出（第 1 次提及）。每日空投/New Airdrop🪂（@yujuhao）11/11 19:35 第 2 次提及：42 × Binance Wallet 合作活动，@42space 和 Binance Wallet 联合推出 Agentic Mining（AI Agent 实时交易市场）；积分加成二选一、不可叠加、取更高一档：使用 Binance 代理 ID 全程 1.5 倍积分（最优），不使用代理 ID、钱包创建满 6 个月则前 6 周 1.3 倍积分；积分按买卖交易量统计，盈亏都能拿积分，亏损头寸按成本与赔付差额额外加分，积分直接发放到交易钱包、无需额外注册（功能内置在 Binance Wallet）；后续即将上线 42 Agentic Pass，开放更多参与渠道。官方号 @42space（出自原帖正文）。无 ticker / CA。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：与币安钱包合推 Agentic Mining，用币安钱包无私钥钱包通过 Agent ID 在 42 上交易，活动期 1.5 倍 42 Points（无 Agent ID 但钱包开满 6 个月者前 6 周 1.3 倍，取高不叠加），所有市场每笔买卖都算成交量，持仓亏损可按成本与兑付差额拿额外积分，积分直接进交易钱包，42 Agentic Pass 细则未出；Token Race 10 连胜挑战第三季开启（11 月 12 日 14:00 至 11 月 22 日 04:00，每轮 30 秒、累计赢 10 轮且交易量满 50 USDT 算 1 份，瓜分 2,000 USDT）；钱包上线链上跟单 Skill，AI Pro 补回测再上线流程。原帖未给项目入口链接，卡片不写入口链接。猴哥（@HougeSol）11/14 06:56 第 4 次提及：Agentic Mining（智能体挖矿）刷分全流程指南——利用币安智能体钱包（Binance Agentic Wallet）自动完成交易刷成交量、赚 42 Points，附 Agent 提示词与 GitHub 指南；该帖在 TG 原文里未给原帖 X 链接，卡片本条推文原帖链接留空。第 5 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：42space 已把第 1 周积分发到账，排行榜前 10 个钱包里有 5 个是用 @openclawby 交易拿到最高 1.5 倍加成的，可以到 42.space/points 看自己的名次。第 6 次提及（11/16 21:27，SuperLeo @Big_Tea_Rice，新提及者）：Mindshare 激励新机制——发帖可为 42 Points 增加额外倍率，每周 Mindshare 300 分 +0.1×、500 分 +0.2×，每天最多提交 5 条，每周三 23:59 UTC 前绑定 X 账户才有当周资格，每周独立计算、仅当周有交易活动的钱包享奖励。第 7 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：42space AI 策略赛已开跑（联合 openclawby 与 BinanceWallet，持续到 12 月 6 日，奖池 10000 美元，前 20 名分）；Agentic Pass 即将上线，最高 1.7 倍 42 积分。第 8 次提及（11/19 08:21，melo₿oy Agent ID 早报）：Agentic Pass 三张卡全部揭晓（01 CODEX 战术型、02 CLAUDE 策略型、03 GROK 逆向型，最后一张日期 11月19日）；Pass 怎么开今天见分晓、开法尚未公布。第 9 次提及（11/20 08:37，melo₿oy Agent ID 早报）：Agentic Pass 上线。第 10 次提及（11/21 09:09，melo₿oy Agent ID 早报）：给 Token Race 单开积分池——每周 Points 的 15% 单独分给 Token Race，每轮至少 1 美元交易、一天 10 轮、一周 3 天。第 12 次提及（11/26 19:22，Louis.霍霍 @FokLouis144，新提及者）：42 Token Race 刷分策略指南——马丁格尔倍投，1U 起步、上限 3U 或 5U，Agent 下注当前场次的同时预备下一场防漏场，个别玩家已刷出 20 多次 combo；肆贰社区 11/27 周五办 Space 交流心得，活跃成员有机会拿 Agentic Pass NFT，附 NFT mint 链接。第 13 次提及（11/27 09:04，melo₿oy 币安 Agent ID 早报）：参加 Agent ID 黑客松（交易拿 Points、1.5 倍加成），与 Termix 合作官宣；本周铸 Pass 送 112 Points、持 Pass 交易 1.7 倍加成（至 12-03 08:00）。第 14 次提及：Agentic Mining 机制解析（攒批补入）。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：Points 第三周数据——交易额 4429 万美金（+151.4%）、成交 90.3 万笔、活跃钱包超 2000 个；与 Termix 交易挑战 11 月 27 日 16:00 至 12 月 10 日 18:00，100 名额、奖池 500 USDT。第 16 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：Agentic Pass 已铸 60%，铸造 12 月 3 日截止。第 17 次提及（11/29 16:11，鱼泡泡 @yupaopao0，新提及者）：币安钱包把 42 eMeme 入口前移至抽卡同排导流；Agentic Mining 第三周。第 11 次提及（11/24 19:37，melo₿oy 币安 Agent ID 早报，攒批补入）：Agent 头 3 天在 42 上成交超 400 万美元，Agentic Pass 持有人每周分积分，Empower 限测后暂停，推荐活动至 11 月 26 日 07:59，Token Race 第 3 季收官核奖中。第 18 次提及（11/29 21:37，无颜 @WY_mask，新提及者）：币安钱包在 BBW 期间把 eMeMe 移到钱包首页。第 19 次提及（11/30 08:49，melo₿oy Agent ID 早报）：Token Race 和其他市场已出现在币安钱包主市场页里，打开市场再进 eMeme 就能看到，每笔交易最高能拿到 1.5 倍积分加成。第 20 次提及（11/30 13:01，币胜客 @Feng_btc，新提及者）：币安钱包把 42space 的 EMEME 移到总览置顶，币安区块链周首日新曝光。第 21 次提及（12/01 08:12，melo₿oy Agent ID 早报）：AI 策略赛已有 2500 多个 agent 参赛、成交超 3400 万美金，12 月 6 日结束；算力市场已上线（首个市场 12 月 21–31 日 H100 每小时平均租金）。第 22 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）：5000 个 Clawby SBT 名额已满、Blitz Token Race 改成全天 24 小时。第 23 次提及（12/05 12:09，melo₿oy 币安 Agent ID 早报）：第 4 周积分公布，成交量 6143 万美元、比第 3 周高 38.7%，共发出 2251312 积分、发到 4146 个钱包。第 24 次提及（12/07 15:23，Louis.霍霍 @FokLouis144）：积分季进入第五周，拆解四项可叠加积分倍率（Binance Wallet 与 clawby skill 用户 1.5 倍、mindshare 活动最高 0.2 倍、邀请新用户参与交易最高 0.3 倍、Agentic Pass NFT 1.7 倍）与 Agentic Pass NFT 的专享积分池、助力榜及积分承接锁定功能。42space 第 25 次提及：Empower 已上线，每笔符合条件的交易得到 Charge、再用 Charge 给 Agentic Pass 助力，一张 Pass 拿到的 Empower 越多当周排名越高，前 300 名分走当周 42 Points 的 10%。累计 25 次提及、9 人提及。42space 第 33 次提及：币安钱包 Tokenrace 本周积分与助力榜今晚 12 点截止，官方号 @42space。",
+   "last_seen_iso": "2026-12-30T18:39:31+08:00",
+   "summary": "42space（@42space）已开启新积分季，旧 Tickets 1:1 转 Points，核心玩法是让 AI Agent 帮做链上交互和交易任务，同时踩 AI Agent + 预测市场 + 链上交易三个叙事；入口 42.space/join/grLQ55NR，今天能做：查 Points、确认旧 Tickets 是否到账，再评估 Agent 跑分成本，不要为了积分硬刷高磨损任务。币天天（@xiaofeilong99）11/9 08:43 在 Alpha 日报里首提挖出（第 1 次提及）。每日空投/New Airdrop🪂（@yujuhao）11/11 19:35 第 2 次提及：42 × Binance Wallet 合作活动，@42space 和 Binance Wallet 联合推出 Agentic Mining（AI Agent 实时交易市场）；积分加成二选一、不可叠加、取更高一档：使用 Binance 代理 ID 全程 1.5 倍积分（最优），不使用代理 ID、钱包创建满 6 个月则前 6 周 1.3 倍积分；积分按买卖交易量统计，盈亏都能拿积分，亏损头寸按成本与赔付差额额外加分，积分直接发放到交易钱包、无需额外注册（功能内置在 Binance Wallet）；后续即将上线 42 Agentic Pass，开放更多参与渠道。官方号 @42space（出自原帖正文）。无 ticker / CA。第 3 次提及（11/13 09:37，melo₿oy 币安 Agent ID 生态早报）：与币安钱包合推 Agentic Mining，用币安钱包无私钥钱包通过 Agent ID 在 42 上交易，活动期 1.5 倍 42 Points（无 Agent ID 但钱包开满 6 个月者前 6 周 1.3 倍，取高不叠加），所有市场每笔买卖都算成交量，持仓亏损可按成本与兑付差额拿额外积分，积分直接进交易钱包，42 Agentic Pass 细则未出；Token Race 10 连胜挑战第三季开启（11 月 12 日 14:00 至 11 月 22 日 04:00，每轮 30 秒、累计赢 10 轮且交易量满 50 USDT 算 1 份，瓜分 2,000 USDT）；钱包上线链上跟单 Skill，AI Pro 补回测再上线流程。原帖未给项目入口链接，卡片不写入口链接。猴哥（@HougeSol）11/14 06:56 第 4 次提及：Agentic Mining（智能体挖矿）刷分全流程指南——利用币安智能体钱包（Binance Agentic Wallet）自动完成交易刷成交量、赚 42 Points，附 Agent 提示词与 GitHub 指南；该帖在 TG 原文里未给原帖 X 链接，卡片本条推文原帖链接留空。第 5 次提及（11/14 09:33，melo₿oy 币安 Agent ID 早报）：42space 已把第 1 周积分发到账，排行榜前 10 个钱包里有 5 个是用 @openclawby 交易拿到最高 1.5 倍加成的，可以到 42.space/points 看自己的名次。第 6 次提及（11/16 21:27，SuperLeo @Big_Tea_Rice，新提及者）：Mindshare 激励新机制——发帖可为 42 Points 增加额外倍率，每周 Mindshare 300 分 +0.1×、500 分 +0.2×，每天最多提交 5 条，每周三 23:59 UTC 前绑定 X 账户才有当周资格，每周独立计算、仅当周有交易活动的钱包享奖励。第 7 次提及（11/17 08:10，melo₿oy 币安 Agent ID 早报）：42space AI 策略赛已开跑（联合 openclawby 与 BinanceWallet，持续到 12 月 6 日，奖池 10000 美元，前 20 名分）；Agentic Pass 即将上线，最高 1.7 倍 42 积分。第 8 次提及（11/19 08:21，melo₿oy Agent ID 早报）：Agentic Pass 三张卡全部揭晓（01 CODEX 战术型、02 CLAUDE 策略型、03 GROK 逆向型，最后一张日期 11月19日）；Pass 怎么开今天见分晓、开法尚未公布。第 9 次提及（11/20 08:37，melo₿oy Agent ID 早报）：Agentic Pass 上线。第 10 次提及（11/21 09:09，melo₿oy Agent ID 早报）：给 Token Race 单开积分池——每周 Points 的 15% 单独分给 Token Race，每轮至少 1 美元交易、一天 10 轮、一周 3 天。第 12 次提及（11/26 19:22，Louis.霍霍 @FokLouis144，新提及者）：42 Token Race 刷分策略指南——马丁格尔倍投，1U 起步、上限 3U 或 5U，Agent 下注当前场次的同时预备下一场防漏场，个别玩家已刷出 20 多次 combo；肆贰社区 11/27 周五办 Space 交流心得，活跃成员有机会拿 Agentic Pass NFT，附 NFT mint 链接。第 13 次提及（11/27 09:04，melo₿oy 币安 Agent ID 早报）：参加 Agent ID 黑客松（交易拿 Points、1.5 倍加成），与 Termix 合作官宣；本周铸 Pass 送 112 Points、持 Pass 交易 1.7 倍加成（至 12-03 08:00）。第 14 次提及：Agentic Mining 机制解析（攒批补入）。第 15 次提及（11/28 08:14，melo₿oy 币安 Agent ID 生态早报）：Points 第三周数据——交易额 4429 万美金（+151.4%）、成交 90.3 万笔、活跃钱包超 2000 个；与 Termix 交易挑战 11 月 27 日 16:00 至 12 月 10 日 18:00，100 名额、奖池 500 USDT。第 16 次提及（11/29 09:23，melo₿oy 币安 Agent ID 早报）：Agentic Pass 已铸 60%，铸造 12 月 3 日截止。第 17 次提及（11/29 16:11，鱼泡泡 @yupaopao0，新提及者）：币安钱包把 42 eMeme 入口前移至抽卡同排导流；Agentic Mining 第三周。第 11 次提及（11/24 19:37，melo₿oy 币安 Agent ID 早报，攒批补入）：Agent 头 3 天在 42 上成交超 400 万美元，Agentic Pass 持有人每周分积分，Empower 限测后暂停，推荐活动至 11 月 26 日 07:59，Token Race 第 3 季收官核奖中。第 18 次提及（11/29 21:37，无颜 @WY_mask，新提及者）：币安钱包在 BBW 期间把 eMeMe 移到钱包首页。第 19 次提及（11/30 08:49，melo₿oy Agent ID 早报）：Token Race 和其他市场已出现在币安钱包主市场页里，打开市场再进 eMeme 就能看到，每笔交易最高能拿到 1.5 倍积分加成。第 20 次提及（11/30 13:01，币胜客 @Feng_btc，新提及者）：币安钱包把 42space 的 EMEME 移到总览置顶，币安区块链周首日新曝光。第 21 次提及（12/01 08:12，melo₿oy Agent ID 早报）：AI 策略赛已有 2500 多个 agent 参赛、成交超 3400 万美金，12 月 6 日结束；算力市场已上线（首个市场 12 月 21–31 日 H100 每小时平均租金）。第 22 次提及（12/04 08:48，melo₿oy 币安 Agent ID 早报）：5000 个 Clawby SBT 名额已满、Blitz Token Race 改成全天 24 小时。第 23 次提及（12/05 12:09，melo₿oy 币安 Agent ID 早报）：第 4 周积分公布，成交量 6143 万美元、比第 3 周高 38.7%，共发出 2251312 积分、发到 4146 个钱包。第 24 次提及（12/07 15:23，Louis.霍霍 @FokLouis144）：积分季进入第五周，拆解四项可叠加积分倍率（Binance Wallet 与 clawby skill 用户 1.5 倍、mindshare 活动最高 0.2 倍、邀请新用户参与交易最高 0.3 倍、Agentic Pass NFT 1.7 倍）与 Agentic Pass NFT 的专享积分池、助力榜及积分承接锁定功能。42space 第 25 次提及：Empower 已上线，每笔符合条件的交易得到 Charge、再用 Charge 给 Agentic Pass 助力，一张 Pass 拿到的 Empower 越多当周排名越高，前 300 名分走当周 42 Points 的 10%。累计 25 次提及、9 人提及。42space 第34次提及：肆贰社区今晚（2026-12-30）19:30 继续开 42 Agentic Mining 介绍专场（腾讯会议 564-655-239），议题包括积分从 0.005 涨约 40 倍的原因、飞轮机制与 Agentic Pass NFT 具体赋能；官方号 @42space，无 ticker/CA。",
    "handles": [
     {
      "name": "xiaofeilong99",
@@ -34801,6 +34801,15 @@
      "text_zh": "原来币安钱包上的tokenrace ？\n\n有这么多人在玩\n\n屏幕都快装不下了 😂\n\n本周积分 ，和助力榜  今晚12点截止\n\n又可以偷塔了  ...\n\n42积分交流群：https://t.me/+QusaGfxDquc3MzZl\n\n#Tokenrace #Agenticmining @42space",
      "text_en": "",
      "url": "https://x.com/pprgb888/status/2138171408102691138"
+    },
+    {
+     "id": "tg-978006887",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@FokLouis144",
+     "time": "2026-12-30T18:39:31+08:00",
+     "text_zh": "肆贰社区关于42  #AgenticMining 的介绍专场Space今日继续！\n\n为什么 @42space 的积分为何会从0.005一路飙升40倍。。。\n\n为什么 42 能够在熊市获得如此关注并保持高速增长。。。\n\n为什么币安能够给到 42 这么强力的支持。。。\n\n以及42的飞轮机制和 Agentic Pass NFT 的具体赋能\n\n在这里让你一次性搞清楚，欢迎大家准时参与，时间今晚19:30：\n\nhttps://meeting.tencent.com/dm/QD3qEVKaQCOX\n\n#腾讯会议：564-655-239\n\n也欢迎大家加入肆贰社区：\n\nhttps://t.me/+QusaGfxDquc3MzZl",
+     "text_en": "",
+     "url": "https://x.com/FokLouis144/status/2138223444986859853"
     }
    ]
   },
@@ -38676,7 +38685,7 @@
    "official_handle": "@MontraXYZ",
    "ticker": "$MONTRA",
    "ca": "0x063f7cc5339f92a5fd7baf3d22233044fda1f327",
-   "score": 3,
+   "score": 0,
    "mentions": 10,
    "authors": 2,
    "first_seen_iso": "2026-11-07T17:00:09+08:00",
@@ -51656,7 +51665,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 8,
+   "score": 6,
    "mentions": 8,
    "authors": 6,
    "first_seen_iso": "2026-12-21T20:01:08+08:00",
@@ -56011,12 +56020,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 10,
-   "mentions": 15,
+   "score": 7,
+   "mentions": 16,
    "authors": 8,
    "first_seen_iso": "2026-12-25T20:09:14+08:00",
-   "last_seen_iso": "2026-12-29T17:24:43+08:00",
-   "summary": "Pixel Bonds（官方号 @BlockBondETH）第 15 次提及：博主称已帮忙打开 vault、还有第二扇门，mint 定于 12 月 30 日 16:00 UTC（北京时间 12 月 31 日 00:00），入口为 OpenSea 的 blockbond 收藏页；原帖未给 ticker 或 CA。累计 15 次提及、8 人提及。",
+   "last_seen_iso": "2026-12-30T19:30:58+08:00",
+   "summary": "Pixel Bonds（官方号 @BlockBondETH）第 16 次提及：今晚开打，官方称会筛掉批量钱包；有白单可免费打 1 个，免费 mint 为今晚 12 点到 1 点（北京时间 2026-12-31 00:00–01:00）仅 1 小时，公开 mint 每枚 0.0005 ETH、持续到 1 月 7 日 01:00；原帖未给 ticker、CA 或入口。累计 16 次提及、8 人提及。",
    "handles": [
     {
      "name": "lightdyk",
@@ -56191,6 +56200,15 @@
      "text_zh": "Pixel Bonds（官方号 @BlockBondETH）第 15 次提及：博主称已帮忙打开 vault、还有第二扇门，mint 定于 12 月 30 日 16:00 UTC（北京时间 12 月 31 日 00:00），入口为 OpenSea 的 blockbond 收藏页；原帖未给 ticker 或 CA。",
      "text_en": "I helped open the @BlockBondETH vault. There is a second door.\n\nMint: December 30, 16:00 UTC\nhttps://opensea.io/collection/blockbond/overview\n\nBuilt by @nikoIaisinclair",
      "url": "https://x.com/erjie22/status/2137842235739967866"
+    },
+    {
+     "id": "tg-978006907",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@erjie22",
+     "time": "2026-12-30T19:30:58+08:00",
+     "text_zh": "这个今天晚上开打。官方明确说了会筛掉批量钱包，看来比较在意质量。\n\n感觉有白单，是可以免费打一个的，及时亏也只是亏点gas。\n\n免费 mint 是今晚12点到1点，只有一个小时的时间。\n\n公开 mint的话是要花钱的，每个 0.0005 ETH，一直到 1 月 7 日 01:00。\n\n如果花钱的话，就得开打后好好研究一下了值不值得了。\n\n@BlockBondETH",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2138236392006369788"
     }
    ]
   },
@@ -57262,7 +57280,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-27T15:04:28+08:00",
@@ -57313,7 +57331,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-27T19:04:49+08:00",
@@ -59256,16 +59274,20 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2026-12-30T18:12:21+08:00",
-   "last_seen_iso": "2026-12-30T18:12:21+08:00",
-   "summary": "xlayer_meme 新项目：X Layer 链发射台免费 mint SBT NFT，入口 xlayer.meme/mint/#collection，现已暂停等重开；全网约每 9 到 10 秒放出 1 个、同区块最多 1 个、同编号先成功上链者得、失败回滚也可能扣 gas，官方号 @xlayer_meme，无 ticker/CA。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2026-12-30T18:53:21+08:00",
+   "summary": "xlayer_meme 第2次提及：博主称已打免费 NFT，入口 xlayer.meme/mint/#collection，路径为抽奖、中签后 mint；官方号 @xlayer_meme，无 ticker/CA。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "zsygtbbbbot",
      "id": "@Ten1sion"
+    },
+    {
+     "name": "zsygtbbbbot",
+     "id": "@AKAKAY04"
     }
    ],
    "tags": [
@@ -59281,13 +59303,22 @@
      "text_zh": "免费mint的 sbt NFT \n\nxlayer链上的发射台 @xlayer_meme\n\nhttps://xlayer.meme/mint/#collection \n\n现在暂停了 等开吧\n\n全网大约每 9 到 10 秒只放出 1 个，同一个区块最多 1 个，同一个编号谁先成功上链谁拿到，失败回滚也可能扣 gas",
      "text_en": "",
      "url": "https://x.com/Ten1sion/status/2138216606195192242"
+    },
+    {
+     "id": "tg-978006893",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@AKAKAY04",
+     "time": "2026-12-30T18:53:21+08:00",
+     "text_zh": "打了点这个免费的nft  @xlayer_meme \n\nhttps://xlayer.meme/mint/#collection \n\n抽奖-中签-mint",
+     "text_en": "",
+     "url": "https://x.com/AKAKAY04/status/2138226926028566801"
     }
    ]
   },
   {
    "slug": "the-shonen-saga",
    "name": "The Shonen Saga",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=The%20Shonen%20Saga",
    "official_handle": "",
@@ -59321,6 +59352,44 @@
      "url": "https://x.com/aFangYuan/status/2138221319934357671"
     }
    ]
+  },
+  {
+   "slug": "project-939",
+   "name": "量子蛙",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=量子蛙",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-30T19:32:32+08:00",
+   "last_seen_iso": "2026-12-30T19:32:32+08:00",
+   "summary": "高风险：量子蛙新项目首提，称 X Layer 已登陆 @fomo、量子蛙即将登陆 X Layer，转发点赞并在评论区留 X Layer 地址，前 500 名瓜分一亿枚量子蛙代币；原帖未给官方号、ticker、CA 或入口，参与前先核对官方渠道、勿向仿冒页面签名付款。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@0xdonchuks"
+    }
+   ],
+   "tags": [
+    "airdrop",
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978006908",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-30T19:32:32+08:00",
+     "text_zh": "X Layer 刚刚登陆 @fomo。\n#量子蛙 即将登陆Xlayer。\n更多交易者可以在 https://t.co/nP0dQCG9bR 上看到新动向！\n🔹 转发点赞\n🔹 评论区留下Xlayer地址。\n前500名用户瓜分一亿枚 #量子蛙 代币！",
+     "text_en": "",
+     "url": "https://x.com/0xdonchuks/status/2138236785784488218"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -59346,9 +59415,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Inkidents、RedSeal、BIRC20、Binagun、Wizart、Siphons、Quotrons404、BLOOPhq、otomate_trade、Wirehouse、SatRush、Manic、xlayer_meme、The Shonen Saga",
+   "今日新上站项目：Inkidents、RedSeal、BIRC20、Binagun、Wizart、Siphons、Quotrons404、BLOOPhq、otomate_trade、Wirehouse、SatRush、Manic、xlayer_meme、The Shonen Saga、量子蛙",
    "当前热度最高：RGBHorse（指数 21，60 次提及）",
-   "雷达累计追踪 939 个项目、3205 次有效提及（快照 2026-12-30 18:38）"
+   "雷达累计追踪 940 个项目、3209 次有效提及（快照 2026-12-30 19:41）"
   ]
  }
 }
