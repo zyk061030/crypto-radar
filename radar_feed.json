@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-31T15:59:28+08:00",
+ "generated_at_iso": "2026-12-31T16:52:38+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -10257,7 +10257,7 @@
    "official_handle": "@ama_protocol",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 6,
    "authors": 4,
    "first_seen_iso": "2026-12-02T10:43:00+08:00",
@@ -33891,12 +33891,12 @@
    "official_handle": "@Backpack_CN",
    "ticker": "$BP",
    "ca": null,
-   "score": 0,
-   "mentions": 6,
+   "score": 3,
+   "mentions": 7,
    "authors": 4,
    "first_seen_iso": "2026-11-08T10:38:45+08:00",
-   "last_seen_iso": "2026-12-27T16:26:53+08:00",
-   "summary": "Backpack 通过 DFlow API 大规模开放 B 端接入，为合作伙伴提供合规美股接口，已有 6 家平台接入、1 万只股票代币排队上链。Backpack 第 6 次提及：限时新用户活动，2026-12-25 20:00 至 2027-01-08 20:00（UTC+8）期间累计净入金至少 500 USDT 且股票交易累计成交额至少 500 USDT，每人可获 20 股 GoPro（$GPRO）真实股票，活动结束后 5 个工作日内统一发放；仅限通过受邀队长专属渠道注册的新用户，入口 backpack.exchange/join/eth168 为博主邀请链接，官方号 @Backpack，无 CA，同一用户只能参与一次。",
+   "last_seen_iso": "2026-12-31T16:11:57+08:00",
+   "summary": "Backpack 通过 DFlow API 大规模开放 B 端接入，为合作伙伴提供合规美股接口，已有 6 家平台接入、1 万只股票代币排队上链。Backpack 第 7 次提及：平台招募队长，称队长福利含 USDC 返佣与股票空投；另有新用户送 GPRO 代币活动，规则见原帖配图，官方号 @Backpack_CN。",
    "handles": [
     {
      "name": "vivimoneya",
@@ -33977,6 +33977,15 @@
      "text_zh": "🎁 元旦快到了，给兄弟们 准备了一份实在的美股福利！\n\nLiu Xing和 @Backpack 搞了个限时专属活动，直接给符合条件的新用户空投 20 股 GoPro（ $GPRO）真实股票\n\n活动时间：2026 年 12 月 25 日 20:00 — 2027 年 1 月 8 日 20:00（UTC+8）\n\n参与条件：\n1️⃣ 活动期间累计净入金 ≥ 500 USDT\n2️⃣ 股票交易累计成交额 ≥ 500 USDT\n两项都达标，每人可获得 20 股 $GPRO\n\n▫️ 仅限通过受邀队长专属渠道注册的新用户👇\n🔗：backpack.exchange/join/eth168\n▫️ 净入金 = 总入金 - 总出金\n▫️ 股票现货和合约交易均计入成交额，股票现货交易每股 0 手续费\n▫️ 活动结束后 5 个工作日内统一发放奖励\n\n同一用户（KYC、设备、IP 等维度）只能参与一次，批量注册、刷号、对倒交易都会触发风控，严重的还可能限制账户功能\n\n提前祝大家元旦快乐，2027 年开门红！\n\nx.com/ETH116688/stat…",
      "text_en": "",
      "url": "https://x.com/ETH116688/status/2137102893463613883"
+    },
+    {
+     "id": "tg-978007254",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@erjie22",
+     "time": "2026-12-31T16:11:57+08:00",
+     "text_zh": "也不知道谁能力强，可以去申请 Backpack 的队长一职。\n\n据说队长福利比较多，除了usdc返佣，还有股票空投！不过我就是个宅女，比较喜欢躺平，不喜社交，不然我肯定去玩玩。\n\n它现在又有新用户送 $GPRO 代币的活动，具体的规则见图。\n\n注意：项目有风险，仅为个人体验分享，不构成任何投资建议。\n\n@Backpack_CN",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2138548694526132303"
     }
    ]
   },
@@ -57950,7 +57959,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0xca520000000000000000001775a95899ec007777",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-28T16:12:25+08:00",
@@ -57988,7 +57997,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-28T16:32:16+08:00",
@@ -58025,7 +58034,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-28T16:38:57+08:00",
@@ -58061,7 +58070,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-28T16:49:58+08:00",
@@ -60495,7 +60504,7 @@
   {
    "slug": "hahaby",
    "name": "HaHaBy",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=HaHaBy",
    "official_handle": "",
@@ -60528,6 +60537,43 @@
      "url": "https://x.com/awenwenfeng/status/2138543831138041966"
     }
    ]
+  },
+  {
+   "slug": "hang",
+   "name": "HANG",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=HANG",
+   "official_handle": "",
+   "ticker": "$HANG",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-31T16:47:51+08:00",
+   "last_seen_iso": "2026-12-31T16:47:51+08:00",
+   "summary": "高风险：HANG 新项目首提，frank 转推称 $HANG 预售开启，向帖中地址发送至少 0.1 BNB 购买、1 BNB 兑 50,000,000 HANG 且代币 5 分钟内到账，留言 BNB 地址并转发得 250,000 HANG；原帖未给官方号、官网或代币 CA，帖中地址为预售收款地址、非已核实代币 CA，勿直接打款，先经官方渠道核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@Gunzvzz"
+    }
+   ],
+   "tags": [
+    "early",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007269",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@Gunzvzz",
+     "time": "2026-12-31T16:47:51+08:00",
+     "text_zh": "🔸 $HANG 预售现已开启 🚨 \n \n 立即购买预售，发送 +0.1 #BNB 至 ⬇️ \n0xAe8B71cC592C3feC60eC226b8d40D50A140fca03 \n \n 🐷 最低 0.1 #BNB || 代币将在 5 分钟内到账 ⏰\n 🐷 比例：1 #BNB = 50,000,000 $HANG 🪂\n \n 留下你的 #BNB 地址并转发 ♻️ = 250,000 $HANG  🎁",
+     "text_en": "",
+     "url": "https://x.com/Gunzvzz/status/2138557729526718713"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -60553,9 +60599,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Bittensor、XenoDotCash、inBRC、善绵绵、OWL20、MM、AINN、JoinCare、LONCH、Skillry、HaHaBy",
+   "今日新上站项目：Bittensor、XenoDotCash、inBRC、善绵绵、OWL20、MM、AINN、JoinCare、LONCH、Skillry、HaHaBy、HANG",
    "当前热度最高：RedSeal（指数 20，9 次提及）",
-   "雷达累计追踪 961 个项目、3265 次有效提及（快照 2026-12-31 15:59）"
+   "雷达累计追踪 962 个项目、3267 次有效提及（快照 2026-12-31 16:52）"
   ]
  }
 }
