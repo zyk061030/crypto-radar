@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-31T07:20:40+08:00",
+ "generated_at_iso": "2026-12-31T08:27:07+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -12545,7 +12545,7 @@
    "official_handle": "",
    "ticker": "$DG",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-11-29T11:59:17+08:00",
@@ -21986,7 +21986,7 @@
    "official_handle": "",
    "ticker": "$CTX",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 10,
    "authors": 2,
    "first_seen_iso": "2026-11-18T00:22:52+08:00",
@@ -35817,7 +35817,7 @@
    "official_handle": "@jagerbnb_",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 50,
    "authors": 5,
    "first_seen_iso": "2026-11-08T10:24:29+08:00",
@@ -50467,7 +50467,7 @@
    "official_handle": "@vexent_ai",
    "ticker": "$VEXENT",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 1,
    "first_seen_iso": "2026-12-20T09:12:16+08:00",
@@ -55175,12 +55175,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 6,
-   "authors": 3,
+   "score": 6,
+   "mentions": 7,
+   "authors": 4,
    "first_seen_iso": "2026-12-24T10:44:38+08:00",
-   "last_seen_iso": "2026-12-28T12:24:52+08:00",
-   "summary": "RXPUNKS 第6次提及：博主称艺术家首个项目铸造价0.1、高点3.48 SOL，本期3333张白名单需求高；铸造价与所在链尚未公布，罗宾汉链仅为猜测，原帖未给官方号、ticker、CA 或 mint 入口。累计 6 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-31T07:57:48+08:00",
+   "summary": "RXPUNKS 第7次提及：3,333 张动画像素骷髅 NFT 定于 Ethereum、9 个阵营，mint 时间待公布，waitlist 站点已上线但申请尚未开放；另在开发 7 关复古街机游戏 DEATHWARE，计划让全部 NFT 成为可玩角色。原帖未给官方号、ticker、CA 或 mint 入口。累计 7 次提及、4 人提及。",
    "handles": [
     {
      "name": "Ohms",
@@ -55193,6 +55193,10 @@
     {
      "name": "迪尔Dir.",
      "id": "@gn_zebraleyuan"
+    },
+    {
+     "name": "zsygtbbbbot",
+     "id": "@0xdonchuks"
     }
    ],
    "tags": [
@@ -55255,6 +55259,15 @@
      "text_zh": "我不知道我有没有迟到 看到一些人在聊这个项目 @trapdaddyvoss \n\n艺术家的第一个项目的铸造价格是0.1，高点是3.48sol，大概35倍的利润，所以目前有很多人想要一个属于自己的白名单。\n\n这一期的新项目，同样是3333张，但是铸造价格目前不知道是多少，所在的链也没有公布。\n\n有人猜测会在罗宾汉链，这次拿白的主要原因我猜是因为第一期项目表现的非常好。\n\n我没有白名单目前，不是广告不是投资建议DYOR",
      "text_en": "",
      "url": "https://x.com/gn_zebraleyuan/status/2137404376717378012"
+    },
+    {
+     "id": "tg-978007062",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@0xdonchuks",
+     "time": "2026-12-31T07:57:48+08:00",
+     "text_zh": "RXPUNKS 第7次提及：3,333 张动画像素骷髅 NFT 定于 Ethereum、9 个阵营，mint 时间待公布，waitlist 站点已上线但申请尚未开放；另在开发 7 关复古街机游戏 DEATHWARE，计划让全部 NFT 成为可玩角色。原帖未给官方号、ticker、CA 或 mint 入口。",
+     "text_en": "Late Night Alpha \n\nI’ve been looking into what @trapdaddyvoss is building, and there’s more to this project than just another NFT collection.\n\nRXPUNKS is bringing 3,333 animated pixel skull cyborgs to Ethereum, featuring 9 different syndicates.\n\nA few details:\n\n▪️Supply: 3,333\n▪️ Chain: Ethereum\n▪️ Mint: TBA\n\nWhat caught my attention is the person behind the project.\n\nRXSLIME has already made a name for himself through @BandokidsSOL, where his previous collection reportedly went from 0.1 SOL mint to a 3.48 SOL ATH floor in just three days.\n\nHe’s also a Transient Labs artist, Creative Director at Bandokids and part of the first four artists selected for the @riggles Artist Affiliate Program.\n\nThere’s also a gaming side to this.\n\nHe’s developing DEATHWARE, a retro arcade game with 7 levels, co-op gameplay and an original Drum & Bass soundtrack. The bigger vision is to bring all 3,333 NFTs into the game as playable characters.\n\nThat’s an interesting direction beyond the usual collectible narrative.\n\nThe waitlist site is live, although applications haven’t opened yet.\n\nPersonally, I’m keeping this one on my watchlist. Don’t sleep on the updates from @trapdaddyvoss.\n\nEarly positioning matters. \n\nDefinitely worth checking out",
+     "url": "https://x.com/0xdonchuks/status/2138424340895113339"
     }
    ]
   },
@@ -56926,7 +56939,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 4,
    "authors": 3,
    "first_seen_iso": "2026-12-27T00:07:53+08:00",
@@ -57672,7 +57685,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-28T08:14:55+08:00",
@@ -60082,7 +60095,7 @@
   "overnight_changes": [
    "今日新上站项目：Bittensor、XenoDotCash、inBRC",
    "当前热度最高：RGBHorse（指数 21，60 次提及）",
-   "雷达累计追踪 953 个项目、3240 次有效提及（快照 2026-12-31 07:20）"
+   "雷达累计追踪 953 个项目、3241 次有效提及（快照 2026-12-31 08:27）"
   ]
  }
 }
