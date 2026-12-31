@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-31T10:06:48+08:00",
+ "generated_at_iso": "2026-12-31T10:34:29+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -48696,12 +48696,12 @@
    "official_handle": "@inkonchain",
    "ticker": "$INK",
    "ca": null,
-   "score": 0,
-   "mentions": 7,
+   "score": 3,
+   "mentions": 8,
    "authors": 6,
    "first_seen_iso": "2026-12-17T16:45:02+08:00",
-   "last_seen_iso": "2026-12-26T09:30:34+08:00",
-   "summary": "INK 第7次提及：Eli5DeFi 称 $INK 计划 2027 年 Q1 TGE，并分享有限资金下链上 farming 的做法（文章链接 https://x.com/i/article/2136568333894135808 ）；原帖未给官方号、入口或 CA，参与前经官方号 @inkonchain 核对，勿向陌生页面签名或付款。累计 7 次提及、6 人提及。",
+   "last_seen_iso": "2026-12-31T10:05:01+08:00",
+   "summary": "INK 第 8 次提及：博主给出低成本攒 INK 积分路径，在 Kraken Pro 每日签到随机给分，并做每周 boost 任务、一次可拿几百到上千积分；boost 任务基本为交易，博主称 Kraken 合约最小下单量 0.1 USDT、随便开单即可完成、成本几乎为零。注册链接为博主邀请链接，官方号 @inkonchain，ticker 沿历史 INK。累计 8 次提及、6 人提及。",
    "handles": [
     {
      "name": "每日空投/New Airdrop🪂",
@@ -48798,6 +48798,15 @@
      "text_zh": "INK 第7次提及：Eli5DeFi 称 $INK 计划 2027 年 Q1 TGE，并分享有限资金下链上 farming 的做法（文章链接 https://x.com/i/article/2136568333894135808 ）；原帖未给官方号、入口或 CA，参与前经官方号 @inkonchain 核对，勿向陌生页面签名或付款。",
      "text_en": "The $INK TGE is planned for Q1 2027. Here's how I'd farm it onchain with limited capital. https://x.com/i/article/2136568333894135808",
      "url": "https://x.com/Eli5defi/status/2136635743158337749"
+    },
+    {
+     "id": "tg-978007100",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@Joensmoon",
+     "time": "2026-12-31T10:05:01+08:00",
+     "text_zh": "💜低成本获取INK积分的方式 \n\n多号在Kraken Pro上签到+做每周boost任务\n\n每天签到随机给分 完成boost任务一次拿几百到上千积分\n\nboost任务基本就是交易 但Kraken合约最小下单量才0.1U\n\n随便开个单就算完成 成本几乎为零\n\n每个号都去做 积分叠起来很可观\n\n有账号的别忘了每天做 没注册的走这个链接\nproinvite.kraken.com/rrru/moon22",
+     "text_en": "",
+     "url": "https://x.com/Joensmoon/status/2138456355228852688"
     }
    ]
   },
@@ -59042,11 +59051,11 @@
    "ticker": null,
    "ca": null,
    "score": 19,
-   "mentions": 7,
+   "mentions": 8,
    "authors": 3,
    "first_seen_iso": "2026-12-30T07:02:04+08:00",
-   "last_seen_iso": "2026-12-30T19:48:08+08:00",
-   "summary": "RedSeal 第 7 次提及：Chuk$ @0xdonchuks 称刚申请了 @RedSealBTC 在 Bitcoin RGB 上的免费 mint，红包内含礼物，并给出 redseal.live 邀请链接；官方号 @RedSealBTC，ticker 沿历史 null。累计 7 次提及、3 人提及。",
+   "last_seen_iso": "2026-12-31T10:14:30+08:00",
+   "summary": "RedSeal 第 8 次提及：迪尔Dir. 称刚申请了 @RedSealBTC 在 Bitcoin RGB 上的免费 mint，红包内含礼物，并给出 redseal.live 邀请链接；官方号 @RedSealBTC，ticker 沿历史 null。累计 8 次提及、3 人提及。",
    "handles": [
     {
      "name": "观心☯️",
@@ -59130,6 +59139,15 @@
      "text_zh": "RedSeal 第 7 次提及：Chuk$ @0xdonchuks 称刚申请了 @RedSealBTC 在 Bitcoin RGB 上的免费 mint，红包内含礼物，并给出 redseal.live 邀请链接；官方号 @RedSealBTC，ticker 沿历史 null。",
      "text_en": "I just applied for the @RedSealBTC free mint on Bitcoin RGB, red packets filled with gifts 🧧\n\nhttps://redseal.live/i/7y6mgm8n",
      "url": "https://x.com/0xdonchuks/status/2138240713699787234"
+    },
+    {
+     "id": "tg-978007101",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@gn_zebraleyuan",
+     "time": "2026-12-31T10:14:30+08:00",
+     "text_zh": "RedSeal 第 8 次提及：迪尔Dir. 称刚申请了 @RedSealBTC 在 Bitcoin RGB 上的免费 mint，红包内含礼物，并给出 redseal.live 邀请链接；官方号 @RedSealBTC，ticker 沿历史 null。",
+     "text_en": "I just applied for the @RedSealBTC free mint on Bitcoin RGB, red packets filled with gifts 🧧\n\nhttps://redseal.live/i/cutxzch8",
+     "url": "https://x.com/gn_zebraleyuan/status/2138458740605243719"
     }
    ]
   },
@@ -60139,7 +60157,7 @@
   {
    "slug": "project-953",
    "name": "善绵绵",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=善绵绵",
    "official_handle": "",
@@ -60179,7 +60197,7 @@
   {
    "slug": "owl20",
    "name": "OWL20",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=OWL20",
    "official_handle": "",
@@ -60214,6 +60232,121 @@
      "url": "https://x.com/_mlnbro/status/2138454855362748813"
     }
    ]
+  },
+  {
+   "slug": "mm",
+   "name": "MM",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=MM",
+   "official_handle": "",
+   "ticker": "$MM",
+   "ca": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-31T10:26:19+08:00",
+   "last_seen_iso": "2026-12-31T10:26:19+08:00",
+   "summary": "高风险：MM 新项目首提（北斗Radar 034期第1项）：直播里的做市商先生用创作者手续费回购 MM，连卖单也会给他添一笔回购预算，官网可逐笔查看回购和锁仓记录；pump 后缀代币高波动，原帖未给官方号。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@btc2ai"
+    }
+   ],
+   "tags": [
+    "early",
+    "high-risk",
+    "CA",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007107",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@btc2ai",
+     "time": "2026-12-31T10:26:19+08:00",
+     "text_zh": "#北斗Radar | 新进重点Alpha项目盘点 - 034期\n今日Meme情绪值：35\n\n《新进重点 Alpha 项目》：整理成图鉴，是想减少大家挖掘优质二段项目的时间和精力。部分项目可能已进入衰退期，请结合当前数据再做研判。\n\n✦  $MM\n直播里的「做市商先生」用创作者手续费回购 MM，连卖单也会给他添一笔预算，官网能逐笔查看回购和锁仓记录。\nCA: 7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump\n\n✦  $AINN\nAI 新闻台 AINN 从 430 个消息源选题、写稿、核对人名和数字，再由虚拟主播 Janet 和 Wyatt 全天播报。\nCA: kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump\n\n✦  $Max\n这枚币取材于梵蒂冈的松狮幼犬 Max，教宗良十四世同意留下它，由两位秘书和五位修女一起照料。\nCA: 6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh\n\n图鉴作者：北斗 @btc2ai · DYOR",
+     "text_en": "",
+     "url": "https://x.com/btc2ai/status/2138461716623344093"
+    }
+   ]
+  },
+  {
+   "slug": "ainn",
+   "name": "AINN",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=AINN",
+   "official_handle": "",
+   "ticker": "$AINN",
+   "ca": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-31T10:26:19+08:00",
+   "last_seen_iso": "2026-12-31T10:26:19+08:00",
+   "summary": "高风险：AINN 新项目首提（北斗Radar 034期第2项）：AI 新闻台从 430 个消息源选题、写稿、核对人名和数字，再由虚拟主播 Janet 和 Wyatt 全天播报；pump 后缀代币高波动，原帖未给官方号。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@btc2ai"
+    }
+   ],
+   "tags": [
+    "early",
+    "high-risk",
+    "CA",
+    "mechanism"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007107",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@btc2ai",
+     "time": "2026-12-31T10:26:19+08:00",
+     "text_zh": "#北斗Radar | 新进重点Alpha项目盘点 - 034期\n今日Meme情绪值：35\n\n《新进重点 Alpha 项目》：整理成图鉴，是想减少大家挖掘优质二段项目的时间和精力。部分项目可能已进入衰退期，请结合当前数据再做研判。\n\n✦  $MM\n直播里的「做市商先生」用创作者手续费回购 MM，连卖单也会给他添一笔预算，官网能逐笔查看回购和锁仓记录。\nCA: 7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump\n\n✦  $AINN\nAI 新闻台 AINN 从 430 个消息源选题、写稿、核对人名和数字，再由虚拟主播 Janet 和 Wyatt 全天播报。\nCA: kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump\n\n✦  $Max\n这枚币取材于梵蒂冈的松狮幼犬 Max，教宗良十四世同意留下它，由两位秘书和五位修女一起照料。\nCA: 6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh\n\n图鉴作者：北斗 @btc2ai · DYOR",
+     "text_en": "",
+     "url": "https://x.com/btc2ai/status/2138461716623344093"
+    }
+   ]
+  },
+  {
+   "slug": "joincare",
+   "name": "JoinCare",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=JoinCare",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-31T10:30:01+08:00",
+   "last_seen_iso": "2026-12-31T10:30:01+08:00",
+   "summary": "JoinCare 新项目首提：DeSci 孵化平台，官方号 @TheJoinCare，项目方明确称积分未来兑换代币，任务为社交任务加每日 BSC 链 GAS 签到；入口 joincarelabs.com 为博主邀请链接，原帖未给 ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@yujuhao"
+    }
+   ],
+   "tags": [
+    "early",
+    "airdrop"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007108",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@yujuhao",
+     "time": "2026-12-31T10:30:01+08:00",
+     "text_zh": "兄弟们，要不要做一下这个项目\n\n✅🔗：https://joincarelabs.com/?invite_code=WGY6R2\n\n项目方明确说，积分未来兑换代币\n\n任务也是很简单，社交任务\n\n然后就是每日BSC 链 GAS 签到\n\n@TheJoinCare 是一个DeSci 孵化平台",
+     "text_en": "",
+     "url": "https://x.com/yujuhao/status/2138462646114599095"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -60223,7 +60356,7 @@
     "slug": "redseal",
     "name": "RedSeal",
     "archetype": "early · whitelist",
-    "focus_question": "RedSeal 第 7 次提及：Chuk$ @0xdonchuks 称刚申请了 @RedSealBTC 在 Bitcoin RGB 上的免费 mint，红包内含礼物，并给出 redseal.live 邀请链接；官方号 @RedSealBTC，ticker 沿历史 null。"
+    "focus_question": "RedSeal 第 8 次提及：迪尔Dir. 称刚申请了 @RedSealBTC 在 Bitcoin RGB 上的免费 mint，红包内含礼物，并给出 redseal.live 邀请链接；官方号 @RedSealBTC，ticker 沿历史 null。"
    },
    {
     "slug": "ithinkitsart",
@@ -60239,9 +60372,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Bittensor、XenoDotCash、inBRC、善绵绵、OWL20",
+   "今日新上站项目：Bittensor、XenoDotCash、inBRC、善绵绵、OWL20、MM、AINN、JoinCare",
    "当前热度最高：RGBHorse（指数 21，60 次提及）",
-   "雷达累计追踪 955 个项目、3250 次有效提及（快照 2026-12-31 10:06）"
+   "雷达累计追踪 958 个项目、3255 次有效提及（快照 2026-12-31 10:34）"
   ]
  }
 }
