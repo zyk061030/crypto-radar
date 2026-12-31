@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-31T16:52:38+08:00",
+ "generated_at_iso": "2026-12-31T16:58:42+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -60574,6 +60574,44 @@
      "url": "https://x.com/Gunzvzz/status/2138557729526718713"
     }
    ]
+  },
+  {
+   "slug": "faucet",
+   "name": "faucet",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=faucet",
+   "official_handle": "",
+   "ticker": "$faucet",
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2026-12-31T16:49:46+08:00",
+   "last_seen_iso": "2026-12-31T16:49:46+08:00",
+   "summary": "高风险：faucet 新项目首提，官方号 @sr_faucet，博主称其为 AI 时代自执行、自我复制水龙头，由 AI 代理蜂群驱动、属更底层平台 SIR 的 showcase 代币，目标做 PUMP 上持币最多的项目，持币快速来到 7 万、策略位置 350K 附近；原帖未给 CA，交易前先经官方号核对合约。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "id": "@btc2ai"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007271",
+     "who_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+     "who_id": "@btc2ai",
+     "time": "2026-12-31T16:49:46+08:00",
+     "text_zh": "$faucet AI时代下的自执行水龙头 | @sr_faucet\nself-replicating faucet | AI Agent 概念结合水龙头\n看官推，是想做PUMP上持币最多的一个项目了\n\n目前持币快速来到7万，持币增长很快，加上在AI时代，AI Agent 要做一些测试，会由由 AI 代理蜂群驱动的自我复制水龙头，属于更底层平台 SIR的 showcase 代币。\n\n机制\n做一个自我供养、自我复制的 AI 分发系统。\n策略位置：350K附近",
+     "text_en": "",
+     "url": "https://x.com/btc2ai/status/2138558214727991450"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -60599,9 +60637,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Bittensor、XenoDotCash、inBRC、善绵绵、OWL20、MM、AINN、JoinCare、LONCH、Skillry、HaHaBy、HANG",
+   "今日新上站项目：Bittensor、XenoDotCash、inBRC、善绵绵、OWL20、MM、AINN、JoinCare、LONCH、Skillry、HaHaBy、HANG、faucet",
    "当前热度最高：RedSeal（指数 20，9 次提及）",
-   "雷达累计追踪 962 个项目、3267 次有效提及（快照 2026-12-31 16:52）"
+   "雷达累计追踪 963 个项目、3268 次有效提及（快照 2026-12-31 16:58）"
   ]
  }
 }
