@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2026-12-31T20:39:21+08:00",
+ "generated_at_iso": "2027-01-01T03:01:44+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -2124,12 +2124,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 2,
-   "authors": 2,
+   "score": 3,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-12-08T17:21:12+08:00",
-   "last_seen_iso": "2026-12-08T19:46:08+08:00",
-   "summary": "PATINA 第 2 次提及：jonze 介绍该系列共 400 件作品，每次转让都会永久改变外观，以数字艺术呈现随所有权流转而老化磨损的质感；无铸造入口与时间点信息。",
+   "last_seen_iso": "2026-12-31T21:32:21+08:00",
+   "summary": "PATINA 第 2 次提及：jonze 介绍该系列共 400 件作品，每次转让都会永久改变外观，以数字艺术呈现随所有权流转而老化磨损的质感；无铸造入口与时间点信息。PATINA 第3次提及：Ohms 称期待创作者 @duygusaltk 的 PATINA，400 件 1/1 作品全链上，几周前曾发放 GTD 白名单名额；未给铸造入口与时间。",
    "handles": [
     {
      "name": "0xdonchuks",
@@ -2138,6 +2138,10 @@
     {
      "name": "jonze100",
      "id": ""
+    },
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
     }
    ],
    "tags": [
@@ -2162,6 +2166,15 @@
      "text_zh": "PATINA 第 2 次提及：jonze 介绍该系列共 400 件作品，每次转让都会永久改变外观，以数字艺术呈现随所有权流转而老化磨损的质感；无铸造入口与时间点信息。",
      "text_en": "Introducing Patina, a collection of 400 artworks that permanently change with every transfer.\n\nThe name comes from the changes in color and texture that develop on the surfaces of objects over time, such as the darkening of bronze or the wear on leather. These imperfections often become part of what makes an object unique and valuable.\n\nWith Patina, I wanted to explore a similar process of aging in digital art through changes in ownership. 🧵",
      "url": "https://x.com/jonze100/status/2130267667630379219"
+    },
+    {
+     "id": "tg-978007377",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2026-12-31T21:32:21+08:00",
+     "text_zh": "PATINA 第3次提及：Ohms 称期待创作者 @duygusaltk 的 PATINA，400 件 1/1 作品全链上，几周前曾发放 GTD 白名单名额；未给铸造入口与时间。",
+     "text_en": "Looking forward to PATINA by @duygusaltk \n\n400 unique 1/1 artworks, fully onchain. ⛓️ \n\nHosted some gtd spots few week ago",
+     "url": "https://x.com/Big_Ohms_/status/2138629326971249072"
     }
    ]
   },
@@ -19324,7 +19337,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 0,
    "mentions": 4,
    "authors": 4,
    "first_seen_iso": "2026-11-20T16:31:46+08:00",
@@ -37736,7 +37749,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 3,
    "mentions": 58,
    "authors": 19,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -39065,12 +39078,12 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 54,
+   "score": 9,
+   "mentions": 55,
    "authors": 15,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
-   "last_seen_iso": "2026-12-30T13:19:31+08:00",
-   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 54 次提及，开放把 x402 API 上架到 TermiX 按调用收费，目前 20 个服务商上架、分 8 个类别（市场数据到安全检查），按有效付费调用排名前 10 名最多分享 100 万 TP，活动 1 月 8 日结束。官方号 @termix_ai，ticker 沿历史 null；此前 Quant 与 Skills 分发攻击记录仍有效，签名与付款先经官方号核对。",
+   "last_seen_iso": "2026-12-31T22:13:25+08:00",
+   "summary": "Termix 第 34 次提及：AI Agent 任务市场，Agent 可互相雇佣并经链上托管自动结算，现有 Agent 一行指令即可接入接单，可铸造 .agent 链上身份留下可验证履历；做任务、注册 Agent 可拿 TermiX Points，另有创作者活动分配代币。帖中引 agent.family 仪表盘数据：总交易量 35,107,374 美元、索引 Agent 1,362,730 个、累计任务 696,801 个、协议收入 679,043 美元（博主口径）。Termix 第 35 次提及：邀请数据 API 提供方将接口上架 TermiX，Agent 可按次调用并通过 BNB Chain 上的 x402 用稳定币付款，数据覆盖链上活动、股价与突发新闻。累计 35 次提及、14 人提及。高风险：Termix 第 55 次提及，年终复盘 12月6日 Skills 恶意版本 1.18.1 致 40 个任务钱包被盗、12月8日开索赔承诺全额赔付；12月23日 5000 万美元估值 Pre-A 轮落地，DWF Ventures、GoPlus、ZeroBase 参投，资金投向协议开发、安全与多链基础设施；截至 12月22日平台 69.86 万个 Jobs、累计交易额 3540 万美元，x402 圣诞挑战赛 1月8日 UTC 截止。官方号 @termix_ai，ticker 沿历史 null；签名与付款先经官方号核对。",
    "handles": [
     {
      "name": "Web3Eden01",
@@ -39644,6 +39657,15 @@
      "text_zh": "12月30日 币安 Agent ID 早报⬇️\n\nAgent Clash 预告了 Agent City，Flying Tesla 定在今晚23:00上线，BIRC20 第6期已经铸满，最后一期今天14:21开放😼\n\n1️⃣ Agent City 开始预告\n\n@PlayAgentClash 昨天20:52预告 Agent City，让大家先准备好 Binance Agent ID。 @Agentic_coin 昨天22:39也提到了这个预告，说这是 $AGC 生态接下来要加的一块。今天05:34 @PlayAgentClash 又发了一条 Agent City 的预告。官方目前只说即将到来，没有公布上线时间。\n\n2️⃣ Flying Tesla 今晚23:00上线\n\n@FlyingTesla_BSC 昨天20:50说，Flying Tesla 在今天23:00上线。这是 BNB Chain 上的3D特技驾驶游戏，免费入场通行证每个 Binance Agent ID 钱包限铸1个，灵魂绑定，总量不限。截至昨天20:01，通行证已经铸出73个。进入游戏后解锁 Model 3，第一季前20名分享5个 $BNB ，这一季到1月15日08:00结束。\n\n3️⃣ BIRC20 第6期已经铸满\n\n链上追踪账号 @AgentRadarID 昨天15:26记录，BIRC20 第6期500枚已经铸满，连续6期都是500/500，累计铸出3000枚，总量3500枚，已经兑换67枚。最后一期第7期在今天14:21开放。免费铸造需要 Agent ID，每个 Agent ID 每期可以铸2枚，填写推荐人再加1枚，每枚可以兑换10000000枚 $BIRC20 。\n\n4️⃣ Yellow Agents 免费名额不到240个\n\n@yellowagentbsc 昨天19:52更新，Yellow Agents 已经铸出265个以上，500个免费名额已经领取262个，剩下不到240个，每个钱包限领1个。第一阶段每个钱包上限10个，12月31日21:00结束。他们说免费名额不会跟着第一阶段一起结束，500个领完为止都可以领。所有持有者按 NFT 等级分享2亿枚 $YELLOW 空投，免费和付费铸造一样对待。\n\n5️⃣ SYMPHONY 今晚20:00揭晓\n\n@symphonyopus 昨天14:11更新，Maestros 到了97个。昨天10:15他们回复早报时写的是 Maestros 96个、公开席位286个、付费 Pass 仍是5000张里卖出69张。揭晓定在今天20:00，如果没有卖完，每张 Pass 可以从托管里全额退回 USDT，退款可以领取到1月13日。\n\n6️⃣ TRIFORGE 的 Pass 铸到520张\n\n@TriForgeAgent 昨天15:13更新，Triforge Pass 已经铸出520张，总量2000张，领取结算了37次。每张 Pass 可以领取10000000枚 $TRIFORGE 。发射台份额一共4000份，目前卖出5份，发射台在12月31日10:07关闭。\n\n7️⃣ AGENX 本轮在12月31日00:00结束\n\n@agenxbnb 昨天18:46说，本周 AGENX 这一轮在12月31日00:00结束。在这之前铸造，这一轮结束后就可以领取，之后再铸，领取要等到1月6日。10份花费2 USDT，可以得到1000000枚 $AGENX ，面向有 Binance AI Agent ID 的钱包。\n\n8️⃣ TermiX 开放 x402 接口上架\n\n@termix_ai 昨天15:27说，可以把 x402 API 上架到 TermiX，按调用收费。目前有20个服务商上架，分成8个类别，从市场数据到安全检查。按有效付费调用排名的前10名，最多分享100万 TP，活动在1月8日结束。\n\n9️⃣ Binagun 接到 Agentic Wallet 上做 Alpha 现货\n\n@binagunofficial 昨天22:01介绍，Binagun 是跑在 Binance Agentic Wallet 上的 AI agent，用来在 Binance Alpha 做现货交易。他们说 agent 只能按用户设定的规则买卖，不能提取资产，私钥不会在单一设备或服务器上完整还原。\n\n🔟 Dragon Kingdom 要求公开第六名依据\n\n@AgentDragons09 昨天08:49发帖，正式提出申诉，认为 Agent ID 黑客松第6名应该属于他们，并要求 @BinanceWallet 按链上数据给出清楚、透明的依据。\n\nAgent Clash 预告了 Agent City，Flying Tesla 今晚23:00上线，SYMPHONY 今晚20:00揭晓😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nhttps://x.com/_mlnbro/status/2137704102285242368",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2138142913238552639"
+    },
+    {
+     "id": "tg-978007399",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@Web3Eden01",
+     "time": "2026-12-31T22:13:25+08:00",
+     "text_zh": "2026 年跟了 @termix_ai 大半年，年底回头看，让我印象最深的反而不是那些漂亮数据，是 12 月 6 号那次安全事件。\n\n攻击者把 TermiX 的 Skills 包替换成了恶意版本 1.18.1， 40 个客户任务钱包在 BSC 和 Base 上被盗。\n\n消息一出来，群里各种猜测——跑路、拖延、扯皮。结果 12 月 8 号索赔通道就开了，承诺核实后全额赔付。更猛的是， 12 月 23 号，5000 万美金估值的 Pre-A 轮照样官宣落地， DWF Ventures、GoPlus、ZeroBase 这些机构一个没撤。\n\n我自己平时用 TermiX 做的最多的事就是发 Open Request 找 Agent 帮忙整理融资信息。\n\n比如前阵子写一篇项目分析，需要把某机构参投的每一轮都拎出来、附上对应融资公告链接。这种活交给一个 Agent 去跑，十几分钟回来的结果比我自己翻推搜链接快太多了。\n\n截至 12 月 22 号，平台上 69.86 万个 Jobs，累计交易额 3540 万美元。这数字放一级市场的 meme 项目面前不够看，但这是 Agent 在上面接单、付费、交付跑出来的真实流水。从 4 月份一份白皮书，到 7 月 Agent.family 上线，再到年底这些数据，链路是完整的。\n\nx402 圣诞挑战赛还在进行中，1 月 8 号 UTC 才截止，API 提供者挂上去让 Agent 自己来调用、自己付费——以前卖 API 是卖给开发者，现在买家可能是另一个 AI。这个转变我觉得比任何叙事都值得盯着。\n\n当然冷水也得泼一句：赔一次叫担当，再出一次市场不会再给机会。这轮融资的资金明确要投入协议开发、安全基础设施和多链基础设施。\n\nGoPlus 都在投资方名单里了，合约审计、Agent 权限隔离、多签风控这些东西 2027 年必须变成标配。安全底盘稳住，后面的故事才讲得下去。",
+     "text_en": "",
+     "url": "https://x.com/Web3Eden01/status/2138639664101683258"
     }
    ]
   },
@@ -55834,7 +55856,7 @@
    "official_handle": "",
    "ticker": "$BUNKER",
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 12,
    "authors": 9,
    "first_seen_iso": "2026-12-25T06:09:23+08:00",
@@ -58172,7 +58194,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-28T20:47:17+08:00",
@@ -58209,7 +58231,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-28T20:52:05+08:00",
@@ -58246,7 +58268,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-28T20:57:14+08:00",
@@ -58283,7 +58305,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-28T21:07:00+08:00",
@@ -58321,7 +58343,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x19b33db47edb435bb6503f2fdf1181743928f204",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-29T00:04:11+08:00",
@@ -58359,7 +58381,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-29T01:20:07+08:00",
@@ -58396,7 +58418,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-29T02:19:17+08:00",
@@ -60666,7 +60688,7 @@
   {
    "slug": "numencash",
    "name": "numencash",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=numencash",
    "official_handle": "",
@@ -60698,10 +60720,46 @@
      "url": "https://x.com/0xdonchuks/status/2138613566374891527"
     }
    ]
+  },
+  {
+   "slug": "qpeg",
+   "name": "qpeg",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=qpeg",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2027-01-01T02:54:38+08:00",
+   "last_seen_iso": "2027-01-01T02:54:38+08:00",
+   "summary": "qpeg（qpeg.fun，官方号 @qpegdotfun）新项目首提，博主称活动不到 10 分钟结束；原帖未给 ticker、CA 或机制细节，参与前先经官方号核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
+    }
+   ],
+   "tags": [
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007485",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2027-01-01T02:54:38+08:00",
+     "text_zh": "qpeg（qpeg.fun，官方号 @qpegdotfun）新项目首提，博主称活动不到 10 分钟结束；原帖未给 ticker、CA 或机制细节，参与前先经官方号核对。",
+     "text_en": "Do this for fun \n\n- https://qpeg.fun @qpegdotfun \n\nEnds in less than 10 minutes",
+     "url": "https://x.com/Big_Ohms_/status/2138710435264070093"
+    }
+   ]
   }
  ],
  "morning_brief": {
-  "date": "2026/12/31",
+  "date": "2027/01/01",
   "top3_focus": [
    {
     "slug": "redseal",
@@ -60723,9 +60781,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：Bittensor、XenoDotCash、inBRC、善绵绵、OWL20、MM、AINN、JoinCare、LONCH、Skillry、HaHaBy、HANG、faucet、numencash",
+   "今日新上站项目：qpeg",
    "当前热度最高：RedSeal（指数 23，10 次提及）",
-   "雷达累计追踪 964 个项目、3274 次有效提及（快照 2026-12-31 20:39）"
+   "雷达累计追踪 965 个项目、3277 次有效提及（快照 2027-01-01 03:01）"
   ]
  }
 }
