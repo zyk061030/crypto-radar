@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2027-01-01T21:01:35+08:00",
+ "generated_at_iso": "2027-01-01T22:20:54+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -33431,7 +33431,7 @@
    "official_handle": "@paboxoxyz",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 10,
    "authors": 3,
    "first_seen_iso": "2026-11-09T21:05:41+08:00",
@@ -33805,7 +33805,7 @@
    "official_handle": "@IThinkItsArt",
    "ticker": null,
    "ca": null,
-   "score": 13,
+   "score": 0,
    "mentions": 14,
    "authors": 6,
    "first_seen_iso": "2026-11-09T14:07:00+08:00",
@@ -52769,7 +52769,7 @@
    "official_handle": "@BadgerRGB",
    "ticker": null,
    "ca": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
-   "score": 14,
+   "score": 13,
    "mentions": 26,
    "authors": 12,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
@@ -56401,7 +56401,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-12-25T13:11:01+08:00",
@@ -59153,7 +59153,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-29T20:56:10+08:00",
@@ -59212,7 +59212,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x624ef2cda5db6e5c76aafc15ff9f871b57e49999",
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-29T21:55:29+08:00",
@@ -59252,7 +59252,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-29T22:09:35+08:00",
@@ -61369,7 +61369,7 @@
   {
    "slug": "1337-remix",
    "name": "1337 Remix",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/BaseChain",
    "official_handle": "@BaseChain",
@@ -61403,6 +61403,45 @@
      "url": "https://x.com/Big_Ohms_/status/2138982974402044019"
     }
    ]
+  },
+  {
+   "slug": "wirelings",
+   "name": "Wirelings",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Wirelings",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2027-01-01T22:18:51+08:00",
+   "last_seen_iso": "2027-01-01T22:18:51+08:00",
+   "summary": "Wirelings 新项目首提：Ink 链上新猫 NFT 系列，999 只发光猫、免费 mint，符合条件的持有者另有免费空投，5 只 1/1 将进入社区拍卖，博主在问要不要白名单；官方号 @wirelingsonink，原帖未给 ticker、CA 或铸造入口。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
+    }
+   ],
+   "tags": [
+    "mint",
+    "whitelist",
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007743",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2027-01-01T22:18:51+08:00",
+     "text_zh": "Wirelings 新项目首提：Ink 链上新猫 NFT 系列，999 只发光猫、免费 mint，符合条件的持有者另有免费空投，5 只 1/1 将进入社区拍卖，博主在问要不要白名单；官方号 @wirelingsonink，原帖未给 ticker、CA 或铸造入口。",
+     "text_en": "A new cat collection on Ink \n\n@wirelingsonink is bringing 999 unique glowing cats \n\nFree mint, artwork is actually clean.. \n\nEligible holders also get a free airdrop, while 5 unique 1/1s will go to community auctions.\n \nLooks good fellas… \n\nWant WL ?",
+     "url": "https://x.com/Big_Ohms_/status/2139003419281051931"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -61421,16 +61460,16 @@
     "focus_question": "Polyester 第 13 次提及：测试网新一轮开奖，可登录 testnet.polyester.com 账户页查看是否中奖，奖品为价值 20 美元的 Solana 代币；博主称本轮感觉比此前更难中奖。"
    },
    {
-    "slug": "ithinkitsart",
-    "name": "IThinkItsArt",
-    "archetype": "whitelist · mint",
-    "focus_question": "IThinkItsArt（@IThinkItsArt）即 ITIA（I Think It's Art）：Genesis 白名单申请还剩 4 天截止（11 月 18 日）；Genesis 总量 1,111、免费 mint、以太坊链、OpenSea，白名单走 ITIAverse 申请。"
+    "slug": "bullshot",
+    "name": "Bullshot",
+    "archetype": "early · mechanism",
+    "focus_question": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：CRC30、qpeg、BADGER20、AION20、BallerSquad、qBNB、Squid Swap、Inkintosh、NoahAI、Relay、Ink Cuz、XIAOMEI AGENT、Verio、1337 Remix",
+   "今日新上站项目：CRC30、qpeg、BADGER20、AION20、BallerSquad、qBNB、Squid Swap、Inkintosh、NoahAI、Relay、Ink Cuz、XIAOMEI AGENT、Verio、1337 Remix、Wirelings",
    "当前热度最高：RedSeal（指数 23，10 次提及）",
-   "雷达累计追踪 978 个项目、3306 次有效提及（快照 2027-01-01 21:01）"
+   "雷达累计追踪 979 个项目、3307 次有效提及（快照 2027-01-01 22:20）"
   ]
  }
 }
