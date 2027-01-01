@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2027-01-01T20:38:55+08:00",
+ "generated_at_iso": "2027-01-01T21:01:35+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -43719,7 +43719,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-29T21:00:06+08:00",
@@ -59153,7 +59153,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 6,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-29T20:56:10+08:00",
@@ -61332,7 +61332,7 @@
   {
    "slug": "verio",
    "name": "Verio",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Verio",
    "official_handle": "",
@@ -61365,6 +61365,44 @@
      "url": "https://x.com/yujuhao/status/2138976030744367449"
     }
    ]
+  },
+  {
+   "slug": "1337-remix",
+   "name": "1337 Remix",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/BaseChain",
+   "official_handle": "@BaseChain",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2027-01-01T20:57:36+08:00",
+   "last_seen_iso": "2027-01-01T20:57:36+08:00",
+   "summary": "1337 Remix 新项目首提：BaseChain 推出的比特币铭刻系列，可用生成器自创骷髅形象、选特征与颜色后铭刻到比特币上，供应 1337、免费 mint，系列达到目标后有空投；官方号 @BaseChain，原帖未给 ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@Big_Ohms_"
+    }
+   ],
+   "tags": [
+    "mint",
+    "airdrop",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007721",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@Big_Ohms_",
+     "time": "2027-01-01T20:57:36+08:00",
+     "text_zh": "1337 Remix 新项目首提：BaseChain 推出的比特币铭刻系列，可用生成器自创骷髅形象、选特征与颜色后铭刻到比特币上，供应 1337、免费 mint，系列达到目标后有空投；官方号 @BaseChain，原帖未给 ticker 或 CA。",
+     "text_en": "Been looking at what @BaseChain is cooking with 1337 Remix.\n\nYou get to create your own skull, play around with different traits and colours then have it inscribed on Bitcoin.\n\n- https://ordinals.com/content/33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0\n\n1337 supply, free mint and an airdrop once the collection hits its target.\n\nLooks interesting obviously… \n\nBe there fellas, go play around with the generator also try to get in the X GC.",
+     "url": "https://x.com/Big_Ohms_/status/2138982974402044019"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -61390,9 +61428,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：CRC30、qpeg、BADGER20、AION20、BallerSquad、qBNB、Squid Swap、Inkintosh、NoahAI、Relay、Ink Cuz、XIAOMEI AGENT、Verio",
+   "今日新上站项目：CRC30、qpeg、BADGER20、AION20、BallerSquad、qBNB、Squid Swap、Inkintosh、NoahAI、Relay、Ink Cuz、XIAOMEI AGENT、Verio、1337 Remix",
    "当前热度最高：RedSeal（指数 23，10 次提及）",
-   "雷达累计追踪 977 个项目、3305 次有效提及（快照 2027-01-01 20:38）"
+   "雷达累计追踪 978 个项目、3306 次有效提及（快照 2027-01-01 21:01）"
   ]
  }
 }
