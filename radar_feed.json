@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2027-01-01T12:15:18+08:00",
+ "generated_at_iso": "2027-01-01T12:58:05+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -40601,7 +40601,7 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 17,
+   "score": 14,
    "mentions": 62,
    "authors": 15,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
@@ -43270,7 +43270,7 @@
   {
    "slug": "crc30",
    "name": "CRC30",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=CRC30",
    "official_handle": "",
@@ -60905,7 +60905,7 @@
   {
    "slug": "badger20",
    "name": "BADGER20",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=BADGER20",
    "official_handle": "",
@@ -60943,7 +60943,7 @@
   {
    "slug": "aion20",
    "name": "AION20",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=AION20",
    "official_handle": "",
@@ -60981,7 +60981,7 @@
   {
    "slug": "ballersquad",
    "name": "BallerSquad",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=BallerSquad",
    "official_handle": "",
@@ -61018,7 +61018,7 @@
   {
    "slug": "qbnb",
    "name": "qBNB",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=qBNB",
    "official_handle": "",
@@ -61056,7 +61056,7 @@
   {
    "slug": "squid-swap",
    "name": "Squid Swap",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=Squid%20Swap",
    "official_handle": "",
@@ -61088,6 +61088,43 @@
      "url": "https://x.com/0xdonchuks/status/2138847772157600095"
     }
    ]
+  },
+  {
+   "slug": "inkintosh",
+   "name": "Inkintosh",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Inkintosh",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2027-01-01T12:56:20+08:00",
+   "last_seen_iso": "2027-01-01T12:56:20+08:00",
+   "summary": "Inkintosh 新项目首提：建在 Ink 链上的 Companion NFT 已售罄，持有人可赚费用，铸造已关闭；官方上线 Telegram 机器人追踪 OpenSea 销售，并抽 3 枚 Companion NFT，关注官方号 @Inkintosh、点赞转发、加入 Telegram 群并留言用户名即可参与，72 小时内抽 3 名赢家。原帖未给 ticker 或 CA。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "zsygtbbbbot",
+     "id": "@0xdonchuks"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007578",
+     "who_name": "zsygtbbbbot",
+     "who_id": "@0xdonchuks",
+     "time": "2027-01-01T12:56:20+08:00",
+     "text_zh": "Inkintosh 新项目首提：建在 Ink 链上的 Companion NFT 已售罄，持有人可赚费用，铸造已关闭；官方上线 Telegram 机器人追踪 OpenSea 销售，并抽 3 枚 Companion NFT，关注官方号 @Inkintosh、点赞转发、加入 Telegram 群并留言用户名即可参与，72 小时内抽 3 名赢家。原帖未给 ticker 或 CA。",
+     "text_en": "🚨 SOLD OUT, BUT YOU CAN STILL GET A COMPANION NFT !\n\nWe've built our own @telegram bot to automatically track Inkintosh Companion NFT sales on @opensea, and it's already LIVE ! 🤖\n\nTo celebrate, we're giving away 3 Companion NFTs\n\n🎁 3 Companions. 3 winners.\n\nHow to enter:\n🖥️ Follow @Inkintosh\n🔁 Like & repost\n💜 Join https://t.me/inkintosh\n💬 Drop your Telegram username below.\n\nAlready in our Telegram ? You're eligible too! Just follow the same rules and drop your username. 💜\n\n3 random winners in 72 hours.\n\nMissed the mint ? Here's your second chance to own a fee-earning Companion.\n\nBuilt on @inkonchain. Powered by @otomate_trade.\n\nThe forge is closed. We keep building.\n\nThe machine keeps working. 🖥️⚙️💜",
+     "url": "https://x.com/0xdonchuks/status/2138861859805565158"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -61113,9 +61150,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：CRC30、qpeg、BADGER20、AION20、BallerSquad、qBNB、Squid Swap",
+   "今日新上站项目：CRC30、qpeg、BADGER20、AION20、BallerSquad、qBNB、Squid Swap、Inkintosh",
    "当前热度最高：RedSeal（指数 23，10 次提及）",
-   "雷达累计追踪 971 个项目、3294 次有效提及（快照 2027-01-01 12:15）"
+   "雷达累计追踪 972 个项目、3295 次有效提及（快照 2027-01-01 12:58）"
   ]
  }
 }
