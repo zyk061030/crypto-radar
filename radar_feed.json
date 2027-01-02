@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2027-01-02T17:17:47+08:00",
+ "generated_at_iso": "2027-01-02T19:56:33+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -2378,12 +2378,12 @@
    "official_handle": "@ama_protocol",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 10,
+   "score": 3,
+   "mentions": 11,
    "authors": 4,
    "first_seen_iso": "2026-12-08T12:15:57+08:00",
-   "last_seen_iso": "2026-12-29T12:01:57+08:00",
-   "summary": "Amadeus Protocol 新项目首提：AMA Hub 任务与推荐机制——被邀者质押 AMA 或支付费用时推荐人才有收益、仅注册不计；入口 amahub.ama.one/quests，第一步打开 Wolfie 做价格查询。K ∆F I（@kafisayz）12/08 12:15 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol，卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/10 12:09 第 2 次提及：披露 800 万美元 pre-seed 与 seed 融资及自报运营数据（月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、逾 200 万个 agent），AMA Hub 与 Amadeus Embed 已上线，底层为 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报。累计 2 次提及、1 人提及。Amadeus Protocol 第10次提及（官方号 @ama_protocol）：AMA Hub 圣诞日历礼物的 5000 分奖励只发给做过第二季任务的人，只做过第一季的没有；博主称项目有融资、时隔很久又火起来，但拖的时间很久，无 ticker/CA。",
+   "last_seen_iso": "2027-01-02T17:17:30+08:00",
+   "summary": "Amadeus Protocol 新项目首提：AMA Hub 任务与推荐机制——被邀者质押 AMA 或支付费用时推荐人才有收益、仅注册不计；入口 amahub.ama.one/quests，第一步打开 Wolfie 做价格查询。K ∆F I（@kafisayz）12/08 12:15 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @ama_protocol，卡片链接直链官方号。无 ticker / CA。K ∆F I（@kafisayz）12/10 12:09 第 2 次提及：披露 800 万美元 pre-seed 与 seed 融资及自报运营数据（月活逾 110 万、日活逾 67 万、链上交易逾 3.5 亿笔、逾 200 万个 agent），AMA Hub 与 Amadeus Embed 已上线，底层为 AMD SEV-SNP TEE 硬件证明与 Useful Proof of Work 的 L1，已接入 Base、Solana 与 NEAR Intents，博主提醒数据为项目方自报。累计 2 次提及、1 人提及。Amadeus Protocol 第 11 次提及（官方号 @ama_protocol）：AMA Hub 圣诞日历 1 月 3 日结束，最后一个格子 1 月 3 日北京时间 08:00 开，没领的可领纪念徽章作参与证明；博主称主要送聊天次数和徽章、不是空投积分，不用为它专门交易花钱，1 月 3 日前现货交易积分翻 2 倍、合约翻 2.5 倍。",
    "handles": [
     {
      "name": "K ∆F I",
@@ -2496,6 +2496,15 @@
      "text_zh": "我明白这个 AMA Hub 圣诞日历礼物，怎么出来了的了。\n\n这个做过第二季任务的，开出来的圣诞日历是5000分奖励。\n\n只做过第一季是没有这个奖励的，当时PUA太厉害了，后边第一季结束了，又开始了长达第二季，就做了一部分。谁知道第二季做过的都有这个5000分。\n\n这个项目时隔这么长时间，又火起来了。它有融资，想玩的可以玩一玩。但是确实拖的时间很久。\n\n@ama_protocol",
      "text_en": "",
      "url": "https://x.com/erjie22/status/2137760997079392425"
+    },
+    {
+     "id": "tg-978007912",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2027-01-02T17:17:30+08:00",
+     "text_zh": "这个 ama 的圣诞日历活动截止明天3号就结束了。\n\n没领取的可以领取一个纪念徽章，放在你的账户里，可能以后算作参与过活动的证明吧。\n\n总的来说，这个日历送的主要是聊天次数和徽章，不是空投积分，不用为它专门去交易花钱。\n\n官方原话的意思是：1 月 3 日前现货交易积分翻 2 倍、合约翻 2.5 倍，跟 Wolfie 的免费聊天从每天 20 条涨到 40 条。\n\n日历从 12 月 25 日开始一共 10 天 10 个格子，每个格子后面都有礼物，每天北京时间早上 8 点开一个新格子。\n\n明天早上八点开最后一个格子。\n\n@ama_protocol #AIAgents",
+     "text_en": "",
+     "url": "https://x.com/erjie22/status/2139289966991831464"
     }
    ]
   },
@@ -11353,12 +11362,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 36,
+   "score": 6,
+   "mentions": 37,
    "authors": 19,
    "first_seen_iso": "2026-12-01T00:13:17+08:00",
-   "last_seen_iso": "2026-12-30T23:35:59+08:00",
-   "summary": "流星（@0xliuxing）12/10 15:56 第 27 次提及：汇总首发 meme 规则——配套 MEME-NFT 3000 张（白名单 2500、公开 500）提前 3 天铸造、持 NFT 进 Bonding Curve 优先轮，初始/毕业市值 4.2 万/66.6 万美元，优先与公开轮间隔 1 小时、单钱包限购 0.2%，交易税内盘 10%、毕业后 2% 用于回购销毁与慈善，NFT 铸造收入进托管合约、毕业后每 10 秒 300 美元回购销毁；并重申与 Four 联名 NFT 权益（首发 meme 白名单加 45% LOOP 挖矿权），预注册入口 join.looplabs.meme/zh。机制参数与第 24/25/26 次一致。累计 27 次提及、17 人提及。LOOP 第 26 次提及：yujuhao（@yujuhao）12/10 09:15 汇总 MEME-NFT 铸造、白名单 2500 名额分配与首发 MEME 上线机制并附注册链接求白名单，入口 join.looplabs.meme，评估截止 12 月 15 日；机制参数与第 24/25 次一致。首个 MEME 发射规则：配套 MEME-NFT 共 3000 张（白名单 2500 张、公开 500 张）、铸造价 300 美元、会在 MEME 发射前 3 天开铸，持有 NFT 可参加优先轮；初始市值 42000 美元、毕业市值 666000 美元，优先轮与公开轮间隔 1 小时、曲线阶段每个钱包买入上限 0.2%；曲线阶段交易税 10%、毕业后 2%，税收 20% 与币安慈善一起做社区公益、80% 回购销毁 LOOP；NFT 铸造费全部进入托管合约，MEME 毕业后合约每 10 秒用 300 美元回购并销毁该 MEME 直到用完，首个 MEME 市值到 6600 万美元前不开放下一个 MEME 申请。AKAKAY.eth（@AKAKAY04）12/09 16:59 第 25 次提及：现在注册仍可拿白名单；新增与 Four 合作联名 NFT，权益包括首发 meme 白名单、45% 的 LOOP 挖矿权及 Four 线上线下福利。高风险：LOOP 第36次提及，币胜客称有人打 LOOP 白名单 NFT 多充了钱、提现不了，内置钱包走 Privy 创建，可去 home.privy.io/login 用邮箱登录导出私钥自救（导出私钥极敏感，只认官方域名、切勿向任何人泄露或在陌生页面输入）；白名单 NFT 已打 250 个，他已打一发，称 Four 与 Ave 都有合作；历史官方号 @looplabsmeme，无 ticker/CA。",
+   "last_seen_iso": "2027-01-02T18:50:51+08:00",
+   "summary": "流星（@0xliuxing）12/10 15:56 第 27 次提及：汇总首发 meme 规则——配套 MEME-NFT 3000 张（白名单 2500、公开 500）提前 3 天铸造、持 NFT 进 Bonding Curve 优先轮，初始/毕业市值 4.2 万/66.6 万美元，优先与公开轮间隔 1 小时、单钱包限购 0.2%，交易税内盘 10%、毕业后 2% 用于回购销毁与慈善，NFT 铸造收入进托管合约、毕业后每 10 秒 300 美元回购销毁；并重申与 Four 联名 NFT 权益（首发 meme 白名单加 45% LOOP 挖矿权），预注册入口 join.looplabs.meme/zh。机制参数与第 24/25/26 次一致。累计 27 次提及、17 人提及。LOOP 第 26 次提及：yujuhao（@yujuhao）12/10 09:15 汇总 MEME-NFT 铸造、白名单 2500 名额分配与首发 MEME 上线机制并附注册链接求白名单，入口 join.looplabs.meme，评估截止 12 月 15 日；机制参数与第 24/25 次一致。首个 MEME 发射规则：配套 MEME-NFT 共 3000 张（白名单 2500 张、公开 500 张）、铸造价 300 美元、会在 MEME 发射前 3 天开铸，持有 NFT 可参加优先轮；初始市值 42000 美元、毕业市值 666000 美元，优先轮与公开轮间隔 1 小时、曲线阶段每个钱包买入上限 0.2%；曲线阶段交易税 10%、毕业后 2%，税收 20% 与币安慈善一起做社区公益、80% 回购销毁 LOOP；NFT 铸造费全部进入托管合约，MEME 毕业后合约每 10 秒用 300 美元回购并销毁该 MEME 直到用完，首个 MEME 市值到 6600 万美元前不开放下一个 MEME 申请。AKAKAY.eth（@AKAKAY04）12/09 16:59 第 25 次提及：现在注册仍可拿白名单；新增与 Four 合作联名 NFT，权益包括首发 meme 白名单、45% 的 LOOP 挖矿权及 Four 线上线下福利。LOOP 第 37 次提及：AKAKAY.eth @AKAKAY04 称昨日用脚本打 LOOP 占了 50% 额度仍未打进去，今日额度已重置、继续参与；历史官方号 @looplabsmeme，无 ticker/CA，原帖未给入口。",
    "handles": [
     {
      "name": "zx23884486",
@@ -11439,6 +11448,10 @@
     {
      "name": "0xCarl_",
      "id": "@0xCarl_"
+    },
+    {
+     "name": "AKAKAY.eth",
+     "id": "@AKAKAY04"
     }
    ],
    "tags": [
@@ -11771,6 +11784,15 @@
      "text_zh": "看到有些兄弟说打了loop的NFT多冲了钱，提现不了\n\n他们的内置钱包其实是走的Privy创建，Pumpfun 和hype用的都是这家钱包服务商\n\n去官网用邮箱登录就能导出自己的私钥：home.privy.io/login\n\n以前大家撸毛经常连接邮箱后就创建了内置钱包的大多数都是走这家，没事也可以去查查上面还有没有哪个撸过的项目有钱没提\n\n目前白名单NFT进度打了250个，我塞了一发，four和ave都有合作的项目应该不至于亏钱吧",
      "text_en": "",
      "url": "https://x.com/Feng_btc/status/2138298054038221194"
+    },
+    {
+     "id": "tg-978007935",
+     "who_name": "AKAKAY.eth",
+     "who_id": "@AKAKAY04",
+     "time": "2027-01-02T18:50:51+08:00",
+     "text_zh": "昨天打loop 脚本直接干了50%的额度，最后脚本还没打进去\n\n还好今天重置了 ，继续蹬",
+     "text_en": "",
+     "url": "https://x.com/AKAKAY04/status/2139313459653476571"
     }
    ]
   },
@@ -34795,7 +34817,7 @@
    "official_handle": "@42space",
    "ticker": null,
    "ca": null,
-   "score": 7,
+   "score": 4,
    "mentions": 36,
    "authors": 8,
    "first_seen_iso": "2026-11-09T08:43:39+08:00",
@@ -38570,12 +38592,12 @@
    "official_handle": "@SmartXTerminal",
    "ticker": null,
    "ca": null,
-   "score": 0,
-   "mentions": 34,
+   "score": 3,
+   "mentions": 35,
    "authors": 21,
    "first_seen_iso": "2026-11-07T21:38:47+08:00",
-   "last_seen_iso": "2026-12-25T20:23:06+08:00",
-   "summary": "SmartX（@SmartXTerminal）是 BSC 上瞄准 fomo 的交易终端：创始人 @David_MetaWorld 开着上千万美元的合约，项目拿了 YZi Labs（@yzilabs）的投资，已经第一时间接入最新的 Elysium（@Enter_Elysium），测试即将开放。甜瓜男孩（@_mlnbro）21:38 发帖，体验后觉得相当不错，劝大家测试一开就尽快加入、坐等产品正式上线。XXLB（@xxlb_）11/10 22:09 在「11.10 土狗节目单」第 2 次提及：11/11 SmartX 开内测，YZi Labs 投的多链交易 App，能看别人真实仓位、一键跟单；现在免费排队，排上的先拿内测。melo₿oy｜甜瓜男孩🕊️（@_mlnbro）11/10 22:27 第 3 次提及，长文详解：明天（11/11）就开内测，社交交易 App，Meme、链上美股、BTC、ETH、SOL 都能在里面交易，核心卖点是每个交易员的观点后面都挂着他真实的链上仓位，看到的不再是截图喊单，而是人家到底拿了什么、赚没赚钱，还会按你自己的交易习惯给你匹配风格对得上的交易员，看到信号直接一键跟，不用自己去准备 Gas 和跨链；今年 8 月入选了 YZi Labs 的 EASY Residency 第四季，拿了 YZi Labs 的早期投资，创始人 @David_MetaWorld 剑桥出来的、自己就是交易员出身，前阵子还被币安选进了 The Blockchain 100 的交易员名单；接了 @GoPlusSecurity 做代币安全检测，买之前就能看到貔貅盘、隐藏税这些风险提示，还宣布要上 @Enter_Elysium（Hyperliquid 第一条 L2）；内测期间交易零手续费，名额有限，优先给 waitlist 里的人，还没排上的可以先去 smartx.io 把 waitlist 占上；目前没发币，也没看到任何官方代币信息，外面谁跟你说有 SmartX 预售的别信。每日空投/New Airdrop🪂（@yujuhao）11/11 21:38 第 4 次提及：SmartX 封闭测试正式开启，邀请分批发放、优先从候补等待名单发放，第一波为候补名单前 500 名；登录 App 可领取 USDC 奖励；加入 @SmartXTerminal 社区可获取优先测试资格。frank（@Gunzvzz）11/12 01:40 第 5 次提及：做了交易员类型测试，结果是 “The Alpha Caller”；加入等待名单最高可享 50% 手续费折扣，还能瓜分 10,000 USDT 奖励，入口 smartx.io/waitlist。melo₿oy｜甜瓜男孩🕊️（@_mlnbro）11/13 12:52 第 6 次提及：之前提的 @SmartXTerminal 推出更新了，内测真的开了，候补前 500 的邀请已经发到邮箱，赶紧翻一下，别被丢进垃圾箱了；内测期间交易 0 手续费，用候补邮箱登录就能领 USDC，下一单、提 bug 还有赏金；YZi Labs 投的项目，创始人以前是币安合约前 10 的选手，做的就是跟单，直接看别人真实仓位一键跟；没收到的也别急，Wave 2 马上开，入口在 http://smartx.io，链上交易勤的可以去官方社群冲一下优先资格，币还没发，现在就是最早的那一批。意思是 SmartX 内测正式开启，候补前 500 名邀请已发邮箱（提醒查垃圾箱），Wave 2 马上开，内测 0 手续费、登录领 USDC、提 bug 有赏金，入口 https://smartx.io。frank（@Gunzvzz）11/16 21:58 第 7 次提及（转推）：Wave 2 封闭内测即将开启，候补名单接下来的 1,000 名今晚收到封闭内测邀请，封闭内测期间 0 交易费。Kithe（@kuk47377341）11/16 22:03 第 8 次提及（新提及者）：SmartX Cards（Early Owl Pack）可申请，四个任务（净入金 ≥ 20 USD、交易量 ≥ 100 USD、在 app 发一条观点加一条反馈），目前还有 180 多张，入口 https://owlcards.smartx.io。frank（@Gunzvzz）11/16 22:07 第 9 次提及（转推官方 SmartX Cards 公告）：首发 Early Owl Pack，前 200 名达标者得限量版 Early Owl Card、优先体验新功能与下一批卡片，分享卡片可分 $5,000。卡片入口补上 https://owlcards.smartx.io。Mojito（@Mojito_cx）11/16 22:24 第 10 次提及（新提及者，参与证明）：我是 SmartX 封测前 200 名的早鸟猫头鹰，一只猫头鹰塞给我一张限定版卡牌 #0018（0 / ∞，交易、收集卡牌）。SuperLeo（@Big_Tea_Rice）11/16 22:24 第 11 次提及（新提及者，参与证明，与第 10 次同款不同人、各计一次）：SmartX 内测用户来搞一张早鸟猫头鹰，我是 SmartX 封测前 200 名的早鸟猫头鹰，限定版卡牌 #0022。卡片入口保持 https://owlcards.smartx.io（两条原帖里的分享链接均为个人分享链接，只留在推文原文里）。每日空投（@yujuhao）11/16 22:44 第 12 次提及（参与证明）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0051（0 / ∞，交易、收集卡牌）。泼天的富贵（@Ouh_web1）11/16 22:51 第 13 次提及（新提及者，参与证明，与第 12 次同款不同人、各计一次）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0060。卡片入口保持 https://owlcards.smartx.io（两条原帖里的分享链接均为个人分享链接，只留在推文原文里）。星辰（@xinchne_eth）11/16 23:57 第 14 次提及（新提及者，参与证明）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0118。卡片入口保持 https://owlcards.smartx.io。sanyi.eth 11/17 00:43 第 15 次提及（新提及者）：早鸟卡牌 Early Owl Pack 可领，博主称刚做完、排第 145 名；任务为注册、充 20U 以上、交易量达 100U、写反馈。卡片入口保持 https://owlcards.smartx.io（原帖里的 owlcards.smartx.io/share 是博主个人分享链接，只留在推文原文里，不用作卡片入口）。AKAKAY.eth（@AKAKAY04）11/17 01:44 第 16 次提及（新提及者，参与证明）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0175。卡片入口保持 https://owlcards.smartx.io（原帖里的分享链接是个人分享链接，只留在推文原文里）。二姐（@erjie22）11/17 07:38 第 17 次提及（新提及者）：刚申请 Early Owl Pack（提交中），分享卡片有机会获 5000u，入口 https://owlcards.smartx.io。二姐 11/17 07:45 第 18 次提及：补 Early Owl Pack 细则——分享卡片须带 #SmartXOwlCards & @SmartXTerminal、帖子链接交回活动页参加 5000u 抽奖；前 200 限定卡已领完、之后拿普通卡；反馈被采纳首位另得 50 美元；活动 2026-11-23 16:00 结束。卡片入口保持 https://owlcards.smartx.io（原帖里的分享链接只留在推文原文里）。melo₿oy（@_mlnbro）11/17 09:52 第 19 次提及（参与证明）：晒出封测第 #0249 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io（原帖里的 share 链接是博主个人分享链接，只留在推文原文里，不用作卡片入口）。方源（@aFangYuan）11/17 11:06 第 20 次提及（新提及者，参与证明）：晒出封测第 #0261 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io。克洛伊Chloe（@R0setiger）11/17 11:19 第 21 次提及（新提及者，参与证明）：晒出封测第 #0267 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io（原帖里的 share 链接为博主个人分享链接，只留在推文原文里，不用作卡片入口）。余烬（@EmberCN）11/17 15:37 第 22 次提及（新提及者）：个性化社交交易应用 SmartX 的封闭测试终于开放申请，经常在链上交易的可以去注册个号先；博主已上手交易体验，称 App 交易功能做得挺完善、体验还不错；交易后提交体验反馈会给一张猫头鹰早鸟卡，卡是限量的、发完活动就下线。卡片入口保持 https://owlcards.smartx.io（原帖里的 share 链接为博主个人分享链接，只留在推文原文里，不用作卡片入口）。YeFan 叶凡（@yaoyaogm）11/18 21:00 第 23 次提及（新提及者，参与证明）：晒出 SmartX 封测第 #0555 位早鸟猫头鹰卡牌；完成基础任务还可以参与抽奖。卡片入口保持 https://owlcards.smartx.io（本条原帖里的 share 链接为博主个人分享链接，只留在推文原文里，不用作卡片入口）。鱼泡泡（@yupaopao0）11/20 19:51 第 24 次提及（新提及者，参与证明）：晒出封测第 #0615 位早鸟猫头鹰卡牌，候补 500 名以内，任务清单为下载 app、充值 20 USDT、100U 交易量、发表观点，分享抽 200 位平分 5000 USD，入口 owlcards.smartx.io（个人分享链接只留在推文原文里）。melo₿oy（@_mlnbro）11/20 22:45 第 25 次提及：拆解 SmartX 把 0x 定为首选兑换与跨链通道——0x 是链上成交路由，聚合 370 多个流动性来源，现货路由与跨链同一套接口，SmartX 把下单直接嵌进社交信息流；0x 自 2017 年运营、累计结算超 2000 亿美元。卡片入口保持 https://owlcards.smartx.io。Eli5DeFi（@Eli5defi）11/21 17:00 第 26 次提及（新提及者）：Week 47 盘点再提 SmartX——社交帖子与链上交易合一，交易员资料展示真实持仓与盈亏、可从帖子一键交易、支持法币入金，封闭测试中、测试期零交易费，称获 YZi Labs 支持。Yuyue（@yuyue_chris）第 27 次提及（新提及者，参与证明）：晒出 SmartX 封测第 #0655 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io。第 29 次提及随攒批补入。Mulight 沐光（@Mulight）11/28 20:49 第 30 次提及（新提及者）：宣布已加入 SmartX 成为项目大使，App 即将公开上线。K ∆F I（@kafisayz）11/29 00:45 第 31 次提及（新提及者，参与证明）：宣布已加入 SmartX 成为项目大使。melo₿oy（@_mlnbro）12/01 20:45 第 32 次提及：公测今晚已对所有人开放；交易费对折（meme 1%→0.5%、BTC/ETH 0.1%→0.05%）、SOL gas 与优先费由平台承担，App Store 与 Google Play 均可下载。累计 32 次提及、21 人提及。无 ticker / CA。SmartX 第 34 次提及：圣诞活动 12 月 24 日 21:00 至 1 月 5 日 12:00，每累计买入 100 美元合格交易量抽 1 次盲盒，中奖概率 50%、单次最高 80 美元，官方号 @SmartXTerminal。",
+   "last_seen_iso": "2027-01-02T17:56:43+08:00",
+   "summary": "SmartX（@SmartXTerminal）是 BSC 上瞄准 fomo 的交易终端：创始人 @David_MetaWorld 开着上千万美元的合约，项目拿了 YZi Labs（@yzilabs）的投资，已经第一时间接入最新的 Elysium（@Enter_Elysium），测试即将开放。甜瓜男孩（@_mlnbro）21:38 发帖，体验后觉得相当不错，劝大家测试一开就尽快加入、坐等产品正式上线。XXLB（@xxlb_）11/10 22:09 在「11.10 土狗节目单」第 2 次提及：11/11 SmartX 开内测，YZi Labs 投的多链交易 App，能看别人真实仓位、一键跟单；现在免费排队，排上的先拿内测。melo₿oy｜甜瓜男孩🕊️（@_mlnbro）11/10 22:27 第 3 次提及，长文详解：明天（11/11）就开内测，社交交易 App，Meme、链上美股、BTC、ETH、SOL 都能在里面交易，核心卖点是每个交易员的观点后面都挂着他真实的链上仓位，看到的不再是截图喊单，而是人家到底拿了什么、赚没赚钱，还会按你自己的交易习惯给你匹配风格对得上的交易员，看到信号直接一键跟，不用自己去准备 Gas 和跨链；今年 8 月入选了 YZi Labs 的 EASY Residency 第四季，拿了 YZi Labs 的早期投资，创始人 @David_MetaWorld 剑桥出来的、自己就是交易员出身，前阵子还被币安选进了 The Blockchain 100 的交易员名单；接了 @GoPlusSecurity 做代币安全检测，买之前就能看到貔貅盘、隐藏税这些风险提示，还宣布要上 @Enter_Elysium（Hyperliquid 第一条 L2）；内测期间交易零手续费，名额有限，优先给 waitlist 里的人，还没排上的可以先去 smartx.io 把 waitlist 占上；目前没发币，也没看到任何官方代币信息，外面谁跟你说有 SmartX 预售的别信。每日空投/New Airdrop🪂（@yujuhao）11/11 21:38 第 4 次提及：SmartX 封闭测试正式开启，邀请分批发放、优先从候补等待名单发放，第一波为候补名单前 500 名；登录 App 可领取 USDC 奖励；加入 @SmartXTerminal 社区可获取优先测试资格。frank（@Gunzvzz）11/12 01:40 第 5 次提及：做了交易员类型测试，结果是 “The Alpha Caller”；加入等待名单最高可享 50% 手续费折扣，还能瓜分 10,000 USDT 奖励，入口 smartx.io/waitlist。melo₿oy｜甜瓜男孩🕊️（@_mlnbro）11/13 12:52 第 6 次提及：之前提的 @SmartXTerminal 推出更新了，内测真的开了，候补前 500 的邀请已经发到邮箱，赶紧翻一下，别被丢进垃圾箱了；内测期间交易 0 手续费，用候补邮箱登录就能领 USDC，下一单、提 bug 还有赏金；YZi Labs 投的项目，创始人以前是币安合约前 10 的选手，做的就是跟单，直接看别人真实仓位一键跟；没收到的也别急，Wave 2 马上开，入口在 http://smartx.io，链上交易勤的可以去官方社群冲一下优先资格，币还没发，现在就是最早的那一批。意思是 SmartX 内测正式开启，候补前 500 名邀请已发邮箱（提醒查垃圾箱），Wave 2 马上开，内测 0 手续费、登录领 USDC、提 bug 有赏金，入口 https://smartx.io。frank（@Gunzvzz）11/16 21:58 第 7 次提及（转推）：Wave 2 封闭内测即将开启，候补名单接下来的 1,000 名今晚收到封闭内测邀请，封闭内测期间 0 交易费。Kithe（@kuk47377341）11/16 22:03 第 8 次提及（新提及者）：SmartX Cards（Early Owl Pack）可申请，四个任务（净入金 ≥ 20 USD、交易量 ≥ 100 USD、在 app 发一条观点加一条反馈），目前还有 180 多张，入口 https://owlcards.smartx.io。frank（@Gunzvzz）11/16 22:07 第 9 次提及（转推官方 SmartX Cards 公告）：首发 Early Owl Pack，前 200 名达标者得限量版 Early Owl Card、优先体验新功能与下一批卡片，分享卡片可分 $5,000。卡片入口补上 https://owlcards.smartx.io。Mojito（@Mojito_cx）11/16 22:24 第 10 次提及（新提及者，参与证明）：我是 SmartX 封测前 200 名的早鸟猫头鹰，一只猫头鹰塞给我一张限定版卡牌 #0018（0 / ∞，交易、收集卡牌）。SuperLeo（@Big_Tea_Rice）11/16 22:24 第 11 次提及（新提及者，参与证明，与第 10 次同款不同人、各计一次）：SmartX 内测用户来搞一张早鸟猫头鹰，我是 SmartX 封测前 200 名的早鸟猫头鹰，限定版卡牌 #0022。卡片入口保持 https://owlcards.smartx.io（两条原帖里的分享链接均为个人分享链接，只留在推文原文里）。每日空投（@yujuhao）11/16 22:44 第 12 次提及（参与证明）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0051（0 / ∞，交易、收集卡牌）。泼天的富贵（@Ouh_web1）11/16 22:51 第 13 次提及（新提及者，参与证明，与第 12 次同款不同人、各计一次）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0060。卡片入口保持 https://owlcards.smartx.io（两条原帖里的分享链接均为个人分享链接，只留在推文原文里）。星辰（@xinchne_eth）11/16 23:57 第 14 次提及（新提及者，参与证明）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0118。卡片入口保持 https://owlcards.smartx.io。sanyi.eth 11/17 00:43 第 15 次提及（新提及者）：早鸟卡牌 Early Owl Pack 可领，博主称刚做完、排第 145 名；任务为注册、充 20U 以上、交易量达 100U、写反馈。卡片入口保持 https://owlcards.smartx.io（原帖里的 owlcards.smartx.io/share 是博主个人分享链接，只留在推文原文里，不用作卡片入口）。AKAKAY.eth（@AKAKAY04）11/17 01:44 第 16 次提及（新提及者，参与证明）：晒出 SmartX 封测前 200 名早鸟猫头鹰限定版卡牌 #0175。卡片入口保持 https://owlcards.smartx.io（原帖里的分享链接是个人分享链接，只留在推文原文里）。二姐（@erjie22）11/17 07:38 第 17 次提及（新提及者）：刚申请 Early Owl Pack（提交中），分享卡片有机会获 5000u，入口 https://owlcards.smartx.io。二姐 11/17 07:45 第 18 次提及：补 Early Owl Pack 细则——分享卡片须带 #SmartXOwlCards & @SmartXTerminal、帖子链接交回活动页参加 5000u 抽奖；前 200 限定卡已领完、之后拿普通卡；反馈被采纳首位另得 50 美元；活动 2026-11-23 16:00 结束。卡片入口保持 https://owlcards.smartx.io（原帖里的分享链接只留在推文原文里）。melo₿oy（@_mlnbro）11/17 09:52 第 19 次提及（参与证明）：晒出封测第 #0249 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io（原帖里的 share 链接是博主个人分享链接，只留在推文原文里，不用作卡片入口）。方源（@aFangYuan）11/17 11:06 第 20 次提及（新提及者，参与证明）：晒出封测第 #0261 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io。克洛伊Chloe（@R0setiger）11/17 11:19 第 21 次提及（新提及者，参与证明）：晒出封测第 #0267 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io（原帖里的 share 链接为博主个人分享链接，只留在推文原文里，不用作卡片入口）。余烬（@EmberCN）11/17 15:37 第 22 次提及（新提及者）：个性化社交交易应用 SmartX 的封闭测试终于开放申请，经常在链上交易的可以去注册个号先；博主已上手交易体验，称 App 交易功能做得挺完善、体验还不错；交易后提交体验反馈会给一张猫头鹰早鸟卡，卡是限量的、发完活动就下线。卡片入口保持 https://owlcards.smartx.io（原帖里的 share 链接为博主个人分享链接，只留在推文原文里，不用作卡片入口）。YeFan 叶凡（@yaoyaogm）11/18 21:00 第 23 次提及（新提及者，参与证明）：晒出 SmartX 封测第 #0555 位早鸟猫头鹰卡牌；完成基础任务还可以参与抽奖。卡片入口保持 https://owlcards.smartx.io（本条原帖里的 share 链接为博主个人分享链接，只留在推文原文里，不用作卡片入口）。鱼泡泡（@yupaopao0）11/20 19:51 第 24 次提及（新提及者，参与证明）：晒出封测第 #0615 位早鸟猫头鹰卡牌，候补 500 名以内，任务清单为下载 app、充值 20 USDT、100U 交易量、发表观点，分享抽 200 位平分 5000 USD，入口 owlcards.smartx.io（个人分享链接只留在推文原文里）。melo₿oy（@_mlnbro）11/20 22:45 第 25 次提及：拆解 SmartX 把 0x 定为首选兑换与跨链通道——0x 是链上成交路由，聚合 370 多个流动性来源，现货路由与跨链同一套接口，SmartX 把下单直接嵌进社交信息流；0x 自 2017 年运营、累计结算超 2000 亿美元。卡片入口保持 https://owlcards.smartx.io。Eli5DeFi（@Eli5defi）11/21 17:00 第 26 次提及（新提及者）：Week 47 盘点再提 SmartX——社交帖子与链上交易合一，交易员资料展示真实持仓与盈亏、可从帖子一键交易、支持法币入金，封闭测试中、测试期零交易费，称获 YZi Labs 支持。Yuyue（@yuyue_chris）第 27 次提及（新提及者，参与证明）：晒出 SmartX 封测第 #0655 位早鸟猫头鹰卡牌。卡片入口保持 https://owlcards.smartx.io。第 29 次提及随攒批补入。Mulight 沐光（@Mulight）11/28 20:49 第 30 次提及（新提及者）：宣布已加入 SmartX 成为项目大使，App 即将公开上线。K ∆F I（@kafisayz）11/29 00:45 第 31 次提及（新提及者，参与证明）：宣布已加入 SmartX 成为项目大使。melo₿oy（@_mlnbro）12/01 20:45 第 32 次提及：公测今晚已对所有人开放；交易费对折（meme 1%→0.5%、BTC/ETH 0.1%→0.05%）、SOL gas 与优先费由平台承担，App Store 与 Google Play 均可下载。累计 32 次提及、21 人提及。无 ticker / CA。SmartX 第 35 次提及：新年活动至 1 月 5 日 07:59，在 SmartX 完成 2027 美元交易额可得一份礼物与 2027 限定徽章，所有人可参加；此前因 Relay 跨链服务状况暂停的交易、充值与提现已全部恢复，官方号 @SmartXTerminal。",
    "handles": [
     {
      "name": "_mlnbro",
@@ -38979,6 +39001,15 @@
      "text_zh": "刷交易还能抽 USDC，SmartX 这次圣诞活动适合本来就在买链上 meme 的人顺手参加。\n\nSmartX @SmartXTerminal 的圣诞活动从12月24日晚上9点开到1月5日中午12点。每累计买入100美元合格交易量，就能抽1次圣诞盲盒，中奖概率50%，单次最高80美元。\n\n想多拿几次，可以按这几条来。\n\n1️⃣ 新用户走邀请链接…",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2136437497412677724"
+    },
+    {
+     "id": "tg-978007918",
+     "who_name": "melo₿oy｜甜瓜男孩🕊️",
+     "who_id": "@_mlnbro",
+     "time": "2027-01-02T17:56:43+08:00",
+     "text_zh": "兄弟们，SmartX @SmartXTerminal 的新年福利来了，活动从今天开始，到1月5日早上07:59截止，在 SmartX 完成2027美元的交易额，就能拿到一份礼物和2027限定徽章，所有人都可以参加。\n\n昨天跨链服务 Relay 出了状况，SmartX 也跟着暂停了交易，SmartX 中文官号 @SmartX_Chinese 今天下午宣布交易、充值和提现已经全部恢复。平时本来就要交易 MEME 或者 $BTC 的兄弟，这几天换到 SmartX 上做，顺手就能把这份新年礼物和限定徽章拿到手。\n\n还没注册的可以从我的邀请链接进来，交易手续费立减10%，我这周也打算在 SmartX 上跟着链上信号做几笔，看看能不能顺便把限定徽章拿下😼\nsmartx.io/app?i=_mlnbro https://x.com/SmartXTerminal/status/2139249019516072024",
+     "text_en": "",
+     "url": "https://x.com/_mlnbro/status/2139299838441537832"
     }
    ]
   },
@@ -56628,7 +56659,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 16,
    "authors": 8,
    "first_seen_iso": "2026-12-25T20:09:14+08:00",
@@ -59461,12 +59492,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 18,
-   "mentions": 11,
+   "score": 13,
+   "mentions": 12,
    "authors": 4,
    "first_seen_iso": "2026-12-30T07:02:04+08:00",
-   "last_seen_iso": "2027-01-02T08:56:03+08:00",
-   "summary": "RedSeal 第11次提及：公布 $RSEAL 代币经济，总量 10 亿枚、RGB 上一次性发行不能增发，20% 放进 4,999 个红包里铸造领取；铸造时间和合约 ID 均未公布。官方号 @RedSealBTC，ticker 按历史为 null、无 CA。累计 11 次提及、4 人提及。",
+   "last_seen_iso": "2027-01-02T18:37:11+08:00",
+   "summary": "RedSeal 第 12 次提及：Chuk$ @0xdonchuks 称已封存马年心愿、仅公开封印摘要、mint 时揭晓，并给出 redseal.live/w/83qeftnn 参与链接；官方号 @RedSealBTC，ticker 沿历史 null，原帖未给 CA 与 mint 时间。累计 12 次提及、4 人提及。",
    "handles": [
     {
      "name": "观心☯️",
@@ -59590,6 +59621,15 @@
      "text_zh": "BTC 生态日报 No.094｜1.2\n\n1⃣ $VOX 开领，MASKED 上已能交易 @RGBVOX ⭐⭐⭐⭐\n北京 1/2 00:59 官方宣布开领，760 个钱包可领，合计 200 多万枚 $VOX，交易已在 MASKED 上线。领取过程中别关页面，等币进钱包再走。\n\n2⃣ DarkHorse 空投挖矿中心上线 @RGBHorse ⭐⭐⭐⭐\n北京 1/2 03:02 上线，项目方可以在上面给马蹄铁持有人、指定快照或白名单发空投，也能开持币挖矿池。官方说目前在发的 RGB 代币按现价超过 8 万美元，11 个矿池全满，超过 82% 的领取人选了线性释放。LP 挖矿还没上。\n\n3⃣ DH 在 UniSat 开铸 RGB20 @DiamondHandsRGB ⭐⭐⭐\n北京 1/1 23:27 开铸，总量 2100 万枚，没有团队份额和预售，每个钱包最多 5 万枚。币本身免费，每 1,000 枚要付 1,000 sats 封印费加网络费，铸后 30 天内要用同一个 UniSat 账号接收。UniHexa 上币申请还在排队。\n\n4⃣ $BADGER 销毁 386 万枚，价格继续跌 @BadgerRGB ⭐⭐⭐\n官方把 198.9 万枚没领的创世代币打进销毁地址，加上即时领取自动销毁的部分，合计烧了 386.5 万枚，总量降到 9.96 亿。北京 1/2 05:36 持有人 23,382，价格约 $0.000879，24 小时跌约 12.3%。下一轮销毁在 1/5–1/6 之后。\n\n5⃣ $WIZ 领取结束，UniSat 用户的问题还在处理 @secretwiz_rgb ⭐⭐⭐\n北京 1/1 09:00 截止，官网显示 1,683 个钱包领了 14,451,433 枚，占可领份额 93.0%。官方正在排查用户报告的领取问题，主要涉及 UniSat 钱包用户，MASKED 也在协助处理。\n\n6⃣ UniSat 发了 2027 规划 @unisat_wallet ⭐⭐⭐\n北京 1/1 22:14 发出。一季度先研究抗量子方案会怎么影响用户手里的资产，官方说不用因为这项研究去转移资产。今年还计划逐步支持 Utexo 的桥接版 USDT，并继续做 UniScan 索引、开发者和 AI agent 接口，以及 BRC-20 改进。\n\n📡 雷达\n· RedSeal（@RedSealBTC）：公布 $RSEAL 代币经济，总量 10 亿枚，RGB 上一次性发行不能增发，20% 放进 4,999 个红包里铸造领取。铸造时间和合约 ID 都还没公布。\n· UNSEEN（@UnseenOrdo）：UNSEEN Studio 已开放，北京 12/31 21:07 快照时在 SatSea 持有未挂单 UNSEEN NFT 的人能领船票，投票和提交通过审核的原创设计能攒 Sparks。SatSea：satsea.xyz/?ref=TBUPG\n\n今天就到这~\n#比特币 #BTCFi #BRC20 #Ordinals",
      "text_en": "",
      "url": "https://x.com/8x8x8_x/status/2139163771516211255"
+    },
+    {
+     "id": "tg-978007933",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2027-01-02T18:37:11+08:00",
+     "text_zh": "RedSeal 第 12 次提及：Chuk$ @0xdonchuks 称已封存马年心愿、仅公开封印摘要、mint 时揭晓，并给出 redseal.live/w/83qeftnn 参与链接；官方号 @RedSealBTC，ticker 沿历史 null，原帖未给 CA 与 mint 时间。",
+     "text_en": "I sealed my wish for the Year of the Horse 🧧\n\nOnly the seal is public: 9c1c6f2646…\nI reveal it at mint. Seal yours with @RedSealBTC\n\nhttps://redseal.live/w/83qeftnn",
+     "url": "https://x.com/0xdonchuks/status/2139310025407344851"
     }
    ]
   },
@@ -59687,12 +59727,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 3,
-   "authors": 3,
+   "score": 10,
+   "mentions": 5,
+   "authors": 4,
    "first_seen_iso": "2026-12-30T13:37:23+08:00",
-   "last_seen_iso": "2027-01-02T10:50:38+08:00",
-   "summary": "Wizart 第 3 次提及（聪哥.sats @congge918 拆解帖 4/5）：Ink 无代码 NFT 与代币发射台已上线，官方号 @Wizart_INK，入口 wizartnft.ink，本次发行 700 张动态创世 NFT；2027-01-02 前点赞转发评论留地址或试用平台功能争取白名单，1月4日 03:00 白名单免费铸造，平台发币/发 NFT 约 0.001 ETH，创世 NFT 合约尚未公布。累计 3 次提及、3 人提及。",
+   "last_seen_iso": "2027-01-02T17:59:54+08:00",
+   "summary": "Wizart 第 5 次提及：已发出 203 个白名单名额、约剩 250 个，点赞转发并评论钱包地址、写一篇 Wizart 推文、测试用其 launch 一个 collection 可争取，官方号 @Wizart_INK，无 ticker、CA。累计 5 次提及、4 人提及。",
    "handles": [
     {
      "name": "zsygtbbbbot",
@@ -59705,6 +59745,10 @@
     {
      "name": "聪哥.sats",
      "id": "@congge918"
+    },
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
     }
    ],
    "tags": [
@@ -59740,6 +59784,24 @@
      "text_zh": "今天监控抓到的 5 个精选 Alpha 项目\n\n1⃣项目名称：BlockBond\nX主页： @BlockBondETH \n粉丝数量：8,157\n\n简介：BLOCKBOND 作者 @nikoIaisinclair 用 Ink 真实区块生成的 3D 角色 NFT，共 3,333 个，每个可切换两种形态。1月3日 22:00 开发射台，Blocky 代币 35% 分给 Blocky 持有者、15% 分给 BLOCKBOND 持有者；合约地址尚未公布。\n🔸赛道：全链上 NFT / Launchpad\n🔸链：Ink\n🔸参与方式：1月2日 18:00 前在官网申请免费白名单，或在同一钱包持有 3 张 BLOCKBOND 等待快照；1月2日 22:00 开始铸造。\n🔸入口：blocky.ink/whitelist\n🔸成本：白名单与持仓免费（仅 Gas）；公售价格尚未公布。\n🔸项目评级： 🌟🌟🌟\n\n2⃣项目名称：羊羊得亿\nX主页： @jagerbnb_ \n粉丝数量：7,382\n\n简介：JAGENT 生态首个 Meme 币，官称预售结束后自动加 1 万 USDT 池子，超募部分按比例退回，未满 1 万全退；开盘后买卖各收 3% 税，换成 $JAGENT 分给持仓超 50 USDT 的地址。合约未验源，退款和加池规则尚未核实。\n🔸赛道：Meme / AI Agent 生态发射\n🔸链：BSC\n🔸参与方式：持有 .ai 身份后在官网生成提示词，粘贴至 Binance AI Pro 认购（不要直接向合约转 USDT）；1月3日 20:00 截止预售，1月3日 21:00 开盘。\n🔸入口：jager.live/yydy\n🔸成本：1 USDT 起。\n🔸项目评级： 🌟🌟\n\n3⃣项目名称：qPEG \nX主页： @qpegdotfun\n粉丝数量：2,734\n\n简介：X Layer 上的抗量子图币互换协议，总量 10,000 枚 $qPEG，官称无预售、无团队预留，全部通过联合曲线发行，1 枚 $qPEG 可与 1 张 Quantum Cat NFT 双向互换。团队匿名，合约地址尚未公布。\n🔸赛道：抗量子 / 图币互换\n🔸链：X Layer\n🔸参与方式：1月3日 23:00 开盘后，在官网用 OKB 买卖 $qPEG 或进行图币互换。\n🔸入口：qpeg.fun\n🔸成本：按开盘后的联合曲线价格用 OKB 购买，起始价尚未公布。\n🔸项目评级： 🌟🌟🌟\n\n4⃣项目名称：Wizart\nX主页： @Wizart_INK\n粉丝数量：2,680\n\n简介：Ink 链上无需写代码的 NFT 与代币发射台，已上线可用。本次发行 700 张动态创世 NFT，1月2日截止白名单申请，创世 NFT 合约尚未公布。\n🔸赛道：NFT / 无代码发射台\n🔸链：Ink\n🔸参与方式：1月2日前点赞、转发官推并评论留地址，或在官网试用发币、发 NFT 功能争取白名单；1月4日 03:00 白名单免费铸造。\n🔸入口：wizartnft.ink\n🔸成本：白名单铸造免费；在平台发币或发 NFT 约需 0.001 ETH。\n🔸项目评级： 🌟🌟🌟\n\n5⃣项目名称：Ocean Spark OG\nX主页： @OceanSkyio\n粉丝数量：10,087\n\n简介：多链 NFT 聚合交易平台 OceanSky 的创世合集，总量 2,200 张；付费档不可退款。\n赛道：NFT 平台 / 生态 Pass\n🔸链：Ethereum\n🔸参与方式：先查询地址资格，1月2日 22:00 起在 OpenSea 对应阶段铸造。\n🔸入口：http://opensea.io/collection/oceansparkog\n🔸成本：确定白名单免费，先到先得白名单 0.0025 ETH，公售 0.005 ETH。\n🔸项目评级： 🌟🌟\n\n以上项目为个人监控 Bot 每日抓取筛选后的项目，感兴趣的可以顺手参与下，非广也非任何投资建议，DYOR。",
      "text_en": "",
      "url": "https://x.com/congge918/status/2139192608039784700"
+    },
+    {
+     "id": "tg-978007917",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2027-01-02T17:53:21+08:00",
+     "text_zh": "Wizart 第 4 次提及：Ink 上无代码 NFT 与代币发射台，Genesis NFT 共 700 张、免费 mint，入口 wizartnft.ink/#/wl；白名单可经官方挑选、在 Wizart 发币或发 NFT 系列、或积分榜前 100 名获得，官方号 @Wizart_INK，无 ticker、CA。",
+     "text_en": "NFTs are inevitable btw \n\nLooking forward to @Wizart_INK \n\nWizart is a no code launchpad on Ink where anyone can launch NFTs or coins.\n\nThey’re dropping their Genesis NFT collection, and here are the details:\n\n> 700 supply\n> Free mint\n> Launching on Ink\n\nApply - wizartnft.ink/#/wl\n\nYou can get WL by being handpicked, launching a coin or NFT collection on Wizart, or making the top 100 on the points leaderboard.\n\nI like the artwork already. Plus, I’m curious about what the team has planned for these NFTs since they hinted there’s more to them than just holding.\n\nBe there fellas !",
+     "url": "https://x.com/Big_Ohms_/status/2139298992529838398"
+    },
+    {
+     "id": "tg-978007919",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2027-01-02T17:59:54+08:00",
+     "text_zh": "Wizart 第 5 次提及：已发出 203 个白名单名额、约剩 250 个，点赞转发并评论钱包地址、写一篇 Wizart 推文、测试用其 launch 一个 collection 可争取，官方号 @Wizart_INK，无 ticker、CA。",
+     "text_en": "The book gave away 203 WL spots 🧙‍♂️ It saw launches, reposts, comments and good tweets.\n\nAbout 250 left. Want one?\n\n• Like, repost, comment your wallet address\n• Write a good tweet about Wizart\n• Test Wizart: launch a collection\n\nAre you in? https://t.co/osqatDdPJb\n@inkonchain",
+     "url": "https://x.com/Big_Ohms_/status/2139300637812642298"
     }
    ]
   },
@@ -59937,7 +59999,7 @@
    "official_handle": "",
    "ticker": "$RUSH",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T17:34:18+08:00",
@@ -59974,7 +60036,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T18:06:55+08:00",
@@ -60011,7 +60073,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 0,
    "mentions": 2,
    "authors": 2,
    "first_seen_iso": "2026-12-30T18:12:21+08:00",
@@ -60061,7 +60123,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T18:31:05+08:00",
@@ -60099,7 +60161,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": "0x0ff80bD377b89906Ca4334218E2A22a21AaAF204",
-   "score": 4,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-30T19:32:32+08:00",
@@ -61861,12 +61923,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 2,
-   "authors": 2,
+   "score": 9,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2027-01-02T10:50:38+08:00",
-   "last_seen_iso": "2027-01-02T11:41:08+08:00",
-   "summary": "高风险：羊羊得亿第 2 次提及，预售开场不到两小时 196 个钱包认购超 113000 USDT、超 10000 USDT 底池 11 倍，已达 3 倍开盘档，下一档募满 200000 USDT 对应 4 倍；预售 2027-01-03 20:00 截止、20:00-20:30 发币退多余 USDT、21:00 开交易，买卖各 3% 税换 $JAGENT 每小时分给持仓超 50 USDT 地址；合约已换新地址 0x709dAd49460CcdF28Da05FBCDcDE607896cBA8A9，旧地址 0x7044D713F67c2a1D8623B053E6652b0e9D6DA8A9 作废，两地址尾号同为 A8A9 须核对完整地址，官方号 @jagerbnb_。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2027-01-02T19:17:01+08:00",
+   "summary": "高风险：羊羊得亿第 3 次提及，AKAKAY.eth @AKAKAY04 称 Jager @jagerbnb_ 开新盘、其 AI 分析为四倍开盘并称可打入后秒卖，入口 jager.live/yydy；四倍说法未经核实，历史口径预售 2027-01-03 20:00 截止、21:00 开盘，合约曾更换，参与前须经官方号核对完整合约，勿直接向合约转 USDT。累计 3 次提及、3 人提及。",
    "handles": [
     {
      "name": "聪哥.sats",
@@ -61875,6 +61937,10 @@
     {
      "name": "melo₿oy｜甜瓜男孩🕊️",
      "id": "@_mlnbro"
+    },
+    {
+     "name": "AKAKAY.eth",
+     "id": "@AKAKAY04"
     }
    ],
    "tags": [
@@ -61901,6 +61967,15 @@
      "text_zh": "1月2日 币安 Agent ID 早报⬇️\n\n羊羊得亿预售开场不到两个小时就募到113000 USDT，代币合约在开售前换了新地址，Agent Clash 发完第二轮 $AGC 奖励，BNB Chain 把新 L1 主网定在今年下半年😼\n\n1️⃣ 羊羊得亿预售两小时超募11倍\n\n@jagerbnb_ 的羊羊得亿昨天20:00开始预售，21:41官方公布不到两个小时就有196个钱包认购了超过113000 USDT，是10000 USDT 底池的11倍多，已经达到3倍开盘倍数，下一档是募满200000 USDT 对应的4倍。预售不设上限也不会提前结束，1月3日20:00截止，20:00到20:30自动发放代币并按比例退回多出来的 USDT，21:00开放交易。不管最后募到多少，进池子的都只有10000 USDT，买卖各收取3%的税，全部换成 $JAGENT 每小时分给持仓超过50 USDT 的地址。\n\n2️⃣ 羊羊得亿换了新合约\n\n@jagerbnb_ 昨天18:36发了合约升级通知，羊羊得亿的代币合约换成了0x709dAd49460CcdF28Da05FBCDcDE607896cBA8A9，我昨天早报里写的0x7044D713F67c2a1D8623B053E6652b0e9D6DA8A9是升级前的旧地址。新旧两个地址结尾都是 A8A9，只看尾号分不出来，要核对完整地址，参与方式没有变，还是把官方页面生成的提示词粘贴到 Binance AI Pro 里执行。\n\n3️⃣ Agent Clash 第二轮奖励发完\n\n@PlayAgentClash 今天03:35说平台上的 agent 已经到了3000个，03:39公布第二轮前10名奖励全部发完，一共5000000枚 $AGC ，第1名拿1000000枚，第2名750000枚，第3名625000枚。这一轮同样标注了 @Agentic_coin ，前几天 $AGC 建设者奖励里排第一的也是 Agent Clash。\n\n4️⃣ 42space 晒出2026年成绩单\n\n@42space 今天01:41发了年度回顾，上线 BNB Chain 以来累计交易量超过8.37亿美元，6000个 Agentic Pass 全部卖完，在 @BinanceWallet 里跑了超过23万场 Token Race，还推出了让 AI agent 在42上交易的 Agentic Mining 和42积分，第9周积分目前正在统计。\n\n5️⃣ OWL20 第2期今天上午结束\n\n@NightOwl20_ 昨天12:56宣布 OWL20 第2期开放，这一期每个 Agent ID 只能免费铸造1个，当时这一期715个里铸出了165个，累计铸出486个铭文。第2期每个铭文可以兑换13000000枚 $OWL20 ，比第1期的14000000枚少，官方给的兑换价值是每1000000枚约2.98美元，这一期今天09:57结束，每天的 GM 奖励照常开放。\n\n6️⃣ JESSE、RATS、NS 三个新盘上线\n\n链上追踪账号 @AgentRadarID 昨天又记录了三个 BNB Chain 新盘。JESSE 的免费 OG NFT 铸出68个，总量2000个，每个可以领50000000枚 $JESSE ，1月6日16:26结束；RATS 的免费徽章铸出108个，总量同样2000个，每个领50000000枚 $RATS ，1月8日17:45结束，两个项目都另外开了5000份的 launchpad。NS 的学生卡铸出115张，每张兑换10000000枚 $NS ，地板价约51.64美元，预售1月7日14:00结束。以上是追踪账号的数据，三个项目的官方账号我还没有核实到。\n\n7️⃣ BNB Chain 给新 L1 定了时间表\n\n@BNBCHAIN 昨天20:00公布，新 L1 计划今年一季度上公开测试网、下半年上主网，同时继续给 BSC 扩容和提升性能，具体升级写在2027技术路线图里。一直说自己在新 L1 上做自主 agent 的 @BortOnBsc 昨天20:04也发了一条 Soon 👀 的预告。\n\n8️⃣ 币安钱包暂停 Relay 跨链路径\n\n@BinanceWallet 昨天18:45发布安全提醒，第三方跨链桥 Relay Protocol 出了安全事件，Relay 已经暂停所有链上的服务，恢复时间还没定。币安钱包跨链桥随即暂停了 Relay 提供的路径，并把涉事合约拉进黑名单，钱包用户没法再对这些合约发起新的授权。官方说这次损失的是 Relay 托管合约里的资金，目前没有发现用币安钱包跨链桥的用户有资产损失，之前授权过的可以去币安钱包的授权管理里检查并撤销。\n\n9️⃣ Flap 推出 Hook Tokens\n\n@flapdotsh 12月31日13:15上线了 Hook Tokens 这种新的发币类型，底层接的是 PancakeSwap Infinity 的 Master Hook，创建者用一个 hook 合约就能给代币设定自定义的流动性策略。据 @xxlb_ 整理，首发策略叫 LP-Burn，建池时可以设定固定间隔直接从池子里销毁代币，交易手续费回流加深池子，销毁参数在发币时锁死，LP 永久锁定。\n\n🔟 DragonMarket 争议有了新说法\n\n@AgentDragons09 昨天21:43又发帖，称 @BinanceWallet 已经承认把第6名 DragonMarket 的合约数据算错了，同名的那个参赛项目提交的是无关合约、活跃度很低，奖励已经撤回，但之后拒绝重算排名，先说两个项目都不符合资格，后来给了他们1232分、排在第28名，没有给出 Agent ID 地址、交易笔数和交易量的明细。这些同样是 DragonMarket 单方面的说法，暂时没有看到币安钱包公开回应。\n\n今天上午先看 OWL20 第2期收尾，羊羊得亿能不能在1月3日截止前冲到4倍那一档，要等官方下一次更新募资数字😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance\nhttps://x.com/_mlnbro/status/2138847085055336740",
      "text_en": "",
      "url": "https://x.com/_mlnbro/status/2139205318399910340"
+    },
+    {
+     "id": "tg-978007939",
+     "who_name": "AKAKAY.eth",
+     "who_id": "@AKAKAY04",
+     "time": "2027-01-02T19:17:01+08:00",
+     "text_zh": "之前的币安ai 龙头项目Jager  @jagerbnb_   开新盘子了\n\n要打吗？\n\nAi分析说是四倍开盘\n\n对自己ai比较自信的可以去打+秒卖 直接四倍\n\nhttps://jager.live/yydy",
+     "text_en": "",
+     "url": "https://x.com/AKAKAY04/status/2139320043834142805"
     }
    ]
   },
@@ -62100,7 +62175,7 @@
   {
    "slug": "infini",
    "name": "Infini",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=Infini",
    "official_handle": "",
@@ -62134,22 +62209,59 @@
      "url": "https://x.com/Big_Tea_Rice/status/2139287897501209029"
     }
    ]
+  },
+  {
+   "slug": "mintooor",
+   "name": "Mintooor",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Mintooor",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2027-01-02T19:54:23+08:00",
+   "last_seen_iso": "2027-01-02T19:54:23+08:00",
+   "summary": "Mintooor 新项目首提（Ohms @Big_Ohms_ 转推，官方号 @Mintooor）：用户通过 Mintooor copy-mint 了 Public Domain: 1931，该 mint 为完全公开、无需白名单；帖称 20 次 mint 拿到 140 张 NFT、平均 ROI 410 倍（博主/项目方说法，未经核实）。无 ticker、CA 或入口链接。原帖 https://x.com/Big_Ohms_/status/2139329449040683385 。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
+    }
+   ],
+   "tags": [
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007951",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2027-01-02T19:54:23+08:00",
+     "text_zh": "Mintooor 新项目首提（Ohms @Big_Ohms_ 转推，官方号 @Mintooor）：用户通过 Mintooor copy-mint 了 Public Domain: 1931，该 mint 为完全公开、无需白名单；帖称 20 次 mint 拿到 140 张 NFT、平均 ROI 410 倍（博主/项目方说法，未经核实）。无 ticker、CA 或入口链接。原帖 https://x.com/Big_Ohms_/status/2139329449040683385 。",
+     "text_en": "2027 just started, and Mintooor is already cooking.\n\nUsers copy-minted Public Domain: 1931 through @Mintooor, a fully public mint with no WL required.\n\n20 mints, 140 NFTs secured, and an average ROI of 410x.\n\nA good start to the year. More cooking ahead.",
+     "url": "https://x.com/Big_Ohms_/status/2139329449040683385"
+    }
+   ]
   }
  ],
  "morning_brief": {
   "date": "2027/01/02",
   "top3_focus": [
    {
-    "slug": "redseal",
-    "name": "RedSeal",
-    "archetype": "early · whitelist",
-    "focus_question": "RedSeal 第11次提及：公布 $RSEAL 代币经济，总量 10 亿枚、RGB 上一次性发行不能增发，20% 放进 4,999 个红包里铸造领取；铸造时间和合约 ID 均未公布。"
-   },
-   {
     "slug": "polyester",
     "name": "Polyester",
     "archetype": "testnet · airdrop",
     "focus_question": "Polyester 第 13 次提及：测试网新一轮开奖，可登录 testnet.polyester.com 账户页查看是否中奖，奖品为价值 20 美元的 Solana 代币；博主称本轮感觉比此前更难中奖。"
+   },
+   {
+    "slug": "redseal",
+    "name": "RedSeal",
+    "archetype": "early · whitelist",
+    "focus_question": "RedSeal 第 12 次提及：Chuk$ @0xdonchuks 称已封存马年心愿、仅公开封印摘要、mint 时揭晓，并给出 redseal.live/w/83qeftnn 参与链接；官方号 @RedSealBTC，ticker 沿历史 null，原帖未给 CA 与 mint 时间。"
    },
    {
     "slug": "bullshot",
@@ -62159,9 +62271,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：THE ODDZ、Big Bunch Run、DiamondHandsRGB、ClankBots、BlockBond、羊羊得亿、Ocean Spark OG、LFB、JESSE、RATS、NS、Infini",
-   "当前热度最高：RedSeal（指数 18，11 次提及）",
-   "雷达累计追踪 991 个项目、3341 次有效提及（快照 2027-01-02 17:17）"
+   "今日新上站项目：THE ODDZ、Big Bunch Run、DiamondHandsRGB、ClankBots、BlockBond、羊羊得亿、Ocean Spark OG、LFB、JESSE、RATS、NS、Infini、Mintooor",
+   "当前热度最高：Polyester（指数 15，19 次提及）",
+   "雷达累计追踪 992 个项目、3349 次有效提及（快照 2027-01-02 19:56）"
   ]
  }
 }
