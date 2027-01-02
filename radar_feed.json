@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2027-01-02T20:46:25+08:00",
+ "generated_at_iso": "2027-01-02T22:05:43+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -28992,7 +28992,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 6,
    "first_seen_iso": "2026-11-13T17:56:27+08:00",
@@ -37936,7 +37936,7 @@
    "official_handle": "@primus_labs",
    "ticker": null,
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 59,
    "authors": 19,
    "first_seen_iso": "2026-11-07T22:07:34+08:00",
@@ -55209,12 +55209,12 @@
    "official_handle": "",
    "ticker": "$VECT",
    "ca": "0xb415e2b53bc2ad3623bbbdb1384d70572da1698b",
-   "score": 0,
-   "mentions": 3,
-   "authors": 2,
+   "score": 3,
+   "mentions": 4,
+   "authors": 3,
    "first_seen_iso": "2026-12-23T22:39:35+08:00",
-   "last_seen_iso": "2026-12-27T20:42:21+08:00",
-   "summary": "高风险：VECT 第3次提及，就叫19 转推官方号 @vectdotfun 文章，称平台在 X Layer 上用 ML-DSA-65 抗量子签名签署发射许可、绑定代币参数与 Fair Launch 条款，可在 vect.fun/app/post-quantum 验证发射记录；概念平台高波动，参与发射或交易前须经官方号核对。累计 3 次提及、2 人提及。",
+   "last_seen_iso": "2027-01-02T21:30:01+08:00",
+   "summary": "高风险：VECT 第 4 次提及，聪哥.sats @congge918 称 VECT（官方号 @vectdotfun）即将上线抗量子铭文，协议为固定部署 4 位代号铭文且免费铸造，参与需抗量子钱包，博主称 OKX 钱包将推送抗量子升级并已加监控等上线；原帖未给上线时间与铸造入口，帖中 ethereum 地址未确认为项目 CA 故未记，参与前须经官方号 @vectdotfun 核对入口、勿签不明交易。原帖 https://x.com/congge918/status/2139353516481077395 。累计 4 次提及、3 人提及。",
    "handles": [
     {
      "name": "RK_Rocky",
@@ -55223,13 +55223,18 @@
     {
      "name": "就叫19",
      "id": "@nineteen_888"
+    },
+    {
+     "name": "聪哥.sats",
+     "id": "@congge918"
     }
    ],
    "tags": [
     "CA",
     "early",
     "high-risk",
-    "mechanism"
+    "mechanism",
+    "mint"
    ],
    "tweets": [
     {
@@ -55258,6 +55263,15 @@
      "text_zh": "高风险：VECT 第3次提及，就叫19 转推官方号 @vectdotfun 文章，称平台在 X Layer 上用 ML-DSA-65 抗量子签名签署发射许可、绑定代币参数与 Fair Launch 条款，可在 vect.fun/app/post-quantum 验证发射记录；概念平台高波动，参与发射或交易前须经官方号核对。",
      "text_en": "https://x.com/i/article/2137083046008377344",
      "url": "https://x.com/nineteen_888/status/2137167195432239439"
+    },
+    {
+     "id": "tg-978007979",
+     "who_name": "聪哥.sats",
+     "who_id": "@congge918",
+     "time": "2027-01-02T21:30:01+08:00",
+     "text_zh": "X Layer 这波抗量子叙事出圈的龙头币是 $量子猫。\n\n而量子猫是在 @vectdotfun 发射台出来的。\n\n接下来重点盯一下 VECT 即将上线的抗量子铭文。\n\n协议是固定部署 4 位代号铭文且免费铸造，所以首个铭文抢到肯定能赚。\n\n而且 VECT  还和 @Ignixbot  合作了，后者发射了宝拉、Starlink 等多个热门代币。\n\n这俩平台合作应该也会搞事情，重点关注下。\n\nOKX 钱包接下来很快就会推送抗量子钱包升级，记得第一时间升级下并准备好 ethereum:0x75231f58b43240c9718dd58b4967c5114342a86c ，因为抗量子铭文需要用抗量子钱包参与。\n\n我已经加上监控了，坐等正式上线。",
+     "text_en": "",
+     "url": "https://x.com/congge918/status/2139353516481077395"
     }
    ]
   },
@@ -60395,7 +60409,7 @@
    "official_handle": "@Hashheadss",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T21:27:09+08:00",
@@ -62259,22 +62273,26 @@
   {
    "slug": "g00z",
    "name": "g00z",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=g00z",
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2027-01-02T20:38:46+08:00",
-   "last_seen_iso": "2027-01-02T20:38:46+08:00",
-   "summary": "g00z 新项目首提（Ohms @Big_Ohms_）：官方号 @g00z_NFT，总量 3500 张、免费 mint，博主称有 GTD 名额可抽，要求点赞、关注并互动置顶帖后在评论区留钱包地址；原帖未给 ticker、CA、铸造入口与时间，留地址前须经官方号 @g00z_NFT 核对，勿向私信交助记词。原帖 https://x.com/Big_Ohms_/status/2139340623698092186 。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2027-01-02T21:07:18+08:00",
+   "summary": "g00z 第 2 次提及（indak88 @indak88 原帖，lightdyk 转推）：官方号 @g00z_NFT，帖称免费 mint，要求尽快留钱包地址并转发；原帖未给 ticker、CA、铸造入口与时间，留地址前须经官方号 @g00z_NFT 核对，勿向私信交助记词。原帖 https://x.com/indak88/status/2139347797929517453 。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "Ohms",
      "id": "@Big_Ohms_"
+    },
+    {
+     "name": "lightdyk",
+     "id": "@indak88"
     }
    ],
    "tags": [
@@ -62291,6 +62309,53 @@
      "text_zh": "g00z 新项目首提（Ohms @Big_Ohms_）：官方号 @g00z_NFT，总量 3500 张、免费 mint，博主称有 GTD 名额可抽，要求点赞、关注并互动置顶帖后在评论区留钱包地址；原帖未给 ticker、CA、铸造入口与时间，留地址前须经官方号 @g00z_NFT 核对，勿向私信交助记词。原帖 https://x.com/Big_Ohms_/status/2139340623698092186 。",
      "text_en": "Got some @g00z_NFT gtd spots to raffle \n\n3,500 supply, Free mint \n\nlike, follow and engage their pinned tweet \n\ndrop wallet address below 👇",
      "url": "https://x.com/Big_Ohms_/status/2139340623698092186"
+    },
+    {
+     "id": "tg-978007973",
+     "who_name": "lightdyk",
+     "who_id": "@indak88",
+     "time": "2027-01-02T21:07:18+08:00",
+     "text_zh": "g00z 第 2 次提及（indak88 @indak88 原帖，lightdyk 转推）：官方号 @g00z_NFT，帖称免费 mint，要求尽快留钱包地址并转发；原帖未给 ticker、CA、铸造入口与时间，留地址前须经官方号 @g00z_NFT 核对，勿向私信交助记词。原帖 https://x.com/indak88/status/2139347797929517453 。",
+     "text_en": "Free mint For @g00z_NFT \n\nGive me your wallet asappp\n+ RT",
+     "url": "https://x.com/indak88/status/2139347797929517453"
+    }
+   ]
+  },
+  {
+   "slug": "culture-punks",
+   "name": "Culture Punks",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Culture%20Punks",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2027-01-02T22:01:19+08:00",
+   "last_seen_iso": "2027-01-02T22:01:19+08:00",
+   "summary": "Culture Punks 新项目首提：Ohms @Big_Ohms_ 介绍官方号 @culturepunksHQ 将把 10,000 位历史最具影响力人物做成 24x24 像素 Punk NFT，每枚均为 1/1、共 6 个等级且仅 24 个 Icons，mint 完全免费只付 gas 并带真人验证防机器人，定于 1 月 6 日 17:00 UTC 开铸（北京时间 1 月 7 日 01:00）；原帖未给 ticker、CA 与 mint 入口，参与前须经官方号 @culturepunksHQ 核对入口。原帖 https://x.com/Big_Ohms_/status/2139361396500406273 。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "Ohms",
+     "id": "@Big_Ohms_"
+    }
+   ],
+   "tags": [
+    "mint",
+    "mechanism",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007984",
+     "who_name": "Ohms",
+     "who_id": "@Big_Ohms_",
+     "time": "2027-01-02T22:01:19+08:00",
+     "text_zh": "Culture Punks 新项目首提：Ohms @Big_Ohms_ 介绍官方号 @culturepunksHQ 将把 10,000 位历史最具影响力人物做成 24x24 像素 Punk NFT，每枚均为 1/1、共 6 个等级且仅 24 个 Icons，mint 完全免费只付 gas 并带真人验证防机器人，定于 1 月 6 日 17:00 UTC 开铸（北京时间 1 月 7 日 01:00）；原帖未给 ticker、CA 与 mint 入口，参与前须经官方号 @culturepunksHQ 核对入口。原帖 https://x.com/Big_Ohms_/status/2139361396500406273 。",
+     "text_en": ">> @culturepunksHQ is bringing 10,000 of the most influential people of all time to life as 24x24 pixel punks.\n\nEvery punk is a 1/1, with 6 ranks and only 24 Icons.\n\nMint is completely free, just pay gas. They’ve also built in human verification to keep bots out.\n\nMint opens January 6th at 17:00 UTC.\n\nKeep an eye on this fellas.. https://x.com/culturepunkshq/status/2139037087428939799/video/1?9W=UHIUqModfStX_aVu3V4&s=46",
+     "url": "https://x.com/Big_Ohms_/status/2139361396500406273"
     }
    ]
   }
@@ -62318,9 +62383,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：THE ODDZ、Big Bunch Run、DiamondHandsRGB、ClankBots、BlockBond、羊羊得亿、Ocean Spark OG、LFB、JESSE、RATS、NS、Infini、Mintooor、g00z",
+   "今日新上站项目：THE ODDZ、Big Bunch Run、DiamondHandsRGB、ClankBots、BlockBond、羊羊得亿、Ocean Spark OG、LFB、JESSE、RATS、NS、Infini、Mintooor、g00z、Culture Punks",
    "当前热度最高：Polyester（指数 15，19 次提及）",
-   "雷达累计追踪 993 个项目、3351 次有效提及（快照 2027-01-02 20:46）"
+   "雷达累计追踪 994 个项目、3354 次有效提及（快照 2027-01-02 22:05）"
   ]
  }
 }
