@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2027-01-02T09:18:22+08:00",
+ "generated_at_iso": "2027-01-02T10:50:20+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -29624,7 +29624,7 @@
    "official_handle": "@3janexyz",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-11-13T10:12:59+08:00",
@@ -40668,7 +40668,7 @@
    "official_handle": "@RGBHorse",
    "ticker": null,
    "ca": null,
-   "score": 8,
+   "score": 7,
    "mentions": 63,
    "authors": 15,
    "first_seen_iso": "2026-11-07T10:11:41+08:00",
@@ -52836,7 +52836,7 @@
    "official_handle": "@BadgerRGB",
    "ticker": null,
    "ca": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
-   "score": 7,
+   "score": 4,
    "mentions": 27,
    "authors": 12,
    "first_seen_iso": "2026-12-22T20:00:43+08:00",
@@ -59229,7 +59229,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 2,
    "first_seen_iso": "2026-12-29T20:56:10+08:00",
@@ -61643,7 +61643,7 @@
   {
    "slug": "diamondhandsrgb",
    "name": "DiamondHandsRGB",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=DiamondHandsRGB",
    "official_handle": "",
@@ -61677,6 +61677,44 @@
      "url": "https://x.com/8x8x8_x/status/2139163771516211255"
     }
    ]
+  },
+  {
+   "slug": "clankbots",
+   "name": "ClankBots",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=ClankBots",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2027-01-02T10:43:58+08:00",
+   "last_seen_iso": "2027-01-02T10:43:58+08:00",
+   "summary": "ClankBots 新项目首提：ship mint 再放 5 个 Guaranteed 白名单名额，关注官方号 @ClankBots、点赞转发并回复 Ink 钱包地址参与抽选，2027-01-02 16:00 北京时间截止，Guaranteed 阶段 21:00 北京时间开启。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "二姐",
+     "id": "@erjie22"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007842",
+     "who_name": "二姐",
+     "who_id": "@erjie22",
+     "time": "2027-01-02T10:43:58+08:00",
+     "text_zh": "ClankBots 新项目首提：ship mint 再放 5 个 Guaranteed 白名单名额，关注官方号 @ClankBots、点赞转发并回复 Ink 钱包地址参与抽选，2027-01-02 16:00 北京时间截止，Guaranteed 阶段 21:00 北京时间开启。",
+     "text_en": "🚀 5 more Guaranteed spots for the ship mint\n\nTo enter:\n1️⃣ Follow @ClankBots \n2️⃣ Like and RT this post\n3️⃣ Reply with your Ink wallet address\n\n5 winners drawn at random. Entries close Sat Jan 2, 08:00 UTC, before the Guaranteed stage opens at 13:00 UTC.",
+     "url": "https://x.com/erjie22/status/2139190932897734802"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -61702,9 +61740,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：THE ODDZ、Big Bunch Run、DiamondHandsRGB",
+   "今日新上站项目：THE ODDZ、Big Bunch Run、DiamondHandsRGB、ClankBots",
    "当前热度最高：RedSeal（指数 23，11 次提及）",
-   "雷达累计追踪 982 个项目、3322 次有效提及（快照 2027-01-02 09:18）"
+   "雷达累计追踪 983 个项目、3323 次有效提及（快照 2027-01-02 10:50）"
   ]
  }
 }
