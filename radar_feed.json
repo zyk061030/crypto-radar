@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2027-01-02T10:50:20+08:00",
+ "generated_at_iso": "2027-01-02T10:57:55+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -59638,12 +59638,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 6,
-   "mentions": 2,
-   "authors": 2,
+   "score": 9,
+   "mentions": 3,
+   "authors": 3,
    "first_seen_iso": "2026-12-30T13:37:23+08:00",
-   "last_seen_iso": "2027-01-02T08:53:02+08:00",
-   "summary": "Wizart 第 2 次提及：已发出 203 个白名单名额、约剩 250 个，点赞转发并评论钱包地址、写一篇 Wizart 推文、测试用其 launch 一个 collection 可争取；首提称白名单 1 月 2 日截止、1 月 3 日开铸，官方号 @Wizart_INK，无 ticker、CA。累计 2 次提及、2 人提及。",
+   "last_seen_iso": "2027-01-02T10:50:38+08:00",
+   "summary": "Wizart 第 3 次提及（聪哥.sats @congge918 拆解帖 4/5）：Ink 无代码 NFT 与代币发射台已上线，官方号 @Wizart_INK，入口 wizartnft.ink，本次发行 700 张动态创世 NFT；2027-01-02 前点赞转发评论留地址或试用平台功能争取白名单，1月4日 03:00 白名单免费铸造，平台发币/发 NFT 约 0.001 ETH，创世 NFT 合约尚未公布。累计 3 次提及、3 人提及。",
    "handles": [
     {
      "name": "zsygtbbbbot",
@@ -59652,6 +59652,10 @@
     {
      "name": "Chuk$",
      "id": "@0xdonchuks"
+    },
+    {
+     "name": "聪哥.sats",
+     "id": "@congge918"
     }
    ],
    "tags": [
@@ -59678,6 +59682,15 @@
      "text_zh": "Wizart 第 2 次提及：已发出 203 个白名单名额、约剩 250 个，点赞转发并评论钱包地址、写一篇 Wizart 推文、测试用其 launch 一个 collection 可争取；首提称白名单 1 月 2 日截止、1 月 3 日开铸，官方号 @Wizart_INK，无 ticker、CA。",
      "text_en": "The book gave away 203 WL spots 🧙‍♂️ It saw launches, reposts, comments and good tweets.\n\nAbout 250 left. Want one?\n\n• Like, repost, comment your wallet address\n• Write a good tweet about Wizart\n• Test Wizart: launch a collection\n\nAre you in? https://t.co/osqatDdPJb\n@inkonchain",
      "url": "https://x.com/0xdonchuks/status/2139163015081832853"
+    },
+    {
+     "id": "tg-978007844",
+     "who_name": "聪哥.sats",
+     "who_id": "@congge918",
+     "time": "2027-01-02T10:50:38+08:00",
+     "text_zh": "今天监控抓到的 5 个精选 Alpha 项目\n\n1⃣项目名称：BlockBond\nX主页： @BlockBondETH \n粉丝数量：8,157\n\n简介：BLOCKBOND 作者 @nikoIaisinclair 用 Ink 真实区块生成的 3D 角色 NFT，共 3,333 个，每个可切换两种形态。1月3日 22:00 开发射台，Blocky 代币 35% 分给 Blocky 持有者、15% 分给 BLOCKBOND 持有者；合约地址尚未公布。\n🔸赛道：全链上 NFT / Launchpad\n🔸链：Ink\n🔸参与方式：1月2日 18:00 前在官网申请免费白名单，或在同一钱包持有 3 张 BLOCKBOND 等待快照；1月2日 22:00 开始铸造。\n🔸入口：blocky.ink/whitelist\n🔸成本：白名单与持仓免费（仅 Gas）；公售价格尚未公布。\n🔸项目评级： 🌟🌟🌟\n\n2⃣项目名称：羊羊得亿\nX主页： @jagerbnb_ \n粉丝数量：7,382\n\n简介：JAGENT 生态首个 Meme 币，官称预售结束后自动加 1 万 USDT 池子，超募部分按比例退回，未满 1 万全退；开盘后买卖各收 3% 税，换成 $JAGENT 分给持仓超 50 USDT 的地址。合约未验源，退款和加池规则尚未核实。\n🔸赛道：Meme / AI Agent 生态发射\n🔸链：BSC\n🔸参与方式：持有 .ai 身份后在官网生成提示词，粘贴至 Binance AI Pro 认购（不要直接向合约转 USDT）；1月3日 20:00 截止预售，1月3日 21:00 开盘。\n🔸入口：jager.live/yydy\n🔸成本：1 USDT 起。\n🔸项目评级： 🌟🌟\n\n3⃣项目名称：qPEG \nX主页： @qpegdotfun\n粉丝数量：2,734\n\n简介：X Layer 上的抗量子图币互换协议，总量 10,000 枚 $qPEG，官称无预售、无团队预留，全部通过联合曲线发行，1 枚 $qPEG 可与 1 张 Quantum Cat NFT 双向互换。团队匿名，合约地址尚未公布。\n🔸赛道：抗量子 / 图币互换\n🔸链：X Layer\n🔸参与方式：1月3日 23:00 开盘后，在官网用 OKB 买卖 $qPEG 或进行图币互换。\n🔸入口：qpeg.fun\n🔸成本：按开盘后的联合曲线价格用 OKB 购买，起始价尚未公布。\n🔸项目评级： 🌟🌟🌟\n\n4⃣项目名称：Wizart\nX主页： @Wizart_INK\n粉丝数量：2,680\n\n简介：Ink 链上无需写代码的 NFT 与代币发射台，已上线可用。本次发行 700 张动态创世 NFT，1月2日截止白名单申请，创世 NFT 合约尚未公布。\n🔸赛道：NFT / 无代码发射台\n🔸链：Ink\n🔸参与方式：1月2日前点赞、转发官推并评论留地址，或在官网试用发币、发 NFT 功能争取白名单；1月4日 03:00 白名单免费铸造。\n🔸入口：wizartnft.ink\n🔸成本：白名单铸造免费；在平台发币或发 NFT 约需 0.001 ETH。\n🔸项目评级： 🌟🌟🌟\n\n5⃣项目名称：Ocean Spark OG\nX主页： @OceanSkyio\n粉丝数量：10,087\n\n简介：多链 NFT 聚合交易平台 OceanSky 的创世合集，总量 2,200 张；付费档不可退款。\n赛道：NFT 平台 / 生态 Pass\n🔸链：Ethereum\n🔸参与方式：先查询地址资格，1月2日 22:00 起在 OpenSea 对应阶段铸造。\n🔸入口：http://opensea.io/collection/oceansparkog\n🔸成本：确定白名单免费，先到先得白名单 0.0025 ETH，公售 0.005 ETH。\n🔸项目评级： 🌟🌟\n\n以上项目为个人监控 Bot 每日抓取筛选后的项目，感兴趣的可以顺手参与下，非广也非任何投资建议，DYOR。",
+     "text_en": "",
+     "url": "https://x.com/congge918/status/2139192608039784700"
     }
    ]
   },
@@ -61012,22 +61025,27 @@
    "high_risk": false,
    "url": "https://x.com/search?q=qpeg",
    "official_handle": "",
-   "ticker": null,
+   "ticker": "$qPEG",
    "ca": null,
-   "score": 3,
-   "mentions": 1,
-   "authors": 1,
+   "score": 6,
+   "mentions": 2,
+   "authors": 2,
    "first_seen_iso": "2027-01-01T02:54:38+08:00",
-   "last_seen_iso": "2027-01-01T02:54:38+08:00",
-   "summary": "qpeg（qpeg.fun，官方号 @qpegdotfun）新项目首提，博主称活动不到 10 分钟结束；原帖未给 ticker、CA 或机制细节，参与前先经官方号核对。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2027-01-02T10:50:38+08:00",
+   "summary": "qpeg 第 2 次提及（聪哥.sats @congge918 拆解帖 3/5）：X Layer 抗量子图币互换协议，官方号 @qpegdotfun，入口 qpeg.fun，总量 10,000 枚 $qPEG，官称无预售、无团队预留、全走联合曲线，1 枚 $qPEG 可与 1 张 Quantum Cat NFT 双向互换；2027-01-03 23:00 开盘后用 OKB 买卖或互换，团队匿名、合约尚未公布。累计 2 次提及、2 人提及。",
    "handles": [
     {
      "name": "Ohms",
      "id": "@Big_Ohms_"
+    },
+    {
+     "name": "聪哥.sats",
+     "id": "@congge918"
     }
    ],
    "tags": [
-    "early"
+    "early",
+    "mechanism"
    ],
    "tweets": [
     {
@@ -61038,6 +61056,15 @@
      "text_zh": "qpeg（qpeg.fun，官方号 @qpegdotfun）新项目首提，博主称活动不到 10 分钟结束；原帖未给 ticker、CA 或机制细节，参与前先经官方号核对。",
      "text_en": "Do this for fun \n\n- https://qpeg.fun @qpegdotfun \n\nEnds in less than 10 minutes",
      "url": "https://x.com/Big_Ohms_/status/2138710435264070093"
+    },
+    {
+     "id": "tg-978007844",
+     "who_name": "聪哥.sats",
+     "who_id": "@congge918",
+     "time": "2027-01-02T10:50:38+08:00",
+     "text_zh": "今天监控抓到的 5 个精选 Alpha 项目\n\n1⃣项目名称：BlockBond\nX主页： @BlockBondETH \n粉丝数量：8,157\n\n简介：BLOCKBOND 作者 @nikoIaisinclair 用 Ink 真实区块生成的 3D 角色 NFT，共 3,333 个，每个可切换两种形态。1月3日 22:00 开发射台，Blocky 代币 35% 分给 Blocky 持有者、15% 分给 BLOCKBOND 持有者；合约地址尚未公布。\n🔸赛道：全链上 NFT / Launchpad\n🔸链：Ink\n🔸参与方式：1月2日 18:00 前在官网申请免费白名单，或在同一钱包持有 3 张 BLOCKBOND 等待快照；1月2日 22:00 开始铸造。\n🔸入口：blocky.ink/whitelist\n🔸成本：白名单与持仓免费（仅 Gas）；公售价格尚未公布。\n🔸项目评级： 🌟🌟🌟\n\n2⃣项目名称：羊羊得亿\nX主页： @jagerbnb_ \n粉丝数量：7,382\n\n简介：JAGENT 生态首个 Meme 币，官称预售结束后自动加 1 万 USDT 池子，超募部分按比例退回，未满 1 万全退；开盘后买卖各收 3% 税，换成 $JAGENT 分给持仓超 50 USDT 的地址。合约未验源，退款和加池规则尚未核实。\n🔸赛道：Meme / AI Agent 生态发射\n🔸链：BSC\n🔸参与方式：持有 .ai 身份后在官网生成提示词，粘贴至 Binance AI Pro 认购（不要直接向合约转 USDT）；1月3日 20:00 截止预售，1月3日 21:00 开盘。\n🔸入口：jager.live/yydy\n🔸成本：1 USDT 起。\n🔸项目评级： 🌟🌟\n\n3⃣项目名称：qPEG \nX主页： @qpegdotfun\n粉丝数量：2,734\n\n简介：X Layer 上的抗量子图币互换协议，总量 10,000 枚 $qPEG，官称无预售、无团队预留，全部通过联合曲线发行，1 枚 $qPEG 可与 1 张 Quantum Cat NFT 双向互换。团队匿名，合约地址尚未公布。\n🔸赛道：抗量子 / 图币互换\n🔸链：X Layer\n🔸参与方式：1月3日 23:00 开盘后，在官网用 OKB 买卖 $qPEG 或进行图币互换。\n🔸入口：qpeg.fun\n🔸成本：按开盘后的联合曲线价格用 OKB 购买，起始价尚未公布。\n🔸项目评级： 🌟🌟🌟\n\n4⃣项目名称：Wizart\nX主页： @Wizart_INK\n粉丝数量：2,680\n\n简介：Ink 链上无需写代码的 NFT 与代币发射台，已上线可用。本次发行 700 张动态创世 NFT，1月2日截止白名单申请，创世 NFT 合约尚未公布。\n🔸赛道：NFT / 无代码发射台\n🔸链：Ink\n🔸参与方式：1月2日前点赞、转发官推并评论留地址，或在官网试用发币、发 NFT 功能争取白名单；1月4日 03:00 白名单免费铸造。\n🔸入口：wizartnft.ink\n🔸成本：白名单铸造免费；在平台发币或发 NFT 约需 0.001 ETH。\n🔸项目评级： 🌟🌟🌟\n\n5⃣项目名称：Ocean Spark OG\nX主页： @OceanSkyio\n粉丝数量：10,087\n\n简介：多链 NFT 聚合交易平台 OceanSky 的创世合集，总量 2,200 张；付费档不可退款。\n赛道：NFT 平台 / 生态 Pass\n🔸链：Ethereum\n🔸参与方式：先查询地址资格，1月2日 22:00 起在 OpenSea 对应阶段铸造。\n🔸入口：http://opensea.io/collection/oceansparkog\n🔸成本：确定白名单免费，先到先得白名单 0.0025 ETH，公售 0.005 ETH。\n🔸项目评级： 🌟🌟\n\n以上项目为个人监控 Bot 每日抓取筛选后的项目，感兴趣的可以顺手参与下，非广也非任何投资建议，DYOR。",
+     "text_en": "",
+     "url": "https://x.com/congge918/status/2139192608039784700"
     }
    ]
   },
@@ -61681,7 +61708,7 @@
   {
    "slug": "clankbots",
    "name": "ClankBots",
-   "is_new": true,
+   "is_new": false,
    "high_risk": false,
    "url": "https://x.com/search?q=ClankBots",
    "official_handle": "",
@@ -61715,6 +61742,120 @@
      "url": "https://x.com/erjie22/status/2139190932897734802"
     }
    ]
+  },
+  {
+   "slug": "blockbond",
+   "name": "BlockBond",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=BlockBond",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2027-01-02T10:50:38+08:00",
+   "last_seen_iso": "2027-01-02T10:50:38+08:00",
+   "summary": "BlockBond 新项目首提（聪哥.sats @congge918 拆解帖 1/5）：Ink 真实区块生成的 3D 角色 NFT 共 3,333 个、可切换两种形态，官方号 @BlockBondETH；2027-01-02 18:00 前在 blocky.ink/whitelist 申请免费白名单或持 3 张 BLOCKBOND 等快照，22:00 开始铸造，1月3日 22:00 开发射台，Blocky 代币 35% 分给 Blocky 持有者、15% 分给 BLOCKBOND 持有者，合约尚未公布。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "聪哥.sats",
+     "id": "@congge918"
+    }
+   ],
+   "tags": [
+    "whitelist",
+    "mint",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007844",
+     "who_name": "聪哥.sats",
+     "who_id": "@congge918",
+     "time": "2027-01-02T10:50:38+08:00",
+     "text_zh": "今天监控抓到的 5 个精选 Alpha 项目\n\n1⃣项目名称：BlockBond\nX主页： @BlockBondETH \n粉丝数量：8,157\n\n简介：BLOCKBOND 作者 @nikoIaisinclair 用 Ink 真实区块生成的 3D 角色 NFT，共 3,333 个，每个可切换两种形态。1月3日 22:00 开发射台，Blocky 代币 35% 分给 Blocky 持有者、15% 分给 BLOCKBOND 持有者；合约地址尚未公布。\n🔸赛道：全链上 NFT / Launchpad\n🔸链：Ink\n🔸参与方式：1月2日 18:00 前在官网申请免费白名单，或在同一钱包持有 3 张 BLOCKBOND 等待快照；1月2日 22:00 开始铸造。\n🔸入口：blocky.ink/whitelist\n🔸成本：白名单与持仓免费（仅 Gas）；公售价格尚未公布。\n🔸项目评级： 🌟🌟🌟\n\n2⃣项目名称：羊羊得亿\nX主页： @jagerbnb_ \n粉丝数量：7,382\n\n简介：JAGENT 生态首个 Meme 币，官称预售结束后自动加 1 万 USDT 池子，超募部分按比例退回，未满 1 万全退；开盘后买卖各收 3% 税，换成 $JAGENT 分给持仓超 50 USDT 的地址。合约未验源，退款和加池规则尚未核实。\n🔸赛道：Meme / AI Agent 生态发射\n🔸链：BSC\n🔸参与方式：持有 .ai 身份后在官网生成提示词，粘贴至 Binance AI Pro 认购（不要直接向合约转 USDT）；1月3日 20:00 截止预售，1月3日 21:00 开盘。\n🔸入口：jager.live/yydy\n🔸成本：1 USDT 起。\n🔸项目评级： 🌟🌟\n\n3⃣项目名称：qPEG \nX主页： @qpegdotfun\n粉丝数量：2,734\n\n简介：X Layer 上的抗量子图币互换协议，总量 10,000 枚 $qPEG，官称无预售、无团队预留，全部通过联合曲线发行，1 枚 $qPEG 可与 1 张 Quantum Cat NFT 双向互换。团队匿名，合约地址尚未公布。\n🔸赛道：抗量子 / 图币互换\n🔸链：X Layer\n🔸参与方式：1月3日 23:00 开盘后，在官网用 OKB 买卖 $qPEG 或进行图币互换。\n🔸入口：qpeg.fun\n🔸成本：按开盘后的联合曲线价格用 OKB 购买，起始价尚未公布。\n🔸项目评级： 🌟🌟🌟\n\n4⃣项目名称：Wizart\nX主页： @Wizart_INK\n粉丝数量：2,680\n\n简介：Ink 链上无需写代码的 NFT 与代币发射台，已上线可用。本次发行 700 张动态创世 NFT，1月2日截止白名单申请，创世 NFT 合约尚未公布。\n🔸赛道：NFT / 无代码发射台\n🔸链：Ink\n🔸参与方式：1月2日前点赞、转发官推并评论留地址，或在官网试用发币、发 NFT 功能争取白名单；1月4日 03:00 白名单免费铸造。\n🔸入口：wizartnft.ink\n🔸成本：白名单铸造免费；在平台发币或发 NFT 约需 0.001 ETH。\n🔸项目评级： 🌟🌟🌟\n\n5⃣项目名称：Ocean Spark OG\nX主页： @OceanSkyio\n粉丝数量：10,087\n\n简介：多链 NFT 聚合交易平台 OceanSky 的创世合集，总量 2,200 张；付费档不可退款。\n赛道：NFT 平台 / 生态 Pass\n🔸链：Ethereum\n🔸参与方式：先查询地址资格，1月2日 22:00 起在 OpenSea 对应阶段铸造。\n🔸入口：http://opensea.io/collection/oceansparkog\n🔸成本：确定白名单免费，先到先得白名单 0.0025 ETH，公售 0.005 ETH。\n🔸项目评级： 🌟🌟\n\n以上项目为个人监控 Bot 每日抓取筛选后的项目，感兴趣的可以顺手参与下，非广也非任何投资建议，DYOR。",
+     "text_en": "",
+     "url": "https://x.com/congge918/status/2139192608039784700"
+    }
+   ]
+  },
+  {
+   "slug": "project-984",
+   "name": "羊羊得亿",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=羊羊得亿",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2027-01-02T10:50:38+08:00",
+   "last_seen_iso": "2027-01-02T10:50:38+08:00",
+   "summary": "高风险：羊羊得亿新项目首提（聪哥.sats @congge918 拆解帖 2/5）：JAGENT 生态首个 Meme 币，官方号 @jagerbnb_，入口 jager.live/yydy，1 USDT 起，预售 2027-01-03 20:00 截止、21:00 开盘；官称预售后自动加 1 万 USDT 池、超募退回、买卖各 3% 税换成 $JAGENT 分给持仓超 50 USDT 地址，但合约未验源、退款与加池规则未核实，勿直接向合约转 USDT。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "聪哥.sats",
+     "id": "@congge918"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007844",
+     "who_name": "聪哥.sats",
+     "who_id": "@congge918",
+     "time": "2027-01-02T10:50:38+08:00",
+     "text_zh": "今天监控抓到的 5 个精选 Alpha 项目\n\n1⃣项目名称：BlockBond\nX主页： @BlockBondETH \n粉丝数量：8,157\n\n简介：BLOCKBOND 作者 @nikoIaisinclair 用 Ink 真实区块生成的 3D 角色 NFT，共 3,333 个，每个可切换两种形态。1月3日 22:00 开发射台，Blocky 代币 35% 分给 Blocky 持有者、15% 分给 BLOCKBOND 持有者；合约地址尚未公布。\n🔸赛道：全链上 NFT / Launchpad\n🔸链：Ink\n🔸参与方式：1月2日 18:00 前在官网申请免费白名单，或在同一钱包持有 3 张 BLOCKBOND 等待快照；1月2日 22:00 开始铸造。\n🔸入口：blocky.ink/whitelist\n🔸成本：白名单与持仓免费（仅 Gas）；公售价格尚未公布。\n🔸项目评级： 🌟🌟🌟\n\n2⃣项目名称：羊羊得亿\nX主页： @jagerbnb_ \n粉丝数量：7,382\n\n简介：JAGENT 生态首个 Meme 币，官称预售结束后自动加 1 万 USDT 池子，超募部分按比例退回，未满 1 万全退；开盘后买卖各收 3% 税，换成 $JAGENT 分给持仓超 50 USDT 的地址。合约未验源，退款和加池规则尚未核实。\n🔸赛道：Meme / AI Agent 生态发射\n🔸链：BSC\n🔸参与方式：持有 .ai 身份后在官网生成提示词，粘贴至 Binance AI Pro 认购（不要直接向合约转 USDT）；1月3日 20:00 截止预售，1月3日 21:00 开盘。\n🔸入口：jager.live/yydy\n🔸成本：1 USDT 起。\n🔸项目评级： 🌟🌟\n\n3⃣项目名称：qPEG \nX主页： @qpegdotfun\n粉丝数量：2,734\n\n简介：X Layer 上的抗量子图币互换协议，总量 10,000 枚 $qPEG，官称无预售、无团队预留，全部通过联合曲线发行，1 枚 $qPEG 可与 1 张 Quantum Cat NFT 双向互换。团队匿名，合约地址尚未公布。\n🔸赛道：抗量子 / 图币互换\n🔸链：X Layer\n🔸参与方式：1月3日 23:00 开盘后，在官网用 OKB 买卖 $qPEG 或进行图币互换。\n🔸入口：qpeg.fun\n🔸成本：按开盘后的联合曲线价格用 OKB 购买，起始价尚未公布。\n🔸项目评级： 🌟🌟🌟\n\n4⃣项目名称：Wizart\nX主页： @Wizart_INK\n粉丝数量：2,680\n\n简介：Ink 链上无需写代码的 NFT 与代币发射台，已上线可用。本次发行 700 张动态创世 NFT，1月2日截止白名单申请，创世 NFT 合约尚未公布。\n🔸赛道：NFT / 无代码发射台\n🔸链：Ink\n🔸参与方式：1月2日前点赞、转发官推并评论留地址，或在官网试用发币、发 NFT 功能争取白名单；1月4日 03:00 白名单免费铸造。\n🔸入口：wizartnft.ink\n🔸成本：白名单铸造免费；在平台发币或发 NFT 约需 0.001 ETH。\n🔸项目评级： 🌟🌟🌟\n\n5⃣项目名称：Ocean Spark OG\nX主页： @OceanSkyio\n粉丝数量：10,087\n\n简介：多链 NFT 聚合交易平台 OceanSky 的创世合集，总量 2,200 张；付费档不可退款。\n赛道：NFT 平台 / 生态 Pass\n🔸链：Ethereum\n🔸参与方式：先查询地址资格，1月2日 22:00 起在 OpenSea 对应阶段铸造。\n🔸入口：http://opensea.io/collection/oceansparkog\n🔸成本：确定白名单免费，先到先得白名单 0.0025 ETH，公售 0.005 ETH。\n🔸项目评级： 🌟🌟\n\n以上项目为个人监控 Bot 每日抓取筛选后的项目，感兴趣的可以顺手参与下，非广也非任何投资建议，DYOR。",
+     "text_en": "",
+     "url": "https://x.com/congge918/status/2139192608039784700"
+    }
+   ]
+  },
+  {
+   "slug": "ocean-spark-og",
+   "name": "Ocean Spark OG",
+   "is_new": true,
+   "high_risk": false,
+   "url": "https://x.com/search?q=Ocean%20Spark%20OG",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2027-01-02T10:50:38+08:00",
+   "last_seen_iso": "2027-01-02T10:50:38+08:00",
+   "summary": "Ocean Spark OG 新项目首提（聪哥.sats @congge918 拆解帖 5/5）：多链 NFT 聚合交易平台 OceanSky（官方号 @OceanSkyio）的创世合集，总量 2,200 张，Ethereum 链；先查地址资格，2027-01-02 22:00 起在 OpenSea 对应阶段铸造，确定白名单免费、先到先得白名单 0.0025 ETH、公售 0.005 ETH，付费档不可退款。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "聪哥.sats",
+     "id": "@congge918"
+    }
+   ],
+   "tags": [
+    "mint",
+    "whitelist",
+    "early"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007844",
+     "who_name": "聪哥.sats",
+     "who_id": "@congge918",
+     "time": "2027-01-02T10:50:38+08:00",
+     "text_zh": "今天监控抓到的 5 个精选 Alpha 项目\n\n1⃣项目名称：BlockBond\nX主页： @BlockBondETH \n粉丝数量：8,157\n\n简介：BLOCKBOND 作者 @nikoIaisinclair 用 Ink 真实区块生成的 3D 角色 NFT，共 3,333 个，每个可切换两种形态。1月3日 22:00 开发射台，Blocky 代币 35% 分给 Blocky 持有者、15% 分给 BLOCKBOND 持有者；合约地址尚未公布。\n🔸赛道：全链上 NFT / Launchpad\n🔸链：Ink\n🔸参与方式：1月2日 18:00 前在官网申请免费白名单，或在同一钱包持有 3 张 BLOCKBOND 等待快照；1月2日 22:00 开始铸造。\n🔸入口：blocky.ink/whitelist\n🔸成本：白名单与持仓免费（仅 Gas）；公售价格尚未公布。\n🔸项目评级： 🌟🌟🌟\n\n2⃣项目名称：羊羊得亿\nX主页： @jagerbnb_ \n粉丝数量：7,382\n\n简介：JAGENT 生态首个 Meme 币，官称预售结束后自动加 1 万 USDT 池子，超募部分按比例退回，未满 1 万全退；开盘后买卖各收 3% 税，换成 $JAGENT 分给持仓超 50 USDT 的地址。合约未验源，退款和加池规则尚未核实。\n🔸赛道：Meme / AI Agent 生态发射\n🔸链：BSC\n🔸参与方式：持有 .ai 身份后在官网生成提示词，粘贴至 Binance AI Pro 认购（不要直接向合约转 USDT）；1月3日 20:00 截止预售，1月3日 21:00 开盘。\n🔸入口：jager.live/yydy\n🔸成本：1 USDT 起。\n🔸项目评级： 🌟🌟\n\n3⃣项目名称：qPEG \nX主页： @qpegdotfun\n粉丝数量：2,734\n\n简介：X Layer 上的抗量子图币互换协议，总量 10,000 枚 $qPEG，官称无预售、无团队预留，全部通过联合曲线发行，1 枚 $qPEG 可与 1 张 Quantum Cat NFT 双向互换。团队匿名，合约地址尚未公布。\n🔸赛道：抗量子 / 图币互换\n🔸链：X Layer\n🔸参与方式：1月3日 23:00 开盘后，在官网用 OKB 买卖 $qPEG 或进行图币互换。\n🔸入口：qpeg.fun\n🔸成本：按开盘后的联合曲线价格用 OKB 购买，起始价尚未公布。\n🔸项目评级： 🌟🌟🌟\n\n4⃣项目名称：Wizart\nX主页： @Wizart_INK\n粉丝数量：2,680\n\n简介：Ink 链上无需写代码的 NFT 与代币发射台，已上线可用。本次发行 700 张动态创世 NFT，1月2日截止白名单申请，创世 NFT 合约尚未公布。\n🔸赛道：NFT / 无代码发射台\n🔸链：Ink\n🔸参与方式：1月2日前点赞、转发官推并评论留地址，或在官网试用发币、发 NFT 功能争取白名单；1月4日 03:00 白名单免费铸造。\n🔸入口：wizartnft.ink\n🔸成本：白名单铸造免费；在平台发币或发 NFT 约需 0.001 ETH。\n🔸项目评级： 🌟🌟🌟\n\n5⃣项目名称：Ocean Spark OG\nX主页： @OceanSkyio\n粉丝数量：10,087\n\n简介：多链 NFT 聚合交易平台 OceanSky 的创世合集，总量 2,200 张；付费档不可退款。\n赛道：NFT 平台 / 生态 Pass\n🔸链：Ethereum\n🔸参与方式：先查询地址资格，1月2日 22:00 起在 OpenSea 对应阶段铸造。\n🔸入口：http://opensea.io/collection/oceansparkog\n🔸成本：确定白名单免费，先到先得白名单 0.0025 ETH，公售 0.005 ETH。\n🔸项目评级： 🌟🌟\n\n以上项目为个人监控 Bot 每日抓取筛选后的项目，感兴趣的可以顺手参与下，非广也非任何投资建议，DYOR。",
+     "text_en": "",
+     "url": "https://x.com/congge918/status/2139192608039784700"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -61740,9 +61881,9 @@
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：THE ODDZ、Big Bunch Run、DiamondHandsRGB、ClankBots",
+   "今日新上站项目：THE ODDZ、Big Bunch Run、DiamondHandsRGB、ClankBots、BlockBond、羊羊得亿、Ocean Spark OG",
    "当前热度最高：RedSeal（指数 23，11 次提及）",
-   "雷达累计追踪 983 个项目、3323 次有效提及（快照 2027-01-02 10:50）"
+   "雷达累计追踪 986 个项目、3328 次有效提及（快照 2027-01-02 10:57）"
   ]
  }
 }
