@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2027-01-02T07:38:12+08:00",
+ "generated_at_iso": "2027-01-02T08:25:48+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -61524,12 +61524,12 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
-   "mentions": 1,
+   "score": 4,
+   "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2027-01-02T07:33:11+08:00",
-   "last_seen_iso": "2027-01-02T07:33:11+08:00",
-   "summary": "新开放平台的欢迎任务：前 500 名完成可得奖励，并可试玩 Big Bunch Run；原帖未给官方号、ticker、CA，平台名未明，参与前先经原帖核对链接。累计 1 次提及、1 人提及。",
+   "last_seen_iso": "2027-01-02T07:35:15+08:00",
+   "summary": "Big Bunch Run 第 2 次提及：第一轮已开放，向 Banana Tree 浇 Drops 后等铃声公布名单，一根香蕉对应白名单名额、金香蕉对应 GTD 名额；原帖未给官方号、ticker、CA，参与前先经原帖核对链接。累计 2 次提及、1 人提及。",
    "handles": [
     {
      "name": "Chuk$",
@@ -61538,7 +61538,9 @@
    ],
    "tags": [
     "airdrop",
-    "early"
+    "early",
+    "whitelist",
+    "mechanism"
    ],
    "tweets": [
     {
@@ -61549,6 +61551,15 @@
      "text_zh": "新开放平台的欢迎任务：前 500 名完成可得奖励，并可试玩 Big Bunch Run；原帖未给官方号、ticker、CA，平台名未明，参与前先经原帖核对链接。",
      "text_en": "We are open. 🍌\n\nYou've been outside long enough. Come in.\n\nThe first 500 to finish the welcome quest get a bonus. Then try Big Bunch Run and tell us how far you got 👇\n\nhttps://t.co/8JigzSbRZ7",
      "url": "https://x.com/0xdonchuks/status/2139142918719873055"
+    },
+    {
+     "id": "tg-978007809",
+     "who_name": "Chuk$",
+     "who_id": "@0xdonchuks",
+     "time": "2027-01-02T07:35:15+08:00",
+     "text_zh": "Big Bunch Run 第 2 次提及：第一轮已开放，向 Banana Tree 浇 Drops 后等铃声公布名单，一根香蕉对应白名单名额、金香蕉对应 GTD 名额；原帖未给官方号、ticker、CA，参与前先经原帖核对链接。",
+     "text_en": "Round 1 is open. 🍌\n\nThe Banana Tree is thirsty, and now is the time to water it.\n\nPour your Drops, wait for the bell and see if your name is called.\n\nA banana is a whitelist spot.\nA golden banana is a GTD spot.\n\nhttps://t.co/8JigzSbRZ7",
+     "url": "https://x.com/0xdonchuks/status/2139143439828557848"
     }
    ]
   }
@@ -61578,7 +61589,7 @@
   "overnight_changes": [
    "今日新上站项目：THE ODDZ、Big Bunch Run",
    "当前热度最高：RedSeal（指数 22，10 次提及）",
-   "雷达累计追踪 981 个项目、3312 次有效提及（快照 2027-01-02 07:38）"
+   "雷达累计追踪 981 个项目、3313 次有效提及（快照 2027-01-02 08:25）"
   ]
  }
 }
