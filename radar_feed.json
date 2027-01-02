@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2027-01-02T19:56:33+08:00",
+ "generated_at_iso": "2027-01-02T20:27:56+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -34301,7 +34301,7 @@
    "official_handle": "@Bullshot911",
    "ticker": null,
    "ca": null,
-   "score": 10,
+   "score": 7,
    "mentions": 31,
    "authors": 5,
    "first_seen_iso": "2026-11-09T13:16:30+08:00",
@@ -60209,7 +60209,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T20:20:14+08:00",
@@ -60247,7 +60247,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T20:23:35+08:00",
@@ -60284,7 +60284,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T20:23:35+08:00",
@@ -60321,7 +60321,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T20:23:35+08:00",
@@ -60358,7 +60358,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T20:23:35+08:00",
@@ -62264,16 +62264,16 @@
     "focus_question": "RedSeal 第 12 次提及：Chuk$ @0xdonchuks 称已封存马年心愿、仅公开封印摘要、mint 时揭晓，并给出 redseal.live/w/83qeftnn 参与链接；官方号 @RedSealBTC，ticker 沿历史 null，原帖未给 CA 与 mint 时间。"
    },
    {
-    "slug": "bullshot",
-    "name": "Bullshot",
-    "archetype": "early · mechanism",
-    "focus_question": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。"
+    "slug": "wizart",
+    "name": "Wizart",
+    "archetype": "whitelist · mint",
+    "focus_question": "Wizart 第 5 次提及：已发出 203 个白名单名额、约剩 250 个，点赞转发并评论钱包地址、写一篇 Wizart 推文、测试用其 launch 一个 collection 可争取，官方号 @Wizart_INK，无 ticker、CA。"
    }
   ],
   "overnight_changes": [
    "今日新上站项目：THE ODDZ、Big Bunch Run、DiamondHandsRGB、ClankBots、BlockBond、羊羊得亿、Ocean Spark OG、LFB、JESSE、RATS、NS、Infini、Mintooor",
    "当前热度最高：Polyester（指数 15，19 次提及）",
-   "雷达累计追踪 992 个项目、3349 次有效提及（快照 2027-01-02 19:56）"
+   "雷达累计追踪 992 个项目、3349 次有效提及（快照 2027-01-02 20:27）"
   ]
  }
 }
