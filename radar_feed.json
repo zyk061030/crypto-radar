@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at_iso": "2027-01-02T11:49:34+08:00",
+ "generated_at_iso": "2027-01-02T17:17:47+08:00",
  "projects": [
   {
    "slug": "shibai",
@@ -5407,7 +5407,7 @@
    "official_handle": "@agenxbnb",
    "ticker": "$AGENX",
    "ca": "0x911f646a2D32Ac424f33caCab20D4d0c836B17a5",
-   "score": 3,
+   "score": 0,
    "mentions": 16,
    "authors": 1,
    "first_seen_iso": "2026-12-06T08:53:11+08:00",
@@ -21724,7 +21724,7 @@
    "official_handle": "@ThinkersClub_",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 30,
    "authors": 19,
    "first_seen_iso": "2026-11-18T08:56:54+08:00",
@@ -32430,7 +32430,7 @@
    "official_handle": "@boros_fi",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 29,
    "authors": 4,
    "first_seen_iso": "2026-11-10T19:30:00+08:00",
@@ -32781,7 +32781,7 @@
    "official_handle": "@flop_labs",
    "ticker": "$FLOP",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 14,
    "authors": 11,
    "first_seen_iso": "2026-11-10T13:32:32+08:00",
@@ -34795,7 +34795,7 @@
    "official_handle": "@42space",
    "ticker": null,
    "ca": null,
-   "score": 10,
+   "score": 7,
    "mentions": 36,
    "authors": 8,
    "first_seen_iso": "2026-11-09T08:43:39+08:00",
@@ -35676,12 +35676,12 @@
    "official_handle": "@RiverdotInc",
    "ticker": "$RIVER",
    "ca": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-   "score": 0,
-   "mentions": 5,
+   "score": 3,
+   "mentions": 6,
    "authors": 3,
    "first_seen_iso": "2026-11-08T14:34:44+08:00",
-   "last_seen_iso": "2026-12-27T14:30:03+08:00",
-   "summary": "River 是积分季项目：S7 进行到中期，预计 12 月 31 日结束并开启 S8；pts 积分暂无流动性，主币持续下跌，暂无新产品线。BIBI一姐（@bibisister0508）11/8 14:34 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @RiverdotInc（原帖点名），卡片链接直链官方号。ticker RIVER，CA 见下方。第 2 次提及（11/25）：币安钱包 $RIVER 交易赛，11 月 24 日至 12 月 8 日两轮、20 万美元奖励。BIBI一姐（@bibisister0508）11/29 20:47 第 3 次提及：River pts 已无流动性、只能兑换成 base 代币（CA 0xda7ad9dea9397cffddae2f8a052b82f1484252b3）质押解锁，主币从 89 美元跌至 0.5 美元（近 180 倍跌幅，首提预言的 0.5 美元关口已到），币安 Alpha 交易大赛进行中、Alpha 即将下架。累计 3 次提及、1 人提及。River 第 5 次提及：12 月 31 日前兑换积分；官方号 @RiverdotInc，原帖未给兑换入口，操作前须经官方渠道核对。",
+   "last_seen_iso": "2027-01-02T14:41:06+08:00",
+   "summary": "River 是积分季项目：S7 进行到中期，预计 12 月 31 日结束并开启 S8；pts 积分暂无流动性，主币持续下跌，暂无新产品线。BIBI一姐（@bibisister0508）11/8 14:34 发帖挖出（第 1 次提及，雷达首次收录）。官方账号 @RiverdotInc（原帖点名），卡片链接直链官方号。ticker RIVER，CA 见下方。第 2 次提及（11/25）：币安钱包 $RIVER 交易赛，11 月 24 日至 12 月 8 日两轮、20 万美元奖励。BIBI一姐（@bibisister0508）11/29 20:47 第 3 次提及：River pts 已无流动性、只能兑换成 base 代币（CA 0xda7ad9dea9397cffddae2f8a052b82f1484252b3）质押解锁，主币从 89 美元跌至 0.5 美元（近 180 倍跌幅，首提预言的 0.5 美元关口已到），币安 Alpha 交易大赛进行中、Alpha 即将下架。累计 3 次提及、1 人提及。River 第 6 次提及：官方号 @RiverdotInc 已公布 S8 规则，S8 为 2027-01-01 至 03-31 共 90 天；S7 积分 claim 窗口期也在 S8 结束日 2027-03-31，博主称拿下 S7 第一名。原帖未给 claim 入口，操作前须经官方渠道核对。",
    "handles": [
     {
      "name": "bibisister0508",
@@ -35745,6 +35745,15 @@
      "text_zh": "兄弟们，这些别忘记了注册领取\n\nOndoPerps｜第一季领取截止：12 月 28 日\n\nStandX dUSD｜领取截止：12 月 31 日\n\nextendedapp｜12 月 31 日前签署 xten 条款\n\nRiverdotInc｜12 月 31 日前兑换积分\n\npredictdotfun｜1 月 10 日前选择归属方案\n\nJupiterExchange｜质押奖励领取截止：1 月 12 日…",
      "text_en": "",
      "url": "https://x.com/yujuhao/status/2137073494789914791"
+    },
+    {
+     "id": "tg-978007881",
+     "who_name": "BIBI一姐（重开版)",
+     "who_id": "@bibisister0508",
+     "time": "2027-01-02T14:41:06+08:00",
+     "text_zh": "Grokbot @bot 怎么突然就得那么聪明 ！\n\n刚提醒 @RiverdotInc 公布了S8的规则！bibi一姐拿下S7第一名！\n\nS8是从2027年1月1日至3月31日，共90天！\n\nS7积分Cliam的窗口期也是在S8结束之日，即3月31日！",
+     "text_en": "",
+     "url": "https://x.com/bibisister0508/status/2139250610147062101"
     }
    ]
   },
@@ -39243,7 +39252,7 @@
    "official_handle": "@termix_ai",
    "ticker": null,
    "ca": null,
-   "score": 6,
+   "score": 3,
    "mentions": 55,
    "authors": 15,
    "first_seen_iso": "2026-11-07T20:00:12+08:00",
@@ -45601,7 +45610,7 @@
    "official_handle": "@symphonyopus",
    "ticker": "$OPUS",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 11,
    "authors": 1,
    "first_seen_iso": "2026-12-13T09:18:31+08:00",
@@ -48894,7 +48903,7 @@
    "official_handle": "@PrimordiaInk",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 7,
    "authors": 6,
    "first_seen_iso": "2026-12-17T12:36:01+08:00",
@@ -56406,7 +56415,7 @@
    "official_handle": "",
    "ticker": "$YELLOW",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-25T08:38:46+08:00",
@@ -56820,7 +56829,7 @@
    "official_handle": "",
    "ticker": "$WIRED",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 3,
    "authors": 1,
    "first_seen_iso": "2026-12-25T20:57:08+08:00",
@@ -57624,7 +57633,7 @@
    "official_handle": "",
    "ticker": "$TRIFORGE",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 5,
    "authors": 1,
    "first_seen_iso": "2026-12-27T09:51:00+08:00",
@@ -58154,7 +58163,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-28T08:14:55+08:00",
@@ -59452,7 +59461,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 23,
+   "score": 18,
    "mentions": 11,
    "authors": 4,
    "first_seen_iso": "2026-12-30T07:02:04+08:00",
@@ -59593,7 +59602,7 @@
    "official_handle": "",
    "ticker": "$BIRC20",
    "ca": null,
-   "score": 4,
+   "score": 3,
    "mentions": 2,
    "authors": 1,
    "first_seen_iso": "2026-12-30T13:19:31+08:00",
@@ -59641,7 +59650,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T13:19:31+08:00",
@@ -59678,7 +59687,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 9,
+   "score": 6,
    "mentions": 3,
    "authors": 3,
    "first_seen_iso": "2026-12-30T13:37:23+08:00",
@@ -59743,7 +59752,7 @@
    "official_handle": "",
    "ticker": "$SIPHON",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T16:56:04+08:00",
@@ -59780,7 +59789,7 @@
    "official_handle": "",
    "ticker": "$QUOTRON",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T16:56:04+08:00",
@@ -59817,7 +59826,7 @@
    "official_handle": "",
    "ticker": "$BLOOP",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T16:56:04+08:00",
@@ -59854,7 +59863,7 @@
    "official_handle": "",
    "ticker": null,
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T16:56:04+08:00",
@@ -59891,7 +59900,7 @@
    "official_handle": "",
    "ticker": "$QWIRE",
    "ca": null,
-   "score": 3,
+   "score": 0,
    "mentions": 1,
    "authors": 1,
    "first_seen_iso": "2026-12-30T16:56:04+08:00",
@@ -61936,7 +61945,7 @@
   {
    "slug": "lfb",
    "name": "LFB",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=LFB",
    "official_handle": "",
@@ -61974,7 +61983,7 @@
   {
    "slug": "jesse-987",
    "name": "JESSE",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=JESSE",
    "official_handle": "",
@@ -62013,7 +62022,7 @@
   {
    "slug": "rats",
    "name": "RATS",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=RATS",
    "official_handle": "",
@@ -62052,7 +62061,7 @@
   {
    "slug": "ns",
    "name": "NS",
-   "is_new": true,
+   "is_new": false,
    "high_risk": true,
    "url": "https://x.com/search?q=NS",
    "official_handle": "",
@@ -62087,6 +62096,44 @@
      "url": "https://x.com/_mlnbro/status/2139205318399910340"
     }
    ]
+  },
+  {
+   "slug": "infini",
+   "name": "Infini",
+   "is_new": true,
+   "high_risk": true,
+   "url": "https://x.com/search?q=Infini",
+   "official_handle": "",
+   "ticker": null,
+   "ca": null,
+   "score": 3,
+   "mentions": 1,
+   "authors": 1,
+   "first_seen_iso": "2027-01-02T17:09:16+08:00",
+   "last_seen_iso": "2027-01-02T17:09:16+08:00",
+   "summary": "高风险：Infini 个人卡开通教程，官方号 @0xinfini，博主称网页开卡可免 10U 开卡费；教程涉及用生成地址作账单地址过 KYC，不要用虚假地址材料，付款或提交证件前先经官方渠道核对。累计 1 次提及、1 人提及。",
+   "handles": [
+    {
+     "name": "SuperLeo",
+     "id": "@Big_Tea_Rice"
+    }
+   ],
+   "tags": [
+    "early",
+    "mechanism",
+    "high-risk"
+   ],
+   "tweets": [
+    {
+     "id": "tg-978007910",
+     "who_name": "SuperLeo",
+     "who_id": "@Big_Tea_Rice",
+     "time": "2027-01-02T17:09:16+08:00",
+     "text_zh": "infini @0xinfini 卡个人开通教程  亲测直接通关下卡\n\n1：先进去注册infini\n入口：https://join.infini.money/personal/7ywwTuF\n\n2：打开地址生成网站 生成一个香港地址（我是用这个地址）\n地址生成：meiguodizhi.com/hk-address\n\n3：下载招商银行APP\n打开招商银行APP — 首页 — 信用卡 —管卡 —账单设置\n\n4：在账单地址设置里面填上刚刚生成的地址\n\n5：点击补寄账单\n注意：\n1：这里一定要先选择好账单地址不然不行\n2：选盖章的\n\n6：在邮箱内下载账单\n\n7：回到infini注册过KYC那\n全部都选中国然后用护照+你前面的账单地址\n就大功告成了~\n\n8：直接在网页开卡可以免除10U开卡费\n\n就是这么简单~\n\n另外",
+     "text_en": "",
+     "url": "https://x.com/Big_Tea_Rice/status/2139287897501209029"
+    }
+   ]
   }
  ],
  "morning_brief": {
@@ -62105,16 +62152,16 @@
     "focus_question": "Polyester 第 13 次提及：测试网新一轮开奖，可登录 testnet.polyester.com 账户页查看是否中奖，奖品为价值 20 美元的 Solana 代币；博主称本轮感觉比此前更难中奖。"
    },
    {
-    "slug": "42space",
-    "name": "42space",
-    "archetype": "airdrop · early",
-    "focus_question": "42space（@42space）已开启新积分季，旧 Tickets 1:1 转 Points，核心玩法是让 AI Agent 帮做链上交互和交易任务，同时踩 AI Agent + 预测市场 + 链上交易三个叙事；入口 42.space/join/grLQ55NR，今天能做：查 Points、确认旧 Tickets 是否到账，再评估 Agent 跑分成本，不要为了积分硬刷高磨损任务。"
+    "slug": "bullshot",
+    "name": "Bullshot",
+    "archetype": "early · mechanism",
+    "focus_question": "Bullshot（@Bullshot911）是 Base 链上的放置挖矿游戏 Bull GEM：可堆叠 GEM 并升级矿工，入口 gem.bullshot.io。"
    }
   ],
   "overnight_changes": [
-   "今日新上站项目：THE ODDZ、Big Bunch Run、DiamondHandsRGB、ClankBots、BlockBond、羊羊得亿、Ocean Spark OG、LFB、JESSE、RATS、NS",
-   "当前热度最高：RedSeal（指数 23，11 次提及）",
-   "雷达累计追踪 990 个项目、3339 次有效提及（快照 2027-01-02 11:49）"
+   "今日新上站项目：THE ODDZ、Big Bunch Run、DiamondHandsRGB、ClankBots、BlockBond、羊羊得亿、Ocean Spark OG、LFB、JESSE、RATS、NS、Infini",
+   "当前热度最高：RedSeal（指数 18，11 次提及）",
+   "雷达累计追踪 991 个项目、3341 次有效提及（快照 2027-01-02 17:17）"
   ]
  }
 }
